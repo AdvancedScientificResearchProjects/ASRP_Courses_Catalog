@@ -1,0 +1,32 @@
+# Заметки по 16 лабам (+README, matrix)
+
+## labs/README.md (119)
+- Safety gates (стр.89-94): три уровня home-safe / supervised / certified-lab. НЕ совпадают с H0–H4 из M01-L04. LAB-09, LAB-10 НЕ НАЗНАЧЕНЫ ни в один gate (LAB-03 calc, 07, 08, 11, 12, 16 — home; 01, 02, 04, 05, 06, 14 — supervised; 13, 15 — certified). => пробел покрытия.
+- Deliverable standard — единый пакет; хорошо.
+- "Quick Launch" обещает "plots" — лабы содержат только списки "Required plots".
+
+## article-patent-lab-matrix.md (77)
+- Статусы: active — только LAB-01, LAB-03, LAB-11 (source route); "reference-needed" для Tajmar 2004 и Bahder/Fazi (хотя в LAB-01 они уже есть — устаревший статус); roadmap — Dean, Wallace, Podkletnov, metamaterial, EG&G.
+- Источники LAB-12: LinkedIn-статья, elementy.ru, atomic-energy.ru новость — вторичные/блог.
+
+## LAB-01 (185) — эталон. Полная таблица литературы (Brown x2, Campbell US6317310B1, Bahder&Fazi physics/0211001, Canning/Melcher/Winet NASA CR-2004-213312, Tajmar AIAA J 2004, Ianconescu et al. 1011.1393, Martins&Pinheiro x2, Fylladitakis 2014 IEEE TPS, Tajmar/Kößling/Neunzig 2024), уровни стенда A–D, измерения, контроли, расчёты, графики, таблица данных, правила интерпретации, структура отчёта. Нет DOI (только arXiv/URL). Tajmar 2004: "Biefeld–Brown Effect: Misinterpretation of Corona Wind Phenomena", AIAA Journal 42(2):315–318, DOI 10.2514/1.9095 — в лабе без DOI. Уровни стенда "Home A/B, Supervised C, Research D" — третья шкала безопасности (не H0–H4, не home/supervised/certified).
+## LAB-02 (52) — шаблон: "Eagleworks/EMDrive literature", "Null-thrust and torsion-balance metrology papers" — плейсхолдеры. Нет White 2016, Tajmar 2021, нет протокола, нет pass/fail. Нет safety-раздела вообще (только "design only").
+## LAB-03 (188) — второй полноценный: Musha 2008 JBIS 61(9):379–384 (ResearchGate), извлечённые параметры Honda 1996 (18 kV DC / 8 kV 50 Hz, 62 g, 1.92 g shift ≈3%), пакеты A/B/C, pass/fail. Проблемы: единственный источник — Musha (ZPF-спекуляция, JBIS не строго рецензируемый по физике); отчёт Honda R&D 1996 недоступен (цитируется через Musha) — L1/вторичный. Нет независимой критики (Tajmar 2004, Canning 2004 — есть в LAB-01, но не привязаны). Пакет B (дрейф весов 1 мг) — реально выполним дома, годится для notebook.
+## LAB-04 (66) — Dean US2886976A + "Inertial-drive literature", "Classical mechanics texts", "Vibration rectification studies" — плейсхолдеры. Нет Davis 1962 (W.O. Davis, "The Fourth Law of Motion", Analog 1962), нет Stine/Campbell 1976 history, нет Millis NASA BPP отчёта. Safety: "guarded mechanics" ok.
+## LAB-05 (68) — Wallace US3626605A/US3626606A + "Laithwaite lineage" + "gyroscope metrology" — плейсхолдеры. Нет ссылок на Laithwaite (Royal Institution 1974; Laithwaite & Dawson патенты), нет критики (Wayte? / стандартная механика гироскопа), нет null-репликации.
+## LAB-06 (68) — Shawyer GB2399601A + "EMDrive reports" + "RF cavity references" — плейсхолдеры. Нет White 2016 (JPP), Tajmar 2021 SpaceDrive, Shawyer NWPU Yang 2012 (китайская группа, позже отозвано в 2016?), Fetta Cannae. Нет протокола расчёта Q/heat.
+## LAB-07 (70) — Pais x3 патента + "classical EM energy density / GW detector literature" — нет конкретики (LIGO sensitivity curve, Abbott et al. 2016 PRL 116:061102; Maxwell stress limit). Расчёт выполним как notebook.
+## LAB-08 (66) — Pais x2 applications + "fusion triple product references", "superconductivity metrology" — нет Lawson criterion ref (Lawson 1957 Proc Phys Soc B70:6), нет критериев сверхпроводимости (Meissner) ref.
+## LAB-09 (67) — "Kozyrev selected works" (timashev.ru архив), "critical reviews" — нет конкретики. Первичка: Козырев Н.А., "Причинная или несимметричная механика в линейном приближении", Пулково 1958; Kozyrev 1971 "On the possibility of experimental investigation of the properties of time" (в Time in Science and Philosophy, Prague). Критика: Гинзбург; Пархомов (сторонник), обзор: Levich (сторонник); скептический разбор — требует подбора. Safety gate не назначен.
+## LAB-10 (68) — RU2003110067A + "ASRP Chernobrov archive" (submodule не инициализирован → недоступен). Safety gate не назначен. Первичка/критика: Чернобров публикации в "Технике молодёжи"/Космопоиск; критика — Кругляков (Комиссия РАН по лженауке, "Учёные с большой дороги" 2001) и бюллетень "В защиту науки". 
+## LAB-11 (67) — "ASRP/Dubna interview" (asrp.media — собственный медиа-ресурс), "JINR records", "Nuclear data tables" — нет Oganessian et al. 2004 PRC 69:021601, Rudolph et al. 2013 PRL 111:112502, NUBASE2020 (Kondev et al. Chinese Phys C 45:030001), IUPAC 2015/2016 (Karol et al. Pure Appl Chem 88:139). Home-safe.
+## LAB-12 (67) — источники: LinkedIn-статья "Два вида гравитации..." (блог), elementy.ru (популярная), atomic-energy.ru (новость 2026). Ни один не является рецензируемым. Как лаба "audit of a claim" допустимо, но нужен baseline: Hořava 2009 PRD 79:084008 (первоисточник теории Хоржавы) + Will 2014 Living Rev Relativ 17:4 (тесты ОТО). 
+## LAB-13 (67) — "Podkletnov/Ning Li lineage" — нет Podkletnov & Nieminen 1992 Physica C 203:441–444 (DOI 10.1016/0921-4534(92)90055-H); нет Hathaway, Cleveland, Bao 2003 Physica C 385:488–500 (null replication); нет Li & Torr 1991 PRD 43:457; нет Woods et al. 2001 AIAA 2001-3363 (NASA MSFC). Certified-lab gate назначен.
+## LAB-14 (66) — "textbooks", "UAP debris claims" — плейсхолдеры. Нет Smith, Pendry, Wiltshire 2004 Science 305:788 (metamaterials review), нет Nicolson–Ross–Weir / Baker-Jarvis NIST TN 1355 (S-parameter extraction). Выполнимо с VNA/ nanoVNA — хороший кандидат на реальный протокол.
+## LAB-15 (64) — общие "SEM/XRF/MS workflows", "forensic chain of custody" — нет ASTM E1492 / ISO 17025 / NIST SRM ссылок. Дублирует M05-L01.
+## LAB-16 (69) — EG&G, HoloChron, IES — "ASRP EG&G inventory" (локальный, недоступен). Patent OSINT по компаниям, связанным с персоной (Amy Eskridge) — риск "people are not dossiers", хотя лаба сама это запрещает.
+
+## Итог по лабам
+- Полноценные: LAB-01 (готова), LAB-03 (доработать: добавить критику). Остальные 14 — шаблоны 52–70 строк с одинаковой структурой (Goal / Source anchors / Work package / Sources+Graphs / Safety / Output) без библиографии, протоколов, критериев.
+- Ни в одной лабе нет "что запрещено утверждать по результату" кроме LAB-01/03.
+- Три несовместимые шкалы безопасности: H0–H4 (урок), home/supervised/certified (labs README), Home A/B/Supervised C/Research D (LAB-01).
