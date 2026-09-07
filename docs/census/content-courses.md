@@ -287,7 +287,23 @@ This module teaches the first discipline of UAP reverse engineering...
 
 ## 7. Крупные бинарники и LFS
 
-не проверено
+Проверено через `.gitattributes` каждого курса и подсчёт PDF.
+
+| Курс | PDF-файлов | Общий вес PDF | Под LFS | `.gitattributes` |
+| --- | --- | --- | --- | --- |
+| extrasensory | 78 | 447 МБ | 1 из 78 (`SRC-003_rhine...dli-scan.pdf`, 162 МБ) | 1 правило, точечное на конкретный файл, не по маске `*.pdf` |
+| embedded-systems | 0 | — | — (нет .gitattributes) | нет |
+| uap-reverse-engineering | 1 | 2.4 МБ | нет | нет |
+| lucid-dreams | 24 | 21 МБ | нет | нет |
+| tarot | 0 | — | — (нет .gitattributes) | нет |
+
+Все PDF, кроме одного файла в extrasensory, закоммичены как обычные git-blob'ы, не через LFS — включая 44 МБ и 23 МБ файлы в extrasensory (`SRC-150_richet...`, `SRC-004_rhine-1937...`), которые крупнее многих типичных порогов для LFS-миграции, но не отслеживаются `.gitattributes`. Правило LFS в extrasensory не масочное (`*.pdf filter=lfs`), а точечное — прописан один конкретный путь; то есть даже внутри extrasensory нет автоматической политики «PDF ⇒ LFS», кто-то вручную добавил один файл.
+
+Расположение бинарников: у extrasensory — `knowledge/research/areas/*/papers/` и `.../private-only/books/`; у lucid-dreams — та же структура `knowledge/research/areas/*/papers/*.pdf` (например `lucid-dreams/knowledge/research/areas/06-stimulation-two-way/papers/SRC-027_konkoly-2021-real-time-dialogue.pdf`, 2.3 МБ) — то есть **общая конвенция расположения источников** (`knowledge/research/areas/<NN-topic>/papers/SRC-NNN_*.pdf`), но без общей политики LFS. У uap единственный PDF лежит вне `knowledge/` — в `sources/primary/HAL5-Dec2018-Talk-AntiGravity.pdf` (2.4 МБ), это отдельный корпус `sources/`, которого нет у lucid-dreams/tarot.
+
+Отдельно у lucid-dreams и tarot встречается непдфный крупный бинарник иного типа — экспортированный JSON-снапшот платформы: `lucid-dreams/knowledge/platform-snapshot/backup-export/_raw/tables/documents_content.json` (2.2 МБ) и `tarot/knowledge/platform-snapshot/backup-export/_raw/tables/lessons_content.json` (903 КБ) — это не source-материалы курса, а служебный бэкап данных платформы, лежащий внутри репозитория контента; ни один из пяти курсов не выносит такие снапшоты в LFS или `.gitignore`.
+
+**Вывод**: LFS-политики как таковой нет ни в одном из пяти курсов — есть один случайный, ручной, точечный LFS-трек в extrasensory. Остальные 133 МБ (44+23+21+19+19+18 МБ и мельче) PDF в extrasensory и все 21 МБ PDF в lucid-dreams при клонировании репозитория тянутся полным весом в обычный git-объект. Это системная проблема веса репозитория, не специфичная для одного курса — при выработке единого стандарта нужна маска `*.pdf filter=lfs` (и, возможно, `*.json` для backup-export) на уровне хаба или единого `.gitattributes`, а не точечные правки.
 
 ## 8. lucid-dreams / tarot vs каркас курсов-заготовок
 
