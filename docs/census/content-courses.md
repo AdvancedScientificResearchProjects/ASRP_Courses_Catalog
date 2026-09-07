@@ -321,7 +321,52 @@ This module teaches the first discipline of UAP reverse engineering...
 
 ## 8. lucid-dreams / tarot vs каркас курсов-заготовок
 
-не проверено
+Для сравнения использован курс-заготовка `ai-agents` (без реального авторского контента, один из курсов, которые разбирает параллельный агент в `scaffold-courses.md`) — сравнение только для целей этого пункта, не пересекается с чужим разделом.
+
+### Каркас (`.asrp/`, `clis/`, `knowledge/`, `modules/`) — тот же самый
+
+И у lucid-dreams, и у tarot верхнеуровневая раскладка идентична каркасу курса-заготовки: `.asrp/commands/`, `clis/arcanum12th-cli/`, `knowledge/{arcanum12th-documents,asrp.media-documents,deep-research,research,source-materials,...}`, `modules/NN-slug/{module.yaml,README.md,content.md,lessons/*}`. Файлы `.asrp/*.md` в tarot и в `ai-agents` совпадают по именам один-в-один (`architecture.md`, `best-practices.md`, `context.md`, `start-agent.md`, `commands/command - course - assess.md` и т.д.), но различаются по содержимому (курс-специфичная настройка тулинга) — то есть это действительно общий шаблон, растиражированный на все курсы, включая заготовки.
+
+Ни lucid-dreams, ни tarot **не завели** дополнительных корпусов вроде `lectures/`, `labs/`, `assignments/`, `exams/`, `docs/`, `projects/`, `sources/`, которые есть у embedded-systems и uap-reverse-engineering. У обоих курсов из этого задания состав каталогов на одном уровне сложности с заготовкой — просто `modules/` + `knowledge/` + `.asrp/` + `clis/`, без надстроек.
+
+### Заполненность `knowledge/` — реально выросли за пределы заготовки
+
+| Курс | Файлов в `knowledge/` |
+| --- | --- |
+| ai-agents (заготовка) | 12 |
+| tarot | 131 |
+| lucid-dreams | 231 |
+
+По этому измерению lucid-dreams и tarot далеко ушли от заготовки — `knowledge/research/areas/` наполнен настоящими PDF/статьями (см. §7), есть `knowledge/safety/`, `knowledge/practices/` (не встречается в заготовке `ai-agents`).
+
+### Но: module-level `content.md` у tarot — недописанный шаблон, у lucid-dreams — переписан
+
+Ключевая находка: **все 5 module-level `content.md` в tarot побайтово совпадают со scaffold-текстом курса-заготовки, кроме заголовка H1.** Пример — единственная разница между `tarot/modules/01-history-evidence-boundaries/content.md` и `ai-agents/modules/01-agent-foundations/content.md`:
+```
+1c1
+< # История и границы исследования
+---
+> # Фундаменты агентных систем
+```
+Остальной текст («## Цель / Сформировать у ученика рабочую карту темы... / ## Результат / ... / ## Source Guidance / ...») идентичен слово в слово. Это значит, что у tarot **никто не заполнил module-level content.md реальным текстом** — весь реальный контент модуля лежит только в lesson-level `content.md` (см. §3, §5), а модульный файл — технический остаток генерации курса из шаблона.
+
+У lucid-dreams module-level `content.md`, напротив, переписан вручную и не содержит шаблонной фразы вообще (0 совпадений по всем 5 курсам с полным контентом, кроме tarot). Пример (`lucid-dreams/modules/02-bazovye-navyki-osoznaniya/content.md`, полностью):
+```
+# Базовые навыки осознания
+
+Модуль переводит практику осознанных снов в дневную тренировку внимания:
+проверки реальности, память намерения, работа с признаками сна и подготовка к
+MILD.
+
+Фокус модуля — качество осознанного вопроса, а не механическое повторение
+ритуалов.
+```
+
+Дополнительно: `module.yaml.description` у embedded-systems (15/15) и uap-reverse-engineering (6/6) — тоже шаблонное авто-поле вида `Модуль курса: <title>` (просто повторяет title), у tarot — такой же паттерн (5/5), а у extrasensory и lucid-dreams `description` — авторский текст, не шаблон. То есть шаблонность `description` в module.yaml — отдельная от module-level `content.md` ось, и по ней tarot попадает в одну группу с embedded/uap, а не с lucid-dreams.
+
+### Вывод по разделу 8
+
+lucid-dreams и tarot оба выросли из одного и того же скелета курса-заготовки (`.asrp/`, `clis/`, `knowledge/`, `modules/`), никаких структурных отличий каркаса от заготовки нет — просто `knowledge/` и lesson-level `content.md` реально наполнены. Разница между ними самими: у lucid-dreams module-level `content.md` дописан вручную, у tarot — остался нетронутым шаблоном («Сформировать у ученика рабочую карту темы...» — тот же самый, слово в слово, текст, что и у пустых курсов-заготовок). Это значит, что при выгрузке tarot на платформу нужно либо переписать 5 module-level content.md, либо явно решить не показывать их и полагаться только на README.md модуля (который у tarot уже кастомный).
 
 ## Сводная таблица «конвенция x курс»
 
