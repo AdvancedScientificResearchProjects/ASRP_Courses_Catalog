@@ -283,7 +283,21 @@ This module teaches the first discipline of UAP reverse engineering...
 
 ## 6. Схема имён каталогов
 
-не проверено
+Общее для всех пяти курсов: двузначный числовой префикс `NN-` у модулей и (внутри модуля, с рестартом нумерации на каждый модуль) у уроков — `01-`, `02-`, ... Никаких трёхзначных или произвольных номеров не встречено.
+
+### Язык слага: два курса — translit, три — смешанный translit+английский
+
+| Курс | Модули | Уроки |
+| --- | --- | --- |
+| extrasensory | чистый русский translit (`02-kasty-i-evolyutsiya-soznaniya`) | чистый translit (`01-tochka-sborki-po-chakram`), одно исключение — есть урок `00-predanie-proiskhozhdeniya-magii` с нулевым префиксом (единственный `00-` во всех пяти курсах, нарушает паттерн «нумерация с 01») |
+| lucid-dreams | чистый translit (`03-vhod-v-osoznannyy-son`) | чистый translit, с редкими вкраплениями английских акронимов техник (`01-wbtb-i-gipnagogiya`, `02-probuzhdeniya-i-mild`) |
+| embedded-systems | английские слаги (`06-qnx-deep-case`) | смешанные: английские термины + русские связки через translit `i` (= «и») — например `01-cmake-make-cross-compilation-i-artifacts`, `01-standartizaciya-i-obektnaya-model-tkernel` |
+| uap-reverse-engineering | английские слаги (`02-observation-sensor-forensics`) | тот же смешанный паттерн: `01-chto-takoe-uap-observation-claim-hypothesis`, `02-metamaterials-debris-claims-i-vosproizvodimost-analiza` |
+| tarot | английские слаги (`02-semiotics-symbol-systems`) | тот же смешанный паттерн: `01-istoricheskaya-karta-kolod-igr-i-ezotericheskih-interpretatsiy` (чистый translit), но `02-evidence-ladder-chto-yavlyaetsya-faktom-gipotezoy-i-prakticheskoy-ramkoy` (смешанный) — внутри одного курса встречаются оба варианта |
+
+### Вывод по разделу 6
+
+Единообразие внутри курса — частичное, не полное ни у одного из пяти: у extrasensory/lucid-dreams модуль и урок совпадают по стилю (чистый translit), но у extrasensory есть аномальный `00-`-префикс. У embedded/uap/tarot модуль называется по-английски, а урок — смесью английского термина с русскими связующими словами через translit «i» (`-i-`) — то есть слаг явно собирается из русскоязычного названия темы автоматическим транслитом, в котором английские технические термины остаются нетронутыми, а связки типа «и», «что», «как» — транслитерируются. Это единый механический паттерн генерации слагов (видимо, из русского заголовка), общий для 3 из 5 курсов, а не три независимых расхождения.
 
 ## 7. Крупные бинарники и LFS
 
