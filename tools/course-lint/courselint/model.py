@@ -187,6 +187,24 @@ class Course:
 # ---------------------------------------------------------------------------
 
 
+ROOT_DOCS = ("README.md", "SYLLABUS.md", "CALENDAR.md", "COURSE_CALENDAR.md", "SUMMARY.md")
+
+#: каталоги вне области по умолчанию §D, но внутри которых проверяются
+#: ссылки / бинарники / front-matter
+LINKS_ONLY_PREFIXES = ("knowledge/", "docs/")
+
+
+def in_default_scope(rel: str) -> bool:
+    """§D «Область по умолчанию» — где работают контентные правила."""
+    if rel in ROOT_DOCS:
+        return True
+    return rel.startswith(("modules/", "tracks/", "threads/") + tuple(f"{k}/" for k in TRACK_KINDS))
+
+
+def in_links_scope(rel: str) -> bool:
+    return in_default_scope(rel) or rel.startswith(LINKS_ONLY_PREFIXES)
+
+
 def load_yaml(root: Path, rel: str) -> YamlDoc:
     p = root / rel
     if not p.is_file():
