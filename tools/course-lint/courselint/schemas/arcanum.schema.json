@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asrp.tech/schemas/course/v2/arcanum.schema.json",
+  "title": "ASRP Course platform integration (arcanum.yaml) v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "content_mode", "publish"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "environment": {
+      "enum": ["production", "staging"],
+      "default": "production",
+      "description": "Credentials are NEVER stored here."
+    },
+    "content_root": { "type": "string", "default": "modules", "pattern": "^[a-z0-9_-]+$" },
+    "state_dir": { "type": "string", "default": ".arcanum" },
+    "dist_dir": { "type": "string", "default": "dist/platform" },
+    "content_mode": { "enum": ["bilingual", "single_language", "platform_translated", "separate_files"] },
+    "content_type": { "enum": ["md", "html"], "default": "md" },
+    "language_map": {
+      "type": "object",
+      "propertyNames": { "enum": ["ru", "en", "ua", "es", "de", "fr", "kz"] },
+      "additionalProperties": { "type": "integer", "minimum": 1 }
+    },
+    "publish": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode"],
+      "properties": {
+        "mode": { "enum": ["non-destructive", "sync"] },
+        "min_status": { "enum": ["draft", "review", "published"], "default": "review" },
+        "include_inactive": { "type": "boolean", "default": false },
+        "write_back_remote_id": { "type": "boolean", "default": true }
+      }
+    },
+    "transform": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "strip_blocks": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["nav", "toc", "footer", "badges", "repo-only", "meta"] },
+          "default": ["nav", "toc", "footer", "badges", "repo-only", "meta"]
+        },
+        "legacy_nav_compat": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also strip <!--NAV-*--> and '## Navigation' (migration aid, emits CRS901)."
+        },
+        "heading_shift": { "type": "integer", "minimum": -1, "maximum": 1, "default": 0 },
+        "drop_h1": { "type": "boolean", "default": true },
+        "link_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "internal_lesson_links": { "enum": ["platform-url", "text", "drop"], "default": "platform-url" },
+            "repo_only_links": { "enum": ["text", "github-url", "drop"], "default": "text" },
+            "github_base": { "type": "string", "format": "uri" }
+          }
+        },
+        "assets": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mode": { "enum": ["upload", "inline-base64", "github-raw"], "default": "upload" },
+            "max_inline_kb": { "type": "integer", "default": 64 }
+          }
+        },
+        "mermaid": { "enum": ["keep", "svg", "png"], "default": "keep" }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lesson_max_kb": { "type": "integer", "default": 120 },
+        "module_max_kb": { "type": "integer", "default": 40 },
+        "homework_max_kb": { "type": "integer", "default": 60 }
+      }
+    },
+    "threads": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "enabled": { "type": "boolean", "default": false } }
+    },
+    "lint": {
+      "$comment": "Не описано в §B.2, но требуется §D (content_profile) и §F.5 (severity/allow_terms/exclude). См. SPEC-NOTES.md.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "content_profile": { "type": "string" },
+        "profiles": { "type": "object" },
+        "severity": {
+          "type": "object",
+          "propertyNames": { "pattern": "^CRS[0-9]{3}$" },
+          "additionalProperties": { "enum": ["off", "note", "warn", "error"] }
+        },
+        "allow_terms": { "type": "array", "items": { "type": "string" } },
+        "exclude": { "type": "array", "items": { "type": "string" } },
+        "external_links": { "type": "boolean", "default": false }
+      }
+    }
+  }
+}

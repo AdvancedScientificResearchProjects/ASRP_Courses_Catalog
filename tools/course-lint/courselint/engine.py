@@ -7,6 +7,7 @@ import time
 
 from . import registry
 from .model import Course, discover
+from .rules import load_all as _load_rules
 
 
 @dataclasses.dataclass
@@ -68,6 +69,7 @@ class Result:
 
 
 def run(course_dir, opts: Options | None = None, baseline: set[str] | None = None) -> Result:
+    _load_rules()
     opts = opts or Options()
     started = time.time()
     course = discover(course_dir)

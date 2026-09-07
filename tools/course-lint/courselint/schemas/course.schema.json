@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asrp.tech/schemas/course/v2/course.schema.json",
+  "title": "ASRP Course (course.yaml) v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "type", "id", "slug", "title", "languages", "default_language", "status", "kind"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "type": { "const": "course" },
+    "id": {
+      "type": ["string", "null"],
+      "format": "uuid",
+      "description": "Platform course UUID. null until it exists on the platform (never a placeholder string)."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 60,
+      "description": "Stable course slug, no `-course` suffix."
+    },
+    "title": { "$ref": "#/$defs/i18nShort" },
+    "subtitle": { "$ref": "#/$defs/i18nText" },
+    "description": { "$ref": "#/$defs/i18nText" },
+    "languages": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/lang" } },
+    "default_language": { "$ref": "#/$defs/lang" },
+    "status": { "enum": ["draft", "review", "published", "archived"] },
+    "active": { "type": "boolean", "default": true },
+    "kind": {
+      "enum": ["academic", "practice", "workshop", "reference"],
+      "description": "Governs which optional files are required (SYLLABUS for academic)."
+    },
+    "audience": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "level": { "enum": ["beginner", "intermediate", "advanced", "graduate", "mixed"] },
+        "prerequisites": { "$ref": "#/$defs/i18nList" }
+      }
+    },
+    "pedagogy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "outcomes": { "$ref": "#/$defs/i18nList" },
+        "evidence_policy": { "enum": ["source_first", "author_model", "mixed"] },
+        "safety_note": { "$ref": "#/$defs/i18nText" }
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "weeks": { "type": "integer", "minimum": 1 },
+        "hours_per_week": { "type": "number", "minimum": 0 },
+        "total_hours": { "type": "number", "minimum": 0 }
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["lectures", "labs", "assignments", "exams", "projects", "readings"] }
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "license": { "type": "string" },
+    "repository": { "type": "string", "format": "uri" },
+    "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "uniqueItems": true }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "academic" } }, "required": ["kind"] },
+      "then": { "required": ["duration"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "published" } }, "required": ["status"] },
+      "then": { "required": ["description", "id"], "properties": { "id": { "type": "string" } } }
+    }
+  ],
+  "$defs": {
+    "lang": { "enum": ["ru", "en", "ua", "es", "de", "fr", "kz"] },
+    "i18nShort": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/lang" },
+      "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 120 }
+    },
+    "i18nText": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/lang" },
+      "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 4000 }
+    },
+    "i18nList": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/lang" },
+      "additionalProperties": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+    }
+  }
+}

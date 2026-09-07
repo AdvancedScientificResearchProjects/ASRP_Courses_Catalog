@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asrp.tech/schemas/course/v2/frontmatter.schema.json",
+  "title": "ASRP flat-document inline front-matter (§C.2)",
+  "type": "object",
+  "required": ["type", "id", "title", "order", "lang", "status"],
+  "properties": {
+    "type": {
+      "enum": ["lecture", "lab", "assignment", "exam", "project", "reading", "note", "calendar", "syllabus"]
+    },
+    "id": { "type": "string", "pattern": "^(lec|lab|asg|exam|proj|read|note)-[a-z0-9-]+$" },
+    "title": { "$ref": "course.schema.json#/$defs/i18nShort" },
+    "order": { "type": "integer", "minimum": 1 },
+    "lang": { "type": "array", "minItems": 1, "items": { "$ref": "course.schema.json#/$defs/lang" } },
+    "status": { "enum": ["draft", "review", "published", "archived"] },
+    "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" } },
+    "description": { "$ref": "course.schema.json#/$defs/i18nText" },
+    "duration_minutes": { "type": "integer", "minimum": 1 },
+    "objectives": { "$ref": "course.schema.json#/$defs/i18nList" },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "module": { "type": "string" },
+    "lesson": { "type": "string" },
+    "sources": { "type": "array", "items": { "type": "string", "pattern": "^(REF|SRC|VIDEO|PACK)-[A-Z0-9-]+$" } },
+    "publish": { "enum": ["none", "homework", "lesson"] },
+    "hw_type": {
+      "enum": [
+        "HOMEWORK_TYPE_TASKS",
+        "HOMEWORK_TYPE_TEST",
+        "HOMEWORK_TYPE_FLUENT",
+        "HOMEWORK_TYPE_NO_HOMEWORK"
+      ]
+    },
+    "max_score": { "type": ["integer", "null"], "minimum": 0 },
+    "due_week": { "type": "integer", "minimum": 1 },
+    "safety_class": { "enum": ["theory-only", "home", "supervised"] },
+    "equipment": { "type": "array", "items": { "type": "string" } },
+    "deliverables": { "type": "array", "items": { "type": "string" } },
+    "evidence_level": { "type": "string" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["review", "published"] } }, "required": ["status"] },
+      "then": { "required": ["duration_minutes", "objectives", "prerequisites", "description"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "lecture" } }, "required": ["type"] },
+      "then": { "required": ["module"] }
+    },
+    {
+      "if": { "properties": { "publish": { "const": "homework" } }, "required": ["publish"] },
+      "then": { "required": ["lesson"] }
+    }
+  ]
+}

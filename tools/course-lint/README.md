@@ -45,7 +45,7 @@ python3 -m courselint rules
 
 ## Статус: что работает / что не начато
 
-Обновляется после каждого шага. Шаг 1 из 6.
+Обновляется после каждого шага. Шаг 2 из 6.
 
 ### Работает
 
@@ -59,10 +59,21 @@ python3 -m courselint rules
   признаком автофикса, `--select`, `--ignore`, `--strict`, `--baseline`,
   `--write-baseline`; правило не может уронить прогон.
 - Вывод (`report.py`): `text`, `json` (§F.3), `sarif` (SARIF 2.1.0), `github`.
+- JSON Schemas §B — отдельные файлы `courselint/schemas/*.json`
+  (course, arcanum, module, lesson, homework, frontmatter). Валидация
+  **настоящая**: `yaml.safe_load` + `jsonschema` Draft 2020-12 + `FormatChecker`
+  + локальный `referencing`-registry, чтобы `$ref course.schema.json#/$defs/…`
+  разрешался офлайн. Для контраста: `course-kit/coursekit/validate.py` разбирает
+  YAML регекспом `^([A-Za-z_][A-Za-z0-9_]*):` построчно и свои четыре схемы не
+  загружает вообще — здесь этой ошибки нет, что закреплено тестом
+  `test_yaml_is_parsed_not_regexed`.
+- Правила CRS001, CRS002, CRS003, CRS004, CRS005, CRS006, CRS007, CRS010,
+  CRS011, CRS012. Порог обязательности полей зависит от `status`
+  (§B.3) — механизм «не всё красное на старте».
+- Тесты: `python3 -m pytest tools/course-lint/tests -q` (12 шт.).
 
 ### Не начато
 
-- **Правил реализовано: 0.** JSON Schemas §B, все `CRS***`, автофиксы,
-  идемпотентность §E, BASELINE.md — следующие шаги.
+- Правила CRS1xx–CRS9xx, автофиксы, идемпотентность §E, BASELINE.md.
 
 Расхождения спеки с реальностью — в [SPEC-NOTES.md](SPEC-NOTES.md).
