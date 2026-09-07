@@ -108,7 +108,31 @@
 
 ## 3. Front-matter в content.md
 
-не проверено
+**Ответ: front-matter (YAML-блок `---...---` в начале файла) отсутствует в 100% content.md во всех пяти курсах.** Проверено программно: для каждого `content.md` во всех пяти курсах (85+117+20+11+15 = 248 файлов) прочитана первая строка — ни одна не равна `---`.
+
+```
+extrasensory: content.md starting with '---' front matter: 0
+embedded-systems: content.md starting with '---' front matter: 0
+uap-reverse-engineering: content.md starting with '---' front matter: 0
+lucid-dreams: content.md starting with '---' front matter: 0
+tarot: content.md starting with '---' front matter: 0
+```
+
+Это подтверждает исходную запись инвентаря (0 из ~500 md-файлов — точнее, 0 из 248 `content.md`, плюс отдельно 0 из `contents/ru.md`/`en.md` у extrasensory/embedded, см. §4).
+
+Метаданные урока реально лежат **не во front-matter**, а в соседнем файле `lesson.yaml` в той же директории — он существует один-в-один с каждым уроком:
+
+| Курс | lesson.yaml | content.md |
+| --- | --- | --- |
+| extrasensory | 40 | 85 (40 lesson + 45 module/прочие) |
+| embedded-systems | 52 | 117 |
+| uap-reverse-engineering | 14 | 20 |
+| lucid-dreams | 7 | 11 |
+| tarot | 10 | 15 |
+
+Число `lesson.yaml` совпадает с заявленным числом уроков по курсам (52/40/14/7/10) — подтверждено. Разница между числом `lesson.yaml` и числом `content.md` объясняется тем, что `content.md` существует также на уровне модуля (module-level content.md, без сопровождающего lesson.yaml — там метаданные модуля лежат в `module.yaml`) и что у extrasensory/embedded content.md продублирован в `contents/ru.md`+`contents/en.md` (см. §4).
+
+**Вывод: контракт front-matter, выведенный в исходном инвентаре из «0 front-matter», в целом корректен по факту (front-matter действительно нигде не используется), но неверен по интерпретации «значит, метаданные негде взять» — метаданные полностью покрыты соседними `lesson.yaml`/`module.yaml`/`course.yaml`/`arcanum.yaml` по единой схеме (см. §2). Мигрировать нужно не 500 md-файлов, вставляя в них front-matter, а нормализовать уже существующие ~172 YAML-файла (5 course + 39 module + 123 lesson + 5 arcanum) под единую JSON Schema — на порядок меньший объём работы.**
 
 ## 4. Двуязычные режимы
 
