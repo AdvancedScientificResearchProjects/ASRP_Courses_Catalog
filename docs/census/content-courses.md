@@ -13,7 +13,23 @@
 
 ## 1. Раскладка каталогов
 
-не проверено
+Базовый каркас общий для всех пяти (и совпадает с каркасом курсов-заготовок, см. §8): `.asrp/commands/` (тулинг агента), `clis/arcanum12th-cli/` (CLI синхронизации с платформой), `knowledge/` (источники/исследования/безопасность), `modules/NN-slug/` (уроки). Поверх этого базового каркаса три из пяти курсов нарастили дополнительные, специфичные для себя верхнеуровневые корпуса:
+
+| Корпус | extrasensory | embedded-systems | uap-reverse-engineering | lucid-dreams | tarot |
+| --- | --- | --- | --- | --- | --- |
+| `modules/` | да (9) | да (15) | да (6) | да (4) | да (5) |
+| `knowledge/` | да (много подпапок, включая `author-voice/`, `glossary/`, `context-packs/`, `videos/`) | да | да (включая `case-studies/`, `claims/`, `uap-reverse-engineering-study/`) | да | да (включая `safety/`) |
+| `lectures/` | нет | да | да | нет | нет |
+| `labs/` | нет | да | да (16 лаб) | нет | нет |
+| `assignments/`, `exams/` | нет | да | да | нет | нет |
+| `docs/` (reviews/curriculum/reports) | да (`docs/reviews`) | да | да (шире: `agents/`, `curriculum/`, `platform/`, `reports/`, `research/`, `reviews/`) | нет | нет |
+| `projects/`, `readings/`, `sources/` | нет | да (`projects/`, `readings/`, `sources/`) | да (`projects/`, `readings/`, `sources/primary/`) | нет | нет |
+| `agents/`, `tools/` | нет | нет | да (`agents/`, `tools/ingest/`) | нет | нет |
+| `.github/`, `.githooks/` | да | да (`.github/ISSUE_TEMPLATE`) | нет | нет | нет |
+| `threads/`, `Errors/` (курс-специфичные) | да (уникально для extrasensory) | нет | нет | нет | нет |
+| `.opencode/` (альтернативный агентный тулинг) | нет | нет | да (уникально для uap) | нет | нет |
+
+Вывод: lucid-dreams и tarot — самые «тонкие» из пяти курсов по верхнеуровневой раскладке — у обоих нет ни одного корпуса сверх базового каркаса `.asrp/clis/knowledge/modules`. embedded-systems и uap-reverse-engineering, напротив, обросли множеством параллельных, не до конца пересекающихся корпусов (`lectures/`+`labs/`+`assignments/`+`exams/`+`docs/`+`sources/` у обоих, плюс уникальные `agents/`+`tools/` только у uap и `.opencode/` только у uap). extrasensory занимает промежуточное положение — у него нет `lectures/labs/assignments`, но есть собственные уникальные корпуса `threads/` и `Errors/`, не встречающиеся больше нигде. Ни один из «лишних» корпусов (`lectures/`, `labs/` и т.д.) не имеет аналога-заготовки в структуре пустых курсов — это означает, что они добавлялись курс-специфично, а не были частью изначального шаблона.
 
 ## 2. Полная схема полей YAML (course/module/lesson/arcanum)
 
