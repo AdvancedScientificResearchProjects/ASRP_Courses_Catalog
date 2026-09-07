@@ -17,7 +17,94 @@
 
 ## 2. Полная схема полей YAML (course/module/lesson/arcanum)
 
-не проверено
+Метод: распарсил все `course.yaml` (5), все `module.yaml` (39: 9+15+6+4+5), все `lesson.yaml` (123: 40+52+14+7+10) и все `arcanum.yaml` (5) в пяти курсах, объединил ключи. Скрипт — `/tmp/census/keys.py` (не в репозитории).
+
+### course.yaml (1 файл на курс, в корне курса)
+
+| Ключ | В скольких курсах | Тип | Пример |
+| --- | --- | --- | --- |
+| type | 5/5 | str | `course` |
+| id | 5/5 | str (UUID) | `563a5377-6652-4c40-887c-90fba98c9c37` |
+| remote_id | 5/5 | None (всегда пусто) | `null` |
+| slug | 5/5 | str | `tarot-course` |
+| title | 5/5 | str | — |
+| description | 5/5 | str | — |
+| default_language | 5/5 | str | `ru` |
+| content_root | 5/5 | str | `modules` |
+| status | 5/5 | str | `draft` |
+| active | 5/5 | bool | `true` |
+| level | 1/5 (embedded-systems) | str | `MIT_advanced_undergraduate_to_graduate` |
+| evidence_posture | 1/5 (embedded-systems) | str | `source_first_vendor_docs_standards_and_reproducible_labs` |
+
+Обязательных де-факто (100%) полей 10, расходящихся — 2, оба только у embedded-systems и оба не структурные (не влияют на выгрузку), а описательные метаданные уровня курса.
+
+### module.yaml (по одному на модуль)
+
+| Ключ | В скольких курсах | Тип | Пример |
+| --- | --- | --- | --- |
+| type | 5/5 | str | `module` |
+| id | 5/5 | str (UUID) | — |
+| remote_id | 5/5 | str или None | — |
+| course_id | 5/5 | str (UUID) | — |
+| index | 5/5 | int | `1` |
+| title | 5/5 | str | — |
+| description | 5/5 | str | — |
+| source_path | 5/5 | str | `content.md` (extrasensory: местами `README.md`) |
+| status | 5/5 | str | `draft` |
+| active | 5/5 | bool | `true` |
+| slug | 5/5 | str | — |
+| lessons | 5/5 | list[dict{id, index, path, slug}] | — |
+| thread_id | 4/5 (нет в extrasensory) | None | `null` |
+| content_type | 2/5 (extrasensory, embedded-systems) | str | `md` |
+| content_mode | 2/5 (extrasensory, embedded-systems) | str | `separate_files` |
+| availability_date | 1/5 (embedded-systems) | str (дата) | `'2026-09-10'` |
+| available_by_date | 1/5 (embedded-systems) | bool | `true` |
+| available_by_prev_completed | 1/5 (embedded-systems) | bool | `false` |
+| outputs | 1/5 (embedded-systems) | list[str] | — |
+| weeks | 1/5 (embedded-systems) | list[int] | `[6, 9]` |
+
+Обязательных де-факто — 12 (включая вложенный `lessons[]`). Реально расходящееся: `content_type`/`content_mode` есть только у extrasensory и embedded-systems — у uap, lucid-dreams, tarot режим двуязычия/формата в module.yaml **не декларируется вообще**, хотя различия в разметке content.md всё равно существуют (см. §4). embedded-systems — единственный курс с полями планирования (`availability_date`, `weeks`, `outputs`) — это учебно-организационные, не структурные поля.
+
+### lesson.yaml (по одному на урок)
+
+| Ключ | В скольких курсах | Тип | Пример |
+| --- | --- | --- | --- |
+| type | 5/5 | str | `lesson` |
+| id | 5/5 | str (UUID) | — |
+| module_id | 5/5 | str (UUID) | — |
+| index | 5/5 | int | `1` |
+| title | 5/5 | str | — |
+| source_path | 5/5 | str | `content.md` |
+| status | 5/5 | str | `draft` |
+| active | 5/5 | bool | `true` |
+| slug | 5/5 | str | — |
+| remote_id | 5/5 | str или None | — |
+| description | 4/5 (нет у extrasensory) | str | `'Урок 1'` |
+| content_type | 2/5 (extrasensory, embedded-systems) | str | `md` |
+| content_mode | 2/5 (extrasensory, embedded-systems) | str | `separate_files` |
+
+Это ключевая находка для контракта: **у extrasensory и embedded-systems (2 из 5) `lesson.yaml` явно объявляет `content_mode: separate_files`; у uap-reverse-engineering, lucid-dreams и tarot (3 из 5) поле `content_mode` в lesson.yaml вообще отсутствует** — то есть режим двуязычия там не задокументирован декларативно ни в одном YAML, несмотря на то что физически он есть (см. §4). Отсутствие поля — не значит "режим не separate_files", это значит "поле никогда не вводилось для этих трёх курсов".
+
+### arcanum.yaml (1 файл на курс, в корне курса — служебный, для CLI-синхронизации с платформой)
+
+| Ключ | В скольких курсах | Тип | Пример |
+| --- | --- | --- | --- |
+| schema_version | 5/5 | int | `1` |
+| course_id | 5/5 | str (UUID) | — |
+| default_language | 5/5 | str | `ru` |
+| content_root | 5/5 | str | `modules` |
+| state_dir | 5/5 | str | `.arcanum` |
+| platform_dir | 5/5 | str | `platform/arcanum` |
+| mode | 5/5 | str | `non-destructive` |
+| languages | 2/5 (extrasensory, embedded-systems) | list[str] | `[ru, en]` |
+| language_ids | 2/5 (extrasensory, embedded-systems) | dict | `{ru: 2, en: 1}` |
+| strip_navigation | 1/5 (только extrasensory) | bool | `true` |
+
+**Важная находка**: `extrasensory/arcanum.yaml` содержит `strip_navigation: true` — то есть у одного курса уже существует декларативный флаг «резать навигационные блоки при выгрузке на платформу». У остальных четырёх курсов этого поля нет вовсе (не `false`, а отсутствует). Это прямо релевантно задаче «вырезать лишнее при выгрузке»: инструментарий для этого уже частично существует, вопрос стандартизации — не изобрести механизм, а унифицировать и включить его для всех курсов.
+
+### Итог по разделу 2
+
+Базовая схема (type/id/slug/title/description/status/active + FK-поля) — единообразна на 100% по всем пяти курсам на всех четырёх уровнях. Расхождения группируются в три категории: (а) декоративные метаданные конкретного курса (level, evidence_posture, weeks — не мешают единому контракту, просто игнорируются остальными), (б) двуязычный контракт `content_type`/`content_mode`/`languages`/`language_ids` — реально расходится 2 vs 3 курса, и именно это должно стать обязательным полем в JSON Schema, а не опциональным, (в) единичный флаг `strip_navigation` — кандидат стать обязательным полем arcanum-контракта.
 
 ## 3. Front-matter в content.md
 
