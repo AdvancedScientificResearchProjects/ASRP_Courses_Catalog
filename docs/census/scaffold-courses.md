@@ -11,7 +11,28 @@ rtos-embedded-os, security-ssh-debugging.
 
 ## Краткий вывод
 
-- не проверено
+- Каркас всех десяти курсов идентичен побайтово, кроме курс-специфичных имён:
+  одинаковая глубина, одинаковые служебные файлы, одинаковая структура
+  `modules/NN-slug/{README.md, content.md, module.yaml, lessons/NN-slug/{content.md, lesson.yaml}}`.
+  Единственный структурный пропуск — отсутствие `course.yaml` у body-building.
+- Схема YAML-полей во всех четырёх типах файлов (`course.yaml`, `arcanum.yaml`,
+  `module.yaml`, `lesson.yaml`) — фиксированный, полностью обязательный набор
+  без вариаций; это готовый черновик JSON Schema без домыслов.
+- `course.yaml` и `arcanum.yaml` разделены по смыслу: первый — каталожная
+  карточка курса (title/description/slug/status), второй — конфиг
+  CLI-синхронизации с платформой; пересекаются 3 ключа-дубликата
+  (id/course_id, default_language, content_root).
+- `content.md` везде одноязычный (русский), без front-matter и без служебных
+  блоков (навигации/футеров) — вся метаинформация и навигация вынесены наружу,
+  в `lesson.yaml`/`module.yaml` и в `README.md` соответственно.
+- Двуязычность (EN/RU построчно через «/») — конвенция служебных файлов
+  (`README.md`, `.asrp/commands/*`), а не публикуемого контента уроков.
+- `.asrp/commands/` — единый шаблонный набор из 6 файлов, идентичный по всем
+  курсам с точностью до подстановки имени курса; фиксирует общий принцип
+  planning → confirm → apply для операций с платформой.
+- Итог: это действительно заготовки (по 5 модулей × 2 урока, черновой текст),
+  но каркас формата у них уже де-факто стандартизован — стандарт можно строить
+  как фиксацию существующего, а не изобретение нового.
 
 ## 1. Идентичность структуры (попарное сравнение с ai-agents)
 
@@ -259,16 +280,154 @@ Reusable command workflows for `ai-agents-course`.
 
 ## 6. Служебные блоки (навигация, оглавление, футеры)
 
-не проверено
+В `content.md` (модульных и урочных) служебных блоков нет вовсе: ни навигации
+(«назад/далее»), ни хлебных крошек, ни футера — проверено грепом на
+`Далее:|Назад:|Предыдущий|Следующий|Next lesson|Previous lesson|breadcrumb`
+по `ai-agents/modules` — ноль совпадений. `content.md` — чистый текст урока/модуля.
+
+Навигация и оглавление живут в `README.md` на двух уровнях, обе — в форме
+markdown-таблиц (+ где корневой уровень — ещё и mermaid-диаграмма), двуязычные
+заголовки EN/RU через `/`:
+
+1. **Корень курса** (`<course>/README.md`), пример `ai-agents/README.md`:
+   - Заголовок `# Course / Курс`, `## Course ID / ID курса` (fenced YAML-блок с
+     `course_id`).
+   - `## Structure / Структура` — mermaid `flowchart LR` со связями модулей
+     `M1 --> M2 --> ...`.
+   - Таблица модулей:
+     ```
+     | # | Module / Модуль | Lessons / Уроки | Open / Открыть |
+     | ---: | --- | ---: | --- |
+     | 1 | Фундаменты агентных систем | 2 | [`modules/01-agent-foundations/`](modules/01-agent-foundations/) |
+     ```
+   - `## Source Layers / Слои источников` — таблица `Path / Путь | Role / Роль`,
+     описывающая назначение `course.yaml`, `modules/`, `knowledge/` и т.д.
+   - Далее раздел `## Editing Contract / Редакторский контракт` с правилами
+     редактирования (где текст, где ID, что такое `remote_id`).
+2. **Уровень модуля** (`modules/NN-slug/README.md`), пример
+   `ai-agents/modules/01-agent-foundations/README.md`:
+   ```
+   # Фундаменты агентных систем
+
+           Модуль 1 курса `ИИ-агенты`.
+
+           ## Lessons
+
+           - 1. [Agent loop: goal, state, action, observation](lessons/01-agent-loop-goal-state-action-observation/content.md)
+   - 2. [Planning, reasoning traces и limits of autonomy](lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md)
+   ```
+   Это простой список-оглавление ссылок на уроки модуля. Заметна нестандартная
+   (артефакт шаблонизации) отбивка пробелами первых строк и разнобой отступа
+   в списке — сам блок при этом функционально идентичен во всех курсах.
+
+`knowledge/README.md` и `.asrp/commands/README.md` — тоже навигационные
+индексы (списки папок / таблица команд), не относятся к публикуемому контенту
+уроков.
+
+Для выгрузки на платформу вырезать нужно именно `README.md` файлы (корневой и
+на уровне модуля) — в `content.md` вырезать нечего, там служебных блоков нет.
 
 ## 7. YAML front-matter внутри content.md
 
-не проверено
+Front-matter внутри `content.md` НЕТ ни в одном из 150 файлов `content.md`
+(15 на курс: 5 модулей + 10 уроков, ×10 курсов). Проверено скриптом:
+`head -1` каждого файла на предмет строки `---` — результат `0` совпадений во
+всех десяти курсах (`ai-agents: 0/15`, ..., `security-ssh-debugging: 0/15`).
+Каждый `content.md` начинается сразу с markdown-заголовка `# ...`, например:
+
+```
+# Живые production-системы
+```
+(`ai-agents/modules/05-production-living-systems/content.md`)
+
+Это подтверждает и обобщает предположение задания: метаданные (id, title,
+description, status, index, ссылки на module_id/course_id и т.д.) везде лежат
+в соседних `lesson.yaml`/`module.yaml`, а не во front-matter. Конвенция единая
+по всем десяти курсам, а не только у трёх «больших» — ни одного исключения не
+найдено.
 
 ## 8. .asrp/commands/ — команды для агентов
 
-не проверено
+Набор файлов идентичен по именам во всех десяти курсах (проверено `ls`):
+
+- `README.md` — индекс команд (таблица `Command / Команда | Use when / Когда использовать`).
+- `command - course - assess.md` — оценка готовности репозитория/курса целиком
+  (content, knowledge/source layer, platform config, repo hygiene).
+- `command - lesson - review.md` — ревью одного урока перед редактированием/публикацией.
+- `command - knowledge - validate.md` — проверка структуры `knowledge/` и references.
+- `command - platform - publish plan.md` — подготовка и просмотр non-destructive
+  publish plan (без применения).
+- `command - platform - transfer materials.md` — перенос локальных материалов
+  курса на Arcanum12th после ревью.
+
+Содержимое файлов побайтово различается между курсами (разные md5), но разница —
+только в подстановке имени курса в шаблон: сравнение
+`ai-agents/.asrp/commands/README.md` и `robotics/.asrp/commands/README.md` даёт
+единственную дельту вида `` `ai-agents-course` `` → `` `robotics-course` ``, весь
+остальной текст, структура и таблица команд идентичны. То же для
+`command - course - assess.md`. Значит это один и тот же шаблонный набор команд
+для агентов-авторов, размноженный по курсам с подстановкой имени/slug.
+
+Все командные файлы двуязычны построчно EN/RU (см. пример в разделе 5) — это
+единственное место кроме корневого `README.md`, где двуязычность оформлена как
+конвенция, а не вкрапление терминов.
+
+Есть и явный принцип безопасности, одинаковый во всех курсах
+(`.asrp/commands/README.md`): команды, которые трогают платформу, разделены на
+planning и applying — сгенерировать/проверить план → показать, что изменится →
+применять только после явного подтверждения пользователя; `arcanum12th publish
+apply` нельзя запускать просто по факту запроса на review/audit/sync check.
 
 ## Что это значит для единого стандарта
 
-не проверено
+Конвенции ниже уже де-факто едины по всем десяти курсам — их нужно зафиксировать
+как есть, а не переизобретать:
+
+1. **Файловый каркас.** `modules/NN-slug/{README.md, content.md, module.yaml, lessons/NN-slug/{content.md, lesson.yaml}}`
+   плюс верхний уровень `.asrp/`, `README.md`, `course.yaml`, `arcanum.yaml`,
+   `knowledge/{deep-research,research,safety,source-materials}` — принять как
+   обязательную структуру директорий.
+2. **Схема `course.yaml`** — 10 полей (`type, id, remote_id, slug, title,
+   description, default_language, content_root, status, active`) без вариаций
+   — готовая основа JSON Schema, все поля обязательны.
+3. **Схема `arcanum.yaml`** — 7 полей (`schema_version, course_id,
+   default_language, content_root, state_dir, platform_dir, mode`), все
+   обязательны, значения в этих десяти курсах у всех одинаковые (кандидаты на
+   явные дефолты в схеме).
+4. **Схема `module.yaml`** (12 полей + вложенный `lessons[]` с 4 полями) и
+   **`lesson.yaml`** (11 полей) — тоже фиксированы без вариаций, брать как есть.
+5. **Разнесение ответственности course.yaml/arcanum.yaml** — сохранить: карточка
+   курса отдельно от конфига платформенной синхронизации; но стоит устранить
+   дублирование `id`/`content_root`/`default_language` (например, вычислять
+   одно из другого, а не хранить дважды) — единственная найденная избыточность.
+6. **`content.md` — чистый одноязычный markdown без front-matter и без
+   служебных блоков.** Это упрощает выгрузку на платформу: парсить нечего
+   вырезать, весь текст — контент. Стандарт должен явно закрепить: метаданные
+   и навигация — только в YAML/README, никогда не в теле урока.
+7. **Двуязычность EN/RU — конвенция служебных/навигационных файлов
+   (`README.md`, `.asrp/commands/*`), не контента.** При выгрузке на платформу
+   эти файлы (корневой `README.md`, `modules/*/README.md`, `.asrp/*`,
+   `knowledge/README.md`) — ровно то, что нужно исключать как служебные, не
+   часть публикуемого курса.
+8. **`.asrp/commands/` — единый шаблонный набор из 6 команд** с принципом
+   planning → confirm → apply для операций с платформой — годится для прямого
+   переиспользования как часть стандарта агентского тулинга, без изменений.
+9. **Единственные отклонения, которые стандарт должен явно исправлять, а не
+   узаконивать:** отсутствие `course.yaml` у body-building (пропуск, не
+   вариант), разнобой в именах `knowledge/research/*-references.*` и
+   `knowledge/safety/*-safety.md` (иногда с `-course-`, иногда без; у
+   microelectronics вообще произвольное имя `electronics-lab-safety.md`) —
+   стоит зафиксировать единый шаблон имени файла с подстановкой slug курса.
+
+## Приложение: пути к использованным исходникам (для проверки)
+
+- `courses/ai-agents/`, `courses/body-building/` — базовые примеры для всех
+  утверждений о каркасе и полях.
+- `courses/ai-agents/.asrp/commands/README.md`,
+  `courses/robotics/.asrp/commands/README.md` — сравнение команд.
+- `courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/{content.md,lesson.yaml}` —
+  пример урока (content без front-matter, метаданные в lesson.yaml).
+- `courses/body-building/{README.md,arcanum.yaml}` — компенсация отсутствующего course.yaml.
+- `courses/communication-protocols/modules/01*/lessons/01*/content.md`,
+  `courses/finsler-geometry/`, `courses/microelectronics/` — кросс-курсовая
+  проверка одноязычности и именования knowledge-файлов.
