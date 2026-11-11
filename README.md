@@ -33,3 +33,16 @@ asrp.courses-hub/
 ## Вне этого хаба (осознанно, см. `context/06-inventory.md` в `asrp.memory`)
 - `TARO` (справочник по картам таро) и `asrp-courses` (агрегатор-каталог, статус контент/тулинг не
   выяснен) — остаются отдельными записями в `asrp.memory` `.gitmodules`, не входят в этот хаб.
+
+## Validation hooks
+
+Course directories are validated with `course-kit` (CourseKit engine, install from git — see course-kit's `docs/author-guide.md`):
+
+```bash
+pip install "coursekit @ git+https://github.com/AdvancedScientificResearchProjects/course-kit.git"
+pip install pre-commit && pre-commit install
+```
+
+- `scripts/validate-changed-courses.sh <paths...>` checks each `courses/<slug>` touched by the paths. It skips courses that are not checked out (`git submodule update --init courses/<slug>`) and v1 courses (no `schema_version: 2`), and fails on any `course-kit validate` error.
+- `.pre-commit-config.yaml` runs it on commit for changed `courses/` paths.
+- `docs/ci/validate.yml` is a parked GitHub Actions version of the same check; move it to `.github/workflows/` once the token has the `workflow` scope. CI is currently down org-wide, so the local hook is the gate.

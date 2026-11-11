@@ -1,0 +1,12 @@
+# pre-commit framework config. Install: pip install pre-commit && pre-commit install
+# Runs course-kit validate on course directories changed in a commit.
+repos:
+  - repo: local
+    hooks:
+      - id: course-kit-validate
+        name: course-kit validate (changed courses)
+        entry: scripts/validate-changed-courses.sh
+        language: system
+        files: ^courses/
+        pass_filenames: true
+        require_serial: true
