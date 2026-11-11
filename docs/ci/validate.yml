@@ -1,0 +1,58 @@
+# GitHub Actions workflow (NOT ACTIVE). Parked here because the token that
+# created this PR lacks the `workflow` scope. To activate: move this file to
+# .github/workflows/validate.yml (needs a token with workflow scope).
+# Note: GitHub Actions is currently down org-wide (billing); local gates are the gate.
+name: validate-changed-courses
+
+on:
+  pull_request:
+    paths:
+      - "courses/**"
+      - "scripts/validate-changed-courses.sh"
+      - "docs/ci/validate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout hub (no submodules)
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+          fetch-depth: 0
+
+      - name: List changed course directories
+        id: changed
+        run: |
+          git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" -- courses/ > changed.txt
+          echo "paths<<EOF" >> "$GITHUB_OUTPUT"
+          cat changed.txt >> "$GITHUB_OUTPUT"
+          echo "EOF" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install course-kit
+        run: pip install "coursekit @ git+https://github.com/AdvancedScientificResearchProjects/course-kit.git@main"
+        env:
+          # Read-only token for private course-kit; set the secret in the repo.
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ secrets.COURSES_READ_TOKEN }}@github.com/.insteadOf
+          GIT_CONFIG_VALUE_0: https://github.com/
+
+      - name: Check out changed course submodules
+        env:
+          GH_TOKEN: ${{ secrets.COURSES_READ_TOKEN }}
+        run: |
+          for p in $(cut -d/ -f1-2 changed.txt | sort -u); do
+            [ -n "$p" ] || continue
+            git -c url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf="https://github.com/" \
+              submodule update --init "$p" || exit 1
+          done
+
+      - name: Validate changed courses
+        run: sh scripts/validate-changed-courses.sh $(cat changed.txt)
