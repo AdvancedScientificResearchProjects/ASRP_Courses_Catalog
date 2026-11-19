@@ -1,5 +1,8 @@
 # asrp.courses-hub
 
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `asrp.courses-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/courses-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
+
 Хаб курсов ASRP / школы 12thArcanum — агрегатор course-репозиториев организации как git submodules,
 по образцу `asrp.research-hub` (один хаб-репо вместо 15 отдельных submodule-записей в `asrp.memory`).
 
@@ -30,7 +33,7 @@ asrp.courses-hub/
 Все 15 репо — приватные, подключены gitlink-техникой с `update = none` (без клонирования байтов);
 инициализация точечная: `git submodule update --init courses/<slug>`.
 
-## Вне этого хаба (осознанно, см. `context/06-inventory.md` в `asrp.memory`)
+## Вне этого хаба (осознанно, см. `docs/06-inventory.md` в `asrp.memory`)
 - `TARO` (справочник по картам таро) и `asrp-courses` (агрегатор-каталог, статус контент/тулинг не
   выяснен) — остаются отдельными записями в `asrp.memory` `.gitmodules`, не входят в этот хаб.
 
