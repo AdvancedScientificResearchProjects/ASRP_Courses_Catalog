@@ -19,7 +19,7 @@ asrp.courses-hub/
     ├── breathing-practices/      → breathing-practices-course
     ├── communication-protocols/  → communication-protocols-telemetry-course
     ├── embedded-systems/         → embedded-systems-programming-course
-    ├── extrasensory/             → extrasensory-course   (⚠️ ~284 MB, update=none)
+    ├── extrasensory/             → ASRP_Arcanum12th_Extrasensory_Course   (⚠️ ~284 MB, update=none)
     ├── finsler-geometry/         → finsler-geometry-course
     ├── lucid-dreams/              → lucid-dreams-course
     ├── microelectronics/         → microelectronics-course
@@ -27,7 +27,7 @@ asrp.courses-hub/
     ├── rtos-embedded-os/          → rtos-embedded-os-course
     ├── security-ssh-debugging/    → security-ssh-debugging-course
     ├── tarot/                      → tarot-course
-    └── uap-reverse-engineering/    → uap-reverse-engineering-course
+    └── uap-reverse-engineering/    → ASRP_UAP_Reverse_Engineering_Course
 ```
 
 Все 15 репо — приватные, подключены gitlink-техникой с `update = none` (без клонирования байтов);
