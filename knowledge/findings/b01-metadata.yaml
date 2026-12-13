@@ -1,0 +1,179 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-hubmeta-description
+  claim_en: The passport describes the hub as an aggregator of the 15 Arcanum12th school course repositories, nested as submodules
+    under courses/.
+  claim_ru: Паспорт описывает хаб как агрегатор 15 репозиториев курсов школы Arcanum12th, вложенных субмодулями в courses/.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:9
+    quote: Aggregator of the 15 Arcanum12th school course repositories
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote is the first part of line 9; 'nested submodules under courses/' is the rest of the same line.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubmeta-status-class
+  claim_en: The passport gives the hub type hub, status active and data classification INTERNAL.
+  claim_ru: Паспорт указывает тип хаба hub, статус active и классификацию данных INTERNAL.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:6
+    quote: 'type: hub'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:7
+    quote: 'status: active'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:8
+    quote: 'data_classification: INTERNAL'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubmeta-last-updated
+  claim_en: The passport gives last_updated 2026-11-19.
+  claim_ru: Паспорт указывает last_updated 2026-11-19.
+  type: observation
+  polarity: positive
+  scope_en: A passport date; it does not say what changed on that date.
+  scope_ru: Дата паспорта; что именно изменилось в этот день, не сказано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:13
+    quote: 'last_updated: "2026-11-19"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubmeta-memory-path
+  claim_en: The passport says the hub is mounted in the memory repository at sources/courses-hub and that its languages are
+    English and Russian.
+  claim_ru: Паспорт сообщает, что хаб подключён в репозитории памяти по пути sources/courses-hub, а его языки — английский
+    и русский.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:12
+    quote: 'memory_path: sources/courses-hub'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:11
+    quote: 'language: [en, ru]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

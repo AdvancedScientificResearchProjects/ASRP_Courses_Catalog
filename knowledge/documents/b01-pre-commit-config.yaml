@@ -1,0 +1,42 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-pre-commit-config
+  path: .pre-commit-config.yaml
+  title_en: Courses hub pre-commit configuration
+  title_ru: Конфигурация pre-commit хаба курсов
+  genre: reference
+  topic: courses-hub-docs
+  thesis_en: A 12-line pre-commit config wires a local hook that validates changed course directories with course-kit.
+  thesis_ru: Конфигурация pre-commit из 12 строк подключает локальный хук, проверяющий изменённые каталоги курсов с помощью
+    course-kit.
+  rests_on:
+  - finding: f-precommit-purpose
+    relation: supports
+  - finding: f-precommit-hook-definition
+    relation: supports
+  source_base_en: Only the document itself; configuration with no citations and no claims about courses.
+  source_base_ru: Только сам документ; конфигурация без ссылок и без утверждений о курсах.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: all course submodules under courses/'
+    relation: mentions
+    note_en: The hook triggers on paths under courses/.
+    note_ru: Хук срабатывает на путях в courses/.
+  open_questions_en:
+  - It matches the validation section of README.md; whether the script scripts/validate-changed-courses.sh exists and behaves
+    as described was not checked.
+  open_questions_ru:
+  - Совпадает с разделом о проверке в README.md; существует ли скрипт scripts/validate-changed-courses.sh и ведёт ли он себя
+    как описано, не проверялось.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

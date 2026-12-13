@@ -1,0 +1,1696 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-courseinv-scope-three-courses
+  claim_en: The inventory measures only three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory),
+    at the commits pinned in the hub on 2026-09-06.
+  claim_ru: Инвентаризация измеряет только три из 15 курсов (embedded-systems, uap-reverse-engineering, extrasensory) на коммитах,
+    закреплённых в хабе на 2026-09-06.
+  type: observation
+  polarity: positive
+  scope_en: Count and format facts only; the document is the factual base for COURSE_FORMAT_SPEC.md.
+  scope_ru: Только числа и факты о формате; документ служит фактической базой для COURSE_FORMAT_SPEC.md.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:1
+    quote: Инвентаризация трёх курсов ASRP
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:3
+    quote: 'Замер: 2026-09-06, по коммитам, на которых закреплены submodules'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:8
+    quote: embedded-systems | uap-reverse-engineering | extrasensory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-size-counts
+  claim_en: 'The inventory counts Markdown files, modules and lessons per course: embedded 130 files, 15 modules, 52 lessons;
+    uap 97, 6, 12; extrasensory 273, 7, 24.'
+  claim_ru: 'Инвентаризация считает файлы Markdown, модули и уроки по курсам: embedded — 130 файлов, 15 модулей, 52 урока;
+    uap — 97, 6, 12; extrasensory — 273, 7, 24.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:10
+    quote: '| .md файлов (без .git) | 130 | 97 | 273 |'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:11
+    quote: Модулей (`modules/NN-*`) | 15 | 6 | 7
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:12
+    quote: Уроков (`lessons/NN-*/content.md`) | 52 | 12 | 24
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-lesson-size
+  claim_en: 'Lesson text sizes differ by course: content.md averages about 97 KB in embedded, 9.7 KB in uap and 18 KB in extrasensory
+    (byte counts as printed).'
+  claim_ru: 'Размеры текстов уроков различаются по курсам: content.md в среднем около 97 КБ в embedded, 9,7 КБ в uap и 18
+    КБ в extrasensory (байты как напечатано).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:15
+    quote: 50 357 / 97 374 / 155 888 | 9 060 / 9 656 / 10 667 | 12 363 / 18 335 / 43 368
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-embedded-planned-layers
+  claim_en: In the embedded-systems course the layers lectures, labs, assignments, exams, projects, readings, sources and
+    templates exist as folders that each hold only a README or one template; they are structural stubs.
+  claim_ru: В курсе embedded-systems слои lectures, labs, assignments, exams, projects, readings, sources и templates существуют
+    как папки, в каждой из которых только README или один шаблон; это структурные заглушки.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:16
+    quote: все содержат только README.md
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:286
+    quote: содержат по одному README/шаблону
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-embedded-syllabus-gap
+  claim_en: 'The embedded SYLLABUS declares 16 weeks, 24 graded labs, 4 problem sets, a midterm and a final oral exam, while
+    the labs, exams and assignments folders contain only a README: the assessed parts are planned, not written.'
+  claim_ru: 'SYLLABUS курса embedded декларирует 16 недель, 24 оцениваемые лабораторные, 4 набора задач, промежуточный и устный
+    выпускной экзамен, тогда как папки labs, exams и assignments содержат только README: оцениваемые части запланированы,
+    но не написаны.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:275
+    quote: декларирует «16 weeks, 24 graded labs, 4 problem sets, midterm, final oral exam» — при этом
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:275
+    quote: '`labs/`, `exams/`, `assignments/` содержат только README'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-uap-written-layers
+  claim_en: 'The uap-reverse-engineering course has written lecture and lab layers: 8 lectures, 16 labs plus a matrix, and
+    4 files under sources/primary; its SYLLABUS states 14 weeks.'
+  claim_ru: 'В курсе uap-reverse-engineering написаны слои лекций и лабораторных: 8 лекций, 16 лабораторных плюс матрица и
+    4 файла в sources/primary; его SYLLABUS указывает 14 недель.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:16
+    quote: 8 лекций, `labs/` 16 лаб + матрица, `sources/primary/` 4 файла
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:275
+    quote: 'uap SYLLABUS: «14 weeks»'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 16 gives 4 files under sources/primary while line 296/330 name one PDF there; not contradictory but the other
+      3 files are not described.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-no-syllabus
+  claim_en: The extrasensory course has no lectures, labs, SYLLABUS or COURSE_CALENDAR layer outside modules/; beside modules
+    it holds only a knowledge/ folder.
+  claim_ru: В курсе extrasensory вне modules/ нет слоёв лекций, лабораторных, SYLLABUS и COURSE_CALENDAR; кроме modules есть
+    только папка knowledge/.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:16
+    quote: нет; только `knowledge/`
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:18
+    quote: есть | есть | нет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-no-front-matter
+  claim_en: No Markdown file in the three courses has YAML front-matter (0 of 130, 0 of 97, 0 of 273); metadata sits in sidecar
+    YAML files.
+  claim_ru: Ни один файл Markdown в трёх курсах не имеет YAML front-matter (0 из 130, 0 из 97, 0 из 273); метаданные лежат
+    в отдельных YAML-файлах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:26
+    quote: YAML front-matter отсутствует во всех ~500 md-файлах (0/130, 0/97, 0/273)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-all-draft
+  claim_en: Every module and lesson YAML that carries a status (85 files) and the course.yaml of all three courses have status
+    draft.
+  claim_ru: Все YAML модулей и уроков, где есть поле status (85 файлов), и course.yaml всех трёх курсов имеют статус draft.
+  type: observation
+  polarity: positive
+  scope_en: Draft is the platform status field; the inventory does not say what finishing a draft requires.
+  scope_ru: Draft — поле статуса платформы; инвентаризация не говорит, чего требует завершение черновика.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:42
+    quote: — все 85 yaml
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:362
+    quote: '| status | draft | draft | draft |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-lesson-yaml-gaps
+  claim_en: In the embedded course only 29 of 52 lessons have a lesson.yaml; 23 lessons (modules 06 to 12) have none.
+  claim_ru: В курсе embedded lesson.yaml есть лишь у 29 из 52 уроков; у 23 уроков (модули 06–12) его нет совсем.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:14
+    quote: '**29 из 52**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:40
+    quote: 23 урока (модули 06–12) **вообще без lesson.yaml**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-source-lines
+  claim_en: Every extrasensory lesson opens with metadata lines; 23 of 24 name a source material (a lecture video id such
+    as VIDEO-012), 22 a context pack, and some a key claim id (CLAIM-007).
+  claim_ru: Каждый урок курса extrasensory начинается со строк метаданных; в 23 из 24 указан материал-источник (идентификатор
+    видеолекции, например VIDEO-012), в 22 — контекст-пак, в некоторых — идентификатор ключевого положения (CLAIM-007).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:110
+    quote: '24/24 уроков начинаются с bold-строк:'
+    relation: supports
+  - source: extrasensory-lecture-videos
+    locator: docs/COURSE_FORMAT_INVENTORY.md:113
+    quote: '**Source Material / Источник материала:** Основы экстрасенсорики, ч.1 (VIDEO-012)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:116
+    quote: '`Source Material`: 23, `Context Pack`: 22'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''lecture video id'' is the record''s reading of VIDEO-012 (path pattern knowledge/videos/VIDEO-NNN, line 223);
+      reasonable.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-transcript-origin
+  claim_en: The inventory reports that almost all extrasensory lessons end with an italic footer naming a raw transcript as
+    the first source (for example knowledge/transcripts/06_kasty_VI.txt).
+  claim_ru: Инвентаризация сообщает, что почти все уроки extrasensory заканчиваются курсивной сноской, называющей первоисточником
+    сырой транскрипт (например knowledge/transcripts/06_kasty_VI.txt).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:140
+    quote: 'Футер-курсив `*Первоисточник (сырой транскрипт): …*` | – | – | почти все'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:191
+    quote: '*Первоисточник (сырой транскрипт): `knowledge/transcripts/06_kasty_VI.txt` (Касты VI).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-disclaimer
+  claim_en: The inventory counts a disclaimer that begins 'This is an author's system of perception development…' in 15 of
+    the 24 extrasensory lessons (text truncated in the inventory); the other 9 do not carry it.
+  claim_ru: Инвентаризация насчитывает дисклеймер, начинающийся словами «Это авторская система развития восприятия…», в 15
+    из 24 уроков extrasensory (текст в инвентаризации обрезан); у остальных 9 его нет.
+  type: observation
+  polarity: positive
+  scope_en: The rest of the disclaimer is not quoted, so what it limits is not visible here.
+  scope_ru: Остальной текст дисклеймера не процитирован, поэтому что именно он ограничивает, здесь не видно.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:139
+    quote: Дисклеймер `> ⚠️ Это авторская система развития восприятия…`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-honest-border
+  claim_en: 'The first extrasensory lesson is titled ''Who is a psychic: different brains, myths and an honest boundary'',
+    so its title already frames a limit of the topic.'
+  claim_ru: 'Первый урок extrasensory называется «Кто такой экстрасенс: разные мозги, мифы и честная граница», так что его
+    название уже обозначает границу темы.'
+  type: observation
+  polarity: positive
+  scope_en: Only the title is shown; the lesson body was not read here.
+  scope_ru: Показано только название; тело урока здесь не читали.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:99
+    quote: 'Кто такой «экстрасенс»: разные мозги, мифы и честная граница'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says 'the first extrasensory lesson'. The inventory (lines 92-104) shows a lesson.yaml with index 1 and does
+      not name its module; line 226 says index 1 of module 01 is 00-predanie-..., so this lesson is not shown to be the first
+      of the course. Reword to 'an extrasensory lesson (index 1 in its module) is titled ...'. The remark that the title frames
+      a limit is an interpretation of the title only.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-science-note
+  claim_en: The inventory shows an extrasensory lesson tail with a 'scientific context' note linking sleep, hydration, breathing
+    and oxygenation to stability of attention; the quote is cut off, so the note's sources and strength are not visible.
+  claim_ru: Инвентаризация показывает хвост урока extrasensory с примечанием «научный контекст», связывающим сон, гидратацию,
+    дыхание и оксигенацию с устойчивостью внимания; цитата обрезана, поэтому источники и сила утверждения не видны.
+  type: observation
+  polarity: 'null'
+  scope_en: An effect-type statement appears only as a fragment; to be read in the course batches.
+  scope_ru: Утверждение об эффекте дано лишь фрагментом; его надо читать в батчах курса.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:189
+    quote: 'Научный контекст: связь сна, гидратации, дыхания и оксигенации с устойчивостью внимания'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-research-library
+  claim_en: The extrasensory repository holds a research library in 8 areas under knowledge/research/areas; by size the largest
+    are ESP/Zener/ganzfeld, historical psychical research, remote viewing (Stargate), PEAR random-number/psychokinesis and
+    police psychics.
+  claim_ru: Репозиторий extrasensory содержит библиотеку исследований из 8 областей в knowledge/research/areas; по размеру
+    крупнейшие — ESP/Зенер/ганцфельд, историческое психическое исследование, удалённое видение (Stargate), ГСЧ/психокинез
+    PEAR и полицейские экстрасенсы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:106
+    quote: '`knowledge/research/areas/*/metadata.yaml` (extrasensory, 8 шт.)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:304
+    quote: 06-esp-zener-ganzfeld
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:305
+    quote: 08-historical-psychical-research
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:306
+    quote: 01-remote-viewing-stargate
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:307
+    quote: 03-pear-rng-psychokinesis
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:308
+    quote: 04-police-psychics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Locator of '01-remote-viewing-stargate' corrected from line 283 to line 306 (the size listing), so that the quote
+      supports the size ranking. Only 5 of the 8 areas appear in the size listing; the ranking is among those five.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-library-pdfs
+  claim_en: Seventy-eight PDFs, 447 MB (98.5 % of the extrasensory repository volume), sit in the research areas folder.
+  claim_ru: Семьдесят восемь PDF, 447 МБ (98,5 % объёма репозитория extrasensory), лежат в папке областей исследований.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:301
+    quote: 78 PDF = **447 МБ** (98.5 % объёма)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-text-vs-library
+  claim_en: Of 454 MB in the extrasensory repository, the lesson modules take 660 KB and the knowledge folder 453 MB, so the
+    written course text is a small part next to the stored library.
+  claim_ru: Из 454 МБ репозитория extrasensory модули уроков занимают 660 КБ, а папка knowledge — 453 МБ, то есть написанный
+    текст курса мал по сравнению с хранимой библиотекой.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:297
+    quote: '**454M** (knowledge 453M, modules 660K)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: knowledge/ (453M) holds more than the research library (449M in research/areas); the claim is about the folder,
+      which the record states.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-library-named-works
+  claim_en: File names in the extrasensory library name primary psi works (Rhine 1934 on extra-sensory perception, Bem and
+    Honorton 1994 'Does psi exist', Jahn 1982 on persistent paradox, Puthoff and Targ 1976 on a perceptual channel) and three
+    evaluation documents on remote viewing (an AIR evaluation, a Hyman evaluation and an Utts assessment).
+  claim_ru: Имена файлов в библиотеке extrasensory называют первичные работы по пси (Rhine 1934 о внечувственном восприятии,
+    Bem и Honorton 1994 «Does psi exist», Jahn 1982 о стойком парадоксе, Puthoff и Targ 1976 о перцептивном канале) и три
+    оценочных документа об удалённом видении (оценка AIR, оценка Hyman и оценка Utts).
+  type: observation
+  polarity: positive
+  scope_en: Works are named by file name only; the inventory does not say what they conclude or how the course uses them.
+  scope_ru: Работы названы только по именам файлов; инвентаризация не говорит, к чему они приходят и как курс их использует.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rhine-1934-esp
+    locator: docs/COURSE_FORMAT_INVENTORY.md:318
+    quote: rhine-1934-extra-sensory-perception-book
+    relation: supports
+  - source: bem-honorton-1994
+    locator: docs/COURSE_FORMAT_INVENTORY.md:329
+    quote: bem-honorton-1994-does-psi-exist-psychbull
+    relation: supports
+  - source: jahn-1982
+    locator: docs/COURSE_FORMAT_INVENTORY.md:326
+    quote: jahn-1982-persistent-paradox-procieee
+    relation: supports
+  - source: puthoff-targ-1976
+    locator: docs/COURSE_FORMAT_INVENTORY.md:327
+    quote: puthoff-targ-1976-perceptual-channel-procieee-ciacopy
+    relation: supports
+  - source: cia-air-rv-evaluation
+    locator: docs/COURSE_FORMAT_INVENTORY.md:322
+    quote: air-evaluation-remote-viewing
+    relation: supports
+  - source: hyman-rv-evaluation
+    locator: docs/COURSE_FORMAT_INVENTORY.md:323
+    quote: hyman-evaluation
+    relation: supports
+  - source: utts-rv-assessment
+    locator: docs/COURSE_FORMAT_INVENTORY.md:331
+    quote: utts-assessment
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-library-restricted
+  claim_en: The inventory states that six private-only folders (197 MB in total) hold materials with limits on distribution,
+    and that only one file (162 MB) is in Git LFS while about 285 MB of PDFs sit directly in git history.
+  claim_ru: Инвентаризация сообщает, что шесть папок private-only (197 МБ суммарно) содержат материалы с ограничениями на
+    распространение, а в Git LFS лежит только один файл (162 МБ), тогда как около 285 МБ PDF лежат прямо в истории git.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:333
+    quote: содержат материалы с ограничениями на распространение
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:333
+    quote: В LFS — только 1 файл (162 МБ)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Records only that the inventory says distribution limits exist on six folders; no terms or licences are given or
+      recorded.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-uap-claims-framing
+  claim_en: The uap-reverse-engineering lecture and link titles use the words 'Claims' and 'Hypotheses' (for example 'Inertial
+    and Reactionless Drive Claims', 'Subsystem Hypotheses'), and a lab is named after Musha/Honda and Biefeld-Brown work.
+  claim_ru: Названия лекций и ссылок курса uap-reverse-engineering используют слова «Claims» и «Hypotheses» (например «Inertial
+    and Reactionless Drive Claims», «Subsystem Hypotheses»), а одна лабораторная названа по работам Musha/Honda и Biefeld-Brown.
+  type: observation
+  polarity: positive
+  scope_en: Titles only; whether the lecture bodies test or merely report the claims is not shown here.
+  scope_ru: Только названия; проверяют ли тела лекций эти заявления или лишь пересказывают их, здесь не показано.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:195
+    quote: '# Inertial and Reactionless Drive Claims / Инерционные и безопорные движители'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:199
+    quote: Subsystem Hypotheses
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:203
+    quote: LAB-03 Musha/Honda
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-uap-primary-pdf
+  claim_en: The uap course keeps one primary source PDF, a December 2018 talk on anti-gravity (HAL5-Dec2018-Talk-AntiGravity.pdf,
+    2.4 MB), which makes up the 2.4 MB of its sources folder.
+  claim_ru: Курс uap хранит один первоисточник в PDF — доклад декабря 2018 года об антигравитации (HAL5-Dec2018-Talk-AntiGravity.pdf,
+    2,4 МБ), который составляет 2,4 МБ его папки sources.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hal5-antigravity-talk
+    locator: docs/COURSE_FORMAT_INVENTORY.md:296
+    quote: '**sources 2.4M** = `HAL5-Dec2018-Talk-AntiGravity.pdf`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-sources-sections
+  claim_en: 'Most lessons end with a Sources section: 57 files in embedded (50 of 52 lessons), 24 in uap and 55 in extrasensory.'
+  claim_ru: 'Большинство уроков заканчивается разделом Sources: 57 файлов в embedded (50 из 52 уроков), 24 в uap и 55 в extrasensory.'
+  type: observation
+  polarity: positive
+  scope_en: The count shows the section exists, not that each listed source supports the lesson.
+  scope_ru: Счёт показывает наличие раздела, а не то, что каждый указанный источник поддерживает урок.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:134
+    quote: 57 файлов (50/52 уроков) | 24 | 55
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim says most lessons end with a Sources section in all three courses. Line 134 counts files with a ''## Sources
+      / Источники'' heading: 57 files (50 of 52 lessons) in embedded, but 24 files in uap (12 lessons) and 55 files in extrasensory
+      (24 lessons); position at the end is not stated. Only the embedded figure is a lesson count. Reword to a file count
+      and drop ''end with''.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-embedded-skeleton
+  claim_en: 'Embedded lessons follow a common H2 skeleton: Safety in 49 of 52, Summary in 47, Capstone lab in 40 and a Test
+    in 34; uap lessons have identical H2 sets in all 12.'
+  claim_ru: 'Уроки embedded следуют общему скелету H2: Safety в 49 из 52, Summary в 47, Capstone lab в 40, Test в 34; у уроков
+    uap наборы H2 одинаковы во всех 12.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:210
+    quote: Safety 49 · Summary 47 · Capstone lab 40
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:210
+    quote: '**жёстко одинаково**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-embedded-deeper-blocks
+  claim_en: Embedded lessons hold 645 collapsible details blocks in 52 files, used for 'Deeper' extensions and test answers.
+  claim_ru: Уроки embedded содержат 645 сворачиваемых блоков details в 52 файлах, используемых для расширений «Глубже / Deeper»
+    и ответов к тестам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:130
+    quote: 52 файла, **645 блоков**
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:130
+    quote: «Глубже / Deeper», ответы к тестам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-language-bilingual
+  claim_en: The inventory finds almost the whole corpus forced bilingual with 'EN / RU' headings; 75 % of embedded, 84 % of
+    uap and 80 % of extrasensory files are mixed-language, and the modes of bilingualism differ per course.
+  claim_ru: Инвентаризация находит, что почти весь корпус принудительно двуязычный с заголовками «EN / RU»; 75 % файлов embedded,
+    84 % uap и 80 % extrasensory смешанные по языку, причём режимы двуязычия различаются по курсам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:239
+    quote: '**98 (75 %)**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:243
+    quote: Практически весь корпус — принудительно двуязычный «EN / RU» построчно.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:245
+    quote: '**Но режимы двуязычия разные:**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Percentages come from the inventory's own Cyrillic-share heuristic (line 235).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-links-no-images
+  claim_en: The inventory finds no images in any of the three courses; all graphics are mermaid diagrams (160 files).
+  claim_ru: Инвентаризация не находит изображений ни в одном из трёх курсов; вся графика — диаграммы mermaid (160 файлов).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:266
+    quote: '**Изображений нет ни одного**: вся графика — mermaid (160 файлов)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-links-broken
+  claim_en: The only 6 broken local links are placeholders in a standard template; 68 links in embedded and 283 in extrasensory
+    point into uninitialised submodules and would 404 in an export without them.
+  claim_ru: Единственные 6 битых локальных ссылок — плейсхолдеры в шаблоне стандарта; 68 ссылок в embedded и 283 в extrasensory
+    ведут внутрь невыкачанных субмодулей и дадут 404 при экспорте без них.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:259
+    quote: 'Все 6 «битых» — плейсхолдеры в шаблоне стандарта:'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:266
+    quote: 'Условно-битые: 68 (embedded) + 283 (extrasensory) ведут внутрь невыкачанных сабмодулей'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-toc-embedded-complete
+  claim_en: The embedded SUMMARY.md has 68 links, none broken, and covers all 15 modules and 52 of 52 lessons; each course's
+    modules/README.md lists exactly as many modules as exist on disk (15, 6, 7).
+  claim_ru: SUMMARY.md курса embedded содержит 68 ссылок, ни одна не битая, и покрывает все 15 модулей и 52 из 52 уроков;
+    modules/README.md каждого курса перечисляет ровно столько модулей, сколько есть на диске (15, 6, 7).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:272
+    quote: 68 ссылок, 0 битых, покрывает все 15 модулей и 52/52 урока
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:277
+    quote: перечисляет ровно столько модулей, сколько на диске (15/6/7)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-no-stubs-no-todo
+  claim_en: The inventory finds no Markdown file under 200 bytes in any course and no 'to be added', 'in development' or 'coming
+    soon' phrases; the only TODO lines are four intentional gaps in embedded assignment code.
+  claim_ru: Инвентаризация не находит ни одного файла Markdown меньше 200 байт ни в одном курсе и ни одной фразы «будет добавлено»,
+    «в разработке» или «coming soon»; единственные TODO — четыре намеренных пропуска в коде заданий embedded.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:283
+    quote: 'md < 200 байт: **0** во всех курсах'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:284
+    quote: «будет добавлено / в разработке / coming soon» — 0.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:284
+    quote: намеренные учебные пропуски
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-empty-sections
+  claim_en: Extrasensory has 21 empty sections in 16 files, 14 of them from a double H1 in module README and content files.
+  claim_ru: В extrasensory 21 пустой раздел в 16 файлах, 14 из них — из-за двойного H1 в файлах README и content модулей.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:285
+    quote: extrasensory 21 в 16 файлах — из них 14 это двойной H1
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-platform-ids-pending
+  claim_en: 'Platform fields are partly empty: remote_id is empty in 19 YAML files (18 in uap, 1 in extrasensory) and the
+    uap course_id is still ''pending-platform-course-id'' in all 6 modules and in course.yaml.'
+  claim_ru: 'Поля платформы частично пусты: remote_id пуст в 19 файлах YAML (18 в uap, 1 в extrasensory), а course_id курса
+    uap всё ещё «pending-platform-course-id» во всех 6 модулях и в course.yaml.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:287
+    quote: '`remote_id` пуст в 19 yaml (все 18 uap + 1 extrasensory)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:287
+    quote: '`course_id: pending-platform-course-id` во всех 6 uap module.yaml'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Inventory tension, not a record error: line 356 shows remote_id empty in all three course.yaml, which the 19-file
+      count (line 287) does not mention; lines 35 and 41 list 2 extrasensory lessons as lacking the key.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-embedded-stated-level
+  claim_en: Only the embedded course.yaml states a level (MIT advanced undergraduate to graduate) and an evidence posture
+    (source-first, vendor docs, standards and reproducible labs); uap and extrasensory have neither field.
+  claim_ru: 'Только course.yaml курса embedded указывает уровень (MIT: старшие курсы бакалавриата — магистратура) и подход
+    к доказательствам (сначала источники, документация вендоров, стандарты и воспроизводимые лабораторные); у uap и extrasensory
+    этих полей нет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:364
+    quote: '`MIT_advanced_undergraduate_to_graduate` | **нет** | **нет**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:365
+    quote: '`source_first_vendor_docs_standards_and_reproducible_labs` | **нет** | **нет**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-uap-title-mismatch
+  claim_en: 'The uap course title differs across course.yaml, book.toml, SYLLABUS.md and context: the inventory finds three
+    different wordings, and the SYLLABUS title is not the course.yaml title.'
+  claim_ru: 'Название курса uap различается в course.yaml, book.toml, SYLLABUS.md и context: инвентаризация находит три разные
+    формулировки, а заголовок в SYLLABUS не совпадает с title в course.yaml.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:369
+    quote: у uap это три разные формулировки title
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:275
+    quote: заголовок курса в нём ≠ title в course.yaml
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the uap title differs across course.yaml, book.toml, SYLLABUS.md and context. Line 17 shows uap has
+      no book.toml (only embedded does, line 367). Line 369 says the course titles diverge between those four places and that
+      uap has three different wordings, without naming which three. Line 275 supports only 'SYLLABUS title differs from course.yaml
+      title'. Reword accordingly.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-extrasensory-duplicate-readme
+  claim_en: In the extrasensory course three of seven module README files are byte-identical to the module content file, and
+    the first module's lessons are numbered from 00 while the second module has two lessons numbered 03.
+  claim_ru: В курсе extrasensory три из семи README модулей побайтно совпадают с файлом content модуля, уроки первого модуля
+    нумеруются с 00, а во втором модуле два урока имеют номер 03.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:220
+    quote: '**README = content побайтно в 3 из 7**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:226
+    quote: нумеруется с **`00-`**
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:227
+    quote: '**два `03-`**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-courseinv-no-health-claims-here
+  claim_en: 'This inventory is a format audit: it counts files, links and fields and does not state or test any effect of
+    a course on health, abilities or results.'
+  claim_ru: 'Эта инвентаризация — аудит формата: она считает файлы, ссылки и поля и не заявляет и не проверяет никакого влияния
+    курса на здоровье, способности или результаты.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_INVENTORY.md:4
+    quote: Фактура для [COURSE_FORMAT_SPEC.md](COURSE_FORMAT_SPEC.md).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Absence claim; verified by reading the whole inventory (369 lines): only counts, paths and field values, no effect
+      claim. Quote only anchors the document''s role as a factual base for the spec.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

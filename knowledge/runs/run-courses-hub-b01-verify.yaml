@@ -1,0 +1,39 @@
+run_id: run-courses-hub-b01-verify
+date: '2026-12-13'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/COURSE_FORMAT_INVENTORY.md
+  findings_checked: 36
+  passed: 33
+  failed: 3
+  failed_ids:
+  - f-courseinv-extrasensory-honest-border
+  - f-courseinv-sources-sections
+  - f-courseinv-uap-title-mismatch
+  promoted_core: 0
+- path: README.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  promoted_core: 0
+- path: metadata.yaml
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  promoted_core: 0
+- path: .pre-commit-config.yaml
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  promoted_core: 0
+notes: 'Quotes verified verbatim by quote_check.py (0 errors, 106 quotes) and each read in context. Passed own-text/own-data findings set to proven = the document says/reports this; the inventory counts were not re-measured against the course repositories. One locator corrected (f-courseinv-extrasensory-research-library 283 -> 306). No personal data, prices or contract terms found; the inventory mentions restricted-distribution folders (no terms recorded). Core candidates, not promoted (K12 needs falsifiability fields): f-hubreadme-private-no-clone, f-hubreadme-no-course-claims, f-courseinv-embedded-syllabus-gap, f-courseinv-embedded-planned-layers, f-courseinv-uap-written-layers, f-courseinv-extrasensory-transcript-origin, f-courseinv-extrasensory-text-vs-library, f-courseinv-all-draft. Document-record notes: in document-b01-readme the target "other eleven course repositories" lists ai-agents again (ten others); document records stay semantic pending for the assembler. Failed ids are not in any rests_on.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b01-course-format-inventory.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b01-course-format-inventory.yaml
+  sha256: n/a

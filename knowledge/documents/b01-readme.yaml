@@ -1,0 +1,73 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-readme
+  path: README.md
+  title_en: Courses hub README
+  title_ru: README хаба курсов
+  genre: reference
+  topic: courses-hub-docs
+  thesis_en: 'The README presents the courses hub as a thin aggregator: 15 private course repositories attached as submodules
+    without cloning, plus a local validation hook; it says nothing about what any course teaches or claims.'
+  thesis_ru: 'README представляет хаб курсов как тонкий агрегатор: 15 приватных репозиториев курсов подключены субмодулями
+    без клонирования, плюс локальный хук проверки; о том, чему учит каждый курс и что он заявляет, README ничего не говорит.'
+  rests_on:
+  - finding: f-hubreadme-fifteen-courses
+    relation: supports
+  - finding: f-hubreadme-private-no-clone
+    relation: supports
+  - finding: f-hubreadme-no-course-claims
+    relation: qualifies
+  - finding: f-hubreadme-validation-limits
+    relation: qualifies
+  - finding: f-hubreadme-ci-down
+    relation: qualifies
+  source_base_en: Only the document itself (own text, Russian with English sections on validation). It names course-kit with
+    a printed install URL and points to one file in the memory repository; no research is cited and no course content is described.
+  source_base_ru: Только сам документ (собственный текст, русский с английскими разделами о проверке). Называет course-kit
+    с напечатанным URL установки и отсылает к одному файлу в репозитории памяти; исследования не цитируются, содержание курсов
+    не описывается.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: ai-agents-course'
+    relation: mentions
+    note_en: Listed as a submodule mapping.
+    note_ru: Указан в списке сопоставления субмодулей.
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: Listed as the largest submodule (about 284 MB).
+    note_ru: Указан как самый крупный субмодуль (около 284 МБ).
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: Listed as a submodule mapping.
+    note_ru: Указан в списке сопоставления субмодулей.
+  - target: 'course: lucid-dreams-course'
+    relation: mentions
+    note_en: Listed as a submodule mapping.
+    note_ru: Указан в списке сопоставления субмодулей.
+  - target: 'course: tarot-course'
+    relation: mentions
+    note_en: Listed as a submodule; the separate TARO reference is kept outside the hub.
+    note_ru: Указан как субмодуль; отдельный справочник TARO оставлен вне хаба.
+  - target: 'course: other ten course repositories (embedded-systems, finsler-geometry, microelectronics, robotics, rtos-embedded-os,
+      security-ssh-debugging, communication-protocols, breathing-practices, body-building, artifacts)'
+    relation: mentions
+    note_en: Listed as submodule mappings.
+    note_ru: Указаны в списке сопоставления субмодулей.
+  open_questions_en:
+  - Why TARO and asrp-courses stay outside the hub (the README defers to a file in the memory repository).
+  - 'Whether the courses list is current: the README carries no date, while metadata.yaml says last_updated 2026-11-19.'
+  open_questions_ru:
+  - Почему TARO и asrp-courses остаются вне хаба (README отсылает к файлу в репозитории памяти).
+  - 'Актуален ли список курсов: в README нет даты, а metadata.yaml указывает last_updated 2026-11-19.'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

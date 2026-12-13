@@ -1,0 +1,743 @@
+# Hub claims registry of the courses-hub corner (ASRP knowledge standard 1.2, §12 claim registry, §13 D6).
+# Statements ABOUT THE HUB DOCUMENTS, each carried by findings of at least two documents or corners. Writer: agent:opus:run-courses-hub-0701.
+# Self-check by the same author (agent:opus:run-courses-hub-0702), not an independent verifier: claims that do not hold are semantic fail and
+# record_status open in notes_en. Kind, strength, basis, counter, status and level live in notes_en/ru (no schema slot).
+# Research ids resolve with check_knowledge.py --corners. Only 5 of 17 hub files are extracted; courses are not (manifest.yaml).
+standard: asrp-knowledge/1.2
+corner: courses-hub
+claims:
+- id: c-hub-aggregates-fifteen-courses
+  claim_en: 'The hub''s README and passport agree on what the hub is: an aggregator of 15 school course repositories attached
+    as git submodules under courses/, one hub entry in memory instead of 15.'
+  claim_ru: 'README и паспорт хаба согласны в том, что такое хаб: агрегатор 15 репозиториев курсов школы, подключённых git-субмодулями
+    в courses/, — одна запись в памяти вместо 15.'
+  members:
+  - finding: courses-hub:f-hubreadme-purpose
+    relation: same
+    note_en: README.md:6-7, aggregator, one hub instead of 15 entries
+    note_ru: README.md:6-7, агрегатор, один хаб вместо 15 записей
+  - finding: courses-hub:f-hubreadme-fifteen-courses
+    relation: supports
+    note_en: README.md:16-30, the 15 folder-to-repository lines
+    note_ru: README.md:16-30, 15 строк «папка — репозиторий»
+  - finding: courses-hub:f-hubmeta-description
+    relation: same
+    note_en: metadata.yaml:9
+    note_ru: metadata.yaml:9
+  notes_en: 'kind: shared-statement · documents: 2 (README.md, metadata.yaml) · strength: direct quotes in both files; .gitmodules
+    of the hub has 15 entries (checked by the hub author) · basis: own-text of both files · counter: none · record_status:
+    stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E0 (members E0; a self-description)'
+  notes_ru: 'вид: shared-statement · документов: 2 (README.md, metadata.yaml) · сила: direct quotes in both files; .gitmodules
+    of the hub has 15 entries (checked by the hub author) · основание: own-text of both files · против: none · record_status:
+    stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E0 (members E0; a self-description)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: README.md:6-7 and metadata.yaml:9 say aggregator of the course repositories; the README lists 15 mappings;
+      .gitmodules holds 15 submodules.'
+    notes_ru: 'Верно: README.md:6-7 и metadata.yaml:9 называют хаб агрегатором; README перечисляет 15 сопоставлений; в .gitmodules
+      15 субмодулей.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-hub-passport-consistent
+  claim_en: 'README and metadata.yaml give the same passport: status active, classification INTERNAL, mounted in the memory
+    repository at sources/courses-hub.'
+  claim_ru: 'README и metadata.yaml дают один паспорт: статус active, классификация INTERNAL, подключение к репозиторию памяти
+    в sources/courses-hub.'
+  members:
+  - finding: courses-hub:f-hubreadme-mount-and-passport
+    relation: same
+    note_en: README.md:4 and :9
+    note_ru: README.md:4 и :9
+  - finding: courses-hub:f-hubmeta-status-class
+    relation: same
+    note_en: metadata.yaml:6-8
+    note_ru: metadata.yaml:6-8
+  - finding: courses-hub:f-hubmeta-memory-path
+    relation: same
+    note_en: metadata.yaml:12
+    note_ru: metadata.yaml:12
+  notes_en: 'kind: shared-statement · documents: 2 · strength: the three values match word for word · basis: own-text · counter:
+    none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E0'
+  notes_ru: 'вид: shared-statement · документов: 2 · сила: the three values match word for word · основание: own-text · против:
+    none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E0'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: status active and INTERNAL stand in both files; memory path sources/courses-hub in both.'
+    notes_ru: 'Верно: active и INTERNAL стоят в обоих файлах; путь sources/courses-hub — в обоих.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-hub-labels-private-and-internal-unrelated
+  claim_en: The hub calls its course repositories private in one file and INTERNAL in another, without relating the two labels.
+  claim_ru: Хаб называет репозитории курсов приватными в одном файле и INTERNAL — в другом, не соотнося эти пометки.
+  members:
+  - finding: courses-hub:f-hubreadme-private-no-clone
+    relation: supports
+    note_en: README.md:33 'all 15 repositories are private'
+    note_ru: README.md:33 «все 15 репо — приватные»
+  - finding: courses-hub:f-hubmeta-status-class
+    relation: supports
+    note_en: metadata.yaml:8 data_classification INTERNAL
+    note_ru: metadata.yaml:8 data_classification INTERNAL
+  - finding: courses-hub:f-hubreadme-mount-and-passport
+    relation: undermines
+    note_en: README.md:4 carries INTERNAL too
+    note_ru: README.md:4 тоже содержит INTERNAL
+  notes_en: 'kind: tension · documents: 2 · strength: weak · basis: own-text; the tension was raised as an open question by
+    the metadata writer · counter: README.md:4 gives both labels in one file · record_status: open (self-check fail, agent:opus:run-courses-hub-0702)
+    · evidence_level: E0'
+  notes_ru: 'вид: tension · документов: 2 · сила: weak · основание: own-text; the tension was raised as an open question by
+    the metadata writer · против: README.md:4 gives both labels in one file · record_status: open (самопроверка fail, agent:opus:run-courses-hub-0702)
+    · evidence_level: E0'
+  same_as: null
+  verification:
+    semantic: fail
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Does not hold as worded: README.md itself gives classification INTERNAL (line 4) and says the repositories are
+      private (line 33). The two labels name different things (repository visibility on GitHub and data classification of
+      the hub); nothing in the files puts them in conflict. Narrower wording that holds: the hub gives a data class (INTERNAL)
+      and a repository visibility (private) and does not define either.'
+    notes_ru: 'В такой формулировке неверно: сам README даёт и INTERNAL (строка 4), и «приватные» (строка 33). Пометки о разном
+      (видимость репозитория и класс данных хаба); файлы не ставят их в противоречие. Узкая формулировка: хаб указывает класс
+      данных (INTERNAL) и видимость (private) и не определяет ни то, ни другое.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-local-hook-is-the-only-gate
+  claim_en: Course validation runs only as a local pre-commit hook calling course-kit on changed course folders, because CI
+    is down organisation-wide; by the README's own account it skips courses that are not checked out and v1 courses, and the
+    format spec of 2026-09-06 says course-kit then parsed YAML with regular expressions without applying its schemas.
+  claim_ru: Проверка курсов идёт только локальным pre-commit хуком, вызывающим course-kit на изменённых папках курсов, потому
+    что CI в организации не работает; по словам самого README, он пропускает невыкачанные курсы и курсы v1, а спецификация
+    формата от 2026-09-06 говорит, что course-kit тогда разбирал YAML регулярными выражениями, не применяя схемы.
+  members:
+  - finding: courses-hub:f-precommit-purpose
+    relation: supports
+    note_en: .pre-commit-config.yaml:2
+    note_ru: .pre-commit-config.yaml:2
+  - finding: courses-hub:f-precommit-hook-definition
+    relation: supports
+    note_en: local hook on ^courses/
+    note_ru: локальный хук на ^courses/
+  - finding: courses-hub:f-hubreadme-coursekit-validation
+    relation: same
+    note_en: README.md:42
+    note_ru: README.md:42
+  - finding: courses-hub:f-hubreadme-ci-down
+    relation: supports
+    note_en: README.md:51 'the local hook is the gate'
+    note_ru: README.md:51 «локальный хук — это гейт»
+  - finding: courses-hub:f-hubreadme-validation-limits
+    relation: qualifies
+    note_en: README.md:49, skips not checked out and v1
+    note_ru: README.md:49, пропуск невыкачанных и v1
+  - finding: courses-hub:f-cfspec-tools-limits
+    relation: qualifies
+    note_en: docs/COURSE_FORMAT_SPEC.md:77-78, as of 2026-09-06; the README is undated and may describe a later course-kit
+    note_ru: docs/COURSE_FORMAT_SPEC.md:77-78, на 2026-09-06; README без даты и может описывать более поздний course-kit
+  notes_en: 'kind: basis · documents: 3 (.pre-commit-config.yaml, README.md, docs/COURSE_FORMAT_SPEC.md) · strength: direct
+    quotes; the course-kit limit is dated earlier than the README · basis: own-text; one retelling of CLI source code (f-cfspec-tools-limits,
+    study-text, stated) · counter: none; whether course-kit applies schemas today was not checked · record_status: stated
+    (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: basis · документов: 3 (.pre-commit-config.yaml, README.md, docs/COURSE_FORMAT_SPEC.md) · сила: direct quotes;
+    the course-kit limit is dated earlier than the README · основание: own-text; one retelling of CLI source code (f-cfspec-tools-limits,
+    study-text, stated) · против: none; whether course-kit applies schemas today was not checked · record_status: stated (самопроверка
+    pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds with the date caveat written into the claim: the hook, the CI-down sentence and the skip rules stand at
+      their locators; the regex remark is the spec''s, dated 2026-09-06.'
+    notes_ru: 'Верно с оговоркой о дате, вписанной в утверждение: хук, фраза о неработающем CI и правила пропуска стоят по
+      локаторам; замечание о регулярных выражениях — из спецификации от 2026-09-06.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-hub-docs-make-no-effect-claims
+  claim_en: None of the five extracted hub documents states an effect of any course on health, abilities or learning results;
+    the format spec only plans fields for it (evidence_policy source_first / author_model / mixed, a safety_note, outcomes,
+    a lab safety_class).
+  claim_ru: Ни один из пяти извлечённых документов хаба не заявляет влияния какого-либо курса на здоровье, способности или
+    результаты обучения; спецификация формата лишь планирует поля для этого (evidence_policy source_first / author_model /
+    mixed, safety_note, outcomes, safety_class лабораторных).
+  members:
+  - finding: courses-hub:f-hubreadme-no-course-claims
+    relation: supports
+    note_en: README describes aggregation only
+    note_ru: README описывает только агрегацию
+  - finding: courses-hub:f-courseinv-no-health-claims-here
+    relation: supports
+    note_en: the inventory is a format audit
+    note_ru: инвентаризация — аудит формата
+  - finding: courses-hub:f-cfspec-evidence-policy-field
+    relation: qualifies
+    note_en: planned fields, docs/COURSE_FORMAT_SPEC.md:203-204, :412
+    note_ru: планируемые поля, docs/COURSE_FORMAT_SPEC.md:203-204, :412
+  notes_en: 'kind: gap · documents: 3 · strength: all three members passed verification; metadata.yaml and .pre-commit-config.yaml
+    make no course claims either · basis: own-text · counter: none in the five documents; the course repositories (not extracted)
+    are where such claims would be · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E0'
+  notes_ru: 'вид: gap · документов: 3 · сила: all three members passed verification; metadata.yaml and .pre-commit-config.yaml
+    make no course claims either · основание: own-text · против: none in the five documents; the course repositories (not
+    extracted) are where such claims would be · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702)
+    · evidence_level: E0'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds for the five extracted documents only. It says nothing about the course texts: the inventory itself shows
+      a disclaimer and a ''scientific context'' note in extrasensory lessons (see c-extrasensory-effect-traces-unread).'
+    notes_ru: 'Верно только для пяти извлечённых документов. О текстах курсов не говорит ничего: сама инвентаризация показывает
+      дисклеймер и примечание «научный контекст» в уроках extrasensory (см. c-extrasensory-effect-traces-unread).'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-extrasensory-effect-traces-unread
+  claim_en: 'The hub documents show only traces of what the extrasensory course claims: a disclaimer that it is ''an author''s
+    system of perception development'' in 15 of 24 lessons, and a lesson ''scientific context'' note linking sleep, hydration,
+    breathing and oxygenation to stable attention, both cut off in the inventory; what the lessons claim and on what sources
+    is not recorded yet.'
+  claim_ru: 'Документы хаба показывают лишь следы того, что заявляет курс extrasensory: дисклеймер «авторская система развития
+    восприятия» в 15 из 24 уроков и примечание урока «научный контекст», связывающее сон, гидратацию, дыхание и оксигенацию
+    с устойчивостью внимания; оба обрезаны в инвентаризации. Что и на каких источниках утверждают уроки, ещё не записано.'
+  members:
+  - finding: courses-hub:f-courseinv-extrasensory-disclaimer
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:139
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:139
+  - finding: courses-hub:f-courseinv-extrasensory-science-note
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:189
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:189
+  - finding: courses-hub:f-hubreadme-no-course-claims
+    relation: qualifies
+    note_en: the hub README says nothing of course content
+    note_ru: README хаба ничего не говорит о содержании курсов
+  notes_en: 'kind: gap · documents: 2 · strength: quotes are fragments shown in a format audit · basis: own-data of the inventory
+    (counts) and own-text · counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: gap · документов: 2 · сила: quotes are fragments shown in a format audit · основание: own-data of the inventory
+    (counts) and own-text · против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: both fragments stand at their locators and are truncated with an ellipsis; the 15 of 24 count is the inventory''s.'
+    notes_ru: 'Верно: оба фрагмента стоят по локаторам и обрезаны многоточием; счёт 15 из 24 — инвентаризации.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-format-work-rests-on-three-of-fifteen
+  claim_en: The format work of the hub rests on three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory),
+    measured at the pins of 2026-09-06; the spec is titled for all ASRP courses and leaves the other twelve to a later stage.
+  claim_ru: Работа над форматом в хабе опирается на три курса из 15 (embedded-systems, uap-reverse-engineering, extrasensory),
+    измеренные на закреплениях 2026-09-06; спецификация озаглавлена для всех курсов ASRP и оставляет остальные двенадцать
+    на потом.
+  members:
+  - finding: courses-hub:f-courseinv-scope-three-courses
+    relation: same
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:1-8
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:1-8
+  - finding: courses-hub:f-cfspec-basis-three-courses
+    relation: same
+    note_en: docs/COURSE_FORMAT_SPEC.md:30, :938
+    note_ru: docs/COURSE_FORMAT_SPEC.md:30, :938
+  notes_en: 'kind: basis · documents: 2 · strength: both documents say it of themselves · basis: own-data and a retelling
+    of the inventory · counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: basis · документов: 2 · сила: both documents say it of themselves · основание: own-data and a retelling
+    of the inventory · против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: inventory line 1 ''three courses'', line 3 date and pins; spec line 30 ''reconnaissance of three downloaded
+      courses'', line 938 stage 2 ''the other 12 courses''.'
+    notes_ru: 'Верно: инвентаризация, строка 1 «трёх курсов», строка 3 дата и закрепления; спецификация, строка 30 «разведки
+      трёх выкачанных курсов», строка 938 этап 2 «остальные 12 курсов».'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-everything-is-draft
+  claim_en: 'Everything the hub describes is at draft stage: all 88 status fields in the three inspected courses say draft
+    (the inventory''s 85 module and lesson files plus three course.yaml), no file uses review or published; the format spec
+    calls itself a draft proposal and its proof-of-concept linter a quarantine.'
+  claim_ru: 'Всё, что описывает хаб, — на стадии черновика: все 88 полей status в трёх осмотренных курсах равны draft (85
+    файлов модулей и уроков по инвентаризации плюс три course.yaml), review и published не использует никто; спецификация
+    называет себя черновиком-предложением, а свой линтер-прототип — карантином.'
+  members:
+  - finding: courses-hub:f-courseinv-all-draft
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:42 (85 yaml) and :362 (course.yaml draft in all three)
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:42 (85 yaml) и :362 (course.yaml draft во всех трёх)
+  - finding: courses-hub:f-cfspec-written-vs-planned
+    relation: same
+    note_en: 'docs/COURSE_FORMAT_SPEC.md:58 ''status: only draft (88)''; this finding is open because it called the 88 lessons'
+    note_ru: 'docs/COURSE_FORMAT_SPEC.md:58 «status: только draft (88)»; находка open, потому что назвала все 88 уроками'
+  - finding: courses-hub:f-cfspec-draft-status
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:3
+    note_ru: docs/COURSE_FORMAT_SPEC.md:3
+  - finding: courses-hub:f-cfspec-poc-quarantine
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:27
+    note_ru: docs/COURSE_FORMAT_SPEC.md:27
+  notes_en: 'kind: shared-statement · documents: 2 · strength: the two counts reconcile: lesson.yaml 29+12+24 = 65 and module.yaml
+    with a status field 7+6+7 = 20 give 85 (inventory tables 1.1-1.2); plus 3 course.yaml = 88 · basis: own-data, own-text
+    · counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: shared-statement · документов: 2 · сила: the two counts reconcile: lesson.yaml 29+12+24 = 65 and module.yaml
+    with a status field 7+6+7 = 20 give 85 (inventory tables 1.1-1.2); plus 3 course.yaml = 88 · основание: own-data, own-text
+    · против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: Holds. The reconciliation 65 + 20 + 3 = 88 is the hub author's arithmetic from the inventory tables, not printed
+      in either file. One member (f-cfspec-written-vs-planned) is open for its own wording; the quote it carries is used here
+      only for the number 88.
+    notes_ru: Верно. Сведение 65 + 20 + 3 = 88 — арифметика автора хаба по таблицам инвентаризации, в файлах её нет. Один
+      член (f-cfspec-written-vs-planned) open из-за своей формулировки; его цитата используется здесь только ради числа 88.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-embedded-lessons-written-assessment-planned
+  claim_en: 'In the embedded-systems course the lessons are written and fully indexed, but the assessed parts are planned
+    only: the syllabus promises 16 weeks, 24 graded labs, 4 problem sets, a midterm and a final oral exam while labs, exams
+    and assignments hold only a README; 23 lessons have no lesson.yaml and modules 14-15 no module content.md.'
+  claim_ru: 'В курсе embedded-systems уроки написаны и полностью проиндексированы, но оцениваемые части только запланированы:
+    силлабус обещает 16 недель, 24 оцениваемые лабораторные, 4 набора задач, промежуточный и устный итоговый экзамены, а в
+    labs, exams и assignments лежит только README; у 23 уроков нет lesson.yaml, у модулей 14-15 — content.md модуля.'
+  members:
+  - finding: courses-hub:f-courseinv-embedded-syllabus-gap
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:275
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:275
+  - finding: courses-hub:f-courseinv-embedded-planned-layers
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:16
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:16
+  - finding: courses-hub:f-courseinv-lesson-yaml-gaps
+    relation: supports
+    note_en: 29 of 52 lesson.yaml
+    note_ru: 29 из 52 lesson.yaml
+  - finding: courses-hub:f-cfspec-gaps-in-embedded
+    relation: same
+    note_en: docs/COURSE_FORMAT_SPEC.md:54
+    note_ru: docs/COURSE_FORMAT_SPEC.md:54
+  - finding: courses-hub:f-courseinv-toc-embedded-complete
+    relation: qualifies
+    note_en: 'the written part is complete: SUMMARY covers 15 modules and 52 of 52 lessons'
+    note_ru: 'написанная часть полна: SUMMARY покрывает 15 модулей и 52 из 52 уроков'
+  - finding: courses-hub:f-courseinv-embedded-skeleton
+    relation: qualifies
+    note_en: 'lessons share a skeleton: Safety 49, Summary 47, Capstone lab 40, Test 34 of 52'
+    note_ru: 'у уроков общий каркас: Safety 49, Summary 47, Capstone lab 40, Test 34 из 52'
+  notes_en: 'kind: written-vs-planned · documents: 2 · strength: consistent across both documents; the inventory''s line 273
+    lists 13 module content.md files, which matches ''modules 14-15 without content.md'' in the spec · basis: own-data, one
+    retelling · counter: the lessons themselves carry tests and capstone labs, so assessment exists inside lessons even though
+    the separate layers are stubs · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: written-vs-planned · документов: 2 · сила: consistent across both documents; the inventory''s line 273 lists
+    13 module content.md files, which matches ''modules 14-15 without content.md'' in the spec · основание: own-data, one
+    retelling · против: the lessons themselves carry tests and capstone labs, so assessment exists inside lessons even though
+    the separate layers are stubs · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: numbers and the stub layers stand at the locators in both files; the counter-reading (tests inside lessons)
+      is kept in the claim through the qualifying members.'
+    notes_ru: 'Верно: числа и пустые слои стоят по локаторам в обоих файлах; встречное прочтение (тесты внутри уроков) сохранено
+      через уточняющих членов.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-extrasensory-library-dwarfs-course-text
+  claim_en: 'In the extrasensory repository the written course is a small part next to a stored research library: lesson modules
+    take 660 KB of 454 MB, 78 PDFs (447 MB) sit in knowledge/research/areas, six private-only folders (197 MB) hold material
+    with distribution limits, and across the three courses only one of 79 PDFs is in Git LFS.'
+  claim_ru: 'В репозитории extrasensory написанный курс — малая часть рядом с хранимой библиотекой исследований: модули уроков
+    занимают 660 КБ из 454 МБ, 78 PDF (447 МБ) лежат в knowledge/research/areas, шесть папок private-only (197 МБ) содержат
+    материалы с ограничением распространения, а из 79 PDF трёх курсов в Git LFS только один.'
+  members:
+  - finding: courses-hub:f-courseinv-extrasensory-text-vs-library
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:297
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:297
+  - finding: courses-hub:f-courseinv-extrasensory-library-pdfs
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:301
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:301
+  - finding: courses-hub:f-courseinv-library-restricted
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:333
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:333
+  - finding: courses-hub:f-cfspec-binaries
+    relation: same
+    note_en: 'docs/COURSE_FORMAT_SPEC.md:72: 79 PDFs = 78 extrasensory + 1 uap'
+    note_ru: 'docs/COURSE_FORMAT_SPEC.md:72: 79 PDF = 78 extrasensory + 1 uap'
+  notes_en: 'kind: shared-statement · documents: 2 · strength: figures consistent between the files · basis: own-data and
+    a retelling · counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: shared-statement · документов: 2 · сила: figures consistent between the files · основание: own-data and
+    a retelling · против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: 78 + 1 = 79 PDFs reconciles the two files (inventory line 296 lists the uap PDF); LFS 1 file, 162 MB in
+      both.'
+    notes_ru: 'Верно: 78 + 1 = 79 PDF сводит два файла (строка 296 инвентаризации называет PDF uap); LFS — 1 файл, 162 МБ
+      в обоих.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-metadata-in-sidecar-yaml
+  claim_en: No Markdown file of the three inspected courses has YAML front-matter; all metadata sits in sidecar YAML, and
+    the spec keeps identity there on purpose (a write-back into front-matter would change author text); the owner's notes
+    later cancelled the spec's front-matter contract.
+  claim_ru: Ни в одном Markdown-файле трёх осмотренных курсов нет YAML front-matter; все метаданные — в sidecar-YAML, и спецификация
+    намеренно держит идентичность там (запись в front-matter меняла бы авторский текст); позднее замечания владельца отменили
+    контракт front-matter в спецификации.
+  members:
+  - finding: courses-hub:f-courseinv-no-front-matter
+    relation: same
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:26 (0 of 130, 97, 273)
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:26 (0 из 130, 97, 273)
+  - finding: courses-hub:f-cfspec-no-frontmatter
+    relation: same
+    note_en: docs/COURSE_FORMAT_SPEC.md:62 (0 of about 500)
+    note_ru: docs/COURSE_FORMAT_SPEC.md:62 (0 из ~500)
+  - finding: courses-hub:f-cfspec-sidecar-identity
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:127
+    note_ru: docs/COURSE_FORMAT_SPEC.md:127
+  - finding: courses-hub:f-cfspec-owner-overrides
+    relation: qualifies
+    note_en: 'banner: section C (front-matter contract) cancelled'
+    note_ru: 'баннер: раздел C (контракт front-matter) отменён'
+  notes_en: 'kind: shared-statement · documents: 2 · strength: 130 + 97 + 273 = 500, the spec''s ''about 500'' · basis: own-data,
+    own-text · counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: shared-statement · документов: 2 · сила: 130 + 97 + 273 = 500, the spec''s ''about 500'' · основание: own-data,
+    own-text · против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: Holds; numbers reconcile (500).
+    notes_ru: Верно; числа сходятся (500).
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-spec-restates-inventory-figures-with-shifts
+  claim_en: 'The spec carries the inventory''s content figures over, but not always as the same statistic: images (0) and
+    mermaid diagrams (160 files) match, while lesson sizes become an embedded ''median'' of 95 KB and an extrasensory ''~16
+    KB'' against the inventory''s averages of 97.4 KB and 18.3 KB; neither file shows how a median was taken.'
+  claim_ru: 'Спецификация переносит цифры инвентаризации, но не всегда как ту же статистику: картинки (0) и mermaid-диаграммы
+    (160 файлов) совпадают, а размеры уроков становятся «медианой» 95 КБ для embedded и «~16 КБ» для extrasensory против средних
+    97,4 КБ и 18,3 КБ в инвентаризации; ни один файл не показывает, как считалась медиана.'
+  members:
+  - finding: courses-hub:f-courseinv-lesson-size
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:15 min/avg/max
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:15 min/avg/max
+  - finding: courses-hub:f-cfspec-content-size-media
+    relation: qualifies
+    note_en: docs/COURSE_FORMAT_SPEC.md:69
+    note_ru: docs/COURSE_FORMAT_SPEC.md:69
+  - finding: courses-hub:f-courseinv-links-no-images
+    relation: same
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:266
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:266
+  notes_en: 'kind: shared-text with drift · documents: 2 · strength: small differences; the spec''s range 50-156 KB equals
+    the inventory''s min and max · basis: own-data, a retelling · counter: a median can differ from a mean; the spec may have
+    measured separately · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: shared-text with drift · документов: 2 · сила: small differences; the spec''s range 50-156 KB equals the
+    inventory''s min and max · основание: own-data, a retelling · против: a median can differ from a mean; the spec may have
+    measured separately · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: the four numbers stand at the locators; whether the spec measured its own medians is not stated, so the
+      claim says only that the statistic differs.'
+    notes_ru: 'Верно: четыре числа стоят по локаторам; мерила ли спецификация свои медианы сама, не сказано, поэтому утверждение
+      говорит лишь о различии статистики.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-platform-identity-unfinished
+  claim_en: 'Platform identity is unfinished in the inspected courses: the uap course carries the placeholder id ''pending-platform-course-id''
+    in course.yaml and all six module files, and remote_id is empty in 19 YAML files.'
+  claim_ru: 'Идентичность на платформе в осмотренных курсах не завершена: курс uap несёт плейсхолдер ''pending-platform-course-id''
+    в course.yaml и во всех шести файлах модулей, а remote_id пуст в 19 YAML-файлах.'
+  members:
+  - finding: courses-hub:f-courseinv-platform-ids-pending
+    relation: same
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:287
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:287
+  - finding: courses-hub:f-cfspec-course-yaml-drift
+    relation: same
+    note_en: docs/COURSE_FORMAT_SPEC.md:43
+    note_ru: docs/COURSE_FORMAT_SPEC.md:43
+  notes_en: 'kind: shared-statement · documents: 2 · strength: direct · basis: own-data, a retelling · counter: none · record_status:
+    stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: shared-statement · документов: 2 · сила: direct · основание: own-data, a retelling · против: none · record_status:
+    stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: the placeholder stands in both files; 19 empty remote_id in the inventory.'
+    notes_ru: 'Верно: плейсхолдер стоит в обоих файлах; 19 пустых remote_id — в инвентаризации.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-hub-docs-state-own-limits
+  claim_en: 'A strength of the hub''s own documents: they state their limits openly. The inventory names its scope (three
+    of 15 courses, one date); the spec calls itself a draft, quarantines its prototype linter, admits two of its premises
+    were wrong, keeps subjective lint rules as warnings and lists the history-rewrite risk of its own LFS plan; the README
+    says the local hook is the only gate and what it skips.'
+  claim_ru: 'Сильная сторона собственных документов хаба: они открыто называют свои пределы. Инвентаризация называет охват
+    (три курса из 15, одна дата); спецификация называет себя черновиком, держит прототип линтера в карантине, признаёт две
+    неверные предпосылки, оставляет субъективные правила предупреждениями и перечисляет риск переписывания истории в своём
+    плане LFS; README говорит, что локальный хук — единственный гейт, и что он пропускает.'
+  members:
+  - finding: courses-hub:f-courseinv-scope-three-courses
+    relation: supports
+    note_en: scope stated
+    note_ru: охват назван
+  - finding: courses-hub:f-cfspec-draft-status
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:3
+    note_ru: docs/COURSE_FORMAT_SPEC.md:3
+  - finding: courses-hub:f-cfspec-poc-quarantine
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:27
+    note_ru: docs/COURSE_FORMAT_SPEC.md:27
+  - finding: courses-hub:f-cfspec-wrong-premises
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:23-25
+    note_ru: docs/COURSE_FORMAT_SPEC.md:23-25
+  - finding: courses-hub:f-cfspec-subjective-rules
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:955
+    note_ru: docs/COURSE_FORMAT_SPEC.md:955
+  - finding: courses-hub:f-cfspec-lfs-risk
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:934, :962
+    note_ru: docs/COURSE_FORMAT_SPEC.md:934, :962
+  - finding: courses-hub:f-hubreadme-validation-limits
+    relation: supports
+    note_en: README.md:49
+    note_ru: README.md:49
+  - finding: courses-hub:f-hubreadme-ci-down
+    relation: supports
+    note_en: README.md:51
+    note_ru: README.md:51
+  notes_en: 'kind: strength · documents: 3 · strength: eight passing members from three documents · basis: own-text, own-data;
+    one retelling of the census (f-cfspec-wrong-premises) · counter: the spec''s body was not corrected after its banner (c-spec-body-lags-banner)
+    · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E0-E1'
+  notes_ru: 'вид: strength · документов: 3 · сила: eight passing members from three documents · основание: own-text, own-data;
+    one retelling of the census (f-cfspec-wrong-premises) · против: the spec''s body was not corrected after its banner (c-spec-body-lags-banner)
+    · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E0-E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: each self-limiting statement stands at its locator.'
+    notes_ru: 'Верно: каждое самоограничение стоит по своему локатору.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-spec-body-lags-banner
+  claim_en: 'The spec''s banner corrects the spec, but its body was not brought in line: it still counts three navigation
+    conventions where the banner says two plus absence, still defines lab, exam and project tracks the owner''s notes allow
+    no longer, and still offers the bilingual content mode the banner says is deleted, although the inventory had found the
+    bilingual corpus the mode was designed for.'
+  claim_ru: 'Баннер спецификации исправляет её, но тело не приведено в соответствие: в нём всё ещё три конвенции навигации
+    вместо «двух плюс отсутствие», треки лабораторных, экзаменов и проектов, которых замечания владельца больше не допускают,
+    и двуязычный режим, который баннер называет удалённым, хотя инвентаризация нашла двуязычный корпус, под который режим
+    был задуман.'
+  members:
+  - finding: courses-hub:f-cfspec-nav-count-inconsistent
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:23 vs section 0.3
+    note_ru: docs/COURSE_FORMAT_SPEC.md:23 и раздел 0.3
+  - finding: courses-hub:f-cfspec-layout-vs-owner
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:111
+    note_ru: docs/COURSE_FORMAT_SPEC.md:111
+  - finding: courses-hub:f-cfspec-bilingual-vs-owner
+    relation: supports
+    note_en: docs/COURSE_FORMAT_SPEC.md:14, :278
+    note_ru: docs/COURSE_FORMAT_SPEC.md:14, :278
+  - finding: courses-hub:f-cfspec-owner-overrides
+    relation: supports
+    note_en: banner list of cancelled parts
+    note_ru: список отменённого в баннере
+  - finding: courses-hub:f-courseinv-language-bilingual
+    relation: qualifies
+    note_en: the measured bilingual corpus (docs/COURSE_FORMAT_INVENTORY.md:239-245) that the mode answered
+    note_ru: измеренный двуязычный корпус (docs/COURSE_FORMAT_INVENTORY.md:239-245), на который отвечал режим
+  notes_en: 'kind: tension · documents: 2 (the inventory member is context only) · strength: three internal-inconsistency
+    findings, all passing · basis: own-text · counter: the banner itself tells the reader which parts are void, so the reader
+    is not misled if the banner is read · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  notes_ru: 'вид: tension · документов: 2 (the inventory member is context only) · сила: three internal-inconsistency findings,
+    all passing · основание: own-text · против: the banner itself tells the reader which parts are void, so the reader is
+    not misled if the banner is read · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level:
+    E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: Holds for the spec. The second document carries context, not the tension itself; the claim is about one document's
+      internal state.
+    notes_ru: Верно для спецификации. Второй документ даёт контекст, а не само противоречие; утверждение — о внутреннем состоянии
+      одного документа.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-course-evidence-postures-differ
+  claim_en: 'What the three inspected courses rest on differs and is only partly declared: embedded states a level (MIT advanced
+    undergraduate to graduate) and a source-first evidence posture; extrasensory lessons name a lecture video as source material
+    (23 of 24) and end with a footer naming a raw transcript, with an ''author''s system'' disclaimer in 15; uap keeps one
+    primary PDF, a 2018 anti-gravity talk. The spec plans an evidence_policy field (source_first, author_model, mixed) that
+    would make this explicit.'
+  claim_ru: 'На что опираются три осмотренных курса, различается и объявлено лишь отчасти: embedded указывает уровень (MIT
+    advanced undergraduate to graduate) и позицию «сначала источники»; уроки extrasensory называют видео лекции как исходный
+    материал (23 из 24) и заканчиваются подписью с сырым транскриптом, дисклеймер «авторская система» — в 15; у uap один первичный
+    PDF — доклад 2018 года об антигравитации. Спецификация планирует поле evidence_policy (source_first, author_model, mixed),
+    которое сделало бы это явным.'
+  members:
+  - finding: courses-hub:f-courseinv-embedded-stated-level
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:364-365
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:364-365
+  - finding: courses-hub:f-courseinv-extrasensory-source-lines
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:110
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:110
+  - finding: courses-hub:f-courseinv-extrasensory-transcript-origin
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:140
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:140
+  - finding: courses-hub:f-courseinv-extrasensory-disclaimer
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:139
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:139
+  - finding: courses-hub:f-courseinv-uap-primary-pdf
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:296
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:296
+  - finding: courses-hub:f-cfspec-evidence-policy-field
+    relation: qualifies
+    note_en: planned field, docs/COURSE_FORMAT_SPEC.md:203
+    note_ru: планируемое поле, docs/COURSE_FORMAT_SPEC.md:203
+  notes_en: 'kind: basis · documents: 2 · strength: direct quotes, counts from the inventory · basis: own-data, own-text ·
+    counter: none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: basis · документов: 2 · сила: direct quotes, counts from the inventory · основание: own-data, own-text ·
+    против: none · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: 'Holds: every element stands at its locator. ''Only partly declared'' rests on the inventory showing level and
+      evidence_posture only in embedded''s course.yaml.'
+    notes_ru: 'Верно: каждый элемент стоит по локатору. «Объявлено лишь отчасти» опирается на то, что level и evidence_posture
+      есть только в course.yaml embedded.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-extrasensory-psi-library-meets-research
+  claim_en: The extrasensory course stores a primary psi library (ESP/Zener/ganzfeld, historical psychical research, Stargate
+    remote viewing, PEAR random-number psychokinesis, police psychics), including Rhine 1934, Bem and Honorton 1994, Jahn
+    1982, Puthoff and Targ 1976 and three evaluation documents on remote viewing; the research hub records percipient and
+    psi reports as hypothesis generation only and the psi literature as contested. The hub documents do not say how the lessons
+    use the library.
+  claim_ru: Курс extrasensory хранит первичную библиотеку по пси (ESP/Зенер/ганцфельд, историческое психическое исследование,
+    удалённое видение Stargate, PEAR — генераторы случайных чисел и психокинез, полицейские экстрасенсы), включая Rhine 1934,
+    Bem и Honorton 1994, Jahn 1982, Puthoff и Targ 1976 и три оценки удалённого видения; хаб исследований считает отчёты перципиентов
+    и пси лишь порождением гипотез, а литературу о пси — спорной. Как уроки используют библиотеку, документы хаба не говорят.
+  members:
+  - finding: courses-hub:f-courseinv-extrasensory-research-library
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:306
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:306
+  - finding: courses-hub:f-courseinv-library-named-works
+    relation: supports
+    note_en: file names, docs/COURSE_FORMAT_INVENTORY.md:318-331
+    note_ru: имена файлов, docs/COURSE_FORMAT_INVENTORY.md:318-331
+  - finding: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: qualifies
+    note_en: 'research hub claim: hypothesis generation only'
+    note_ru: 'утверждение хаба исследований: только порождение гипотез'
+  - finding: research-hub:c-anomalous-anticipation-psi-effects-contested
+    relation: qualifies
+    note_en: 'research hub claim: psi effects contested by preregistered replications'
+    note_ru: 'утверждение хаба исследований: эффекты пси оспорены предрегистрированными репликациями'
+  notes_en: 'kind: chain to research · documents: 1 document + research-hub · strength: topic link only: the inventory lists
+    file names, states no result · basis: own-data (file inventory) · counter: none recorded · record_status: stated (self-check
+    pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: chain to research · документов: 1 document + research-hub · сила: topic link only: the inventory lists file
+    names, states no result · основание: own-data (file inventory) · против: none recorded · record_status: stated (самопроверка
+    pass, agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: Holds as a topic link. The inventory names works by file name only; whether the evaluations are critical or favourable
+      is not stated in the hub and is not claimed here.
+    notes_ru: Верно как тематическая связь. Инвентаризация называет работы только по именам файлов; критичны ли оценки или
+      благоприятны, хаб не говорит, и здесь это не утверждается.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701
+- id: c-uap-course-frames-material-as-claims
+  claim_en: The UAP course frames its material as claims and hypotheses (lecture titles 'Inertial and Reactionless Drive Claims',
+    'Subsystem Hypotheses'; a lab on Musha/Honda and Biefeld-Brown) and keeps one primary source, a 2018 anti-gravity talk;
+    the related research study likewise records its archive material as claims without validating them.
+  claim_ru: Курс UAP подаёт материал как заявления и гипотезы (лекции «Inertial and Reactionless Drive Claims», «Subsystem
+    Hypotheses»; лабораторная по Musha/Honda и Biefeld-Brown) и хранит один первичный источник — доклад 2018 года об антигравитации;
+    связанное исследование так же записывает архивные материалы как заявления, не проверяя их.
+  members:
+  - finding: courses-hub:f-courseinv-uap-claims-framing
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:195-203
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:195-203
+  - finding: courses-hub:f-courseinv-uap-primary-pdf
+    relation: supports
+    note_en: docs/COURSE_FORMAT_INVENTORY.md:296
+    note_ru: docs/COURSE_FORMAT_INVENTORY.md:296
+  - finding: uap-reverse-engineering:p-archives-record-not-validate
+    relation: qualifies
+    note_en: 'study premise: archives record claims, do not validate'
+    note_ru: 'посылка исследования: архивы записывают заявления, не проверяя'
+  notes_en: 'kind: chain to research · documents: 1 document + uap-reverse-engineering · strength: titles only; the lecture
+    texts are not extracted · basis: own-data (titles) · counter: none recorded · record_status: stated (self-check pass,
+    agent:opus:run-courses-hub-0702) · evidence_level: E1'
+  notes_ru: 'вид: chain to research · документов: 1 document + uap-reverse-engineering · сила: titles only; the lecture texts
+    are not extracted · основание: own-data (titles) · против: none recorded · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0702)
+    · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-courses-hub-0702
+    verified_at: '2026-12-13'
+    notes: Holds for titles. Whether the lecture texts keep the 'claims' framing is for the course batches.
+    notes_ru: Верно для названий. Сохраняют ли тексты лекций подачу «заявлений» — дело батчей курса.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-courses-hub-0701

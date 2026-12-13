@@ -1,0 +1,1271 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-cfspec-draft-status
+  claim_en: The spec labels itself a draft proposal, not an adopted standard, and says tools must not be built on it nor courses
+    migrated until the portfolio owner decides.
+  claim_ru: Спецификация называет себя черновиком-предложением, а не принятым стандартом, и запрещает строить на ней инструменты
+    и мигрировать курсы до решения владельца портфеля.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:3
+    quote: ЧЕРНОВИК, НЕ ПРИНЯТЫЙ СТАНДАРТ
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:5
+    quote: Этот документ — **предложение**, а не действующий стандарт.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:6
+    quote: и мигрировать курсы **нельзя** до решения владельца портфеля.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-owner-overrides
+  claim_en: 'A banner lists three parts the owner''s notes cancelled: the front-matter contract (section C), everything about
+    the bilingual mode, and the artifact taxonomy.'
+  claim_ru: 'Баннер перечисляет три части, отменённые замечаниями владельца: контракт front-matter (§C), всё про режим bilingual
+    и таксономию артефактов.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:8
+    quote: '**Разделы, отменённые замечаниями владельца**'
+    relation: supports
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:13
+    quote: Front-matter нет ни в одном из 398 `content.md` портфеля
+    relation: supports
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:14
+    quote: Режим решено не чинить, а удалить; единственный разрешённый — `separate_files`
+    relation: supports
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:15
+    quote: 'а этих сущностей не должно быть: только урок и домашнее задание'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-open-fork
+  claim_en: 'The banner names an unresolved fork on which the whole document''s usefulness depends: either the repository
+    becomes arcanum12th-native with automatic export, or GitHub stays a writing venue and export and editing are done by hand
+    on the platform; in the second case only a minimal standard is needed, to stop closed material leaking.'
+  claim_ru: 'Баннер называет нерешённую развилку, от которой зависит нужность всего документа: репозиторий становится arcanum12th-native
+    с автоматической выгрузкой либо GitHub остаётся площадкой для написания, а выгрузка и правка идут руками на платформе;
+    во втором случае нужен минимальный стандарт - только чтобы не утекало закрытое.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:17
+    quote: Нерешённая развилка, от которой зависит нужность всего документа
+    relation: supports
+  - source: owner-notes-reconciliation
+    locator: docs/COURSE_FORMAT_SPEC.md:19
+    quote: случае стандарт нужен в минимальном виде — только чтобы не утекало закрытое.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-wrong-premises
+  claim_en: 'The banner admits two premises of the design turned out wrong: the ''three incompatible navigation conventions''
+    are in fact two plus absence, and ''there is no standard'' is wrong because the base 10-12 YAML keys match 100 % across
+    all courses and levels.'
+  claim_ru: 'Баннер признаёт, что две предпосылки дизайна оказались неверны: «три несовместимые конвенции навигации» - фактически
+    две плюс отсутствие, а «стандарта нет» неверно, так как базовые 10-12 ключей YAML совпадают на 100 % по всем курсам и
+    уровням.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: census-docs
+    locator: docs/COURSE_FORMAT_SPEC.md:23
+    quote: «три несовместимые конвенции навигации» — фактически две плюс отсутствие
+    relation: supports
+  - source: census-docs
+    locator: docs/COURSE_FORMAT_SPEC.md:24
+    quote: базовые 10–12 ключей YAML совпадают на 100 % по всем курсам и всем четырём уровням,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-nav-count-inconsistent
+  claim_en: The same file says both that there are two navigation conventions plus absence (banner) and that there are three
+    incompatible conventions (section 0.3); the banner flags the premise as wrong but the body was not corrected.
+  claim_ru: Один и тот же файл говорит и что конвенций навигации две плюс отсутствие (баннер), и что их три несовместимых
+    (§0.3); баннер помечает предпосылку неверной, но тело не исправлено.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:23
+    quote: «три несовместимые конвенции навигации» — фактически две плюс отсутствие
+    relation: undermines
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:63
+    quote: '**Навигация — три несовместимые конвенции:**'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-poc-quarantine
+  claim_en: 'The proof-of-concept linter built from this spec is declared quarantine, not a tool: not to be connected to CI
+    or used as a gate.'
+  claim_ru: 'Прототип линтера по этой спецификации объявлен карантином, а не инструментом: не подключать к CI и не использовать
+    как гейт.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:27
+    quote: карантин,
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:28
+    quote: не инструмент. Не подключать к CI и не использовать как гейт.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-basis-three-courses
+  claim_en: The spec was prepared on 2026-09-06 from reconnaissance of three downloaded courses (embedded systems, UAP reverse
+    engineering, extrasensory) and the CLI sources, although it is titled as one format for the ASRP courses; the other twelve
+    are planned for a later stage.
+  claim_ru: Спецификация подготовлена 2026-09-06 по разведке трёх выкачанных курсов (embedded, UAP reverse engineering, extrasensory)
+    и исходников CLI, хотя названа единым форматом курсов ASRP; остальные двенадцать запланированы на более поздний этап.
+  type: observation
+  polarity: positive
+  scope_en: Three of 15 course repositories were inspected
+  scope_ru: Осмотрено три из 15 репозиториев курсов
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:30
+    quote: Спецификация подготовлена 2026-09-06 на основе разведки трёх выкачанных курсов
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:938
+    quote: '### Этап 2 — остальные 12 курсов (по 1–2 дня на курс, параллельно)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-course-yaml-drift
+  claim_en: 'In the three courses the course.yaml files differ: one has a non-UUID placeholder id (''pending-platform-course-id''),
+    the title of one mixes EN and RU in 190 characters and another runs to 380 characters, and only the embedded course has
+    the keys level and evidence_posture.'
+  claim_ru: 'В трёх курсах course.yaml различаются: у одного id - не UUID, а плейсхолдер «pending-platform-course-id», заголовок
+    одного смешивает EN и RU в 190 символах, у другого достигает 380 символов, а ключи level и evidence_posture есть только
+    у embedded.'
+  type: observation
+  polarity: negative
+  scope_en: Three courses only
+  scope_ru: Только три курса
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:43
+    quote: '**`pending-platform-course-id`** (не UUID)'
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:46
+    quote: '**EN / RU в одной строке, 190 симв.**'
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:46
+    quote: '**RU, 380 симв.**'
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:49
+    quote: '**есть** | нет | нет | явный ad-hoc'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-core-keys-match
+  claim_en: 'A point in the document''s favour: the base 10-12 YAML keys are reported identical across all courses and all
+    four levels, and the three course.yaml files share the common keys (type, default_language, content_root, status, active).'
+  claim_ru: 'В пользу документа: базовые 10-12 ключей YAML названы совпадающими во всех курсах и на всех четырёх уровнях,
+    а три course.yaml имеют общие ключи (type, default_language, content_root, status, active).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: census-docs
+    locator: docs/COURSE_FORMAT_SPEC.md:24
+    quote: базовые 10–12 ключей YAML совпадают на 100 % по всем курсам и всем четырём уровням,
+    relation: supports
+  - source: census-docs
+    locator: docs/COURSE_FORMAT_SPEC.md:48
+    quote: '`default_language`, `content_root`, `status`, `active` | ru / modules / draft / true | то же | то же | общее'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-written-vs-planned
+  claim_en: 'Written versus planned: in the inspected courses every lesson status is draft (88 lessons counted); review and
+    published statuses are used by nobody.'
+  claim_ru: 'Написано и запланировано: в осмотренных курсах у всех уроков статус draft (посчитано 88); review и published
+    не использует никто.'
+  type: observation
+  polarity: negative
+  scope_en: Three courses; counts as printed
+  scope_ru: Три курса; числа как напечатаны
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:58
+    quote: '`status`: только `draft` (88) — `review/published` никто не использует.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Quote says only ''status: only draft (88)'' under the module.yaml / lesson.yaml heading; it does not say the 88
+      are lessons (could be modules plus lessons). Claim ''every lesson status is draft (88 lessons counted)'' says more than
+      the text.'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-gaps-in-embedded
+  claim_en: In the embedded-systems course 23 lessons (modules 06-12) have no lesson.yaml, modules 14-15 have no content.md,
+    and 8 modules use a legacy module.yaml form.
+  claim_ru: В курсе embedded 23 урока (модули 06-12) без lesson.yaml, у модулей 14-15 нет content.md, а 8 модулей используют
+    легаси-форму module.yaml.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:54
+    quote: 23 урока (модули 06–12) **без lesson.yaml**. Модули 14–15 без `content.md`.
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:54
+    quote: 8 модулей (06–13) — легаси
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-no-frontmatter
+  claim_en: The inspection found no YAML front-matter in about 500 markdown files; all metadata sits in sidecar YAML files.
+  claim_ru: Осмотр не нашёл YAML front-matter ни в одном из примерно 500 md-файлов; все метаданные лежат в sidecar-YAML.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:62
+    quote: '**YAML front-matter: 0 из ~500 md-файлов.** Все метаданные — в sidecar-YAML.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-content-size-media
+  claim_en: 'Reported content facts: embedded lessons have a median of 95 KB (range 50-156 KB), uap about 9.6 KB, extrasensory
+    about 16 KB; lessons contain no images (0 image links) and all graphics are mermaid diagrams in 160 files.'
+  claim_ru: 'Названные факты о контенте: медиана урока embedded 95 КБ (50-156 КБ), uap около 9,6 КБ, extrasensory около 16
+    КБ; в уроках нет картинок (0 ссылок на изображения), вся графика - mermaid-диаграммы в 160 файлах.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:69
+    quote: 'Размер урока: embedded медиана **95 КБ** (50–156 КБ), uap ~9.6 КБ, extrasensory ~16 КБ.'
+    relation: supports
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:71
+    quote: Картинок в уроках **нет** (0 `![]()`). Вся графика — mermaid (160 файлов).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-binaries
+  claim_en: The inspected repositories hold 79 PDFs of which only one is in Git LFS (162 MB); the other ~285 MB are ordinary
+    git blobs.
+  claim_ru: В осмотренных репозиториях 79 PDF, из них в Git LFS только один (162 МБ); остальные ~285 МБ - обычные git-блобы.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:72
+    quote: 'Бинарники: 79 PDF, в LFS **1** (162 МБ); остальные ~285 МБ — обычные git-блобы.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-stale-badges
+  claim_en: README badges carry hard-coded counts (modules-15, lessons-52) and one lectures README is a stub with an outdated
+    counter.
+  claim_ru: README-бейджи содержат захардкоженные числа (modules-15, lessons-52), а один lectures/README.md - заглушка с устаревшим
+    счётчиком.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: inventory-doc
+    locator: docs/COURSE_FORMAT_SPEC.md:73
+    quote: README-бейджи с захардкоженными числами (`modules-15`, `lessons-52`)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-tools-limits
+  claim_en: The existing arcanum12th-cli is described as alive but unable to validate JSON Schema, check links, anchors or
+    assets; the course-kit validator parses YAML with regexes so its schemas are not applied; the cli folder is empty in all
+    three courses.
+  claim_ru: Существующий arcanum12th-cli назван живым, но не умеющим валидировать JSON Schema и проверять ссылки, якоря и
+    ассеты; валидатор course-kit разбирает YAML регулярками, поэтому его схемы не применяются; каталог cli пуст во всех трёх
+    курсах.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code
+    locator: docs/COURSE_FORMAT_SPEC.md:77
+    quote: '**Не умеет:** JSON-Schema-валидацию, проверку ссылок/якорей/ассетов'
+    relation: supports
+  - source: arcanum-cli-code
+    locator: docs/COURSE_FORMAT_SPEC.md:78
+    quote: схемы **не применяются**
+    relation: supports
+  - source: arcanum-cli-code
+    locator: docs/COURSE_FORMAT_SPEC.md:77
+    quote: '**пустой каталог**'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-layout-vs-owner
+  claim_en: The proposed layout (A.1) defines tracks for labs, exams and projects, while the banner says the owner's notes
+    allow only lessons and homework, with no labs, exams, lectures or projects.
+  claim_ru: Предложенная структура (A.1) определяет треки лаб, экзаменов и проектов, тогда как баннер говорит, что по замечаниям
+    владельца допустимы только уроки и домашние задания, без лаб, экзаменов, лекций и проектов.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:111
+    quote: │   ├── labs/      LAB-NN-<slug>.md
+    relation: undermines
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:15
+    quote: 'а этих сущностей не должно быть: только урок и домашнее задание'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-bilingual-vs-owner
+  claim_en: The schema enum and example still use the bilingual content mode that the banner says is to be deleted.
+  claim_ru: Перечисление в схеме и пример всё ещё используют режим bilingual, который по баннеру подлежит удалению.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:278
+    quote: '"content_mode": { "enum": ["bilingual","single_language","platform_translated","separate_files"] },'
+    relation: undermines
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:14
+    quote: Режим решено не чинить, а удалить; единственный разрешённый — `separate_files`
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed. The example at line 319 (content_mode: bilingual) also supports the word example; not among the quotes.'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-evidence-policy-field
+  claim_en: The proposed course schema adds an optional pedagogy block with an evidence_policy (source_first, author_model
+    or mixed), a safety_note text and outcomes list, and labs get a safety_class (theory-only, home, supervised); these are
+    planned fields, and the spec makes no claim about health, abilities or results of any course.
+  claim_ru: Предложенная схема курса добавляет необязательный блок pedagogy с evidence_policy (source_first, author_model
+    или mixed), текстом safety_note и списком outcomes, а лабы получают safety_class (theory-only, home, supervised); это
+    планируемые поля, и спецификация не делает утверждений о влиянии какого-либо курса на здоровье, способности или результаты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:203
+    quote: '"evidence_policy": { "enum": ["source_first","author_model","mixed"] },'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:204
+    quote: '"safety_note": { "$ref": "#/$defs/i18nText" } } },'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:412
+    quote: '`safety_class: theory-only \| home \| supervised`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-sidecar-identity
+  claim_en: 'Design rule: identity lives in sidecar YAML, not in content.md front-matter, because a publish write-back of
+    remote_id into front-matter would change author text and break diffs; flat documents use inline front-matter instead.'
+  claim_ru: 'Правило дизайна: идентичность хранится в sidecar-YAML, а не во front-matter content.md, потому что запись remote_id
+    после публикации во front-matter меняла бы авторский текст и ломала diff; плоские документы вместо этого используют inline
+    front-matter.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:127
+    quote: '**Идентичность — в sidecar-YAML, не во front-matter `content.md`.**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:127
+    quote: Для плоских документов `tracks/*` и `knowledge/**` — inline front-matter
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-linter-scope
+  claim_en: The planned linter classifies rules as error (exit 1) or warn (error under --strict) and has rule families CRS0xx
+    to CRS9xx (schemas, identity, links and assets, indexes, stubs and size, numbering, language, binaries, headings, service
+    blocks); none of it is reported as built.
+  claim_ru: Планируемый линтер делит правила на error (exit 1) и warn (при --strict - error) и имеет семейства правил CRS0xx-CRS9xx
+    (схемы, идентичность, ссылки и ассеты, оглавления, заглушки и размер, нумерация, язык, бинарники, заголовки, служебные
+    блоки); ничто из этого не названо построенным.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:431
+    quote: 'Уровни: **E** = error (exit 1), **W** = warn (при `--strict` → error).'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:435
+    quote: '### CRS0xx — схемы и файлы'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim 'none of it is reported as built' conflicts with the banner (line 27), which says a proof-of-concept linter
+      exists, in quarantine. Reword to 'a proof of concept exists in quarantine; the full rule set is a plan'.
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-build-principles
+  claim_en: 'Pipeline principles: the source is the single source of truth and dist/ is not committed; stripping only by explicit
+    markers; service blocks generated, not written; normalisation must be idempotent, to be checked by rule CRS906 in CI.'
+  claim_ru: 'Принципы пайплайна: исходник - единственный источник правды, dist/ не коммитится; вырезание только по явным маркерам;
+    служебные блоки генерируются, а не пишутся; нормализация должна быть идемпотентной, проверка правилом CRS906 в CI.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:590
+    quote: '**Исходник — единственный источник правды.**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:593
+    quote: '**Идемпотентность:** `normalize(normalize(doc)) == normalize(doc)`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-goal-no-red
+  claim_en: 'Stated goal of the rollout: all 15 courses without a period when everything is red and without stopping authors;
+    method: all rules start as warn, a committed baseline lets only new findings fail, and stricter rules apply per entity
+    when its status moves to review.'
+  claim_ru: 'Заявленная цель внедрения: 15 курсов без периода «всё красное» и без остановки авторов; способ: все правила стартуют
+    как warn, закоммиченный baseline роняет сборку только на новых замечаниях, а более строгие правила включаются по сущности
+    при переводе в review.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:915
+    quote: Цель — 15 курсов без периода «всё красное» и без остановки авторов.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:942
+    quote: '**Правило «статус вместо ошибки»**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim ''all rules start as warn'' is contradicted by Stage 0 step 3 (line 921): CRS0xx, CRS902, CRS701, CRS705
+      start as error. The baseline method (line 940) is also not in the quoted evidence. Needs rewording and an extra quote.'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-time-estimates
+  claim_en: 'Planned effort estimates: stage 0 infrastructure one week with no course changes, stage 1 three pilots in one
+    to two weeks, stage 2 the other twelve courses one to two days each.'
+  claim_ru: 'Плановые оценки трудозатрат: этап 0 (инфраструктура) - одна неделя без изменений в курсах, этап 1 (три пилота)
+    - одна-две недели, этап 2 - остальные двенадцать курсов по одному-два дня на курс.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:917
+    quote: '### Этап 0 — инфраструктура (1 неделя, без изменений в курсах)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:924
+    quote: '### Этап 1 — три пилота, 1–2 недели'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:938
+    quote: '### Этап 2 — остальные 12 курсов (по 1–2 дня на курс, параллельно)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-stage3-criterion
+  claim_en: Tightening (stage 3) is to start only when the hub status report shows 0 errors in soft mode for all 15 courses.
+  claim_ru: Ужесточение (этап 3) должно начаться только когда отчёт HUB_STATUS покажет 0 ошибок в мягком режиме у всех 15
+    курсов.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:944
+    quote: '### Этап 3 — ужесточение (когда `HUB_STATUS` показывает 0 errors в soft-режиме у всех 15)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-lfs-risk
+  claim_en: 'The spec records a risk of its own plan: migrating PDFs to Git LFS rewrites the history of private repositories
+    and needs a separate agreed force-push.'
+  claim_ru: 'Спецификация фиксирует риск собственного плана: перенос PDF в Git LFS переписывает историю приватных репозиториев
+    и требует отдельного согласованного force-push.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:962
+    quote: '`git lfs migrate` переписывает историю приватных репо'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:934
+    quote: история перепишется
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02
+- id: f-cfspec-subjective-rules
+  claim_en: 'The spec limits its own linter: the Runglish rule (CRS603) and the external-links rule (CRS208) are kept as warnings
+    after a month of stability and never made errors, because they are subjective or unstable.'
+  claim_ru: 'Спецификация ограничивает собственный линтер: правила Runglish (CRS603) и внешних ссылок (CRS208) остаются предупреждениями
+    после месяца стабильности и не переводятся в ошибки, так как субъективны или нестабильны.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/COURSE_FORMAT_SPEC.md:955
+    quote: в error не переводятся (субъективны/нестабильны)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-02
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-06'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b02

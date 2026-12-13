@@ -1,0 +1,452 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-hubreadme-purpose
+  claim_en: 'The README describes the hub as an aggregator of the organisation''s course repositories as git submodules, modelled
+    on the research hub: one hub repository instead of 15 separate submodule entries in the memory repository.'
+  claim_ru: 'README описывает хаб как агрегатор course-репозиториев организации в виде git submodules по образцу хаба исследований:
+    один хаб-репозиторий вместо 15 отдельных записей submodule в репозитории памяти.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:6
+    quote: агрегатор course-репозиториев организации как git submodules
+    relation: supports
+  - source: self
+    locator: README.md:7
+    quote: один хаб-репо вместо 15 отдельных submodule-записей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-fifteen-courses
+  claim_en: The README lists 15 course folders under courses/, each mapped to one course repository (for example extrasensory
+    to the Extrasensory Course and uap-reverse-engineering to the UAP Reverse Engineering Course).
+  claim_ru: README перечисляет 15 папок курсов в courses/, каждая сопоставлена одному репозиторию курса (например, extrasensory
+    — курсу по экстрасенсорике, uap-reverse-engineering — курсу по обратной инженерии НЛО).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:16
+    quote: ai-agents/ → ai-agents-course
+    relation: supports
+  - source: self
+    locator: README.md:30
+    quote: uap-reverse-engineering/ → ASRP_UAP_Reverse_Engineering_Course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-private-no-clone
+  claim_en: The README says all 15 course repositories are private and are attached as gitlinks with update = none, so no
+    bytes are cloned; each course is initialised on demand.
+  claim_ru: README сообщает, что все 15 репозиториев курсов приватные и подключены как gitlink с update = none, то есть байты
+    не клонируются; каждый курс инициализируется по запросу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:33
+    quote: Все 15 репо — приватные
+    relation: supports
+  - source: self
+    locator: README.md:34
+    quote: инициализация точечная
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-extrasensory-size
+  claim_en: The README flags the extrasensory course repository as large (about 284 MB) and set to update = none.
+  claim_ru: README помечает репозиторий курса по экстрасенсорике как крупный (около 284 МБ) с update = none.
+  type: observation
+  polarity: positive
+  scope_en: Size as printed in the README; the inventory (docs/COURSE_FORMAT_INVENTORY.md) gives a pack of 282.8 MiB.
+  scope_ru: Размер как напечатан в README; инвентаризация (docs/COURSE_FORMAT_INVENTORY.md) даёт pack 282,8 МиБ.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:22
+    quote: ~284 MB, update=none
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-outside-hub
+  claim_en: 'Two items are deliberately kept outside the hub: TARO (a tarot-card reference) and asrp-courses (an aggregator
+    catalogue whose content versus tooling status the README says is not established).'
+  claim_ru: 'Два элемента намеренно оставлены вне хаба: TARO (справочник по картам таро) и asrp-courses (каталог-агрегатор,
+    статус которого — контент или тулинг — по словам README, не выяснен).'
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:37
+    quote: (агрегатор-каталог, статус контент/тулинг не выяснен)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-no-course-claims
+  claim_en: The README describes only how the courses are aggregated; it states no learning goal, content summary, effect
+    on health or abilities, or result for any of the 15 courses.
+  claim_ru: README описывает только способ агрегации курсов; он не называет ни цели обучения, ни содержания, ни влияния на
+    здоровье или способности, ни результата ни для одного из 15 курсов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:6
+    quote: Хаб курсов ASRP / школы 12thArcanum — агрегатор course-репозиториев организации как git submodules
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Absence claim; verified by reading the whole README (51 lines): no goal, content summary, effect or result is
+      stated. The quote only anchors the purpose line.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-mount-and-passport
+  claim_en: The README passport gives the hub status active and classification INTERNAL, and says the hub is mounted in the
+    memory repository as a submodule at sources/courses-hub.
+  claim_ru: Паспорт в README указывает статус хаба active и классификацию INTERNAL и сообщает, что хаб подключён к репозиторию
+    памяти субмодулем в sources/courses-hub.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:4
+    quote: status `active` · classification `INTERNAL`
+    relation: supports
+  - source: self
+    locator: README.md:9
+    quote: Подключается к `asrp.memory` субмодулем под `sources/courses-hub/`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-coursekit-validation
+  claim_en: The README says course directories are validated with course-kit, installed from git, and gives the install commands.
+  claim_ru: README сообщает, что каталоги курсов проверяются с помощью course-kit, устанавливаемого из git, и приводит команды
+    установки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:42
+    quote: Course directories are validated with `course-kit`
+    relation: supports
+  - source: self
+    locator: README.md:45
+    quote: pip install "coursekit @ git+https://github.com/AdvancedScientificResearchProjects/course-kit.git"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-validation-limits
+  claim_en: 'The validation script skips courses that are not checked out and v1 courses (without schema_version: 2), so by
+    its own description it checks only checked-out v2 courses.'
+  claim_ru: 'Скрипт проверки пропускает курсы, которые не выгружены, и курсы v1 (без schema_version: 2), так что по собственному
+    описанию он проверяет только выгруженные курсы v2.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:49
+    quote: It skips courses that are not checked out
+    relation: supports
+  - source: self
+    locator: README.md:49
+    quote: 'v1 courses (no `schema_version: 2`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''checks only checked-out v2 courses'' is a direct consequence of the two skip rules in line 49; it also fails
+      on course-kit errors in those.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-hubreadme-ci-down
+  claim_en: The README says CI is currently down organisation-wide, so the local pre-commit hook is the gate, and the GitHub
+    Actions version is parked in docs/ci/validate.yml until the token has the workflow scope.
+  claim_ru: README сообщает, что CI сейчас не работает во всей организации, поэтому воротами служит локальный хук pre-commit,
+    а версия для GitHub Actions припаркована в docs/ci/validate.yml до получения токеном права workflow.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:51
+    quote: CI is currently down org-wide, so the local hook is the gate
+    relation: supports
+  - source: self
+    locator: README.md:51
+    quote: a parked GitHub Actions version
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

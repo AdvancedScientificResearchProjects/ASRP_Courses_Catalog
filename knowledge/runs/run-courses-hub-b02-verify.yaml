@@ -1,0 +1,27 @@
+run_id: run-courses-hub-b02-verify
+date: '2026-12-13'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/COURSE_FORMAT_SPEC.md
+  findings_checked: 27
+  passed: 24
+  failed: 3
+  failed_ids:
+  - f-cfspec-written-vs-planned
+  - f-cfspec-linter-scope
+  - f-cfspec-goal-no-red
+  promoted_core: 0
+notes: 'No personal data, prices or contract terms found. Document record rests_on
+  still lists f-cfspec-goal-no-red, which failed. Core candidates (not promoted: checker
+  K12 demands falsifiability fields): f-cfspec-draft-status, f-cfspec-owner-overrides,
+  f-cfspec-open-fork, f-cfspec-basis-three-courses.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b02-course-format-spec.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b02-course-format-spec.yaml
+  sha256: n/a

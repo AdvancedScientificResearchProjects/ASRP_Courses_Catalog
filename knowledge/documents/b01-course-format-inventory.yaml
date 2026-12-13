@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-course-format-inventory
+  path: docs/COURSE_FORMAT_INVENTORY.md
+  title_en: 'Inventory of three courses: facts and figures'
+  title_ru: 'Инвентаризация трёх курсов ASRP: факты и цифры'
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: 'A dated audit (2026-09-06) of three of the 15 courses shows what is written and what is only scaffolded: embedded-systems
+    has full lessons but stub assessment layers, uap has written lectures and labs, extrasensory is built from lecture transcripts
+    around a large stored research library.'
+  thesis_ru: 'Датированный аудит (2026-09-06) трёх из 15 курсов показывает, что написано, а что лишь обозначено: у embedded-systems
+    есть полные уроки, но заглушки оцениваемых слоёв, у uap написаны лекции и лабораторные, extrasensory построен на транскриптах
+    лекций вокруг большой хранимой библиотеки исследований.'
+  rests_on:
+  - finding: f-courseinv-scope-three-courses
+    relation: qualifies
+  - finding: f-courseinv-embedded-syllabus-gap
+    relation: supports
+  - finding: f-courseinv-embedded-planned-layers
+    relation: supports
+  - finding: f-courseinv-uap-written-layers
+    relation: supports
+  - finding: f-courseinv-extrasensory-source-lines
+    relation: supports
+  - finding: f-courseinv-extrasensory-transcript-origin
+    relation: supports
+  - finding: f-courseinv-extrasensory-research-library
+    relation: supports
+  - finding: f-courseinv-extrasensory-text-vs-library
+    relation: supports
+  - finding: f-courseinv-no-stubs-no-todo
+    relation: supports
+  - finding: f-courseinv-all-draft
+    relation: qualifies
+  source_base_en: The author's own counts and file inspection of three course repositories at pinned commits; the figures
+    are reproducible by anyone with the repositories but no script or output is stored here. It names a few works only through
+    file names (psi literature, an anti-gravity talk) and cites its own companion spec; it does not retell any study's results.
+  source_base_ru: Собственные подсчёты и осмотр файлов трёх репозиториев курсов на закреплённых коммитах; цифры воспроизводимы
+    при наличии репозиториев, но скрипта и вывода здесь нет. Несколько работ названо только именами файлов (литература по
+    пси, доклад об антигравитации) и упомянуто собственное сопроводительное описание; результаты исследований не пересказываются.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/COURSE_FORMAT_SPEC.md
+    relation: cites
+    note_en: The inventory is the factual base for this spec (line 4).
+    note_ru: Инвентаризация служит фактической базой для этой спецификации (строка 4).
+    evidence: docs/COURSE_FORMAT_INVENTORY.md:4
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-courseinv-library-named-works
+    note_en: The inventory only lists psi and remote-viewing works held in the extrasensory library by file name; it states
+      no result, so the link is by topic and not a retelling.
+    note_ru: Инвентаризация лишь перечисляет по именам файлов работы по пси и удалённому видению в библиотеке extrasensory;
+      результатов она не заявляет, поэтому связь тематическая, а не пересказ.
+  links_other_hubs:
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: Audited as one of three courses (structure, sources, size).
+    note_ru: Проверен как один из трёх курсов (структура, источники, размер).
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: Audited as one of three courses.
+    note_ru: Проверен как один из трёх курсов.
+  - target: 'course: embedded-systems-programming-course'
+    relation: mentions
+    note_en: Audited as one of three courses.
+    note_ru: Проверен как один из трёх курсов.
+  open_questions_en:
+  - The inventory is dated 2026-09-06 and the pins may have moved since (metadata.yaml says last_updated 2026-11-19); are
+    the counts still current?
+  - What the extrasensory disclaimer (15 of 24 lessons), the 'scientific context' note and the lesson claims say in full;
+    the course batches must read them.
+  - What the three named remote-viewing evaluations conclude and how the course uses them.
+  open_questions_ru:
+  - 'Инвентаризация датирована 2026-09-06, закрепления могли сдвинуться (metadata.yaml: last_updated 2026-11-19); актуальны
+    ли числа?'
+  - Что полностью говорят дисклеймер extrasensory (15 из 24 уроков), примечание «научный контекст» и утверждения уроков; это
+    должны прочитать батчи курса.
+  - К чему приходят три названные оценки удалённого видения и как курс их использует.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

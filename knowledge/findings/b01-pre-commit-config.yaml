@@ -1,0 +1,137 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-precommit-purpose
+  claim_en: The config says it runs course-kit validate on the course directories changed in a commit.
+  claim_ru: Конфигурация сообщает, что запускает course-kit validate для каталогов курсов, изменённых в коммите.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: .pre-commit-config.yaml:2
+    quote: Runs course-kit validate on course directories changed in a commit.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-precommit-hook-definition
+  claim_en: 'The hook is local: it runs scripts/validate-changed-courses.sh on changed files matching ^courses/, passing file
+    names and running serially.'
+  claim_ru: 'Хук локальный: он запускает scripts/validate-changed-courses.sh для изменённых файлов, подходящих под ^courses/,
+    передавая имена файлов и работая последовательно.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: .pre-commit-config.yaml:4
+    quote: 'repo: local'
+    relation: supports
+  - source: self
+    locator: .pre-commit-config.yaml:8
+    quote: 'entry: scripts/validate-changed-courses.sh'
+    relation: supports
+  - source: self
+    locator: .pre-commit-config.yaml:10
+    quote: 'files: ^courses/'
+    relation: supports
+  - source: self
+    locator: .pre-commit-config.yaml:12
+    quote: 'require_serial: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01
+- id: f-precommit-install
+  claim_en: 'The config''s header gives the install step: pip install pre-commit && pre-commit install.'
+  claim_ru: 'Заголовок конфигурации указывает шаг установки: pip install pre-commit && pre-commit install.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: .pre-commit-config.yaml:1
+    quote: 'Install: pip install pre-commit && pre-commit install'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-01
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b01

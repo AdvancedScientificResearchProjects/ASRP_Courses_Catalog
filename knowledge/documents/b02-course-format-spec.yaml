@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-course-format-spec
+  path: docs/COURSE_FORMAT_SPEC.md
+  title_en: Unified course format for ASRP courses + linter + normalisation pipeline (draft specification)
+  title_ru: Единый формат курсов ASRP + линтер + пайплайн нормализации (черновик спецификации)
+  genre: reference
+  topic: course-tooling
+  thesis_en: 'A draft, not an adopted standard: a proposed common layout, JSON schemas, lint rules and a build/export pipeline
+    for the course repositories, grounded in reconnaissance of three courses and partly overridden by later owner notes.'
+  thesis_ru: 'Черновик, а не принятый стандарт: предложение общей структуры, JSON-схем, правил линтера и пайплайна build/export
+    для репозиториев курсов, основанное на разведке трёх курсов и частично отменённое позднейшими замечаниями владельца.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-cfspec-draft-status
+    relation: supports
+  - finding: f-cfspec-owner-overrides
+    relation: qualifies
+  - finding: f-cfspec-open-fork
+    relation: qualifies
+  - finding: f-cfspec-basis-three-courses
+    relation: supports
+  source_base_en: Technical engineering document in the Russian language, no English twin. It rests on the authors' own reconnaissance
+    of three course repositories and on CLI sources, cited by path rather than by reference; sibling hub documents (inventory,
+    census, owner notes) are linked. It cites no outside science and makes no claim about health, abilities or learning results.
+    Its own banner discloses that parts are cancelled and that two premises were wrong.
+  source_base_ru: Технический инженерный документ на русском языке, английского двойника нет. Опирается на собственную разведку
+    трёх репозиториев курсов и исходники CLI, указанные путями, а не ссылками; соседние документы хаба (инвентарь, перепись,
+    замечания владельца) даны ссылками. Внешней науки не цитирует и не делает утверждений о влиянии на здоровье, способности
+    или результаты обучения. Баннер сам раскрывает, что части отменены и две предпосылки оказались неверны.
+  links_internal:
+  - document: docs/COURSE_FORMAT_INVENTORY.md
+    relation: cites
+    note_en: Source of the course facts.
+    note_ru: Источник фактов о курсах.
+    evidence: docs/COURSE_FORMAT_SPEC.md:32
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc (not yet extracted): docs/OWNER_NOTES_RECONCILIATION.md'
+    relation: cites
+    note_en: Owner notes that cancel parts of this spec (named at docs/COURSE_FORMAT_SPEC.md:9); this hub file has no document
+      record yet, so the link is kept here and not in links_internal.
+    note_ru: Замечания владельца, отменяющие части спецификации (названы в docs/COURSE_FORMAT_SPEC.md:9); у этого файла хаба
+      ещё нет записи документа, поэтому связь хранится здесь, а не в links_internal.
+  - target: 'repository: arcanum12th-cli'
+    relation: mentions
+    note_en: Existing CLI the spec extends.
+    note_ru: Существующий CLI, который расширяет спецификация.
+  - target: 'course: embedded-systems-programming-course'
+    relation: mentions
+    note_en: One of three inspected courses.
+    note_ru: Один из трёх осмотренных курсов.
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: One of three inspected courses.
+    note_ru: Один из трёх осмотренных курсов.
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: One of three inspected courses.
+    note_ru: Один из трёх осмотренных курсов.
+  open_questions_en:
+  - Is the repository becoming arcanum12th-native (the open fork), and does any of this spec survive the owner notes?
+  - Confirm the course counts against the inventory and census documents (other batches).
+  open_questions_ru:
+  - Станет ли репозиторий arcanum12th-native (открытая развилка) и что из спецификации переживёт замечания владельца?
+  - Сверить числа по курсам с инвентарём и переписью (другие батчи).
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble] links_internal to docs/OWNER_NOTES_RECONCILIATION.md
+      moved to links_other_hubs: that hub file is not extracted yet (K18).'
+  as_of: '2026-09-06'
+  origin: agent:2026-12-13:run-courses-hub-b02
