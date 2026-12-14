@@ -47,6 +47,6 @@ For `own-text` and `own-data`, `proven` means only one thing: a verifier who is 
 
 - **Stated retellings.** 2555 findings retell a source the lesson names; the retold source was not opened, so they show what the course says, not what the source says.
 - **Open claims.** 5 of 63 claims do not hold as worded; the narrower wording is in `verification.notes`.
-- **Heads, not pins.** Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins. The hub's own September 2026 documents describe an older state.
+- **Heads, not pins.** Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins. The hub's own September 2026 documents describe an older state. Compared with the pins on 2026-12-14: 372 of 463 course files are identical, 70 are new (`guide/` folders), 21 changed (mostly course `README.md`); 338 of 8136 findings rest on the new or changed text.
 - **Prices.** No price is recorded. One course's source materials note that a price exists. `docs/MIGRATION_COST.md` measures cost as effort, not money.
 - **Legal and people questions.** Copyright, the publishing blocker, named companies and public persons go to the owner as notes, not into this corner.

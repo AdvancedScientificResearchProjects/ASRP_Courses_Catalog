@@ -32,7 +32,7 @@ Read every claim with these gaps in mind.
    - No finding is unchecked. The last 59 that were (batch x01, extrasensory module 1 lessons 0-1) were verified on 2026-12-14: 41 proven, 17 stated, 1 open.
    - 266 findings are `open`: 236 failed the semantic check and 30 passed it but were set open by their verifier.
    Two claims rest only on stated members (`c-courses-template-safety-rules-out-of-place`, `c-bodybuilding-cites-reviews-with-caveats`). Others rest on them for a key part. Older claim notes that call stated members "unverified" mean "verified, not promoted".
-3. **Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins.** The hub's own documents of September 2026 describe an older state (`c-hub-snapshots-predate-course-reads`). A count in a course claim is a count at the head that was read.
+3. **Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins.** The hub's own documents of September 2026 describe an older state (`c-hub-snapshots-predate-course-reads`). A count in a course claim is a count at the head that was read. Compared on 2026-12-14 with the pinned commits: of the 463 course files read, 372 are byte-identical at the pin, 70 do not exist at the pin (all in the newer `guide/` folders) and 21 differ (course `README.md` files and a few others). 231 findings rest on the 70 newer files; of the 111 findings on the 21 changed files, 107 have a quote that is not in the pinned text. So 338 of 8136 findings describe only the newer state; the lessons and the rest stand unchanged at the pins.
 4. **Privacy sweep.** The sweep of 2026-12-14 checked for e-mails, phone numbers, private names, prices and secrets. It found no e-mail, phone number, price or secret; the four batches merged later the same day were swept again with the same result. One first name inside a folder name in two source titles was replaced by a placeholder.
    - One course's source materials note that a course price exists. The price is not recorded.
    - A historical company contract sum appears in a public talk retold in the UAP course. It is not a course price.
@@ -162,7 +162,6 @@ Extrasensory and UAP hold 45% of all findings. Four courses (ai-agents, artifact
 ## What stays open / Что остаётся открытым
 - The 5 open claims above (4 from the first independent check, 1 from the second).
 - Claims resting wholly or partly on stated findings: `c-courses-template-safety-rules-out-of-place`, `c-courses-lean-on-asrp-studies-as-framework`, `c-bodybuilding-cites-reviews-with-caveats`, `c-extrasensory-unsourced-body-mechanisms` (the mechanisms), and `c-lessons-firmer-than-own-briefs` (the brief side). Their stated members passed verification; what is missing is opening the retold sources.
-- Whether the course heads read on 2026-12-13 match the hub pins.
 - Whether the studies the lessons cite say what the lessons say: Spoormaker 2006, Erlacher 2010, Rosa 1998, and the protein and volume meta-analyses. None was opened here.
 
 ## Not expressible / Невыразимо
