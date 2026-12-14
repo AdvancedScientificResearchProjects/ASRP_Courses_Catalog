@@ -1,39 +1,52 @@
 # Knowledge corner — courses hub
 
-Machine-readable knowledge of this repository under the ASRP knowledge standard 1.2 (content hub; `rules/knowledge-standard.md` §13 in asrp.memory). The hub aggregates 15 course repositories as submodules. The corner is meant to record, per course, the stated goal, the structure, what is written and what is only planned, claims about effects on health, abilities or results, the sources named, and links to ASRP research. The texts are the canon. This folder records what each text says, what it rests on and how it links to other texts and to research.
+This folder holds machine-readable knowledge about this repository. It follows the ASRP knowledge standard 1.2 for a content hub (`rules/knowledge-standard.md` §13 in asrp.memory).
 
-**State: partial.** 5 of the hub's 17 inventoried files are extracted and verified (batches b01–b02). The 12 other hub documents and all 15 course repositories are not extracted yet; `manifest.yaml` `not_extracted` lists each of them with its batch range.
+The hub aggregates 15 course repositories as submodules. For each course, the corner records:
+- the stated goal and the structure;
+- what is written and what is only planned;
+- claims about effects on health, abilities or results;
+- the sources named;
+- links to ASRP research.
+
+The texts are the canon. This folder records what each text says, what it rests on, and how it links to other texts and to research.
+
+**State: mostly extracted.** 463 documents have a record. Four batches (45 course files) were not extracted: b70 (tarot modules 4–5), and x04, x06 and x07 (extrasensory modules 3–4). `manifest.yaml` `not_extracted` lists each file.
 
 ## Contents
 
 | | |
 |---|---|
-| Document records (`documents/`) | 5 — README.md, metadata.yaml, .pre-commit-config.yaml, docs/COURSE_FORMAT_INVENTORY.md, docs/COURSE_FORMAT_SPEC.md |
-| Findings (`findings/`) | 80, core 0 and raw 80 (the verifiers named core candidates but did not promote them) |
-| Record status | proven 62 · stated 12 · open 6 |
-| Basis | own-data 35 · own-text 32 · study-text 13 |
-| Evidence level | E1 53 · E0 27 |
-| Sources (`sources.yaml`) | 18 (resolved 4 · probable 8 · unresolved 6) |
-| Hub claims (`claims.yaml`) | 18 (17 hold · 1 open). The map is in `hub.md` |
-| Runs (`runs/`) | extract 2 · semantic 2 |
+| Document records (`documents/`) | 463 (17 hub documents, 446 course documents) |
+| Findings (`findings/`) | 7799, of which 606 are core and 7193 raw |
+| Record status | proven 4949 · stated 2593 · open 257 · refuted 0 |
+| Basis | own-text 5073 · study-text 2502 · own-data 224 |
+| Evidence level | E1 2645 · E0 5154 |
+| Sources (`sources.yaml`) | 2015 after dedup, 2496 before (resolved 648 · probable 801 · unresolved 566) |
+| Claims (`claims.yaml`) | 62 (58 hold · 4 open). The map is in `hub.md` |
+| Runs (`runs/`) | 180 |
 
-Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory. It gives 0 errors. Research ids resolve with `--corners` (research-hub, uap-reverse-engineering).
+To check the corner, run `python3 tools/check_knowledge.py <this repo>` from asrp.memory. It reports 0 errors, both with and without `--corners` (research-hub, uap-reverse-engineering).
 
 ## How it was made
 
-1. **Writers** (agent runs `run-courses-hub-b01`, `-b02`) recorded findings with verbatim quotes and `path:line` locators, the sources each finding rests on, and one document record per file.
-2. **Independent verifiers** (`run-courses-hub-b01-verify`, `-b02-verify`, not the writers) checked each finding against its quote with a default-reject rule. Six findings failed. They are `open`, stay raw, and no document rests on them.
-3. **Assembly** used `run/assemble.py` unchanged. Two manual steps followed: one `links_internal` to a hub file that has no record yet was moved to `links_other_hubs`, and `not_extracted` was curated by hand. Then a privacy sweep ran and found no personal data, prices or contract terms.
-4. **Hub claims** (`claims.yaml`, writer `agent:opus:run-courses-hub-0701`) were self-checked against their members by the same author (`run-courses-hub-0702`). This is not an independent verification.
+1. **Writers.** Per-batch agent runs recorded findings with verbatim quotes and `path:line` locators. They also recorded the sources each finding rests on, and one document record per file.
+2. **Verifiers.** Independent runs, not the writers, checked each finding against its quote with a default-reject rule. A strict pass then promoted core findings. Findings whose verifier did not finish stay `stated`.
+3. **Assembly** used `run/assemble.py`. A privacy sweep (latest: 2026-12-14) found no e-mails, phone numbers, private names, prices or secrets to redact.
+4. **Claims** (`claims.yaml`) were written by `agent:opus:run-courses-hub-0701` and `-0801`. The same author self-checked them (`-0702`, `-0802`). This is not an independent verification.
 
 ## What `proven` means here
 
-There are two axes. `record_status` says whether the **record** is right. `evidence_level` (E0–E4) says how strong the **claim** is. For `own-text` and `own-data`, `proven` means only that a verifier who is not the writer confirmed the document says this. The inventory's counts were not re-measured against the course repositories. A retelling (`study-text`) is never `proven`.
+There are two separate axes:
+- `record_status` says whether the **record** is right.
+- `evidence_level` (E0–E4) says how strong the **claim** is.
+
+For `own-text` and `own-data`, `proven` means only one thing: a verifier who is not the writer confirmed that the document says this. It does not mean the teaching is true. A retelling (`study-text`) is never `proven`. A `stated` finding is unverified.
 
 ## Known limits
 
-- No course text is extracted yet. Nothing here records what any course teaches or claims about health, abilities or results. The hub documents themselves make no such claims (`c-hub-docs-make-no-effect-claims`).
-- The inventory and the spec cover three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory) at the pins of 2026-09-06. The pins may have moved since.
-- No core findings yet. Promotion needs a strict verifier pass with the falsifiability fields filled.
-- Prices: none appear in the extracted files. `docs/MIGRATION_COST.md` (not extracted) measures cost as effort in files and operations, not money. Course price data, if any course holds it, should be recorded only as the fact that a price exists.
-- Legal: `docs/reviews/2026-09-07-copyright-audit.md` (not extracted) calls itself a blocker for publishing the hub. Copyright and distribution questions go to the owner as notes, not into this corner.
+- **Unextracted batches.** b70, x04, x06 and x07 were not extracted (see above). Claims about tarot and extrasensory may miss what those lessons say.
+- **Unverified findings.** About a third of the findings are `stated`, because their verifier did not finish.
+- **Heads, not pins.** Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins. The hub's own September 2026 documents describe an older state.
+- **Prices.** No price is recorded. One course's source materials note that a price exists. `docs/MIGRATION_COST.md` measures cost as effort, not money.
+- **Legal and people questions.** Copyright, the publishing blocker, named companies and public persons go to the owner as notes, not into this corner.
