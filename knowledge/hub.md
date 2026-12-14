@@ -1,10 +1,11 @@
 # Hub map — courses hub corner / Карта хаба — уголок хаба курсов
 
-This page covers what the hub documents and the 15 course repositories say as a body, what that rests on, and how they meet ASRP research. The registry is `knowledge/claims.yaml`: **62 claims, 392 members**.
+This page covers what the hub documents and the 15 course repositories say as a body, what that rests on, and how they meet ASRP research. The registry is `knowledge/claims.yaml`: **63 claims, 428 members**.
 
 - Writers: `agent:opus:run-courses-hub-0701` wrote 8 hub claims, kept unchanged (2026-12-13). `agent:opus:run-courses-hub-0801` wrote the other 54 (2026-12-14). These include 9 old hub claims rewritten on the course base. One old claim, which said course text was unread, was removed.
+- Amendment (2026-12-14, `agent:opus:run-courses-hub-0901`): after batches b70, x04, x06 and x07 were merged, 7 tarot and extrasensory claims got new members and wording, and 1 claim was added (`c-extrasensory-twins-differ-in-substance`). Their verification is reset to **pending**: they need a new independent check. The earlier result of each is kept in its `verification.notes`.
 - Self-check: the same author checked every claim against its members (`run-courses-hub-0702`, `-0802`). That self-check is not independent and is kept under `verification.self_check`.
-- Independent verification (2026-12-14, `agent:sonnet:redteam-courses-hub-1214`, not the writer): every claim was read against its members, all 376 local member quotes were machine-checked at their locators, and members were opened in the course files. Result: 57 claims hold as worded. 5 claims do not hold as worded and are marked **[open]**. The narrower wording that does hold is in their `verification.notes`. The checker confirmed 4 of the writers' own 4 failures and added `c-platform-identity-unfinished`.
+- Independent verification (2026-12-14, `agent:sonnet:redteam-courses-hub-1214`, not the writer): every claim was read against its members, all 376 local member quotes were machine-checked at their locators, and members were opened in the course files. Result then: 57 claims held as worded and 5 did not. After the amendment: **51 hold** (independently verified, unchanged), **4 are [open]**, **8 are [pending]** (7 amended, among them the formerly open `c-tarot-projection-explains-hits`, and 1 new). The narrower wording that does hold is in their `verification.notes`. The checker confirmed 4 of the writers' own 4 failures and added `c-platform-identity-unfinished`.
 - Sample of 40 core findings across 12 courses (ai-agents, artifacts, breathing-practices and body-building have no core findings): every quote stands at its locator and no `proven` rests on `study-text`. Weak spots: `f-b62-rtosev-cautions` says "every entry" but quotes three entries, and in `f-b46es-calendar-16-weeks` the quote is the heading while the per-week content is in the table below it.
 - Every number is computed from `knowledge/` files on 2026-12-14.
 
@@ -13,28 +14,32 @@ How to read a claim:
 2. Find each finding in `findings/<document>.yaml` and read its `quote` at its `locator`.
 3. `notes_en` gives the kind, the courses, the documents, the strength, the basis, the member statuses and the counter-evidence.
 
-A claim marked "rests only on stated findings" has no member that an independent verifier confirmed. The hub never says whether a teaching is true. It says what the courses say and what that rests on.
+A claim marked "rests only on stated findings" has no `proven` member. Its members passed the mechanical and semantic check, but they are retellings (`study-text`) or `own-data`, which stay `stated` by rule: the record is right about what the course text says, and the retold source was not opened. The hub never says whether a teaching is true. It says what the courses say and what that rests on.
 
-Здесь записано, что документы хаба и 15 репозиториев курсов говорят вместе, на что это опирается и как связано с исследованиями ASRP. В реестре 62 утверждения. После независимой проверки (2026-12-14) 57 держатся в своей формулировке, 5 помечены **[open]**. Самопроверка автора **не независимая**, она сохранена в `verification.self_check`. Хаб не оценивает, истинно ли учение. Он фиксирует, что говорят курсы и на что это опирается.
+Здесь записано, что документы хаба и 15 репозиториев курсов говорят вместе, на что это опирается и как связано с исследованиями ASRP. В реестре 63 утверждения. После независимой проверки (2026-12-14) и последующей правки 51 держится в своей формулировке, 4 помечены **[open]**, 8 ждут новой независимой проверки (**[pending]**: 7 изменены после слияния батчей b70, x04, x06, x07, 1 добавлено). Самопроверка автора **не независимая**, она сохранена в `verification.self_check`. Хаб не оценивает, истинно ли учение. Он фиксирует, что говорят курсы и на что это опирается.
 
 ## Known gaps / Известные пробелы
 
 Read every claim with these gaps in mind.
 
-1. **Four batches were not extracted.** Together they hold 45 files, listed path by path in `manifest.yaml` `not_extracted`.
-   - b70: tarot module 4 lesson 2 and module 5 (interpretation method, coding and repeatability, reading ethics).
-   - x04: extrasensory module 3. This covers the homework of lesson 1 and all of lessons 2–3.
-   - x06 and x07: extrasensory module 4, from the Russian text and homework of lesson 1 through lesson 5. The nutrition lesson is among them.
-   - b68 delivered tarot guide pages that no finding quotes.
-2. **About a third of findings are `stated`** (2593 of 7799). Their verifier did not finish, so a stated finding is **unverified**. A retelling (`study-text`) is never `proven` either. Claims say when they rest on stated findings. 3 claims rest only on stated findings, and 3 more rest on them for a key part.
+1. **Files no finding quotes.** All batches are now extracted (b70, x04, x06 and x07 were merged on 2026-12-14). Ten files have no record and no finding that quotes them; each is listed in `manifest.yaml` `not_extracted`.
+   - b68: three tarot guide pages (FIGURES, NO-LOSS, README).
+   - x04: four Russian twins of extrasensory module 3 lessons 1-3; their English files were extracted.
+   - Three archived pre-pin hub files are not documents of record.
+2. **`stated` is not "unverified".** Of 8136 findings, 2686 are `stated`, and every one of them passed the mechanical and the semantic check (`verification.semantic: pass`). They stay `stated` by rule, not for lack of a check:
+   - 2555 are retellings (`study-text`). A retelling is never `proven` (K13): the record is right about what the course says, but the retold source was not opened.
+   - 75 are `own-data` and 56 are writer observations in `own-text` (internal inconsistencies, structure notes), which their verifiers kept `stated`.
+   - No finding is unchecked. The last 59 that were (batch x01, extrasensory module 1 lessons 0-1) were verified on 2026-12-14: 41 proven, 17 stated, 1 open.
+   - 266 findings are `open`: 236 failed the semantic check and 30 passed it but were set open by their verifier.
+   Two claims rest only on stated members (`c-courses-template-safety-rules-out-of-place`, `c-bodybuilding-cites-reviews-with-caveats`). Others rest on them for a key part. Older claim notes that call stated members "unverified" mean "verified, not promoted".
 3. **Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins.** The hub's own documents of September 2026 describe an older state (`c-hub-snapshots-predate-course-reads`). A count in a course claim is a count at the head that was read.
-4. **Privacy sweep.** The sweep of 2026-12-14 checked for e-mails, phone numbers, private names, prices and secrets. It found no e-mail, phone number, price or secret. One first name inside a folder name in two source titles was replaced by a placeholder.
+4. **Privacy sweep.** The sweep of 2026-12-14 checked for e-mails, phone numbers, private names, prices and secrets. It found no e-mail, phone number, price or secret; the four batches merged later the same day were swept again with the same result. One first name inside a folder name in two source titles was replaced by a placeholder.
    - One course's source materials note that a course price exists. The price is not recorded.
    - A historical company contract sum appears in a public talk retold in the UAP course. It is not a course price.
 
 Пробелы:
-- Не извлечены батчи b70 (tarot, модули 4–5), x04, x06 и x07 (extrasensory, модули 3–4), всего 45 файлов.
-- Около трети находок (2593 из 7799) — stated, то есть не проверены.
+- Все батчи извлечены (b70, x04, x06, x07 слиты 2026-12-14). Десять файлов не цитирует ни одна находка; они перечислены в not_extracted.
+- stated не значит «не проверено». Все 2686 stated находок (из 8136) прошли механическую и смысловую проверку. Они остаются stated по правилу: 2555 — пересказы (study-text), 75 — own-data, 56 — наблюдения авторов записей. Непроверенных находок нет: последние 59 (батч x01) проверены 2026-12-14.
 - Файлы курсов прочитаны на головах веток по умолчанию 2026-12-13, а не на коммитах, закреплённых в хабе.
 - Проверка на персональные данные, цены и секреты ничего не нашла.
 
@@ -42,17 +47,17 @@ Read every claim with these gaps in mind.
 
 | | |
 |---|---|
-| Documents with a record | 463 (17 hub documents · 446 course documents) |
-| Findings | 7799 (core 606) · proven 4949 · stated 2593 · open 257 · refuted 0 |
-| Basis | own-text 5073 · study-text 2502 · own-data 224 |
-| Evidence levels | E0 5154 · E1 2645 · none higher |
-| Sources | 2015 (resolved 648 · probable 801 · unresolved 566), 2496 before dedup |
-| Runs | 180 |
-| Claims | 62 (57 hold · 5 open) · 12 link to research corners (research-hub, uap-reverse-engineering) |
+| Documents with a record | 480 (17 hub documents · 463 course documents) |
+| Findings | 8136 (core 647) · proven 5184 · stated 2686 (all verified) · open 266 · refuted 0 |
+| Basis | own-text 5289 · study-text 2623 · own-data 224 |
+| Evidence levels | E0 5441 · E1 2695 · none higher |
+| Sources | 2083 (resolved 660 · probable 818 · unresolved 605), 2572 before dedup |
+| Runs | 189 |
+| Claims | 63 (51 hold · 4 open · 8 pending) · 12 link to research corners (research-hub, uap-reverse-engineering) |
 
 | Course | Docs | Findings | Core | Core proven |
 |---|---|---|---|---|
-| extrasensory | 105 | 2257 | 155 | 146 |
+| extrasensory | 120 | 2532 | 180 | 165 |
 | uap-reverse-engineering | 61 | 1139 | 71 | 39 |
 | embedded-systems | 39 | 365 | 29 | 29 |
 | ai-agents | 20 | 363 | 0 | 0 |
@@ -65,11 +70,11 @@ Read every claim with these gaps in mind.
 | security-ssh-debugging | 21 | 282 | 43 | 24 |
 | body-building | 15 | 276 | 0 | 0 |
 | rtos-embedded-os | 19 | 267 | 27 | 17 |
+| tarot | 15 | 264 | 51 | 28 |
 | finsler-geometry | 20 | 248 | 54 | 26 |
-| tarot | 13 | 202 | 35 | 14 |
 | hub documents | 17 | 448 | 23 | 18 |
 
-Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifacts, breathing-practices, body-building) have no core findings yet, so their claims rest on raw findings.
+Extrasensory and UAP hold 45% of all findings. Four courses (ai-agents, artifacts, breathing-practices, body-building) have no core findings yet, so their claims rest on raw findings.
 
 ## Themes and claims / Темы и утверждения
 
@@ -109,7 +114,7 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 - `c-effect-claims-sit-in-five-courses`: effect claims sit in body-building, breathing, extrasensory, lucid-dreams and artifacts. The technical courses and Finsler claim learner skills only. Tarot claims a benefit from reflection without evidence.
 - `c-safety-rules-vs-lesson-wording`: body-building bans promises about posture or injury-free training, and its lessons make both. Lucid promises no result, yet says its plan "sharply raises your chances".
 - `c-lessons-firmer-than-own-briefs`: the closing lessons of two courses are firmer than their own research briefs. In lucid-dreams this concerns nightmares and motor transfer; in body-building, the plan called "evidence-based".
-- `c-titles-promise-beyond-lessons`: the extrasensory and lucid titles promise a "Body Food System" based on genetics and the microbiome. The lucid title also promises VR training. The lessons do not carry either.
+- `c-titles-promise-beyond-lessons` **[pending]**: the extrasensory and lucid titles promise a "Body Food System" based on genetics and the microbiome. The lucid title also promises VR training. The lessons do not carry either: the extrasensory nutrition lesson, now extracted, treats diet, water and breathing as basic physiology that does not "activate abilities".
 - `c-bodybuilding-boundary-and-red-flags` / `c-bodybuilding-lessons-unsourced-effects`: there is a clear medical boundary and a red-flag list. Beside them, six lessons repeat "weights won't make a woman massive" and claims about shape, tone and posture, without a source.
 - `c-breathing-promising-not-treatment` / `c-breathing-unsourced-mechanisms` / `c-breathing-inherited-energy-fragment`: breathing words its evidence carefully ("may support regulation", healthy volunteers, not medicine). Some lessons state textbook mechanisms without a citation. A fragment inherited from extrasensory speaks of "energy gain" with no measure.
 - `c-lucid-modest-and-sleep-first`: lucid is modest. No technique works for everyone, MILD works on about 15–20% of nights, and sleep comes first.
@@ -117,12 +122,13 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 
 ### 6. Extrasensory / Экстрасенсорика
 - `c-extrasensory-title-vs-honest-frame`: the title promises "unlocking low-activity brain areas". The lessons say there are no scientifically confirmed cases and that no gift is promised.
-- `c-extrasensory-labels-author-model`: castes, chakras, subtle bodies and the elements are labelled as the author's model. A six-level evidence ladder is used in lessons and homework.
-- `c-extrasensory-teaches-cosmology-in-own-voice`: beside the labels, lessons assert several things without sources: a living Earth "meant literally", caste sub-levels, allies from past lives, and a first channel that opens under pressure.
-- `c-extrasensory-health-boundary-firm`: the course keeps a firm health boundary. Biofield healing is tagged unsupported, complaints go to a doctor, and a retold blinded therapeutic-touch test scored at chance.
-- `c-extrasensory-unsourced-body-mechanisms`: some lessons explain panic, blood and sugar effects without a source. One step is labelled the author's own. The members on mechanisms are stated.
+- `c-extrasensory-labels-author-model` **[pending]**: castes, chakras, subtle bodies and the elements are labelled as the author's model. Modules 3 and 4 call the assemblage point "the language of the system" and the demiurge lesson the author's most speculative layer. A six-level evidence ladder is used in lessons and homework.
+- `c-extrasensory-teaches-cosmology-in-own-voice` **[pending]**: beside the labels, lessons assert several things without sources: a living Earth "meant literally", caste sub-levels, allies from past lives, a first channel that opens under pressure, children who tell colours without their eyes, an alchemist who can crack a building, body "mutation", and demiurges who govern the planet. The module 4 lesson that says the last three calls itself "a map, not an exercise" and ends with a note that DNA sequencing and Kozyrev do not confirm it.
+- `c-extrasensory-health-boundary-firm` **[pending]**: the course keeps a firm health boundary. Biofield healing is tagged unsupported, complaints go to a doctor, and a retold blinded therapeutic-touch test scored at chance. Module 4 adds that diet, water and breathing do not activate abilities, that "healer" is not a medical title, and that voices or loss of control call for a specialist.
+- `c-extrasensory-unsourced-body-mechanisms` **[pending]**: some lessons explain panic, blood and sugar effects without a source, and a module 4 lesson says the skull thins at the third-eye area in those who practise energetic vision. One step is labelled the author's own. Most members on mechanisms are stated retellings. The nutrition lesson, by contrast, cuts the author's stronger body claim down to ordinary physiology.
 - `c-extrasensory-blind-tests-chance-baseline`: perception drills are blind and scored against chance (20% for Zener cards). No run result is recorded.
 - `c-extrasensory-library-dwarfs-course-text`, `c-extrasensory-psi-library-meets-research`: the course stores a large psi library. The course's own lesson and the research hub agree that psi is unestablished.
+- `c-extrasensory-twins-differ-in-substance` **[pending, new]**: the English and Russian files differ in substance. In lessons of modules 4, 5, 7 and 8 the science note or boundary notice stands only in Russian. Russian homework items of module 4 are cut mid-sentence, and other lessons are cut in English. A reader of one language alone can miss part of the boundary.
 
 ### 7. UAP / НЛО
 - `c-uap-course-frames-material-as-claims`: the material is treated as claims to be tested. A patent shows only that a mechanism was claimed. A positive result needs dummy-load, off-resonance and blind controls.
@@ -133,11 +139,11 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 
 ### 8. Lucid dreams, tarot / Осознанные сны, таро
 - `c-lucid-quarantines-ecosystem-health-claims`: the course quarantines ASRP.media's health claims for the Banchenko algorithm. The research hub records that the algorithm's success rests on self-reports from 7 of 18 volunteers who completed, judged without EEG.
-- `c-tarot-semiotic-not-divination`: Tarot is taught as a semiotic system. Prediction and health effects sit at level 4, and a spread "does not know the future".
-- `c-tarot-projection-explains-hits` **[open]**: the module 3 lessons explain a "hit" by projection. But the research link belongs to the guide, not to module 3, and all course members sit in one document.
+- `c-tarot-semiotic-not-divination` **[pending]**: Tarot is taught as a semiotic system. Prediction and health effects sit at level 4, and a spread "does not know the future". Module 4 lesson 2 studies interpretation and predicts nothing. Module 5 says coding readings does not prove the cards work, and that a reading replaces no medical, psychological, legal or financial advice.
+- `c-tarot-projection-explains-hits` **[pending]** (was [open]): the course explains a "hit" by the reader, not the card. Module 3 does it by projection, module 4 by confirmation bias, and module 5 by retrospective fitting; repeatability means the reader's own consistency. It is re-worded to the narrower form the verifier accepted, and it now rests on three documents. The benefit of reflection is stated without evidence.
 
 ### 9. Courses and ASRP research / Курсы и исследования ASRP
-- `c-courses-lean-on-asrp-studies-as-framework`: courses use ASRP research as a framework or context, not as proof. This claim rests only on stated findings.
+- `c-courses-lean-on-asrp-studies-as-framework`: courses use ASRP research as a framework or context, not as proof. Its course members are stated retellings, except the extrasensory member (`f-xorig-required-sources`), which became proven when batch x01 was verified; the claim's own notes still say "rests only on stated".
   - UAP uses its study archives mostly to downgrade claims.
   - Extrasensory labels an ASRP article "not proof".
   - Lucid quarantines ASRP.media articles.
@@ -148,15 +154,14 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 ## What holds solidly / Что держится прочно
 - Every course is a draft. The hub counts and the course files agree: 13 of 14 `course.yaml` at the heads read say `draft` and none says review or published (extrasensory dropped its status field in November). Whether a course is published is not settled: see `c-platform-identity-unfinished`.
 - The UAP course's sceptical method: ordinary explanations first, a null verdict rewarded, exotic testimony graded L1. All of this is in proven own-text.
-- The extrasensory course's firm health boundary, and its own lesson saying there are no confirmed ESP cases. Both are proven, and both sit beside a title that promises more.
+- The extrasensory course's firm health boundary, and its own lesson saying there are no confirmed ESP cases. Both are proven, and both sit beside a title that promises more. Module 4 repeats the boundary in each lesson and homework (no certification, no diagnosis, no claim that science has proven ESP); those members are proven own-text.
 - Body-building bans promises, and its lessons make them. The rule and the lessons are both proven own-text.
 - The technical courses (embedded, RTOS, security, robotics, microelectronics, communication-protocols, Finsler) claim only learner skills and name their limits.
 - The shared scaffold and guide layer: identical sentences were checked in six to seven courses.
 
 ## What stays open / Что остаётся открытым
-- The 5 open claims above.
-- Claims resting wholly or partly on stated findings: `c-courses-template-safety-rules-out-of-place`, `c-courses-lean-on-asrp-studies-as-framework`, `c-bodybuilding-cites-reviews-with-caveats`, `c-extrasensory-unsourced-body-mechanisms` (the mechanisms), and `c-lessons-firmer-than-own-briefs` (the brief side). These need an independent verifier.
-- Whether tarot modules 4–5 and extrasensory modules 3–4 change any claim. They are not extracted (b70, x04, x06, x07). The extrasensory nutrition lesson is among them.
+- The 4 open claims above and the 8 pending claims (7 amended after the merge, 1 new), which need a new independent check.
+- Claims resting wholly or partly on stated findings: `c-courses-template-safety-rules-out-of-place`, `c-courses-lean-on-asrp-studies-as-framework`, `c-bodybuilding-cites-reviews-with-caveats`, `c-extrasensory-unsourced-body-mechanisms` (the mechanisms), and `c-lessons-firmer-than-own-briefs` (the brief side). Their stated members passed verification; what is missing is opening the retold sources.
 - Whether the course heads read on 2026-12-13 match the hub pins.
 - Whether the studies the lessons cite say what the lessons say: Spoormaker 2006, Erlacher 2010, Rosa 1998, and the protein and volume meta-analyses. None was opened here.
 

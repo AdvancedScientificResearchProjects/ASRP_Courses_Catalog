@@ -1,0 +1,66 @@
+run_id: run-courses-hub-verify-x04
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/01-chto-takoe-ekstrasens/homework
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/homework
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira
+  findings_checked: 32
+  passed: 30
+  failed: 2
+  failed_ids:
+  - f-x04l2-feral-clarity
+  - f-x04l2-ibuka-hedge
+  promoted_core: 0
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/03-tochka-sborki-i-tipy-ekstrasensov
+  findings_checked: 29
+  passed: 28
+  failed: 1
+  failed_ids:
+  - f-x04l3-stanford
+  promoted_core: 0
+notes: 'All 155 quotes stand verbatim at their locators (quote_check.py adapted to read the _parts files; its writer-status
+  rule fires only because verified own-text findings are now proven). Each finding was read against the lesson or
+  homework text and its yaml. Passed own-text findings are set to proven (the document says this); study-text findings
+  stay stated; failed findings are set open with a note. Failed: f-x04l2-feral-clarity (adds the writer appraisal
+  that the wording outruns its support), f-x04l2-ibuka-hedge (writer contrast with the body and reading of "soft"
+  wording), f-x04l3-stanford (the lesson does not say the author entered Stanford; the example subject is "he", the
+  author "herself"). Minor remarks, not failures: the two f-x04l2/f-x04l3-structure findings mention the navigation
+  table (lines 16-17) that their quotes do not cover; f-x04h1-studied-not-proven quotes only the classification item
+  while the "separate from proven" half is line 16. Document records: links_internal evidence lines (en.md:16/17) name
+  the neighbouring lessons; research targets exist in the catalog; f-x04l2-feral-clarity is listed in rests_on of the
+  lesson 2 record with relation qualifies and will need rewording or removal. Source records: named-only sources are
+  unresolved or probable as written; ladder and transcript files exist in the course repository. Core candidates not
+  promoted (K12). No personal data, prices or student data found.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/_parts/findings-x04-es-m03-l01-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l02-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l02-lesson.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l03-lesson.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/_parts/findings-x04-es-m03-l01-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l02-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l02-lesson.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x04-es-m03-l03-lesson.yaml
+  sha256: n/a
+counts:
+  findings: 92

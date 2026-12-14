@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b70
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A-C)
+inputs:
+- path: knowledge/findings/b70-tarot-m04-l02-thesis-antithesis.yaml
+  sha256: null
+- path: knowledge/findings/b70-tarot-m05-meta-analysis-journal.yaml
+  sha256: null
+outputs:
+- path: knowledge/findings/b70-tarot-m04-l02-thesis-antithesis.yaml
+  sha256: null
+- path: knowledge/findings/b70-tarot-m05-meta-analysis-journal.yaml
+  sha256: null
+documents:
+- path: courses/tarot/modules/04-hermeneutics-spreads/lessons/02-metod-interpretatsii-tezis-kontrtezis-proverka
+  findings_checked: 21
+  passed: 20
+  failed: 1
+  failed_ids:
+  - f-m4b-l2-draft-status
+  promoted_core: 7
+- path: courses/tarot/modules/05-meta-analysis-journal
+  findings_checked: 41
+  passed: 40
+  failed: 1
+  failed_ids:
+  - f-m5-draft-status
+  promoted_core: 9
+notes: 'Quotes verbatim at locators (quote_check 0 errors). No personal data, prices or student data found. Both failures
+  are incomplete evidence for ''active'' in the draft-status claims. Own-text observation/teaching/method/epistemic-stance/inconsistency
+  findings that passed set to proven (document says this); study-text, opinion and hypothesis findings stay stated. Hypothesis
+  findings named in rests_on (f-m4b-bias-signal, f-m5-retrofit, f-m5-self-reading-risk) not promoted to core: they need falsifiable_by/alternatives/assumptions.
+  f-m5-final-vs-next may be a template artifact (generic module text), recorded as stated by the writer, passes as a faithful
+  two-place quote.'

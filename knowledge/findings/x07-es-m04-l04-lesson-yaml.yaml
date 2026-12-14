@@ -1,0 +1,147 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-x07y4-identity
+  claim_en: 'The metadata give the lesson as index 4, slug 04-demiurgi-i-mutatsiya, titled in English ''Lesson 4 — Alchemists
+    and Demiurges: Body Mutation and Ascension''.'
+  claim_ru: 'Метаданные задают урок с индексом 4, слагом 04-demiurgi-i-mutatsiya и английским названием «Lesson 4 — Alchemists
+    and Demiurges: Body Mutation and Ascension».'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml:3
+    quote: 'index: 4'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml:4
+    quote: 'slug: 04-demiurgi-i-mutatsiya'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml:7
+    quote: 'en: ''Lesson 4 — Alchemists and Demiurges: Body Mutation and Ascension'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-x07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-x07
+- id: f-x07y4-ru-title
+  claim_en: 'The Russian title in the metadata is ''Level 4.4: demiurges, mutation and ascension''.'
+  claim_ru: 'Русское название в метаданных — «Уровень 4.4: демиурги, мутация и вознесение».'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml:6
+    quote: 'ru: ''Уровень 4.4: демиурги, мутация и вознесение'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-x07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-x07
+- id: f-x07y4-title-mismatch
+  claim_en: 'The Russian and English titles differ in substance and the Russian title differs from the Russian lesson heading:
+    the metadata Russian title names only level 4.4, the English title names alchemists and demiurges, and the Russian lesson
+    text is headed ''Alchemists and demiurges: body mutation and ascension''. The description field repeats the title in each
+    language.'
+  claim_ru: 'Русское и английское названия различаются по сути, а русское название отличается от заголовка русского текста
+    урока: русское название в метаданных называет только уровень 4.4, английское — алхимиков и демиургов, а русский текст
+    урока озаглавлен «Алхимики и демиурги: мутация тела и вознесение». Поле описания повторяет название на каждом языке.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml:6
+    quote: 'ru: ''Уровень 4.4: демиурги, мутация и вознесение'''
+    relation: undermines
+  - source: self
+    locator: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/contents/ru.md:1
+    quote: '# Алхимики и демиурги: мутация тела и вознесение'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-x07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: the claim says the metadata Russian title ''names only level 4.4'' and that the titles
+      differ in substance. Line 6 reads ''Уровень 4.4: демиурги, мутация и вознесение'', which names demiurges, mutation and
+      ascension; it differs from the English title and the ru.md heading only in form (Level 4.4 versus Lesson 4, no ''alchemists'',
+      no ''body''). The two quotes show a wording difference, not a difference of substance, so the claim says more than the
+      text.'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-x07

@@ -1,0 +1,44 @@
+run_id: run-courses-hub-verify-x01
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/01-vstuplenie/lessons/00-predanie-proiskhozhdeniya-magii
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/01-vstuplenie/lessons/01-vstuplenie
+  findings_checked: 31
+  passed: 30
+  failed: 1
+  failed_ids:
+  - f-xframe-own-experience
+  promoted_core: 0
+notes: 'Every quote was confirmed verbatim at its locator (quote_check.py: 78 quotes, no quote errors; the remaining
+  errors of that script concern _parts files not merged in the clone). Each finding was read in context in the lesson
+  text, lesson.yaml, homework text and homework.yaml. Passed own-text findings are set to proven = the document says
+  this; study-text findings stay stated. Failed: f-xframe-own-experience adds "with no stated criterion for what would
+  count against it", an analysis of an absence that the quoted sentence does not say; it is set open. Minor remarks,
+  not failures: f-xorig-strict-boundary quotes only the negative sentence (en.md:23) while the "author model" half is
+  the sentence before it (line 22), same paragraph; f-xorig-required-sources lists seven of the eight table rows (the
+  video digest row is not named) and does not claim completeness; f-xorig-hw-meta says the yaml description matches the
+  markdown task, which holds (homework.yaml description) but is not among its quotes. Source-text claims about AIR 1995,
+  Cardena 2018, STARGATE, Rhine, Alcubierre, LaBerge were not checked against the works themselves (they are
+  study-text: the lesson says a source says this). Core candidates, not promoted (K12 needs falsifiability fields):
+  f-xorig-strict-boundary, f-xorig-not-to-prove, f-xframe-three-layers, f-xframe-mainstream-almost-nothing,
+  f-xframe-never-proven. No personal data, prices or student data found; the lesson text carries platform UUIDs of
+  public materials, not recorded here.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/x01-es-m01-l00-origin-tradition.yaml
+  sha256: n/a
+- path: knowledge/findings/x01-es-m01-l01-honest-frame.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/x01-es-m01-l00-origin-tradition.yaml
+  sha256: n/a
+- path: knowledge/findings/x01-es-m01-l01-honest-frame.yaml
+  sha256: n/a

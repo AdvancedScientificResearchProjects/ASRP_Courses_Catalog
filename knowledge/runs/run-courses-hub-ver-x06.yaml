@@ -1,0 +1,135 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-ver-x06
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/homework
+  sha256: null
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/contents/ru.md
+  sha256: 69cdddde6b13173e4817c5581bbd3aaecb48f5f41ff93e4a69a516653653495d
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/homework
+  sha256: null
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh
+  sha256: null
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty
+  sha256: null
+outputs:
+- path: knowledge/findings/x06-es-m04-l01-homework.yaml
+  sha256: null
+- path: knowledge/findings/x06-es-m04-l01-ru-text.yaml
+  sha256: null
+- path: knowledge/findings/x06-es-m04-l02-homework.yaml
+  sha256: null
+- path: knowledge/findings/x06-es-m04-l02-lesson.yaml
+  sha256: null
+- path: knowledge/findings/x06-es-m04-l03-lesson.yaml
+  sha256: null
+counts:
+  findings_checked: 93
+  passed: 92
+  failed: 1
+  promoted_core: 25
+documents:
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/homework
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: 'Every quote opened at its locator in the checked-out course files (quote_check 0 errors); lesson, homework and
+    metadata files read in full, including the RU and EN twins. Own-text findings that say what the document says are set
+    proven; study-text, hypothesis and observation findings built on retold sources stay stated. Non-empirical core candidates
+    in rests_on (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) are promoted to core;
+    hypothesis candidates stay raw (no falsifiability fields). Document links read: internal links name the neighbouring lessons
+    at the evidence lines; research links are same_topic and thematic, which is fair. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору в файлах курса (quote_check без ошибок); уроки, домашние задания и метаданные
+    прочитаны целиком, включая RU и EN. Findings с basis own-text, говорящие о том, что сказано в документе, получили proven;
+    study-text, hypothesis и observation на пересказанных источниках остаются stated. Неэмпирические core-кандидаты из rests_on
+    (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) повышены до core; hypothesis-кандидаты
+    остаются raw (нет полей опровержимости). Связи документов прочитаны: внутренние связи называют соседние уроки в строках-доказательствах;
+    связи с исследованиями — same_topic, thematic, это честно. Персональных данных, цен и данных учащихся нет.'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/contents/ru.md
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - f-x06m4l1ru-ru-footer
+  promoted_core: 3
+  notes_en: 'Every quote opened at its locator in the checked-out course files (quote_check 0 errors); lesson, homework and
+    metadata files read in full, including the RU and EN twins. Own-text findings that say what the document says are set
+    proven; study-text, hypothesis and observation findings built on retold sources stay stated. Non-empirical core candidates
+    in rests_on (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) are promoted to core;
+    hypothesis candidates stay raw (no falsifiability fields). Document links read: internal links name the neighbouring lessons
+    at the evidence lines; research links are same_topic and thematic, which is fair. No personal data, prices or student
+    data recorded. Failed: f-x06m4l1ru-ru-footer (the EN twin has the same footer at en.md:85; see verification.notes_en);
+    it is not in rests_on.'
+  notes_ru: 'Каждая цитата открыта по локатору в файлах курса (quote_check без ошибок); уроки, домашние задания и метаданные
+    прочитаны целиком, включая RU и EN. Findings с basis own-text, говорящие о том, что сказано в документе, получили proven;
+    study-text, hypothesis и observation на пересказанных источниках остаются stated. Неэмпирические core-кандидаты из rests_on
+    (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) повышены до core; hypothesis-кандидаты
+    остаются raw (нет полей опровержимости). Связи документов прочитаны: внутренние связи называют соседние уроки в строках-доказательствах;
+    связи с исследованиями — same_topic, thematic, это честно. Персональных данных, цен и данных учащихся нет. Не прошёл:
+    f-x06m4l1ru-ru-footer (в EN есть та же сноска, en.md:85; см. verification.notes_ru); в rests_on его нет.'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/homework
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: 'Every quote opened at its locator in the checked-out course files (quote_check 0 errors); lesson, homework and
+    metadata files read in full, including the RU and EN twins. Own-text findings that say what the document says are set
+    proven; study-text, hypothesis and observation findings built on retold sources stay stated. Non-empirical core candidates
+    in rests_on (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) are promoted to core;
+    hypothesis candidates stay raw (no falsifiability fields). Document links read: internal links name the neighbouring lessons
+    at the evidence lines; research links are same_topic and thematic, which is fair. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору в файлах курса (quote_check без ошибок); уроки, домашние задания и метаданные
+    прочитаны целиком, включая RU и EN. Findings с basis own-text, говорящие о том, что сказано в документе, получили proven;
+    study-text, hypothesis и observation на пересказанных источниках остаются stated. Неэмпирические core-кандидаты из rests_on
+    (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) повышены до core; hypothesis-кандидаты
+    остаются raw (нет полей опровержимости). Связи документов прочитаны: внутренние связи называют соседние уроки в строках-доказательствах;
+    связи с исследованиями — same_topic, thematic, это честно. Персональных данных, цен и данных учащихся нет.'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: 'Every quote opened at its locator in the checked-out course files (quote_check 0 errors); lesson, homework and
+    metadata files read in full, including the RU and EN twins. Own-text findings that say what the document says are set
+    proven; study-text, hypothesis and observation findings built on retold sources stay stated. Non-empirical core candidates
+    in rests_on (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) are promoted to core;
+    hypothesis candidates stay raw (no falsifiability fields). Document links read: internal links name the neighbouring lessons
+    at the evidence lines; research links are same_topic and thematic, which is fair. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору в файлах курса (quote_check без ошибок); уроки, домашние задания и метаданные
+    прочитаны целиком, включая RU и EN. Findings с basis own-text, говорящие о том, что сказано в документе, получили proven;
+    study-text, hypothesis и observation на пересказанных источниках остаются stated. Неэмпирические core-кандидаты из rests_on
+    (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) повышены до core; hypothesis-кандидаты
+    остаются raw (нет полей опровержимости). Связи документов прочитаны: внутренние связи называют соседние уроки в строках-доказательствах;
+    связи с исследованиями — same_topic, thematic, это честно. Персональных данных, цен и данных учащихся нет.'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: 'Every quote opened at its locator in the checked-out course files (quote_check 0 errors); lesson, homework and
+    metadata files read in full, including the RU and EN twins. Own-text findings that say what the document says are set
+    proven; study-text, hypothesis and observation findings built on retold sources stay stated. Non-empirical core candidates
+    in rests_on (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) are promoted to core;
+    hypothesis candidates stay raw (no falsifiability fields). Document links read: internal links name the neighbouring lessons
+    at the evidence lines; research links are same_topic and thematic, which is fair. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору в файлах курса (quote_check без ошибок); уроки, домашние задания и метаданные
+    прочитаны целиком, включая RU и EN. Findings с basis own-text, говорящие о том, что сказано в документе, получили proven;
+    study-text, hypothesis и observation на пересказанных источниках остаются stated. Неэмпирические core-кандидаты из rests_on
+    (definition, method, teaching, epistemic-stance, observation, internal-inconsistency) повышены до core; hypothesis-кандидаты
+    остаются raw (нет полей опровержимости). Связи документов прочитаны: внутренние связи называют соседние уроки в строках-доказательствах;
+    связи с исследованиями — same_topic, thematic, это честно. Персональных данных, цен и данных учащихся нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.
