@@ -1,0 +1,47 @@
+run_id: run-courses-hub-ver-b04
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/MIGRATION_COST.md
+  findings_checked: 63
+  passed: 57
+  failed: 6
+  failed_ids:
+  - f-migcost-no-scripts-quoted
+  - f-migcost-stubs-clean-scaffold
+  - f-migcost-all-relative-links-unresolved
+  - f-migcost-tooling-nothing-rewrites-links
+  - f-migcost-tooling-no-private-guard
+  - f-migcost-tooling-dedup-corrupts-platform
+  promoted_core: 0
+notes: 'Every quote opened in context; quote_check.py reports 121 quotes standing at their locators (only 4 document links_internal
+  path errors remain, not finding errors). Arithmetic cross-checked inside the document (sums of course tables, 117+84=201,
+  103+58=161, 845+39=884, 1532/243/1289, 92 %). Passed own-text/own-data findings set to proven = the document says/reports
+  this; the counts were not re-measured against the course repositories. No personal data, prices or contract terms recorded
+  (the document names a private reviewer at lines 172 and 574; no finding records the name). Document-record notes: links_internal
+  uses docs/ paths that quote_check cannot resolve; rests_on contains two failed ids (f-migcost-all-relative-links-unresolved,
+  f-migcost-tooling-no-private-guard) that need basis study-text before they can stay; the portfolio table counts tarot as
+  written while the document later calls its module files stub template (already an open question). The document is inconsistent
+  in places: extrasensory broken links 1 044 in 105 files of 234 (A7) against 255 extrasensory files (A3); embedded unbalanced
+  markers 23+2+6 against the stated 29. Core candidates not promoted (K12 needs falsifiability fields): f-migcost-purpose-no-choice,
+  f-migcost-two-representations-201, f-migcost-divergence-161, f-migcost-bilingual-156-of-404, f-migcost-broken-links-884,
+  f-migcost-copyright-103-files, f-migcost-reversibility-asymmetry, f-migcost-owner-key-question. Failed reasons — f-migcost-no-scripts-quoted:
+  The document nowhere states that no script or output is stored; this is the writer''s observation of absence, not a statement
+  of the text. The quotes show only that methods are described. f-migcost-stubs-clean-scaffold: The document says "eight remaining
+  stubs" have no service blocks (line 261-262), but only seven stub courses remain after microelectronics, artifacts and body-building;
+  the eighth of the fifteen courses is tarot, not a stub. The claim repeats the miscount. f-migcost-all-relative-links-unresolved:
+  K20: basis own-text but evidence leans on recorded source review-context-upload; should be study-text with that source (then
+  not proven). f-migcost-tooling-nothing-rewrites-links: K20: basis own-text but evidence leans on recorded source review-context-upload;
+  should be study-text. f-migcost-tooling-no-private-guard: K20: basis own-text but evidence leans on recorded source review-cli-review;
+  should be study-text. f-migcost-tooling-dedup-corrupts-platform: K20: basis own-text but evidence leans on recorded source
+  review-cli-review; should be study-text.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b04-migration-cost.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b04-migration-cost.yaml
+  sha256: n/a

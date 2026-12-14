@@ -1,0 +1,52 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b41-breathing-course-yaml
+  path: courses/breathing-practices
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Breathing Practices course: course.yaml and arcanum.yaml (metadata)'
+  title_ru: 'Курс «Дыхательные практики»: course.yaml и arcanum.yaml (метаданные)'
+  genre: reference
+  topic: breathing-practices-course
+  thesis_en: 'Platform metadata of the Breathing Practices course: it is a draft marked active, states its aim as a safety-aware
+    course without medical promises, and has no remote copy recorded. Grouping: course.yaml and arcanum.yaml recorded as one
+    document (both are 7-10 line config files).'
+  thesis_ru: 'Метаданные курса на платформе: черновик с пометкой active, цель - safety-aware курс без медицинских обещаний,
+    копия на платформе не зафиксирована. Группировка: course.yaml и arcanum.yaml записаны как один документ (оба - короткие
+    конфиги).'
+  rests_on:
+  - finding: f-b41-cyaml-draft
+    relation: supports
+  - finding: f-b41-cyaml-description
+    relation: supports
+  - finding: f-b41-cyaml-remote-id-empty
+    relation: supports
+  source_base_en: Two configuration files; no outside source. The description states the aim and a boundary (no medical promises);
+    the status field is the only place that says draft.
+  source_base_ru: Два конфигурационных файла; внешних источников нет. Описание задаёт цель и границу (без медицинских обещаний);
+    поле status - единственное место, где сказано draft.
+  links_other_hubs:
+  - target: 'course: Breathing Practices (README)'
+    relation: part_of
+    note_en: Metadata behind the README passport.
+    note_ru: Метаданные за паспортом в README.
+  open_questions_en:
+  - 'Why is a course with status draft marked active: true? The files do not say.'
+  - No price or enrolment terms are in these files.
+  open_questions_ru:
+  - 'Почему курс со статусом draft помечен active: true? Файлы не объясняют.'
+  - Цены и условий записи в этих файлах нет.
+  links_internal: []
+  links_research: []
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/breathing-practices/course.yaml'' -> ''courses/breathing-practices'': one path per
+      record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators).
+      The files read are those of the findings'' locators.'
+  origin: agent:2026-12-13:run-courses-hub-b41

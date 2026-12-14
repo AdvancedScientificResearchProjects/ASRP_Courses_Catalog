@@ -1,0 +1,464 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b62-rtosmap-computed
+  claim_en: The guide index says the numbers on the guide pages are computed from repository files by a script, every page
+    has a Russian twin, and Russian course text is translated on the English pages with the place of the original marked.
+  claim_ru: Индекс гайда говорит, что числа на страницах считаются скриптом по файлам репозитория, у каждой страницы есть
+    русский двойник, а русский текст курса переведён на английских страницах с указанием места оригинала.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmap-counts
+  claim_en: The course map states the course has 5 modules and 10 lessons, with titles and descriptions translated from the
+    Russian module and lesson files.
+  claim_ru: Карта курса указывает 5 модулей и 10 уроков; названия и описания переведены из русских файлов модулей и уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmap-boilerplate
+  claim_en: 'The module and lesson descriptions on the map repeat the titles (''Course module: ...'', ''Lesson: ...''); they
+    add no content beyond the title.'
+  claim_ru: 'Описания модулей и уроков на карте повторяют названия («Course module: ...», «Lesson: ...»); сверх названия содержания
+    не добавляют.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:29
+    quote: '| 1 | Real-time system model | Course module: Real-time system model |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:39
+    quote: '| 1.1 | Hard/soft real-time, latency and jitter | Lesson: Hard/soft real-time, latency and jitter |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmap-ref-limit
+  claim_en: The map says its 'reference ids cited' column shows which sources a lesson names, not whether the lesson reproduces
+    them correctly.
+  claim_ru: Карта говорит, что колонка «reference ids cited» показывает, какие источники урок называет, а не верно ли урок
+    их воспроизводит.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:50
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmap-lesson-sizes
+  claim_en: Lesson texts range from 36 to 115 lines; the two lessons of module 5 (platform choice; trace, tests and evidence
+    for real-time claims) are the shortest at 42 and 36 lines.
+  claim_ru: 'Тексты уроков имеют от 36 до 115 строк; два урока модуля 5 (выбор платформы; трассировка, тесты и доказательства
+    для real-time заявлений) самые короткие: 42 и 36 строк.'
+  type: observation
+  polarity: positive
+  scope_en: Line counts from the guide table, not independently counted.
+  scope_ru: Число строк взято из таблицы гайда, не пересчитано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:47
+    quote: '| 5.1 | FreeRTOS, Zephyr, CMSIS-RTOS2: choice and tradeoffs | Lesson: FreeRTOS, Zephyr, CMSIS-RTOS2: choice and
+      tradeoffs | REF-001, REF-002, REF-003, REF-004, REF-007, REF-008 | 42 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:48
+    quote: '| 5.2 | Trace, tests and evidence for real-time claims | Lesson: Trace, tests and evidence for real-time claims
+      | REF-001, REF-002, REF-004, REF-008 | 36 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/COURSE_MAP.md:42
+    quote: '| 2.2 | Timers, tickless mode and latency measurement | Lesson: Timers, tickless mode and latency measurement
+      | REF-001, REF-002, REF-003, REF-004, REF-008 | 115 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmod-unpublished
+  claim_en: The modules page lists remote_id as empty for the lesson entries; the lesson texts are in Russian.
+  claim_ru: Страница модулей указывает пустой remote_id для уроков; тексты уроков русские.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:25
+    quote: '- `remote_id`: empty'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:11
+    quote: Lesson text is in the linked `content.md` files and is Russian.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmod-headings
+  claim_en: 'All 10 lessons share the same five section headings: what it is and why, analysis, practice, safety, summary.'
+  claim_ru: 'У всех 10 уроков одинаковые пять заголовков: что и зачем, разбор, практика, безопасность, итог.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:129
+    quote: '| What it is and why | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:130
+    quote: '| Analysis | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:131
+    quote: '| Practice | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:132
+    quote: '| Safety | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/MODULES.md:133
+    quote: '| Summary | 10 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmod-lab-plan
+  claim_en: The modules page lists a ten-lab track from the research brief (latency and jitter, scheduler, timers, synchronization,
+    priority inversion, memory, ISR-to-task, driver boundary, RTOS comparison, evidence) and says it is a plan inside the
+    brief, not a record that the labs were run; no lab report exists in the repository.
+  claim_ru: Страница модулей перечисляет десять лабораторных из исследовательского брифа (задержка и джиттер, планировщик,
+    таймеры, синхронизация, инверсия приоритетов, память, ISR в задачу, граница драйвера, сравнение RTOS, доказательства)
+    и говорит, что это план в брифе, а не запись выполненных работ; лабораторных отчётов в репозитории нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62
+    locator: courses/rtos-embedded-os/guide/MODULES.md:137
+    quote: It is a plan inside the research brief, not a record that the labs were run; no lab report exists in the repository.
+    relation: supports
+  - source: rtos-research-brief-b62
+    locator: courses/rtos-embedded-os/guide/MODULES.md:139
+    quote: '1. Real-time vocabulary lab: measure the latency and jitter of a simple periodic task.'
+    relation: supports
+  - source: rtos-research-brief-b62
+    locator: courses/rtos-embedded-os/guide/MODULES.md:148
+    quote: '10. Evidence lab: collect a trace/timing report and write a limitation statement for a real-time claim.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmod-inversion-lab
+  claim_en: 'One planned lab is a priority-inversion exercise: a low-priority task holds a mutex, a high-priority task blocks,
+    a medium-priority task creates the inversion, and a mitigation is enabled.'
+  claim_ru: 'Одна из запланированных лабораторных — инверсия приоритетов: низкоприоритетная задача держит мьютекс, высокоприоритетная
+    блокируется, среднеприоритетная создаёт инверсию, затем включается смягчение.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62
+    locator: courses/rtos-embedded-os/guide/MODULES.md:143
+    quote: '5. Priority inversion lab: a low-priority task holds a mutex, a high-priority task blocks, a medium-priority task
+      creates the inversion; enable a mitigation.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosmod-evidence-lab
+  claim_en: The last planned lab asks learners to collect a trace or timing report and write a limitation statement for a
+    real-time claim.
+  claim_ru: Последняя запланированная лабораторная просит собрать трассу или отчёт по времени и написать заявление об ограничениях
+    для real-time утверждения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62
+    locator: courses/rtos-embedded-os/guide/MODULES.md:148
+    quote: '10. Evidence lab: collect a trace/timing report and write a limitation statement for a real-time claim.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62

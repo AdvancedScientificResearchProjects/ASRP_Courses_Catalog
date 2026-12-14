@@ -1,0 +1,72 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b46-comm-m05-l02
+  path: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Communication Protocols, module 5, lesson 2: Metrics, traces, logs and secure ingestion (content.md and lesson.yaml;
+    one document)'
+  title_ru: 'Протоколы связи, модуль 5, урок 2: Metrics, traces, logs и secure ingestion (content.md и lesson.yaml; один документ)'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: A draft lesson that teaches choosing metrics, traces or logs for a task, keeping their volume in check, and receiving
+    telemetry securely by default (encryption, device authentication, per-topic rights, input validation, redaction).
+  thesis_ru: Черновик урока о выборе метрик, трейсов или логов под задачу, контроле их объёма и защищённом по умолчанию приёме
+    телеметрии (шифрование, аутентификация устройства, права по темам, валидация на входе, очистка).
+  rests_on:
+  - finding: f-b46l2-status-draft
+    relation: supports
+  - finding: f-b46l2-otel-three-signals
+    relation: supports
+  - finding: f-b46l2-correlation
+    relation: supports
+  - finding: f-b46l2-sampling
+    relation: qualifies
+  - finding: f-b46l2-cardinality
+    relation: supports
+  - finding: f-b46l2-tls-dtls
+    relation: supports
+  - finding: f-b46l2-device-auth
+    relation: supports
+  - finding: f-b46l2-practice-checklist
+    relation: supports
+  - finding: f-b46l2-own-systems-boundary
+    relation: qualifies
+  - finding: f-b46l2-outcome-ability
+    relation: qualifies
+  source_base_en: Engineering teaching; register ids on standards and documentation (REF-001 MQTT 5.0, REF-002 CoAP, REF-007
+    OpenTelemetry, REF-008 Wireshark guide), the register giving only titles and links (works not opened). Definitions of
+    the three signals, sampling, cardinality and the security checklist are the course author's own teaching with no source.
+    The lesson states its safety boundary. No health or ability claim beyond the generic result statement; no price.
+  source_base_ru: Инженерное учение; номера реестра на стандарты и документацию (REF-001 MQTT 5.0, REF-002 CoAP, REF-007 OpenTelemetry,
+    REF-008 руководство Wireshark); реестр даёт только названия и ссылки (работы не открывались). Определения трёх сигналов,
+    сэмплирование, кардинальность и чеклист безопасности — собственное учение автора курса без источника. Граница безопасности
+    заявлена. Утверждений о здоровье или способностях, кроме общего результата, нет; цен нет.
+  links_internal:
+  - document: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality
+    relation: continues
+    note_en: 'The lesson opens from the previous one: schema, units and timestamps are already under control.'
+    note_ru: 'Урок исходит из предыдущего: схема, единицы и метки времени уже под контролем.'
+    evidence: content.md:5
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Communication Protocols and Telemetry (courses/communication-protocols)'
+    relation: part_of
+    note_en: A lesson of module 5.
+    note_ru: Урок модуля 5.
+  - target: 'hub doc: courses/communication-protocols/knowledge/safety/communication-protocols-telemetry-course-safety.md'
+    relation: cites
+    note_en: The lesson links this safety file (line 52).
+    note_ru: Урок ссылается на этот файл безопасности (строка 52).
+  open_questions_en:
+  - Is "sampling lowers volume without losing interesting cases" true for 1-in-N sampling? The lesson lists 1-in-N and slow/failed-only
+    together without a qualification.
+  - Do REF-001 and REF-002 support the exact statements (enhanced authentication, DTLS for CoAP)? The works were not opened.
+  open_questions_ru:
+  - Верно ли, что сэмплирование снижает объём «не теряя интересные случаи» для варианта 1 из N? Урок называет 1 из N и «только
+    медленные и ошибочные» вместе без оговорки.
+  - Подтверждают ли REF-001 и REF-002 именно эти утверждения (enhanced authentication, DTLS для CoAP)? Работы не открывались.
+  origin: agent:2026-12-13:run-courses-hub-b46

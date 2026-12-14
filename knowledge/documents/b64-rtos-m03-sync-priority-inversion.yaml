@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  author_en: null
+  series:
+    id: rtos-embedded-os-course-modules
+    part: 3
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b64
+  links_research: []
+  genre: course-fragment
+  topic: rtos-embedded-os-course
+  path: courses/rtos-embedded-os/modules/03-sync-priority-inversion
+  title_en: 'RTOS course, module 3: synchronisation and priority inversion (primitives, inheritance, deadlock, design review)'
+  title_ru: 'Курс «RTOS», модуль 3: синхронизация и priority inversion (примитивы, наследование, deadlock, design review)'
+  thesis_en: Module 3 (draft) teaches that mutex, semaphore, queue and event flags have different semantics, that mixing them
+    causes priority inversion and deadlock, and that these bugs are best bounded by inheritance, ceiling, lock ordering and
+    trace evidence. Ability outcomes are stated as intentions only.
+  thesis_ru: Модуль 3 (черновик) учит, что mutex, semaphore, queue и event flags имеют разную семантику, их смешение даёт
+    инверсию приоритетов и deadlock, а ограничить эти баги помогают наследование, ceiling, порядок захвата и трасса. Результаты-умения
+    заявлены лишь как намерения.
+  rests_on:
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l1-mutex-owner
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l1-semaphore-no-inheritance
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l1-selection-rule
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-unbounded-inversion
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-pip-bounds
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-pcp
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-coffman
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-pi-not-deadlock
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-l2-no-proof
+    relation: qualifies
+  - finding: f-b64-rtos-m03-sync-priority-inversion-outcome-claim
+    relation: supports
+  - finding: f-b64-rtos-m03-sync-priority-inversion-draft
+    relation: qualifies
+  source_base_en: 'Own teaching text in Russian (two lessons plus generic module files). Explicit reference-register codes:
+    REF-001 to REF-003 (kernel documentation), REF-005 (priority inheritance protocols paper) and REF-008 (SystemView) next
+    to individual statements; the Coffman conditions are named without a reference. The works were not opened. The central
+    design rules (choose mutex for data, lock ordering) are stated as teaching without data. No health claim, no price, no
+    personal data; result claims are only stated learning outcomes.'
+  source_base_ru: 'Собственный учебный текст на русском (два урока и общие файлы модуля). Явные коды реестра: REF-001–REF-003
+    (документация ядер), REF-005 (статья о протоколах наследования приоритета) и REF-008 (SystemView) рядом с отдельными утверждениями;
+    условия Коффмана названы без ссылки. Работы не открывались. Основные проектные правила (mutex для данных, порядок захвата)
+    поданы как учение без данных. Утверждений о здоровье, цен и персональных данных нет; утверждения о результатах — только
+    заявленные цели обучения.'
+  links_internal:
+  - document: courses/rtos-embedded-os/modules/02-scheduler-tasks
+    relation: continues
+    note_en: Builds on scheduling, preemption and tracing taught in module 2.
+    note_ru: Опирается на планирование, вытеснение и трассировку из модуля 2.
+    evidence: thematic
+  - document: courses/rtos-embedded-os/modules/04-memory-isr-drivers
+    relation: related
+    note_en: Module 4 continues with memory, ISR and drivers and reuses the FromISR rules introduced here.
+    note_ru: Модуль 4 продолжает памятью, ISR и драйверами и использует правила FromISR, введённые здесь.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Module 3 of the RTOS and embedded OS course.
+    note_ru: Модуль 3 курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - 'The module and both lessons are still draft: when will they be reviewed or published?'
+  - Do REF-005 and the RTOS documents say what the lessons attribute to them (inheritance bounds blocking; PCP prevents deadlock;
+    FreeRTOS inheritance only in mutexes)? The works were not opened.
+  - Which work stands behind the "Coffman conditions"?
+  open_questions_ru:
+  - 'Модуль и оба урока всё ещё черновики: когда они будут проверены или опубликованы?'
+  - Говорят ли REF-005 и документации RTOS то, что им приписывают уроки (наследование ограничивает блокировку; PCP предотвращает
+    deadlock; наследование во FreeRTOS только в mutex)? Работы не открывались.
+  - Какая работа стоит за «условиями Коффмана»?
+  id: d-b64-rtos-m03-sync-priority-inversion

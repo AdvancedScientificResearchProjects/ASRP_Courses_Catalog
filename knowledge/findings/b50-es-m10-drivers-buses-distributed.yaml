@@ -1,0 +1,418 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-m10-purpose
+  claim_en: 'Stated goal: to connect local firmware to multi-node embedded systems, showing how timing budgets, bus arbitration,
+    DMA ownership, cache coherency, heartbeat design and diagnostics shape real products.'
+  claim_ru: 'Заявленная цель: связать локальную firmware с многоузловыми встроенными системами, показав, как бюджеты времени,
+    арбитраж шины, владение DMA, когерентность кэша, дизайн heartbeat и диагностика формируют реальные продукты.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:5
+    quote: This module connects local firmware to multi-node embedded systems. Students learn how timing budgets, bus arbitration,
+      DMA ownership, cache coherency,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-required-output
+  claim_en: 'Required output: bus selection and message set, timing budget with arbitration and deadline assumptions, heartbeat
+    and watchdog policy, DMA/cache ownership note, degraded-mode behaviour after missed messages, diagnostic log and acceptance
+    criteria.'
+  claim_ru: 'Обязательный результат: выбор шины и набор сообщений, бюджет времени с допущениями об арбитраже и дедлайнах,
+    политика heartbeat и watchdog, заметка о владении DMA/кэшем, поведение в деградированном режиме после пропущенных сообщений,
+    журнал диагностики и критерии приёмки.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:15
+    quote: '- bus selection and message set;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:20
+    quote: '- diagnostic log and acceptance criteria.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-completion
+  claim_en: 'Stated ability target: the student can show how one signal moves from sensor to controller to diagnostic output,
+    including timing, ownership, failure detection and recovery. No outcome data is given.'
+  claim_ru: 'Заявленная цель по умениям: студент может показать, как один сигнал проходит от датчика к контроллеру и к диагностическому
+    выводу, включая время, владение, обнаружение отказов и восстановление. Данных о результатах нет.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:24
+    quote: The student can show how one signal moves from sensor to controller to diagnostic output, including timing, ownership,
+      failure detection and recovery.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-evidence-pack
+  claim_en: 'The module defines an evidence pack: message catalog, timing table, bus-load estimate, heartbeat state machine,
+    diagnostic log sample and fault campaign result.'
+  claim_ru: 'Модуль определяет пакет свидетельств: каталог сообщений, таблица времён, оценка загрузки шины, конечный автомат
+    heartbeat, образец журнала диагностики и результат кампании отказов.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:29
+    quote: The evidence pack includes a message catalog, timing table, bus-load estimate, heartbeat state machine, diagnostic
+      log sample and fault campaign result.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-failure-modes
+  claim_en: 'Five typical failure modes are named: bus saturation or priority inversion, node reboot while others use stale
+    state, DMA buffer reuse before transfer completion, missing heartbeat from scheduling jitter, and a diagnostic log too
+    weak to separate power, software and wiring faults. No source or incident data is cited.'
+  claim_ru: 'Названо пять типичных отказов: насыщение шины или инверсия приоритетов, перезагрузка узла при устаревшем состоянии
+    у остальных, повторное использование DMA-буфера до окончания передачи, пропуск heartbeat из-за джиттера планировщика,
+    журнал диагностики, не различающий неисправности питания, ПО и проводки. Источники и данные об авариях не приведены.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m10-drivers-buses-distributed-background-implicit
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:37
+    quote: '- bus saturation or priority inversion on the network;'
+    relation: supports
+  - source: b50-es-m10-drivers-buses-distributed-background-implicit
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:39
+    quote: '- DMA buffer reused before transfer completion;'
+    relation: supports
+  - source: b50-es-m10-drivers-buses-distributed-background-implicit
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:41
+    quote: '- diagnostic log too weak to distinguish power, software and wiring faults.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-lessons-two
+  claim_en: 'Structure: two lessons, buses UART/SPI/I2C/CAN with arbitration, and DMA ownership, cache coherency, heartbeat
+    and distributed nodes.'
+  claim_ru: 'Структура: два урока — шины UART/SPI/I2C/CAN и арбитраж; владение DMA, когерентность кэша, heartbeat и распределённые
+    узлы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/README.md:9
+    quote: '| 01 | Buses UART/SPI/I2C/CAN and arbitration /'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/README.md:10
+    quote: '| 02 | DMA ownership, cache coherency, heartbeat and distributed nodes /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-driver-pack-no-counterpart
+  claim_en: module.yaml declares outputs "driver test pack" and "network timing budget"; the Required Output list of content.md
+    has no driver-test item (it names bus selection, timing budget, heartbeat policy, DMA/cache note, degraded mode, diagnostic
+    log), so the declared driver test pack has no counterpart in the text.
+  claim_ru: module.yaml объявляет результаты «driver test pack» и «network timing budget»; в списке Required Output в content.md
+    нет пункта о тестах драйверов (есть выбор шины, бюджет времени, политика heartbeat, заметка DMA/кэш, деградированный режим,
+    журнал диагностики), поэтому объявленный набор тестов драйверов не имеет пары в тексте.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/module.yaml:10
+    quote: '- driver test pack'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/content.md:15
+    quote: '- bus selection and message set;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-schedule
+  claim_en: module.yaml places the module in weeks 11 and 12 with availability_date 2026-09-24.
+  claim_ru: module.yaml относит модуль к неделям 11 и 12, availability_date 2026-09-24.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/module.yaml:6
+    quote: 'weeks: - 11 - 12'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/module.yaml:13
+    quote: 'availability_date: ''2026-09-24'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m10-twin-files-damaged
+  claim_en: 'contents/en.md carries a Russian paragraph inside the English text, and contents/ru.md keeps only the purpose
+    paragraph and bare headings for required output, completion standard, evidence pack and failure modes: the twin files
+    are incomplete while content.md holds the full text.'
+  claim_ru: 'contents/en.md содержит русский абзац внутри английского текста, а contents/ru.md оставляет только абзац о цели
+    и пустые заголовки для результата, критерия завершения, пакета свидетельств и отказов: файлы-двойники неполны, тогда как
+    content.md содержит полный текст.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/contents/en.md:28
+    quote: Пакет evidence включает message catalog, timing table, bus-load estimate,
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/10-drivers-buses-distributed-systems/contents/ru.md:9
+    quote: '## Обязательный результат ## Критерий завершения'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

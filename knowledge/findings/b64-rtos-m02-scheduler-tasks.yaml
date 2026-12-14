@@ -1,0 +1,1480 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b64-rtos-m02-scheduler-tasks-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 2 (scheduler and tasks) and its two lessons as draft
+    and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 2 (планировщик и задачи) и два его урока как черновик
+    (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-structure
+  claim_en: The module lists two lessons; the README repeats the same two-lesson list.
+  claim_ru: Модуль включает два урока; README повторяет тот же список из двух уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/module.yaml:15
+    quote: 'path: lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/module.yaml:19
+    quote: 'path: lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/README.md:7
+    quote: '- 1. ['
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage) and names no topic-specific content; the same text stands in the other
+    modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-outcome-claim
+  claim_en: The module states, as a learning outcome, that after it the learner can explain the key limits of the topic, do
+    a minimal practice and record the result in an engineering/research journal. No assessment or evidence of the outcome
+    is given.
+  claim_ru: Модуль заявляет как цель обучения, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать результат в инженерный/исследовательский журнал. Оценки или свидетельств достижения результата
+    нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-source-guidance
+  claim_en: The module tells authors to use knowledge/source-materials/ for the authorial and media frame and knowledge/research/
+    for verifiable publications, standards and documentation; it names no source itself.
+  claim_ru: Модуль отсылает авторов к knowledge/source-materials/ для авторской и медийной рамки и к knowledge/research/ для
+    проверяемых публикаций, стандартов и документации; сам он источников не называет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-goal
+  claim_en: 'Lesson 1 states its aim: to explain three inseparable ideas, preemption, priorities and context switch, without
+    which no latency guarantee of module 1 can be explained.'
+  claim_ru: 'Урок 1 заявляет цель: объяснить три неразделимых понятия — вытеснение, приоритеты и context switch, без которых
+    нельзя объяснить ни одну гарантию latency из первого модуля.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:5
+    quote: Планировщик — это сердце RTOS
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-preemption-guarantee
+  claim_en: 'The lesson says preemption is what gives a real-time system its main property: a guarantee that a high-priority
+    reaction will not wait for low-priority code to finish.'
+  claim_ru: Урок утверждает, что именно вытеснение даёт real-time системе главное свойство — гарантию, что высокоприоритетная
+    реакция не будет ждать, пока низкоприоритетный код закончит работу.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:8
+    quote: Именно вытеснение даёт real-time системе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-cooperative-risk
+  claim_en: The lesson says cooperative scheduling is simple but dangerous, because one greedy loop breaks all deadlines.
+  claim_ru: 'Урок говорит, что кооперативная модель проста, но опасна: один «жадный» цикл срывает все дедлайны.'
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:19
+    quote: 'опасно: один «жадный» цикл срывает все дедлайны.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-default-preemptive
+  claim_en: The lesson states, citing the FreeRTOS, Zephyr and CMSIS-RTOS2 documentation (REF-001 to REF-003), that all three
+    are by default built around a priority-based preemptive scheduler.
+  claim_ru: Урок утверждает со ссылкой на документацию FreeRTOS, Zephyr и CMSIS-RTOS2 (REF-001–REF-003), что все три по умолчанию
+    построены вокруг приоритетного вытесняющего планировщика.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:22
+    quote: FreeRTOS, Zephyr и абстракция CMSIS-RTOS2 по
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:22
+    quote: FreeRTOS, Zephyr и абстракция CMSIS-RTOS2 по
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:22
+    quote: FreeRTOS, Zephyr и абстракция CMSIS-RTOS2 по
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-rate-monotonic
+  claim_en: The lesson attributes to Liu and Layland (REF-004) the rate-monotonic rule (the shorter the period, the higher
+    the priority) and calls it an optimal static assignment for periodic tasks under assumptions.
+  claim_ru: Урок приписывает Liu и Layland (REF-004) правило rate-monotonic (чем короче период, тем выше приоритет) и называет
+    его оптимальным статическим назначением для периодических задач при допущениях.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:33
+    quote: теория даёт правило rate-monotonic — чем короче период задачи, тем выше её
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-rm-assumptions-caveat
+  claim_en: 'The lesson limits the rule: its assumptions hold only in part in a real device and must be checked, not taken
+    on faith.'
+  claim_ru: 'Урок ограничивает правило: его допущения лишь отчасти выполняются в реальном устройстве и должны проверяться,
+    а не приниматься на веру.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: The caveat is placed next to the REF-004 citation; whether the 1973 paper itself says it was not checked.
+  scope_ru: Оговорка стоит рядом со ссылкой на REF-004; говорит ли это сама статья 1973 года, не проверялось.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:35
+    quote: ряде допущений, которые в реальном
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-roundrobin-no-guarantee
+  claim_en: The lesson says round-robin time slicing between equal priorities is fair but adds no real-time guarantee; different
+    deadlines should sit on different priorities.
+  claim_ru: Урок говорит, что round-robin между равными приоритетами честен, но не даёт real-time гарантий; разные дедлайны
+    должны жить на разных приоритетах.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:40
+    quote: тике. Это честно, но не добавляет real-time гарантий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-pendsv
+  claim_en: The lesson states that on Cortex-M the context switch is done through the lowest-priority PendSV exception, so
+    it does not cut into a critical ISR. No source is named.
+  claim_ru: Урок утверждает, что на Cortex-M переключение контекста выполняется через исключение PendSV самого низкого приоритета
+    и потому не вклинивается в критичную ISR. Источник не назван.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:48
+    quote: через исключение PendSV самого низкого приоритета
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-switch-cost-number
+  claim_en: The lesson says a context switch costs tens to hundreds of clock cycles plus possible cache misses, and should
+    be measured, not estimated. No source or measurement is given for the range.
+  claim_ru: Урок говорит, что переключение контекста стоит десятки–сотни тактов плюс возможные промахи кэша и его надо измерять,
+    а не оценивать. Источника или измерения для этого диапазона нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:51
+    quote: 'нулевая: это десятки–сотни тактов плюс возможные промахи кэша.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-principle
+  claim_en: 'The lesson closes with a principle: real-time design is managing the balance between a priority guarantee and
+    the non-zero cost of switching, not trust in a fast enough processor.'
+  claim_ru: 'Урок завершается принципом: real-time дизайн — это управление балансом между гарантией приоритета и ненулевой
+    ценой переключения, а не вера в достаточно быстрый процессор.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:57
+    quote: Real-time дизайн — это управление этим балансом, а не вера в «достаточно быстрый»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-practice-protocol
+  claim_en: The practice asks the learner to log min, median, max and p99 of the delay from tick to task start over 1000 activations
+    on a training board or simulator.
+  claim_ru: Практика просит записать min, median, max и p99 задержки от тика до запуска задачи по 1000 срабатываниям на учебной
+    плате или в симуляторе.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:73
+    quote: '`min/median/max/p99` по 1000 срабатываниям.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-systemview
+  claim_en: The practice points to SEGGER SystemView (REF-008) or the DWT cycle counter for estimating the context-switch
+    cost.
+  claim_ru: Практика указывает SEGGER SystemView (REF-008) или счётчик циклов DWT для оценки стоимости переключения контекста.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:74
+    quote: трассировку ядра (SEGGER SystemView,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-priority-experiment
+  claim_en: The practice predicts that raising the low task above the high one makes the high task miss its deadline, which
+    is meant to show that priorities are the scheduling rule. No result is recorded.
+  claim_ru: 'Практика предполагает, что при повышении приоритета низкой задачи выше высокой высокая сорвёт дедлайн, что должно
+    показать: приоритеты и есть правило планирования. Результат не записан.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:78
+    quote: Запишите, как сорвался дедлайн `T_high` — это наглядно показывает, что
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-safety
+  claim_en: The safety section limits all experiments to a training board or simulator and forbids changing priorities or
+    scheduler configuration on a production device without a rollback plan.
+  claim_ru: Раздел о безопасности ограничивает эксперименты учебной платой или симулятором и запрещает менять приоритеты или
+    конфигурацию планировщика на production-устройстве без плана отката.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:90
+    quote: на production-устройстве без плана отката и согласования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l1-outcome
+  claim_en: Lesson 1 states that the learner can, after it, explain cooperative versus preemptive scheduling, task states,
+    priorities as a rule, apply rate-monotonic as a starting point, and keep a practice log that measures the switch cost
+    in numbers. No assessment is given.
+  claim_ru: Урок 1 заявляет, что после него ученик объяснит разницу между кооперативным и вытесняющим планированием, состояния
+    задачи, приоритет как правило, применит rate-monotonic как отправную точку и ведёт журнал, измеряющий стоимость переключения
+    числами. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:95
+    quote: 'После урока ученик умеет: объяснить разницу между кооперативным и вытесняющим'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-goal
+  claim_en: 'Lesson 2 states its aim: the tick, software timers, tickless mode and, above all, measuring reaction latency
+    as a number rather than judging it by eye.'
+  claim_ru: 'Урок 2 заявляет цель: системный тик, программные таймеры, tickless и, главное, измерение латентности реакции
+    числом, а не на глаз.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:11
+    quote: Latency — это то, за что real-time система отвечает
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-tick-rate
+  claim_en: The lesson cites FreeRTOS documentation (REF-001) for a typical tick rate of 100 to 1000 Hz, that is a tick of
+    10 to 1 ms.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS (REF-001) называет типичную частоту тика 100–1000 Гц, то есть тик 10–1
+    мс.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:18
+    quote: типично 100–1000 Гц, то есть тик 10–1 мс (REF-001)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-delay-resolution
+  claim_en: The lesson says timeout resolution is limited by the tick, so vTaskDelay(1) at a 1 ms tick can mean anything from
+    about 0 to 1 ms.
+  claim_ru: Урок говорит, что разрешение таймаутов ограничено тиком, поэтому vTaskDelay(1) при тике 1 мс может означать от
+    ~0 до 1 мс.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:21
+    quote: может означать «от ~0 до
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-software-timers
+  claim_en: The lesson says, citing the three RTOS documents (REF-001 to REF-003), that a software-timer callback runs in
+    the timer daemon task, not in an ISR, so its jitter depends on that task priority and system load; for hard deadlines
+    a hardware timer with a direct ISR is more precise.
+  claim_ru: Урок говорит со ссылкой на три документации (REF-001–REF-003), что коллбэк программного таймера выполняется в
+    задаче-демоне, а не в ISR, поэтому его джиттер зависит от приоритета этой задачи и нагрузки; для жёстких дедлайнов аппаратный
+    таймер с прямым ISR точнее.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:27
+    quote: 'periodic. Ключевой нюанс: коллбэк программного таймера выполняется в контексте'
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:27
+    quote: 'periodic. Ключевой нюанс: коллбэк программного таймера выполняется в контексте'
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:27
+    quote: 'periodic. Ключевой нюанс: коллбэк программного таймера выполняется в контексте'
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-tickless-saving
+  claim_en: The lesson cites FreeRTOS and Zephyr documentation (REF-001, REF-002) and says tickless idle sharply lowers power
+    consumption in battery devices. The size of the saving is not quantified.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS и Zephyr (REF-001, REF-002) говорит, что tickless idle резко снижает
+    потребление в батарейных устройствах. Величина выигрыша не указана.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:37
+    quote: Это резко снижает потребление в батарейных устройствах
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:37
+    quote: Это резко снижает потребление в батарейных устройствах
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-tickless-costs
+  claim_en: The lesson admits tickless has costs (timer precision, wake-up delay, errata of low-frequency timers on some platforms)
+    and calls it a trade-off between energy and predictable timing that must always be checked by measurement.
+  claim_ru: Урок признаёт, что у tickless есть цена (точность таймера, задержка выхода из сна, errata низкочастотных таймеров
+    на части платформ), и называет его компромиссом между энергией и предсказуемым временем, который всегда проверяют замерами.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:39
+    quote: на части платформ встречаются errata
+    relation: supports
+  - source: b64-rtos-practice-implicit
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:40
+    quote: Tickless — это компромисс «энергия против предсказуемой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-latency-definitions
+  claim_en: The lesson defines interrupt latency (event to ISR entry) and scheduling latency (high-priority task ready to
+    actually running).
+  claim_ru: Урок определяет interrupt latency (от события до входа в ISR) и scheduling latency (от готовности высокоприоритетной
+    задачи до реального запуска).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:43
+    quote: Различают interrupt latency (от события до входа в ISR) и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-liu-layland-numbers
+  claim_en: The lesson says classical schedulability theory (Liu and Layland, REF-004) gives conditions for meeting deadlines,
+    but real numbers on a given board come only from measurement.
+  claim_ru: Урок говорит, что классическая теория планируемости (Liu и Layland, REF-004) описывает условия укладывания в дедлайны,
+    но реальные числа на конкретной плате дают только измерения.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:46
+    quote: Классическая теория планируемости (Liu & Layland, REF-004)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-methods
+  claim_en: The lesson presents two measurement methods (GPIO toggle with a logic analyser or oscilloscope; the Cortex-M DWT
+    CYCCNT cycle counter, resolution down to one cycle) without naming a source.
+  claim_ru: Урок называет два метода измерения (GPIO-toggle с логическим анализатором или осциллографом; счётчик циклов DWT
+    CYCCNT на Cortex-M с разрешением до одного такта), источник не называет.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:52
+    quote: 'счётчик циклов DWT `CYCCNT`: он считает такты ядра, давая разрешение'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-systemview
+  claim_en: The lesson cites SEGGER SystemView documentation (REF-008) for showing task switches, ISRs and timings on a time
+    line.
+  claim_ru: Урок ссылается на документацию SEGGER SystemView (REF-008) как на средство показать переключения задач, ISR и
+    тайминги на шкале времени.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:54
+    quote: SEGGER SystemView (REF-008)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-practice-protocol
+  claim_en: The practice asks for a log of 100 events with min, median and max latency, then a repeat with tickless idle enabled;
+    lesson 1 of the same module asks for 1000 activations, so sample size differs between the two lessons without comment.
+  claim_ru: Практика просит журнал из 100 событий с min, median, max латентности и повтор с включённым tickless idle; урок
+    1 того же модуля просит 1000 срабатываний, то есть размер выборки в двух уроках различается без комментария.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:91
+    quote: '4. Собери журнал из 100 событий: запиши min / median / max латентности.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:73
+    quote: '`min/median/max/p99` по 1000 срабатываниям.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-example-numbers
+  claim_en: The lesson gives median 3 microseconds and max 12 microseconds only as an example of an observation line; no measurement
+    behind these numbers is shown.
+  claim_ru: Урок приводит median 3 мкс и max 12 мкс лишь как пример строки наблюдения; измерения за этими числами не показано.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:96
+    quote: '**наблюдение** (например, median ≈ 3 мкс, max ≈ 12 мкс)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-no-guarantee
+  claim_en: The lesson says to present a result as a training measurement on a specific board, not as a guarantee for other
+    hardware, and to change tick or tickless settings of a production device only with a rollback plan.
+  claim_ru: Урок велит формулировать результат как учебное измерение на конкретной плате, а не как гарантию для другого железа,
+    и менять тик или tickless на production-устройстве только с планом отката.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:105
+    quote: учебное измерение на конкретной плате, а не как гарантию для другого железа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m02-scheduler-tasks-l2-outcome
+  claim_en: Lesson 2 states that the learner can, after it, explain the system tick, tell hardware from software timers, describe
+    tickless trade-offs, separate interrupt from scheduling latency and measure latency in numbers. No assessment is given.
+  claim_ru: Урок 2 заявляет, что после него ученик объяснит роль тика, различит аппаратные и программные таймеры, опишет компромиссы
+    tickless, разделит interrupt и scheduling latency и измерит латентность числом. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/02-timers-tickless-mode-i-izmerenie-latency/content.md:110
+    quote: 'После урока ученик умеет: объяснить роль системного тика и связь разрешения'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64

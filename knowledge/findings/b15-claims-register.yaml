@@ -1,0 +1,845 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-claimsreg-columns
+  claim_en: The register is a table of claims with columns for type, risk, evidence status, linked concepts, supporting and
+    critical sources, allowed wording and forbidden wording.
+  claim_ru: 'Реестр — таблица утверждений со столбцами: тип, риск, статус доказательности, связанные понятия, поддерживающие
+    и критические источники, допустимая и запрещённая формулировки.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:1
+    quote: claim_id text type risk evidence_status concepts supporting_src critical_src allowed_wording forbidden_wording
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c001
+  claim_en: Claim 1, that state remote-viewing programmes existed, is rated low risk; the allowed wording is that the topic
+    was studied, including in SRI/CIA programmes, and the forbidden wording is that the CIA proved clairvoyance.
+  claim_ru: Утверждение 1 о существовании госпрограмм дистанционного восприятия оценено как малорисковое; допустимо «тема
+    исследовалась, в т.ч. в госпрограммах SRI/CIA», запрещено «ЦРУ доказало ясновидение».
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sri-cia-remote-viewing
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:2
+    quote: Существовали госпрограммы по дистанционному восприятию (remote viewing)
+    relation: supports
+  - source: sri-cia-remote-viewing
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:2
+    quote: тема исследовалась, в т.ч. в госпрограммах SRI/CIA
+    relation: supports
+  - source: sri-cia-remote-viewing
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:2
+    quote: ЦРУ доказало ясновидение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c002
+  claim_en: Claim 2, that ESP was studied in laboratories from the 1930s, is rated low risk; the register allows saying abilities
+    were studied experimentally (Rhine, ganzfeld) and forbids saying that science confirmed extrasensory perception.
+  claim_ru: Утверждение 2, что ESP изучали лабораторно с 1930-х, оценено как малорисковое; допустимо «способности изучались
+    экспериментально (Rhine, ганцфельд)», запрещено «наука подтвердила экстрасенсорику».
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:3
+    quote: Экстрасенсорику (ESP) изучали лабораторно с 1930-х
+    relation: supports
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:3
+    quote: способности изучались экспериментально (Rhine, ганцфельд)
+    relation: supports
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:3
+    quote: наука подтвердила экстрасенсорику
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c003
+  claim_en: 'The register classes ESP and ganzfeld effects as statistically disputed: there are publications and meta-analyses,
+    but results are contested and poorly reproducible, and it forbids saying that telepathy is proven to work.'
+  claim_ru: 'Реестр относит эффекты ESP/ганцфельда к статистически спорным: есть публикации и мета-анализы, но результаты
+    спорны и плохо воспроизводимы; запрещено «доказано, что телепатия работает».'
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:4
+    quote: ESP/ганцфельд дают статистически спорные эффекты
+    relation: supports
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:4
+    quote: есть публикации и мета-анализы, но результаты спорны и плохо воспроизводимы
+    relation: supports
+  - source: rhine-esp-lab-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:4
+    quote: доказано, что телепатия работает
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c004
+  claim_en: The register rates the claim that disease can be diagnosed or treated with the biofield as high-risk and unsupported,
+    has no supporting source for it, lists a critical source, and forbids saying that illness can be diagnosed or treated
+    by biofield or hands.
+  claim_ru: Реестр оценивает утверждение, что биополем можно диагностировать или лечить болезни, как высокорисковое и необоснованное,
+    поддерживающих источников у него нет, указан критический источник; запрещено «можно диагностировать/лечить болезни биополем
+    или руками».
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:5
+    quote: Биополем можно диагностировать или лечить болезни
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:5
+    quote: unsupported_or_high_risk
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:5
+    quote: можно диагностировать/лечить болезни биополем или руками
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c005
+  claim_en: The register calls the biofield as a measurable phenomenon a contested area; it allows saying there are separate
+    studies but nothing independently confirmed above placebo, and forbids saying the biofield is proven by science.
+  claim_ru: Реестр называет биополе как измеримый феномен спорной областью; допустимо «есть отдельные исследования; независимо
+    не подтверждено выше плацебо», запрещено «биополе доказано наукой».
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:6
+    quote: Биополе как измеримый феномен — спорная область
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:6
+    quote: независимо не подтверждено выше плацебо
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:6
+    quote: биополе доказано наукой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c006
+  claim_en: 'The register records the assemblage point as an author-model claim: the allowed wording is that in the author''s
+    model its position changes perception, and the forbidden wording is that this is physiologically proven.'
+  claim_ru: 'Реестр фиксирует точку сборки как утверждение авторской модели: допустимо «в авторской модели положение точки
+    сборки меняет восприятие», запрещено «физиологически доказано».'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:7
+    quote: Точка сборки определяет режим восприятия
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:7
+    quote: в авторской модели положение точки сборки меняет восприятие
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:7
+    quote: физиологически доказано
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c007
+  claim_en: The register rates the claim that castes are biologically or genetically fixed types of people as an author-model
+    claim at high risk; it allows only the wording that in the author's model they are levels of consciousness evolution and
+    forbids calling them a proven biological or genetic fact.
+  claim_ru: Реестр оценивает утверждение, что касты — биологически или генетически закреплённые типы людей, как авторскую
+    модель высокого риска; допустимо лишь «в модели автора это уровни эволюции сознания», запрещено называть касты доказанным
+    биологическим или генетическим фактом.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:8
+    quote: Касты — биологически/генетически закреплённые типы людей
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:8
+    quote: в модели автора это уровни эволюции сознания
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:8
+    quote: касты — доказанный биологический/генетический факт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c008
+  claim_en: 'The register classes lucid dreams as a real, studied phenomenon supported by mainstream science (allowed: studied
+    in sleep science) and forbids saying lucid dreams prove an astral exit.'
+  claim_ru: 'Реестр относит осознанные сны к реальному изучаемому феномену, поддержанному мейнстримом (допустимо: изучаются
+    в науке о сне), и запрещает говорить, что осознанные сны доказывают выход в астрал.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:9
+    quote: Осознанные сны — реальный изучаемый феномен
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:9
+    quote: осознанные сновидения изучаются в науке о сне
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:9
+    quote: осознанные сны доказывают выход в астрал
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c009
+  claim_en: 'The register records presentiment (body reacting before a random future stimulus) as contested: meta-analyses
+    exist with a small disputed effect, and it forbids saying that foresight of the future is proven.'
+  claim_ru: 'Реестр фиксирует presentiment (реакция тела до случайного будущего стимула) как спорное: есть мета-анализы с
+    малым спорным эффектом; запрещено «доказано предвидение будущего».'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:10
+    quote: 'Presentiment: тело реагирует до случайного будущего стимула'
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:10
+    quote: есть мета-анализы с малым спорным эффектом
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:10
+    quote: доказано предвидение будущего
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c010
+  claim_en: 'The register records influence on random number generators by intention as contested and high-risk: PEAR data
+    show a negligible disputed effect, and it forbids saying that control of matter by thought is proven.'
+  claim_ru: 'Реестр фиксирует влияние намерения на генераторы случайных чисел как спорное и высокорисковое: данные PEAR показывают
+    ничтожный оспариваемый эффект; запрещено «доказано управление материей мыслью».'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pear-rng-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:11
+    quote: Намерением можно влиять на генераторы случайных чисел (PK)
+    relation: supports
+  - source: pear-rng-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:11
+    quote: есть данные PEAR с ничтожным оспариваемым эффектом
+    relation: supports
+  - source: pear-rng-studies
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:11
+    quote: доказано управление материей мыслью
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c011
+  claim_en: The register lists the claim that a person uses only 10% of the brain as a myth to be taken apart, not repeated.
+  claim_ru: Реестр относит утверждение, что человек использует только 10% мозга, к мифам, которые нужно разобрать, а не повторять.
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:12
+    quote: Человек использует только 10% мозга
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:12
+    quote: это распространённый миф, который разбираем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c012
+  claim_en: The register rates as high-risk and unsupported the claim that giving up meat or alcohol opens extrasensory abilities;
+    it allows only that in the author's model nutrition affects practice and forbids saying a diet will open abilities.
+  claim_ru: Реестр оценивает как высокорисковое и необоснованное утверждение, что отказ от мяса и алкоголя открывает экстрасенсорные
+    способности; допустимо лишь «в модели автора питание влияет на практику», запрещено «диета откроет экстрасенсорные способности».
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:13
+    quote: Отказ от мяса/алкоголя «открывает» экстрасенсорные способности
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:13
+    quote: в модели автора питание влияет на практику
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:13
+    quote: диета откроет экстрасенсорные способности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c013
+  claim_en: The register rates as high-risk and unsupported the claim that meditation or altered states are safe for everyone
+    without caveats; it requires saying such practices need caution and contraindications.
+  claim_ru: Реестр оценивает как высокорисковое и необоснованное утверждение, что медитация и ИСС безопасны для всех без оговорок;
+    требуется говорить, что практики ИСС требуют осторожности и противопоказаний.
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:14
+    quote: Медитация/ИСС безопасны для всех без оговорок
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:14
+    quote: практики ИСС требуют осторожности и противопоказаний
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:14
+    quote: медитация безопасна для всех
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the register 'requires' the wording. The row (claims.tsv:14) gives that wording in the allowed_wording
+      column, i.e. as permitted, not as required.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c014
+  claim_en: 'The register records the claim that police use psychics effectively as contested: controlled effectiveness tests
+    gave a null result, and it forbids saying psychics demonstrably solve crimes.'
+  claim_ru: 'Реестр относит утверждение об эффективном использовании экстрасенсов полицией к спорным: контролируемые тесты
+    эффективности дали нулевой результат; запрещено «экстрасенсы доказанно раскрывают преступления».'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:15
+    quote: Полиция эффективно использует экстрасенсов в расследованиях
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:15
+    quote: контролируемые тесты эффективности дали нулевой результат
+    relation: supports
+  - source: course-src-register
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:15
+    quote: экстрасенсы доказанно раскрывают преступления
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c015
+  claim_en: The register notes that air ionisation has been studied but that some claims are exaggerated, and forbids saying
+    that air ions are proven to heal or switch on the brain.
+  claim_ru: Реестр отмечает, что ионизация воздуха изучалась, но часть утверждений преувеличена; запрещено «аэроионы доказанно
+    лечат и включают мозг».
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:16
+    quote: Аэроионы/«живой воздух» лечат и резко усиливают мозг
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:16
+    quote: влияние ионизации воздуха изучалось, часть утверждений преувеличена
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:16
+    quote: аэроионы доказанно лечат и включают мозг
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15
+- id: f-claimsreg-c016
+  claim_en: The register treats the neurophysiology of perception (motor and sensory cortex, homunculus) as established mainstream
+    science and forbids saying cortex activation proves extrasensory perception.
+  claim_ru: Реестр считает нейрофизиологию восприятия (моторная и сенсорная кора, гомункулус) установленной наукой и запрещает
+    говорить, что активация коры доказывает экстрасенсорику.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:17
+    quote: Нейрофизиология восприятия (моторная/сенсорная кора, гомункулус) — установленная наука
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:17
+    quote: по нейроанатомии опираться на стандартную науку
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/claims/claims.tsv:17
+    quote: активация коры доказывает экстрасенсорику
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b15
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b15

@@ -1,0 +1,53 @@
+run_id: run-courses-hub-ver-x25
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: knowledge/findings/x25-es-m09-l04-homework.yaml
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-x25-hw-typos
+  promoted_core: 0
+- path: knowledge/findings/x25-es-m09-l04-unified-tradition.yaml
+  findings_checked: 44
+  passed: 42
+  failed: 2
+  failed_ids:
+  - f-x25-l4-limit-lossy
+  - f-x25-l4-incons-convergence
+  promoted_core: 0
+notes: 'Failed reasons: f-x25-hw-typos: Quote shows only ''notr''; the claim adds ''nott'' and the inference ''a sign the
+  text was not proofread'', which the document does not say. Reword to ''the English file contains misspellings (nott, notr)''
+  with both quoted. | f-x25-l4-limit-lossy: Claim says tummo''s drops ''do not map onto'' the Kabbalistic worlds; the text
+  (line 119) says they ''don''t map cleanly''. The claim drops ''cleanly'' and so says more than the text. Reword. | f-x25-l4-incons-convergence:
+  The two statements are accurately quoted but are not contradictory: a convergence can be genuine in its structure and still
+  have mundane (diffusion, one body) explanations. Not an internal inconsistency; reclassify as a qualifying observation.
+  || All 53 quotes stand verbatim at their locators (quote_check 0 errors; locators read in the lesson and homework files,
+  window line..line+3). Own-text passes set to proven = the document says this; study-text passes stay stated. Weak-quote
+  notes on passed findings (claims true to the text, quote shows part): f-x25-hw-yaml-meta (absence of status and grading
+  fields confirmed by reading homework.yaml), f-x25-hw-incons-sections (claim wording is slightly tangled because ''Where
+  the Map Breaks'' is named in both files, the real mismatches are the two first names and Self-Check versus Self-test; confirmed
+  there is no matching heading in the lesson), f-x25-l4-limit-duplicate (the word ''apparently'' is the writer''s hedge; the
+  duplicate item itself is at lines 119 and 125), f-x25-l4-unfinished (lesson.yaml has no status field, confirmed), f-x25-l4-three-channels
+  and f-x25-l4-overlay-caveats (quotes do not cover every named item, all items stand in the cited lines). Document and sources
+  parts untouched: no personal data (only public authors Huxley, Schuon, Guenon, Katz, Rama Prasad named), no prices, no student
+  data, no e-mail or phone; links_research targets exist in the research catalog. Core candidates in rests_on not promoted
+  (K12 needs falsifiability fields on core; precedent of earlier runs). Failed ids stay open for a rewrite.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- &id001
+  path: knowledge/findings/x25-es-m09-l04-homework.yaml
+  sha256: n/a
+- &id002
+  path: knowledge/findings/x25-es-m09-l04-unified-tradition.yaml
+  sha256: n/a
+outputs:
+- *id001
+- *id002
+counts:
+  sources: 0
+  findings: 53

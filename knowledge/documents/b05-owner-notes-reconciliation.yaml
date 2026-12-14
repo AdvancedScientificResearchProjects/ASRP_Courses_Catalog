@@ -1,0 +1,128 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-owner-notes-reconciliation
+  path: docs/OWNER_NOTES_RECONCILIATION.md
+  title_en: Course owner's remarks and their reconciliation with the findings of 2026-09-07
+  title_ru: Замечания владельца курсов и их сверка с находками 2026-09-07
+  genre: review
+  topic: course-tooling
+  thesis_en: The owner's remarks of 19.08 and 07.09.2026 on course repositories are logged one by one (N-1..N-13), tagged
+    as confirmed, owner decision, not covered or needs work, and matched with the census, delta reviews and CLI review; together
+    they show one markdown file serving two incompatible consumers and push toward prose-only content with structure in YAML,
+    leaving the arcanum12th-native versus GitHub-as-draft fork to the owner.
+  thesis_ru: Замечания владельца от 19.08 и 07.09.2026 по репозиториям курсов зафиксированы по одному (N-1..N-13), помечены
+    (совпало, решение владельца, не покрыто, требует проработки) и сведены с переписью, дельта-проверками и разбором CLI;
+    вместе они показывают, что один markdown-файл обслуживает двух несовместимых потребителей, и ведут к контенту из одной
+    прозы со структурой в YAML, а развилку arcanum12th-native или GitHub-как-черновик оставляют владельцу.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-ownernotes-one-file-two-consumers
+    relation: supports
+  - finding: f-ownernotes-n10-fork
+    relation: supports
+  - finding: f-ownernotes-n9-taxonomy-decision
+    relation: supports
+  - finding: f-ownernotes-n6-readiness-not-covered
+    relation: supports
+  - finding: f-ownernotes-n1-legacy-three-copies
+    relation: supports
+  - finding: f-ownernotes-n12-schema-forbids
+    relation: supports
+  - finding: f-ownernotes-spec-wrong
+    relation: qualifies
+  - finding: f-ownernotes-open-q-mermaid-stale
+    relation: qualifies
+  - finding: f-ownernotes-categories
+    relation: supports
+  source_base_en: An internal working document in Russian, no English twin. It rests on the portfolio owner's own remarks
+    (passed as screenshots, not in the hub), on the hub's own census, delta reviews and CLI review (cited by path), and on
+    platform and CLI source files cited by path and line. It cites no outside science and says nothing about health, abilities
+    or learning results of any course; the numbers it gives (1044 broken links, 52 of 52 lessons, 398 files) are the document's
+    retelling and were not recomputed. It is open about its own corrections and about which items its passes did not cover;
+    two of its open questions were already answered in its body.
+  source_base_ru: Внутренний рабочий документ на русском языке, английского двойника нет. Опирается на собственные замечания
+    владельца портфеля (переданы скринами, в хабе их нет), на перепись, дельта-проверки и разбор CLI самого хаба (даны путями)
+    и на исходники платформы и CLI с путями и строками. Внешней науки не цитирует и ничего не говорит о влиянии курсов на
+    здоровье, способности или результаты обучения; приведённые числа (1044 битые ссылки, 52 из 52 уроков, 398 файлов) - пересказ
+    документа и не пересчитывались. Открыто сообщает о своих исправлениях и о том, что проходы не покрыли; два его открытых
+    вопроса уже закрыты в тексте.
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc: docs/COURSE_FORMAT_SPEC.md'
+    relation: mentions
+    note_en: Names three parts of the spec that these remarks cancel or make wrong (line 16). File-level hub document, kept
+      here because the checker resolves only folders.
+    note_ru: Называет три части спецификации, которые эти замечания отменяют или делают неверными (строка 16). Документ-файл
+      хаба, связь здесь, так как проверка разрешает только папки.
+  - target: 'hub doc: docs/COURSE_FORMAT_INVENTORY.md'
+    relation: cites
+    note_en: The first inventory is cited for placeholder links (lines 157-158).
+    note_ru: Первый инвентарь цитируется по плейсхолдерам ссылок (строки 157-158).
+  - target: 'hub doc: docs/reviews/2026-09-07-cli-review.md'
+    relation: cites
+    note_en: CLI review supplies the strip_navigation and bilingual findings (line 7).
+    note_ru: Разбор CLI даёт находки по strip_navigation и bilingual (строка 7).
+  - target: 'hub doc: docs/COURSE_READINESS.md'
+    relation: mentions
+    note_en: Same theme as N-6, a readiness estimate; not referenced by the text (thematic only).
+    note_ru: Та же тема, что N-6 (оценка готовности); в тексте не упоминается (только тематически).
+  - target: 'course: extrasensory (ASRP_Arcanum12th_Extrasensory_Course)'
+    relation: mentions
+    note_en: Used as the reference course for separate files, thread.yaml and the readiness table; no ability or health claim
+      is made here.
+    note_ru: Используется как образцовый курс для раздельных файлов, thread.yaml и таблицы готовности; утверждений о способностях
+      или здоровье здесь нет.
+  - target: 'course: embedded-systems'
+    relation: mentions
+    note_en: Broken links, three copies, labs promised in the syllabus and empty folders.
+    note_ru: Битые ссылки, три копии, лабы в syllabus при пустых каталогах.
+  - target: 'course: uap-reverse-engineering'
+    relation: mentions
+    note_en: Has not followed the separate-files decision; 14 of 16 labs are templates; lectures/ is the best part by the
+      review.
+    note_ru: Не последовал решению о раздельных файлах; 14 из 16 лаб - шаблоны; lectures/ - лучшая часть по ревью.
+  - target: 'course: tarot'
+    relation: mentions
+    note_en: Five module-level content.md files are a stub template (draft status).
+    note_ru: Пять module-level content.md - шаблон заготовки (статус черновика).
+  - target: 'course: ai-agents'
+    relation: mentions
+    note_en: Reference of the diff that exposed the tarot stub template.
+    note_ru: Эталон диффа, выявившего шаблон заготовки в tarot.
+  - target: 'platform: arcanum12th school platform and course CLI'
+    relation: mentions
+    note_en: Schema and CLI limits (mermaid, threads, modules) are checked against its source.
+    note_ru: Ограничения схемы и CLI (mermaid, потоки, модули) сверены с их исходниками.
+  - target: 'page: docs/census'
+    relation: cites
+    note_en: Convention census of 06-07.09.2026.
+    note_ru: Перепись конвенций 06-07.09.2026.
+  open_questions_en:
+  - Do the counts (398 content.md, 1044 broken links, 52 of 52, 21 of 40 units) still hold? They were not recomputed; check
+    against docs/census and the CLI review.
+  - Which way did the owner decide the N-10 fork, and does the lectures/ corpus of uap survive?
+  - 'Mermaid support (line 101) and the thread model (line 299) are answered in the body but still listed open at lines 347
+    and 352: which is current?'
+  - 'course-readiness.tsv (line 142) was not found at the extrasensory course root in this clone: locate it.'
+  open_questions_ru:
+  - Сохраняются ли числа (398 content.md, 1044 битые ссылки, 52 из 52, 21 из 40 юнитов)? Они не пересчитывались; сверить с
+    docs/census и разбором CLI.
+  - Как владелец решил развилку N-10 и сохранится ли корпус lectures/ в uap?
+  - 'Поддержка mermaid (строка 101) и модель потоков (строка 299) закрыты в тексте, но числятся открытыми в строках 347 и
+    352: что актуально?'
+  - 'course-readiness.tsv (строка 142) не найден в корне extrasensory в этом клоне: найти.'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Grouping: one document record for the single file docs/OWNER_NOTES_RECONCILIATION.md; findings grouped by remark
+      N-1..N-13. [assemble-hub] links_internal to docs/census moved to links_other_hubs: that path has no single document
+      record (records exist only for files below it). [assemble-hub] links_other_hubs relation ''expands'' -> ''mentions''
+      (closed list) for ''hub doc: docs/COURSE_FORMAT_SPEC.md''.'
+  as_of: '2026-09-07'
+  origin: agent:2026-12-13:run-courses-hub-b05

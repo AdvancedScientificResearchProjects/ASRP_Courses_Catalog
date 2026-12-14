@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-rob-passport
+  path: courses/robotics
+  title_en: 'Robotics course: passport (README, course.yaml, arcanum.yaml)'
+  title_ru: 'Курс по робототехнике: паспорт (README, course.yaml, arcanum.yaml)'
+  genre: reference
+  topic: robotics-course
+  thesis_en: A bilingual passport of a private, draft course on systems design of robots (5 modules, 10 lessons, Russian lesson
+    text) for the Arcanum12th platform; it states a safety boundary (E-stop, speed limit, safety zone), says nothing is published
+    yet, names no evidence class, and makes no claim about health, abilities or results.
+  thesis_ru: Двуязычный паспорт приватного курса-черновика по системному проектированию роботов (5 модулей, 10 уроков, текст
+    уроков на русском) для платформы Arcanum12th; он задаёт границу безопасности (аварийный останов, ограничение скорости,
+    зона безопасности), сообщает, что ничего ещё не опубликовано, не называет класс доказательности и не заявляет эффектов
+    для здоровья, способностей или результата.
+  rests_on:
+  - finding: f-rob-pass-goal
+    relation: supports
+  - finding: f-rob-pass-structure-counts
+    relation: supports
+  - finding: f-rob-pass-draft-status
+    relation: supports
+  - finding: f-rob-pass-unpublished
+    relation: supports
+  - finding: f-rob-pass-boundary-estop
+    relation: supports
+  - finding: f-rob-pass-no-guarantee
+    relation: supports
+  - finding: f-rob-pass-evidence-position
+    relation: qualifies
+  - finding: f-rob-pass-not-stated
+    relation: qualifies
+  - finding: f-rob-pass-registry
+    relation: supports
+  source_base_en: 'The passport rests on the course''s own files: course.yaml, arcanum.yaml, a safety file, a research brief,
+    a school-context file, a reference list (8 entries), a source registry (35 entries) and the archived README. It cites
+    them by path and line and labels its translations. Strength: it states plainly what the repository does not say (audience,
+    level, prerequisites, evidence class, lesson authors) and declines to rank claims. Limit: it names no outside study in
+    its own text; the works behind the registry are not retold here. No health, ability or result claim and no price appear.'
+  source_base_ru: 'Паспорт опирается на собственные файлы курса: course.yaml, arcanum.yaml, файл безопасности, исследовательскую
+    записку, файл школьного контекста, список литературы (8 записей), реестр источников (35 записей) и архивный README. Он
+    цитирует их по пути и строке и помечает переводы. Сильная сторона: паспорт прямо говорит, чего репозиторий не указывает
+    (аудитория, уровень, пререквизиты, класс доказательности, авторы уроков), и не ранжирует утверждения. Предел: в собственном
+    тексте он не называет внешних исследований; работы из реестра здесь не пересказываются. Утверждений о здоровье, способностях
+    или результате и цен нет.'
+  author_en: null
+  series:
+    id: robotics-course-showcase
+    part: 1
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/microelectronics
+    relation: related
+    note_en: Sibling course of the hub with the same passport format and the same draft state.
+    note_ru: Соседний курс хаба с тем же форматом паспорта и тем же состоянием черновика.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'platform: Arcanum12th'
+    relation: part_of
+    note_en: The course is built for the Arcanum12th platform; the course id is not copied here.
+    note_ru: Курс сделан для платформы Arcanum12th; id курса здесь не копируется.
+  - target: 'hub: arcanum12th-documents and asrp.media-documents (submodules)'
+    relation: same_topic
+    note_en: The passport lists both as submodules; the source map names a school layer and a media layer.
+    note_ru: Паспорт перечисляет оба как субмодули; карта источников называет школьный и медиа слой.
+  open_questions_en:
+  - Do the ten lessons follow the stated E-stop boundary? The passport only quotes the rule and counts a Safety heading in
+    each lesson.
+  - course.yaml has status draft; the README passport describes no draft state in its At a glance list (it speaks only of
+    publication). A human should decide whether the draft status should be shown to readers.
+  - Which ROS 2 distribution, robot hardware and mathematics level the course targets is still open (see the open-questions
+    record).
+  - No research-catalog thesis covers robotics; no research link was recorded.
+  open_questions_ru:
+  - Следуют ли десять уроков заявленной границе аварийного останова? Паспорт лишь цитирует правило и считает заголовок Safety
+    в каждом уроке.
+  - В course.yaml статус draft; паспорт README в списке At a glance о черновике не говорит (только о публикации). Человеку
+    решить, показывать ли читателям статус черновика.
+  - Какой дистрибутив ROS 2, какое оборудование роботов и какой уровень математики целевые, остаётся открытым (см. запись
+    об открытых вопросах).
+  - Ни один тезис каталога исследований не касается робототехники; связей с исследованиями не записано.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal to courses/robotics dropped: it is inside this record''s own path.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

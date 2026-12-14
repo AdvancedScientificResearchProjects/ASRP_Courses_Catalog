@@ -1,0 +1,111 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-course-readiness
+  path: docs/COURSE_READINESS.md
+  title_en: Computed readiness of the courses (2026-09-07)
+  title_ru: Вычисляемая оценка готовности курсов (2026-09-07)
+  genre: research-report
+  topic: course-tooling
+  thesis_en: 'A computed, formula-based rating of the 15 courses by two scores, learning readiness and export readiness: no
+    course is ''ready'', extrasensory leads (81.9 / 67.9), every course.yaml status is draft, and the document states the
+    limits of its own metric.'
+  thesis_ru: 'Вычисляемая по формулам оценка 15 курсов по двум баллам — учебной готовности и готовности к выгрузке: ни один
+    курс не «готов», лидирует extrasensory (81.9 / 67.9), во всех course.yaml status равен draft, а пределы собственной метрики
+    документ называет сам.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-ready-none-ready
+    relation: supports
+  - finding: f-ready-status-all-draft
+    relation: supports
+  - finding: f-ready-summary-table
+    relation: supports
+  - finding: f-ready-two-scales
+    relation: supports
+  - finding: f-ready-learning-formula
+    relation: supports
+  - finding: f-ready-extra-links-discrepancy
+    relation: qualifies
+  - finding: f-ready-level-inconsistency
+    relation: undermines
+  - finding: f-ready-limit-template-metric
+    relation: qualifies
+  - finding: f-ready-limit-links-languages
+    relation: qualifies
+  - finding: f-ready-scaffold-export-artifact
+    relation: qualifies
+  - finding: f-ready-method-scripts-lost
+    relation: qualifies
+  source_base_en: 'Own measurement of the course repositories at commit 85039e8 by three scripts that are not saved, plus
+    references to hub documents (owner notes, scaffold census) and a review dated 07.09 that is cited without a path. It cites
+    no outside science. It makes no claim about health, abilities or learning results: readiness here means structure, text
+    volume and file fields. It is candid about its limits (section 4) and flags its own unresolved discrepancy, but its numbers
+    cannot be re-derived from the repository, and one summary sentence contradicts its own table.'
+  source_base_ru: 'Собственные замеры репозиториев курсов на коммите 85039e8 тремя скриптами, которые не сохранены, плюс ссылки
+    на документы хаба (замечания владельца, перепись заготовок) и ревью от 07.09, цитируемое без пути. Внешней науки не цитирует.
+    Не делает утверждений о здоровье, способностях или результатах обучения: готовность здесь — структура, объём текста и
+    поля файлов. Откровенно называет свои пределы (раздел 4) и сама отмечает своё неразрешённое расхождение, но числа нельзя
+    вывести заново из репозитория, а одна фраза вывода противоречит собственной таблице.'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc: docs/COURSE_FORMAT_SPEC.md (extracted, batch b02)'
+    relation: same_topic
+    note_en: Same hub series on course layout and export (thematic; not cited in the text); the readiness metric tests fields
+      that spec proposes (content_mode, remote_id, strip_navigation).
+    note_ru: Та же серия документов хаба о структуре и выгрузке курсов (тематически; в тексте не цитируется); метрика проверяет
+      поля, которые предлагает спецификация (content_mode, remote_id, strip_navigation).
+  - target: 'hub doc: docs/COURSE_FORMAT_INVENTORY.md (extracted, batch b01)'
+    relation: same_topic
+    note_en: Earlier inventory of three courses (thematic; not cited); its extrasensory counts (7 modules, 24 lessons) differ
+      from this document's 9 and 40, which is consistent with a different measurement date.
+    note_ru: Ранняя инвентаризация трёх курсов (тематически; не цитируется); её числа по extrasensory (7 модулей, 24 урока)
+      отличаются от 9 и 40 здесь, что согласуется с другой датой замера.
+  - target: 'hub doc (not yet extracted): docs/OWNER_NOTES_RECONCILIATION.md'
+    relation: cites
+    note_en: Question N-6 and items N-1, N-9, N-10 (named at docs/COURSE_READINESS.md:3).
+    note_ru: Вопрос N-6 и пункты N-1, N-9, N-10 (названы в docs/COURSE_READINESS.md:3).
+  - target: 'hub doc (not yet extracted): docs/census/scaffold-courses.md'
+    relation: cites
+    note_en: Source of the scaffold classification.
+    note_ru: Источник классификации заготовок.
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: Highest-rated course (81.9 / 67.9); first publication candidate.
+    note_ru: Курс с наивысшей оценкой (81.9 / 67.9); первый кандидат на публикацию.
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: Low export score; ECP built into the shell in 5 places.
+    note_ru: Низкий балл выгрузки; ECP зашит в оболочку в 5 местах.
+  - target: 'course: embedded-systems-programming-course'
+    relation: mentions
+    note_en: Half of the internal links broken; 27 of 52 lessons declared.
+    note_ru: Половина внутренних ссылок битая; объявлено 27 из 52 уроков.
+  - target: 'courses: lucid-dreams, tarot, body-building, finsler-geometry, microelectronics, ai-agents, artifacts, breathing-practices,
+      communication-protocols, robotics, rtos-embedded-os, security-ssh-debugging'
+    relation: mentions
+    note_en: The other twelve courses, each scored; no prices or student data appear.
+    note_ru: Остальные двенадцать курсов, у каждого есть оценка; цен и данных студентов нет.
+  open_questions_en:
+  - Which is right for extrasensory, 0 of 809 or 1044 broken links (the document itself leaves this open)?
+  - Does the sentence 'no course above in work' stand against the table that gives extrasensory 'almost ready'?
+  - The scripts were not saved; can the scores be recomputed from the current repository?
+  - Which review is meant by 'review of 07.09' (no path is given)?
+  open_questions_ru:
+  - 'Что верно для extrasensory: 0 из 809 или 1044 битые ссылки (документ сам оставляет это открытым)?'
+  - Выдерживает ли фраза «ни один курс не выше в работе» сверку с таблицей, где extrasensory — «почти готово»?
+  - Скрипты не сохранены; можно ли пересчитать баллы по текущему репозиторию?
+  - Какое именно ревью имеется в виду под «ревью 07.09» (путь не указан)?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_other_hubs relation ''related'' -> ''same_topic'' (closed list) for ''hub doc: docs/COURSE_FORMAT_SPEC.md
+      (extracted, batch b02)''. [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic'' (closed list) for ''hub
+      doc: docs/COURSE_FORMAT_INVENTORY.md (extracted, batch b01)''.'
+  as_of: '2026-09-07'
+  origin: agent:2026-12-13:run-courses-hub-b03

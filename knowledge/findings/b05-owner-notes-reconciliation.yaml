@@ -1,0 +1,2235 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ownernotes-provenance
+  claim_en: The document says the owner's remarks were written earlier (first batch 19.08.2026), were passed on as screenshots
+    on 07.09.2026, and are here recorded and matched against the findings of the 06-07.09.2026 passes (convention census,
+    delta reviews, CLI review).
+  claim_ru: Документ сообщает, что замечания владельца писались раньше (первая партия 19.08.2026), были переданы скринами
+    07.09.2026 и здесь сведены с находками проходов 06-07.09.2026 (перепись конвенций, дельта-проверки, разбор CLI).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:3
+    quote: Замечания писались владельцем портфеля раньше (первая партия — 19.08.2026) и переданы скринами
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:4
+    quote: '07.09.2026. Здесь каждое зафиксировано и сведено с тем, что установили проходы 06–07.09.2026:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-categories
+  claim_en: 'Each owner remark is tagged with one of four categories: CONFIRMED (matched from both sides), OWNER DECISION
+    (a directive, not an observation), NOT COVERED (today''s passes did not look at it), NEEDS WORK.'
+  claim_ru: 'Каждое замечание помечено одной из четырёх категорий: СОВПАЛО (подтверждено с двух сторон), РЕШЕНИЕ ВЛАДЕЛЬЦА
+    (директива, не наблюдение), НЕ ПОКРЫТО (проходы не смотрели), ТРЕБУЕТ ПРОРАБОТКИ.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:9
+    quote: 'Категории: **СОВПАЛО** (подтверждено с двух сторон)'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:10
+    quote: наблюдение) · **НЕ ПОКРЫТО** (сегодняшние проходы этого не смотрели) · **ТРЕБУЕТ ПРОРАБОТКИ**.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-spec-wrong
+  claim_en: 'The document says the draft format spec, written before the owner''s remarks, is now wrong in three places: the
+    front-matter contract, the bilingual mode, and the artifact taxonomy.'
+  claim_ru: 'Документ утверждает, что черновая спецификация формата, написанная до замечаний владельца, теперь неверна в трёх
+    местах: контракт front-matter, режим bilingual и таксономия артефактов.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:16
+    quote: 'писался до этих замечаний и в трёх местах теперь неверен:'
+    relation: supports
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:18
+    quote: 1. **§C, контракт front-matter — выбросить.**
+    relation: supports
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:21
+    quote: 2. **Режим `bilingual` — не чинить, а удалить.**
+    relation: supports
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:23
+    quote: 3. **Таксономия артефактов — переписать целиком.**
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-no-frontmatter
+  claim_en: 'Reported count: none of the 398 content.md files of the portfolio has front-matter, and the owner confirms the
+    opposite principle that metadata lives in an adjacent YAML file; migrating 500 files into front-matter is therefore not
+    needed.'
+  claim_ru: 'Сообщаемое число: ни в одном из 398 content.md портфеля нет front-matter, а владелец подтверждает обратный принцип
+    (метаданные в соседнем YAML); миграция 500 файлов во front-matter не нужна.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:18
+    quote: Front-matter нет ни в одном из 398 `content.md`
+    relation: supports
+  - source: course-format-spec-ownernotes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:20
+    quote: то есть метаданные живут в соседнем файле. Миграция 500 файлов во front-matter не нужна.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-one-file-two-consumers
+  claim_en: 'The document''s main architectural conclusion: one markdown file now serves two incompatible consumers (GitHub
+    readers and the platform), so navigation, contents tables and provenance footers written by hand for GitHub are uploaded
+    to the school; the proposed fix is prose only in content.md and everything structural in YAML from which the GitHub view
+    is generated.'
+  claim_ru: 'Главный архитектурный вывод документа: один markdown-файл обслуживает двух несовместимых потребителей (читателя
+    GitHub и платформу), поэтому навигация, оглавления и провенанс-футеры, написанные руками для GitHub, уезжают в школу;
+    предложено оставить в content.md только прозу, а структурное генерировать из YAML.'
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:26
+    quote: 'Главный архитектурный вывод из всех замечаний вместе: **один markdown-файл сейчас обслуживает'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:27
+    quote: двух несовместимых потребителей** — читателя GitHub и платформу.
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:29
+    quote: «буквально берёт весь файл» и грузит в школу, где своя навигация. Правильная развязка —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-owner-decision
+  claim_en: 'N-1: the owner decided that bilingual (RU/EN) parsing, called unsolved, is replaced by two separate files inside
+    contents; the document labels this an owner decision.'
+  claim_ru: 'N-1: владелец решил, что нерешённый билингвальный парсинг (RU/EN) заменяется двумя раздельными файлами внутри
+    contents; документ помечает это решением владельца.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:38
+    quote: «Задача с парсингом мультиязычного контента (RU/EN) не была решена.
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:40
+    quote: '**РЕШЕНИЕ ВЛАДЕЛЬЦА.** Билингвальный парсинг признан нерешаемым, заменён на раздельные файлы.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-file-counts
+  claim_en: 'Reported file recount of 2026-09-07 for three courses: extrasensory 85/85 (ru/en) plus 85 legacy content.md;
+    embedded-systems 117/117 plus 117 legacy; uap-reverse-engineering 0/0 plus 20 legacy, the last one not following the decision.'
+  claim_ru: 'Сообщаемый пересчёт файлов 2026-09-07 по трём курсам: extrasensory 85/85 (ru/en) и 85 легаси content.md; embedded-systems
+    117/117 и 117 легаси; uap-reverse-engineering 0/0 и 20 легаси, решению не последовал.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:42
+    quote: Состояние проверено пересчётом файлов 2026-09-07 (предыдущая редакция этого раздела
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:47
+    quote: '| extrasensory | 85 | 85 | 85 | да |'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:48
+    quote: '| embedded-systems | 117 | 117 | 117 | **да** |'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:49
+    quote: '| uap-reverse-engineering | 0 | 0 | 20 | нет |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-self-correction
+  claim_en: The document admits that its previous edition of the N-1 section attributed findings to the wrong courses, and
+    says this is now corrected; a later passage likewise says an earlier proposal of a map form for language fields was wrong
+    in form and corrected after checking.
+  claim_ru: Документ признаёт, что предыдущая редакция раздела N-1 приписывала находки не тем курсам, и говорит, что это исправлено;
+    позднее так же сказано, что ранее предложенная карта для языковых полей была неверна по форме и исправлена после проверки.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:43
+    quote: 'приписывала находки не тем курсам — исправлено):'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:332
+    quote: карта — неверно по форме, исправлено после проверки.)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-legacy-three-copies
+  claim_en: 'Reported: extrasensory and embedded-systems both moved to separate files, but the legacy content.md was not deleted,
+    so each lesson exists in three copies with no source of truth.'
+  claim_ru: 'Сообщается: extrasensory и embedded-systems перешли на раздельные файлы, но легаси content.md не удалён, поэтому
+    каждый урок существует в трёх копиях без источника истины.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:51
+    quote: '- **extrasensory и embedded-systems оба перешли** на `separate_files`.'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:54
+    quote: '- **Исполнение неполное у обоих одинаково: легаси `content.md` не удалён**, поэтому каждый'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:55
+    quote: 'урок существует в трёх копиях без источника истины. Цена измерена по каждому курсу отдельно:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-embedded-broken-links
+  claim_en: 'Reported measurement for embedded-systems: 1044 broken links in 105 of 234 contents/*.md files, because files
+    moved one level deeper while relative paths were copied verbatim.'
+  claim_ru: 'Сообщаемое измерение по embedded-systems: 1044 битые ссылки в 105 из 234 файлов contents/*.md, поскольку файлы
+    легли уровнем глубже, а относительные пути скопированы дословно.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:56
+    quote: '- embedded-systems: **1044 битые ссылки в 105 из 234** `contents/*.md` — файлы легли уровнем'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:57
+    quote: глубже, относительные пути скопированы дословно.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-split-loses-content
+  claim_en: 'Reported: the splitter sometimes lost content; no single-language copy of the FreeRTOS lesson test holds the
+    full test, and in the English copy of the buses lesson all six glossary definitions disappeared.'
+  claim_ru: 'Сообщается: разделитель местами терял контент; ни одна одноязычная копия теста урока FreeRTOS не содержит полного
+    теста, а в английской копии урока по шинам исчезли все шесть глоссарных определений.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:57
+    quote: 'глубже, относительные пути скопированы дословно. Плюс разделитель местами терял контент:'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:58
+    quote: в тесте урока FreeRTOS ни одна одноязычная копия не содержит полного теста, а в английской
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:59
+    quote: копии урока по шинам исчезли все шесть глоссарных определений.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-extrasensory-divergence
+  claim_en: 'Reported for extrasensory: no broken links of that class were found, but review edits went into the legacy content.md
+    and not into the published contents/ru.md, although the README declares content.md a non-source; copies have diverged.'
+  claim_ru: 'Сообщается по extrasensory: битых ссылок этого класса не обнаружено, но правки по ревью попали в легаси content.md,
+    а не в публикуемый contents/ru.md, хотя README объявляет content.md неисточником; копии разошлись.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:60
+    quote: '- extrasensory: битых ссылок этого класса **не обнаружено**, но случилось расхождение копий —'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:61
+    quote: легли в `content.md`, а в публикуемый
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:62
+    quote: '`contents/ru.md` не попали, при том что README объявляет `content.md` неисточником.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-uap-not-followed
+  claim_en: 'Reported: uap-reverse-engineering did not follow the separate-files decision; all its lessons keep both languages
+    in one file.'
+  claim_ru: 'Сообщается: uap-reverse-engineering решению о раздельных файлах не последовал; все уроки держат два языка в одном
+    файле.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:63
+    quote: '- **uap решению не последовал**: все уроки держат два языка в одном файле.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-cli-bilingual
+  claim_en: 'Reported from the CLI review: bilingual mode is wrong on 52 of 52 embedded lessons (median +12.5 KB duplication,
+    1742 hits of its own leak_check, an unclosed details block duplicates the rest of the file into both languages); this
+    concerns the legacy copies not yet deleted.'
+  claim_ru: 'Сообщается по разбору CLI: режим bilingual неверен на 52 уроках embedded из 52 (медиана +12,5 КБ дублирования,
+    1742 срабатывания собственного leak_check, незакрытый details дублирует остаток файла в оба языка); это про ещё не удалённые
+    легаси-копии.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:64
+    quote: '- Разбор CLI: режим `bilingual` неверен на 52 уроках embedded из 52 (медиана +12.5 КБ'
+    relation: supports
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:65
+    quote: дублирования, 1742 срабатывания собственного leak_check, незакрытый `<details>` дублирует
+    relation: supports
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:66
+    quote: остаток файла в оба языка). Это про легаси-копии, которые ещё не удалены.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n1-consequence
+  claim_en: 'Recommendation: do not repair content_splitter; move only uap to separate files, and for extrasensory and embedded
+    delete the legacy copies and fix relative paths. These are two different classes of work that the author says were earlier
+    mixed up.'
+  claim_ru: 'Рекомендация: content_splitter не чинить; на раздельные файлы перевести только uap, а у extrasensory и embedded
+    удалить легаси-копии и починить относительные пути. Это два разных класса работы, которые, по словам автора, раньше смешивались.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:68
+    quote: '**Следствие:** `content_splitter` не чинить. Перевести на `separate_files` только uap,'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:69
+    quote: а у extrasensory и embedded — удалить легаси-копии и починить относительные пути.
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:70
+    quote: Два разных класса работы, которые я раньше смешивал в один.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n3-title-duplication
+  claim_en: 'N-3 (owner decision plus confirmed): every content item gets its own YAML; the title is duplicated as H1 in markdown
+    and in YAML, so the platform shows two headings; the proposed rule is no H1 in content.md, with H1 plus YAML title a linter
+    error and auto-fix removing the H1.'
+  claim_ru: 'N-3 (решение владельца и совпало): у каждого контента свой YAML; заголовок дублируется как H1 в markdown и в
+    YAML, поэтому платформа показывает два заголовка; предложено правило без H1 в content.md, H1 при наличии title в YAML
+    - ошибка линтера, автофикс удаляет H1.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:80
+    quote: '### N-3. «Каждый контент должен иметь свой yaml.'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:84
+    quote: 'Проблема дублирования заголовка: `title` лежит в YAML **и** повторяется как H1 в самом'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:88
+    quote: '**В стандарт:** `content.md` не содержит H1 — заголовок только в YAML. Правило линтера:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n4-english-leak
+  claim_en: 'Reported cause of English leaking into Russian content: content_splitter.py:21 treats fenced blocks, mermaid,
+    HTML comments and --- as opaque and copies them to both languages, so bilingual diagram labels are never separated; the
+    document calls it deliberate splitter behaviour, not a markup defect.'
+  claim_ru: 'Сообщаемая причина утечки английского в русский контент: content_splitter.py:21 считает fenced-блоки, mermaid,
+    HTML-комментарии и --- непрозрачными и копирует в оба языка, поэтому двуязычные подписи диаграмм не разделяются; документ
+    называет это осознанным поведением сплиттера, а не дефектом разметки.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cli-source
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:95
+    quote: 'Про утечку английского: `content_splitter.py:21` документирует, что fenced-блоки, mermaid,'
+    relation: supports
+  - source: cli-source
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:98
+    quote: не разделяются никогда. Это не дефект разметки, а осознанное поведение сплиттера, и в режиме
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n4-mermaid-supported
+  claim_en: 'The document states that the platform supports mermaid and the question is closed: a custom fence rule in markdown.ts:34-46
+    turns mermaid blocks into a placeholder for client rendering, so diagrams need neither to be moved out nor pre-rendered
+    as images.'
+  claim_ru: 'Документ утверждает, что платформа поддерживает mermaid и вопрос закрыт: кастомное правило fence в markdown.ts:34-46
+    превращает mermaid-блоки в плейсхолдер для клиентского рендеринга, поэтому диаграммы не нужно ни выносить, ни пререндерить
+    в картинки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: platform-website
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:101
+    quote: 'Про поддержку mermaid на платформе: **поддерживает, вопрос закрыт.**'
+    relation: supports
+  - source: platform-website
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:102
+    quote: '`app/website/src/shared/lib/markdown.ts:34-46` — кастомное правило `fence` перехватывает'
+    relation: supports
+  - source: platform-website
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:104
+    quote: клиентского рендеринга. Значит диаграммы не нужно ни выносить из контента,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-open-q-mermaid-stale
+  claim_en: The document says in N-4 that mermaid support on the platform is closed (supported), but its closing list of open
+    questions to the owner still lists mermaid support as an open question to resolve.
+  claim_ru: В N-4 документ говорит, что поддержка mermaid платформой закрыта (поддерживается), но завершающий список открытых
+    вопросов к владельцу всё ещё содержит вопрос о поддержке mermaid.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:101
+    quote: 'Про поддержку mermaid на платформе: **поддерживает, вопрос закрыт.**'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:348
+    quote: 2. **N-4** — поддерживает ли платформа mermaid. Если нет, диаграммы нужно либо
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n4-context-links
+  claim_en: 'Proposed rule: links to context documents move into a YAML list attached by the generator; relative links to
+    knowledge/** inside the content body are an error.'
+  claim_ru: 'Предложенное правило: ссылки на контекст выносятся в YAML-список и подключаются генератором; относительные ссылки
+    на knowledge/** внутри тела контента - ошибка.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:111
+    quote: '**В стандарт:** ссылки на контекст (`knowledge/documents/COURSE_CONTEXT.md`,'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:113
+    quote: 'и подключаются генератором, а не пишутся таблицей в теле. Правило: относительные ссылки'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n5-nav-in-published
+  claim_en: 'Confirmed in the repository: a Navigation table still sits inside a published contents/ru.md of the extrasensory
+    introduction lesson (lines 9-17), with part of its links syntactically broken, so broken markdown, not only extra navigation,
+    would reach the platform.'
+  claim_ru: 'Подтверждено в репозитории: таблица Навигация всё ещё находится внутри публикуемого contents/ru.md вводного урока
+    extrasensory (строки 9-17), часть ссылок синтаксически битая, поэтому на платформу поедет сломанный markdown, а не только
+    лишняя навигация.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:120
+    quote: 'Подтверждено фактически: таблица `## Навигация` по-прежнему находится внутри'
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:122
+    quote: то есть в публикуемом файле. На скрине видно, что часть ссылок в ней ещё и синтаксически
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:124
+    quote: не просто лишняя навигация, а сломанный markdown.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Overreach: the document says the navigation table is confirmed in the file (line 120; the table does sit at lines
+      9-17 of the course file), but the syntactically broken links come from the owner''s screenshot (line 122, ''на скрине
+      видно''); the current file shows no such broken link. Reword: confirmed table; broken syntax is per the screenshot.'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n5-strip-nav-eats-text
+  claim_en: 'Reported from the CLI review: strip_navigation (course_folder.py:29-61) silently misses the extrasensory tables,
+    is switched off for two of three courses, and on unbalanced markers eats author text, 39 903 characters on a real file.'
+  claim_ru: 'Сообщается по разбору CLI: strip_navigation (course_folder.py:29-61) молча промахивается по таблицам extrasensory,
+    выключен у двух курсов из трёх, а при небалансе маркеров съедает авторский текст - 39 903 символа на реальном файле.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:126
+    quote: Разбор CLI показал, почему `strip_navigation` тут не спасает (`course_folder.py:29-61`,
+    relation: supports
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:127
+    quote: 'две регулярки на 20 строк): по таблицам extrasensory он промахивается молча, флаг выключен'
+    relation: supports
+  - source: cli-review
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:128
+    quote: у двух курсов из трёх, а при небалансе маркеров **съедает авторский текст** — 39 903 символа
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n6-readiness-not-covered
+  claim_en: 'Draft status: the owner notes say there are drafts of lectures, not finished lectures, and ask how to estimate
+    course readiness; the document says its passes counted volume (files, lines, modules), not readiness, and tags this NOT
+    COVERED, a direct request for a readiness metric.'
+  claim_ru: 'Статус черновика: в замечаниях сказано, что есть черновики лекций, а не готовые лекции, и спрошено, как оценить
+    готовность курса; документ говорит, что проходы считали объём (файлы, строки, модули), а не готовность, и помечает это
+    НЕ ПОКРЫТО - прямой запрос на метрику готовности.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:135
+    quote: '### N-6. «Есть черновики лекций (не готовые лекции)».'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:137
+    quote: '**НЕ ПОКРЫТО. Прямой запрос на метрику готовности.**'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:139
+    quote: 'Сегодняшние проходы считали объём (файлы, строки, модули), но не готовность. При этом:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n6-status-draft-field
+  claim_en: 'Reported: module.yaml already carries status: draft (uap module 01, line 9), a field that exists but is not used
+    as a source of truth; extrasensory has a course-readiness.tsv that covers 21 units of an actual 40.'
+  claim_ru: 'Сообщается: module.yaml уже несёт status: draft (uap, модуль 01, строка 9) - поле есть, но не используется как
+    источник истины; у extrasensory есть course-readiness.tsv, покрывающий 21 юнит из фактических 40.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:140
+    quote: '`module.yaml` уже несёт `status: draft` (см. uap `modules/01-evidence-safety-frame/module.yaml:9`),'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:141
+    quote: то есть поле для этого есть и не используется как источник истины. У extrasensory есть
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:142
+    quote: '`course-readiness.tsv`, но он покрывает 21 юнит при фактических 40.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n6-tarot-template
+  claim_en: 'Reported, checked by diff against ai-agents: all five module-level content.md files of the tarot course are word
+    for word a stub template, although by volume the course looks alive; the document uses this to show that volume is not
+    readiness.'
+  claim_ru: 'Сообщается (проверено диффом против ai-agents): все пять module-level content.md курса tarot слово в слово повторяют
+    шаблон заготовки, хотя по объёму курс выглядит живым; документ использует это, чтобы показать, что объём не равен готовности.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:144
+    quote: 'Из сегодняшних находок видно, чем «готовность» не является: у tarot все пять module-level'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:145
+    quote: '`content.md` — слово в слово шаблон заготовки (проверено диффом против `ai-agents`),'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:146
+    quote: но по объёму курс выглядит живым.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n6-readiness-metric
+  claim_en: 'Proposal: a computed, not declared, readiness metric per course and for the portfolio, from the share of lessons
+    with status ready, presence of homework, absence of placeholders and template text, absence of broken links, completeness
+    of bilingual versions, and match between declared and actual lesson count.'
+  claim_ru: 'Предложение: вычисляемая, а не декларируемая метрика готовности по курсу и по портфелю: доля уроков со status
+    ready, наличие домашнего задания, отсутствие плейсхолдеров и шаблонного текста, отсутствие битых ссылок, полнота двуязычия,
+    соответствие заявленного числа уроков фактическому.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:148
+    quote: '**Что нужно:** вычисляемая метрика готовности курса, а не декларируемая. Считать по факту:'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:149
+    quote: 'доля уроков со `status: ready`, наличие домашнего задания, отсутствие плейсхолдеров и'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:151
+    quote: числа уроков фактическому. Отчёт — на курс и сводно по портфелю.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n7-source-links
+  claim_en: 'N-7 (confirmed): the Required sources table holds relative paths to knowledge/**, which do not resolve on the
+    platform, and external links to asrp.science and arcanum12th.education; the proposal is a typed YAML list with unresolvable
+    or relative links as errors.'
+  claim_ru: 'N-7 (совпало): таблица Обязательные источники содержит относительные пути к knowledge/**, не разрешаемые на платформе,
+    и внешние ссылки на asrp.science и arcanum12th.education; предложен типизированный YAML-список, неразрешимые и относительные
+    ссылки - ошибка.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:155
+    quote: '**СОВПАЛО.** Таблица «Обязательные источники» содержит и относительные пути к `knowledge/**`'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:156
+    quote: (на платформе не разрешаются), и внешние ссылки на `asrp.science` / `arcanum12th.education`.
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:160
+    quote: '**В стандарт:** список обязательных источников — в YAML, с типизацией (внутренний путь /'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n7-placeholder-links
+  claim_en: 'Reported from the first inventory: 6 broken links are placeholders <prev>/<next>.'
+  claim_ru: 'Сообщается по первому инвентарю: 6 битых ссылок - плейсхолдеры <prev>/<next>.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:157
+    quote: Смыкается с 1044 битыми ссылками embedded-systems из N-1 и с находкой «6 битых ссылок — плейсхолдеры
+    relation: supports
+  - source: course-census
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:158
+    quote: '`<prev>`/`<next>`» из первого инвентаря.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n8-provenance-footer
+  claim_en: 'N-8 (owner decision): the provenance footer (transcript, KB object, evidence frame, research appendix) moves
+    to YAML fields and is forbidden in the content body; the footer is also written bilingually on one line, another English-leak
+    channel.'
+  claim_ru: 'N-8 (решение владельца): провенанс-футер (транскрипт, КВ-объект, рамка свидетельств, приложение исследований)
+    уезжает в поля YAML и запрещён в теле контента; футер к тому же написан двуязычно в одну строку - ещё один канал утечки
+    английского.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:166
+    quote: '**РЕШЕНИЕ ВЛАДЕЛЬЦА.** Провенанс-футер уезжает в YAML.'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:168
+    quote: 'Отдельно: сам футер написан двуязычно в одну строку («Related KB object / Связанный КВ-объект»),'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:171
+    quote: '**В стандарт:** блок провенанса — поля YAML (`transcript`, `kb_object`, `evidence_frame`,'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n9-taxonomy-decision
+  claim_en: 'N-9 (owner decision, overriding part of the spec and review findings): the canonical set is lesson and homework
+    (homework at lesson level and module level); an exam is end-of-module homework; assignments, exams, labs, lectures, projects
+    and readings are not shipped and, in the owner''s view, are not justified at all.'
+  claim_ru: 'N-9 (решение владельца, отменяющее часть спецификации и находок ревью): канонический состав - урок и домашнее
+    задание (на уровне урока и модуля); экзамен - это домашнее задание в конце модуля; assignments, exams, labs, lectures,
+    projects, readings не отгружаются и, по мнению владельца, не обоснованы вовсе.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:176
+    quote: '**РЕШЕНИЕ ВЛАДЕЛЬЦА, и оно отменяет часть спеки и часть находок ревью.**'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:178
+    quote: 'Канонический состав: **урок** и **домашнее задание**, причём домашнее задание существует'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:179
+    quote: на уровне урока и на уровне модуля. Экзамен — это домашнее задание в конце модуля,
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:180
+    quote: отдельной сущностью быть не должен. `assignments/`, `exams/`, `labs/`, `lectures/`,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n9-labs-planned-not-written
+  claim_en: 'Reported review findings reread under the N-9 decision: embedded-systems has empty labs/exams/assignments/projects/readings
+    against 24 declared labs, and 14 of 16 uap labs are placeholder templates; the document says the defect is the syllabus
+    promising entities the course model lacks, so the cure is conversion or removal, not writing 24 labs.'
+  claim_ru: 'Сообщаемые находки ревью, переоценённые по решению N-9: в embedded-systems каталоги labs/exams/assignments/projects/readings
+    пусты при заявленных 24 лабах, а в uap 14 из 16 лаб - шаблоны с плейсхолдерами; документ говорит, что дефект в обещании
+    сущностей, которых нет в модели курса, и лечится конверсией или удалением, а не написанием 24 лаб.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:185
+    quote: '- «В embedded `labs/`, `exams/`, `assignments/`, `projects/`, `readings/` пусты, при заявленных'
+    relation: supports
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:186
+    quote: 24 лабах» — при такой таксономии дефект не в том, что каталоги пусты, а в том, что
+    relation: supports
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:189
+    quote: '- «В uap из 16 лаб 14 — шаблоны с плейсхолдерами» — аналогично: корпус `labs/` подлежит'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n9-ecp-missing
+  claim_en: 'Reported review finding that stays valid: ECP is declared in the SYLLABUS and calendar but absent from the modules;
+    the document says this concerns content, not taxonomy.'
+  claim_ru: 'Сообщаемая находка ревью, остающаяся в силе: ECP заявлен в SYLLABUS и календаре, но отсутствует в модулях; документ
+    говорит, что это про содержание, а не про таксономию.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:191
+    quote: '- «ECP заявлен в SYLLABUS и календаре, но отсутствует в модулях» — остаётся в силе, это'
+    relation: supports
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:192
+    quote: про содержание, а не про таксономию.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n9-uap-lectures
+  claim_en: 'Reported: the uap lectures/ folder is 12 modules of a coherent course on epistemics, by the review''s estimate
+    the best part of the repository; the document asks the owner to decide whether it converts to lessons before anything
+    is deleted.'
+  claim_ru: 'Сообщается: каталог lectures/ в uap - 12 модулей связного курса по эпистемике, по оценке ревью лучшая часть репозитория;
+    документ просит владельца решить, конвертируется ли он в уроки, прежде чем что-либо удалять.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:196
+    quote: с явным списком исключений для служебного (`knowledge/`, `.asrp/`, `docs/`).
+    relation: supports
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:197
+    quote: 'Отдельный вопрос владельцу: `lectures/` в uap — это 12 модулей связного курса по эпистемике'
+    relation: supports
+  - source: review-findings
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:198
+    quote: (по оценке ревью, лучшая часть репозитория); прежде чем удалять корпус, надо решить,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n10-fork
+  claim_en: 'N-10 is labelled a fork needing an owner decision and the main question of the whole undertaking: option A (arcanum12th-native
+    repository, prose-only content, generated GitHub view, automatic idempotent upload) versus option B (GitHub as draft,
+    upload and editing by hand on the platform); the document says the worst of the three is to stay as now.'
+  claim_ru: 'N-10 помечен развилкой, требующей решения владельца, и главным вопросом всей затеи: вариант А (arcanum12th-native
+    репозиторий, проза в content, генерируемое GitHub-представление, автоматическая идемпотентная выгрузка) против варианта
+    Б (GitHub как черновик, выгрузка и правка руками на платформе); худший из трёх вариантов - остаться как сейчас.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:203
+    quote: '**РАЗВИЛКА, требует решения владельца. Это главный вопрос всей затеи.**'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:205
+    quote: 'Вариант А — **arcanum12th-native репозиторий**: `content.md` содержит только прозу,'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:210
+    quote: 'Вариант Б — **GitHub как черновик**: курс пишется в репозитории как удобно, выгрузка'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:218
+    quote: как сейчас.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n10-half-state
+  claim_en: The author's reading of today's findings (1044 broken links, three copies of a lesson, content lost in splitting,
+    bilingual wrong on 52 of 52) is that they are the price of a half-way state in which automatic upload is declared but
+    does not work.
+  claim_ru: 'Прочтение автором сегодняшних находок (1044 битые ссылки, три копии урока, потеря контента при сплите, bilingual
+    неверен на 52/52): это цена половинчатого состояния, когда автоматическая выгрузка заявлена, но не работает.'
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:215
+    quote: 'Замечу честно: сегодняшние находки — 1044 битые ссылки в embedded-systems, три копии урока в двух курсах, потеря
+      контента'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:216
+    quote: при сплите, `bilingual` неверный на 52/52 — это цена половинчатого состояния, когда
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:217
+    quote: автоматическая выгрузка заявлена, но не работает.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n11-cross-repo
+  claim_en: 'N-11 (owner decision): one content item - one file plus its own YAML is extended to all 15 repositories; the
+    document reports that only 1 of 5 hand-written courses follows it (extrasensory, with a legacy remainder) and ten stubs
+    have a single content.md per lesson with no contents/, so their scaffold should be fixed before lessons are written.'
+  claim_ru: 'N-11 (решение владельца): принцип один контент - один файл и свой YAML распространяется на все 15 репозиториев;
+    документ сообщает, что ему следует 1 курс из 5 рукописных (extrasensory, с легаси-остатком), а десять заготовок имеют
+    одиночный content.md на урок без contents/, поэтому каркас надо поправить до написания уроков.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:222
+    quote: '**РЕШЕНИЕ ВЛАДЕЛЬЦА.** Принцип «один контент — один файл + свой YAML» распространяется'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:223
+    quote: на все 15 репозиториев, а не только на extrasensory.
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:225
+    quote: 'Состояние на сегодня: принципу следует 1 курс из 5 рукописных (extrasensory, и то'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:227
+    quote: то есть при наполнении контентом наступят на те же грабли — их каркас надо поправить
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n12-needs-work
+  claim_en: 'N-12: the owner remark that a module may belong to several threads is tagged NEEDS WORK; module.yaml has a single
+    empty thread_id, and a thread entity already exists, pulled from the platform (type thread, remote_id, sync block) and
+    supported by the CLI as a resource without delete.'
+  claim_ru: 'N-12: замечание владельца, что модуль может принадлежать нескольким потокам, помечено ТРЕБУЕТ ПРОРАБОТКИ; в module.yaml
+    одиночный пустой thread_id, а сущность потока уже есть, притянута с платформы (type thread, remote_id, блок sync) и поддерживается
+    CLI как ресурс без delete.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:236
+    quote: '**ТРЕБУЕТ ПРОРАБОТКИ, но модель уже частично существует — проверено.**'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:238
+    quote: В `module.yaml` сейчас `thread_id:` — одиночное и пустое
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:245
+    quote: '`type: thread`, `id`, `remote_id`, и блок `sync` с `last_pulled_at` и `remote_checksum`.'
+    relation: supports
+  - source: owner-notes
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:248
+    quote: поддержкой list/get/create/update/download/duplicate, без delete («by design»),
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n12-thread-is-cohort
+  claim_en: 'The author''s key observation: a thread is an intake cohort, not a branch of the curriculum, since its fields
+    describe submission and access windows and thread.yaml has no list of modules; so the remark probably means one programme
+    serving several cohorts.'
+  claim_ru: 'Ключевое наблюдение автора: поток - это набор, а не ветка учебной программы, так как его поля описывают окна
+    приёма и доступа, а в thread.yaml нет списка модулей; поэтому замечание, вероятно, означает, что одна программа обслуживает
+    несколько наборов.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:251
+    quote: '**Ключевое наблюдение: поток — это не ветка учебной программы, а поток набора.** Поля'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:253
+    quote: описывают окно приёма и доступа, а не состав материала. Списка
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:256
+    quote: Значит вопрос «модуль может принадлежать нескольким потокам» скорее означает «одна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n12-schema-forbids
+  claim_en: 'Reported from schema.prisma: Thread has a single required courseId; Module has optional single courseId and threadId
+    under a CHECK constraint requiring one of them to be null; so the platform model does not merely fail to support, it forbids,
+    a module in several threads; thread ids on lessons and homework are cascaded by Postgres triggers.'
+  claim_ru: 'Сообщается по schema.prisma: у Thread обязательный одиночный courseId; у Module необязательные одиночные courseId
+    и threadId под CHECK-ограничением, требующим, чтобы одно из них было NULL; значит модель платформы не просто не поддерживает,
+    а запрещает модуль в нескольких потоках; threadId у уроков и домашних заданий каскадируется триггерами Postgres.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: platform-prisma
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:266
+    quote: '- **`Thread`** (`:1929-1976`): `courseId String` — **обязательный и одиночный**, то есть поток'
+    relation: supports
+  - source: platform-prisma
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:275
+    quote: '- **`Module`** (`:1154`): `courseId String?` и `threadId String?` — **обе необязательные,'
+    relation: supports
+  - source: platform-prisma
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:280
+    quote: '**Вывод: «модуль принадлежит нескольким потокам» текущая модель платформы не просто'
+    relation: supports
+  - source: platform-prisma
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:284
+    quote: 'Дополнительно: `threadId` у уроков и домашних заданий **поддерживается триггерами Postgres**,'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n12-recommendation
+  claim_en: 'Recommendation: keep the platform model and treat thread modules as their own copies (path 1), removing thread_id
+    from module.yaml as meaningless on the repository side; path 2 (pivot table thread_modules, drop the CHECK, rewrite triggers)
+    is a database migration, to be considered only if a real scenario needs it.'
+  claim_ru: 'Рекомендация: не менять модель платформы, считать модули потока их собственными экземплярами (путь 1) и убрать
+    thread_id из module.yaml как бессмысленное на стороне репозитория; путь 2 (пивот thread_modules, снятие CHECK, переписывание
+    триггеров) - миграция БД, рассматривать при реальном сценарии.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:291
+    quote: 1. **Не менять модель.** Модули потока — это его собственные экземпляры (курсовые модули
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:295
+    quote: 2. **Менять модель платформы.** Пивот-таблица `thread_modules`, снятие CHECK-констрейнта,
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:299
+    quote: '**Рекомендация:** путь 1, пока не появится реальный сценарий, который он не покрывает.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n12-open-after-answer
+  claim_en: N-12 gives a negative answer from the schema and a recommended path (no model change), yet the closing open question
+    4 still asks whether the thread model should be a list field or a separate entity, as if undecided.
+  claim_ru: N-12 даёт отрицательный ответ по схеме и рекомендованный путь (модель не менять), но завершающий открытый вопрос
+    4 всё ещё спрашивает, поле-список ли модель потоков или отдельная сущность, как будто это не решено.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:299
+    quote: '**Рекомендация:** путь 1, пока не появится реальный сценарий, который он не покрывает.'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:352
+    quote: '4. **N-12** — модель потоков: поле-список или отдельная сущность.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Overstated as an inconsistency: N-12 gives a recommendation (path 1), not a closure, and asking the owner at line
+      352 is consistent with that; only the part ''separate entity'' is already answered in the body (lines 241-245). Reclassify
+      as observation or narrow the claim.'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n13-bilingual-yaml
+  claim_en: 'N-13 (confirmed): bilingualism leaked into homework.yaml itself, with title and description joined by '' / ''
+    in one value, so the separate-languages decision was applied to markdown but not to metadata; the platform would show
+    a two-language title in any language version.'
+  claim_ru: 'N-13 (совпало): двуязычность попала в сам homework.yaml - title и description склеены разделителем '' / '' в
+    одном значении; решение о раздельных языках применили к markdown, но не к метаданным; платформа получит заголовок на двух
+    языках в любой языковой версии.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:305
+    quote: '**СОВПАЛО, новый канал.** В `homework.yaml` двуязычность попала **в сам YAML**:'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:307
+    quote: Трёхколоночное чтение предания происхождения'`, и так же `description`. То есть решение
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:311
+    quote: разделителем ` / ` внутри одного значения. При выгрузке платформа получит заголовок
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-n13-seven-languages
+  claim_en: 'Reported: the thread.yaml pulled from the platform already uses a list of {language, content} pairs and carries
+    seven languages (ru, ua, en, es, kz, de, fr), so the document proposes all human-readable YAML fields use that form and
+    that contents/ be one file per language code, without assuming two languages.'
+  claim_ru: 'Сообщается: thread.yaml, притянутый с платформы, уже использует список пар {language, content} и содержит семь
+    языков (ru, ua, en, es, kz, de, fr); поэтому предложено все человекочитаемые поля YAML вести в этой форме, а contents/
+    задавать как файл на язык по коду, без предположения о двух языках.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:315
+    quote: '`courses/extrasensory/threads/ca944567-.../thread.yaml` использует список пар:'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:325
+    quote: 'Причём **семь языков**: `ru`, `ua`, `en`, `es`, `kz`, `de`, `fr`. Файл притянут с платформы'
+    relation: supports
+  - source: course-repo-files
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:339
+    quote: языка, а платформа знает семь. Схему каталога `contents/` надо задавать как «файл на язык
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05
+- id: f-ownernotes-open-questions
+  claim_en: 'The document ends with five questions left open to the owner: the N-10 fork, mermaid support, what to do with
+    the uap lectures/ corpus, the thread model, and which readiness criteria are mandatory for status ready.'
+  claim_ru: 'Документ завершается пятью вопросами, оставленными владельцу: развилка N-10, поддержка mermaid, судьба корпуса
+    lectures/ в uap, модель потоков и обязательные критерии готовности для статуса ready.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:344
+    quote: '## Открытые вопросы к владельцу'
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:346
+    quote: 1. **N-10, развилка** — arcanum12th-native с автоматической выгрузкой или GitHub как
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:350
+    quote: 3. **N-9** — что делать с корпусом `lectures/` в uap (12 модулей связного курса)
+    relation: supports
+  - source: self
+    locator: docs/OWNER_NOTES_RECONCILIATION.md:353
+    quote: 5. **N-6** — какие критерии готовности считать обязательными для статуса `ready`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-05
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b05

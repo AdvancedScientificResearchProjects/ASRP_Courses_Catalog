@@ -1,0 +1,1187 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapm2l2-status-draft
+  claim_en: 'The lesson''s metadata marks it as draft (''status: draft''); its description gives the purpose as removing ordinary
+    optical, camera and context errors before a case is called anomalous. The same file holds no platform course id of its
+    own and no date.'
+  claim_ru: 'Метаданные урока помечают его как черновик (''status: draft''); описание называет цель: исключить обычные оптические,
+    камерные и контекстные ошибки до признания кейса аномальным. Дат в файле нет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/lesson.yaml:7
+    quote: 'Lesson: removing ordinary optical, camera and context errors before calling a case anomalous.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-goal
+  claim_en: 'The lesson''s stated goal: diagnose a sensor artifact before a phenomenon, so that the ordinary explanation is
+    the first one tested.'
+  claim_ru: 'Заявленная цель урока: диагностировать артефакт сенсора до феномена, чтобы обычное объяснение проверялось первым.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:10
+    quote: Diagnose a sensor artifact *before* a phenomenon.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:10
+    quote: so the ordinary explanation is the first one you test.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-frame-no-origin
+  claim_en: The lesson states up front that UAP are unidentified observations and an engineering problem, and that no source
+    in it establishes extraterrestrial origin.
+  claim_ru: Урок с самого начала заявляет, что UAP — неидентифицированные наблюдения и инженерная задача и что ни один источник
+    в нём не устанавливает внеземного происхождения.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:12
+    quote: No source here establishes extraterrestrial origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-four-families
+  claim_en: The lesson teaches four artifact families (parallax, bit-depth and compression, temporal such as rolling shutter,
+    optomechanical such as gimbal de-rotation), each paired with a control, to be cleared before any phenomenon is considered.
+  claim_ru: Урок учит четырём семействам артефактов (параллакс, битность и сжатие, временные — rolling shutter, оптомеханические
+    — gimbal de-rotation); к каждому дан контроль; их нужно снять до рассмотрения феномена.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:93
+    quote: Four artifact families; each has a control. Clear them before a phenomenon.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-parallax-range
+  claim_en: 'Parallax is called the master artifact: the angular rate is roughly own-ship speed times sin(theta) over range,
+    and without range a slow near balloon and a fast far craft look identical in the image.'
+  claim_ru: 'Параллакс назван главным артефактом: угловая скорость ≈ скорость носителя × sin(θ) / дальность, и без дальности
+    медленный близкий шар и быстрый дальний аппарат дают одинаковые пиксели.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:34
+    quote: 'Without range R, ω is unbounded: a slow near balloon and a fast far craft give identical pixels.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:34
+    quote: the angular rate ω ≈ v_ownship · sin(θ)/R.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-parallax-numbers
+  claim_en: A worked snippet shows that for an own-ship speed of 250 m/s at 90 degrees the angular rate falls from 250 mrad/s
+    at 1 km to 50 at 5 km and 12.5 at 20 km, with only range changing. The arithmetic is internally consistent.
+  claim_ru: 'Пример кода показывает: при скорости носителя 250 м/с под углом 90° угловая скорость падает с 250 мрад/с на 1
+    км до 50 на 5 км и 12,5 на 20 км, меняется только дальность. Арифметика внутренне согласована.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:45
+    quote: '# R=1 -> 250 mrad/s (whips across FOV); R=5 -> 50; R=20 -> 12.5. Only R changes.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed. Arithmetic rechecked: 250/50/12.5 mrad/s.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-gofast-aaro
+  claim_en: The lesson says the AARO resolution of the GOFAST video was parallax of a roughly stationary wind-borne object
+    and grades this source A; it uses the case to explain why GOFAST looked fast. The AARO report itself was not opened.
+  claim_ru: Урок сообщает, что AARO объяснило видео GOFAST параллаксом почти неподвижного объекта, несомого ветром, и ставит
+    этому источнику оценку A; случай используется, чтобы объяснить, почему GOFAST казался быстрым. Сам отчёт AARO не открывался.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ref-aaro-2024
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:34
+    quote: 'AARO''s resolution: parallax of a roughly stationary wind-borne object, grade A'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:47
+    quote: AARO's GOFAST resolution used exactly this to infer the object was wind-borne and near, not fast and far.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-gimbal-hypothesis
+  claim_en: The lesson presents gimbal de-rotation as the GIMBAL rotation hypothesis, attributed to independent analysts (grade
+    C), with the mechanism documented for gimballed turrets in general (grade B). No analyst or paper is named.
+  claim_ru: Урок подаёт de-rotation подвеса как гипотезу вращения в GIMBAL, приписанную независимым аналитикам (оценка C),
+    а механизм — как документированный для подвесов вообще (оценка B). Ни аналитик, ни работа не названы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: atflir-independent-analyses
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:51
+    quote: (independent analysts, grade C; mechanism documented for gimballed turrets generally, grade B)
+    relation: supports
+  - source: gimbal-turret-literature
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:51
+    quote: mechanism documented for gimballed turrets generally, grade B
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-gimbal-limit
+  claim_en: 'The lesson limits its own hypothesis: whether gimbal de-rotation explains the GIMBAL frames needs the turret
+    telemetry, which it says is unreleased, so a documented mechanism is not a confirmed explanation.'
+  claim_ru: 'Урок сам ограничивает свою гипотезу: объясняет ли de-rotation подвеса кадры GIMBAL, нужна телеметрия турели,
+    которая, по его словам, не опубликована; документированный механизм — не подтверждённое объяснение.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:59
+    quote: a documented mechanism is not a confirmed explanation.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:59
+    quote: whether it explains *these* frames needs the turret telemetry (unreleased).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-compression-glow
+  claim_en: A bright source filmed at low bitrate is said to produce a halo that looks like a field; the lesson states it
+    is H.264 macroblock bleed and tells the student to check the histogram, the codec and a lossless capture.
+  claim_ru: Яркий источник при низком битрейте даёт ореол, похожий на «поле»; урок утверждает, что это макроблочный bleed
+    H.264, и велит проверить гистограмму, кодек и lossless-съёмку.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:57
+    quote: The "field" is H.264 macroblock bleed, not physics.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-codec-claim-dead
+  claim_en: The codec catalogue states categorically that a claim of an electromagnetic field drawn from a heavily compressed
+    clip is dead on codec inspection; this is a strong wording for a method that, as the lesson itself says, needs the codec
+    to be identified first.
+  claim_ru: Каталог кодеков категорично утверждает, что claim об «ЭМ-поле» по сильно сжатому клипу снимается осмотром кодека;
+    формулировка сильная для метода, который, как говорит сам урок, сначала требует определить кодек.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:108
+    quote: A claim of an 'EM field' from a heavily-compressed clip is dead on codec inspection.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:108
+    quote: When analysing a clip, identify the codec (metadata or inspection)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passed. The closing clause ('strong wording ... needs the codec identified first') is an interpretive reading of
+      line 108 (which does say to identify the codec first); fair, not a rewrite of the text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-base-rate
+  claim_en: The lesson says that historically the great majority of UAP reports resolve, given sufficient data, to ordinary
+    objects (balloons, drones, aircraft, satellites, birds, astronomical bodies, atmospheric optics, sensor artifacts) and
+    calls this the high base rate. No figure, study or count is given here.
+  claim_ru: Урок говорит, что исторически подавляющее большинство отчётов о UAP при достаточных данных разрешается в обычные
+    объекты (шары, дроны, самолёты, спутники, птицы, астрономические тела, атмосферная оптика, артефакты сенсоров), и называет
+    это высокой базовой частотой. Числа, исследования или подсчёта здесь нет.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-literature-implicit
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:62
+    quote: 'Historically, the great majority of UAP reports resolve (on sufficient data) to:'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:62
+    quote: '**These are the high base rate.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-looks-impossible
+  claim_en: 'The lesson''s guiding idea: ''it looks impossible'' describes the recording, not the object. The multiple-choice
+    test later marks ''it looks impossible implies it is impossible'' as the overclaim.'
+  claim_ru: 'Основная мысль урока: «выглядит невозможным» — утверждение о записи, а не об объекте. Позже тест помечает «выглядит
+    невозможным ⇒ невозможно» как чрезмерное утверждение.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:64
+    quote: '"It looks impossible" is a statement about the *recording*, not the *object*.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:127
+    quote: '**"it looks impossible ⇒ it is impossible"**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-contested-gimbal
+  claim_en: On the GIMBAL rotation the lesson lists two positions (real rotation, grade D-C; de-rotation artifact, grade C
+    with mechanism B), names turret telemetry as what would settle it, says the DoD calls the video unidentified, and forbids
+    concluding the exotic option from an unresolved disagreement.
+  claim_ru: О вращении GIMBAL урок перечисляет две позиции (реальное вращение, оценка D–C; артефакт de-rotation, оценка C,
+    механизм B), называет телеметрию турели тем, что решит вопрос, сообщает, что DoD считает видео неидентифицированным, и
+    запрещает делать вывод об экзотике из неразрешённого спора.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:74
+    quote: '**You may NOT conclude** the exotic option from an unresolved disagreement.'
+    relation: supports
+  - source: ref-dod-navy-videos-2020
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:74
+    quote: '**Solid:** DoD calls it unidentified (grade A); gimballed turrets do produce such artifacts.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-multisensor-rule
+  claim_en: 'The multisensor rule: one sensor measures angles only, so a significant kinematic claim needs an independent
+    range source or an explicit acceleration-versus-range band, never a single-sensor point estimate.'
+  claim_ru: 'Правило мультисенсорности: один сенсор измеряет только углы, поэтому значимое кинематическое утверждение требует
+    независимой дальности или явной полосы a(R), но не точечной оценки по одному сенсору.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:96
+    quote: 'The course''s rule: a kinematic claim of significance requires either an independent range source or an explicit
+      a(R) band, never a single-sensor point estimate.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-odni-single-sensor
+  claim_en: The lesson says ODNI's 143 unresolved cases are overwhelmingly single-sensor and that multisensor correlation
+    is the way to resolve them. It names ODNI without a reference in this file; no count of single-sensor cases is given.
+  claim_ru: Урок утверждает, что 143 неразрешённых случая ODNI в подавляющем большинстве однодатчиковые и что путь к их разрешению
+    — мультисенсорная корреляция. ODNI названо без ссылки в этом файле; числа однодатчиковых случаев нет.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: odni-assessment-2021
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:96
+    quote: ODNI's 143 unresolved cases are overwhelmingly single-sensor; the path to resolving them is multisensor correlation,
+      not better speculation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-three-cases
+  claim_en: 'The lesson summarises the three DoD-released Navy videos (FLIR 2004, GIMBAL 2015, GOFAST 2015): FLIR unresolved
+    by AARO with no range, GIMBAL with a competing de-rotation hypothesis and unreleased telemetry, GOFAST resolved as parallax;
+    each a single-sensor clip, and none establishes origin or extraordinary physics.'
+  claim_ru: 'Урок резюмирует три видео ВМФ, опубликованные DoD (FLIR 2004, GIMBAL 2015, GOFAST 2015): FLIR не разрешено AARO,
+    дальности нет; GIMBAL — конкурирующая гипотеза de-rotation и неопубликованная телеметрия; GOFAST разрешено как параллакс;
+    все три — однодатчиковые клипы, и ни одно не устанавливает происхождения или необычной физики.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ref-dod-navy-videos-2020
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:102
+    quote: none establishes origin or extraordinary physics.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:102
+    quote: 'FLIR (2004): a dark oval tracked by ATFLIR; no range; AARO did not resolve.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-reproduction-test
+  claim_en: 'The reproduction test: recreate the anomalous signature with a known ordinary source (drone and phone camera,
+    LED and heavy compression, rotating rig and CMOS sensor); a match (SSIM above 0.9, same angular rate) kills the anomaly
+    claim. The threshold is the course''s own choice and no source is given for it.'
+  claim_ru: 'Тест воспроизведения: воссоздать аномальную сигнатуру известным обычным источником (дрон и камера телефона, светодиод
+    и сильное сжатие, вращающийся стенд и CMOS-сенсор); совпадение (SSIM выше 0,9, та же угловая скорость) убивает claim об
+    аномалии. Порог выбран самим курсом, источник не указан.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:99
+    quote: If the reproduction matches pixel-for-pixel (SSIM > 0.9, same angular rate), the anomaly claim is dead.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-reproduction-limit
+  claim_en: 'The lesson admits the limit of the reproduction test: it does not prove every such case is ordinary, only that
+    the signature is not extraordinary. The closing boundary repeats it: a matched control kills the claim, an unmatched one
+    leaves it unidentified.'
+  claim_ru: 'Урок признаёт предел теста воспроизведения: он не доказывает, что все такие случаи обычные, а лишь что сигнатура
+    не необычна. Заключительная граница повторяет: совпавший контроль убивает claim, несовпавший оставляет его неидентифицированным.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:99
+    quote: The reproduction does not prove every such case is ordinary; it proves the signature is *not* extraordinary.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:152
+    quote: '**A matched control kills the claim; an unmatched one leaves it "unidentified".**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-capstone-lab
+  claim_en: The capstone lab (home-safe, level H1) asks the student to reproduce an apparent anomaly with an ordinary source,
+    state an error budget and a kill condition, and say what a positive would not prove (it would remain unidentified, not
+    origin-established).
+  claim_ru: Лаборатория-капстон (домашняя, уровень H1) просит воспроизвести кажущуюся аномалию обычным источником, составить
+    бюджет ошибок и условие опровержения и сказать, чего положительный результат не доказал бы (он остался бы «неидентифицированным»,
+    а не «происхождение установлено»).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:77
+    quote: '**What a positive would NOT prove:** a real unmatched effect is "unidentified", not "origin-established".'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:77
+    quote: '**Kill condition:** if the ordinary replication matches the "anomalous" signature pixel-for-pixel, the anomaly
+      claim is dead.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-debriefer
+  claim_en: 'The debriefer''s rule: separate what a witness perceived, inferred and reported, and record all three with testimony
+    graded D. It is a method for handling witness reports, with no study cited.'
+  claim_ru: 'Правило интервьюера: разделять то, что свидетель воспринял, вывел и сказал, и записывать все три слоя с оценкой
+    D для показаний. Это метод работы со свидетельствами, исследование не цитируется.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:105
+    quote: The report records all three, graded D for testimony.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-visual-illusions
+  claim_en: The lesson names perceptual artefacts (autokinetic effect, pareidolia, size constancy, afterimage) that enter
+    through witness reports, and says a witness reporting motion under autokinesis reports a perceptual artefact, not object
+    motion.
+  claim_ru: Урок называет перцептивные артефакты (автокинез, парейдолия, константность размера, последовательный образ), попадающие
+    в наблюдения через показания свидетелей, и говорит, что свидетель, сообщающий о движении при автокинезе, сообщает о перцептивном
+    артефакте, а не о движении объекта.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:114
+    quote: A witness who says 'it moved' under autokinesis is reporting a perceptual artefact, not object motion.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-forensics-toolkit
+  claim_en: 'The digital forensics toolkit (FFprobe, ExifTool, ImageMagick, Audacity, a hex editor) is presented as free and
+    open, aimed at one question: whether a recording is original or re-encoded or edited, with chain of custody starting from
+    the file hash.'
+  claim_ru: 'Набор цифровой форензики (FFprobe, ExifTool, ImageMagick, Audacity, hex-редактор) подан как бесплатный и открытый
+    и нацелен на один вопрос: оригинал перед нами или перекодированная или смонтированная запись; цепочка хранения начинается
+    с хеша файла.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:111
+    quote: 'The forensic question: is the recording *original* or has it been *re-encoded/edited*?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-safety
+  claim_en: The lesson's safety note limits work to a home-safe bench and forbids personal data and publishing identifiable
+    individuals.
+  claim_ru: Примечание о безопасности ограничивает работу домашним безопасным стендом и запрещает персональные данные и публикацию
+    идентифицируемых лиц.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:138
+    quote: H1 home-safe bench only. No PII; no publishing of identifiable individuals.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-sources-list
+  claim_en: The lesson's source list names the AARO Historical Record Vol. I (2024) and the DoD Navy-videos release (2020),
+    both graded A, an unnamed set of independent ATFLIR and gimbal analyses (grade C), gimbal-turret mechanism literature
+    (grade B), and one primary-official URL; it gives no titles or links for the grade B and C items.
+  claim_ru: Список источников урока называет AARO Historical Record Vol. I (2024) и публикацию видео ВМФ DoD (2020), обе с
+    оценкой A, безымянный набор независимых анализов ATFLIR и подвеса (оценка C), литературу о механизме подвесов (оценка
+    B) и один URL официального первоисточника; названий и ссылок для пунктов B и C нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:147
+    quote: '`REF-AARO` — AARO Historical Record Vol. I (2024), grade A — GoFast parallax resolution.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:148
+    quote: '`REF-DOD` — DoD Navy-videos release (2020), grade A.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:149
+    quote: Independent ATFLIR/gimbal analyses (grade C); gimbal-turret mechanism literature (grade B).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm2l2-asrp-crossref
+  claim_en: The lesson points to the ASRP course Microelectronics (and Communication Protocols) as prior and related material;
+    it makes no claim about health, abilities or results, and gives no price.
+  claim_ru: Урок отсылает к курсу ASRP Microelectronics (и Communication Protocols) как к предыдущему и смежному материалу;
+    он не заявляет влияния на здоровье, способности или результаты и не называет цен.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:150
+    quote: 'ASRP our-works: *microelectronics*.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification/content.md:141
+    quote: 'ASRP: *microelectronics*, *communication-protocols*.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim says the lesson points to the ASRP course Microelectronics (and Communication Protocols) ''as prior and
+      related material''. Lines 141 and 150 only list ''ASRP: microelectronics, communication-protocols'' / ''ASRP our-works:
+      microelectronics'' under See also and Sources; the text does not call them courses or prior material (the prior course
+      named at line 15 is embedded-systems). Claim says more than the text.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28

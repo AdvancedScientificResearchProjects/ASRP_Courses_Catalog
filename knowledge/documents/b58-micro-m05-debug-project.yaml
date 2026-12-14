@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b58-micro-m05-debug-project
+  path: courses/microelectronics/modules/05-otladka-i-proekt
+  title_en: 'Microelectronics course, module 5: Debugging and project (module record, logic analyzer lesson, final project)'
+  title_ru: 'Курс микроэлектроники, модуль 5: Отладка и проект (запись модуля, урок о логическом анализаторе, финальный проект)'
+  genre: course-fragment
+  topic: microelectronics-course
+  thesis_en: 'Module 5 is a draft capstone module: it teaches debugging with a logic analyzer and a final mini-project (NE555
+    clock, 74HC595, optional I2C sensor) that ends in a debug log; it claims skills, not health effects.'
+  thesis_ru: 'Модуль 5 это черновой итоговый модуль: он учит отладке логическим анализатором и итоговому мини-проекту (тактирование
+    от NE555, 74HC595, необязательный датчик I2C), заканчивающемуся debug log; заявляются навыки, а не влияние на здоровье.'
+  rests_on:
+  - finding: f-me58-m05-mod-draft
+    relation: supports
+  - finding: f-me58-m05-l1-goal
+    relation: supports
+  - finding: f-me58-m05-l1-outcome
+    relation: supports
+  - finding: f-me58-m05-l2-goal
+    relation: supports
+  - finding: f-me58-m05-l2-outcome
+    relation: supports
+  - finding: f-me58-m05-l2-scenario
+    relation: supports
+  - finding: f-me58-m05-mod-purpose
+    relation: supports
+  - finding: f-me58-m05-l2-deliverables
+    relation: supports
+  source_base_en: 'Grouping used: one document for module 5 (README, content.md, module.yaml), lesson 1 (content.md, lesson.yaml)
+    and lesson 2 (content.md only; its lesson.yaml is not in batch b58). Named works are the course''s registry ids: SCHOOL-001,
+    SCHOOL-004, SCHOOL-006 (school materials), REF-004 to REF-008 (datasheets, specification, vendor documentation); lesson
+    1 closes with a source list with short notes, lesson 2 with bare ids. Even-handed note: the practical steps are concrete
+    and checkable (checking against the formula, matching the decoded byte with the LEDs) and the safety limits are explicit;
+    the outcome claims have no test, no grading criteria and no data. Source texts were not opened by this run.'
+  source_base_ru: 'Группировка: один документ для модуля 5 (README, content.md, module.yaml), урока 1 (content.md, lesson.yaml)
+    и урока 2 (только content.md; его lesson.yaml вне партии b58). Названные работы это идентификаторы реестра курса: SCHOOL-001,
+    SCHOOL-004, SCHOOL-006 (школьные материалы), REF-004–REF-008 (даташиты, спецификация, документация вендора); урок 1 завершается
+    списком источников с краткими пометками, урок 2 голыми идентификаторами. Уравновешивающее замечание: практические шаги
+    конкретны и проверяемы (сверка с формулой, совпадение декодированного байта со светодиодами), границы безопасности явные;
+    у заявлений о результатах нет теста, критериев оценки и данных. Тексты источников этим прогоном не открывались.'
+  links_internal:
+  - document: courses/microelectronics/modules/04-taymery-i-interfeysy
+    relation: continues
+    note_en: The final project reuses the NE555 generator and the I2C bus of module 4; lesson 2 says it links modules 1 to
+      4.
+    note_ru: Финальный проект использует генератор NE555 и шину I2C модуля 4; урок 2 говорит, что он связывает модули 1–4.
+    evidence: lessons/02-finalnyy-proekt/content.md:17
+  - document: courses/microelectronics/modules/03-tsifrovaya-logika
+    relation: related
+    note_en: Lesson 1 refers to SN74HC00 logic levels taught in module 3.
+    note_ru: Урок 1 ссылается на логические уровни SN74HC00, изученные в модуле 3.
+    evidence: lessons/01-logicheskiy-analizator/content.md:49
+  links_research: []
+  links_other_hubs:
+  - target: 'course: rtos-embedded-os-course'
+    relation: same_topic
+    note_en: Lesson 2 names real-time embedded systems (QNX and similar) as the next horizon; it does not name the hub course,
+      so the link is thematic.
+    note_ru: Урок 2 называет встраиваемые системы реального времени (QNX и подобные) следующим горизонтом; курс хаба он не
+      называет, поэтому связь тематическая.
+  open_questions_en:
+  - Whether the lessons were tested with learners is not stated; the learning outcomes are claims of the text only.
+  - The lesson.yaml of the final-project lesson is not in this batch, so its record status is not recorded here; the text
+    itself says draft.
+  - Grading of the final project is not stated.
+  open_questions_ru:
+  - Проверялись ли уроки на слушателях, не сказано; учебные результаты это только заявления текста.
+  - lesson.yaml урока о финальном проекте не входит в эту партию, поэтому его статус в записи здесь не записан; сам текст
+    говорит draft.
+  - Оценка финального проекта не описана.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b58

@@ -1,0 +1,560 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-mrf-ten-entries
+  claim_en: 'The register lists ten core references, REF-001 to REF-010: two papers, one VLSI book, three datasheets or standards,
+    vendor documentation, an app note, a JEDEC ESD guide and one background textbook.'
+  claim_ru: 'Реестр перечисляет десять основных источников, REF-001-REF-010: две статьи, книгу по VLSI, три datasheet или
+    стандарта, документацию производителя, app note, руководство JEDEC по ESD и один фоновый учебник.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:7
+    quote: Moore (1965), *Cramming more components onto integrated circuits*, *Electronics*
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:16
+    quote: REF-010 | Horowitz & Hill, *The Art of Electronics*
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-historical-frame
+  claim_en: The register uses Moore (1965), Dennard et al. (1974) and Mead & Conway (1980) as the historical and conceptual
+    frame for integration density, MOSFET scaling and VLSI design.
+  claim_ru: Реестр использует Мура (1965), Деннарда и соавт. (1974) и Мида и Конвей (1980) как историческую и концептуальную
+    рамку плотности интеграции, масштабирования MOSFET и проектирования VLSI.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:7
+    quote: Историческая рамка интеграции и роста плотности микросхем.
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:8
+    quote: История scaling и MOSFET miniaturization.
+    relation: supports
+  - source: mead-conway-1980-vlsi
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:9
+    quote: Концептуальная рамка VLSI design.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-dennard-doi
+  claim_en: The register prints a DOI for the Dennard et al. paper, 10.1109/JSSC.1974.1050511, in both the Markdown list and
+    the table.
+  claim_ru: Реестр печатает DOI статьи Деннарда и соавт., 10.1109/JSSC.1974.1050511, и в списке Markdown, и в таблице.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:8
+    quote: DOI `10.1109/JSSC.1974.1050511`
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:3
+    quote: 10.1109/JSSC.1974.1050511
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-device-refs
+  claim_en: The register names the NE555 datasheet as the main reference for the NE555 lesson, the NXP I2C specification as
+    the main I2C reference, and the SN74HC00 datasheet as a CMOS NAND-gate example.
+  claim_ru: Реестр называет datasheet NE555 главным источником урока по NE555, спецификацию NXP по I2C - главным источником
+    по I2C и datasheet SN74HC00 - примером CMOS-элемента NAND.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: micro-ref-004
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:10
+    quote: Основной reference для урока по NE555.
+    relation: supports
+  - source: micro-ref-005
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:11
+    quote: 'Основной reference для I2C: SDA/SCL, pull-ups, addressing, timing.'
+    relation: supports
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:12
+    quote: Пример CMOS NAND-gate для цифровой логики.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-practice-refs
+  claim_en: The register names Saleae documentation for logic-analyzer practice, Analog Devices MT-101 for decoupling and
+    layout habits, and JEDEC JESD625 as the ESD frame for CMOS parts.
+  claim_ru: Реестр называет документацию Saleae для практики с логическим анализатором, Analog Devices MT-101 для декаплинга
+    и привычек разводки и JEDEC JESD625 как рамку ESD для CMOS-компонентов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: saleae-logic-docs-mrf
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:13
+    quote: Практический reference по логическому анализатору и protocol decoding.
+    relation: supports
+  - source: micro-ref-008
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:14
+    quote: Практический reference по decoupling and layout habits.
+    relation: supports
+  - source: jedec-jesd625
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:15
+    quote: ESD-рамка для работы с CMOS и чувствительными компонентами.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-textbook-secondary
+  claim_en: The register labels The Art of Electronics a background textbook, not a primary source, useful for engineering
+    intuition, and the table repeats 'Secondary source'.
+  claim_ru: Реестр называет The Art of Electronics фоновым учебником, а не первичным источником, полезным для инженерной интуиции;
+    таблица повторяет 'Secondary source'.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: horowitz-hill-art-of-electronics
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:16
+    quote: Background textbook; не primary source, но полезен для инженерной интуиции.
+    relation: supports
+  - source: horowitz-hill-art-of-electronics
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:11
+    quote: Secondary source
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-table-cautions
+  claim_en: 'The table attaches cautions to entries: the Moore paper is a historical source, not a practical instruction;
+    the Dennard paper is advanced and not for the first practices; SN74HC00 levels depend on VCC and logic family; the NE555
+    datasheet revision and maker must be checked; some JEDEC documents may need an account.'
+  claim_ru: 'Таблица снабжает записи предупреждениями: статья Мура - исторический источник, не практическая инструкция; статья
+    Деннарда - продвинутый уровень, не для первых практик; уровни SN74HC00 зависят от VCC и семейства; ревизию и производителя
+    datasheet NE555 нужно проверять; часть документов JEDEC может требовать аккаунт.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:2
+    quote: Исторический источник, не практическая инструкция
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:3
+    quote: Продвинутый уровень, не для первых практик
+    relation: supports
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:7
+    quote: Уровни зависят от VCC и family
+    relation: supports
+  - source: micro-ref-004
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:5
+    quote: Проверять конкретную ревизию/производителя
+    relation: supports
+  - source: jedec-jesd625
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.tsv:10
+    quote: Some docs may require account/access
+    relation: supports
+  independence:
+    independent_sources: 5
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-take-safety-first
+  claim_en: 'Course takeaway: in the practices, safety and measurement come first, then assembly.'
+  claim_ru: 'Вывод для курса: в практиках сначала идут безопасность и измерение, затем сборка.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:20
+    quote: В практиках сначала идет safety и измерение, затем сборка.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-take-breadboard
+  claim_en: 'Course takeaway: a breadboard is good for teaching but poor for high frequencies and sensitive analog circuits.'
+  claim_ru: 'Вывод для курса: макетная плата хороша для обучения, но плоха для высоких частот и чувствительных аналоговых
+    схем.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:21
+    quote: Breadboard хорош для обучения, но плох для высоких частот и чувствительных
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:22
+    quote: аналоговых схем.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-take-digital-analog
+  claim_en: 'Course takeaway: a digital signal physically stays an analog voltage with thresholds, edges, noise and load limits.'
+  claim_ru: 'Вывод для курса: цифровой сигнал физически остаётся аналоговым напряжением с порогами, фронтами, шумом и ограничениями
+    нагрузки.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:23
+    quote: Цифровой сигнал физически остается аналоговым напряжением с порогами,
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:24
+    quote: фронтами, шумом и ограничениями нагрузки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-take-i2c
+  claim_en: 'Course takeaway: I2C should be explained through an open-drain bus, pull-up resistors and a common ground.'
+  claim_ru: 'Вывод для курса: I2C нужно объяснять через шину с открытым стоком, подтягивающие резисторы и общую землю.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:25
+    quote: I2C нужно объяснять через open-drain bus, pull-up resistors и общую землю.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mrf-take-debug
+  claim_en: 'Course takeaway: debugging is not guessing but hypothesis, measurement and recording the result.'
+  claim_ru: 'Вывод для курса: отладка - это не угадывание, а гипотеза, измерение и фиксация результата.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/microelectronics-references.md:26
+    quote: Отладка — это не угадывание, а гипотеза, измерение, фиксация результата.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

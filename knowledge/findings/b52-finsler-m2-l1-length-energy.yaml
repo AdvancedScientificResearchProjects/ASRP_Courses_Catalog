@@ -1,0 +1,518 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b52-m2l1-goal
+  claim_en: 'The lesson aims to derive the geodesic equation from a variational principle and explains why energy is more
+    practical than length: length is reparametrisation-invariant and gives a degenerate equation, energy fixes the parameter
+    (constant speed) and gives a non-degenerate system.'
+  claim_ru: 'Урок ставит цель вывести уравнение геодезической из вариационного принципа и объясняет, почему энергия практичнее
+    длины: длина инвариантна относительно перепараметризации и даёт вырожденное уравнение, энергия фиксирует параметр (постоянную
+    скорость) и даёт невырожденную систему.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:5
+    quote: 'Главная идея: длина инвариантна относительно перепараметризации и потому даёт вырожденное уравнение'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:5
+    quote: а энергия фиксирует параметр (постоянную скорость)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-two-functionals
+  claim_en: Length L is the integral of F along a curve and energy E is half the integral of F squared; L does not depend
+    on parametrisation because F is homogeneous of degree 1, while E does because F squared is homogeneous of degree 2.
+  claim_ru: Длина L — интеграл F вдоль кривой, энергия E — половина интеграла F в квадрате; L не зависит от параметризации,
+    так как F однородна степени 1, а E зависит, так как F в квадрате однородна степени 2.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:9
+    quote: Пусть `F(x, y)` — Finsler-метрика на `M` со стандартными условиями
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:13
+    quote: '`L` не зависит от параметризации, потому что `F` однородна степени 1'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:13
+    quote: '`E` от параметризации зависит, так как `F²` однородна степени 2.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-euler-lagrange
+  claim_en: The Euler-Lagrange equations d/dt(dL/dy) - dL/dx = 0 are applied with the Lagrangian F for length and one-half
+    F squared for energy.
+  claim_ru: Уравнения Эйлера–Лагранжа применяются с лагранжианом F для длины и F в квадрате пополам для энергии.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:17
+    quote: Подставляя `Λ = F`, получаем уравнение для длины; подставляя `Λ = ½F²` — для энергии [FIN-SHEN-2001-LECTURES].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-length-degenerate
+  claim_en: The Hessian of F in y is degenerate (the radial direction lies in its kernel), which expresses reparametrisation
+    invariance and means the length equation cannot be solved for the acceleration; solutions are defined only up to reparametrisation.
+  claim_ru: Гессиан F по y вырожден (радиальное направление лежит в его ядре), что выражает инвариантность относительно перепараметризации
+    и означает, что уравнение длины нельзя разрешить относительно ускорения; решения определены лишь с точностью до перепараметризации.
+  type: mechanism
+  polarity: positive
+  scope_en: Textbook mathematics stated without a source ID at this point; the Euler theorem is named.
+  scope_ru: Учебная математика, без ID источника в этом месте; названа теорема Эйлера.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:19
+    quote: Из однородности `F` степени 1 следует (теорема Эйлера), что Гессиан `∂²F/∂yⁱ∂yʲ` вырожден
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:19
+    quote: Поэтому решения определены лишь с точностью до перепараметризации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-energy-spray
+  claim_en: The Hessian of F squared is twice the fundamental tensor, positive definite, so the energy equation can be solved
+    for the acceleration and takes the form x-double-dot plus 2G^i(x, x-dot) = 0 with spray coefficients G^i.
+  claim_ru: Гессиан F в квадрате — удвоенный фундаментальный тензор, положительно определённый, поэтому уравнение энергии
+    разрешается относительно ускорения и принимает вид x с двумя точками плюс 2G^i(x, x с точкой) = 0 с коэффициентами spray
+    G^i.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:23
+    quote: Гессиан невырожден, поэтому уравнение Эйлера–Лагранжа для энергии разрешается относительно `γ̈`
+    relation: supports
+  - source: fin-antonelli-1993
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:26
+    quote: '[FIN-BAO-CHERN-SHEN-2000; FIN-ANTONELLI-INGARDEN-MATSUMOTO-1993]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-constant-speed
+  claim_en: Solutions of the energy equation have constant Finsler speed F, so critical points of energy are exactly the length
+    geodesics with a constant-speed parametrisation; the lesson calls this a standard mechanics move that removes the degeneracy
+    without changing the set of trajectories.
+  claim_ru: Решения уравнения энергии имеют постоянную финслерову скорость F, поэтому критические точки энергии — в точности
+    геодезические длины с параметризацией постоянной скоростью; урок называет это стандартным приёмом механики, убирающим
+    вырождение без изменения множества траекторий.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-miron-1994
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:28
+    quote: Решения этого уравнения автоматически имеют постоянную «финслерову скорость»
+    relation: supports
+  - source: fin-miron-1994
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:28
+    quote: 'Это стандартный приём механики: переход от длины к энергии убирает вырождение'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-riemann-case
+  claim_en: In the Riemannian case the equation becomes the classical geodesic equation with Christoffel symbols; in the Finsler
+    case the coefficients depend on direction and are only positively homogeneous of degree 2, which the lesson calls the
+    single but principal difference from Riemann.
+  claim_ru: В римановом случае уравнение становится классическим уравнением геодезической с символами Кристоффеля; в финслеровом
+    коэффициенты зависят от направления и лишь положительно однородны степени 2, что урок называет единственным, но принципиальным
+    отличием от Римана.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:30
+    quote: уравнение становится классическим `ẍⁱ + Γⁱⱼₖ ẋʲẋᵏ = 0`
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:30
+    quote: Именно эта направленная зависимость — единственное, но принципиальное отличие от Римана.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-practice
+  claim_en: 'Practice in four steps: derive the energy EL equations for a conformally Riemannian plane example, check the
+    degeneracy of the length Hessian, check that F squared is conserved along solutions, and log a source ID for each outside
+    claim.'
+  claim_ru: 'Практика в четыре шага: вывести уравнения ЭЛ для энергии на конформно-римановом примере плоскости, проверить
+    вырождение гессиана длины, проверить сохранение F в квадрате вдоль решений, выписать ID источника к каждому внешнему утверждению.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:34
+    quote: 'Заведи рабочий журнал урока (`notes.md`) и выполни четыре шага:'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:36
+    quote: (конформно-риманов пример)
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:38
+    quote: проверь, что `d/dt [F²(γ, γ̇)] = 0` вдоль решений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-safety
+  claim_en: 'Safety: the lesson is strictly mathematical; the energy E is a mathematical functional, not the physical energy
+    of a system, and is not to be carried into physical, cosmological or metaphysical claims; every theorem-like statement
+    goes with a source ID and its assumptions.'
+  claim_ru: 'Безопасность: урок строго математический; энергия E — математический функционал, а не физическая энергия системы,
+    и не переносится в физические, космологические или метафизические утверждения; каждое теоремоподобное утверждение сопровождается
+    ID источника и предположениями.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:43
+    quote: здесь `E` это математический functional, а не физическая энергия системы.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:43
+    quote: Каждое теоремоподобное утверждение сопровождай ID источника и списком предположений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-outcome
+  claim_en: 'Stated outcome: the learner can write the length and energy functionals, derive Euler-Lagrange, show why the
+    length Lagrangian is degenerate, bring the geodesic equation to spray form, and justify that energy extremals are constant-speed
+    geodesics. No assessment is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет записать функционалы длины и энергии, провести вывод Эйлера–Лагранжа, показать
+    вырожденность лагранжиана длины, привести уравнение геодезической к виду spray и обосновать, что экстремали энергии —
+    геодезические с постоянной скоростью. Оценки не показано.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:47
+    quote: 'После урока ученик умеет: записать функционалы длины и энергии'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/content.md:47
+    quote: и объяснить разницу их однородности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l1-draft
+  claim_en: The lesson descriptor has status draft.
+  claim_ru: Дескриптор урока имеет статус draft.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/01-length-energy-and-euler-lagrange/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52

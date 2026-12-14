@@ -1,0 +1,714 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-me56-map-counts
+  claim_en: The course map page states 5 modules and 10 lessons and says its titles and descriptions are translated from the
+    Russian module.yaml and lesson.yaml files.
+  claim_ru: Страница карты курса говорит о 5 модулях и 10 уроках и что названия и описания переведены из русских module.yaml
+    и lesson.yaml.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/COURSE_MAP.md:11
+    quote: are **translated** from the Russian `module.yaml` / `lesson.yaml` files
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-generated
+  claim_en: The course map diagram is generated from the module and lesson YAML files and from the reference ids found in
+    each lesson text.
+  claim_ru: Диаграмма карты курса сгенерирована из YAML-файлов модулей и уроков и из id литературы, найденных в тексте каждого
+    урока.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:17
+    quote: Generated from `modules/*/module.yaml`, `modules/*/lessons/*/lesson.yaml` and the reference ids found in each `content.md`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-module-descriptions
+  claim_en: 'Module descriptions: M1 course frame, safety, breadboard, multimeter, basic measurements; M2 passive and active
+    components, signal shape, switching mode; M3 bits, bytes, levels, gates, simplest memory; M4 pulses, NE555, protocol thinking,
+    I2C; M5 logic analyzer, debug workflow, final mini-project.'
+  claim_ru: 'Описания модулей: M1 рамка курса, безопасность, макетная плата, мультиметр, базовые измерения; M2 пассивные и
+    активные компоненты, форма сигнала, режим переключения; M3 биты, байты, уровни, вентили, простейшая память; M4 импульсы,
+    NE555, протокольное мышление, I2C; M5 логический анализатор, процесс отладки, финальный мини-проект.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:35
+    quote: Course frame, safety, breadboard, multimeter and basic measurements.
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:36
+    quote: Basic passive and active components, signal shape and switching mode.
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:37
+    quote: Bits, bytes, signal levels, logic gates and the simplest memory.
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:38
+    quote: Pulses, NE555, protocol thinking and I2C.
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:39
+    quote: Logic analyzer, debug workflow and the final mini-project.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-practice-attached
+  claim_en: A learning-flow figure shows a practice or assessment attached to four of the five modules (M1, M3, M4, M5); module
+    2 has none in that figure.
+  claim_ru: Схема учебного потока показывает практику или проверку, привязанную к четырём из пяти модулей (M1, M3, M4, M5);
+    у модуля 2 в ней нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-modules-readme
+    locator: courses/microelectronics/guide/COURSE_MAP.md:27
+    quote: with the practice or assessment attached to M1, M3, M4 and M5
+    relation: supports
+  - source: microelectronics-modules-readme
+    locator: courses/microelectronics/guide/COURSE_MAP.md:29
+    quote: Redrawn from the original block in [`modules/README.md`](../modules/README.md) lines 7-18
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-module-flow
+  claim_en: The linear module flow (five modules in order) was redrawn from the Mermaid block of the old README, lines 19-25;
+    the original stays in the archive.
+  claim_ru: Линейная схема модулей (пять модулей по порядку) перерисована из блока Mermaid старого README, строки 19-25; оригинал
+    остаётся в архиве.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-archive-readme
+    locator: courses/microelectronics/guide/COURSE_MAP.md:23
+    quote: 'Original: [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md) lines 19-25'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-lesson-lengths
+  claim_en: 'Lesson text lengths, counted from content.md: 108, 117, 103, 99, 62, 105, 122, 65, 114 and 108 lines; the shortest
+    are lesson 3.1 (62) and 4.2 (65).'
+  claim_ru: 'Длины текстов уроков, посчитанные по content.md: 108, 117, 103, 99, 62, 105, 122, 65, 114 и 108 строк; самые
+    короткие — уроки 3.1 (62) и 4.2 (65).'
+  type: observation
+  polarity: positive
+  scope_en: Line counts are the guide's own computation; not recounted by the writer.
+  scope_ru: Число строк — вычисление самого руководства; писатель не пересчитывал.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:45
+    quote: '| 1.1 | What microelectronics is |'
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:49
+    quote: '| REF-006 | 62 |'
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:52
+    quote: '| REF-005 | 65 |'
+    relation: supports
+  - source: microelectronics-module-lesson-yaml-files
+    locator: courses/microelectronics/guide/COURSE_MAP.md:51
+    quote: '| REF-004 | 122 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-lesson-refs
+  claim_en: 'Reference ids cited per lesson (from content.md): 1.1 five ids; 1.2 two; 2.1 two; 2.2 one (REF-002); 3.1 one;
+    3.2 two; 4.1 one (REF-004); 4.2 one (REF-005); 5.1 two; 5.2 five. Every lesson cites at least one reference id.'
+  claim_ru: 'Id литературы, цитируемые в уроках (из content.md): 1.1 пять; 1.2 две; 2.1 две; 2.2 одна (REF-002); 3.1 одна;
+    3.2 две; 4.1 одна (REF-004); 4.2 одна (REF-005); 5.1 две; 5.2 пять. Каждый урок цитирует хотя бы один id.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-references-tsv
+    locator: courses/microelectronics/guide/COURSE_MAP.md:45
+    quote: REF-001, REF-002, REF-003, REF-006, REF-009
+    relation: supports
+  - source: microelectronics-references-tsv
+    locator: courses/microelectronics/guide/COURSE_MAP.md:48
+    quote: '| A transistor as a controlled switch, load, levels and protection. | REF-002 |'
+    relation: supports
+  - source: microelectronics-references-tsv
+    locator: courses/microelectronics/guide/COURSE_MAP.md:54
+    quote: REF-004, REF-005, REF-006, REF-007, REF-008
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-refs-caveat
+  claim_en: The page says the reference-id column shows which sources a lesson names, not whether the lesson reproduces them
+    correctly.
+  claim_ru: Страница говорит, что колонка id литературы показывает, какие источники урок называет, а не воспроизводит ли урок
+    их верно.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/COURSE_MAP.md:56
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-map-advanced-ref
+  claim_en: Lesson 2.2 (transistors and switches) cites only REF-002, which the reference list marks 'Advanced level, not
+    for the first practicals'; the pages do not say how the lesson uses it.
+  claim_ru: Урок 2.2 (транзисторы и ключи) цитирует только REF-002, который список литературы помечает как «Advanced level,
+    not for the first practicals»; страницы не говорят, как урок его использует.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/COURSE_MAP.md:48
+    quote: '| 2.2 | Transistors and switches |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/EVIDENCE.md:101
+    quote: Advanced level, not for the first practicals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-mod-translation
+  claim_en: The modules page says lesson text is Russian and is not translated there; readers must open the linked content.md;
+    only titles and descriptions are translated.
+  claim_ru: Страница модулей говорит, что текст уроков русский и там не переводится; читателю нужно открыть content.md; переведены
+    только названия и описания.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:11
+    quote: Lesson text itself is Russian and is not translated here; read it in the linked `content.md`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-mod-all-draft-unpublished
+  claim_en: Each of the ten lessons is listed with an empty remote_id, i.e. none is synced to the platform.
+  claim_ru: Каждый из десяти уроков указан с пустым remote_id, то есть ни один не синхронизирован с платформой.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:25
+    quote: '- `remote_id`: empty'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:33
+    quote: '- `remote_id`: empty'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:69
+    quote: '- `remote_id`: empty'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:121
+    quote: '- `remote_id`: empty'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-mod-headings
+  claim_en: 'Section headings counted over the ten lessons: Introduction, Theory, Practice, Safety and Lesson summary in 10
+    of 10; Navigation in 4; Sources in only 5.'
+  claim_ru: 'Заголовки разделов в десяти уроках: Введение, Теория, Практика, Безопасность и Итоги урока в 10 из 10; Навигация
+    в 4; Источники только в 5.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:131
+    quote: '| Safety | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:134
+    quote: '| Lesson summary | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:135
+    quote: '| Sources | 5 |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/MODULES.md:129
+    quote: '| Navigation | 4 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-fig-redrawn
+  claim_en: The showcase redraws the course's schemes (the old README Mermaid block, modules/README.md, .asrp/architecture.md,
+    text flow blocks of the research brief and best practices) as EN/RU SVG pairs; originals stay in place.
+  claim_ru: Витрина перерисовывает схемы курса (блок Mermaid старого README, modules/README.md, .asrp/architecture.md, текстовые
+    блоки research brief и best practices) как пары SVG EN/RU; оригиналы остаются на месте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-asrp-architecture
+    locator: courses/microelectronics/guide/FIGURES.md:11
+    quote: the Mermaid blocks of `modules/README.md` and `.asrp/architecture.md`, and the text flow blocks of the research
+      brief and of the agent best practices; the originals stay where they are
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-fig-none-other
+  claim_en: The repository has no image, PDF or video outside the showcase, no photographs and no data charts; the course
+    map and banner are generated illustrations.
+  claim_ru: В репозитории нет изображений, PDF и видео вне витрины, нет фотографий и диаграмм данных; карта курса и баннер
+    — сгенерированные иллюстрации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/FIGURES.md:47
+    quote: '**0** image/PDF/video files outside the showcase'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/FIGURES.md:48
+    quote: No photographs or data charts exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-guide-computed
+  claim_en: The guide index says numbers on its pages are computed from the repository files by a script, every page has a
+    Russian twin, and the content files stay where they were.
+  claim_ru: Индекс руководства говорит, что числа на его страницах вычислены из файлов репозитория скриптом, у каждой страницы
+    есть русская пара, а файлы содержимого остаются на месте.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/README.md:11
+    quote: Every page has a Russian twin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

@@ -1,0 +1,68 @@
+run_id: run-courses-hub-ver-b61
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/robotics/modules/01-robot-system-model
+  findings_checked: 23
+  passed: 22
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b61-m01-system-model-module-structure
+- path: courses/robotics/modules/02-kinematics-control
+  findings_checked: 24
+  passed: 24
+  failed: 0
+  promoted_core: 0
+- path: courses/robotics/modules/03-sensing-perception
+  findings_checked: 24
+  passed: 24
+  failed: 0
+  promoted_core: 0
+- path: courses/robotics/modules/04-ros2-simulation
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 0
+- path: courses/robotics/modules/05-slam-planning-safety (module files and lesson 1; lesson 2 is batch b62)
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b61 (robotics course modules 1-5, draft). 104 findings, 128 quotes, all verbatim at their locators (quote_check:
+  0 errors); each quote read in the context of the lesson. Own-text findings that pass are set to proven = the document says
+  this; no outside check of the engineering content. Study-text findings stay stated (REF codes are matched to the course
+  register in guide/EVIDENCE.md; the works themselves were not opened). Fidelity: draft status, generic module goal template
+  (identical text in modules 2-5, confirmed by diff), absent assessment of learner outcomes, simulation-is-not-validation
+  and charter-is-not-a-certificate limits, safety rules, standards used as orientation only are recorded faithfully and without
+  inflation. No prices, student data, personal data, contract terms or health/ability effect claims found. No research-hub
+  links recorded (none real). Document records stay semantic pending for the assembler; core candidates not promoted. check_knowledge
+  K3 errors on b61 are unmerged-parts effects, not content errors. Failed reasons — f-b61-m01-system-model-module-structure:
+  The claim says the module folder has no content.md or README "in the batch"; the quoted slug lines do not show it, and both
+  files exist in the module folder (they belong to another batch). Left open.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b61-m01-system-model.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m02-kinematics-control.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m03-sensing-perception.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m04-ros2-simulation.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m05-slam-planning-safety.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b61-m01-system-model.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m02-kinematics-control.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m03-sensing-perception.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m04-ros2-simulation.yaml
+  sha256: n/a
+- path: knowledge/findings/b61-m05-slam-planning-safety.yaml
+  sha256: n/a

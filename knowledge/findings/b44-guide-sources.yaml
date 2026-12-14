@@ -1,0 +1,268 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44gso-layers
+  claim_en: 'The repository is layered: course.yaml metadata, modules (published structure), a knowledge folder for safety,
+    source map and research, and a research folder of scientific publications, standards and technical references.'
+  claim_ru: 'Репозиторий слоист: метаданные course.yaml, модули (опубликованная структура), папка knowledge с безопасностью,
+    картой источников и исследованиями, и папка research с научными публикациями, стандартами и техническими справками.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/SOURCES.md:17
+    quote: '| [`knowledge/`](../knowledge/) | Safety, source map, research/reference layer. |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/SOURCES.md:19
+    quote: '| [`knowledge/research/`](../knowledge/research/) | Scientific publications, standards and technical references.
+      |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gso-submodules
+  claim_en: 'Three submodules are declared: the school documents, the media documents and the platform CLI.'
+  claim_ru: 'Объявлены три субмодуля: документы школы, документы СМИ и CLI платформы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/SOURCES.md:30
+    quote: 'The submodules are declared in [`.gitmodules`](../.gitmodules) (three entries: `knowledge/arcanum12th-documents`,
+      `knowledge/asrp.media-documents`, `clis/arcanum12th-cli`).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gso-map-rows
+  claim_en: 'The source map has four rows: protocol labs and telemetry schemas (school layer), IoT failure stories and open-source
+    broker/tool docs (media layer).'
+  claim_ru: 'В карте источников четыре строки: протокольные лаборатории и схемы телеметрии (слой школы), истории отказов IoT
+    и документация брокеров/инструментов с открытым кодом (слой СМИ).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-source-map-b44gso
+    locator: courses/communication-protocols/guide/SOURCES.md:34
+    quote: '[`knowledge/source-materials/course-source-map.tsv`](../knowledge/source-materials/course-source-map.tsv): 4 rows.'
+    relation: supports
+  - source: b44s-source-map-b44gso
+    locator: courses/communication-protocols/guide/SOURCES.md:38
+    quote: '| SRC-001 | school | Protocol labs | Oscilloscope/logic analyzer traces, packet captures, broken frame exercises.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gso-map-use
+  claim_en: The source map plans the use of media materials (IoT failure stories) and open-source tool docs; the rows describe
+    intended use, not materials already shown in lessons.
+  claim_ru: Карта источников планирует использование материалов СМИ (истории отказов IoT) и документации инструментов; строки
+    описывают намеченное использование, а не материалы, уже показанные в уроках.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-source-map-b44gso
+    locator: courses/communication-protocols/guide/SOURCES.md:40
+    quote: '| SRC-003 | media | IoT failure stories | Cases of data loss, bad QoS and version incompatibility.'
+    relation: supports
+  - source: b44s-source-map-b44gso
+    locator: courses/communication-protocols/guide/SOURCES.md:41
+    quote: '| SRC-004 | media | Open-source broker/tool docs | Mosquitto, Wireshark, OpenTelemetry, ROS 2 traces. |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gso-workflow
+  claim_en: 'The platform workflow is a CLI sequence: status, plan publish from the local structure, then publish apply with
+    a confirm token.'
+  claim_ru: 'Работа с платформой - последовательность команд CLI: status, plan publish по локальной структуре, затем publish
+    apply с подтверждением.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/SOURCES.md:53
+    quote: arcanum12th plan publish --local-structure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gso-not-run
+  claim_en: 'The publishing mode is non-destructive and nothing in the repository shows the publish workflow has been run:
+    all remote_id fields are empty. The course is therefore not shown as published on the platform.'
+  claim_ru: 'Режим публикации - неразрушающий, и ничто в репозитории не показывает, что публикация выполнялась: все поля remote_id
+    пусты. Курс поэтому не показан опубликованным на платформе.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/SOURCES.md:57
+    quote: '`arcanum.yaml` sets `mode: non-destructive` and `content_root: modules`. Nothing in this repository shows that
+      the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

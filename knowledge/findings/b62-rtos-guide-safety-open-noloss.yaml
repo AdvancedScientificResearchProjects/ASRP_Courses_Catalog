@@ -1,0 +1,610 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b62-rtossafe-frame
+  claim_en: 'The safety page quotes the course safety note: run scheduling experiments on teaching boards or simulators, do
+    not change production timing without a rollback plan, word practices as educational and not as a guarantee of a result,
+    and do not promise treatment, diagnosis or replacement of a doctor.'
+  claim_ru: 'Страница безопасности цитирует заметку безопасности курса: эксперименты на учебных платах или симуляторах, не
+    менять тайминг рабочих устройств без плана отката, формулировать практики как образовательные, а не как гарантию результата,
+    не обещать лечение, диагноз или замену врача.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rtos-safety-note
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:15
+    quote: '> Run all real-time scheduling experiments on teaching boards or simulators; do not change the timing of production
+      devices without a rollback plan.'
+    relation: supports
+  - source: rtos-safety-note
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:17
+    quote: '> - Formulate practices as educational and research ones, not as a guarantee of a result.'
+    relation: supports
+  - source: rtos-safety-note
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:23
+    quote: '> - For body/mind practices, do not promise treatment, diagnosis or replacement of a doctor.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossafe-cert
+  claim_en: 'The research brief says the safety part must not promise certification: IEC 61508 and similar standards are a
+    frame of thinking, and ''the system is safe'' cannot be inferred from using an RTOS or passing a lab.'
+  claim_ru: 'Исследовательский бриф говорит, что часть о безопасности не должна обещать сертификацию: IEC 61508 и подобные
+    стандарты — рамка мышления, а «система безопасна» нельзя вывести из использования RTOS или прохождения лабораторной.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62-2
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:31
+    quote: The safety part of the course must not promise certification.
+    relation: supports
+  - source: rtos-research-brief-b62-2
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:31
+    quote: But "the system is safe" cannot be inferred from the fact that it uses an RTOS or has passed a lab.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossafe-policy
+  claim_en: 'The editorial policy: experiments on teaching boards, simulators or an isolated lab; no production timing change
+    without a rollback plan and owner approval; safety examples worded as educational; certification claims only with a specific
+    certified product, version and scope.'
+  claim_ru: 'Редакторская политика: эксперименты на учебных платах, симуляторах или изолированном стенде; без изменения тайминга
+    рабочих устройств без плана отката и согласия владельца; примеры безопасности — как учебные; заявления о сертификации
+    только со ссылкой на конкретный продукт, версию и объём.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62-2
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:40
+    quote: '- the timing of production devices must not be changed without a rollback plan and owner approval;'
+    relation: supports
+  - source: rtos-research-brief-b62-2
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:42
+    quote: '- certification claims are allowed only with a reference to a specific certified product/package, version and
+      scope.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossafe-lessons-unsummarised
+  claim_en: The safety page says all 10 lessons have a section headed 'Safety' but does not summarise their wording, so it
+    does not show what the lesson safety sections contain.
+  claim_ru: Страница безопасности говорит, что во всех 10 уроках есть раздел «Безопасность», но не пересказывает его формулировки,
+    так что содержание этих разделов она не показывает.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:59
+    quote: 10 of 10 lesson `content.md` files have a section headed "Safety"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossafe-learner-records
+  claim_en: A showcase note (not a quotation) says student work, lab logs and other learner records must not be committed
+    to the repository.
+  claim_ru: Заметка витрины (не цитата) говорит, что работы учеников, лабораторные журналы и записи учеников нельзя коммитить
+    в репозиторий.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SAFETY.md:63
+    quote: 'Showcase note (not a quotation from the repository): student work, lab logs and other records of learners must
+      not be committed to this repository.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-not-stated
+  claim_en: 'The open-questions page lists items the repository does not state: audience, level, prerequisites, lesson authors,
+    evidence class, publication state (all remote_id empty), and submodule content (empty folders).'
+  claim_ru: 'Страница открытых вопросов перечисляет то, что репозиторий не указывает: аудиторию, уровень, пререквизиты, авторов
+    уроков, класс доказательности, состояние публикации (все remote_id пусты) и содержимое субмодулей (пустые папки).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:17
+    quote: '| Audience | not stated |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:18
+    quote: '| Level | not stated |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:21
+    quote: '| Evidence class | not named |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:22
+    quote: '| Publication state | all `remote_id` empty |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-count
+  claim_en: 'The course lists 22 open questions itself in an open-questions file dated 2026-06-28, in eight groups: version
+    pinning, hardware and simulator targets, lab scope, student prerequisites, safety and claims, testing and evidence, curriculum
+    depth, missing source materials.'
+  claim_ru: 'Курс сам перечисляет 22 открытых вопроса в файле от 2026-06-28 в восьми группах: фиксация версий, платы и симуляторы,
+    объём лабораторных, пререквизиты, безопасность и заявления, тесты и доказательства, глубина программы, недостающие материалы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:11
+    quote: the 22 questions the course lists itself in `knowledge/deep-research/open-questions.md` (dated 2026-06-28 in the
+      file)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-lab-scope
+  claim_en: 'Open question of the course: must every lesson have a runnable lab, or may some lessons stay design-review or
+    read-only.'
+  claim_ru: 'Открытый вопрос курса: должна ли у каждого урока быть исполняемая лабораторная или часть уроков останется на
+    уровне разбора и чтения.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:38
+    quote: '- Must every lesson have a runnable lab, or do some lessons stay design-review/read-only?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-targets
+  claim_en: 'Open questions of the course: which teaching boards the school has, whether a simulator path is mandatory, and
+    whether logic analyzers, oscilloscopes, SWO/ITM or J-Link are available or only software timestamps.'
+  claim_ru: 'Открытые вопросы курса: какие учебные платы есть в школе, обязателен ли путь через симулятор и доступны ли логические
+    анализаторы, осциллографы, SWO/ITM или J-Link или только программные метки времени.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:32
+    quote: '- Which teaching boards does the school have: Cortex-M0/M3/M4/M7, ESP32, RISC-V, other?'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:34
+    quote: '- Is there access to a logic analyzer, oscilloscope, SWO/ITM, J-Link, or only software timestamps?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-safety-claims
+  claim_en: 'Open questions of the course on safety: whether safety-critical examples stay educational or a functional-safety
+    block is planned, whether certified products may be mentioned, and which stop rules apply to labs with actuators, motors
+    or power electronics.'
+  claim_ru: 'Открытые вопросы курса по безопасности: останутся ли примеры учебными или планируется блок функциональной безопасности,
+    можно ли упоминать сертифицированные продукты и какие правила остановки действуют для лабораторных с приводами, моторами
+    или силовой электроникой.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:49
+    quote: '- Will the course use safety-critical examples only as educational scenarios, or is a separate block on the functional
+      safety process planned?'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:51
+    quote: '- Which stop rules apply to labs with external actuators, motors, relays or power electronics, if such labs appear?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosopen-missing-materials
+  claim_en: 'Open questions of the course: where the RTOS lab notebooks, board support materials and SDK list are, and which
+    vendor release notes become mandatory sources.'
+  claim_ru: 'Открытые вопросы курса: где лабораторные тетради RTOS, материалы по платам и список SDK и какие релизные заметки
+    производителей станут обязательными источниками.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:67
+    quote: '- Where are the RTOS lab notebooks mentioned in `knowledge/source-materials/course-source-map.tsv`?'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/OPEN.md:68
+    quote: '- Where are the board support materials and the list of available SDKs/toolchains?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosnl-rule
+  claim_en: 'The no-loss page states the rule: nothing is deleted or modified, only presentation changes; the old README is
+    kept byte-identical and every file existing at the tag is unchanged by sha256.'
+  claim_ru: 'Страница no-loss формулирует правило: ничего не удаляется и не меняется, меняется только подача; старый README
+    хранится побайтно, а каждый файл, существовавший на метке, не изменён по sha256.'
+  type: observation
+  polarity: positive
+  scope_en: Not re-run by this writer.
+  scope_ru: Не запускалось этим писателем.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/NO_LOSS.md:11
+    quote: nothing is deleted and nothing is modified; only the presentation changes.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/NO_LOSS.md:19
+    quote: Every file that existed at the tag is unchanged (sha256).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosnl-checks
+  claim_en: A verifier script runs hard checks (archive identity, numbers and URLs carried over, links resolve, no file deleted
+    or changed, no forbidden wording or personal names, English pages free of Cyrillic) and soft checks left for human review.
+  claim_ru: Скрипт проверки выполняет жёсткие проверки (идентичность архива, перенос чисел и URL, разрешение ссылок, отсутствие
+    удалённых или изменённых файлов, отсутствие запрещённых формулировок и личных имён, отсутствие кириллицы на английских
+    страницах) и мягкие проверки для человека.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/NO_LOSS.md:28
+    quote: '`tools/verify_no_loss.py` runs these hard checks (a failure fails the run):'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/NO_LOSS.md:42
+    quote: 'Soft checks (S1-S4: proper names, sentence coverage, table rows, EN/RU parity) are listed for human review.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62

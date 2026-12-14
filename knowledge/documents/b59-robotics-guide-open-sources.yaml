@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-rob-guide-open-sources
+  path: courses/robotics/guide/OPEN.md
+  title_en: 'Robotics course guide: open questions, sources and platform workflow, no-loss'
+  title_ru: 'Руководство по курсу робототехники: открытые вопросы, источники и работа с платформой, no-loss'
+  genre: reference
+  topic: robotics-course
+  thesis_en: 'The course is an unfinished design: its own open-questions file leaves undecided the ROS 2 distro, the robot
+    hardware, whether hardware is required, and the concrete E-stop mechanism and speed limits; its source layers and four-row
+    source map are described, no publish workflow is shown as run, and the no-loss checks show that files were preserved.'
+  thesis_ru: 'Курс — незавершённый проект: его собственный файл открытых вопросов оставляет нерешёнными дистрибутив ROS 2,
+    оборудование роботов, обязательность оборудования, конкретный механизм аварийного останова и пределы скорости; слои источников
+    и карта источников из четырёх строк описаны, ни один процесс публикации не показан как запущенный, а проверки no-loss
+    показывают сохранность файлов.'
+  rests_on:
+  - finding: f-rob-src-workflow-not-run
+    relation: supports
+  - finding: f-rob-src-source-map
+    relation: supports
+  - finding: f-rob-nl-rule
+    relation: supports
+  - finding: f-rob-nl-hard-checks
+    relation: supports
+  source_base_en: 'The pages quote the course''s open-questions file (English, with line numbers), its source map and the
+    archived README, and describe the showcase''s own checks. No outside study is cited. Strength: the course openly lists
+    what it has not decided, including safety questions, and the no-loss page lists its hard and soft checks. Limit: the open
+    list shows that safety parameters, hardware and target software are undecided while the safety rule is already written;
+    the pages do not say whether lessons make assumptions about them. No health, ability or result claim and no price appear.'
+  source_base_ru: 'Страницы цитируют файл открытых вопросов курса (английский, с номерами строк), карту источников и архивный
+    README и описывают собственные проверки витрины. Внешних исследований не цитируется. Сильная сторона: курс открыто перечисляет
+    нерешённое, включая вопросы безопасности, а страница no-loss перечисляет жёсткие и мягкие проверки. Предел: открытый список
+    показывает, что параметры безопасности, оборудование и целевое ПО не решены, хотя правило безопасности уже написано; страницы
+    не говорят, делают ли уроки допущения о них. Утверждений о здоровье, способностях или результате и цен нет.'
+  author_en: null
+  series:
+    id: robotics-course-showcase
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/robotics/guide
+    relation: expands
+    note_en: The evidence page quotes the same open-questions file (research gaps) and the source registry.
+    note_ru: Страница доказательности цитирует тот же файл открытых вопросов (пробелы исследования) и реестр источников.
+    evidence: courses/robotics/guide/OPEN.md:77
+  - document: courses/robotics
+    relation: part_of_series
+    note_en: Front passport links to all three pages.
+    note_ru: Паспорт на первой странице ссылается на все три страницы.
+    evidence: courses/robotics/guide/SOURCES.md:3
+  links_research: []
+  links_other_hubs:
+  - target: 'hub: arcanum12th-documents and asrp.media-documents (submodules)'
+    relation: part_of
+    note_en: Two of the three submodules; the source map assigns two rows to the school layer and two to the media layer.
+    note_ru: Два из трёх субмодулей; карта источников относит две строки к школьному слою и две к медиа слою.
+  - target: 'tool: arcanum12th CLI'
+    relation: mentions
+    note_en: Third submodule; the publish commands are shown but not shown as run.
+    note_ru: Третий субмодуль; команды публикации показаны, но не показаны как выполненные.
+  open_questions_en:
+  - Which decisions on distro, hardware and E-stop parameters have lesson texts already assumed? A human or a later run must
+    read the lesson files.
+  - The word 'published' for the modules folder is unclear while remote_id is empty everywhere.
+  - No research-catalog thesis covers robotics; no research link was recorded.
+  open_questions_ru:
+  - Какие решения по дистрибутиву, оборудованию и параметрам аварийного останова тексты уроков уже предполагают? Человеку
+    или следующему прогону нужно прочитать файлы уроков.
+  - Слово «published» для папки modules неясно при пустых remote_id везде.
+  - Ни один тезис каталога исследований не касается робототехники; связей с исследованиями не записано.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 5 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] path ''courses/robotics/guide''
+      -> ''courses/robotics/guide/OPEN.md'': one path per record, no duplicate paths (K2), and every quoted file of the record
+      lies inside a document of the corner (K3 self locators). The files read are those of the findings'' locators.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

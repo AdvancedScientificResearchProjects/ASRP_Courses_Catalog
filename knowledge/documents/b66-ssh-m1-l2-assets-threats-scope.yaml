@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-m1-l2-assets-threats-scope
+  path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya
+  author_en: null
+  series:
+    id: security-ssh-debugging-lessons
+    part: 2
+    of: 10
+  title_en: 'Module 1, lesson 2: assets, threats and limits of permitted testing (content and lesson.yaml)'
+  title_ru: 'Модуль 1, урок 2: активы, угрозы и границы разрешённого тестирования (content и lesson.yaml)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: A lesson that teaches building a basic threat model for the lab stand in three layers (assets, threats, scope/Rules
+    of Engagement), so that every later SSH or debugging action points to an asset and stays inside an agreed boundary.
+  thesis_ru: Урок учит строить базовую модель угроз для учебного стенда в три слоя (активы, угрозы, границы/Rules of Engagement),
+    чтобы каждое дальнейшее действие с SSH или отладкой указывало на актив и оставалось в согласованной границе.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-m1l2-goal
+    relation: supports
+  - finding: f-b66-m1l2-draft
+    relation: supports
+  - finding: f-b66-m1l2-roe
+    relation: supports
+  - finding: f-b66-m1l2-cia
+    relation: supports
+  - finding: f-b66-m1l2-outcome
+    relation: supports
+  - finding: f-b66-m1l2-invariant
+    relation: qualifies
+  source_base_en: The lesson's own teaching with three references cited by REF id (NIST SP 800-82, CISA ICS, OWASP IoT) and
+    no section numbers; the claim that the same order is an "invariant" of two bodies of guidance is stated without a passage.
+    No health, ability or price claim.
+  source_base_ru: Собственное преподавание урока с тремя ссылками по id REF (NIST SP 800-82, CISA ICS, OWASP IoT) без номеров
+    разделов; утверждение, что тот же порядок — «инвариант» двух сводов руководств, дано без фрагмента. Утверждений о здоровье,
+    способностях и цене нет.
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda
+    relation: continues
+    note_en: Builds the threat model on the asset table and stand from lesson 1.
+    note_ru: Строит модель угроз на таблице активов и стенде из урока 1.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+    relation: related
+    note_en: Module 2 starts from this model (its intro says so).
+    note_ru: Модуль 2 начинается с этой модели (об этом говорит его вступление).
+    evidence: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:10
+  - document: courses/security-ssh-debugging/knowledge/safety/security-ssh-debugging-course-safety.md
+    relation: cites
+    note_en: Links to the safety notes.
+    note_ru: Ссылается на заметки по безопасности.
+    evidence: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md:96
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - Which passages of NIST SP 800-82 and CISA ICS material support the "invariant" statement?
+  open_questions_ru:
+  - Какие фрагменты NIST SP 800-82 и материалов CISA ICS подтверждают утверждение об «инварианте»?
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md''
+      -> ''courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md
+      -> courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda (the
+      document record that holds this file). [assemble-hub] links_internal courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md
+      -> courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+      (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

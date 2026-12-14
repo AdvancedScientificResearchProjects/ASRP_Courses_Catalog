@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b07
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: docs/review-prompts/embedded-systems.md
+  sha256: null
+- path: docs/review-prompts/extrasensory.md
+  sha256: null
+- path: docs/review-prompts/uap-reverse-engineering.md
+  sha256: null
+- path: docs/census/scaffold-courses.md
+  sha256: null
+- path: docs/ci/validate.yml
+  sha256: null
+outputs:
+- path: knowledge/findings/b07-review-prompt-embedded-systems.yaml
+  sha256: null
+- path: knowledge/findings/b07-review-prompt-extrasensory.yaml
+  sha256: null
+- path: knowledge/findings/b07-review-prompt-uap.yaml
+  sha256: null
+- path: knowledge/findings/b07-scaffold-courses.yaml
+  sha256: null
+- path: knowledge/findings/b07-validate-yml.yaml
+  sha256: null
+counts:
+  findings: 74
+notes: Writer run; the model is not recorded in `origin`.

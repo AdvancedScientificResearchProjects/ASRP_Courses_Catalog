@@ -1,0 +1,311 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-deep-research-sources-count
+  claim_en: The registry states 25 sources, of which 21 are primary, official, academic or standard; the other four are local
+    school files.
+  claim_ru: Реестр заявляет 25 источников, из них 21 первичный, официальный, академический или стандарт; остальные четыре
+    - локальные школьные файлы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:6
+    quote: 'primary_official_academic_standard_count: 21'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-copyright-note
+  claim_en: The registry's metadata says no large copyrighted excerpts were copied and that source types follow an allowed
+    list (academic, official_docs, standard, media, school, dataset).
+  claim_ru: Метаданные реестра сообщают, что крупные защищённые фрагменты не копировались, а типы источников взяты из допустимого
+    списка (academic, official_docs, standard, media, school, dataset).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:7
+    quote: No large copyrighted excerpts copied.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-version-caution
+  claim_en: 'Several entries carry version cautions: FreeRTOS API behaviour depends on kernel version, port and configuration;
+    Zephyr rolling docs should be pinned to a release before lesson production; the kernel source should be cited only after
+    choosing a tag.'
+  claim_ru: 'Несколько записей содержат предостережения о версиях: поведение API FreeRTOS зависит от версии ядра, порта и
+    конфигурации; rolling-документацию Zephyr нужно привязать к релизу до производства уроков; исходный код ядра цитировать
+    только после выбора тега.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:52
+    quote: Rolling latest docs should be pinned to a Zephyr release for lesson production.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-academic-grades
+  claim_en: 'The registry grades the four academic entries differently: it calls the 1973 Liu and Layland paper, the 1990
+    priority-inheritance paper and the 2008 WCET survey peer-reviewed, but describes the 1993 scheduling paper only as an
+    academic conference paper without a peer-review claim.'
+  claim_ru: 'Реестр оценивает четыре академические записи по-разному: статьи Liu и Layland 1973, о priority inheritance 1990
+    и обзор WCET 2008 названы рецензируемыми, а статья 1993 о теории планирования описана лишь как академическая конференционная
+    работа без утверждения о рецензировании.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:285
+    quote: Peer-reviewed ACM paper by C. L. Liu and James W. Layland.
+    relation: supports
+  - source: sha-priority-inheritance
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:303
+    quote: Peer-reviewed IEEE Transactions on Computers paper by Sha, Rajkumar and Lehoczky.
+    relation: supports
+  - source: wcet-and-static-priority-papers
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:321
+    quote: Peer-reviewed ACM Transactions on Embedded Computing Systems survey.
+    relation: supports
+  - source: b63-dr-019
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:339
+    quote: Academic real-time systems conference paper.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-cert-caution
+  claim_en: For IEC 61508 the registry says to use it only as safety vocabulary and that the course must not claim certification
+    from classroom practices.
+  claim_ru: Для IEC 61508 реестр говорит использовать его только как лексику safety и что курс не должен заявлять сертификацию
+    по учебным практикам.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:376
+    quote: Use as safety vocabulary only; the course must not claim certification from classroom practices.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-scaffold-note
+  claim_en: The registry's note on the local modules index says lesson bodies are still scaffolded and titles define the intended
+    curriculum; modules 1 lessons 1-2 now hold full text, so the note may be dated.
+  claim_ru: Заметка реестра о локальном индексе модулей говорит, что тела уроков пока scaffold, а названия определяют намеченную
+    программу; уроки 1-2 модуля 1 теперь содержат полный текст, так что заметка могла устареть.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:412
+    quote: Lesson bodies are still scaffolded; titles define current intended curriculum.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-deep-research-sources-seed-expansion
+  claim_en: The registry presents itself as an expansion of the earlier 8-item reference list, normalising source types.
+  claim_ru: Реестр представляет себя как расширение прежнего списка из 8 references с нормализацией типов источников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/sources.yaml:430
+    quote: This deep research expands the seed list and normalizes source_type values.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

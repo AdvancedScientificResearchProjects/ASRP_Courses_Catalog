@@ -1,0 +1,391 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uaplab2-goal
+  claim_en: 'Goal: design a measurement system that can distinguish weak thrust claims from thermal, cable, vibration and
+    electromagnetic artifacts.'
+  claim_ru: 'Цель: спроектировать измерительную систему, отличающую слабые заявления о тяге от тепловых, кабельных, вибрационных
+    и электромагнитных артефактов.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:18
+    quote: Design a measurement system that can distinguish weak thrust claims from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-null-flow
+  claim_en: The test flow sends the device under test, a dummy load and a calibration impulse to a torsion balance and records
+    blind data; if the signal does not survive it is an artifact, if it does it goes to replication.
+  claim_ru: Поток теста направляет тестируемое устройство, dummy load и калибровочный импульс на крутильные весы и пишет слепые
+    данные; если сигнал не выжил — артефакт, если выжил — репликация.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:10
+    quote: BAL --> DATA["Blind data / Слепые данные"]
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:12
+    quote: DEC -- "no / нет" --> ART["Artifact / Артефакт"]
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:13
+    quote: DEC -- "yes / да" --> REP["Replication / Репликация"]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-work-package
+  claim_en: 'The work package has five steps: draw the balance, define a calibration impulse, a thermal dummy load, a cable-force
+    control and the order of null and positive runs.'
+  claim_ru: 'Пакет работ из пяти шагов: нарисовать весы, задать калибровочный импульс, тепловую dummy-нагрузку, контроль силы
+    кабеля и порядок нулевых и положительных запусков.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:26
+    quote: 1. Draw the mechanical balance
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:30
+    quote: 5. Define null and positive run order
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-design-only
+  claim_en: Output is experimental design only, unless the instructor separately approves running hardware.
+  claim_ru: Результат — только дизайн эксперимента, если преподаватель отдельно не утверждает запуск железа.
+  type: teaching
+  polarity: positive
+  scope_en: This marks the lab as a paper design by default; no measurement is claimed.
+  scope_ru: Лаборатория по умолчанию — бумажный дизайн; измерения не заявлены.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:49
+    quote: Experimental design only unless the instructor approves hardware execution.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-shawyer
+  claim_en: The lab uses Shawyer's GB2399601A to extract the resonant-cavity thrust claim.
+  claim_ru: Лаборатория использует GB2399601A Shawyer, чтобы извлечь claim резонаторной тяги.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-gb2399601a
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:36
+    quote: Extract resonant-cavity thrust claim
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-eagleworks
+  claim_en: Eagleworks/EMDrive literature is used to compare reported thrust levels and metrology (unnamed works).
+  claim_ru: Литература Eagleworks/EMDrive используется, чтобы сравнить заявленные уровни тяги и метрологию (работы не названы).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-eagleworks-emdrive-literature
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:37
+    quote: Compare reported thrust levels and metrology
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-metrology-papers
+  claim_en: Null-thrust and torsion-balance metrology papers are used to build calibration and artifact controls (unnamed
+    works).
+  claim_ru: Статьи по null-thrust и крутильным весам используются, чтобы построить калибровку и контроль артефактов (работы
+    не названы).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-torsion-metrology-papers
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:38
+    quote: Build calibration and artifact controls
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-required-plots
+  claim_en: 'Five required plots: angle against time, calibrated torque against time, temperature against time, dummy heat
+    against active run, and cable position against apparent force.'
+  claim_ru: 'Пять обязательных графиков: угол от времени, калиброванный момент от времени, температура от времени, dummy heat
+    против active run, положение кабеля против видимой силы.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:40
+    quote: 'Required plots: angle vs time, calibrated torque vs time, temperature vs time,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab2-no-effect-claims
+  claim_en: 'The lab names no effect claim of its own: it treats thrust claims as hypotheses to be separated from artifacts,
+    and states no price, health claim or learner-result claim. No draft status is stated.'
+  claim_ru: 'Лаборатория не заявляет собственного эффекта: заявления о тяге рассматриваются как гипотезы, подлежащие отделению
+    от артефактов; цен, утверждений о здоровье и результатах студентов нет. Статус черновика не указан.'
+  type: observation
+  polarity: positive
+  scope_en: Absence of a claim in a 52-line file.
+  scope_ru: Отсутствие утверждения в файле из 52 строк.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:18
+    quote: weak thrust claims from
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md:49
+    quote: Experimental design only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22

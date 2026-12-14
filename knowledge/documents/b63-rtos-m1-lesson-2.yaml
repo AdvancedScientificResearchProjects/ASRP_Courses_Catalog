@@ -1,0 +1,66 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b63-rtos-m1-lesson-2-tasks-deadline-period
+  path: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'RTOS course, module 1, lesson 2: tasks, deadline, period and measurable requirements'
+  title_ru: 'Курс «RTOS», модуль 1, урок 2: задачи, deadline, period и измеримые требования'
+  genre: course-fragment
+  topic: rtos-embedded-os-course
+  thesis_en: A real-time requirement should be expressed through the task model (C, T, D), utilisation and response time,
+    so that it can be checked by a number and a trace; the classical Liu and Layland model is a starting point, not a verdict.
+  thesis_ru: Real-time требование нужно выражать через модель задач (C, T, D), загрузку и response time, чтобы его можно было
+    проверить числом и трассой; классическая модель Liu и Layland - отправная точка, а не вердикт.
+  rests_on:
+  - finding: f-b63-rtos-m1-lesson-2-purpose
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-period-deadline
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-wcet
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-liu-layland-model
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-template
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-practice
+    relation: supports
+  - finding: f-b63-rtos-m1-lesson-2-outcome
+    relation: supports
+  source_base_en: 'A teaching text in the author''s voice with textbook definitions; it cites four of the course''s own references
+    by REF id (Liu and Layland, POSIX realtime, FreeRTOS, SystemView), none opened. It is self-limiting where it warns that
+    the classical model''s assumptions rarely hold on devices. The lesson.yaml of this lesson is outside this batch, so its
+    draft status is not recorded here. No health or ability claims beyond the learning outcome. Grouping: content.md only.'
+  source_base_ru: 'Учебный текст голосом автора с учебниковыми определениями; ссылается на четыре собственных references курса
+    по REF id (Liu и Layland, POSIX realtime, FreeRTOS, SystemView), ни одна не открывалась. Самоограничивающий там, где предупреждает,
+    что допущения классической модели редко выполняются на устройствах. lesson.yaml этого урока вне батча, поэтому его статус
+    draft здесь не записан. Утверждений о здоровье и способностях, кроме цели обучения, нет. Группировка: только content.md.'
+  links_internal:
+  - document: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter
+    relation: continues
+    note_en: Refers back to the hard/soft, latency and jitter lesson.
+    note_ru: Ссылается на урок про hard/soft, latency и jitter.
+    evidence: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:13
+  links_research: []
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Document of the RTOS and embedded OS course.
+    note_ru: Документ курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - The lesson says WCET comes from measurement plus margin, while the research brief separates a measured worst observed
+    time from an analytical upper bound; check the lesson states which it means.
+  - Does the 1973 paper itself state the caveat attributed to it in the text?
+  open_questions_ru:
+  - Урок говорит, что WCET получают измерением плюс запас, тогда как research-brief отделяет измеренный worst observed time
+    от аналитической верхней границы; проверить, какое из двух урок имеет в виду.
+  - Содержит ли сама статья 1973 года оговорку, приписанную ей в тексте?
+  origin: agent:2026-12-13:run-courses-hub-b63
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null

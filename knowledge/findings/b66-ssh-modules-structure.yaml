@@ -1,0 +1,330 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-mod-five-modules
+  claim_en: 'The published module list has five modules with two lessons each: threat model and lab stand; SSH as an engineering
+    access channel; Linux and embedded debugging; firmware, secrets and updates; incidents and postmortem.'
+  claim_ru: 'Опубликованный список модулей — пять модулей по два урока: модель угроз и стенд; SSH как инженерный канал доступа;
+    отладка Linux и embedded; прошивка, секреты и обновления; инциденты и postmortem.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/README.md:7
+    quote: Модель угроз и учебный стенд
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/README.md:9
+    quote: Отладка Linux и embedded-систем
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/README.md:11
+    quote: Инциденты и postmortem
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-draft
+  claim_en: 'module.yaml marks modules 1 and 2 status: draft with active: true; only module 1 and 2 are in this batch (modules
+    3 to 5 appear only in the module list).'
+  claim_ru: 'module.yaml помечает модули 1 и 2 status: draft при active: true; в этом батче только модули 1 и 2 (модули 3–5
+    есть лишь в списке модулей).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-goal-template
+  claim_en: 'The module-level content.md states one generic goal: give the learner a working map of the topic, basic terminology
+    and verifiable practice for the next stage; it names no topic-specific content.'
+  claim_ru: 'Module-level content.md задаёт одну общую цель: дать ученику рабочую карту темы, базовую терминологию и проверяемые
+    практические действия для следующего этапа; специфического содержания темы не называет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-identical
+  claim_en: The module-level content.md of module 1 and module 2 carry the same goal, result and source-guidance text and
+    differ only in the title.
+  claim_ru: Module-level content.md модулей 1 и 2 содержат один и тот же текст цели, результата и указаний по источникам и
+    различаются только заголовком.
+  type: observation
+  polarity: positive
+  scope_en: Modules 3 to 5 are not in this batch.
+  scope_ru: Модули 3–5 в этот батч не входят.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:6
+    quote: практические действия для следующего этапа курса.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/content.md:6
+    quote: практические действия для следующего этапа курса.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-result
+  claim_en: 'Stated result for each module: the learner can explain the key limits of the topic, do a minimal practice and
+    record the outcome in an engineering/research journal; no assessment is described.'
+  claim_ru: 'Заявленный результат модуля: ученик умеет объяснить ключевые ограничения темы, выполнить минимальную практику
+    и зафиксировать результат в инженерном/исследовательском журнале; оценка не описана.'
+  type: prediction
+  polarity: positive
+  scope_en: Generic wording; the same text stands in module 2.
+  scope_ru: Общая формулировка; тот же текст в модуле 2.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-source-guidance
+  claim_en: 'Source guidance: use knowledge/source-materials/ for the authored and media frame and knowledge/research/ for
+    verifiable publications, standards and documentation.'
+  claim_ru: 'Указание по источникам: knowledge/source-materials/ — для авторской и медийной рамки, knowledge/research/ — для
+    проверяемых публикаций, стандартов и документации.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-mod-lessons
+  claim_en: Module 1 lists lessons on the course map, roles and lab, and on assets, threats and limits of permitted testing;
+    module 2 lists lessons on keys, agents, known_hosts and hardening, and on bastion, forwarding, jump hosts and session
+    audit.
+  claim_ru: Модуль 1 перечисляет уроки о карте курса, ролях и лаборатории и об активах, угрозах и границах разрешённого тестирования;
+    модуль 2 — об ключах, агентах, known_hosts и hardening и о bastion, форвардинге, jump hosts и аудите сессий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/README.md:7
+    quote: Карта курса, роли и лабораторная среда
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/README.md:7
+    quote: Ключи, агенты, known_hosts и базовый hardening
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/README.md:8
+    quote: Bastion, port forwarding, jump hosts и аудит сессий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

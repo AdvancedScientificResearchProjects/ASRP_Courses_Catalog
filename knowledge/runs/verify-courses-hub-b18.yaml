@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+run_id: verify-courses-hub-b18
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules
+  sha256: null
+- path: courses/uap-reverse-engineering/AGENTS.md
+  sha256: 6cf5f842a23cff40dffa2e698f5fb052b755e90d87054993d54a7c218cb7351d
+- path: courses/uap-reverse-engineering
+  sha256: null
+outputs:
+- path: knowledge/findings/b18-extrasensory-modules-06-09.yaml
+  sha256: null
+- path: knowledge/findings/b18-uap-agents.yaml
+  sha256: null
+- path: knowledge/findings/b18-uap-passport.yaml
+  sha256: null
+counts:
+  findings_checked: 71
+  passed: 67
+  failed: 4
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/modules
+  findings_checked: 32
+  passed: 30
+  failed: 2
+  failed_ids:
+  - f-esxm-m6-author-model-label
+  - f-esxm-m7-final-theory-topics
+  promoted_core: 0
+  notes_en: Quotes verified verbatim at locators (quote_check 0 errors) and read in context in the course files. 22 own-text
+    findings set to proven (the document says this); study-text stay stated; failed ones set open with the reason in verification.notes.
+    No personal data, prices, contract terms or student data recorded (the file's founder name, ORCID and company identifiers
+    are not in the findings; the only student-data item is the rule not to commit student records). Counts and weights are
+    the documents' own and were not recounted against the repository. Core candidates not promoted (K12 needs falsifiability
+    fields). Document-record rests_on / links_research still list failed findings; the assembler drops open findings from
+    rests_on.
+  notes_ru: 'Цитаты дословно подтверждены по локаторам (quote_check: 0 ошибок) и прочитаны в контексте файлов курса. 22 own-text
+    находок переведено в proven (документ так говорит); study-text остаются stated; не прошедшие помечены open с причиной
+    в verification.notes. Персональных данных, цен, условий договоров и данных студентов нет (имя основателя, ORCID и юридические
+    идентификаторы в находки не попали; единственное про студентов — правило не хранить их записи). Числа и веса — самих документов,
+    по репозиторию не пересчитывались. В core не повышалось (K12 требует полей фальсифицируемости). Записи документа (rests_on,
+    links_research) ещё ссылаются на не прошедшие находки; ассемблер убирает open из rests_on.'
+- path: courses/uap-reverse-engineering/AGENTS.md
+  findings_checked: 16
+  passed: 15
+  failed: 1
+  failed_ids:
+  - f-uapa-no-overclaiming
+  promoted_core: 0
+  notes_en: Quotes verified verbatim at locators (quote_check 0 errors) and read in context in the course files. 12 own-text
+    findings set to proven (the document says this); study-text stay stated; failed ones set open with the reason in verification.notes.
+    No personal data, prices, contract terms or student data recorded (the file's founder name, ORCID and company identifiers
+    are not in the findings; the only student-data item is the rule not to commit student records). Counts and weights are
+    the documents' own and were not recounted against the repository. Core candidates not promoted (K12 needs falsifiability
+    fields). Document-record rests_on / links_research still list failed findings; the assembler drops open findings from
+    rests_on.
+  notes_ru: 'Цитаты дословно подтверждены по локаторам (quote_check: 0 ошибок) и прочитаны в контексте файлов курса. 12 own-text
+    находок переведено в proven (документ так говорит); study-text остаются stated; не прошедшие помечены open с причиной
+    в verification.notes. Персональных данных, цен, условий договоров и данных студентов нет (имя основателя, ORCID и юридические
+    идентификаторы в находки не попали; единственное про студентов — правило не хранить их записи). Числа и веса — самих документов,
+    по репозиторию не пересчитывались. В core не повышалось (K12 требует полей фальсифицируемости). Записи документа (rests_on,
+    links_research) ещё ссылаются на не прошедшие находки; ассемблер убирает open из rests_on.'
+- path: courses/uap-reverse-engineering
+  findings_checked: 23
+  passed: 22
+  failed: 1
+  failed_ids:
+  - f-uapp-propulsion-claims-framing
+  promoted_core: 0
+  notes_en: Quotes verified verbatim at locators (quote_check 0 errors) and read in context in the course files. 11 own-text
+    findings set to proven (the document says this); study-text stay stated; failed ones set open with the reason in verification.notes.
+    No personal data, prices, contract terms or student data recorded (the file's founder name, ORCID and company identifiers
+    are not in the findings; the only student-data item is the rule not to commit student records). Counts and weights are
+    the documents' own and were not recounted against the repository. Core candidates not promoted (K12 needs falsifiability
+    fields). Document-record rests_on / links_research still list failed findings; the assembler drops open findings from
+    rests_on.
+  notes_ru: 'Цитаты дословно подтверждены по локаторам (quote_check: 0 ошибок) и прочитаны в контексте файлов курса. 11 own-text
+    находок переведено в proven (документ так говорит); study-text остаются stated; не прошедшие помечены open с причиной
+    в verification.notes. Персональных данных, цен, условий договоров и данных студентов нет (имя основателя, ORCID и юридические
+    идентификаторы в находки не попали; единственное про студентов — правило не хранить их записи). Числа и веса — самих документов,
+    по репозиторию не пересчитывались. В core не повышалось (K12 требует полей фальсифицируемости). Записи документа (rests_on,
+    links_research) ещё ссылаются на не прошедшие находки; ассемблер убирает open из rests_on.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

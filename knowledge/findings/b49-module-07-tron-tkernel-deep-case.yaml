@@ -1,0 +1,315 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-m07-goal
+  claim_en: 'Stated purpose: to study TRON/T-Kernel as a standardisation strategy for embedded software, asking how a common
+    API and object vocabulary can support portability across product families while respecting hard device constraints.'
+  claim_ru: 'Заявленная цель: изучить TRON/T-Kernel как стратегию стандартизации встроенного ПО: как общий API и словарь объектов
+    поддерживают переносимость между семействами изделий при жёстких ограничениях устройств.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b49-m07-tron-named
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:5
+    quote: This module studies TRON/T-Kernel as a standardization strategy for embedded
+    relation: supports
+  - source: b49-m07-tron-named
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:7
+    quote: across product families while still respecting hard device constraints.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-core-questions
+  claim_en: Four core questions frame the module (which RTOS concepts are stable enough to standardise, how tasks, semaphores,
+    event flags and mailboxes express behaviour, what standardising APIs gains and loses, how T-Kernel compares with FreeRTOS,
+    Zephyr and POSIX-like APIs).
+  claim_ru: Модуль задают четыре вопроса (какие концепции RTOS достаточно устойчивы для стандартизации, как задачи, семафоры,
+    флаги событий и почтовые ящики выражают поведение, что выигрывают и теряют при стандартизации API, как T-Kernel соотносится
+    с FreeRTOS, Zephyr и POSIX-подобными API).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:13
+    quote: '- What is gained and lost when an ecosystem standardizes APIs?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-required-output
+  claim_en: 'Required output: a T-Kernel object-model map (tasks and states, semaphore and event flag ownership, mailbox flows,
+    memory pools, device abstraction and error policy, comparison table with another RTOS).'
+  claim_ru: 'Обязательный результат: карта объектной модели T-Kernel (задачи и состояния, владение семафорами и флагами событий,
+    потоки почтовых ящиков, пулы памяти, абстракция устройств и политика ошибок, таблица сравнения с другой RTOS).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:18
+    quote: 'Students produce a T-Kernel object-model map:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:25
+    quote: '- comparison table against another RTOS.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-completion
+  claim_en: 'Completion standard: the student can design a small embedded controller in T-Kernel vocabulary and explain which
+    part is portable architecture and which stays board-specific. Intended outcome only.'
+  claim_ru: 'Критерий завершения: студент может спроектировать небольшой встроенный контроллер в терминах T-Kernel и объяснить,
+    что относится к переносимой архитектуре, а что остаётся привязанным к плате. Только намеченный результат.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/en.md:29
+    quote: The student can design a small embedded controller using T-Kernel vocabulary
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-ru-partial
+  claim_en: The Russian twin (contents/ru.md) carries only the Purpose text; the headings for main questions, required output
+    and completion criterion stand empty, so RU and EN differ in substance.
+  claim_ru: Русская версия (contents/ru.md) содержит только текст цели; заголовки главных вопросов, обязательного результата
+    и критерия завершения пусты, так что RU и EN различаются по существу.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/ru.md:9
+    quote: '## Главные вопросы'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/contents/ru.md:13
+    quote: '## Критерий завершения'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-status-field
+  claim_en: module.yaml names outputs ("TRON architecture memo", "T-Kernel object model map"), a week number and an availability
+    date, but carries no status field.
+  claim_ru: module.yaml называет результаты («TRON architecture memo», «T-Kernel object model map»), номер недели и дату доступности,
+    но поля status нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/module.yaml:8
+    quote: '- TRON architecture memo'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/module.yaml:11
+    quote: 'availability_date: ''2026-09-03'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m07-bilingual-content
+  claim_en: content.md repeats each English paragraph with a Russian paragraph beneath it; contents/en.md and contents/ru.md
+    hold the same text split by language.
+  claim_ru: content.md повторяет каждый английский абзац русским абзацем под ним; contents/en.md и contents/ru.md содержат
+    тот же текст, разделённый по языкам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/07-tron-tkernel-deep-case/content.md:3
+    quote: '## Purpose'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

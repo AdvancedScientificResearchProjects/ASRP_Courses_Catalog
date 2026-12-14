@@ -1,0 +1,1531 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-bb4-status-draft
+  claim_en: The module and both lessons are marked draft and active (module.yaml, both lesson.yaml, and the Status line of
+    each lesson).
+  claim_ru: Модуль и оба урока помечены draft и active (module.yaml, оба lesson.yaml и строка Status каждого урока).
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-structure
+  claim_en: 'Module 4 is Training programming with two lessons: Split, frequency, recovery (weekly structure) and Nutrition,
+    protein and progress tracking (nutrition basics and tracking).'
+  claim_ru: 'Модуль 4 — «Программирование тренировок» из двух уроков: «Split, частота, восстановление» (недельная структура)
+    и «Питание, белок и контроль прогресса» (основы питания и учёт).'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/README.md:5
+    quote: Weekly structure
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/README.md:6
+    quote: Nutrition basics and tracking
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-module-goal
+  claim_en: 'The module''s stated goal is to teach assembling a training week: frequency, split, volume per muscle group,
+    recovery, nutrition, protein and progress tracking.'
+  claim_ru: 'Заявленная цель модуля — научить собирать тренировочную неделю: частота, split, объём по мышечным группам, восстановление,
+    питание, белок и контроль прогресса.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/content.md:3
+    quote: 'Модуль учит собирать тренировочную неделю: частота, split, объем по мышечным'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-remote-id-empty
+  claim_en: The remote_id field is empty in module.yaml and both lesson.yaml files; no platform identifier is recorded.
+  claim_ru: Поле remote_id пусто в module.yaml и в обоих lesson.yaml; идентификатор на платформе не записан.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-split-def
+  claim_en: Lesson 1 defines a split as just a way to spread training load over the days of the week so it can be done with
+    good technique and recovered from, and says that for beginners the question is how to distribute work, not which split
+    is better.
+  claim_ru: Урок 1 определяет сплит как способ разложить тренировочную нагрузку по дням недели так, чтобы выполнить её технично
+    и восстановиться, и говорит, что для начинающих вопрос в распределении работы, а не в том, какой сплит круче.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:8
+    quote: Сплит — это не «секретная схема для своих», а просто способ разложить тренировочную нагрузку по дням недели
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-not-massive
+  claim_en: 'Lesson 1 says training with weights three to four times a week does not make a woman massive: visible muscle
+    volume builds slowly, takes years of targeted work and nutrition and is easily controlled, while strength, tone, posture
+    and confidence in movement come faster. No source is given.'
+  claim_ru: 'Урок 1 говорит, что тренировки с весами три-четыре раза в неделю не делают женщину массивной: видимый объём мышц
+    набирается медленно, требует лет целенаправленной работы и питания и легко контролируется, а сила, тонус, осанка и уверенность
+    в движении приходят быстрее. Источник не указан.'
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:10
+    quote: 'Сразу снимем частый страх: тренировки три-четыре раза в неделю с весами не превращают женщину в «массивную». Видимый
+      мышечный объём набирается медленно, требует лет целенаправленной работы и питания, и легко контролируется. То, что вы
+      реально получаете быстрее, — это сила, тонус, осанка и уверенность в движении.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-frequency-tool
+  claim_en: The lesson's key idea is that frequency is a tool for distributing volume, not a separate growth multiplier.
+  claim_ru: 'Ключевая идея урока: частота — инструмент распределения объёма, а не отдельный множитель роста.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:14
+    quote: 'Ключевая идея программирования: **частота — это инструмент распределения объёма, а не отдельный «множитель роста».**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-frequency-meta
+  claim_en: Citing Sports Medicine REF-005, the lesson says a frequency meta-analysis finds that at comparable weekly volume
+    the strength gain is about the same between training less often but more per session and more often but less per session.
+  claim_ru: Со ссылкой на Sports Medicine, REF-005, урок говорит, что метаанализ по частоте находит примерно сопоставимый
+    прирост силы при сопоставимом недельном объёме между «реже, но больше за раз» и «чаще, но меньше за раз».
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:16
+    quote: Метаанализ по частоте показывает, что при сопоставимом недельном объёме тренировок прирост силы между «реже, но
+      больше за раз» и «чаще, но меньше за раз» примерно сопоставим (Sports Medicine, REF-005).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-frequency-bonus
+  claim_en: The lesson adds that the more frequent option has a practical bonus, more practice of the movement and fresher
+    sets because load is not piled on one heavy day; this is the lesson's own addition after the citation.
+  claim_ru: 'Урок добавляет, что у более частого варианта есть практический бонус: больше практики движения и более свежие
+    подходы, потому что нагрузка не свалена в один тяжёлый день; это собственное добавление урока после ссылки.'
+  type: mechanism
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:16
+    quote: 'Но у более частого варианта есть практический бонус: больше повторов движения = больше практики техники и более
+      свежие подходы, потому что нагрузка не свалена в один тяжёлый день.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-volume-strength
+  claim_en: Citing Sports Medicine REF-006, the lesson says a review of volume and strength data shows a positive association
+    between sensible increase of weekly volume and strength gain, with the caveat that for beginners technique and control
+    matter more than the number of sets.
+  claim_ru: Со ссылкой на Sports Medicine, REF-006, урок говорит, что обзор данных по объёму и силе показывает положительную
+    связь между разумным увеличением недельного объёма и приростом силы, с оговоркой, что у новичков техника и контроль важнее
+    количества подходов.
+  type: correlation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-ralston-2017
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:18
+    quote: 'Обзор данных по объёму и силе показывает положительную связь между разумным увеличением недельного объёма и приростом
+      силы, но с оговоркой: у новичков техника и контроль важнее, чем гонка за количеством подходов (Sports Medicine, REF-006).'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A review finding no positive association between weekly volume and strength gain would count against
+    it.
+  falsifiable_by_ru: Обзор без положительной связи недельного объёма и прироста силы говорил бы против.
+  alternatives_en:
+  - Training status and effort confound the association.
+  alternatives_ru:
+  - Связь смешивают тренированность и усилие.
+  assumptions_en:
+  - The lesson reports the review correctly; not opened.
+  assumptions_ru:
+  - Урок верно передаёт обзор; он не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-acsm-gradual
+  claim_en: 'Citing ACSM REF-001, the lesson says the governing principle is gradual progression: a programme is built so
+    that load grows in a managed way, not in jerks.'
+  claim_ru: 'Со ссылкой на ACSM, REF-001, урок говорит, что над всем стоит принцип постепенной прогрессии: программа строится
+    так, чтобы нагрузка росла управляемо, а не рывками.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:20
+    quote: 'Над всем этим стоит принцип постепенной прогрессии: программа строится так, чтобы нагрузка росла управляемо, а
+      не рывками (ACSM, REF-001).'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-split-ladder
+  claim_en: The lesson recommends full body 2-3 times a week as the best start, Upper/Lower as the next step and Push/Pull/Legs
+    or finer splits for more advanced trainees, and says to split further only when the simple scheme has been outgrown.
+  claim_ru: Урок рекомендует full body 2–3 раза в неделю как лучший старт, Upper/Lower как следующий шаг и Push/Pull/Legs
+    и более дробные сплиты для продвинутых, и говорит дробить сплит сильнее лишь тогда, когда простая схема перерослась.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:23
+    quote: '- **Full body (всё тело за тренировку), 2–3 раза в неделю** — лучший старт.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:25
+    quote: '- **Push/Pull/Legs и более дробные сплиты** — для более продвинутых,'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:27
+    quote: Сильнее дробить сплит имеет смысл тогда, когда вы переросли простую схему
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-starting-prescription
+  claim_en: 'The practice step gives a starting prescription: full body on Monday, Wednesday and Friday, 4-6 exercises per
+    day, 2-3 working sets per exercise with 2-3 repetitions in reserve; these numbers are the lesson''s own and carry no citation.'
+  claim_ru: 'Практика даёт стартовую схему: full body в понедельник, среду и пятницу, 4–6 упражнений за день, 2–3 рабочих
+    подхода на упражнение с запасом 2–3 повтора; эти числа принадлежат самому уроку и ссылки не имеют.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:31
+    quote: '1. **Начните с full body 2–3 раза в неделю.** Например: понедельник, среда, пятница.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:32
+    quote: 4–6 упражнений достаточно.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:33
+    quote: 3. **Дозируйте объём скромно на старте:** 2–3 рабочих подхода на упражнение, оставляя 2–3 повтора «в запасе».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-one-parameter
+  claim_en: The lesson teaches changing one parameter at a time (repetitions first, then small weight, then an extra set)
+    and calls this managed progression (REF-001).
+  claim_ru: Урок учит менять по одному параметру (сначала повторения, затем небольшой вес, потом лишний подход) и называет
+    это управляемой прогрессией (REF-001).
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:34
+    quote: 4. **Прогрессируйте по одному параметру за раз.** Сначала уверенно доберите повторы в заданном диапазоне, затем
+      добавьте небольшой вес, и только потом — лишний подход.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-spread-not-accumulate
+  claim_en: Citing REF-005, the lesson says that if a muscle group needs more work it should be spread over two days of the
+    week instead of one overloaded day.
+  claim_ru: Со ссылкой на REF-005, урок говорит, что если на группу мышц хочется больше работы, её надо разнести на два дня
+    недели вместо одного перегруженного.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:35
+    quote: 5. **Распределяйте, а не накапливайте.** Если на одну группу мышц хочется больше работы, разнесите её на два дня
+      недели вместо одного перегруженного (REF-005).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Evidence level raised E0 to E1: the statement names a register code (REF-xxx). Status stays stated: the cited
+      work was not opened. [assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-recovery-sign
+  claim_en: The lesson treats sleep, nutrition (especially enough protein), a rest day and feeling light as conditions under
+    which volume turns into results, and gives as a sign of a right split that the learner arrives at the next session not
+    wrecked, with technique holding from set to set and working weights or reps rising over weeks.
+  claim_ru: 'Урок считает сон, питание (особенно достаточный белок), день отдыха и лёгкое самочувствие условиями, при которых
+    объём превращается в результат, и даёт признак верного сплита: к следующей тренировке читательница приходит не разбитой,
+    техника от подхода к подходу не разваливается, за недели растут рабочие веса или повторы.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:36
+    quote: 6. **Уважайте восстановление как часть программы.** Сон, питание (особенно достаточный белок), день отдыха и лёгкое
+      самочувствие — это не «пропуск», а условие, при котором объём вообще превращается в результат.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:38
+    quote: 'Простой признак, что сплит и частота подобраны верно: вы приходите на следующую тренировку не разбитой'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-safety
+  claim_en: The lesson states the course is about technique and programming, not treatment, rehabilitation or medical diets,
+    lists stop conditions, and sends readers with chronic pain, injuries, pregnancy or clinical conditions to a specialist
+    and to SAFETY.
+  claim_ru: Урок заявляет, что курс про технику и построение тренировок, а не про лечение, реабилитацию или медицинские диеты,
+    перечисляет условия остановки и отправляет читательниц с хронической болью, травмами, беременностью или клиническими состояниями
+    к специалисту и в SAFETY.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:42
+    quote: Этот курс — про технику и построение тренировок, а не про лечение, реабилитацию или медицинские диеты.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:49
+    quote: При хронической боли, травмах, беременности, сердечно-сосудистых, эндокринных или иных клинических состояниях согласуйте
+      нагрузку со специалистом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l1-outcome
+  claim_en: The lesson's summary says weekly volume managed with good technique moves strength forward (REF-006, REF-001)
+    and that the practical conclusion is to start with full body 2-3 times a week, keep volume modest, progress one step at
+    a time and treat recovery as part of the programme.
+  claim_ru: 'Итог урока: управляемый недельный объём при хорошей технике двигает силу вперёд (REF-006, REF-001), и практический
+    вывод — начать с full body 2–3 раза в неделю, держать объём скромным, прогрессировать по одному шагу и считать восстановление
+    частью программы.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:52
+    quote: 'а управляемый недельный объём при хорошей технике двигает силу вперёд (REF-006, REF-001). Практический вывод прост:
+      начните с full body 2–3 раза в неделю'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-nutrition-result
+  claim_en: Lesson 2 claims that nutrition and recovery turn the training stimulus into results and that without enough energy
+    and protein even a perfect programme stalls; it says the lesson is not about diets or cutting.
+  claim_ru: Урок 2 утверждает, что питание и восстановление превращают тренировочный стимул в результат и что без достаточной
+    энергии и белка даже идеальная программа буксует; урок не про диеты и не про сушку.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:8
+    quote: Тренировка задаёт стимул, а питание и восстановление превращают этот стимул в
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:10
+    quote: и даже идеальная программа буксует. Этот урок не про «диеты» и не про «сушку».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-not-massive
+  claim_en: Lesson 2 says strength training with normal nutrition does not make a woman bloated or massive, that hypertrophy
+    in women is slow and predictable, and that visible definition and tone are that same muscle plus body-composition control.
+    No source is given.
+  claim_ru: Урок 2 говорит, что силовые тренировки и нормальное питание не делают женщину раздутой и массивной, что гипертрофия
+    у женщин идёт медленно и предсказуемо, а видимый рельеф и тонус — та самая мышца плюс контроль состава тела. Источник
+    не указан.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:14
+    quote: 'Сразу развенчаем частый страх: от силовых тренировок и нормального питания'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:16
+    quote: медленно и предсказуемо, а видимый рельеф и тонус — это и есть та самая мышца
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-protein-meta
+  claim_en: Citing REF-004, the lesson says a meta-analysis of resistance-training studies shows that adding enough protein
+    increases strength and muscle mass gain compared with training at a protein deficit, and that what matters is reaching
+    the daily norm, achievable from ordinary food, not supplements.
+  claim_ru: 'Со ссылкой на REF-004, урок говорит, что мета-анализ исследований силовых тренировок показывает: достаточный
+    белок усиливает прирост силы и мышечной массы по сравнению с тренировками при дефиците белка, а важно добрать суточную
+    норму, что реально из обычной еды, а не «магия» добавок.'
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:21
+    quote: Мета-анализ исследований силовых
+    relation: supports
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:22
+    quote: 'тренировок показывает: добавление достаточного белка усиливает прирост силы и'
+    relation: supports
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:23
+    quote: мышечной массы по сравнению с тренировками при дефиците белка (REF-004).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A trial or meta-analysis showing no added strength or mass gain from adequate protein in trained women,
+    or a lower threshold than the stated figure.
+  falsifiable_by_ru: Исследование или мета-анализ без дополнительного прироста силы или массы от достаточного белка у тренирующихся
+    женщин либо с более низким порогом, чем названная цифра.
+  alternatives_en:
+  - Total energy intake, training status and age shift the benefit.
+  alternatives_ru:
+  - Выгоду смещают общая калорийность, тренированность и возраст.
+  assumptions_en:
+  - The register's description of REF-004 matches what the lesson says; the work was not opened.
+  assumptions_ru:
+  - Описание REF-004 в реестре соответствует сказанному в уроке; работа не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-protein-figure
+  claim_en: The lesson gives about 1.6 g of protein per kg of body weight per day as a reasonable target for those training
+    with weights (attributed to REF-004), an example of about 95-100 g a day for a 60 kg woman in 3-4 meals, and says more
+    than this is usually of no added benefit for muscle growth.
+  claim_ru: Урок даёт около 1,6 г белка на кг массы тела в сутки как разумную цель для тренирующихся с отягощениями (со ссылкой
+    на REF-004), пример около 95–100 г в день для женщины 60 кг на 3–4 приёма пищи и говорит, что больше обычно не даёт дополнительной
+    пользы для роста мышц.
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:27
+    quote: Практический ориентир из спортивной науки — около **1.6 г белка на кг массы
+    relation: supports
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:29
+    quote: (REF-004). Для женщины 60 кг это примерно 95–100 г белка в день, распределённых
+    relation: supports
+  - source: bbd-morton-2018
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:30
+    quote: на 3–4 приёма пищи. Больше этого ориентира — обычно без дополнительной пользы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A trial or meta-analysis showing no added strength or mass gain from adequate protein in trained women,
+    or a lower threshold than the stated figure.
+  falsifiable_by_ru: Исследование или мета-анализ без дополнительного прироста силы или массы от достаточного белка у тренирующихся
+    женщин либо с более низким порогом, чем названная цифра.
+  alternatives_en:
+  - Total energy intake, training status and age shift the benefit.
+  alternatives_ru:
+  - Выгоду смещают общая калорийность, тренированность и возраст.
+  assumptions_en:
+  - The register's description of REF-004 matches what the lesson says; the work was not opened.
+  assumptions_ru:
+  - Описание REF-004 в реестре соответствует сказанному в уроке; работа не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-energy-deficit
+  claim_en: The lesson says too hard an energy deficit slows recovery and hurts strength and well-being; it gives no source
+    for this statement.
+  claim_ru: Урок говорит, что слишком жёсткий дефицит энергии замедляет восстановление, бьёт по силе и самочувствию; источник
+    не указан.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:34
+    quote: достаточно общей энергии. Слишком жёсткий дефицит замедляет восстановление,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:35
+    quote: бьёт по силе и самочувствию.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-contest-scope
+  claim_en: The lesson says recommendations for competitive bodybuilding (REF-007) exist but are a separate narrow context
+    that should not be transferred to ordinary training, and places a healthy frame closer to general physical activity principles
+    for health (REF-010).
+  claim_ru: Урок говорит, что рекомендации по соревновательному бодибилдингу (REF-007) существуют, но это отдельный узкий
+    контекст, который не нужно переносить на обычные тренировки, и относит здоровую рамку ближе к общим принципам физической
+    активности для здоровья (REF-010).
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-helms-2014
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:36
+    quote: 'подготовки к сцене: рекомендации по соревновательному бодибилдингу (REF-007)'
+    relation: supports
+  - source: bbd-helms-2014
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:37
+    quote: существуют, но это отдельный, узкий контекст, и переносить его на обычные
+    relation: supports
+  - source: bbd-who-2020
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:38
+    quote: тренировки не нужно. Здоровая рамка ближе к общим принципам физической
+    relation: supports
+  - source: bbd-who-2020
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:39
+    quote: активности для здоровья (REF-010), а не к контест-режиму.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-measure-progress
+  claim_en: The lesson claims that progress must be measured because programming is managing load over time (REF-001), only
+    what is observed can be managed, and weekly volume is one of the main levers of growth (REF-002), so it should be recorded.
+  claim_ru: Урок утверждает, что прогресс надо измерять, так как программирование — управление нагрузкой во времени (REF-001),
+    управлять можно только наблюдаемым, а недельный объём — один из главных рычагов роста (REF-002), поэтому его стоит фиксировать.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:41
+    quote: '**Почему прогресс надо измерять.** Программирование — это управление нагрузкой'
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:43
+    quote: А управлять можно только тем, что вы наблюдаете. Недельный объём (число рабочих
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:44
+    quote: подходов на группу мышц) — один из главных рычагов роста (REF-002), поэтому его
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Evidence level raised E0 to E1: the statement names a register code (REF-xxx). Status stays stated: the cited
+      work was not opened. [assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-practice-steps
+  claim_en: 'The practice gives five steps: protein in every meal (target about 1.6 g/kg), 3-4 regular meals with no fasting
+    protocols, a training diary, weekly counting of working sets per muscle group, and body-composition checks every 1-2 weeks
+    (morning weight, girths, strength figures, photos).'
+  claim_ru: 'Практика даёт пять шагов: белок в каждый приём пищи (цель около 1,6 г/кг), 3–4 регулярных приёма пищи без голодных
+    протоколов, дневник тренировок, еженедельный подсчёт рабочих подходов на группы мышц и контроль состава тела раз в 1–2
+    недели (утренний вес, обхваты, силовые показатели, фото).'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:49
+    quote: '**Шаг 1. Белок в каждый приём пищи.** Добавьте источник белка к завтраку,'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:54
+    quote: '**Шаг 2. Регулярность вместо рывков.** 3–4 приёма пищи в день стабилизируют'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:67
+    quote: '**Шаг 5. Контроль состава, а не только весов.** Раз в 1–2 недели снимайте'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-regular-meals
+  claim_en: The lesson claims that 3-4 meals a day stabilise energy and recovery better than almost nothing by day and everything
+    in the evening; no source is given.
+  claim_ru: Урок утверждает, что 3–4 приёма пищи в день стабилизируют энергию и восстановление лучше, чем «почти ничего днём
+    и всё вечером»; источник не указан.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:54
+    quote: '**Шаг 2. Регулярность вместо рывков.** 3–4 приёма пищи в день стабилизируют'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:55
+    quote: энергию и восстановление лучше, чем «почти ничего днём и всё вечером».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-volume-stall
+  claim_en: The lesson claims that if volume does not grow for months, growth also stops, and advises adding sets carefully
+    and gradually (REF-002).
+  claim_ru: Урок утверждает, что если объём не растёт месяцами, рост тоже остановится, и советует добавлять подходы аккуратно
+    и постепенно (REF-002).
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:64
+    quote: основные группы мышц. Если объём не растёт месяцами, рост тоже остановится;
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:65
+    quote: добавляйте подходы аккуратно и постепенно (REF-002), а не скачком.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-scale-caveat
+  claim_en: The lesson says the number on the scales can stand still while body composition changes, so one should look at
+    the combination of signals.
+  claim_ru: Урок говорит, что цифра на весах может стоять на месте, пока меняется состав тела, поэтому надо смотреть на совокупность
+    сигналов.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:69
+    quote: показатели, фото в одинаковых условиях. Цифра на весах может стоять на месте,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:70
+    quote: пока меняется состав тела — поэтому смотрите на совокупность сигналов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-safety
+  claim_en: The lesson states the course is not a medical, dietetic or rehabilitation service and that nutrition here is a
+    general frame, not a therapeutic diet; it tells readers not to prescribe themselves a diet in disease and to agree nutrition
+    and load with a specialist in chronic, gastrointestinal, endocrine or cardiovascular conditions or pregnancy (citing REF-004
+    for this).
+  claim_ru: Урок заявляет, что курс не медицинская, не диетологическая и не реабилитационная услуга, а питание здесь — общая
+    рамка, не лечебная диета; он велит не назначать себе диету при заболеваниях и согласовать питание и нагрузку со специалистом
+    при хронических состояниях, проблемах с ЖКТ, эндокринных или сердечно-сосудистых нарушениях и беременности (со ссылкой
+    на REF-004).
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:74
+    quote: Курс — это обучение технике и программированию, а не медицинская, диетологическая
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:75
+    quote: или реабилитационная услуга. Питание здесь — общая рамка, а не лечебная диета.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:83
+    quote: Не назначайте себе диету при заболеваниях. При хронических состояниях,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb4-l2-outcome-claim
+  claim_en: The lesson's summary claims the learner now has a working base (protein about 1.6 g/kg, regular eating, measured
+    progress) that moves her from just going to the gym to controlled, safe and predictable growth without myths, extreme
+    diets or the fear of becoming massive.
+  claim_ru: 'Итог урока: читательница получила рабочую базу (белок около 1,6 г/кг, регулярная еда, измеряемый прогресс), которая
+    переводит её от «просто хожу в зал» к управляемому, безопасному и предсказуемому росту без мифов, диет на грани и страха
+    стать массивной.'
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:90
+    quote: 'Вы получили работающую базу: добирать белок (~1.6 г/кг, REF-004), есть регулярно'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:93
+    quote: связь, по которой можно осознанно повышать нагрузку (REF-001, REF-002). Это и
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/04-programmirovanie-trenirovok/lessons/02-pitanie-belok-i-kontrol-progressa/content.md:94
+    quote: есть переход от «просто хожу в зал» к управляемому, безопасному и предсказуемому
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40

@@ -1,0 +1,112 @@
+run_id: run-courses-hub-ver-b42
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/breathing-practices/deep-research-brief
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/m1-lessons
+  findings_checked: 26
+  passed: 25
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b42-m1-voice-ty-vy
+- path: courses/breathing-practices/m2-lessons
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b42-m2l2-soft-pause-vs-no-holds
+- path: courses/breathing-practices/m3-lesson1-nasal-diaphragmatic
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/modules-structure
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b42-mod-called-published-structure
+- path: courses/breathing-practices/safety-source-materials
+  findings_checked: 10
+  passed: 9
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b42-safe-template-line-not-applicable
+- path: courses/breathing-practices/school-context-open-questions
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/sources-registry
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b42 (breathing-practices: deep-research brief, school context and open questions, sources registry, safety and
+  source materials, modules structure, module 1 lessons 1-2, module 2 lessons 1-2, module 3 lesson 1). 117 findings, 219 quotes;
+  quote_check 0 errors and each quote read in context at its locator. Own-text findings that pass and were stated are set
+  to proven = the document says this (no outside check of the physiology); passing own-text findings already open (open questions,
+  planned work, absence statements) stay open; study-text stay stated. Fidelity: draft status of every module and lesson,
+  learning-level outcomes with no health result promised, the lessons repeated no-guarantee, stop-rule and referral wording,
+  the research brief red-flag list, and the registry cautions on every source are recorded faithfully; unsupported items (uncited
+  physiology such as "only autonomic function", CO2 mechanism, nasal-breathing protection, breath-hold blackout mechanism,
+  "safest and most reproducible") are flagged by the writer as uncited, and the registry reviews and trials were not opened.
+  Four findings failed (type internal-inconsistency not supported by two, an inference about a template, a reading of the
+  word published). The check_knowledge K3 errors on b42 concern sources and self locators of parts not yet assembled. No personal
+  data, prices, student data or contract terms found; the three ASRP-local sources are internal files. Document and source
+  records stay semantic pending for the assembler; no core promoted. Failed reasons — f-b42-m1-voice-ty-vy: Lesson 1 uses
+  formal "вы" and lesson 2 informal "ты"; the quotes show this, but a change of address register is not two contradictory
+  statements, so type internal-inconsistency is not supported. f-b42-mod-called-published-structure: README says "Публикуемая
+  структура" (publishable/to-be-published structure); files are status: draft. The text shows no contradiction, and the concluding
+  reading of the word is the writer''s, not the document''s. f-b42-m2l2-soft-pause-vs-no-holds: Line 11 calls a soft short
+  post-exhale pause a working tool; line 21 says no holds in one specific practice; module 1 says pauses are a stronger lever
+  introduced later. These are not shown to conflict (soft pause vs hold), so internal-inconsistency is not supported. f-b42-safe-template-line-not-applicable:
+  The quote shows the technical-courses rule exists in the note; that the file came from a shared template is the writer''s
+  inference, not in the document.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b42-breathing-deep-research-brief.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m1-lessons.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m2-lessons.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m3-lesson1-nasal-diaphragmatic.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-modules-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-safety-source-materials.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-school-context-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-sources-registry.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b42-breathing-deep-research-brief.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m1-lessons.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m2-lessons.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-m3-lesson1-nasal-diaphragmatic.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-modules-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-safety-source-materials.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-school-context-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b42-breathing-sources-registry.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

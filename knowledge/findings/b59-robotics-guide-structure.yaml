@@ -1,0 +1,632 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-rob-str-computed
+  claim_en: The guide pages say their numbers are computed from the repository files by a script, and that they summarise
+    the content files and link into them.
+  claim_ru: Страницы руководства сообщают, что их числа вычислены из файлов репозитория скриптом и что они обобщают файлы
+    содержимого и ссылаются на них.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-five-by-two
+  claim_en: The course map states the course has 5 modules and 10 lessons, two lessons per module.
+  claim_ru: Карта курса сообщает, что в курсе 5 модулей и 10 уроков, по два урока на модуль.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-lesson-list
+  claim_en: The ten lessons run from the robot's mechanical, electronic and software stack and a minimal robot charter, through
+    frames, kinematics and PID control, sensors, filtering and calibration, ROS 2 nodes and Gazebo/MoveIt simulation, to localization,
+    mapping, planning, failure modes and a field test protocol.
+  claim_ru: Десять уроков идут от механического, электронного и программного стека робота и минимальной хартии робота через
+    системы координат, кинематику и ПИД-управление, сенсоры, фильтрацию и калибровку, узлы ROS 2 и симуляцию Gazebo/MoveIt
+    к локализации, картированию, планированию, режимам отказа и протоколу полевых испытаний.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:39
+    quote: 1.1 | Mechanics, electronics, compute and software stack
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:40
+    quote: 1.2 | Safety envelope, modes and a minimal robot charter
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:42
+    quote: 2.2 | PID, trajectory tracking and actuator limits
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:46
+    quote: 4.2 | Gazebo/MoveIt workflow and simulation-to-hardware gap
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:48
+    quote: 5.2 | Planning, failure modes and field test protocol
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-descriptions-templated
+  claim_en: 'The module and lesson descriptions in the YAML files only repeat the titles (''Course module: ...'', ''Lesson:
+    ...''); no separate authored description of a module or lesson is shown.'
+  claim_ru: 'Описания модулей и уроков в YAML-файлах лишь повторяют названия («Course module: ...», «Lesson: ...»); отдельного
+    авторского описания модуля или урока не показано.'
+  type: observation
+  polarity: positive
+  scope_en: Reading of the descriptions as shown on these pages; the YAML files themselves are not in this batch.
+  scope_ru: Чтение описаний так, как они показаны на этих страницах; сами YAML-файлы не входят в этот пакет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:29
+    quote: 'Robot system model | Course module: Robot system model | 2'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:39
+    quote: 'Lesson: Mechanics, electronics, compute and software stack'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-ref-counts
+  claim_en: The course map lists, per lesson, which of the eight reference ids the lesson text names; lesson 4.1 names only
+    REF-001, lesson 1.1 names six references.
+  claim_ru: Карта курса перечисляет для каждого урока, какие из восьми идентификаторов литературы названы в тексте урока;
+    урок 4.1 называет только REF-001, урок 1.1 — шесть источников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:45
+    quote: 'Nodes, topics, services, actions and launch | Lesson: Nodes, topics, services, actions and launch | REF-001'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:39
+    quote: REF-001, REF-002, REF-003, REF-004, REF-007, REF-008
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-ref-caveat
+  claim_en: The course map admits that the reference-id counts show which sources a lesson names, not whether the lesson reproduces
+    them correctly.
+  claim_ru: Карта курса признаёт, что подсчёт идентификаторов показывает, какие источники названы в уроке, а не воспроизводит
+    ли урок их верно.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/COURSE_MAP.md:50
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-lesson-lengths
+  claim_en: 'Lesson texts differ in length: 36 lines (lesson 5.1) and 43 lines (lesson 1.1) against 98 lines (lesson 4.1);
+    the guide gives line counts only and does not judge depth.'
+  claim_ru: 'Тексты уроков различаются по длине: 36 строк (урок 5.1) и 43 строки (урок 1.1) против 98 строк (урок 4.1); руководство
+    даёт только число строк и глубину не оценивает.'
+  type: observation
+  polarity: positive
+  scope_en: Line counts as printed on the MODULES page; the lesson files were not opened here.
+  scope_ru: Число строк как напечатано на странице MODULES; файлы уроков здесь не открывались.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:111
+    quote: (36 lines)
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:23
+    quote: (43 lines)
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:89
+    quote: (98 lines)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-lesson-russian
+  claim_en: The lesson text is in Russian and is not translated on the guide pages; titles and descriptions are translations.
+  claim_ru: Текст уроков на русском и на страницах руководства не переводится; названия и описания — переводы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:11
+    quote: Lesson text itself is Russian and is not translated here; read it in the linked `content.md`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-remote-empty
+  claim_en: Every lesson entry on the MODULES page shows remote_id empty, so no lesson is published to the platform.
+  claim_ru: Каждая запись урока на странице MODULES показывает пустой remote_id, поэтому ни один урок не опубликован на платформе.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:25
+    quote: '`remote_id`: empty'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:121
+    quote: '`remote_id`: empty'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-same-headings
+  claim_en: 'All ten lesson files have the same five section headings: what it is and why, Analysis, Practice, Summary, Safety.'
+  claim_ru: 'Во всех десяти файлах уроков одни и те же пять заголовков разделов: что это и зачем, анализ, практика, итог,
+    безопасность.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:129
+    quote: '| What it is and why | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/MODULES.md:133
+    quote: '| Safety | 10 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-figures-counts
+  claim_en: The repository itself has four Mermaid scheme blocks and no image, PDF or video files; the showcase redraws all
+    four and adds generated banner and icons.
+  claim_ru: В самом репозитории четыре схемы Mermaid и нет файлов изображений, PDF или видео; витрина перерисовывает все четыре
+    и добавляет сгенерированный баннер и значки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/FIGURES.md:39
+    quote: '**4 Mermaid blocks**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/FIGURES.md:39
+    quote: '**Redrawn: 4. Listed only, not redrawn: 0.**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/FIGURES.md:24
+    quote: (generated illustration)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-no-data-charts
+  claim_en: The guide states that no photographs or data charts exist in the repository, so no figure of results is withheld.
+  claim_ru: Руководство сообщает, что в репозитории нет фотографий и диаграмм с данными, поэтому ни один рисунок с результатами
+    не скрыт.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/FIGURES.md:41
+    quote: No photographs or data charts exist, so nothing is withheld.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-submodules-not-inspected
+  claim_en: Three submodules were not checked out and not inspected by the showcase author, so their content is not covered
+    by these pages.
+  claim_ru: Три субмодуля не были развёрнуты и не осматривались автором витрины, поэтому их содержимое страницами не покрыто.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/FIGURES.md:41
+    quote: are not checked out here and are not inspected.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-str-flow-source
+  claim_en: The module-flow figure is redrawn from a Mermaid block of the pre-showcase README, lines 17-24, and the original
+    block stays in the archive.
+  claim_ru: Схема последовательности модулей перерисована из блока Mermaid прежнего README, строки 17-24, оригинал остаётся
+    в архиве.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-archive-readme-rob-str
+    locator: courses/robotics/guide/COURSE_MAP.md:23
+    quote: Redrawn from the Mermaid block of the old README (box labels translated).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

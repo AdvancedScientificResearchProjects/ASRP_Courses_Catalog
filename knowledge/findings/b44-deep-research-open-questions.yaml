@@ -1,0 +1,741 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44oq-hardware
+  claim_en: 'Open: which hardware kit the labs assume (boards, USB adapters, RS-485 transceiver, logic analyzer, oscilloscope).'
+  claim_ru: 'Открыто: какой набор оборудования предполагают лабораторные (платы, USB-адаптеры, трансивер RS-485, логический
+    анализатор, осциллограф).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:5
+    quote: '- Which hardware kit is assumed: Arduino/ESP32, STM32, Raspberry Pi, USB-UART,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-ros
+  claim_en: 'Open: whether labs require ROS 2 locally or use pre-recorded captures and minimal containers.'
+  claim_ru: 'Открыто: требуют ли лабораторные локальный ROS 2 или используют записанные захваты и минимальные контейнеры.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:7
+    quote: '- Should labs require ROS 2 locally, or should DDS/ROS 2 be demonstrated through'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-opcua
+  claim_en: 'Open: whether OPC UA stays a first-class lesson topic; the lesson exists in the module structure but the research
+    brief does not cover it.'
+  claim_ru: 'Открыто: остаётся ли OPC UA полноценной темой урока; урок есть в структуре модулей, но исследовательский бриф
+    его не покрывает.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:9
+    quote: '- Should OPC UA remain a first-class lesson topic? It exists in the module'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-canfd
+  claim_en: 'Open: how deep CAN FD timing goes, from conceptual frame comparison to bit-timing calculation with sample point
+    and delay compensation.'
+  claim_ru: 'Открыто: насколько глубоко разбирать тайминг CAN FD - от сравнения кадров до расчёта битового тайминга с точкой
+    выборки и компенсацией задержки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:12
+    quote: '- How deep should CAN FD timing go: conceptual frame comparison, or bit timing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-mqtt-labs
+  claim_en: 'Open: whether MQTT labs use Mosquitto only or also EMQX/HiveMQ features such as rule engines and shared subscriptions.'
+  claim_ru: 'Открыто: использовать ли в лабораторных по MQTT только Mosquitto или также функции EMQX/HiveMQ вроде движков
+    правил и общих подписок.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:14
+    quote: '- Should MQTT labs use Mosquitto only, or include EMQX/HiveMQ features such as'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-coap-sec
+  claim_en: 'Open: whether CoAP security focuses on DTLS, OSCORE or both.'
+  claim_ru: 'Открыто: на чём строить безопасность CoAP - DTLS, OSCORE или оба.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:16
+    quote: '- Should CoAP security focus on DTLS, OSCORE or both?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-paywalled
+  claim_en: The formal ISO 11898 CAN and TIA/EIA-485 standards are paywalled; open whether the course may rely on paid standards
+    or keep to Bosch/CiA and vendor notes.
+  claim_ru: Формальные стандарты ISO 11898 CAN и TIA/EIA-485 платные; открыто, можно ли опираться на платные стандарты или
+    оставаться с материалами Bosch/CiA и вендоров.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:20
+    quote: '- Formal ISO 11898 CAN and TIA/EIA-485 standards are paywalled. Is the course'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-version-pins
+  claim_en: 'Open: whether exact version pins are kept for web specs such as OpenTelemetry and ROS 2 that update often.'
+  claim_ru: 'Открыто: фиксируются ли точные версии веб-спецификаций вроде OpenTelemetry и ROS 2, которые часто обновляются.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:23
+    quote: '- Should the course maintain exact version pins for all web specs, especially'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-vendor-cases
+  claim_en: 'Open: whether vendor case studies are acceptable as media or engineering context when labelled non-normative.'
+  claim_ru: 'Открыто: допустимы ли вендорские кейсы как контекст СМИ или инженерии, если помечены как ненормативные.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:25
+    quote: '- Are vendor case studies acceptable as media/engineering context if clearly'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-capture-boundary
+  claim_en: 'Open: the approved boundary for packet capture is not set (local lab traffic only, or owned LAN traffic with
+    explicit permission).'
+  claim_ru: 'Открыто: допустимая граница перехвата пакетов не определена (только локальная лаборатория или собственная LAN
+    с явного разрешения).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:30
+    quote: '- What is the approved boundary for packet capture: only loopback/local lab'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-infra
+  claim_en: 'Open: whether the school provides a broker, time-series backend or observability stack, or all exercises run
+    locally.'
+  claim_ru: 'Открыто: предоставляет ли школа брокер, хранилище временных рядов или стек наблюдаемости, или все упражнения
+    идут локально.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:32
+    quote: '- Is there a school-provided broker, time-series backend or observability stack,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-redaction
+  claim_en: 'Open: which redaction standard applies to shared captures and screenshots.'
+  claim_ru: 'Открыто: какой стандарт редактирования применять к публикуемым захватам и снимкам экрана.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:34
+    quote: '- What redaction standard should be used for shared captures and screenshots?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-real-devices
+  claim_en: 'Open: whether students interact with real industrial devices or only simulators and development boards.'
+  claim_ru: 'Открыто: работают ли студенты с реальными промышленными устройствами или только с симуляторами и платами разработки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:35
+    quote: '- Are students expected to interact with real industrial devices, or only'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-gap-opcua
+  claim_en: 'Planned, not yet done: an OPC UA source pass if the lesson stays in scope.'
+  claim_ru: 'Запланировано, не сделано: проход по источникам для OPC UA, если урок остаётся в программе.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:40
+    quote: '- Add an OPC UA-specific source pass if the existing lesson remains in scope.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-gap-tools
+  claim_en: 'Planned, not yet done: concrete tool references (Mosquitto, aiocoap/libcoap, Wireshark dissector, ROS 2 tracing)
+    once tooling is final.'
+  claim_ru: 'Запланировано, не сделано: конкретные ссылки на инструменты (Mosquitto, aiocoap/libcoap, диссектор Wireshark,
+    трассировка ROS 2) после выбора инструментов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:41
+    quote: '- Add concrete Mosquitto, aiocoap/libcoap, Wireshark dissector and ROS 2 tracing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-gap-dataset
+  claim_en: 'Planned, not yet done: a small dataset of intentionally broken captures for UART, I2C, SPI, CAN, Modbus RTU,
+    MQTT and CoAP.'
+  claim_ru: 'Запланировано, не сделано: небольшой набор намеренно испорченных захватов для UART, I2C, SPI, CAN, Modbus RTU,
+    MQTT и CoAP.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:43
+    quote: '- Build a small dataset of intentionally broken captures for UART, I2C, SPI,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-gap-sparkplug
+  claim_en: 'Open: whether to include Sparkplug B as an applied MQTT telemetry profile.'
+  claim_ru: 'Открыто: включать ли Sparkplug B как прикладной профиль телеметрии MQTT.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:45
+    quote: '- Decide whether to include Sparkplug B as an applied MQTT telemetry profile.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44oq-no-blocker
+  claim_en: The file reports no blocker for the research snapshot; the remaining items are curriculum and tooling decisions
+    rather than missing source access.
+  claim_ru: Файл не видит блокеров для исследовательского снимка; остальное - решения по программе и инструментам, а не недоступность
+    источников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/open-questions.md:49
+    quote: No blocker for this research snapshot. Remaining items are curriculum/tooling
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

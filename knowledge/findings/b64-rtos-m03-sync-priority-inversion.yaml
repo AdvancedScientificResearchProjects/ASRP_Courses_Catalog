@@ -1,0 +1,1219 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b64-rtos-m03-sync-priority-inversion-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 3 (synchronisation and priority inversion) and its
+    two lessons as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 3 (синхронизация и priority inversion) и два его
+    урока как черновик (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-structure
+  claim_en: The module lists two lessons; the README repeats the same two-lesson list.
+  claim_ru: Модуль включает два урока; README повторяет тот же список из двух уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/module.yaml:15
+    quote: 'path: lessons/01-mutex-semaphore-queue-i-event-flags/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/module.yaml:19
+    quote: 'path: lessons/02-priority-inheritance-deadlock-i-design-review/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/README.md:7
+    quote: '- 1. ['
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage) and names no topic-specific content; the same text stands in the other
+    modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-outcome-claim
+  claim_en: The module states, as a learning outcome, that after it the learner can explain the key limits of the topic, do
+    a minimal practice and record the result in an engineering/research journal. No assessment or evidence of the outcome
+    is given.
+  claim_ru: Модуль заявляет как цель обучения, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать результат в инженерный/исследовательский журнал. Оценки или свидетельств достижения результата
+    нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-source-guidance
+  claim_en: The module tells authors to use knowledge/source-materials/ for the authorial and media frame and knowledge/research/
+    for verifiable publications, standards and documentation; it names no source itself.
+  claim_ru: Модуль отсылает авторов к knowledge/source-materials/ для авторской и медийной рамки и к knowledge/research/ для
+    проверяемых публикаций, стандартов и документации; сам он источников не называет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-goal
+  claim_en: 'Lesson 1 says the synchronisation primitives (mutex, semaphore, queue, event flags) are not interchangeable and
+    that confusing them is costly: data races, lost messages, hangs and priority inversion.'
+  claim_ru: 'Урок 1 говорит, что примитивы синхронизации (mutex, semaphore, queue, event flags) не взаимозаменяемы и путаница
+    дорого стоит: гонки данных, потерянные сообщения, зависания и инверсия приоритетов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:9
+    quote: Перепутать их легко, а последствия дорогие
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-mutex-owner
+  claim_en: The lesson says a mutex has an owner, so the kernel can apply priority inheritance (raise the owner while a higher
+    task waits), citing REF-005; hence a mutex, not a semaphore, should guard shared data.
+  claim_ru: Урок говорит, что у mutex есть владелец, поэтому ядро может применить наследование приоритета (поднять владельца,
+    пока ждёт более приоритетная задача), со ссылкой на REF-005; потому общие данные защищает mutex, а не семафор.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-f-ref-005
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:22
+    quote: приоритет владельца, чтобы он быстрее вышел из секции (REF-005)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-mutex-in-rtos
+  claim_en: The lesson cites the FreeRTOS, Zephyr and CMSIS-RTOS2 documentation (REF-001 to REF-003) for the mutex being a
+    separate primitive with owner semantics.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS, Zephyr и CMSIS-RTOS2 (REF-001–REF-003) говорит, что mutex в них — отдельный
+    примитив с семантикой владельца.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:24
+    quote: mutex — отдельный примитив с этой семантикой (REF-001,
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:24
+    quote: mutex — отдельный примитив с этой семантикой (REF-001,
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:24
+    quote: mutex — отдельный примитив с этой семантикой (REF-001,
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-semaphore-no-inheritance
+  claim_en: The lesson says a semaphore does not inherit priority and that using it to protect data is a frequent mistake
+    leading to uncontrolled priority inversion.
+  claim_ru: Урок говорит, что семафор не наследует приоритет, а использование его для защиты данных — частая ошибка, ведущая
+    к неконтролируемой инверсии приоритетов.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:34
+    quote: 'наследует приоритет: использовать его как защиту данных — частая ошибка'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-queue-by-value
+  claim_en: The lesson says, citing FreeRTOS documentation (REF-001), that most RTOS queues copy data by value, which removes
+    memory-ownership questions between tasks.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS (REF-001) говорит, что очереди в большинстве RTOS копируют данные по
+    значению, что снимает вопросы владения памятью между задачами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:41
+    quote: что снимает вопросы владения памятью между задачами
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-queue-safest
+  claim_en: The lesson calls the queue the safest channel for task-to-task and ISR-to-task communication, because it combines
+    synchronisation with data transfer. The comparison is not backed by data.
+  claim_ru: Урок называет очередь самым безопасным каналом связи между задачами и от ISR к задаче, так как она сочетает синхронизацию
+    с передачей данных. Сравнение данными не подкреплено.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:43
+    quote: поэтому остаётся самым безопасным каналом связи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-fromisr
+  claim_en: The lesson says, citing FreeRTOS documentation (REF-001), that only non-blocking FromISR variants may be called
+    from an interrupt and they report whether a context switch is needed.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS (REF-001) говорит, что из прерывания можно вызывать только неблокирующие
+    варианты FromISR, которые сообщают, нужно ли переключение контекста.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:57
+    quote: сообщают, нужно ли по выходе из ISR выполнить переключение контекста (REF-001)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-selection-rule
+  claim_en: The lesson gives a selection rule (mutex for shared data, binary semaphore or event flags for signals, counting
+    semaphore for resource units, queue for data) and claims that following it excludes a whole class of real-time bugs in
+    advance.
+  claim_ru: Урок даёт правило выбора (mutex для общих данных, бинарный семафор или event flags для сигнала, counting semaphore
+    для учёта ресурса, queue для данных) и утверждает, что оно заранее исключает целый класс real-time багов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:62
+    quote: Защита разделяемых данных → mutex (с наследованием
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:65
+    quote: Этот выбор — не стиль, а способ заранее исключить целый класс real-time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-practice
+  claim_en: The practice builds a queue producer/consumer and a mutex-versus-semaphore comparison on a training board, using
+    SEGGER SystemView (REF-008) traces; no result is recorded.
+  claim_ru: Практика строит producer/consumer на очереди и сравнение mutex с семафором на учебной плате с трассой SEGGER SystemView
+    (REF-008); результат не записан.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:71
+    quote: трассой ядра (например, SEGGER SystemView, REF-008)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-safety
+  claim_en: The safety section limits experiments to a training board or simulator and forbids replacing a mutex by a semaphore
+    or changing synchronisation configuration on a production device without a rollback plan.
+  claim_ru: Раздел о безопасности ограничивает эксперименты учебной платой или симулятором и запрещает заменять mutex на семафор
+    или менять конфигурацию синхронизации на production-устройстве без плана отката.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:89
+    quote: Не заменяйте mutex на семафор и не меняйте конфигурацию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l1-outcome
+  claim_en: Lesson 1 states that the learner can, after it, tell the primitives apart by semantics, choose the right one,
+    use ISR-safe variants and compare mutex with semaphore on a real kernel trace. No assessment is given.
+  claim_ru: Урок 1 заявляет, что после него ученик различит примитивы по семантике, выберет нужный, применит ISR-безопасные
+    варианты и сравнит mutex с семафором на реальной трассе ядра. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/01-mutex-semaphore-queue-i-event-flags/content.md:95
+    quote: 'После урока ученик умеет: различать mutex, binary/counting semaphore, queue и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-bugs-hidden
+  claim_en: The lesson says priority inversion and deadlock are not caught by a simple one-pass test and appear only under
+    a particular timing coincidence.
+  claim_ru: Урок говорит, что инверсия приоритетов и deadlock не ловятся простым тестом «один раз прошло» и проявляются лишь
+    при определённом совпадении во времени.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:8
+    quote: Оба бага не ловятся в простом тесте «один раз прошло»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-unbounded-inversion
+  claim_en: The lesson describes unbounded priority inversion (low task holds a mutex, a middle task preempts it, the high
+    task waits without upper bound) and calls it a classic and real class of failures, citing REF-005.
+  claim_ru: Урок описывает неограниченную инверсию приоритетов (низкая задача держит mutex, средняя её вытесняет, высокая
+    ждёт без верхней границы) и называет её классическим и реальным классом отказов, со ссылкой на REF-005.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-f-ref-005
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:22
+    quote: Это классический и реальный класс отказов real-time систем (REF-005)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-pip-bounds
+  claim_en: 'The lesson says the priority inheritance protocol turns unbounded inversion into bounded: the high task waits
+    at most for the low task critical section (REF-005).'
+  claim_ru: 'Урок говорит, что протокол наследования приоритета превращает неограниченную инверсию в ограниченную: высокая
+    задача ждёт максимум длительность критической секции низкой (REF-005).'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-f-ref-005
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:29
+    quote: H ждёт максимум длительность критической секции L (REF-005)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-freertos-inheritance-mutex-only
+  claim_en: The lesson says, citing FreeRTOS documentation (REF-001), that FreeRTOS implements basic priority inheritance
+    in mutexes only, not in counting or binary semaphores.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS (REF-001) говорит, что FreeRTOS реализует базовое наследование приоритета
+    только в mutex, но не в счётных и бинарных семафорах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:31
+    quote: бинарные семафоры его НЕ дают
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-cmsis-inheritance
+  claim_en: The lesson says CMSIS-RTOS2 describes a mutex with a priority-inheritance attribute as a separate option (REF-003).
+  claim_ru: Урок говорит, что CMSIS-RTOS2 описывает mutex с атрибутом наследования приоритета как отдельную опцию (REF-003).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:32
+    quote: CMSIS-RTOS2 описывает mutex с атрибутом наследования приоритета как отдельную опцию (REF-003)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-pcp
+  claim_en: The lesson says the priority ceiling protocol limits blocking to one critical section and also prevents deadlock
+    and chained blocking (REF-005), at the price of knowing in advance which task takes which resource.
+  claim_ru: Урок говорит, что протокол priority ceiling ограничивает блокировку одной критической секцией и дополнительно
+    предотвращает deadlock и chained blocking (REF-005), ценой знания заранее, какая задача какой ресурс берёт.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-f-ref-005
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:39
+    quote: PCP ограничивает блокировку одной критической секцией И,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-coffman
+  claim_en: 'The lesson names four "Coffman conditions" for deadlock: mutual exclusion, hold-and-wait, no preemption and circular
+    wait; no reference is given for them.'
+  claim_ru: 'Урок называет четыре «условия Коффмана» для deadlock: взаимное исключение, hold-and-wait, отсутствие вытеснения
+    ресурса и циклическое ожидание; ссылки на них нет.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-coffman-conditions
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:43
+    quote: Взаимная блокировка требует одновременно четырёх условий
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-pi-not-deadlock
+  claim_en: 'The lesson says priority inheritance does not cure deadlock, a common misconception, and lists other measures:
+    global lock ordering, no nested locks, take with finite timeout, priority ceiling.'
+  claim_ru: 'Урок говорит, что наследование приоритета не лечит deadlock — это частое заблуждение, и перечисляет другие меры:
+    единый порядок захвата, отказ от вложенных блокировок, захват с конечным таймаутом, priority ceiling.'
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:47
+    quote: priority inheritance НЕ лечит deadlock — это частое заблуждение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-design-review
+  claim_en: The lesson argues these bugs are timing-probabilistic, so they are better found by code structure and a resource
+    table than by testing, and that a SystemView trace (REF-008) shows objectively who preempted whom and how long the high
+    task waited.
+  claim_ru: Урок доказывает, что эти баги вероятностны во времени, поэтому надёжнее находить их по структуре кода и таблице
+    ресурсов, чем тестами, а трасса SystemView (REF-008) объективно показывает, кто кого вытеснил и сколько ждала высокая
+    задача.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:53
+    quote: Эти баги вероятностны во времени, поэтому
+    relation: supports
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:59
+    quote: SEGGER SystemView показывает на
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-practice
+  claim_en: The practice asks for a lock-ordering review with a resource table and a reproduction of inversion with three
+    tasks, measuring the wait of the high task with and without priority inheritance; no result is recorded.
+  claim_ru: Практика просит lock-ordering review с таблицей ресурсов и воспроизведение инверсии тремя задачами с замером ожидания
+    высокой задачи с наследованием приоритета и без него; результат не записан.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:74
+    quote: 'Воспроизведи инверсию: три задачи L/M/H'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-no-proof
+  claim_en: 'The safety section says to present results as a training observation, not a guarantee: one passed run does not
+    prove the absence of inversion or deadlock.'
+  claim_ru: 'Раздел о безопасности велит формулировать результаты как учебное наблюдение, а не гарантию: один пройденный прогон
+    не доказывает отсутствия инверсии или deadlock.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:87
+    quote: один пройденный прогон не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m03-sync-priority-inversion-l2-outcome
+  claim_en: Lesson 2 states that the learner can, after it, explain unbounded inversion, tell inheritance from ceiling, name
+    the Coffman conditions, choose mutex over semaphore, run a lock-ordering review and confirm bounded blocking by trace.
+    No assessment is given.
+  claim_ru: Урок 2 заявляет, что после него ученик объяснит неограниченную инверсию, отличит наследование от ceiling, назовёт
+    условия Коффмана, выберет mutex вместо семафора, проведёт lock-ordering review и подтвердит ограниченность блокировки
+    трассой. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/03-sync-priority-inversion/lessons/02-priority-inheritance-deadlock-i-design-review/content.md:93
+    quote: 'После урока ученик умеет: объяснить механизм unbounded priority inversion и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64

@@ -1,0 +1,429 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-modules-structure-five-modules
+  claim_en: The published structure lists five modules with two lessons each (protocol thinking; boards and field buses; IoT
+    messaging; robotics and industrial data; telemetry and observability).
+  claim_ru: Публикуемая структура содержит пять модулей по два урока (как мыслить протоколами; платы и полевые шины; IoT messaging;
+    робототехника и промышленные данные; телеметрия и observability).
+  type: definition
+  polarity: positive
+  scope_en: Modules 1 to 4 are in batch b45; module 5 is outside it.
+  scope_ru: Модули 1–4 входят в батч b45; модуль 5 вне его.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/README.md:7
+    quote: '| 1 | [Как мыслить протоколами](01-protocol-thinking/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/README.md:11
+    quote: '| 5 | [Телеметрия и observability](05-telemetry-observability/) | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-all-draft
+  claim_en: 'Every module and lesson file of this batch carries status: draft, so the course is written as a draft at module
+    and lesson level.'
+  claim_ru: 'Каждый файл модуля и урока в этом батче имеет status: draft, то есть курс на уровне модулей и уроков записан
+    как черновик.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-published-vs-draft
+  claim_en: The README calls the structure 'публикуемая' (to be published or publishable) while every module is marked draft;
+    the word may mean 'intended for publication', so the tension is possible, not certain.
+  claim_ru: README называет структуру «публикуемой», тогда как все модули помечены draft; слово может значить «предназначенная
+    к публикации», поэтому противоречие возможно, но не очевидно.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/README.md:3
+    quote: Публикуемая структура курса `Протоколы связи и телеметрия`.
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-template-goal
+  claim_en: 'The goal of each module is stated in identical generic words: to give the learner a working map of the topic,
+    basic terminology and verifiable practical actions for the next stage. The same text stands in modules 1 to 4.'
+  claim_ru: 'Цель каждого модуля сформулирована одними и теми же общими словами: дать ученику рабочую карту темы, базовую
+    терминологию и проверяемые практические действия для следующего этапа. Тот же текст стоит в модулях 1–4.'
+  type: teaching
+  polarity: positive
+  scope_en: Line-by-line comparison of the four module content files in this run; only the title differs.
+  scope_ru: Построчное сравнение четырёх файлов content.md модулей; различается только заголовок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-template-result
+  claim_en: The stated result of each module is that the learner can explain the key limits of the topic, do a minimal practice
+    and record the outcome in an engineering or research log. It is an intended learning outcome; no assessment or learner
+    data is shown.
+  claim_ru: 'Заявленный результат каждого модуля: ученик умеет объяснить ключевые ограничения темы, выполнить минимальную
+    практику и зафиксировать результат в инженерном или исследовательском журнале. Это намеченный результат обучения; оценок
+    и данных учеников нет.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-source-guidance
+  claim_en: Module text points the author to knowledge/source-materials for the author and media frame, and to knowledge/research
+    for verifiable publications, standards and documentation.
+  claim_ru: Текст модуля направляет автора к knowledge/source-materials для авторской и медийной рамки и к knowledge/research
+    для проверяемых публикаций, стандартов и документации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/content.md:13
+    quote: '## Source Guidance'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/content.md:15
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-no-remote-id
+  claim_en: The module files carry an empty remote_id, so no module is shown as uploaded to the platform.
+  claim_ru: В файлах модулей remote_id пуст, то есть ни один модуль не показан загруженным на платформу.
+  type: observation
+  polarity: positive
+  scope_en: Reading of a field that may be filled at upload time.
+  scope_ru: Чтение поля, которое может заполняться при загрузке.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-titles-mixed-language
+  claim_en: 'Module titles mix languages: modules 1 and 2 have Russian titles, modules 3 and 4 English ones.'
+  claim_ru: 'Названия модулей смешивают языки: у модулей 1 и 2 русские названия, у модулей 3 и 4 английские.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/module.yaml:6
+    quote: 'title: "Как мыслить протоколами"'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/module.yaml:6
+    quote: 'title: "IoT messaging protocols"'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/module.yaml:6
+    quote: 'title: "Robotics/industrial data exchange"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-modules-structure-lessons-listed
+  claim_en: Each of modules 1 to 4 lists exactly two lessons in its module.yaml and README.
+  claim_ru: Каждый из модулей 1–4 перечисляет ровно два урока в module.yaml и README.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/README.md:7
+    quote: '- 1. [Слои, frames, timing, errors и state machines](lessons/01-sloi-frames-timing-errors-i-state-machines/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/module.yaml:19
+    quote: 'path: lessons/02-opc-ua-information-model-i-gateways/content.md'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

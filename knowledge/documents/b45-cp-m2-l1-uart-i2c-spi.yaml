@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cp-m2l1-uart-i2c-spi
+  path: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Lesson 2.1: UART, I2C, SPI - wiring, timing and debug'
+  title_ru: 'Урок 2.1: UART, I2C, SPI — проводка, тайминг и отладка'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: A practical lesson that compares three board-level buses by wiring and synchronisation and teaches fault-finding
+    from symptoms using a logic analyser or oscilloscope.
+  thesis_ru: 'Практический урок: сравнение трёх шин уровня платы по проводке и синхронизации и поиск неисправностей по симптомам
+    с помощью логического анализатора или осциллографа.'
+  rests_on:
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-goal
+    relation: supports
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-bus-choice
+    relation: supports
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-symptom-table
+    relation: supports
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-eighty-percent
+    relation: qualifies
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-outcome-claim
+    relation: supports
+  - finding: f-b45-cp-m2-l1-uart-i2c-spi-status-draft
+    relation: supports
+  source_base_en: A lesson of the course, in Russian, written by the course authors as teaching text. It cites the course's
+    own reference list by ID (REF-0xx) for named standards and tools; most technical statements (numbers, rules of thumb,
+    diagnoses) carry no citation and rest on general engineering knowledge. No study, learner data or measured result appears;
+    the practice asks the learner to observe and record and gives no outcome.
+  source_base_ru: Урок курса на русском языке, написанный авторами курса как учебный текст. Для стандартов и инструментов
+    он ссылается на список источников курса по ID (REF-0xx); большая часть технических утверждений (числа, практические правила,
+    диагнозы) без ссылок и опирается на общие инженерные знания. Исследований, данных учеников и измеренных результатов нет;
+    практика просит наблюдать и записывать и результата не даёт.
+  links_internal:
+  - document: courses/communication-protocols/modules/01-protocol-thinking/lessons/01-sloi-frames-timing-errors-i-state-machines
+    relation: continues
+    note_en: The lesson reuses the module-1 model (layers, frames, timing, errors) at the physical level.
+    note_ru: Урок использует модель модуля 1 (слои, кадры, тайминг, ошибки) на физическом уровне.
+    evidence: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:11
+  links_research: []
+  links_other_hubs:
+  - target: 'course: communication-protocols'
+    relation: part_of
+    note_en: Lesson of the course; status draft.
+    note_ru: Урок курса; статус draft.
+  open_questions_en:
+  - The '80%' figure and the 'almost always' diagnoses have no source; do they come from the authors' experience?
+  open_questions_ru:
+  - Цифра «80%» и диагнозы «почти всегда» без источника; идут ли они из опыта авторов?
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b45

@@ -1,0 +1,524 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-m1-lesson-2-purpose
+  claim_en: The lesson teaches turning a vague 'it must be on time' into measurable requirements using a task model with period,
+    deadline and execution-time estimate.
+  claim_ru: Урок учит превращать расплывчатое «надо вовремя» в измеримые требования с помощью модели задач с периодом, дедлайном
+    и оценкой времени исполнения.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:5
+    quote: Этот урок учит превращать расплывчатое «надо вовремя» в измеримые требования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-task-def
+  claim_en: A task in an RTOS is a thread of execution with its own stack, priority and state; at model level what matters
+    is the repeating work it does, and each activation is a job.
+  claim_ru: Задача в RTOS - поток исполнения со своим стеком, приоритетом и состоянием; на уровне модели важна повторяющаяся
+    работа, а каждое срабатывание - job.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:9
+    quote: '**Задача (task).** В RTOS задача — это поток исполнения со своим стеком,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-period-deadline
+  claim_en: Period T is the interval between activations (sporadic tasks use a minimum inter-arrival time); deadline D is
+    a time limit relative to activation, often D = T but D < T or D > T is possible, and it is a contract, not a wish.
+  claim_ru: Период T - интервал между активациями (для sporadic-задач берётся минимальный межприходный интервал); дедлайн
+    D - срок относительно активации, часто D = T, но возможно D < T или D > T; это контракт, а не пожелание.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:13
+    quote: '**Дедлайн (deadline, D).** Дедлайн — это срок относительно момента активации,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-wcet
+  claim_en: WCET (C) is defined as a conservative upper bound of one job's execution time on the target hardware, not an average;
+    the lesson says it is obtained by measurement on hardware plus a margin, not from clock frequency on paper.
+  claim_ru: WCET (C) определён как консервативная верхняя граница времени исполнения одного job на целевом железе, а не среднее;
+    урок говорит, что её получают измерением на железе плюс запас, а не из тактовой частоты «на бумаге».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:15
+    quote: '**Время исполнения (WCET, C).** C — оценка наихудшего времени исполнения одного job'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-liu-layland-model
+  claim_en: The lesson attributes to Liu and Layland the periodic task model with (C, T, D) and the utilisation condition
+    for rate-monotonic scheduling [REF-004], and adds that their classical assumptions (independent tasks, no blocking, implicit
+    deadlines) rarely hold on real devices, so the model is a starting point, not a verdict.
+  claim_ru: Урок приписывает Liu и Layland периодическую модель задач с (C, T, D) и условие загрузки для rate-monotonic [REF-004]
+    и добавляет, что их классические допущения (независимость задач, отсутствие блокировок, неявные дедлайны) редко выполняются
+    на реальных устройствах, поэтому модель - отправная точка, а не вердикт.
+  type: review-statement
+  polarity: positive
+  scope_en: The caveat about real devices is cited to REF-004 but is also the course's own caution in the reference list;
+    whether the 1973 paper says it was not checked.
+  scope_ru: Оговорка о реальных устройствах отнесена к REF-004, но это и собственное предостережение курса в списке references;
+    говорит ли это статья 1973 года, не проверялось.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:17
+    quote: Периодическую модель задач с параметрами (C, T, D) и анализ её планируемости формализовали Liu и Layland;
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-derived
+  claim_en: 'Derived requirements: CPU utilisation of a task U = C / T and total U = sum of C_i / T_i; response time R must
+    satisfy R <= D for every job; jitter of activation and completion.'
+  claim_ru: 'Производные требования: загрузка процессора задачей U = C / T и суммарная U = сумма C_i / T_i; response time
+    R должен удовлетворять R ≤ D для каждого job; jitter активации и завершения.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:20
+    quote: '- загрузка процессора задачей: U = C / T; суммарная загрузка U_total = Σ Cᵢ/Tᵢ.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-posix-freertos
+  claim_en: The lesson says POSIX realtime interfaces standardise part of these concepts (priorities, scheduling policies,
+    timers) [REF-006], and that on FreeRTOS the parameters map to task priorities, scheduler ticks and timers [REF-001].
+  claim_ru: Урок говорит, что POSIX realtime-интерфейсы стандартизуют часть этих понятий (приоритеты, политики планирования,
+    таймеры) [REF-006], а во FreeRTOS параметры отображаются на приоритеты задач, тики планировщика и таймеры [REF-001].
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-l-ref-006
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:24
+    quote: POSIX realtime-интерфейсы стандартизуют часть этих понятий (приоритеты, политики планирования, таймеры),
+    relation: supports
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:24
+    quote: FreeRTOS, эти параметры отображаются на приоритеты задач, тики планировщика и таймеры [REF-001].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-template
+  claim_en: 'A measurable-requirement template: task X activates every T, completes within D of activation, WCET not above
+    C, jitter at most J, and a rule Y on a missed deadline.'
+  claim_ru: 'Шаблон измеримого требования: задача X активируется каждые T, завершается в пределах D от активации, WCET не
+    выше C, jitter не более J и правило Y при пропуске дедлайна.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:26
+    quote: '**Как формулировать измеримое требование.** Шаблон:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-practice
+  claim_en: 'Practice: tabulate requirements for three tasks of a training firmware (sensor_read, control_loop, telemetry_tx),
+    compute U_total, record a trace (SystemView or GPIO toggle with a logic analyzer), compare measured max response time
+    with D, and write one observation, one limitation and one next question. The sample row (T = 10 ms, C = 1.5 ms, U = 0.15)
+    is internally consistent.'
+  claim_ru: 'Практика: составить таблицу требований для трёх задач учебной прошивки (sensor_read, control_loop, telemetry_tx),
+    посчитать U_total, снять трассу (SystemView или GPIO с логическим анализатором), сравнить измеренный максимальный response
+    time с D и записать одно наблюдение, одно ограничение и один следующий вопрос. Пример строки (T = 10 мс, C = 1.5 мс, U
+    = 0.15) внутренне согласован.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:37
+    quote: '| control_loop | периодич. | 10 мс | 10 мс | 1.5 мс | 0.15 | лог + удержание выхода |'
+    relation: supports
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:40
+    quote: через RTOS-трейсер (например SEGGER SystemView)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-utilisation-margin
+  claim_en: The student should record whether U_total stays below 1 and notes that with overhead it should be noticeably lower.
+  claim_ru: Ученик должен записать, остаётся ли U_total меньше 1, и учесть, что с накладными расходами она должна быть заметно
+    меньше.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:39
+    quote: 3. Посчитайте U_total = Σ C/T и запишите, остаётся ли запас (< 1, а с учётом накладных — заметно меньше).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-safety
+  claim_en: 'Safety section: measurements on training boards or simulators only; no change to production timing without rollback;
+    requirements are to be worded as a teaching check of a hypothesis, not a guarantee.'
+  claim_ru: 'Раздел безопасности: измерения только на учебных платах или симуляторе; не менять production timing без отката;
+    требования формулировать как учебную проверку гипотезы, а не как гарантию.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:46
+    quote: Требования формулируйте как учебную проверку гипотезы, а не как гарантию.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-2-outcome
+  claim_en: 'Stated outcome: the student can describe a task by (C, T, D), tell period from deadline and WCET from average
+    time, derive utilisation and response time, turn ''on time'' into a measurable requirement and confirm it with a trace
+    on a training platform.'
+  claim_ru: 'Заявленный итог: ученик умеет описывать задачу параметрами (C, T, D), отличать период от дедлайна и WCET от среднего
+    времени, выводить загрузку и response time, превращать «надо вовремя» в измеримое требование и подтверждать трассой на
+    учебной платформе.'
+  type: teaching
+  polarity: positive
+  scope_en: Intended outcome; no data on learners or assessment.
+  scope_ru: Намеченный итог; данных об учениках и оценивании нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:50
+    quote: После урока ученик умеет описывать задачу параметрами (C, T, D), отличать период
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

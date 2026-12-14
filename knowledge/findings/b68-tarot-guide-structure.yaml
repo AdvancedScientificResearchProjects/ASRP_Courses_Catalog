@@ -1,0 +1,782 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-tarst-five-modules-ten-lessons
+  claim_en: The course map lists 5 modules and 10 lessons in the order of the index field of each yaml file.
+  claim_ru: Карта курса перечисляет 5 модулей и 10 уроков в порядке поля index каждого yaml-файла.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/COURSE-MAP.md:16
+    quote: <!--n:modules-->5<!--/n--> modules and <!--n:lessons-->10<!--/n--> lessons, in the order of the `index` field of
+      each YAML file
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-module-titles
+  claim_en: 'The five modules are: history and boundaries of the research; semiotics of symbol systems; archetypes and the
+    study of consciousness; hermeneutics and spreads; meta-analysis and the research journal.'
+  claim_ru: 'Пять модулей: история и границы исследования; семиотика символьных систем; архетипы и изучение сознания; герменевтика
+    и расклады; метаанализ и исследовательский журнал.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:19
+    quote: Module 1. History and boundaries of the research
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:30
+    quote: Module 2. Semiotics of symbol systems
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:41
+    quote: Module 3. Archetypes and the study of consciousness
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:52
+    quote: Module 4. Hermeneutics and spreads
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:63
+    quote: Module 5. Meta-analysis and the research journal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-descriptions-echo-titles
+  claim_en: The module and lesson descriptions in the metadata only repeat the titles with a prefix ("Course module:", "Lesson:"),
+    so the metadata carries no description of what a module or lesson teaches.
+  claim_ru: Описания модулей и уроков в метаданных лишь повторяют названия с префиксом («Course module:», «Lesson:»), так
+    что метаданные не описывают, чему учит модуль или урок.
+  type: observation
+  polarity: positive
+  scope_en: Concerns metadata fields only; lesson bodies are separate files.
+  scope_ru: Касается только полей метаданных; тексты уроков - отдельные файлы.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/COURSE-MAP.md:23
+    quote: 'Course module: History and boundaries of the research'
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/COURSE-MAP.md:40
+    quote: 'Lesson: A spread as a protocol of question and context'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-module-template-same
+  claim_en: Goal, result and source guidance are the same template text in all five module content files; only the title differs.
+  claim_ru: Цель, результат и указания по источникам - один и тот же шаблонный текст во всех пяти файлах содержимого модулей;
+    различается только заголовок.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:11
+    quote: Goal, result and source guidance are the same text in all
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:11
+    quote: files (a template), translated once below.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-template-goal
+  claim_en: The template goal is to give the learner a working map of the topic, basic terminology and verifiable practical
+    actions for the next stage of the course.
+  claim_ru: 'Шаблонная цель: дать слушателю рабочую карту темы, базовую терминологию и проверяемые практические действия для
+    следующего этапа курса.'
+  type: observation
+  polarity: positive
+  scope_en: Template text for all modules, not a goal written for Tarot specifically.
+  scope_ru: Шаблонный текст для всех модулей, а не цель, написанная именно для Таро.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:15
+    quote: To give the learner a working map of the topic, basic terminology and verifiable practical actions for the next
+      stage of the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-template-result
+  claim_en: The template result says that after a module the learner can explain the key limits of the topic, perform a minimal
+    practice and record the result in an engineering/research journal; no measure of this result is given.
+  claim_ru: Шаблонный результат говорит, что после модуля слушатель может объяснить ключевые границы темы, выполнить минимальную
+    практику и записать результат в инженерно-исследовательский журнал; меры этого результата не приводится.
+  type: observation
+  polarity: positive
+  scope_en: A claim about a learning outcome, not about health or ability; the "engineering" wording suggests a template shared
+    with technical courses.
+  scope_ru: Утверждение об учебном результате, не о здоровье или способностях; слово «инженерный» указывает на шаблон, общий
+    с техническими курсами.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:16
+    quote: After the module the learner can explain the key limits of the topic, perform a minimal practice and record the
+      result in an engineering/research journal.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-template-source-guidance
+  claim_en: The template source guidance sends the author framing to knowledge/source-materials and verifiable publications
+    to knowledge/research.
+  claim_ru: 'Шаблонное указание по источникам: авторскую и медийную рамку брать в knowledge/source-materials, проверяемые
+    публикации в knowledge/research.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:17
+    quote: Use `knowledge/source-materials/` for the author's and media framing and `knowledge/research/` for verifiable publications,
+      standards and documentation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-guide-does-not-summarise-claims
+  claim_en: The guide page states what the lesson files contain without summarising the lessons' claims, so what the lesson
+    texts say about effects is not recorded on it.
+  claim_ru: Страница руководства говорит, что содержится в файлах уроков, не пересказывая утверждений уроков, поэтому в ней
+    не записано, что тексты уроков говорят об эффектах.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:11
+    quote: states what the files contain, without summarising the lessons' claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-lesson-five-sections
+  claim_en: Every lesson file has the same five sections (What this is and why, Analysis, Practice, Safety, Outcome), and
+    each lesson has its own Safety section.
+  claim_ru: В каждом файле урока одни и те же пять разделов (Что это и зачем, Анализ, Практика, Безопасность, Итог), и у каждого
+    урока свой раздел безопасности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:74
+    quote: 'Every lesson file has the same five sections: What this is and why, Analysis, Practice, Safety, Outcome.'
+    relation: supports
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:74
+    quote: Each lesson has its own Safety section.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-lesson-lengths
+  claim_en: Lesson content files range from 35 to 101 lines (for example lesson 2.1 has 35 lines and lesson 5.1 has 101),
+    so the lessons are short texts.
+  claim_ru: Файлы содержимого уроков имеют от 35 до 101 строки (например, в уроке 2.1 35 строк, в уроке 5.1 - 101), то есть
+    уроки - короткие тексты.
+  type: observation
+  polarity: positive
+  scope_en: Line counts, not word counts; lesson bodies were not read.
+  scope_ru: Подсчёт строк, а не слов; тексты уроков не читались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:38
+    quote: '| 35 |'
+    relation: supports
+  - source: tarot-module-content-files
+    locator: courses/tarot/guide/MODULES.md:71
+    quote: '| 101 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-role-m1-m2
+  claim_en: The research brief assigns module 1 the role to establish chronology and to distinguish playing cards, occult
+    reception, cartomancy and empirical claims, and module 2 the role to treat each card as a layered sign system, not a single
+    fixed meaning.
+  claim_ru: Исследовательская записка поручает модулю 1 установить хронологию и различить игральные карты, оккультную рецепцию,
+    картомантию и эмпирические утверждения, а модулю 2 - считать каждую карту многослойной знаковой системой, а не единственным
+    фиксированным значением.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:23
+    quote: Establish chronology, distinguish playing cards, occult reception, cartomancy, and empirical claims
+    relation: supports
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:34
+    quote: Treat each card as a layered sign system, not a single fixed meaning
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-role-m3-not-diagnosis
+  claim_en: The research brief assigns module 3 the role to use Jungian language carefully as interpretive vocabulary and
+    a journaling prompt, not as diagnosis.
+  claim_ru: Исследовательская записка поручает модулю 3 осторожно использовать юнгианскую лексику как интерпретационный словарь
+    и подсказку для журнала, а не как диагноз.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:45
+    quote: Use Jungian language carefully as interpretive vocabulary and journaling prompt, not diagnosis
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-role-m4-falsifiability
+  claim_en: The research brief assigns module 4 the role to read layouts as structured question-context protocols with falsifiability
+    and revision practices.
+  claim_ru: Исследовательская записка поручает модулю 4 читать расклады как структурированные протоколы вопроса и контекста
+    с практиками опровержимости и пересмотра.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:56
+    quote: Read layouts as structured question-context protocols with falsifiability and revision practices
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-role-m5-record
+  claim_en: The research brief assigns module 5 the role to build a record of interpretations, outcomes, confidence, alternative
+    readings and ethical constraints, with source clusters that include ASRP symbolic-dream sources.
+  claim_ru: Исследовательская записка поручает модулю 5 вести запись интерпретаций, исходов, уверенности, альтернативных прочтений
+    и этических ограничений; среди кластеров источников названы символические сны ASRP.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:67
+    quote: Build a record of interpretations, outcomes, confidence, alternative readings, and ethical constraints
+    relation: supports
+  - source: tarot-research-brief-tarst
+    locator: courses/tarot/guide/MODULES.md:67
+    quote: ASRP symbolic-dream sources
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-asrp-dream-sources-unnamed
+  claim_en: The ASRP symbolic-dream sources behind module 5 are named only as a cluster label; no document is identified.
+  claim_ru: Символические сны ASRP как источники модуля 5 названы только меткой кластера; ни один документ не определён.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tarot-asrp-symbolic-dream-sources
+    locator: courses/tarot/guide/MODULES.md:67
+    quote: ASRP symbolic-dream sources
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-source-counts-per-module
+  claim_en: The deep-research source list counts 18 sources naming module 1, 9 for module 2, 13 for module 3, 12 for module
+    4 and 10 for module 5.
+  claim_ru: Список источников глубокого поиска насчитывает 18 источников, называющих модуль 1, 9 - модуль 2, 13 - модуль 3,
+    12 - модуль 4 и 10 - модуль 5.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-deep-research-sources-yaml-tarst
+    locator: courses/tarot/guide/MODULES.md:23
+    quote: 'that name this module: 18.'
+    relation: supports
+  - source: tarot-deep-research-sources-yaml-tarst
+    locator: courses/tarot/guide/MODULES.md:34
+    quote: 'that name this module: 9.'
+    relation: supports
+  - source: tarot-deep-research-sources-yaml-tarst
+    locator: courses/tarot/guide/MODULES.md:45
+    quote: 'that name this module: 13.'
+    relation: supports
+  - source: tarot-deep-research-sources-yaml-tarst
+    locator: courses/tarot/guide/MODULES.md:56
+    quote: 'that name this module: 12.'
+    relation: supports
+  - source: tarot-deep-research-sources-yaml-tarst
+    locator: courses/tarot/guide/MODULES.md:67
+    quote: 'that name this module: 10.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68
+- id: f-tarst-lesson-repeatability-title
+  claim_en: Lesson 5.1 is titled coding observations and repeatability of interpretations and lesson 3.2 consciousness, projection
+    and reflective inquiry; the titles name topics, and no result about repeatability or consciousness is stated on these
+    pages.
+  claim_ru: Урок 5.1 называется «Кодирование наблюдений и повторяемость интерпретаций», урок 3.2 - «Сознание, проекция и рефлексивное
+    исследование»; названия указывают темы, результатов о повторяемости или сознании на этих страницах не приводится.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:71
+    quote: Coding observations and repeatability of interpretations
+    relation: supports
+  - source: self
+    locator: courses/tarot/guide/MODULES.md:50
+    quote: Consciousness, projection and reflective inquiry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b68
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b68

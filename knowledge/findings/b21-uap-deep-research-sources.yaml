@@ -1,0 +1,1131 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b21-uap-deep-research-sources-scope-seed-corpus
+  claim_en: The registry describes itself as a seed corpus of sources for the UAP Reverse Engineering course, generated on
+    2026-06-28.
+  claim_ru: Реестр называет себя стартовым корпусом источников для курса UAP Reverse Engineering, сформированным 2026-06-28.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:3
+    quote: 'scope: "Deep research seed corpus for UAP Reverse Engineering course"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:2
+    quote: 'generated: "2026-06-28"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-count-header-vs-entries
+  claim_en: The header says source_count 38, but the file holds 38 descriptive entries followed by 84 more entries (REF-0001
+    to REF-0084) in a different format, 122 in all.
+  claim_ru: В заголовке source_count 38, но в файле 38 описательных записей и затем ещё 84 записи (REF-0001…REF-0084) в другом
+    формате, всего 122.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Counted by the writer from the file; the second block has no count of its own.
+  scope_ru: Сосчитано автором записи; у второго блока своего счёта нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:4
+    quote: 'source_count: 38'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:1140
+    quote: '- id: REF-0084'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-date-generated-vs-fetched
+  claim_en: The header gives generated 2026-06-28, yet the REF entries carry fetched 2026-08-05, a later date, so the file
+    was extended after its stated generation date without the header changing.
+  claim_ru: В заголовке generated 2026-06-28, а записи REF имеют fetched 2026-08-05 — позже; файл дополняли после указанной
+    даты, не меняя заголовок.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:2
+    quote: 'generated: "2026-06-28"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:315
+    quote: 'fetched: 2026-08-05'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-duplicate-russia-block
+  claim_en: The Russia and Eurasia block REF-0050 to REF-0056 is repeated entry for entry as REF-0057 to REF-0063 (for example
+    Rospatent / FIPS appears twice), and WIPO PatentScope and Espacenet appear twice (REF-0001/REF-0035, REF-0002/REF-0036).
+  claim_ru: Блок «Россия и Евразия» REF-0050…REF-0056 повторён запись в запись как REF-0057…REF-0063 (например, Rospatent
+    / FIPS дважды), а WIPO PatentScope и Espacenet встречаются дважды (REF-0001/REF-0035, REF-0002/REF-0036).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:803
+    quote: 'title: "Rospatent / FIPS (Russia)"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:873
+    quote: 'title: "Rospatent / FIPS (Russia)"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:313
+    quote: 'title: "WIPO PatentScope — PCT + national coverage (150+ offices)"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:653
+    quote: 'title: "WIPO PatentScope (PCT international applications)"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-modules-named
+  claim_en: 'The seed entries tag each source with the course modules it serves; six module names occur: 01-evidence-safety-frame,
+    02-observation-sensor-forensics, 03-flight-dynamics-constraints, 04-reverse-engineering-method, 05-materials-signatures
+    and 06-research-program-capstone.'
+  claim_ru: 'Начальные записи помечают каждый источник модулями курса; встречаются шесть имён: 01-evidence-safety-frame, 02-observation-sensor-forensics,
+    03-flight-dynamics-constraints, 04-reverse-engineering-method, 05-materials-signatures, 06-research-program-capstone.'
+  type: observation
+  polarity: positive
+  scope_en: Structure of the course as implied by the registry; module folder contents were not checked here.
+  scope_ru: Структура курса, как её подразумевает реестр; содержимое папок модулей здесь не проверялось.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:11
+    quote: 'modules: ["01-evidence-safety-frame", "02-observation-sensor-forensics", "06-research-program-capstone"]'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:123
+    quote: '"05-materials-signatures"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-seed-has-caution
+  claim_en: 'Each seed entry has a use line (what it is for) and a caution line (what it cannot be used for), for example
+    the NASA study report: use for data-quality framing, with the caution that it does not validate extraordinary origins.'
+  claim_ru: 'У каждой начальной записи есть строка use (для чего) и caution (чего нельзя из неё выводить), например отчёт
+    NASA: для рамки качества данных, с оговоркой, что он не подтверждает необычное происхождение.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:85
+    quote: 'caution: "Does not validate extraordinary origins; focuses on methods and data needs."'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:84
+    quote: 'use: "Core scientific-method framing for data quality, stigma reduction, and standardized collection."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-annual-counts-reporting
+  claim_en: The registry cautions that annual-report counts reflect reporting channels, not the incidence rate in the world.
+  claim_ru: Реестр оговаривает, что числа в годовых отчётах отражают каналы сообщений, а не частоту явлений в мире.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:61
+    quote: 'caution: "Counts reflect reporting channels, not incidence rate in the world."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-resolved-not-general
+  claim_en: The registry cautions that resolved AARO cases should not be generalised to all unresolved cases.
+  claim_ru: Реестр оговаривает, что разрешённые случаи AARO нельзя обобщать на все неразрешённые.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:45
+    quote: 'caution: "Resolved examples should not be overgeneralized to all unresolved cases."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-opinion-separate
+  claim_en: A Scientific American piece by a former official is marked as opinion/commentary to be kept separate from AARO
+    reports.
+  claim_ru: Статья Scientific American бывшего чиновника помечена как мнение/комментарий, отдельный от отчётов AARO.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:301
+    quote: 'caution: "Opinion/commentary by former official; separate from AARO reports."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-pursue-lead-unverified
+  claim_en: 'The PURSUE declassification entry is only a lead: exact release pages must be verified before lesson use, and
+    the broad release index must not be cited for specific PURSUE claims.'
+  claim_ru: 'Запись о рассекречивании PURSUE — лишь наводка: точные страницы релизов надо проверить до использования в уроке,
+    а общий индекс релизов нельзя цитировать для конкретных утверждений.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Marks unfinished verification work in the course source list.
+  scope_ru: Отмечает незавершённую проверку в списке источников курса.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:308
+    quote: 'use: "Potential official-release lead referenced by local study track; verify exact release pages before lesson
+      use."'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:309
+    quote: 'caution: "Do not cite broad release index as evidence for specific PURSUE claims without independently verified
+      URLs and records."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-grade-letters-no-legend
+  claim_en: The REF entries carry an evidence grade A to D (56 A, 20 B, 6 C, 2 D) and the text speaks of grade C state messaging
+    and grade D witness testimony, but this file does not define the grades.
+  claim_ru: Записи REF несут оценку A–D (56 A, 20 B, 6 C, 2 D), а текст говорит об оценке C для государственных сообщений
+    и D для свидетельств, но в этом файле оценки не определены.
+  type: observation
+  polarity: positive
+  scope_en: Counts made by the writer over lines of the file; the grade legend may sit in another course file.
+  scope_ru: Счёт сделан автором записи по строкам файла; легенда оценок может быть в другом файле курса.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:798
+    quote: State messaging (grade C); overclaim risk high.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:1148
+    quote: Does NOT establish cause; witness testimony, grade D.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Mixed: the counts (56 A, 20 B, 6 C, 2 D) are correct, but the central claim that the file does not define the
+      grades is an absence observation, not a statement of the text; the quotes (lines 798, 1148) show only that grades C
+      and D are mentioned. Re-record as the counts alone.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-does-not-establish-pattern
+  claim_en: Every REF entry ends with a does_not_establish line that states the limit of the source, for example Grant !=
+    device, A filing != grant, Preprint != peer-reviewed.
+  claim_ru: Каждая запись REF заканчивается строкой does_not_establish с пределом источника, например «Grant != device», «a
+    filing != grant», «Preprint != peer-reviewed».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:438
+    quote: 'does_not_establish: "Grant != device."'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:318
+    quote: a filing != grant
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:628
+    quote: 'does_not_establish: "Preprint != peer-reviewed."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-patent-allowance-not-physics
+  claim_en: The registry says a patent prosecution history shows allowance, not physics validity.
+  claim_ru: Реестр говорит, что история рассмотрения патента показывает допуск, а не физическую верность.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:398
+    quote: Prosecution history shows allowance, not physics validity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-frolov-patent-claim-not-device
+  claim_en: The Frolov/Chernobrov patent RU2003110067A is described as a patent claim, not a working device.
+  claim_ru: Патент Фролова/Черноброва RU2003110067A описан как патентное заявление, а не работающее устройство.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:863
+    quote: 'title: "Frolov/Chernobrov patent RU2003110067A"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:868
+    quote: 'does_not_establish: "Patent claim, not a working device."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-secrecy-order-not-exotic
+  claim_en: The registry says a US secrecy order proves a filing was restricted, not that exotic technology exists.
+  claim_ru: Реестр говорит, что режим секретности США доказывает лишь ограничение заявки, а не существование экзотической
+    технологии.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:708
+    quote: A secrecy order proves a filing was restricted, NOT that exotic tech exists.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-asrp-filings-status
+  claim_en: The registry states that ASRP patent filings are mostly under substantive examination and not granted, and that
+    the ASRP PCT filing is an application, not granted.
+  claim_ru: Реестр утверждает, что патентные заявки ASRP в основном на стадии экспертизы по существу и не выданы, а заявка
+    ASRP по PCT — это заявка, не патент.
+  type: claim-check
+  polarity: positive
+  scope_en: Patent status is a legal item; stated in the registry, not checked against an office register here.
+  scope_ru: Статус патентов — юридический вопрос; приведён по реестру, с реестром ведомства здесь не сверялся.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:418
+    quote: ASRP filings mostly 'substantive examination', NOT granted.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:658
+    quote: ASRP PCT = application, not granted.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Patent status (legal item): quote verbatim and in the registry, but kept stated; not checked against an office
+      register.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-kazpatent-cabinet-canon
+  claim_en: The registry notes that numbers in the Kazpatent authenticated cabinet may differ from the public site because
+    of renumbering, and points to an owner-verified canon in asrp.memory.
+  claim_ru: Реестр отмечает, что номера в кабинете Kazpatent могут отличаться от публичного сайта из-за перенумерации, и указывает
+    на проверенный владельцем канон в asrp.memory.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:838
+    quote: Cabinet numbers may diverge from public site (renumbering); owner-verified canon in asrp.memory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-pais-filings-dead
+  claim_en: The registry states that five Pais Navy filings are dead (maintenance status matters).
+  claim_ru: Реестр сообщает, что пять заявок Pais для ВМС прекращены (статус поддержания важен).
+  type: observation
+  polarity: positive
+  scope_en: Patent status stated without a register reference.
+  scope_ru: Статус патентов приведён без ссылки на реестр.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:688
+    quote: maintenance status matters (5 Pais Navy filings dead)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Patent status (legal item): quote verbatim, kept stated; no register reference in the registry.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-state-and-media-low-grade
+  claim_en: State aerospace messaging and news or TV material are graded C or D and are to be treated as a claim with an owner,
+    with named reporter and named source required.
+  claim_ru: Государственные сообщения и новостные или телевизионные материалы получают оценки C или D и считаются заявлением
+    со своим владельцем; требуются названный репортёр и названный источник.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:738
+    quote: State messaging (grade C); treat as claim with owner, not independent tech assessment.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:1058
+    quote: Grade C; named reporter + named source required.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:1088
+    quote: Separate the witness's words from the host's framing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-affiliation-not-programme
+  claim_en: The registry says an affiliation printed on a paper is not a state programme and a publication is not proof.
+  claim_ru: Реестр говорит, что аффилиация на статье — не государственная программа, а публикация — не доказательство.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:748
+    quote: Affiliation on a paper != state programme; publication != proof.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-aaro-historical-none-found
+  claim_en: For the AARO Historical Record Volume I the registry says it does not establish recovered technology or non-terrestrial
+    origin, and that AARO states 80 years of searching found none.
+  claim_ru: Для тома I AARO Historical Record реестр говорит, что он не устанавливает ни найденной технологии, ни внеземного
+    происхождения, и что по словам AARO 80 лет поисков ничего не нашли.
+  type: review-statement
+  polarity: positive
+  scope_en: Retelling of an AARO report as summarised in the registry; the report was not opened.
+  scope_ru: Пересказ отчёта AARO в изложении реестра; отчёт не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b21-uap-ref-0018
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:488
+    quote: Does NOT establish recovered technology or non-terrestrial origin; AARO states 80 yrs of searching found none.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-odni-nasa-dod-limits
+  claim_en: The registry says the ODNI 2021 assessment establishes data insufficiency, not exotic kinematics; the NASA 2023
+    report establishes no phenomenon and recommends a data pipeline; the DoD videos are real and the objects unidentified,
+    without origin or extraordinary kinematics established.
+  claim_ru: Реестр говорит, что оценка ODNI 2021 устанавливает недостаточность данных, а не экзотическую кинематику; отчёт
+    NASA 2023 не устанавливает явления и рекомендует конвейер данных; видео DoD подлинны, объекты неопознаны, происхождение
+    и экстраординарная кинематика не установлены.
+  type: review-statement
+  polarity: positive
+  scope_en: Retelling of government reports as summarised in the registry; reports not opened.
+  scope_ru: Пересказ правительственных отчётов в изложении реестра; отчёты не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b21-uap-gov-dni-2021-prelim
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:508
+    quote: Does NOT establish exotic kinematics; establishes data insufficiency.
+    relation: supports
+  - source: b21-uap-ref-0022
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:528
+    quote: Does NOT establish any phenomenon; recommends data pipeline.
+    relation: supports
+  - source: b21-uap-ref-0023
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:538
+    quote: Does NOT establish origin or extraordinary kinematics; establishes the videos are real & objects unidentified.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-geipan-unexplained-class
+  claim_en: For the French GEIPAN case database the registry says it establishes only that no ordinary cause was identified
+    for the unexplained (D) class, not an anomalous cause.
+  claim_ru: Для базы случаев GEIPAN реестр говорит, что она лишь показывает, что обычная причина для класса D не найдена,
+    а не аномальную причину.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b21-uap-ref-0083
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:1138
+    quote: Does NOT establish anomalous cause for the unexplained (D) class — only that ordinary cause was not identified.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-unverified-entries
+  claim_en: Seven REF entries have status transport-error/UNVERIFIED (the fetch failed), 21 have robots-disallow and some
+    are marked 403-to-bots with the note that this is not absence, so the registry records unreached sources as such.
+  claim_ru: 'У семи записей REF статус transport-error/UNVERIFIED (загрузка не удалась), у 21 — robots-disallow, часть помечена
+    403-to-bots с пометкой «не отсутствие»: недоступные источники отмечены как таковые.'
+  type: observation
+  polarity: positive
+  scope_en: Counts made by the writer over lines of the file.
+  scope_ru: Счёт сделан автором записи по строкам файла.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:376
+    quote: 'status: transport-error/UNVERIFIED'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:856
+    quote: 'status: 403-to-bots (NOT absence; primary official, fetch-blocked)'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:316
+    quote: 'status: robots-disallow'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21
+- id: f-b21-uap-deep-research-sources-no-effect-claims
+  claim_en: The registry makes no claim about effects on health, abilities or results of the course, and names no price or
+    student data; it lists references with limits.
+  claim_ru: Реестр не делает утверждений о влиянии на здоровье, способности или результаты курса и не называет цен или данных
+    учащихся; он перечисляет источники с их пределами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml:3
+    quote: 'scope: "Deep research seed corpus for UAP Reverse Engineering course"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b21
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Absence statement (no effect claims, no price, no student data); the quoted scope line states none of it. Writer's
+      observation of absence, not a statement of the text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b21

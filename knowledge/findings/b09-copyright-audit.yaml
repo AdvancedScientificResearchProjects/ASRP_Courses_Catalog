@@ -1,0 +1,1256 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-cpaudit-purpose
+  claim_en: The audit checks mechanically what in the 15 course repositories cannot be published, whether git tracks it, whether
+    it sits in history and what stands between "publish" and a leak; it calls itself a publication blocker, not an improvement.
+  claim_ru: Аудит механически проверяет, что из содержимого 15 репозиториев курсов нельзя публиковать, отслеживается ли это
+    git, лежит ли в истории и что стоит между «нажать публикацию» и утечкой; он называет себя блокером публикации, а не улучшением.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:3
+    quote: 'Механическая проверка: что из содержимого 15 репозиториев-курсов нельзя публиковать,'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:5
+    quote: Аудит — блокер публикации хаба, не улучшение.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-method
+  claim_en: 'Method: file inventory by extension through git ls-files and stat, LFS check, .gitignore, forbidden-folder search
+    and README reading, deleted-file history, secret pattern search without printing values, and GitHub visibility through
+    gh. The text says PDF contents were never opened.'
+  claim_ru: 'Метод: инвентарь по расширениям через git ls-files и stat, проверка LFS, .gitignore, поиск запретных каталогов
+    и чтение README, история удалённых файлов, поиск паттернов секретов без вывода значений, видимость на GitHub через gh;
+    содержимое PDF нигде не открывалось.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:7
+    quote: '**Метод:** инвентарь по расширениям'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:14
+    quote: Содержимое PDF нигде не
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:13
+    quote: '`gh repo view --json visibility`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-verdict
+  claim_en: 'Verdict: the hub cannot be published whole in its current form; the cause is three of the 15 repositories, not
+    the rest.'
+  claim_ru: 'Вердикт: хаб целиком в текущем виде публиковать нельзя; причина в трёх из 15 репозиториев, а не в остальных.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:19
+    quote: '**Публиковать хаб целиком в текущем виде нельзя.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-thirteen-vs-twelve
+  claim_en: 'The text gives two counts of clean repositories: "thirteen of fifteen" in the verdict, "all twelve" in the section
+    on repositories without findings; with three blocked, twelve is what the table shows.'
+  claim_ru: 'Текст даёт два числа чистых репозиториев: «тринадцать из пятнадцати» в вердикте и «все двенадцать» в разделе
+    без находок; при трёх блокирующих таблица показывает двенадцать.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:19
+    quote: Причина не в тринадцати из пятнадцати
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:176
+    quote: 'во всех двенадцати: 0 файлов'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-three-blockers
+  claim_en: 'Three repositories block publication: extrasensory (78 copyrighted PDFs, 447.2 MB, six private-only folders),
+    lucid-dreams (24 journal PDFs, 21.2 MB, no protection) and uap-reverse-engineering (one third-party talk PDF, 2.4 MB,
+    no reprint licence).'
+  claim_ru: 'Три репозитория блокируют публикацию: extrasensory (78 копирайтных PDF, 447.2 МБ, шесть каталогов private-only),
+    lucid-dreams (24 журнальных PDF, 21.2 МБ, без защиты) и uap-reverse-engineering (один PDF стороннего доклада, 2.4 МБ,
+    без лицензии на переиздание).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:24
+    quote: '| Копирайтные PDF (статьи + книги), включая 6 каталогов'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:24
+    quote: 78 файлов, **447.2 МБ**
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:25
+    quote: 24 файла, **21.2 МБ**
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:26
+    quote: 1 файл, **2.4 МБ**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-totals
+  claim_en: In total about 103 potentially unpublishable files, about 470.8 MB, of which only one file (23.4 MB, extrasensory)
+    is in Git LFS; the other 102 files lie as ordinary git blobs.
+  claim_ru: Всего около 103 потенциально непубликуемых файлов, около 470.8 МБ, из них в Git LFS только один файл (23.4 МБ,
+    extrasensory); остальные 102 лежат обычными git-блобами.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:28
+    quote: 'Итого потенциально непубликуемого материала: **103 файла, ≈470.8 МБ**'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:29
+    quote: Остальные 102 файла
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-scale-caveat
+  claim_en: 'The text lowers the scale of the problem: part of the largest extrasensory files is probably not a legal problem,
+    namely 8 files from 1905-1937 editions (about 167 MB) that are likely public domain by age, and CIA-RDP declassified files
+    that US federal works do not protect by default.'
+  claim_ru: 'Текст снижает масштаб проблемы: часть крупнейших файлов extrasensory, вероятно, не юридическая проблема: 8 файлов
+    изданий 1905-1937 годов (около 167 МБ), вероятно, общественное достояние по возрасту, и рассекреченные файлы CIA-RDP,
+    которые произведения правительства США по умолчанию не защищены.'
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:36
+    quote: по возрасту, вероятно, общественное достояние
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:37
+    quote: '`CIA-RDP...` в имени'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-us-federal-works
+  claim_en: 'The scale caveat leans on US law: works of the US federal government are by default not protected by copyright
+    inside the US (17 U.S.C. section 105).'
+  claim_ru: 'Оговорка опирается на американское право: произведения федерального правительства США по умолчанию не защищены
+    копирайтом внутри США (17 U.S.C. §105).'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: us-copyright-statute
+    locator: docs/reviews/2026-09-07-copyright-audit.md:40
+    quote: защищены копирайтом внутри США (17 U.S.C. §105)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-not-legal-opinion
+  claim_en: 'The audit says its scale remark is not a legal conclusion (a lawyer is needed) but a technical note: "do not
+    publish" applies chiefly to the 15 private-only files (196.5 MB, a direct written ban in the READMEs) and to modern publisher
+    articles outside private-only.'
+  claim_ru: 'Аудит оговаривает, что это не юридическое заключение (нужен юрист), а техническая пометка: «нельзя публиковать»
+    относится прежде всего к 15 файлам в private-only (196.5 МБ, прямой письменный запрет в README) и к современным издательским
+    статьям вне private-only.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:42
+    quote: Это не юридическое заключение (для этого нужен юрист),
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:44
+    quote: прямой письменный запрет авторов README
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-private-visibility
+  claim_en: All 15 repositories and the hub itself are PRIVATE on GitHub on 2026-09-07, so no leak outward exists now; the
+    question becomes live when the repositories are made public.
+  claim_ru: Все 15 репозиториев и сам хаб на 2026-09-07 приватные на GitHub, так что утечки вовне сейчас нет; вопрос становится
+    актуальным, когда репозитории станут публичными.
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:48
+    quote: сегодня стоят **PRIVATE** на GitHub
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:49
+    quote: вопрос актуален в момент, когда репозитории
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-no-secrets
+  claim_en: 'No private keys, tokens, .env files or third-party personal data were found in any of the 15 repositories, apart
+    from one irrelevant keyword hit: an analytics key embedded in a saved web page, which the text says is not an ASRP secret.'
+  claim_ru: 'Ни в одном из 15 репозиториев не найдено приватных ключей, токенов, .env-файлов и персональных данных третьих
+    лиц, кроме одного нерелевантного срабатывания: аналитического ключа внутри сохранённой веб-страницы, который, по тексту,
+    не секрет ASRP.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:52
+    quote: Секретов (приватные ключи, токены, `.env`, персональные данные третьих лиц) не найдено
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:120
+    quote: Это не секрет ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-table-summary
+  claim_en: The per-repository table marks 12 repositories as publishable and extrasensory, lucid-dreams and uap-reverse-engineering
+    as blocked ("without licence review" for uap).
+  claim_ru: 'Таблица по репозиториям отмечает 12 репозиториев как публикуемые, а extrasensory, lucid-dreams и uap-reverse-engineering
+    как блокирующие (uap: «без разбора лицензии»).'
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:74
+    quote: '| **uap-reverse-engineering** | **1** | **2.4** |'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:76
+    quote: 'Итого по 15 репозиториям: **103 копирайтных файла, ≈470.8 МБ**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-extrasensory-lfs
+  claim_en: In extrasensory the LFS rule covers exactly one of 78 PDFs (23.4 MB); the other 77, including a similar scan,
+    are ordinary blobs, and .gitignore ignores no PDF.
+  claim_ru: В extrasensory правило LFS покрывает ровно один из 78 PDF (23.4 МБ); остальные 77, включая такой же скан, лежат
+    обычными блобами, а .gitignore не игнорирует ни одного PDF.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:89
+    quote: в LFS лежит именно этот 1 файл (23.4 МБ) из 78.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:106
+    quote: '- **.gitignore:** только `.arcanum/` и `config.json`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-extrasensory-readme-ban
+  claim_en: Six private-only folders in extrasensory (15 files, 196.5 MB) carry a README that, in English and Russian, says
+    not to publish the folder and, if the repository ever becomes public, to remove it from git history or move it to private
+    storage; a variant for the biofield folder is milder but also a default ban.
+  claim_ru: Шесть каталогов private-only в extrasensory (15 файлов, 196.5 МБ) содержат README, который на английском и русском
+    запрещает публиковать папку и требует при публичности репозитория убрать её из истории git или перенести в приватное хранилище;
+    вариант для biofield мягче, но тоже запрет по умолчанию.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: extrasensory-private-only-readme
+    locator: docs/reviews/2026-09-07-copyright-audit.md:98
+    quote: '> Do not publish this folder. If the repository ever becomes public, remove `private-only/`'
+    relation: supports
+  - source: extrasensory-private-only-readme
+    locator: docs/reviews/2026-09-07-copyright-audit.md:101
+    quote: '> Не публиковать эту папку.'
+    relation: supports
+  - source: extrasensory-private-only-readme
+    locator: docs/reviews/2026-09-07-copyright-audit.md:96
+    quote: Всего 15 файлов, 196.5 МБ.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''extrasensory-private-only-readme'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-extrasensory-history
+  claim_en: Git history of extrasensory holds 46 paths deleted from the tree but still reachable; most are the same files
+    moved and present again, at least one top-level file exists only in history, and the README itself foresees this scenario.
+  claim_ru: История git extrasensory хранит 46 путей, удалённых из дерева, но достижимых; большая часть это те же перенесённые
+    файлы, присутствующие снова, минимум один файл верхнего уровня есть только в истории, и сам README предвидит такой сценарий.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:108
+    quote: даёт **46 путей**
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:111
+    quote: сегодня в дереве
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-weight-two-readings
+  claim_en: 'The text gives two readings of the extrasensory weight to avoid: 447.2 MB conservatively, or 196.5 MB (private-only
+    only) if the other 63 open papers are tolerated until a legal check.'
+  claim_ru: 'Текст даёт два прочтения веса extrasensory: консервативно 447.2 МБ или 196.5 МБ (только private-only), если остальные
+    63 файла открытых papers терпимы до юридической проверки.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:115
+    quote: '**Вес непубликуемого:** 447.2 МБ полностью (консервативно)'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:116
+    quote: терпимыми до
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-lucid-files
+  claim_en: lucid-dreams holds 24 PDF files (21.2 MB) under knowledge/research/areas/*/papers/; their venues were matched
+    from a source catalogue without opening the PDFs, and some are paywalled journals while others are open access.
+  claim_ru: В lucid-dreams лежат 24 PDF (21.2 МБ) в knowledge/research/areas/*/papers/; издания сопоставлены по каталогу источников
+    без открытия PDF, часть журналов закрытые, часть в открытом доступе.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lucid-sources-tsv
+    locator: docs/reviews/2026-09-07-copyright-audit.md:129
+    quote: 24 файла `.pdf` под `knowledge/research/areas/*/papers/`
+    relation: supports
+  - source: lucid-sources-tsv
+    locator: docs/reviews/2026-09-07-copyright-audit.md:137
+    quote: без открытия самих PDF
+    relation: supports
+  - source: lucid-sources-tsv
+    locator: docs/reviews/2026-09-07-copyright-audit.md:141
+    quote: это закрытые (paywalled) издания;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''lucid-sources-tsv''] (K10).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-lucid-no-protection
+  claim_en: In lucid-dreams there is no .gitattributes, no LFS, no private-only-type folder and no README that records the
+    material as restricted; unlike extrasensory it is not even stated that the materials are limited.
+  claim_ru: В lucid-dreams нет .gitattributes, LFS, каталога типа private-only и README, фиксирующего ограничения; в отличие
+    от extrasensory даже не записано, что материалы ограничены.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:145
+    quote: Никакого README с запретом публикации не существует
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:143
+    quote: '`.gitattributes` отсутствует.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-lucid-history-clean
+  claim_en: 'The history of lucid-dreams is clean for copyrighted extensions: all 24 files live only in the current tree and
+    nothing was deleted, so the cheap level of cleanup is enough there.'
+  claim_ru: 'История lucid-dreams чиста по копирайтным расширениям: все 24 файла лежат только в текущем дереве, ничего не
+    удалялось, поэтому там достаточно дешёвого уровня очистки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:150
+    quote: Все 24 файла живут только в текущем дереве, ничего не удалялось.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:207
+    quote: '**`lucid-dreams` и `uap-reverse-engineering` в этом не нуждаются**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-uap-hal5
+  claim_en: In uap-reverse-engineering one PDF of a public HAL5 talk (December 2018) was copied whole from a public page;
+    the repository's own note names the speaker and event but not reprint terms, so the text rates the risk below the other
+    two but still someone else's content.
+  claim_ru: В uap-reverse-engineering один PDF публичного доклада HAL5 (декабрь 2018) скопирован целиком с публичной страницы;
+    собственная заметка репозитория называет докладчика и событие, но не условия переиздания, и текст оценивает риск ниже
+    двух других, но это всё же чужой контент.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-hal5-source-note
+    locator: docs/reviews/2026-09-07-copyright-audit.md:161
+    quote: скачан с публичной страницы
+    relation: supports
+  - source: uap-hal5-source-note
+    locator: docs/reviews/2026-09-07-copyright-audit.md:164
+    quote: без упоминания условий переиздания или лицензии PDF
+    relation: supports
+  - source: uap-hal5-source-note
+    locator: docs/reviews/2026-09-07-copyright-audit.md:166
+    quote: риск ниже, чем у extrasensory/lucid-dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''uap-hal5-source-note''] (K10).'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-clean-twelve
+  claim_en: 'Twelve repositories have no findings: zero files of copyrighted extensions, no large images, no forbidden folders,
+    clean history, no secrets, all PRIVATE; the text says they can be published without restriction now.'
+  claim_ru: 'У двенадцати репозиториев нет находок: ноль файлов копирайтных расширений, нет крупных изображений и запретных
+    каталогов, чистая история, нет секретов, все PRIVATE; по тексту их можно публиковать без ограничений уже сейчас.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:174
+    quote: '`ai-agents`, `artifacts`, `body-building`, `breathing-practices`'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:182
+    quote: публикуются без ограничений уже сейчас.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the twelve 'can be published without restriction now'. The text (line 181-182) says 'with respect to
+      copyright and secrets' they can be published without restriction; the qualifier is dropped, and the audit covers only
+      those two axes.
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-level1-future-commits
+  claim_en: 'Remediation level 1 (cheap, today): ignore or untrack files so future commits do not carry them, add a private-only
+    pattern or a PDF ignore, and for the HAL5 file document the right to distribute or replace the PDF with a source link
+    and the existing text extract. None of it was done by the audit, which only reads.'
+  claim_ru: 'Уровень 1 (дёшево, сегодня): игнорировать или снять с индекса файлы, чтобы новые коммиты их не несли, завести
+    паттерн private-only или игнор PDF, а для файла HAL5 задокументировать право распространения либо заменить PDF ссылкой
+    и имеющимся текстовым извлечением; аудит ничего из этого не делал, он только читает.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:186
+    quote: '### Уровень 1: закрыть будущие коммиты'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:198
+    quote: Ни один из этих шагов не был выполнен в рамках аудита
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:199
+    quote: (аудит только читает).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-level2-history
+  claim_en: 'Remediation level 2 (expensive, separate session): only extrasensory needs history cleaning with git filter-repo;
+    the hub pins each submodule by commit, so the rewrite breaks the hub gitlink and the submodule and every clone must be
+    updated.'
+  claim_ru: 'Уровень 2 (дорого, отдельным сеансом): очистка истории нужна только extrasensory через git filter-repo; хаб закрепляет
+    submodule по коммиту, поэтому переписывание ломает gitlink хаба, и submodule и все клоны придётся обновлять.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:203
+    quote: Только `extrasensory` реально нуждается в этом
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:213
+    quote: указывать на несуществующий (переписанный) коммит
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-level3-do-not-publish
+  claim_en: 'Remediation level 3: do not clean, do not publish; keep extrasensory private for good and leave it out of the
+    public hub, at the price that the course will not appear in the public hub.'
+  claim_ru: 'Уровень 3: не чистить, а не публиковать; оставить extrasensory приватным и убрать из публичного хаба, ценой того,
+    что курс не появится в публичном хабе.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:219
+    quote: '### Уровень 3: не чистить, а не публиковать'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:227
+    quote: ценой того, что курс не появится в публичном хабе.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-tooling-gap
+  claim_en: 'No tool currently catches this: the CLI leak check concerns natural language, .gitignore is limited to one entry,
+    commit_all adds everything with git add -A, and a single flag makes a repository public; the text says nothing stands
+    between "publish" and a leak.'
+  claim_ru: 'Сейчас ни один инструмент этого не ловит: leak-проверка CLI касается естественного языка, .gitignore ограничен
+    одной записью, commit_all добавляет всё через git add -A, а один флаг делает репозиторий публичным; по тексту между «опубликовать»
+    и утечкой не стоит ничего.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:241
+    quote: Между «опубликовать» и утечкой сегодня не стоит ничего.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:237
+    quote: делает `git add -A` — без разбора добавляет всё
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:239
+    quote: '`git create --public` (`cli.py:307`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says '.gitignore is limited to one entry'. The text says only that the function ensure_gitignore writes just
+      '.arcanum/' (line 236); the same audit shows .gitignore files with two and six entries (lines 106, 147). Claim says
+      more than the text.
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-cpaudit-proposed-checks
+  claim_en: 'Proposed checks: a pre-commit or pre-push block for large binaries outside LFS, a check for forbidden folders
+    before a repository is made public, a secret scan before commit, all as git hooks in the course repository template.'
+  claim_ru: 'Предложенные проверки: блок pre-commit или pre-push для крупных бинарников вне LFS, проверка запретных каталогов
+    перед переводом репозитория в публичный, сканирование секретов перед коммитом, всё как git-хуки в шаблоне репозитория
+    курса.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:243
+    quote: 1. **Pre-commit/pre-push проверка на бинарники вне LFS.**
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:245
+    quote: Сегодня это поймало
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-copyright-audit.md:255
+    quote: Всё это дешевле реализовать как git-хуки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09

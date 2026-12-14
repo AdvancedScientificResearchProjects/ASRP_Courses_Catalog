@@ -1,0 +1,96 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b67-ssh-m04-firmware-secrets-updates
+  path: courses/security-ssh-debugging/modules/04-firmware-secrets-updates
+  title_en: 'Security, SSH and debugging course, module 4: firmware, secrets and updates (secure storage, signing, rollback,
+    OTA)'
+  title_ru: 'Курс «Безопасность, SSH и отладка», модуль 4: прошивка, секреты и обновления (secure storage, подпись, rollback,
+    OTA)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: 'Module 4 (draft) of the security-ssh-debugging course teaches that firmware secrets and update paths must be
+    designed together: secrets kept out of code and images, keys in hardware where possible, signed images, rollback protection
+    and fail-safe A/B OTA, with practice done only on the learner''s own simulations. Learning outcomes are stated as intentions
+    with no assessment.'
+  thesis_ru: 'Модуль 4 (черновик) курса по безопасности, SSH и отладке учит, что секреты прошивки и пути обновления проектируют
+    вместе: секреты вне кода и образов, ключи по возможности в железе, подписанные образы, защита от rollback и fail-safe
+    A/B OTA; практика только на собственных симуляциях. Результаты обучения заявлены как намерения, без оценки.'
+  rests_on:
+  - finding: f-b67-firmware-l1-goal
+    relation: supports
+  - finding: f-b67-firmware-l1-hardcode-iot-risk
+    relation: supports
+  - finding: f-b67-firmware-l1-storage-layers
+    relation: supports
+  - finding: f-b67-firmware-l1-diagnostics-leak-strace-core
+    relation: supports
+  - finding: f-b67-firmware-l1-scope-own-systems
+    relation: supports
+  - finding: f-b67-firmware-l2-goal
+    relation: supports
+  - finding: f-b67-firmware-l2-secure-boot-chain
+    relation: supports
+  - finding: f-b67-firmware-l2-anti-rollback-counter
+    relation: supports
+  - finding: f-b67-firmware-l2-efuse-irreversible-caveat
+    relation: qualifies
+  - finding: f-b67-firmware-l2-ab-ota-fail-safe
+    relation: supports
+  - finding: f-b67-firmware-l2-safety-limits
+    relation: supports
+  - finding: f-b67-firmware-module-outcome-claim
+    relation: supports
+  source_base_en: Own teaching text in Russian (two lessons plus generic module files). Five register codes are cited next
+    to statements (REF-002 NIST SP 800-193, REF-003 OpenSSH, REF-005 CISA, REF-006 OWASP IoT Top 10, REF-007 strace, REF-008
+    coredumpctl); the register supplies bodies and URLs, but the works were not opened and the text gives no years or sections.
+    Most mechanism descriptions (storage layers, anti-rollback counter, A/B slots) carry no reference. NIST statements are
+    retellings whose fidelity was not checked. No health claim, no price, no personal data; the only result claims are stated
+    learning outcomes.
+  source_base_ru: Собственный учебный текст на русском (два урока и общие файлы модуля). Рядом с утверждениями указаны коды
+    реестра (REF-002 NIST SP 800-193, REF-003 OpenSSH, REF-005 CISA, REF-006 OWASP IoT Top 10, REF-007 strace, REF-008 coredumpctl);
+    реестр даёт органы и URL, но работы не открывались, годов и разделов в тексте нет. Большинство описаний механизмов (слои
+    хранения, счётчик anti-rollback, A/B-слоты) ссылок не имеет. Утверждения о NIST — пересказы, точность которых не проверялась.
+    Утверждений о здоровье, цен и персональных данных нет; единственные утверждения о результатах — заявленные цели обучения.
+  author_en: null
+  series:
+    id: security-ssh-debugging-course-modules
+    part: 4
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded
+    relation: continues
+    note_en: Lesson 1 builds on the strace and core-dump warnings of module 3 when it treats leaks through diagnostics.
+    note_ru: Урок 1 опирается на предупреждения модуля 3 о strace и core dump, когда говорит об утечках через диагностику.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/modules/05-incident-response
+    relation: related
+    note_en: Module 5 handles the same sensitive artifacts (traces, dumps) from the incident-response side.
+    note_ru: Модуль 5 работает с теми же чувствительными артефактами (трассировки, дампы) со стороны реагирования на инциденты.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging (asrp.security-ssh-debugging-course)'
+    relation: part_of
+    note_en: Module 4 of the security, SSH and debugging course.
+    note_ru: Модуль 4 курса по безопасности, SSH и отладке.
+  - target: 'course: embedded-systems-programming (asrp.embedded-systems-programming-course)'
+    relation: same_topic
+    note_en: Firmware and microcontroller topic shared with the embedded course; no text link.
+    note_ru: Тема прошивок и микроконтроллеров общая с курсом по embedded; текстовой ссылки нет.
+  open_questions_en:
+  - 'Module and lessons are draft: when will they be reviewed or published?'
+  - Do the NIST SP 800-193 and OWASP statements match those documents? The works were not opened.
+  - Anti-rollback and A/B OTA descriptions have no reference; which standards or vendor documents carry them?
+  open_questions_ru:
+  - 'Модуль и уроки в статусе draft: когда их проверят или опубликуют?'
+  - Совпадают ли утверждения о NIST SP 800-193 и OWASP с этими документами? Работы не открывались.
+  - У описаний anti-rollback и A/B OTA нет ссылок; какие стандарты или документы вендоров их несут?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

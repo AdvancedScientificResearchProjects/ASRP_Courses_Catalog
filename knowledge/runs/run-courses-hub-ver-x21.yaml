@@ -1,0 +1,63 @@
+run_id: run-courses-hub-ver-x21
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/11-starshaya-karta-pyaterki-tuzy-teoriya/homework
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-x21hw-sample-items
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/11-starshaya-karta-pyaterki-tuzy-teoriya (lesson 11)
+  findings_checked: 27
+  passed: 24
+  failed: 3
+  promoted_core: 0
+  failed_ids:
+  - f-x21l11-no-health
+  - f-x21l11-draft-gaps
+  - f-x21l11-sources-section
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/12-magicheskij-krug-kak-laboratoriya
+  findings_checked: 29
+  passed: 27
+  failed: 2
+  promoted_core: 0
+  failed_ids:
+  - f-x21l12-no-guarantee
+  - f-x21l12-gate-proof
+notes: 'Batch x21 (extrasensory course, module 8, lessons 11 and 12 and the lesson 11 homework). 67 findings checked, 61 passed,
+  6 failed. All 85 quotes stand at their locators (quote_check: 0 quote errors; its only complaints are about the proven
+  status that the standard lets the verifier set). Own-text findings that pass are proven = the document says this; study-text
+  stay stated; failed ones are open with semantic fail and a reason in verification.notes. Fidelity: the texts record careful
+  boundaries (author model not science, no medical/diagnostic/predictive guarantee, single high score not proof, indicators
+  are proxies explained by ordinary physics, null results for biofield and police-psychic tests, remote-viewing programmes
+  judged of no proven operational value) and these were recorded faithfully; unsupported items (slow breathing regulates attention,
+  ganzfeld works demanding pre-registration, gate closure as proof) are flagged by the writer. Failures: one labelling by
+  the writer not in the text; two writer glosses (no ability effect promised); two findings that describe only the Russian
+  file as the lesson (the English file is complete there); one absence claim contradicted by the lesson (pulse and breath
+  are logged). Not failed but noted: lesson 11 quotes are taken from ru.md although en.md carries the same text; the homework
+  five-outputs quote covers one of five items; the SRC-137/SRC-138 split is confirmed in the course research map line 52;
+  worked example is typed personal-account but is a hypothetical case. Links: homework and lessons link_internal and links_research
+  are thematic (same_topic) and not over-claimed; no direct links to verify. Sources: resolution probable for Cardena 2018,
+  SRC codes identified from the course research map, not opened. No personal data, prices, student data or contract terms
+  found (homework metadata max_score 100 is a score, not a price; the worked-example learner is a fictional first name not
+  recorded in any claim). Document records stay semantic pending for the assembler; core candidates not promoted.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/x21-es-m08-l11-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x21-es-m08-l11-senior-card-theory.yaml
+  sha256: n/a
+- path: knowledge/findings/x21-es-m08-l12-magic-circle-laboratory.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/x21-es-m08-l11-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x21-es-m08-l11-senior-card-theory.yaml
+  sha256: n/a
+- path: knowledge/findings/x21-es-m08-l12-magic-circle-laboratory.yaml
+  sha256: n/a

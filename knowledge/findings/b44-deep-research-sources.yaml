@@ -1,0 +1,653 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44sy-snapshot
+  claim_en: The registry is a snapshot dated 2026-06-28 and declares 38 sources.
+  claim_ru: Реестр - снимок на 2026-06-28 и заявляет 38 источников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:3
+    quote: 'snapshot_date: ''2026-06-28'''
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:4
+    quote: 'source_count: 38'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-all-modules
+  claim_en: Every one of the 38 entries lists all five modules (M1-M5) as users of the source, so the module mapping carries
+    no information that separates modules.
+  claim_ru: Все 38 записей указывают все пять модулей (M1-M5) как пользователей источника, так что привязка к модулям не различает
+    модули.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:21
+    quote: '  - M1'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:25
+    quote: '  - M5'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-year-uniform
+  claim_en: All 38 entries carry year 2026, including standards, RFCs and older documents; the field most likely records the
+    snapshot or access year, not the publication year, but the file does not say.
+  claim_ru: Все 38 записей имеют год 2026, включая стандарты, RFC и более старые документы; поле, вероятнее всего, фиксирует
+    год снимка или обращения, а не публикации, но файл этого не говорит.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:19
+    quote: '  year: 2026'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:39
+    quote: '  year: 2026'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-use-equals-notes
+  claim_en: In all 38 entries the "use" text repeats the "notes" text word for word, so "use" adds no separate teaching-use
+    statement.
+  claim_ru: Во всех 38 записях текст «use» повторяет текст «notes» слово в слово, так что «use» не добавляет отдельного указания
+    по применению.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:17
+    quote: '  notes: Authoritative MQTT 5.0 protocol semantics for packet types, topic filters, session state and QoS behavior.'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:24
+    quote: '  use: Authoritative MQTT 5.0 protocol semantics for packet types, topic filters, session state and QoS behavior.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-every-caution
+  claim_en: Each source carries a written caution about the limits of its use (for example needs lab verification, not a universal
+    recommendation).
+  claim_ru: Каждый источник сопровождается письменной оговоркой о границах применения (например, нужна проверка в лаборатории,
+    не универсальная рекомендация).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:18
+    quote: '  caution: Broker implementations and persistence settings still need lab verification.'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:775
+    quote: '  caution: Use as an example of operational lessons, not as a universal ROS 2 deployment recipe.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-can-xl-scope
+  claim_en: The registry cautions that CAN XL is beyond the core beginner scope and is for context only unless a module expands.
+  claim_ru: Реестр оговаривает, что CAN XL выходит за базовый уровень новичка и служит только контекстом, пока модуль не расширится.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s017
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:343
+    quote: CAN XL is beyond the core beginner scope; use only for context unless module expands.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-draft-status
+  claim_en: The pcapng file format is an Internet-Draft, so the registry cautions that details may change before it becomes
+    an RFC.
+  claim_ru: Формат pcapng - Internet-Draft, и реестр оговаривает, что детали могут измениться до публикации как RFC.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s030
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:614
+    quote: Internet-Draft status means details may change before publication as an RFC.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-owasp-limit
+  claim_en: The OWASP IoT list is described as a risk-awareness list, not a full engineering standard.
+  claim_ru: Список OWASP по IoT описан как перечень для осведомлённости о рисках, а не полный инженерный стандарт.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s033
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:674
+    quote: The IoT Top 10 is a risk-awareness list, not a full engineering standard.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-vendor-claims
+  claim_en: The one vendor case study (EMQX, connected vehicles) is cautioned as context whose claims are not independent
+    proof.
+  claim_ru: 'Единственный вендорский кейс (EMQX, подключённые автомобили) снабжён оговоркой: это контекст, а его утверждения
+    не являются независимым доказательством.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s036
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:734
+    quote: Vendor case study; treat claims as context, not independent proof.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-scale-caution
+  claim_en: The Cloudflare logging case is cautioned as not typical for course labs; it is for tradeoff discussion only.
+  claim_ru: 'Кейс логирования Cloudflare снабжён оговоркой: он нетипичен для лабораторных курса и служит только для обсуждения
+    компромиссов.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s034
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:694
+    quote: Cloudflare's scale and constraints are not typical for course labs; use for tradeoff discussion.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-blog-level
+  claim_en: The SwRI ROS 1 to ROS 2 transition article is cautioned as blog-level and to be paired with ROS 2 and OMG sources
+    for normative claims.
+  claim_ru: 'Статья SwRI о переходе с ROS 1 на ROS 2 снабжена оговоркой: это уровень блога, для нормативных утверждений нужны
+    источники ROS 2 и OMG.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s037
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:754
+    quote: Blog-level case study; pair with ROS 2 and OMG sources for normative claims.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-consumer-scope
+  claim_en: The ETSI consumer-IoT standard is cautioned as not mapping perfectly to industrial telemetry.
+  claim_ru: 'Стандарт ETSI для потребительского IoT снабжён оговоркой: он не полностью соответствует промышленной телеметрии.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s032
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:654
+    quote: Consumer IoT scope does not map perfectly to industrial telemetry, but baseline principles are useful.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-modbus-sec
+  claim_en: The Modbus Security note cautions that deployed industrial devices support it unevenly and legacy Modbus must
+    not be assumed protected.
+  claim_ru: Заметка о Modbus Security оговаривает, что поддержка в промышленных устройствах неравномерна и устаревший Modbus
+    нельзя считать защищённым.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s008
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:157
+    quote: Availability in deployed industrial devices is uneven; do not assume legacy Modbus is protected.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-ros-pin
+  claim_en: The ROS 2 QoS documentation is rolling, so the registry cautions that a ROS 2 distribution must be pinned for
+    executable labs.
+  claim_ru: Документация ROS 2 по QoS постоянно меняется, и реестр оговаривает, что для исполняемых лабораторных нужно закрепить
+    дистрибутив ROS 2.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-s022
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:448
+    quote: Rolling docs change; pin a ROS 2 distribution for executable labs.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sy-case-studies
+  claim_en: Five of the 38 sources are case studies (Cloudflare, SoundCloud, EMQX/SAIC Volkswagen, SwRI, ROS-Industrial);
+    the rest are standards, specifications, official or vendor documentation, tool documentation and security guidance. No
+    scientific papers are listed.
+  claim_ru: Пять из 38 источников - кейсы (Cloudflare, SoundCloud, EMQX/SAIC Volkswagen, SwRI, ROS-Industrial); остальные
+    - стандарты, спецификации, официальная и вендорская документация, документация инструментов и руководства по безопасности.
+    Научных статей в списке нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:683
+    quote: '- id: S034'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:723
+    quote: '- id: S036'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/sources.yaml:743
+    quote: '- id: S037'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

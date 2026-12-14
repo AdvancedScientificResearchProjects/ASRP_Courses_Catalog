@@ -1,0 +1,70 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b62-robotics-planning-failure-lesson
+  path: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Robotics course, module 5, lesson 2: planning, failure modes and field test protocol (lesson text and metadata)'
+  title_ru: 'Курс «Робототехника», модуль 5, урок 2: planning, failure modes и field test protocol (текст и метаданные урока)'
+  genre: course-fragment
+  topic: robotics-course
+  thesis_en: A draft Russian lesson that teaches learners to list planner failure modes of a ROS 2 navigation stack, separate
+    symptom from cause, and run a mobile-robot field test under a written safety protocol with pre-set stop criteria; it explicitly
+    does not promise success.
+  thesis_ru: 'Черновой урок на русском: учит перечислять режимы отказа планировщика навигационного стека ROS 2, отделять симптом
+    от причины и проводить полевой тест мобильного робота по письменному протоколу безопасности с заранее заданными критериями
+    остановки; успех явно не обещает.'
+  rests_on:
+  - finding: f-b62-rob-goal
+    relation: supports
+  - finding: f-b62-rob-failure-modes
+    relation: supports
+  - finding: f-b62-rob-symptom-cause
+    relation: supports
+  - finding: f-b62-rob-stop-criteria
+    relation: supports
+  - finding: f-b62-rob-safety-frame
+    relation: supports
+  - finding: f-b62-rob-no-success-guarantee
+    relation: supports
+  - finding: f-b62-rob-draft
+    relation: supports
+  source_base_en: A teaching text written in the course's own voice. It names three sources only by register code (Nav2 documentation,
+    a pair of SLAM surveys, an ISO safety overview) and quotes none of them. Its claims are engineering heuristics (the most
+    common stop causes, the 'two recoveries' threshold) given without data. It makes no claim about health, and no claim about
+    learner results beyond the summary sentence; it carries no price or student data. The lesson is grouped with its lesson.yaml
+    as one document; metadata marks it draft.
+  source_base_ru: Учебный текст от лица курса. Три источника названы только кодом реестра (документация Nav2, пара обзоров
+    по SLAM, обзор ISO по безопасности), ни один не цитируется. Утверждения — инженерные эвристики (частые причины остановок,
+    порог «2 recovery») без данных. Утверждений о здоровье нет, о результатах учеников — только фраза итога; цен и данных
+    учеников нет. Урок сгруппирован с его lesson.yaml в один документ; метаданные помечают его как draft.
+  links_internal:
+  - document: courses/robotics
+    relation: cites
+    note_en: The safety section links to the course safety note robotics-course-safety.md.
+    note_ru: Раздел безопасности ссылается на заметку безопасности курса robotics-course-safety.md.
+    evidence: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:84
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Robotics (Робототехника)'
+    relation: part_of
+    note_en: Module 05 lesson 02 of the Robotics course repository.
+    note_ru: Урок 02 модуля 05 репозитория курса «Робототехника».
+  open_questions_en:
+  - The lesson names REF-004/005/006/008 by code; whether it reproduces them correctly is not checked.
+  - The prior lesson it continues (navigation stack) is outside this batch.
+  open_questions_ru:
+  - Урок называет REF-004/005/006/008 по коду; верно ли он их воспроизводит, не проверено.
+  - Предыдущий урок (навигационный стек), на который он опирается, вне этой партии.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/robotics/knowledge/safety -> courses/robotics (the document record that
+      holds this file). [assemble-hub] links_internal courses/robotics/knowledge/research -> courses/robotics (the document
+      record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b62

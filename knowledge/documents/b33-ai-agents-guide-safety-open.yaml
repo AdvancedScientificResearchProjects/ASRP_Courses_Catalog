@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b33-ai-agents-guide-safety-open
+  path: courses/ai-agents/guide
+  title_en: 'AI Agents course: safety rules and open questions (guide SAFETY and OPEN; grouped as one document)'
+  title_ru: 'Курс «ИИ-агенты»: правила безопасности и открытые вопросы (SAFETY и OPEN руководства; сгруппированы как один
+    документ)'
+  genre: reference
+  topic: course-ai-agents
+  thesis_en: The course frames safety as a boundary on agent access (secrets, payments, infrastructure, external actions)
+    with editorial rules against guaranteeing results or promising treatment, and openly lists the design decisions still
+    unmade (stack, prerequisites, stop conditions, approval policy).
+  thesis_ru: Курс формулирует безопасность как границу доступа агентов (секреты, платежи, инфраструктура, внешние действия)
+    с редакторскими правилами против гарантий результата и обещаний лечения и открыто перечисляет ещё не принятые решения
+    (стек, предварительные требования, условия остановки, политика одобрения).
+  rests_on:
+  - finding: f-aisaf-frame
+    relation: supports
+  - finding: f-aisaf-no-guarantee
+    relation: supports
+  - finding: f-aisaf-repeated-motif
+    relation: qualifies
+  - finding: f-aiopen-not-stated
+    relation: qualifies
+  - finding: f-aiopen-design
+    relation: qualifies
+  - finding: f-aisaf-lesson-sections
+    relation: supports
+  source_base_en: 'Grouping used: SAFETY.md and OPEN.md are one document. The pages reproduce the course''s own safety notes
+    (Russian original, English translation), the research brief''s safety framing, the school context note and every line
+    of the open-questions file; there are no external studies. No claim about health, abilities or results is made: the rules
+    explicitly forbid guaranteeing a result or promising treatment, though the treatment rule is generic text placed in a
+    technical course. The safety motif is worded as a plan (should become); what the ten Safety sections actually say is outside
+    this batch.'
+  source_base_ru: 'Группировка: SAFETY.md и OPEN.md — один документ. Страницы воспроизводят собственные заметки курса о безопасности
+    (русский оригинал, английский перевод), рамку безопасности из исследовательской записки, файл контекста школы и каждую
+    строку файла открытых вопросов; внешних исследований нет. Заявлений о здоровье, способностях или результатах нет: правила
+    прямо запрещают гарантировать результат и обещать лечение, хотя правило о лечении — типовой текст в техническом курсе.
+    Мотив безопасности сформулирован как план («должен стать»); что именно говорят десять разделов о безопасности, вне этого
+    пакета.'
+  author_en: null
+  series:
+    id: ai-agents-course-hub
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: AI Agents (ai-agents-course)'
+    relation: part_of
+    note_en: Pages of that course repository.
+    note_ru: Страницы этого репозитория курса.
+  open_questions_en:
+  - What do the ten lesson Safety sections say, and do they meet the repeated-motif plan (what is allowed, what is logged,
+    when a human approves, how rollback works)?
+  - Stop conditions are listed as an open question although every lesson has a Safety section; are stop conditions already
+    written there?
+  - 'Why does a technical course carry the body/mind treatment rule: shared template across courses?'
+  open_questions_ru:
+  - Что говорят десять разделов о безопасности в уроках и соответствуют ли они плану повторяющегося мотива (что разрешено,
+    что логируется, когда одобряет человек, как работает откат)?
+  - Условия остановки названы открытым вопросом, хотя в каждом уроке есть раздел о безопасности; написаны ли они уже там?
+  - 'Почему технический курс содержит правило о лечении для практик тела и сознания: общий шаблон для курсов?'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/ai-agents/guide/SAFETY.md'' -> ''courses/ai-agents/guide'': one path per record,
+      no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators).
+      The files read are those of the findings'' locators. [assemble-hub] links_internal to courses/ai-agents/guide dropped:
+      it is inside this record''s own path.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33

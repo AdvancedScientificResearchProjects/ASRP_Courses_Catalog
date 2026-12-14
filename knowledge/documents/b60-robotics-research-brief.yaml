@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-robotics-deep-research-brief
+  path: courses/robotics/knowledge/deep-research/research-brief.md
+  title_en: 'Robotics course: deep-research brief'
+  title_ru: 'Курс «Робототехника»: исследовательская записка deep-research'
+  genre: research-report
+  topic: robotics-course
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  thesis_en: A working brief that proposes a course spine (model, sense, estimate, plan, control, simulate, test, safety case),
+    treats simulation as an integration test and not safety proof, and makes the safety case a core course artifact.
+  thesis_ru: Рабочая записка, предлагающая «позвоночник» курса (модель, восприятие, оценка, планирование, управление, симуляция,
+    тест, safety case), рассматривающая симуляцию как проверку интеграции, а не доказательство безопасности, и делающая safety
+    case центральным артефактом курса.
+  rests_on:
+  - finding: f-robbrief-systems-loop
+    relation: supports
+  - finding: f-robbrief-sim-validates-integration
+    relation: supports
+  - finding: f-robbrief-safety-artifact
+    relation: supports
+  - finding: f-robbrief-spine-table
+    relation: supports
+  - finding: f-robbrief-no-magic-map
+    relation: supports
+  - finding: f-robbrief-layers-separate
+    relation: supports
+  - finding: f-robbrief-no-legal-claims
+    relation: supports
+  - finding: f-robbrief-modest-claims
+    relation: supports
+  - finding: f-robbrief-distro-open
+    relation: supports
+  source_base_en: 'Recommendations rest on the course authors'' own judgement plus named works from the sources index (ROS
+    2 paper and docs, SLAM papers, datasets, ISO and NIST guidance); the brief names them by topic or author without links,
+    so they are matched to the course source index (probable). No claim about health or personal results. It is even-handed
+    about limits: simulation, ISO standards and datasets are all given explicit cautions.'
+  source_base_ru: 'Рекомендации опираются на собственное суждение авторов курса и названные работы из индекса источников (статья
+    и документация ROS 2, работы по SLAM, датасеты, руководства ISO и NIST); записка называет их по теме или автору без ссылок,
+    поэтому они сопоставлены с индексом источников курса (probable). Утверждений о здоровье или личных результатах нет. Записка
+    сдержанна в оценках: для симуляции, стандартов ISO и датасетов даны явные оговорки.'
+  links_internal:
+  - document: courses/robotics
+    relation: related
+    note_en: 'Same folder: sources.yaml, school context and open questions.'
+    note_ru: 'Та же папка: sources.yaml, контекст школы и открытые вопросы.'
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Robotics (Робототехника)'
+    relation: part_of
+    note_en: Document belongs to the Robotics course repository.
+    note_ru: Документ относится к репозиторию курса «Робототехника».
+  open_questions_en:
+  - 'No research-hub claim is linked: the research catalog holds no robotics study.'
+  - The brief is a plan for the lessons; it is not stated whether the proposed course moves have been written.
+  - Time-dependent statements about ROS 2 distros (mid-2026) need rechecking against the current release pages.
+  open_questions_ru:
+  - 'Связь с утверждениями исследовательского хаба не установлена: в каталоге нет исследований по робототехнике.'
+  - Записка — план для уроков; не сказано, написаны ли предложенные ходы.
+  - Утверждения о дистрибутивах ROS 2 (середина 2026) зависят от даты и требуют перепроверки по актуальным страницам релизов.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/robotics/knowledge/deep-research -> courses/robotics (the document record
+      that holds this file). [assemble-hub] links_internal courses/robotics/modules -> courses/robotics (the document record
+      that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b60

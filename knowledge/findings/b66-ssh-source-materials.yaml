@@ -1,0 +1,197 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-sm-four-layers
+  claim_en: 'The internal source map names four planned layers: school SSH/GDB lab stands, school safe-debugging checklists,
+    media IoT/ICS incident cases, and media Linux hardening explainers.'
+  claim_ru: 'Внутренняя карта источников называет четыре запланированных слоя: школьные лабораторные стенды SSH/GDB, школьные
+    чеклисты безопасной отладки, медийные кейсы инцидентов IoT/ICS, медийные объяснители по hardening Linux.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/README.md:7
+    quote: Лабораторные стенды SSH/GDB
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/README.md:8
+    quote: Чеклисты безопасной отладки
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/README.md:9
+    quote: Кейсы IoT/ICS инцидентов
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/README.md:10
+    quote: Объяснители про hardening Linux
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim calls the four rows 'planned layers'; the README (lines 5-10) states no status. The word 'planned' is
+      the writer's inference (the sibling finding f-b66-sm-planned discloses it as a reading, this one does not).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sm-planned
+  claim_en: The use column is written as to-do verbs (collect lab scenarios, turn practices into checklists, select articles),
+    which shows the layers as planned selection, not as finished material; no article of the school or media corners is named.
+  claim_ru: 'Колонка use написана глаголами-задачами (собрать сценарии, перевести практики в чеклисты, отобрать статьи): слои
+    показаны как запланированный отбор, а не готовый материал; ни одна статья школы или медиа не названа.'
+  type: observation
+  polarity: positive
+  scope_en: '"Planned" is read from the verbs; the file states no status.'
+  scope_ru: «Запланировано» выведено из глаголов; статус в файле не указан.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:2
+    quote: Собрать учебные сценарии доступа, ошибок авторизации, падений процесса и восстановления доступа.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:3
+    quote: Перевести практики в пошаговые checklists для занятий и ревью.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:5
+    quote: Отобрать статьи с практической диагностикой и без exploit-first подачи.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Reading 'planned' from to-do verbs is disclosed in scope as the writer's interpretation; the file states no status.
+      Kept stated, not proven.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sm-no-attack
+  claim_en: Media incident cases are to be used as context for threats, not as attack instructions; hardening explainers are
+    to be picked without an exploit-first presentation.
+  claim_ru: Медийные кейсы инцидентов использовать как контекст угроз, а не как инструкцию атаки; объяснители по hardening
+    отбирать без exploit-first подачи.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:4
+    quote: Использовать как контекст для угроз, не как инструкцию атаки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sm-tsv-matches
+  claim_en: The TSV carries the same four rows (SRC-001 to SRC-004) in table form.
+  claim_ru: TSV содержит те же четыре строки (SRC-001 … SRC-004) в табличном виде.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:2
+    quote: SRC-001
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/source-materials/course-source-map.tsv:5
+    quote: SRC-004
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

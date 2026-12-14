@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b46-comm-m05-l01
+  path: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Communication Protocols, module 5, lesson 1: Schema, timestamps, units and data quality (content.md and lesson.yaml;
+    one document)'
+  title_ru: 'Протоколы связи, модуль 5, урок 1: Schema, timestamps, units и data quality (content.md и lesson.yaml; один документ)'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: 'A draft lesson that teaches telemetry data as a contract: a fixed schema, units as part of the type, correct
+    clocks and quality flags, so that data stay trustworthy; the practice is one contract table with a range-check.'
+  thesis_ru: 'Черновик урока о телеметрии как о контракте: фиксированная схема, единицы как часть типа, правильные часы и
+    флаги качества, чтобы данные оставались достоверными; практика — одна таблица-контракт с range-check.'
+  rests_on:
+  - finding: f-b46l1-status-draft
+    relation: supports
+  - finding: f-b46l1-schema-contract
+    relation: supports
+  - finding: f-b46l1-units-rule
+    relation: supports
+  - finding: f-b46l1-mars-orbiter
+    relation: supports
+  - finding: f-b46l1-time-rule
+    relation: supports
+  - finding: f-b46l1-quality-flags
+    relation: supports
+  - finding: f-b46l1-practice-range-check
+    relation: supports
+  - finding: f-b46l1-own-systems-boundary
+    relation: qualifies
+  - finding: f-b46l1-outcome-ability
+    relation: qualifies
+  source_base_en: 'Engineering teaching, with register ids on standards and documentation (REF-003 CBOR, REF-005 OPC UA, REF-007
+    OpenTelemetry, REF-008 Wireshark); the Mars Climate Orbiter story, NTP/PTP accuracy and the clock distinction carry no
+    reference. Rules of practice are the course author''s own. No health or ability claim beyond the generic result "the learner
+    can design ..."; the lesson states its safety boundary. Standards, products and prices: no price.'
+  source_base_ru: Инженерное учение с номерами реестра на стандарты и документацию (REF-003 CBOR, REF-005 OPC UA, REF-007
+    OpenTelemetry, REF-008 Wireshark); история Mars Climate Orbiter, точность NTP/PTP и различие часов без ссылок. Правила
+    практики — собственные у автора курса. Утверждений о здоровье или способностях, кроме общего результата «ученик умеет
+    проектировать…», нет; граница безопасности заявлена. Цен нет.
+  links_internal:
+  - document: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion
+    relation: continues
+    note_en: The next lesson builds on this one (it says so at its line 5).
+    note_ru: Следующий урок строится на этом (говорит об этом в строке 5).
+    evidence: 'thematic (evidence line outside both records: lesson 02 content.md:5)'
+  - document: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways
+    relation: related
+    note_en: Both name OPC UA information modelling.
+    note_ru: Оба называют информационное моделирование OPC UA.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Communication Protocols and Telemetry (courses/communication-protocols)'
+    relation: part_of
+    note_en: A lesson of module 5.
+    note_ru: Урок модуля 5.
+  - target: 'hub doc: courses/communication-protocols/knowledge/safety/communication-protocols-telemetry-course-safety.md'
+    relation: cites
+    note_en: The lesson links this safety file (line 38).
+    note_ru: Урок ссылается на этот файл безопасности (строка 38).
+  open_questions_en:
+  - Do REF-003, REF-005, REF-007 support the exact statements they are attached to? The register gives only titles; the works
+    were not opened.
+  - Is the Mars Climate Orbiter account (units pound-force seconds versus newton seconds) as the lesson tells it? Identified
+    from background knowledge only.
+  open_questions_ru:
+  - Подтверждают ли REF-003, REF-005, REF-007 именно те утверждения, к которым привязаны? Реестр даёт только названия; работы
+    не открывались.
+  - Верен ли рассказ о Mars Climate Orbiter (фунт-сила-секунда против ньютон-секунды)? Опознано только по общим знаниям.
+  origin: agent:2026-12-13:run-courses-hub-b46
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal evidence ''lesson 02 content.md:5'' lies outside this and the linked record; kept
+      as text under thematic.'

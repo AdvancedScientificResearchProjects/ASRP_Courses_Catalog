@@ -1,0 +1,66 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-research-references
+  path: courses/security-ssh-debugging/knowledge/research
+  author_en: null
+  series: null
+  title_en: 'Security, SSH and debugging course: research references (README, Markdown table, TSV)'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: research references (README, таблица Markdown, TSV)'
+  genre: reference
+  topic: security-ssh-debugging-course
+  thesis_en: A first list of eight external references for the course (NIST, OpenSSH, GDB, CISA, OWASP, strace, coredumpctl),
+    each with a use and a caution, and a rule not to move any claim into a lesson without checking context, evidence level
+    and caution.
+  thesis_ru: Первичный список из восьми внешних ссылок курса (NIST, OpenSSH, GDB, CISA, OWASP, strace, coredumpctl), у каждой
+    — применение и предостережение, и правило не переносить claim в урок без проверки контекста, уровня доказательности и
+    caution.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-rr-eight-refs
+    relation: supports
+  - finding: f-b66-rr-use-rule
+    relation: supports
+  - finding: f-b66-rr-industrial-caution
+    relation: qualifies
+  - finding: f-b66-rr-tool-cautions
+    relation: qualifies
+  source_base_en: A bibliography without any claims of its own beyond use and caution notes. Titles and links are printed;
+    no work was opened. Three files (README, .md, .tsv) carry one list; the grouping used here is one document for all three.
+  source_base_ru: Библиография без собственных утверждений, кроме заметок об использовании и предостережений. Названия и ссылки
+    напечатаны; работы не открывались. Один список лежит в трёх файлах (README, .md, .tsv); здесь они записаны одним документом.
+  links_internal:
+  - document: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+    relation: continues
+    note_en: Superseded in scope by the 42-source index, which extends this list.
+    note_ru: Охват расширен индексом из 42 источников, который продолжает этот список.
+    evidence: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:732
+  - document: courses/security-ssh-debugging/knowledge/source-materials
+    relation: related
+    note_en: Source-materials README points lessons to this folder for verifiable publications.
+    note_ru: README source-materials направляет уроки в эту папку за проверяемыми публикациями.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - The Markdown table indents its first two lines (a template artefact); no content difference was found between the .md
+    and .tsv rows.
+  open_questions_ru:
+  - Первые две строки таблицы Markdown с отступом (артефакт шаблона); различий по содержанию между строками .md и .tsv не
+    найдено.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.md''
+      -> ''courses/security-ssh-debugging/knowledge/research'': one path per record, no duplicate paths (K2), and every quoted
+      file of the record lies inside a document of the corner (K3 self locators). The files read are those of the findings''
+      locators. [assemble-hub] links_internal courses/security-ssh-debugging/knowledge/source-materials/README.md -> courses/security-ssh-debugging/knowledge/source-materials
+      (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

@@ -1,0 +1,57 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b47
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models: {}
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/embedded-systems (assignments, exams, guide, knowledge layer; batch b47)
+  sha256: null
+outputs:
+- path: knowledge/findings/b47-es-guide-and-exams.yaml
+  sha256: null
+counts:
+  findings_checked: 69
+  passed: 63
+  failed: 6
+  promoted_core: 0
+documents:
+- path: courses/embedded-systems (assignments, exams, guide, knowledge layer; batch b47)
+  findings_checked: 69
+  passed: 63
+  failed: 6
+  failed_ids:
+  - f-esgv-registry-uneven
+  - f-esgo-rtos-policy
+  - f-esgo-target-board
+  - f-eskl-internal-materials-thin
+  - f-esgs-module-descriptions-placeholder
+  - f-esgs-module-list-extra
+  promoted_core: 0
+  notes_en: 'Quotes verbatim at their locators (quote_check mechanical: 134 quotes, 0 text errors). 63 of 69 pass; own-text
+    passes are set proven (the document says this), study-text passes stay stated. Failed (record_status open, removed from
+    rests_on): f-esgv-registry-uneven and f-esgo-rtos-policy (typed internal-inconsistency, but the documents never call the
+    counts or the RTOS rows contradictory: writer''s inference); f-esgo-target-board and f-eskl-internal-materials-thin (quotes
+    right, scope says labs are ''not yet written'', the text says only ''cannot be finalised'' or ''not available in the inspected
+    files''); f-esgs-module-descriptions-placeholder (module.yaml also carries an outputs list; ''no statement of module goals''
+    is not in the guide); f-esgs-module-list-extra (''beyond generic embedded topics'' is the writer''s characterisation).
+    The five ''no-effect-claims'' absence findings were checked against the whole of each file: no claim about health, abilities
+    or results appears, and the course states no effect; they pass as statements about the files read. Counts recomputed and
+    correct: 52 lessons (11 modules of 2, plus 8, 5, 10, 7), 709 Mermaid blocks (702 under modules/ plus 7) in 177 files,
+    grading weights 20/25/30/25 and exam weights 35/25/20/20 (both sum to 100). Honest limits recorded by the course and kept:
+    eight undecided design choices dated 2026-06-28, empty remote_id, the three registries. Not opened (named sources, study-text
+    stays stated): the course safety file, SECURITY.md, the registry files. Note for the coordinator: the document thesis
+    of b47-es-knowledge-layer says ''no concrete board labs yet''; the text says none were available in the inspected files.
+    No personal data, prices, contract terms or student data recorded (percent values are grading weights; course and page
+    ids are not personal data). The writer-stage quote_check rule ''writer may only set stated/open'' now fires on proven
+    findings by design.'
+  notes_ru: 'Цитаты дословны (134 цитаты, ошибок текста 0). Проверено 69 findings, прошли 63, не прошли 6. Findings с basis
+    own-text, прошедшие проверку, получили proven (документ так говорит), study-text остаются stated. Не прошли (record_status
+    open, убраны из rests_on): f-esgv-registry-uneven и f-esgo-rtos-policy (тип internal-inconsistency не подтверждён текстом:
+    вывод автора записи); f-esgo-target-board и f-eskl-internal-materials-thin (scope говорит «ещё не написано», в тексте
+    только «нельзя финализировать» и «не было доступно в просмотренных файлах»); f-esgs-module-descriptions-placeholder (в
+    module.yaml есть список outputs, утверждения про цели модулей в руководстве нет); f-esgs-module-list-extra (характеристика
+    автора записи). Находки об отсутствии заявлений об эффектах проверены по целым файлам: заявлений о здоровье, способностях
+    или результатах нет. Персональных данных, цен и данных студентов нет (проценты — веса оценивания). Детали на английском.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

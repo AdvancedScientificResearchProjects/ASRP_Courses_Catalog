@@ -1,0 +1,97 @@
+run_id: run-courses-hub-ver-b13
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/knowledge/author-voice/README.md
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-platform-contract.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/evidence-ladder.md
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/entities.tsv (kb registers group)
+  findings_checked: 16
+  passed: 15
+  failed: 1
+  failed_ids:
+  - f-b13-kb-registers-videos-list
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-readiness.tsv (readiness and backlog group)
+  findings_checked: 22
+  passed: 20
+  failed: 2
+  failed_ids:
+  - f-b13-readiness-backlog-altered-states-safety
+  - f-b13-readiness-backlog-backlog-purpose
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-development-roadmap-zero-to-operator.md
+  findings_checked: 20
+  passed: 18
+  failed: 2
+  failed_ids:
+  - f-b13-roadmap-zero-to-operator-m4-no-diagnosis
+  - f-b13-roadmap-zero-to-operator-m6-no-past-change
+  promoted_core: 0
+notes: 'All 120 quotes stand at their locators (quote_check.py: 95 findings, 0 errors) and each was read in context. Counts
+  were recomputed from the TSV files: entities 215 (160/20/16/15/4), claim and concept tags, practices, videos 16 and 17 h
+  37 min, readiness 33 units with ready 19, partial 10, weak 4; all correct. 90 passed; own-text and own-data findings set
+  to proven = the document says or reports this (no external check, no course content read); study-text stay stated. Weak-quote
+  notes on passed findings (claim true to the text, quote shows only part): f-b13-platform-contract-hierarchy (quote is the
+  tree node line), f-b13-platform-contract-no-peer-entities (second clause on the next line), f-b13-author-voice-corpus-snapshot
+  (quotes cover 3 of 6 figures; 55/55/6 are in lines 15, 16, 18), the registers counts (header-line quotes). f-b13-kb-registers-quote-bank-science-claim:
+  the scope sentence that the lecturer is the course author is not shown by the quote-bank file. Trailing absence qualifiers
+  (no price, no evidence given, no measured outcome, publish status not stated) were accepted where the short document plainly
+  lacks the item. No personal data, prices, student data or contract terms recorded: the backlog and the video list name private
+  persons (a first name, an interviewee), none appears in any finding; the activity profile mentions a price/donation line
+  and the finding records only that one exists. Core candidates not promoted (K12 needs falsifiability fields); failed ids
+  are not in any rests_on. Document records stay semantic pending for the assembler. Failed reasons — f-b13-kb-registers-videos-list:
+  K20: basis own-data but evidence leans on recorded source b13-esx-author-video-lectures; should be study-text with that
+  source (then not proven). The counts (11 + 4 + 1) and the 17 h 37 min total were recomputed from videos.tsv and are correct.
+  f-b13-readiness-backlog-altered-states-safety: The claim attaches CLAIM-013 to both units as required context. In the file
+  only M7-U3 lists CLAIM-013; M8-U3 lists SAFETY-altered-states, not CLAIM-013. The rest (M7-U3 ready with a non-empty missing
+  column) is correct. f-b13-readiness-backlog-backlog-purpose: The text says the notes are "from Misha''s notes" (a first
+  name) and "from the review"; nothing says they are the course author''s notes. The claim ''author''s notes'' is the writer''s
+  identification, not the text''s. The quote also covers only the first sentence. f-b13-roadmap-zero-to-operator-m4-no-diagnosis:
+  The roadmap text only says to remove medical-diagnosis wording; the claim adds that the current lesson text contains it.
+  That is an inference about an unread lesson, not a statement of the document. f-b13-roadmap-zero-to-operator-m6-no-past-change:
+  The roadmap text only says not to promise changing the past; the claim adds that the lessons touch a ''water as past'' model
+  that could be read as a promise. That is an inference about unread lessons.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b13-author-voice.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-platform-contract.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-evidence-ladder.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-kb-registers.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-readiness-backlog.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-roadmap-zero-to-operator.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b13-author-voice.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-platform-contract.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-evidence-ladder.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-kb-registers.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-readiness-backlog.yaml
+  sha256: n/a
+- path: knowledge/findings/b13-roadmap-zero-to-operator.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

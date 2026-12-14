@@ -1,0 +1,355 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-extsrc-no-evaluation
+  claim_en: The sources page says its counts are computed from the files at build time and that the passport does not evaluate
+    the sources.
+  claim_ru: Страница источников говорит, что числа вычисляются из файлов при сборке и что паспорт источники не оценивает.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/SOURCES.md:11
+    quote: The registry's counts are computed from the files at build time; the passport does not evaluate the sources.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-registry-160
+  claim_en: The research registry knowledge/research/catalog/sources.tsv is described as having 160 rows.
+  claim_ru: Реестр исследований knowledge/research/catalog/sources.tsv описан как содержащий 160 строк.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: '[`knowledge/research/catalog/sources.tsv`](../knowledge/research/catalog/sources.tsv) — <!--n:n_sources-->160<!--/n-->
+      rows.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-status-counts
+  claim_en: By the registry's status column, 144 rows are 'verified', 9 'lead', 4 'redirects', 2 'low_priority' and 1 'broken'.
+  claim_ru: По колонке status реестра 144 строки «verified», 9 «lead», 4 «redirects», 2 «low_priority» и 1 «broken».
+  type: observation
+  polarity: positive
+  scope_en: '''verified'' is the registry''s own label; what was verified, and by whom, is not stated on the page.'
+  scope_ru: «verified» — собственная метка реестра; что и кем проверено, на странице не сказано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'Column `status`: verified: 144, lead: 9, redirects: 4, low_priority: 2, broken: 1.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-tier-labels
+  claim_en: The registry's evidence_tier column (its own labels) counts peer_reviewed 51 and peer 26 among its tiers, alongside
+    institutional 15, archives, media, critical_media 3, critical_reference 1 and popular_claim 2.
+  claim_ru: Колонка evidence_tier реестра (собственные метки) насчитывает peer_reviewed 51 и peer 26 наряду с institutional
+    15, архивами, медиа, critical_media 3, critical_reference 1 и popular_claim 2.
+  type: observation
+  polarity: positive
+  scope_en: Tier labels are the registry's own; the guide does not check them against the cited works.
+  scope_ru: Метки уровней — собственные у реестра; руководство не сверяет их с цитируемыми работами.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'Column `evidence_tier` (the file''s own labels): peer_reviewed: 51, peer: 26, institutional: 15'
+    relation: supports
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'critical_media: 3, popular_reference: 3'
+    relation: supports
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'popular_claim: 2'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-includes-critical
+  claim_en: The registry counts critical sources too (critical_media and critical_reference tiers), not only supportive ones.
+  claim_ru: Реестр учитывает и критические источники (уровни critical_media и critical_reference), а не только подтверждающие.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'critical_media: 3'
+    relation: supports
+  - source: ext-research-registry
+    locator: courses/extrasensory/guide/SOURCES.md:17
+    quote: 'critical_reference: 1'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-eight-areas
+  claim_en: 'The guide lists eight research-area folders: remote viewing and Stargate, presentiment and precognition, PEAR
+    random-number psychokinesis, police psychics, biofield and medical intuition, ESP with Zener and ganzfeld, IONS and Radin
+    index, and historical psychical research.'
+  claim_ru: 'Руководство перечисляет восемь папок областей исследований: дистанционное видение и Stargate, предчувствие и
+    предвидение, PEAR (психокинез на генераторах случайных чисел), полицейские экстрасенсы, биополе и медицинская интуиция,
+    ESP с картами Зенера и ганцфельд, IONS и индекс Радина, историческое психическое исследование.'
+  type: observation
+  polarity: positive
+  scope_en: Only folder names are shown; the page does not say what the folders conclude.
+  scope_ru: Показаны только названия папок; что в них заключено, страница не говорит.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ext-research-areas
+    locator: courses/extrasensory/guide/SOURCES.md:22
+    quote: '[`knowledge/research/areas/01-remote-viewing-stargate/`]'
+    relation: supports
+  - source: ext-research-areas
+    locator: courses/extrasensory/guide/SOURCES.md:26
+    quote: '[`knowledge/research/areas/05-biofield-medical-intuition/`]'
+    relation: supports
+  - source: ext-research-areas
+    locator: courses/extrasensory/guide/SOURCES.md:29
+    quote: '[`knowledge/research/areas/08-historical-psychical-research/`]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-biofield-area
+  claim_en: One research area is named biofield and medical intuition, the area closest to health claims; the page gives only
+    the folder name and no finding.
+  claim_ru: Одна область названа «биополе и медицинская интуиция» — ближайшая к заявлениям о здоровье; страница даёт только
+    название папки, без выводов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ext-research-areas
+    locator: courses/extrasensory/guide/SOURCES.md:26
+    quote: 05-biofield-medical-intuition
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim that the area is "closest to health claims" is not in the text; the page prints only the folder name
+      05-biofield-medical-intuition and says nothing about health claims.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extsrc-video-inventory
+  claim_en: The guide points to knowledge/videos.tsv as the video inventory with 16 rows.
+  claim_ru: Руководство указывает на knowledge/videos.tsv как реестр видео из 16 строк.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/SOURCES.md:18
+    quote: '[`knowledge/videos.tsv`](../knowledge/videos.tsv) — video inventory (<!--n:n_videos-->16<!--/n--> rows)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11

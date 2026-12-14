@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-sshc-readme-passport
+  path: courses/security-ssh-debugging
+  title_en: 'Security, SSH and Debugging course: passport README with course.yaml and arcanum.yaml'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: паспорт README вместе с course.yaml и arcanum.yaml'
+  genre: reference
+  topic: course-security-ssh-debugging
+  thesis_en: A draft, unpublished technical course on safe remote access, SSH and debugging of Linux/embedded systems, five
+    modules and ten lessons; its passport states a permission boundary and a rule not to promise results, and leaves audience,
+    level, prerequisites and evidence class unstated.
+  thesis_ru: 'Черновой неопубликованный технический курс по безопасному удалённому доступу, SSH и отладке Linux/embedded-систем:
+    пять модулей, десять уроков; паспорт задаёт границу разрешённого и правило не обещать результатов, а аудиторию, уровень,
+    предпосылки и класс доказательности не указывает.'
+  rests_on:
+  - finding: f-sshc-goal
+    relation: supports
+  - finding: f-sshc-draft-status
+    relation: supports
+  - finding: f-sshc-unpublished
+    relation: supports
+  - finding: f-sshc-structure-counts
+    relation: supports
+  - finding: f-sshc-boundary
+    relation: supports
+  - finding: f-sshc-no-result-promise
+    relation: supports
+  - finding: f-sshc-not-stated
+    relation: qualifies
+  - finding: f-sshc-stub-descriptions
+    relation: qualifies
+  source_base_en: 'The passport is the course''s own description: it copies titles from YAML files and quotes the safety file,
+    the research brief and the previous README with path and line. No study is retold. A strength: it says openly what the
+    repository does not state and counts its sources from the files. A limit: module and lesson descriptions are placeholders
+    that repeat the titles, and the lesson texts are not in this batch.'
+  source_base_ru: 'Паспорт — собственное описание курса: названия берутся из YAML, а файл безопасности, исследовательский
+    бриф и прежний README цитируются с путём и строкой. Исследования не пересказываются. Сильная сторона: паспорт прямо говорит,
+    чего репозиторий не указывает, и считает источники по файлам. Предел: описания модулей и уроков — заглушки, повторяющие
+    названия, а тексты уроков в эту партию не входят.'
+  author_en: null
+  series:
+    id: security-ssh-debugging-guide
+    part: 1
+    of: 8
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging/guide
+    relation: related
+    note_en: The guide index lists the detail pages behind this passport.
+    note_ru: Индекс руководства перечисляет страницы, стоящие за этим паспортом.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/guide/SAFETY.md
+    relation: repeats_idea
+    note_en: The boundary, editorial rules and stop rules are repeated on the safety page.
+    note_ru: Граница, редакторские правила и правила остановки повторены на странице о безопасности.
+    evidence: README.md:157
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Passport of that course repository.
+    note_ru: Паспорт этого репозитория курса.
+  open_questions_en:
+  - Do the ten lesson texts match the stated goal and the editorial rules? They are outside this batch.
+  - Will the placeholder module and lesson descriptions be written before publication?
+  - Who is the target audience and what is the prerequisite level?
+  open_questions_ru:
+  - Соответствуют ли десять текстов уроков заявленной цели и редакторским правилам? Они вне этой партии.
+  - Будут ли описания модулей и уроков-заглушки написаны до публикации?
+  - Кто целевая аудитория и каков уровень предпосылок?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/README.md'' -> ''courses/security-ssh-debugging'': one path
+      per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self
+      locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/guide/README.md
+      -> courses/security-ssh-debugging/guide (the document record that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

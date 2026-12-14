@@ -1,0 +1,536 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b42-mod-five-modules-two-lessons
+  claim_en: 'The modules README lists five modules of two lessons each: physiology and baseline; safety and contraindications;
+    slow breathing and rhythm; HRV and biofeedback; integration and practice.'
+  claim_ru: 'README модулей перечисляет пять модулей по два урока: физиология и baseline; safety и противопоказания; медленное
+    дыхание и ритм; HRV и biofeedback; интеграция и практика.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/README.md:7
+    quote: '| 1 | [Физиология и baseline](01-physiology-baseline/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/README.md:10
+    quote: '| 4 | [HRV и biofeedback](04-hrv-biofeedback/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/README.md:11
+    quote: '| 5 | [Интеграция и практика](05-integration-practice/) | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-called-published-structure
+  claim_en: 'The README calls this the ''published structure'' of the course, but every module and lesson file in this batch
+    carries status: draft and an empty remote_id, and the school-context file says no live export was pulled; the word ''published''
+    therefore describes the layout, not a published course.'
+  claim_ru: 'README называет это «публикуемой структурой» курса, но в каждом файле модуля и урока этого батча стоит status:
+    draft и пустой remote_id, а файл school-context говорит, что живой экспорт не выгружался; слово «публикуемая» описывает
+    раскладку, а не опубликованный курс.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: '''Публикуемая'' may mean ''to be published''; the wording is ambiguous.'
+  scope_ru: «Публикуемая» может означать «подлежащая публикации»; формулировка двусмысленна.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/README.md:3
+    quote: Публикуемая структура курса
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'README says "Публикуемая структура" (publishable/to-be-published structure); files are status: draft. The text
+      shows no contradiction, and the concluding reading of the word is the writer''s, not the document''s.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-m1-draft
+  claim_en: 'Module 1 (physiology and baseline) and both of its lessons are marked status: draft in their YAML files.'
+  claim_ru: 'Модуль 1 (физиология и baseline) и оба его урока помечены status: draft в YAML-файлах.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/lessons/01-dyhanie-co2-o2-autonomic-nervous-system/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/lessons/02-baseline-journal-chastota-samochuvstvie-kontekst/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-m2-draft
+  claim_en: 'Module 2 (safety and contraindications) and both of its lessons are marked status: draft.'
+  claim_ru: 'Модуль 2 (safety и противопоказания) и оба его урока помечены status: draft.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/lessons/01-red-flags-stop-rules-i-myagkiy-start/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/lessons/02-giperventilyatsiya-zaderzhki-i-pochemu-intensity-ne-tsel/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-m3-draft
+  claim_en: 'Module 3 (slow breathing and rhythm) and its first lesson are marked status: draft; the module file lists two
+    lessons, the second (paced breathing) is outside this batch.'
+  claim_ru: 'Модуль 3 (медленное дыхание и ритм) и его первый урок помечены status: draft; файл модуля перечисляет два урока,
+    второй (paced breathing) вне этого батча.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/lessons/01-nasal-diaphragmatic-breathing-kak-navyk-vnimaniya/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/module.yaml:19
+    quote: 'path: lessons/02-paced-breathing-cadence-comfort-adaptation/content.md'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-modules-not-on-platform
+  claim_en: All three module files and all lesson files of this batch have an empty remote_id, which marks them as not linked
+    to a platform record; this matches the school-context statement that no live export is present.
+  claim_ru: Во всех трёх файлах модулей и во всех файлах уроков этого батча remote_id пуст, то есть они не связаны с записью
+    на платформе; это согласуется с утверждением school-context об отсутствии живого экспорта.
+  type: observation
+  polarity: negative
+  scope_en: Reading of an empty field; the meaning of remote_id is inferred from its name.
+  scope_ru: Прочтение пустого поля; смысл remote_id выведен из названия.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-goal-generic-all-modules
+  claim_en: 'The ''Goal'' paragraph of modules 1, 2 and 3 is the same generic text: to give the learner a working map of the
+    topic, basic terminology and verifiable practical actions; no module has its own written goal.'
+  claim_ru: 'Абзац «Цель» в модулях 1, 2 и 3 — один и тот же общий текст: дать ученику рабочую карту темы, базовую терминологию
+    и проверяемые практические действия; собственной цели у модуля нет.'
+  type: observation
+  polarity: negative
+  scope_en: Module-specific aims exist only in the lesson texts and the research brief.
+  scope_ru: Цели модулей есть только в текстах уроков и в research brief.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-result-engineering-journal
+  claim_en: The generic 'Result' paragraph says that after the module the learner can explain the topic's key limits, do a
+    minimal practice and record the result in an 'engineering/research journal', wording that fits the technical courses more
+    than a breathing course.
+  claim_ru: Общий абзац «Результат» говорит, что после модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать результат в «инженерном/исследовательском журнале» — формулировка, подходящая техническим
+    курсам больше, чем курсу о дыхании.
+  type: observation
+  polarity: negative
+  scope_en: The only stated result is a learning output (explain, practise, record); no effect on health or ability is claimed.
+  scope_ru: Единственный заявленный результат — учебный (объяснить, выполнить, записать); эффекта на здоровье или способности
+    не заявлено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/content.md:11
+    quote: зафиксировать результат в инженерном/исследовательском журнале.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-description-placeholder
+  claim_en: 'Module descriptions in the YAML are placeholders (''Модуль курса: <title>'', lesson: ''Урок: <title>'') and add
+    no information beyond the title.'
+  claim_ru: 'Описания модулей в YAML — заглушки («Модуль курса: <название>», урок: «Урок: <название>») и не добавляют информации
+    сверх названия.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/module.yaml:7
+    quote: 'description: "Модуль курса: Физиология и baseline"'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/lessons/01-dyhanie-co2-o2-autonomic-nervous-system/lesson.yaml:7
+    quote: 'description: "Урок: Дыхание, CO2/O2, autonomic nervous system"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-source-guidance
+  claim_en: Each module's 'Source Guidance' tells writers to use the source-materials folder for the author's and media frame
+    and the research folder for verifiable publications, standards and documentation.
+  claim_ru: «Source Guidance» каждого модуля велит использовать папку source-materials для авторской и медийной рамки, а папку
+    research — для проверяемых публикаций, стандартов и документации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/01-physiology-baseline/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-mod-readme-lesson-lists
+  claim_en: The module READMEs of modules 1, 2 and 3 list their lessons with titles in mixed Russian and English (for example
+    'Red flags, stop rules и мягкий старт'); the lesson folder names are transliterated Russian slugs.
+  claim_ru: README модулей 1, 2 и 3 перечисляют уроки с названиями на смеси русского и английского (например «Red flags, stop
+    rules и мягкий старт»); имена папок уроков — транслитерированные русские слаги.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/02-safety-screening/README.md:7
+    quote: Red flags, stop rules и мягкий старт
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/03-slow-breathing/README.md:7
+    quote: Nasal/diaphragmatic breathing как навык внимания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42

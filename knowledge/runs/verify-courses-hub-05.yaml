@@ -1,0 +1,23 @@
+run_id: verify-courses-hub-05
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/OWNER_NOTES_RECONCILIATION.md
+  findings_checked: 44
+  passed: 42
+  failed: 2
+  failed_ids:
+  - f-ownernotes-n5-nav-in-published
+  - f-ownernotes-n12-open-after-answer
+  promoted_core: 0
+notes: 'All 126 quotes verbatim at their locators (quote_check 0 errors). Own-text passes set to proven (the document says this); study-text passes stay stated. No personal data, prices or student data recorded; the source text names a private reviewer at line 61 and the findings correctly omit the name (path only: docs/OWNER_NOTES_RECONCILIATION.md:61). Repo spot checks: nav table at extrasensory 00-predanie ru.md:9-17 exists; uap module 01 module.yaml:9 status draft; thread.yaml lists seven languages; course-readiness.tsv exists at courses/extrasensory/knowledge/ (writer open question and course-repo-files source note say not found at the course root: stale, still not at root). Core candidates (not promoted, K12 needs falsifiability fields): f-ownernotes-one-file-two-consumers, f-ownernotes-n10-fork, f-ownernotes-n9-taxonomy-decision, f-ownernotes-n6-readiness-not-covered, f-ownernotes-n1-legacy-three-copies, f-ownernotes-n12-schema-forbids. Counts (398, 1044, 52 of 52, 21 of 40) were not recomputed: they are the document retelling.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b05-owner-notes-reconciliation.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b05-owner-notes-reconciliation.yaml
+  sha256: n/a

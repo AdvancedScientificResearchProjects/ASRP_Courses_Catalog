@@ -1,0 +1,596 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b52-m3l2-goal
+  claim_en: 'The lesson uses the Chern-connection apparatus to define curvature: flag curvature K(y, V) and Ricci curvature
+    Ric(y), the Finsler analogues of sectional and Ricci curvature, which depend on direction.'
+  claim_ru: 'Урок использует аппарат связности Черна, чтобы определить кривизну: флаговую кривизну K(y, V) и риччи-кривизну
+    Ric(y), финслеровы аналоги секционной и риччи-кривизны, зависящие от направления.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:5
+    quote: В римановой геометрии есть секционная кривизна и её след — Ricci.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:5
+    quote: '**flag curvature** `K(y,V)` и **Ricci curvature** `Ric(y)`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-riemann-curvature-operator
+  claim_en: The Riemann curvature operator R_y is built directly from the spray coefficients and does not require choosing
+    a connection.
+  claim_ru: Оператор римановой кривизны R_y строится прямо из коэффициентов spray и не требует выбора связности.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:13
+    quote: Этот объект строится прямо из spray и не требует выбора связности [FIN-BAO-CHERN-SHEN-2000].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-flag-curvature
+  claim_en: Flag curvature K(y, V) reduces to the sectional curvature in the Riemannian case, but in general the same tangent
+    plane gives different values for different flagpoles, which is the directionality of curvature.
+  claim_ru: Флаговая кривизна K(y, V) сводится к секционной в римановом случае, но в общем случае одна и та же касательная
+    плоскость даёт разные значения при разном выборе флагштока — «направленность» кривизны.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:17
+    quote: В общем финслеровом случае одна и та же касательная плоскость даёт разные значения при разном выборе флагштока
+    relation: supports
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:17
+    quote: '[FIN-BRYANT-2004-RICCI-FLAG]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-ricci-einstein
+  claim_en: Ric(y) is the trace of R_y, homogeneous of degree 2, equal to the sum of n-1 flag curvatures over an orthonormal
+    set; a metric is Einstein if Ric(y) = (n-1) lambda(x) F^2(y), constant flag curvature being the most rigid special case.
+  claim_ru: Ric(y) — след R_y, однородная степени 2, равна сумме n-1 флаговых кривизн по ортонормированному набору; метрика
+    эйнштейнова, если Ric(y) = (n-1) lambda(x) F^2(y), а постоянная флаговая кривизна — наиболее жёсткий частный случай.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:19
+    quote: След оператора `R_y` даёт скаляр `Ric(y) = Rᵐ_m(y)`
+    relation: supports
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:19
+    quote: Метрику называют **Эйнштейновой**, если
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-bryant-example
+  claim_en: The lesson says Bryant constructed non-Riemannian Finsler metrics of constant positive flag curvature on the 2-sphere,
+    calling it vivid proof of the richness of the problem.
+  claim_ru: Урок говорит, что Брайант построил не римановы финслеровы метрики постоянной положительной флаговой кривизны на
+    2-сфере, называя это наглядным доказательством богатства задачи.
+  type: observation
+  polarity: positive
+  scope_en: The cited register entry is the Bryant survey chapter; whether it contains the construction is not checked here.
+  scope_ru: Цитируемая запись реестра — обзорная глава Брайанта; содержит ли она построение, здесь не проверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:19
+    quote: Брайант построил финслеровы метрики постоянной положительной flag curvature на `S²`, не являющиеся римановыми
+    relation: supports
+  - source: fin-bryant-2004
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:19
+    quote: наглядное доказательство богатства задачи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-berwald
+  claim_en: The Berwald tensor is the third vertical derivative of the spray; if it vanishes, G^i are quadratic, the spray
+    defines an affine connection and the space is Berwald. Locally Minkowski and Riemannian metrics are special cases.
+  claim_ru: Тензор Бервальда — третья вертикальная производная spray; если он равен нулю, G^i квадратичны, spray задаёт аффинную
+    связность и пространство бервальдово. Локально минковские и римановы метрики — частные случаи.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-chern-shen-2005
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:23
+    quote: Если `Bⁱ_{jkl} = 0`, то `Gⁱ` квадратичны по `y`, spray задаёт **аффинную связность**
+    relation: supports
+  - source: fin-chern-shen-2005
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:23
+    quote: Локально минковские и римановы метрики — частные случаи бервальдовых.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-landsberg-hierarchy
+  claim_en: The Landsberg tensor is the horizontal derivative of the Cartan tensor and equals minus F/2 times y contracted
+    with the Berwald tensor, giving the chain Riemannian, Berwald, Landsberg, general Finsler.
+  claim_ru: 'Тензор Ландсберга — горизонтальная производная тензора Картана и равен минус F/2 на свёртку y с тензором Бервальда,
+    что даёт цепочку: римановы, бервальдовы, ландсберговы, общие финслеровы.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:27
+    quote: Эквивалентно `L_{ijk} = −(F/2) y_m Bᵐ_{ijk}` — свёртка тензора Бервальда с `y`
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:30
+    quote: Риманово ⊂ Бервальд ⊂ Ландсберг ⊂ общий Finsler
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-unicorn
+  claim_en: 'The converse inclusion Landsberg in Berwald is called the open unicorn problem: no regular, strongly convex,
+    non-Berwald Landsberg metric has so far been exhibited and their existence is unresolved. The lesson presents it as open,
+    not solved.'
+  claim_ru: 'Обратное включение «Ландсберг в Бервальд» названо открытой «задачей о единорогах»: регулярной, сильно выпуклой,
+    небервальдовой ландсберговой метрики до сих пор не предъявлено, и её существование не решено. Урок подаёт это как открытое,
+    не решённое.'
+  type: observation
+  polarity: negative
+  scope_en: A time-bound statement about the state of the literature ("до сих пор"), taken from a 2001 lecture book as cited;
+    the current state is not checked here.
+  scope_ru: Утверждение о состоянии литературы «до сих пор» по цитируемой книге лекций 2001 года; нынешнее состояние здесь
+    не проверялось.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:31
+    quote: открытая «задача о единорогах» (unicorn problem)
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:31
+    quote: их существование остаётся нерешённым [FIN-SHEN-2001-LECTURES]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-weighted-ricci
+  claim_en: Weighted Ricci curvature, which depends on a choice of measure on M, is named a working tool of modern geometric
+    analysis on Finsler manifolds.
+  claim_ru: Взвешенная риччи-кривизна, учитывающая выбор меры на M, названа рабочим инструментом современного геометрического
+    анализа на финслеровых многообразиях.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-ohta-2022
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:33
+    quote: это рабочий инструмент современного геометрического анализа на финслеровых многообразиях [FIN-OHTA-2022-NONLINEAR-GEOMETRIC-ANALYSIS]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-practice
+  claim_en: 'Practice: show K(y,V) reduces to sectional curvature for Riemannian spray, check Ric(lambda y) = lambda^2 Ric(y),
+    show B = 0 is equivalent to G^i quadratic, and fill a table of statement, class, assumptions and source ID including the
+    unicorn problem.'
+  claim_ru: 'Практика: показать, что K(y,V) для римановой spray сводится к секционной кривизне, проверить Ric(lambda y) =
+    lambda^2 Ric(y), показать, что B = 0 равносильно квадратичности G^i, и заполнить таблицу утверждение/класс/предположения/ID
+    источника, включая проблему единорогов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:37
+    quote: Подставьте римановы `Gⁱ = (1/2)Γⁱ_{jk}(x)yʲyᵏ` в формулу `Rⁱ_k`
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:38
+    quote: 'Проверьте однородность: `y → λy` (`λ>0`) даёт `Ric(λy) = λ² Ric(y)`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-safety
+  claim_en: 'Safety: strict differential geometry; every theorem-like statement goes with assumptions and a source ID; regular
+    and borderline (conic, pseudo-Finsler) cases are to be told apart; the unicorn problem is to be presented as open; Bryant''s
+    constant-curvature examples are not to be carried to speculative physics without a stated source level.'
+  claim_ru: 'Безопасность: строгая дифференциальная геометрия; каждое теоремоподобное утверждение с предположениями и ID источника;
+    регулярные и пограничные (конические, псевдофинслеровы) случаи различать; проблему единорогов подавать как открытую; примеры
+    Брайанта постоянной кривизны не переносить на спекулятивную физику без явного уровня источника.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:44
+    quote: Unicorn-проблему подавайте как открытую, а не решённую
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:44
+    quote: не переносите на спекулятивную физику без явного уровня источника.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-outcome
+  claim_en: 'Stated outcome: the learner can build R_y from the spray and define flag curvature, compute Ricci and recognise
+    the Einstein case, introduce the Berwald and Landsberg tensors and the hierarchy, and formulate the unicorn problem correctly.
+    No assessment is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет построить R_y из spray и определить флаговую кривизну, вычислить риччи и распознать
+    эйнштейнов случай, ввести тензоры Бервальда и Ландсберга и иерархию и корректно сформулировать проблему единорогов. Оценки
+    не показано.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:48
+    quote: 'После урока ученик умеет: построить оператор `R_y` из spray'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/content.md:48
+    quote: и определить flag curvature `K(y,V)` как направленный аналог секционной кривизны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m3l2-draft
+  claim_en: The lesson descriptor has status draft.
+  claim_ru: Дескриптор урока имеет статус draft.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/lessons/02-flag-ricci-berwald-landsberg/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52

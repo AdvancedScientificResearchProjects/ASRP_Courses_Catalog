@@ -1,0 +1,193 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esfig-scope
+  claim_en: 'The page lists every figure of the repository and of the showcase: all 83 Mermaid schemes (153 Mermaid blocks
+    and files, EN and RU counted separately) are redrawn as English and Russian SVG pairs by tools/showcase/build_visuals.py;
+    the original text blocks stay where they were.'
+  claim_ru: 'Страница перечисляет все иллюстрации репозитория и витрины: все 83 схемы Mermaid (153 блока и файла Mermaid,
+    EN и RU считаются отдельно) перерисованы в пары SVG на английском и русском скриптом tools/showcase/build_visuals.py;
+    исходные текстовые блоки остались на месте.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:11
+    quote: All <!--n:n_schemes-->83<!--/n--> Mermaid schemes of the course
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:11
+    quote: are redrawn as English and Russian SVG pairs by `tools/showcase/build_visuals.py`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-esfig-malformed
+  claim_en: Fifteen of the Mermaid schemes have a source whose node ids lack labels in at least one language; they are drawn
+    as the source has them, listed with path and line, and not edited, so their EN and RU twins can differ.
+  claim_ru: У пятнадцати схем Mermaid в источнике узлы без подписей хотя бы в одном языке; они нарисованы как в источнике,
+    перечислены с путём и строкой и не правились, поэтому их EN- и RU-варианты могут различаться.
+  type: observation
+  polarity: negative
+  scope_en: A defect of the course source files that the guide author reports and leaves unfixed on purpose.
+  scope_ru: Дефект исходных файлов курса, о котором автор руководства сообщает и намеренно его не исправляет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:11
+    quote: 15 of them (rows marked "malformed upstream") have a Mermaid source whose node ids lack labels in at least one
+      language
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:11
+    quote: the sources are not edited
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-esfig-generated
+  claim_en: 'Three figures are generated for the showcase: a hero banner (one dot per lesson, one column per module, computed
+    counts), a course map of nine modules, and an evidence ladder redrawn from knowledge/evidence-ladder.md.'
+  claim_ru: 'Три иллюстрации созданы для витрины: баннер (точка на урок, колонка на модуль, посчитанные числа), карта курса
+    из девяти модулей и лестница доказательности, перерисованная из knowledge/evidence-ladder.md.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:19
+    quote: 'Hero banner: one dot per lesson, one column per module, with computed counts (generated illustration)'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:21
+    quote: 'Evidence ladder: six levels (redraw of the table in `knowledge/evidence-ladder.md`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-esfig-lesson-diagrams
+  claim_en: The listed schemes carry teaching-structure titles such as "Visual Map", "University-Style Reading Protocol",
+    "Visual Model" and "Practice Gate"; for example, lesson 3 of module 02 is "Reincarnation, Subpersonalities and Past-Incarnation
+    Allies".
+  claim_ru: Перечисленные схемы имеют названия структуры обучения вроде «Visual Map», «University-Style Reading Protocol»,
+    «Visual Model» и «Practice Gate»; например, урок 3 модуля 02 — «Reincarnation, Subpersonalities and Past-Incarnation Allies».
+  type: observation
+  polarity: positive
+  scope_en: Only titles are recorded; the lesson texts were not read. A "Practice Gate" scheme suggests a safety or readiness
+    gate before practice, but what it says is not recorded here.
+  scope_ru: Записаны только названия; тексты уроков не читались. Схема «Practice Gate» намекает на барьер безопасности или
+    готовности перед практикой, но её содержание здесь не записано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:29
+    quote: University-Style Reading Protocol
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/FIGURES.md:37
+    quote: Reincarnation, Subpersonalities and Past-Incarnation Allies — Practice Gate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10

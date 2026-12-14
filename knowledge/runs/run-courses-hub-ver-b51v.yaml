@@ -1,0 +1,76 @@
+run_id: run-courses-hub-ver-b51v
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/finsler-geometry/README.md
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  promoted_core: 0
+- path: courses/finsler-geometry/guide/EVIDENCE.md
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  promoted_core: 0
+- path: courses/finsler-geometry/knowledge/deep-research/open-questions.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  promoted_core: 0
+- path: courses/finsler-geometry/guide/FIGURES.md
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  failed_ids:
+  - f-fin-show-diagrams-open
+  promoted_core: 0
+- path: courses/finsler-geometry/guide/SOURCES.md
+  findings_checked: 16
+  passed: 14
+  failed: 2
+  failed_ids:
+  - f-fin-src-catalog-count-mismatch
+  - f-fin-src-antonelli-caution
+  promoted_core: 0
+notes: 'Failed: f-fin-src-catalog-count-mismatch: The guide says the 18-entry list is the reference file and links sources.yaml
+  as the machine-readable catalog; sources.yaml does hold 27 entries (checked), but the text never says the two are the same
+  list, and the quoted lines show no count. A difference in size is the writer''s comparison, not a contradiction in the document;
+  internal-inconsistency is not supported. | f-fin-show-diagrams-open: The quotes show diagrams listed as open and "the showcase
+  did not draw them" (FIGURES.md:23) and "generated illustration, not a screenshot" (:19). The clause "decorate, not prove"
+  is not in the text. | f-fin-src-antonelli-caution: The catalogue caution says "Applications need modern verification before
+  course claims". The added "the course does not take the biology or physics applications as established" is the writer''s
+  reading, not stated. || All 123 quotes were opened and match; quote_check shows only cross-document links_internal warnings
+  (other batches not yet assembled). No personal data, prices or student data recorded (the authorship line is described without
+  the name; the student-record note is a rule, not data). Passed own-text findings set to proven meaning "the document says
+  this"; passed study-text stay stated. Core not promoted (checker K12 needs falsifiability fields); core candidates are the
+  rests_on entries of each document. Minor notes on passed items: f-fin-src-spacetime-caution second quote (sources.yaml:240)
+  belongs to the 2011 causal-structure entry, not the 2012 entry named in the evidence source id; f-fin-ev-editorial-position
+  quotes lines 19-20 while the "bounded research context" wording is on line 21; f-fin-src-textbook-cautions includes the
+  Chern survey caution under textbook entries; f-fin-pass-no-effect-claims absence of health or results claims was confirmed
+  by keyword search of README, course.yaml and guide files.'
+prompt_version: knowledge-verify/1.2
+inputs:
+- path: knowledge/_parts/document-b51-finsler-course-passport.yaml
+  sha256: n/a
+- path: knowledge/_parts/document-b51-finsler-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/_parts/document-b51-finsler-open-context.yaml
+  sha256: n/a
+- path: knowledge/_parts/document-b51-finsler-showcase-guide.yaml
+  sha256: n/a
+- path: knowledge/_parts/document-b51-finsler-sources.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b51-finsler-course-passport.yaml
+  sha256: n/a
+- path: knowledge/findings/b51-finsler-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b51-finsler-open-context.yaml
+  sha256: n/a
+- path: knowledge/findings/b51-finsler-showcase-guide.yaml
+  sha256: n/a
+- path: knowledge/findings/b51-finsler-sources.yaml
+  sha256: n/a

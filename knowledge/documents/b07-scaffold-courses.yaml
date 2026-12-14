@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-census-scaffold-courses
+  path: docs/census/scaffold-courses.md
+  title_en: Census of structural conventions of the scaffold courses
+  title_ru: Перепись структурных конвенций курсов-заготовок
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: 'Ten scaffold courses share one de-facto structure and fixed YAML key sets (one gap: body-building has no course.yaml),
+    so a common course format can be built by fixing what exists; the census is an inventory of structure, not of quality,
+    and is itself marked a draft skeleton.'
+  thesis_ru: 'Десять курсов-заготовок имеют одну де-факто структуру и фиксированные наборы YAML-ключей (один пропуск: у body-building
+    нет course.yaml), поэтому общий формат можно строить как фиксацию существующего; перепись — инвентарь структуры, а не
+    качества, и сама помечена как черновик-скелет.'
+  rests_on:
+  - finding: f-census-scaffold-identical-frame
+    relation: supports
+  - finding: f-census-scaffold-fixed-schema
+    relation: supports
+  - finding: f-census-scaffold-body-building-gap
+    relation: supports
+  - finding: f-census-scaffold-draft-courses
+    relation: supports
+  - finding: f-census-scaffold-standard-from-existing
+    relation: supports
+  - finding: f-census-scaffold-draft-skeleton
+    relation: qualifies
+  - finding: f-census-scaffold-method-limits
+    relation: qualifies
+  source_base_en: Only the author's own inspection of the ten course repositories (file lists, greps, counts), with paths
+    and commands partly shown; no external literature is cited. Strong where the checks are described and the counts are given;
+    the document itself says it is a draft skeleton and that the navigation grep covered one course. It makes no claim about
+    health, abilities or results.
+  source_base_ru: Только собственный осмотр десяти репозиториев курсов (списки файлов, grep, подсчёты), пути и команды частично
+    показаны; внешняя литература не цитируется. Надёжна там, где проверки описаны и числа приведены; сам документ говорит,
+    что это черновик-скелет и что grep навигации охватил один курс. Утверждений о здоровье, способностях или результатах нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/COURSE_FORMAT_SPEC.md
+    relation: related
+    note_en: The spec cites the census folder for facts that proved wrong (spec line 22); the census supplies the inventory
+      the format is built from.
+    note_ru: Спецификация ссылается на папку переписи по фактам, оказавшимся неверными (строка 22 спецификации); перепись
+      даёт инвентарь, из которого строится формат.
+    evidence: docs/COURSE_FORMAT_SPEC.md:22
+  links_research: []
+  links_other_hubs:
+  - target: 'course: ai-agents, artifacts, body-building, breathing-practices, communication-protocols, finsler-geometry,
+      microelectronics, robotics, rtos-embedded-os, security-ssh-debugging'
+    relation: mentions
+    note_en: The ten scaffold courses the census inspects.
+    note_ru: Десять курсов-заготовок, которые осматривает перепись.
+  - target: 'repository: arcanum12th-cli'
+    relation: mentions
+    note_en: CLI whose sync configuration arcanum.yaml holds.
+    note_ru: CLI, конфигурацию синхронизации которого хранит arcanum.yaml.
+  open_questions_en:
+  - The census is dated 2026-09-07; the present course checkouts also hold folders it does not mention (guide, archive, tests,
+    tools) and a README.ru.md, so the counts may have moved and need a re-check.
+  - 'Whether the draft-skeleton status was later lifted: the file carries no later date.'
+  open_questions_ru:
+  - Перепись датирована 2026-09-07; в нынешних копиях курсов есть папки, которых она не упоминает (guide, archive, tests,
+    tools), и README.ru.md, поэтому числа могли измениться и требуют перепроверки.
+  - 'Снят ли статус черновика-скелета: в файле нет более поздней даты.'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

@@ -1,0 +1,471 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48rm-selection-principle
+  claim_en: 'The matrix says an RTOS is selected by constraints and not taste: certification target, latency budget, driver
+    ecosystem, memory footprint, IPC model, safety partitioning, tool qualification, vendor support, hardware availability
+    and team experience.'
+  claim_ru: 'Матрица говорит, что RTOS выбирают по ограничениям, а не по вкусу: цель сертификации, бюджет задержки, экосистема
+    драйверов, объём памяти, модель IPC, safety-разделение, квалификация инструментов, поддержка вендора, доступность железа
+    и опыт команды.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:5
+    quote: An RTOS is selected by constraints, not taste
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-matrix-scope
+  claim_en: The matrix lists 25 platforms from QNX Neutrino to a Tesla public-software row, each with kernel model, typical
+    domains and how the course treats it.
+  claim_ru: Матрица перечисляет 25 платформ от QNX Neutrino до строки о публичном ПО Tesla, у каждой указаны модель ядра,
+    типичные домены и способ изучения в курсе.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:17
+    quote: '| QNX Neutrino / QNX |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:41
+    quote: '| Tesla public software evidence |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-platform-facts-unsourced
+  claim_en: The kernel models, domains and market labels of the platforms (for example that QNX is a microkernel with message
+    passing, that SylixOS is "defense-adjacent", that Mbed OS is now legacy) are asserted without any source.
+  claim_ru: Модели ядер, домены и рыночные пометки платформ (например что QNX — микроядро с message passing, что SylixOS «defense-adjacent»,
+    что Mbed OS теперь legacy) заявлены без источников.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rm-s1
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:17
+    quote: microkernel with message passing
+    relation: supports
+  - source: b48rm-s1
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:36
+    quote: defense-adjacent
+    relation: supports
+  - source: b48rm-s1
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:37
+    quote: now legacy context
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-lab-platforms
+  claim_en: The matrix names FreeRTOS and Zephyr as lab platforms (tasks, queues, timers, mutexes; device tree, drivers, networking)
+    and treats QNX and TRON/T-Kernel as deep cases.
+  claim_ru: Матрица называет FreeRTOS и Zephyr лабораторными платформами (задачи, очереди, таймеры, mutex; device tree, драйверы,
+    сеть), а QNX и TRON/T-Kernel — глубокими кейсами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:19
+    quote: lab platform for tasks, queues, timers, mutexes
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:20
+    quote: lab platform for device tree, drivers, networking
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:17
+    quote: 'deep case: IPC, resource managers, tracing, safety argument'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-qnx-case
+  claim_en: The QNX deep case says QNX is studied because it exposes a mature microkernel discipline (small kernel, user-space
+    services, synchronous message passing, resource managers, trace instrumentation), compared against monolithic RTOS kernels
+    and embedded Linux; the word "mature" is not supported by a source.
+  claim_ru: Глубокий кейс QNX говорит, что QNX изучается как зрелая микроядерная дисциплина (малое ядро, сервисы в user-space,
+    синхронный message passing, resource manager, trace-инструментация), сравниваемая с монолитными RTOS-ядрами и embedded
+    Linux; слово «зрелая» источником не подкреплено.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:45
+    quote: QNX is studied because it exposes a mature microkernel discipline
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-tron-case
+  claim_en: The TRON/T-Kernel case treats TRON as a historically important ecosystem and a design vocabulary (task, semaphore,
+    event flag, mailbox, memory pool, device abstractions), studied as architecture standardization for portability across
+    product families.
+  claim_ru: Кейс TRON/T-Kernel рассматривает TRON как исторически важную экосистему и язык проектирования (task, semaphore,
+    event flag, mailbox, memory pool, device abstractions), изучаемый как стандартизация архитектуры для переносимости между
+    семействами продуктов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:59
+    quote: The course treats TRON as a
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:57
+    quote: architecture-standardization case
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-decision-checklist
+  claim_en: The decision checklist poses six questions (certification, POSIX, worst-case latency, mixed criticality, who maintains
+    the BSP and drivers, whether the team can debug timing) and says observability often decides success.
+  claim_ru: Чеклист выбора ставит шесть вопросов (сертификация, POSIX, худшая задержка, смешанная критичность, кто поддерживает
+    BSP и драйверы, может ли команда отлаживать тайминг) и говорит, что наблюдаемость часто решает успех.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:71
+    quote: Is certification required?
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:76
+    quote: observability often dominates success
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-china-layer
+  claim_en: The course treats Chinese RTOS platforms (RT-Thread, LiteOS/OpenHarmony, AliOS Things, TencentOS tiny, SylixOS)
+    as a required comparative layer, studied through documentation, source availability, kernel model, ecosystem strategy,
+    boards, cloud integration and domestic supply-chain goals.
+  claim_ru: Курс рассматривает китайские RTOS (RT-Thread, LiteOS/OpenHarmony, AliOS Things, TencentOS tiny, SylixOS) как обязательный
+    сравнительный слой, изучаемый через документацию, доступность исходников, модель ядра, стратегию экосистемы, платы, облачную
+    интеграцию и цели внутренних цепочек поставок.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:80
+    quote: a required comparative layer rather
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:83
+    quote: domestic supply-chain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-tesla-rule
+  claim_en: The Tesla rule says public evidence covers open-source releases and Linux-related components but not the exact
+    partitioning of closed vehicle control, safety and autonomy software, so students must separate public facts, reverse-engineering
+    claims, supplier assumptions and unknowns.
+  claim_ru: Правило по Tesla говорит, что публичные свидетельства охватывают open-source релизы и компоненты Linux, но не
+    точное разделение закрытого ПО управления автомобилем, safety и автономности, поэтому студенты должны разделять публичные
+    факты, утверждения reverse-engineering, допущения о поставщиках и неизвестное.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rm-s2
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:93
+    quote: Tesla is handled as an evidence-discipline case.
+    relation: supports
+  - source: b48rm-s2
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:41
+    quote: not fully public
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rm-below-rtos
+  claim_en: 'The matrix says RTOS APIs do not replace machine-level understanding: students must inspect startup assembly,
+    interrupt entry and exit, context switch code, stack frames, memory barriers, cache and DMA coherency, MPU/MMU regions
+    and generated machine code for critical paths.'
+  claim_ru: 'Матрица говорит, что API RTOS не заменяют понимания на уровне машины: студенты должны изучать startup-ассемблер,
+    вход и выход из прерывания, код переключения контекста, кадры стека, барьеры памяти, когерентность cache и DMA, области
+    MPU/MMU и сгенерированный машинный код критичных путей.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md:107
+    quote: RTOS APIs do not replace machine-level understanding.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

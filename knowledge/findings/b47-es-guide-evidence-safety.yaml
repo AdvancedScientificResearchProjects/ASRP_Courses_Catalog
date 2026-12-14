@@ -1,0 +1,657 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esgv-passport-no-verdict
+  claim_en: The Evidence page says the passport quotes the course boundary and source files and passes no verdicts of its
+    own.
+  claim_ru: Страница Evidence говорит, что паспорт цитирует границу курса и файлы источников и не выносит собственных вердиктов.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/EVIDENCE.md:8
+    quote: The passport quotes the course's own boundary and source files; it passes no verdicts of its own.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-boundary-educational
+  claim_en: The course states it is educational and does not authorise unsafe electrical work, vehicle deployment, aircraft
+    control, medical use, weaponization, bypassing secure boot, defeating readout protection, licence circumvention or flashing
+    third-party devices.
+  claim_ru: Курс заявляет, что он образовательный и не разрешает небезопасных электрических работ, развёртывания на транспорте,
+    управления самолётом, медицинского применения, создания оружия, обхода secure boot, снятия защиты чтения, обхода лицензий
+    и прошивки чужих устройств.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/EVIDENCE.md:14
+    quote: This course is educational. It does not authorize unsafe electrical work,
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/EVIDENCE.md:15
+    quote: vehicle deployment, aircraft control, medical use, weaponization, bypassing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-evidence-posture
+  claim_en: 'The course names its evidence posture as source-first: vendor documents, standards and reproducible labs.'
+  claim_ru: 'Курс называет свою позицию по evidence «source-first»: документация производителей, стандарты и воспроизводимые
+    лабораторные.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/EVIDENCE.md:26
+    quote: 'evidence_posture: source_first_vendor_docs_standards_and_reproducible_labs'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-source-count
+  claim_en: The course reports 22 sources in its research registry, 20 of them official, academic, standards or project-maintained,
+    and 2 engineering-practice sources used as context rather than normative authority.
+  claim_ru: 'Курс сообщает о 22 источниках в реестре исследований: 20 официальных, академических, стандартов или проектных
+    и 2 источника инженерной практики, используемых как контекст, а не нормативный авторитет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/EVIDENCE.md:32
+    quote: '- Total sources in `sources.yaml`: 22.'
+    relation: supports
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/EVIDENCE.md:33
+    quote: '- Official, academic, standards, or project-maintained sources: 20.'
+    relation: supports
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/EVIDENCE.md:34
+    quote: '- Engineering-practice sources: 2, both used as practical context rather than normative authority.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-publication-state-unclear
+  claim_en: 'The passport does not say whether the course is published: remote_id is empty in course.yaml while all 15 module.yaml
+    and 52 lesson.yaml files carry a non-empty remote_id.'
+  claim_ru: 'Паспорт не говорит, опубликован ли курс: remote_id в course.yaml пуст, тогда как во всех 15 module.yaml и 52
+    lesson.yaml remote_id не пуст.'
+  type: observation
+  polarity: negative
+  scope_en: Draft or published status is not settled by the files.
+  scope_ru: Статус черновика или публикации по файлам не определён.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/EVIDENCE.md:42
+    quote: '- It does not say whether the course is published: `remote_id` is empty in `course.yaml:3`, while all 15 `module.yaml`
+      and 52 `lesson.yaml` files carry a non-empty `remote_id`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-no-audience
+  claim_en: 'The passport states no audience: the old README tagline is cited elsewhere as running from beginner to senior
+    while the yaml level is advanced undergraduate to graduate.'
+  claim_ru: 'Паспорт не называет аудиторию: старый слоган README, как цитируется в другом месте, идёт от новичка до senior,
+    а уровень в yaml — от продвинутого бакалавриата до магистратуры.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/EVIDENCE.md:43
+    quote: '- It does not state an audience (see [Open questions](OPEN.md)).'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:30
+    quote: level` is `MIT_advanced_undergraduate_to_graduate`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-hw-lab-requirements
+  claim_en: Every hardware lab must state board and power source, maximum voltage and current assumptions, connected peripherals
+    and protection, what will not be connected, stop conditions and a recovery plan after failed flashing or boot.
+  claim_ru: Каждая аппаратная лабораторная должна указывать плату и источник питания, допущения по максимальному напряжению
+    и току, подключённую периферию и защиту, что не подключается, условия остановки и план восстановления после неудачной
+    прошивки или загрузки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:10
+    quote: '> Every hardware lab must state:'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:12
+    quote: '> - board and power source;'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:16
+    quote: '> - stop conditions;'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:17
+    quote: '> - recovery plan after failed flashing or boot.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-lab-categories
+  claim_en: 'Lab categories: simulator-only and low-voltage educational boards allowed; external sensors limited; motors,
+    relays, batteries and chargers supervised only; mains power, vehicles, aircraft and medical devices not allowed (design
+    analysis only); secure boot and readout protection bypass not allowed (defensive discussion only).'
+  claim_ru: 'Категории лабораторных: только симулятор и низковольтные учебные платы разрешены; внешние датчики ограниченно;
+    моторы, реле, батареи и зарядные устройства — только под надзором; сеть, транспорт, самолёты и медицинские устройства
+    — нет (только анализ дизайна); обход secure boot и защиты чтения — нет (только защитное обсуждение).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:30
+    quote: '| Simulator-only | yes | no real hardware risk |'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:33
+    quote: '| Motors, relays, batteries, chargers | supervised only | instructor-approved lab setup |'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:34
+    quote: '| Mains power, vehicles, aircraft, medical devices | no | design analysis only |'
+    relation: supports
+  - source: es-safety-file
+    locator: courses/embedded-systems/guide/SAFETY.md:35
+    quote: '| Secure boot/readout protection bypass | no | discuss defensively only |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-security-boundary
+  claim_en: The repository security note limits secure boot, OTA, fault injection and debug-access topics to defensive engineering
+    and verification, and rejects contributions that bypass readout protection, licence checks, secure boot or third-party
+    firmware protections.
+  claim_ru: Заметка о безопасности репозитория ограничивает темы secure boot, OTA, fault injection и доступа к отладке защитной
+    инженерией и верификацией и отклоняет вклады, обходящие защиту чтения, проверки лицензий, secure boot или защиту чужих
+    прошивок.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-security-file
+    locator: courses/embedded-systems/guide/SAFETY.md:41
+    quote: '> This course discusses secure boot, OTA, fault injection, debug access, memory'
+    relation: supports
+  - source: es-security-file
+    locator: courses/embedded-systems/guide/SAFETY.md:43
+    quote: '> It does not accept contributions that enable bypassing readout protection,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-student-records-note
+  claim_en: A showcase note (marked as not a quotation from the repository) says student records, answers, submissions and
+    personal data do not belong in the repository.
+  claim_ru: Примечание витрины (помечено как не цитата из репозитория) говорит, что записи студентов, ответы, сданные работы
+    и личные данные не относятся к репозиторию.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/SAFETY.md:20
+    quote: '**Showcase note (not a quotation from the repository):** Do not commit student records.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-three-registries
+  claim_en: 'The course keeps three source registries with computed counts: 22 sources in sources.yaml, 8 rows in a references
+    table (by type: engineering-docs 2, official-docs 3, paper 1, standard 2) and 30 rows in the first table of sources/README.md.'
+  claim_ru: 'Курс держит три реестра источников с вычисленными счётами: 22 источника в sources.yaml, 8 строк в таблице ссылок
+    (по типам: engineering-docs 2, official-docs 3, paper 1, standard 2) и 30 строк в первой таблице sources/README.md.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/SOURCES.md:8
+    quote: The course keeps three source registries.
+    relation: supports
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/SOURCES.md:13
+    quote: 'rows by the `type` column: engineering-docs: 2, official-docs: 3, paper: 1, standard: 2'
+    relation: supports
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/SOURCES.md:14
+    quote: 30 rows in its first table
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-registry-uneven
+  claim_en: The three registry counts (22, 8 and 30) differ and the guide does not reconcile them.
+  claim_ru: Три счёта реестров (22, 8 и 30) различаются, и руководство их не сводит.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/SOURCES.md:12
+    quote: 22 sources, 20 official/academic/standards/project
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/SOURCES.md:13
+    quote: '| 8 rows |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/SOURCES.md:14
+    quote: '| 30 rows in its first table |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: counts 22, 8 and 30 are quoted correctly, but the guide presents them as three different
+      registries and never calls them inconsistent; typing it internal-inconsistency is the writer''s inference.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-copyright-note
+  claim_en: The registry notes say no large copyrighted passages were copied and paid standards require separate licensed
+    access for detailed rule text.
+  claim_ru: Заметки реестра говорят, что крупные защищённые авторским правом фрагменты не копировались, а платные стандарты
+    требуют отдельного лицензированного доступа к тексту правил.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-sources-registry
+    locator: courses/embedded-systems/guide/SOURCES.md:25
+    quote: «No large copyrighted passages copied. Paid standards require separate licensed access for detailed rule text.»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgv-no-effect-claims
+  claim_en: These pages make no claim about effects on health, abilities or results; the only claims are boundaries (what
+    the course will not authorise) and source counts.
+  claim_ru: Эти страницы не заявляют эффектов на здоровье, способности или результаты; единственные утверждения — границы
+    (что курс не разрешает) и счёты источников.
+  type: observation
+  polarity: positive
+  scope_en: Absence statement about the pages read.
+  scope_ru: Утверждение об отсутствии в прочитанных страницах.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/EVIDENCE.md:41
+    quote: '- It does not judge whether the course meets its boundary or its evidence posture; it quotes the files.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

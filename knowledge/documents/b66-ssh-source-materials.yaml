@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-source-materials
+  path: courses/security-ssh-debugging/knowledge/source-materials
+  author_en: null
+  series: null
+  title_en: 'Security, SSH and debugging course: source-materials map (README and TSV)'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: карта source-materials (README и TSV)'
+  genre: reference
+  topic: security-ssh-debugging-course
+  thesis_en: An internal map of four planned source layers drawn from ASRP school and media material (SSH/GDB lab stands,
+    safe-debugging checklists, IoT/ICS incident cases, Linux hardening explainers); no concrete article is named.
+  thesis_ru: Внутренняя карта четырёх запланированных слоёв источников из школьных и медийных материалов ASRP (стенды SSH/GDB,
+    чеклисты безопасной отладки, кейсы IoT/ICS, объяснители по hardening Linux); конкретная статья не названа.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-sm-planned
+    relation: qualifies
+  - finding: f-b66-sm-no-attack
+    relation: supports
+  source_base_en: Editorial plan; it cites no work and names no article. The README and the TSV carry the same four rows and
+    are recorded as one document.
+  source_base_ru: Редакционный план; работ не цитирует и статей не называет. README и TSV содержат те же четыре строки и записаны
+    одним документом.
+  links_internal:
+  - document: courses/security-ssh-debugging/knowledge/research
+    relation: related
+    note_en: The module content files point learners to this map for the authored and media frame and to the research folder
+      for verifiable publications.
+    note_ru: Файлы content модулей направляют к этой карте за авторской и медийной рамкой и к папке research за проверяемыми
+      публикациями.
+    evidence: 'thematic (evidence line outside both records: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:15)'
+  - document: courses/security-ssh-debugging/knowledge/deep-research/school-context.md
+    relation: cites
+    note_en: The inventory restates the same four rows.
+    note_ru: Инвентаризация повторяет те же четыре строки.
+    evidence: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:47
+  links_research: []
+  links_other_hubs:
+  - target: 'corner: arcanum12th-documents (school layer)'
+    relation: mentions
+    note_en: 'Planned school layer: SSH/GDB lab stands and safe-debugging checklists.'
+    note_ru: 'Запланированный слой школы: стенды SSH/GDB и чеклисты безопасной отладки.'
+  - target: 'corner: media-documents (media layer)'
+    relation: mentions
+    note_en: 'Planned media layer: IoT/ICS incident cases and Linux hardening explainers.'
+    note_ru: 'Запланированный слой медиа: кейсы инцидентов IoT/ICS и объяснители по hardening Linux.'
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - Which school or media articles, if any, fit these four layers? A later run could match them against the school and media
+    corners.
+  open_questions_ru:
+  - Какие статьи школы или медиа, если есть, подходят к этим слоям? Позже можно сопоставить их с углами школы и медиа.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] path ''courses/security-ssh-debugging/knowledge/source-materials/README.md''
+      -> ''courses/security-ssh-debugging/knowledge/source-materials'': one path per record, no duplicate paths (K2), and
+      every quoted file of the record lies inside a document of the corner (K3 self locators). The files read are those of
+      the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.md
+      -> courses/security-ssh-debugging/knowledge/research (the document record that holds this file). [assemble-hub] links_internal
+      evidence ''courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/content.md:15'' lies outside this and the linked
+      record; kept as text under thematic.'
+  origin: agent:2026-12-13:run-courses-hub-b66

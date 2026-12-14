@@ -1,0 +1,1149 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b64-rtos-m05-products-verification-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 5 (RTOS ecosystems and verification) and its two
+    lessons as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 5 (RTOS-экосистемы и проверка) и два его урока как
+    черновик (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-structure
+  claim_en: The module lists two lessons; the README repeats the same two-lesson list.
+  claim_ru: Модуль включает два урока; README повторяет тот же список из двух уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/module.yaml:15
+    quote: 'path: lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/module.yaml:19
+    quote: 'path: lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/README.md:7
+    quote: '- 1. ['
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage) and names no topic-specific content; the same text stands in the other
+    modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-outcome-claim
+  claim_en: The module states, as a learning outcome, that after it the learner can explain the key limits of the topic, do
+    a minimal practice and record the result in an engineering/research journal. No assessment or evidence of the outcome
+    is given.
+  claim_ru: Модуль заявляет как цель обучения, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать результат в инженерный/исследовательский журнал. Оценки или свидетельств достижения результата
+    нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-source-guidance
+  claim_en: The module tells authors to use knowledge/source-materials/ for the authorial and media frame and knowledge/research/
+    for verifiable publications, standards and documentation; it names no source itself.
+  claim_ru: Модуль отсылает авторов к knowledge/source-materials/ для авторской и медийной рамки и к knowledge/research/ для
+    проверяемых публикаций, стандартов и документации; сам он источников не называет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-goal
+  claim_en: 'Lesson 1 states its aim: to compare FreeRTOS, Zephyr and CMSIS-RTOS2 by checkable properties, not marketing,
+    and to record trade-offs in writing.'
+  claim_ru: 'Урок 1 заявляет цель: сравнивать FreeRTOS, Zephyr и CMSIS-RTOS2 по проверяемым свойствам, а не по маркетингу,
+    и фиксировать tradeoffs письменно.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:5
+    quote: Цель — научиться делать обоснованный выбор и фиксировать tradeoffs письменно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-freertos
+  claim_en: The lesson describes FreeRTOS as a compact preemptive kernel ("just a kernel") that supplies scheduling primitives
+    while the user brings toolchain, drivers and BSP (REF-001); API behaviour depends on kernel version, so the version is
+    pinned.
+  claim_ru: Урок описывает FreeRTOS как компактное preemptive-ядро («just a kernel»), дающее примитивы планирования, тогда
+    как toolchain, драйверы и BSP приносит пользователь (REF-001); поведение API зависит от версии, поэтому версию фиксируют.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:9
+    quote: '**FreeRTOS** — это компактное preemptive-ядро'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-freertos-strengths
+  claim_en: The lesson says the strengths of FreeRTOS are a tiny footprint, a simple mental model and a huge base of ports.
+    No measurement or comparison data is given.
+  claim_ru: Урок говорит, что сильные стороны FreeRTOS — крошечный footprint, простая ментальная модель и огромная база портов.
+    Измерений или сравнительных данных нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:9
+    quote: Сильные стороны — крошечный footprint, простая ментальная модель
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-zephyr
+  claim_en: The lesson describes Zephyr as a full embedded OS with devicetree, Kconfig, a driver model, network stacks (IPv6,
+    BLE), storage and logging subsystems and a CMake/West build (REF-002), at the cost of harder entry and a noticeably larger
+    base footprint; its docs are rolling, so a release must be pinned.
+  claim_ru: Урок описывает Zephyr как полноценную embedded-OS с devicetree, Kconfig, моделью драйверов, сетевыми стеками (IPv6,
+    BLE), подсистемами хранения и логирования и сборкой CMake/West (REF-002) ценой более сложного входа и заметно большего
+    базового footprint; документация rolling, поэтому релиз фиксируют.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:11
+    quote: '**Zephyr** — это уже полноценная embedded-OS'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-cmsis
+  claim_en: The lesson says CMSIS-RTOS2 is a thin Arm API layer, not an RTOS, that makes application code portable across
+    Cortex-M RTOSes, but not every RTOS implements its semantics the same way, so the abstraction does not replace checking
+    on the actual kernel (REF-003).
+  claim_ru: Урок говорит, что CMSIS-RTOS2 — тонкий API-слой Arm, а не RTOS, делающий прикладной код переносимым между RTOS
+    под Cortex-M, но не все RTOS реализуют его семантику одинаково, поэтому абстракция не отменяет проверку на реальном ядре
+    (REF-003).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:13
+    quote: '**CMSIS-RTOS2** — это не RTOS'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-rm-assumptions
+  claim_en: 'The lesson says product choice does not replace schedulability analysis: the rate-monotonic assumptions (fixed
+    priorities, known WCET, independent tasks) rarely hold fully in a real device (REF-004), so the choice is assessed together
+    with measured latency.'
+  claim_ru: 'Урок говорит, что выбор продукта не отменяет анализ планируемости: допущения rate-monotonic (фиксированные приоритеты,
+    известные WCET, независимые задачи) редко выполняются полностью в реальном устройстве (REF-004), поэтому выбор оценивают
+    вместе с измеренной latency.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:20
+    quote: редко выполняются полностью в реальном устройстве [REF-004]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-sel4
+  claim_en: The lesson says formal kernel verification belongs to another class of systems (microkernels such as seL4), not
+    a baseline RTOS (REF-007).
+  claim_ru: Урок говорит, что формальная верификация ядра относится к другому классу систем (микроядра вроде seL4), а не к
+    базовому RTOS (REF-007).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b63-f-ref-007
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:21
+    quote: это уже другой класс систем (микроядра вроде seL4)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-main-principle
+  claim_en: The lesson states the principle that the question is not which RTOS is best but which project constraints (memory,
+    certification, schedule, drivers, portability) make one trade-off acceptable.
+  claim_ru: 'Урок формулирует принцип: вопрос не в том, какой RTOS лучший, а в том, какие ограничения проекта (память, сертификация,
+    сроки, драйверы, переносимость) делают приемлемым один tradeoff.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:23
+    quote: 'Главный принцип выбора: не «какой RTOS лучший»'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-practice
+  claim_en: The practice asks for a decision matrix filled only with checkable facts cited to REF-001 to REF-003, with engineering
+    assumptions marked separately, saved as decision-matrix.md; no result is recorded.
+  claim_ru: Практика просит матрицу решений, заполненную только проверяемыми фактами со ссылкой на REF-001–REF-003, с отдельно
+    помеченными инженерными допущениями, сохранённую как decision-matrix.md; результат не записан.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:31
+    quote: Заполните ячейки только проверяемыми фактами со ссылкой на источник
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-no-guarantee
+  claim_en: 'The safety section says choosing an RTOS is no guarantee of meeting deadlines: real-time properties are confirmed
+    by measurement, and experiments run on training boards or simulators.'
+  claim_ru: 'Раздел о безопасности говорит, что выбор RTOS не гарантирует выполнения дедлайнов: real-time свойства подтверждаются
+    измерением, а эксперименты проводятся на учебных платах или в симуляторах.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:38
+    quote: выбор RTOS не является гарантией выполнения дедлайнов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l1-outcome
+  claim_en: Lesson 1 states that the learner can, after it, tell the three products apart by role, compare them by footprint,
+    drivers and portability, link the choice to schedulability and trace checks, and write a reproducible decision matrix.
+    No assessment is given.
+  claim_ru: Урок 1 заявляет, что после него ученик различит три продукта по роли, сравнит их по footprint, драйверам и переносимости,
+    свяжет выбор с анализом планируемости и трассой и оформит воспроизводимую decision matrix. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:42
+    quote: 'После урока ученик умеет: различать FreeRTOS (ядро), Zephyr (полная OS)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-claim-hypothesis
+  claim_en: 'The lesson says a real-time claim is worth nothing by itself: until a measurable, reproducible confirmation exists
+    it is a hypothesis, not a property of the system.'
+  claim_ru: 'Урок говорит, что real-time claim сам по себе ничего не стоит: пока нет измеримого воспроизводимого подтверждения,
+    это гипотеза, а не свойство системы.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:5
+    quote: Само по себе оно ничего не стоит
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-four-quantities
+  claim_en: 'The lesson breaks any real-time claim into four quantities: deadline, WCET, latency and jitter, and calls a claim
+    justified when latency plus processing time stays within the deadline in all permitted scenarios.'
+  claim_ru: 'Урок раскладывает любой real-time claim на четыре величины: deadline, WCET, latency и jitter, и считает claim
+    обоснованным, если latency плюс время обработки не превышают deadline во всех допустимых сценариях.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:9
+    quote: Любой real-time claim раскладывается на четыре величины
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-rm-hypothesis
+  claim_en: The lesson says rate-monotonic analysis (Liu and Layland, REF-004) gives an upper bound on CPU load, but its assumptions
+    (independent tasks, no blocking, zero switch overhead) almost never hold fully on a real board, so a theoretical calculation
+    is a hypothesis to be checked by measurement.
+  claim_ru: Урок говорит, что rate-monotonic анализ (Liu и Layland, REF-004) даёт верхнюю границу загрузки CPU, но его допущения
+    (независимые задачи, отсутствие блокировок, нулевой overhead переключения) почти никогда не выполняются полностью на реальной
+    плате, поэтому расчёт — гипотеза, которую проверяют измерением.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:9
+    quote: почти никогда не выполняются полностью (REF-004)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-gpio-honest
+  claim_en: The lesson calls GPIO toggle with a logic analyser or oscilloscope the most honest method because it barely affects
+    the code and shows time from outside at nanosecond resolution. No source or data is given.
+  claim_ru: Урок называет GPIO-toggle с логическим анализатором или осциллографом самым честным методом, так как он почти
+    не влияет на код и показывает время снаружи с наносекундным разрешением. Источника или данных нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit-b64-rtos-m05-products-ve
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:13
+    quote: 'Это самый честный метод: измерение почти не влияет на код'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-trace-hooks
+  claim_en: The lesson says SEGGER SystemView shows kernel events (switches, ISR entry and exit, blocking, time per task)
+    (REF-008) and that FreeRTOS and Zephyr have built-in trace hooks to which such tools attach (REF-001, REF-002).
+  claim_ru: Урок говорит, что SEGGER SystemView показывает события ядра (переключения, вход и выход из ISR, блокировки, время
+    в каждой задаче) (REF-008), а FreeRTOS и Zephyr имеют встроенные trace-хуки, к которым такие средства подключаются (REF-001,
+    REF-002).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:15
+    quote: SEGGER SystemView показывает поток событий ядра
+    relation: supports
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:15
+    quote: SEGGER SystemView показывает поток событий ядра
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:15
+    quote: SEGGER SystemView показывает поток событий ядра
+    relation: supports
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:15
+    quote: FreeRTOS и Zephyr имеют встроенные trace-хуки
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-max-not-wcet
+  claim_en: 'The lesson states the principle that an observed maximum is not the WCET: 10,000 runs with a 180 microsecond
+    maximum do not prove 200 microseconds never happens; evidence must record path, load, sample count, tool and probe effect,
+    and an unconditioned test is not evidence.'
+  claim_ru: 'Урок формулирует принцип: наблюдённый максимум не равен WCET: 10 000 запусков с максимумом 180 мкс не доказывают,
+    что 200 мкс никогда не случится; в evidence фиксируют путь, нагрузку, число выборок, инструмент и probe effect, а тест
+    без условий доказательством не является.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:17
+    quote: наблюдённый максимум ≠ WCET
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-stress
+  claim_en: The lesson recommends driving the worst-case scenario artificially (maximum interrupt rate, full queues, all tasks
+    active) and measuring in that stress.
+  claim_ru: Урок рекомендует гонять worst-case сценарий искусственно (максимальная частота прерываний, заполненные очереди,
+    активность всех задач) и измерять именно в этом стрессе.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:17
+    quote: Хорошая практика — гонять worst-case сценарий искусственно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-practice
+  claim_en: The practice builds an evidence log for one illustrative claim (sensor task starts within 200 microseconds of
+    an interrupt) with at least 1000 latency samples under load and a table of claim, path, tool, sample count, load, min,
+    median, max and verdict; no result is recorded.
+  claim_ru: 'Практика строит evidence-журнал для одного иллюстративного claim (задача сенсора стартует не позже 200 мкс после
+    прерывания) минимум по 1000 выборкам латентности под нагрузкой и таблицу: claim, путь, инструмент, число выборок, нагрузка,
+    min, median, max, вывод; результат не записан.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:26
+    quote: Снимите минимум 1000 выборок латентности.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:23
+    quote: Задача `sensor_task` начинает обработку не позже 200 мкс после прерывания DRDY
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-probe-effect
+  claim_en: The safety section says instrumentation (GPIO toggle, trace) can itself affect timing and debug hooks must not
+    stay in production firmware without re-verification; measurements run on a training board or simulator.
+  claim_ru: Раздел о безопасности говорит, что инструментация (GPIO-toggle, trace) сама может влиять на тайминг, а отладочные
+    хуки нельзя оставлять в боевой прошивке без повторной проверки; измерения выполняют на учебной плате или в симуляторе.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:32
+    quote: Инструментация (GPIO-toggle, trace) может сама влиять на тайминг
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m05-products-verification-l2-outcome
+  claim_en: Lesson 2 states that the learner can, after it, turn a real-time claim into a checkable requirement, choose a
+    measurement tool, tell an observed maximum from a true worst case, test under stress and keep a reproducible evidence
+    log. No assessment is given.
+  claim_ru: Урок 2 заявляет, что после него ученик превратит real-time claim в проверяемое требование, выберет инструмент
+    измерения, отличит наблюдённый максимум от настоящего worst-case, проведёт тест под стрессом и оформит воспроизводимый
+    evidence-журнал. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/02-trace-tests-i-evidence-dlya-real-time-claims/content.md:36
+    quote: 'После урока вы умеете: превращать real-time claim в проверяемое требование'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64

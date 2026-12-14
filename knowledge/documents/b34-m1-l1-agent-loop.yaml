@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b34-m1-l1-agent-loop
+  path: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md
+  title_en: 'Module 1, lesson 1: Agent loop (goal, state, action, observation)'
+  title_ru: 'Модуль 1, урок 1: цикл агента (цель, состояние, действие, наблюдение)'
+  genre: course-fragment
+  topic: ai-agents-course
+  thesis_en: 'An agent is a loop of goal, state, action and observation with explicit stop conditions, not a single model
+    call; the lesson teaches this by a hand-built trace journal and states that reasoning traces are debugging signals, not
+    truth. Draft status: lesson.yaml says draft.'
+  thesis_ru: 'Агент это цикл цели, состояния, действия и наблюдения с явными условиями остановки, а не один вызов модели;
+    урок учит этому через ручной журнал трассы и говорит, что трассы рассуждений это отладочные сигналы, а не истина. Статус:
+    lesson.yaml помечен draft.'
+  rests_on:
+  - finding: f-b34l1-loop
+    relation: supports
+  - finding: f-b34l1-goal
+    relation: supports
+  - finding: f-b34l1-stop
+    relation: supports
+  - finding: f-b34l1-state-gap
+    relation: supports
+  - finding: f-b34l1-trace-caveat
+    relation: qualifies
+  - finding: f-b34l1-react
+    relation: supports
+  - finding: f-b34l1-practice
+    relation: supports
+  - finding: f-b34l1-outcome
+    relation: supports
+  source_base_en: 'One cited work: ReAct, by REF id with a link to the reference list; its caveat about traces is attributed
+    to the source but not checked. The rest is the lesson own teaching and engineering judgement. The lesson labels one point
+    an engineering assumption and its practice not a guarantee of results. No ASRP study is cited.'
+  source_base_ru: 'Одна цитируемая работа: ReAct, по REF-id со ссылкой на список источников; оговорка о трассах приписана
+    источнику, но не проверена. Остальное собственное преподавание и инженерное суждение. Урок называет один пункт инженерным
+    допущением, а практику не гарантией результата. Исследования ASRP не цитируются.'
+  links_internal:
+  - document: courses/ai-agents/modules
+    relation: continues
+    note_en: Lesson 2 opens by recalling this loop.
+    note_ru: Урок 2 начинается с напоминания об этом цикле.
+    evidence: 'thematic (evidence line outside both records: content.md:5 of lesson 2)'
+  - document: courses/ai-agents/knowledge/research
+    relation: cites
+    note_en: REF-001 is defined in the reference list.
+    note_ru: REF-001 определён в списке источников.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: AI Agents - from theory to living systems (ИИ-агенты)'
+    relation: part_of
+    note_en: Part of the course repository courses/ai-agents.
+    note_ru: Часть репозитория курса courses/ai-agents.
+  open_questions_en:
+  - Does the ReAct paper itself state the trace caveat? Not checked.
+  - Basis for "most engineering errors" is not given.
+  open_questions_ru:
+  - Говорит ли сама статья ReAct эту оговорку, не проверено.
+  - Основание для «большей части инженерных ошибок» не дано.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_research: []
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy
+      -> courses/ai-agents/modules (the document record that holds this file). [assemble-hub] links_internal evidence ''content.md:5
+      of lesson 2'' lies outside this and the linked record; kept as text under thematic.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

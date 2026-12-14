@@ -1,0 +1,440 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-m09-purpose
+  claim_en: The module says industrial teams often choose commercial or certified RTOS platforms for evidence packages, tool
+    qualification, safety manuals, long-term support, BSP ownership, auditability and vendor accountability. This generalisation
+    about industry practice is stated without a source.
+  claim_ru: Модуль говорит, что промышленные команды часто выбирают коммерческие или сертифицируемые RTOS ради пакетов свидетельств,
+    квалификации инструментов, руководств по безопасности, долгосрочной поддержки, владения BSP, аудируемости и ответственности
+    вендора. Это обобщение о практике индустрии дано без источника.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:5
+    quote: 'This module explains why industrial teams often choose commercial or certified RTOS platforms: evidence packages,
+      tool qualification, safety manuals, long-term support, BSP ownership, auditability and vendor accountability.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-platform-set
+  claim_en: 'Six platform entries with a domain each: VxWorks (aerospace, industrial, robotics), Eclipse ThreadX (compact
+    RTOS, MCU), INTEGRITY (separation, high-assurance safety), PikeOS (partitioning, mixed criticality, hypervisor-style),
+    AUTOSAR Classic/Adaptive (automotive suppliers), seL4 (formally verified microkernel reference).'
+  claim_ru: 'Шесть платформ с областью применения: VxWorks (аэрокосмос, промышленность, робототехника), Eclipse ThreadX (компактная
+    RTOS, MCU), INTEGRITY (разделение, высокая гарантия безопасности), PikeOS (разделение, смешанная критичность, гипервизорные
+    системы), AUTOSAR Classic/Adaptive (поставщики автопрома), seL4 (эталон формально верифицированного микроядра).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:15
+    quote: '- VxWorks for aerospace, industrial and robotics systems.'
+    relation: supports
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:16
+    quote: '- Eclipse ThreadX for compact RTOS deployments and MCU products.'
+    relation: supports
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:17
+    quote: '- INTEGRITY for separation and high-assurance safety use cases.'
+    relation: supports
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:18
+    quote: '- PikeOS for partitioning, mixed criticality and hypervisor-style systems.'
+    relation: supports
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:19
+    quote: '- AUTOSAR Classic/Adaptive for automotive supplier workflows.'
+    relation: supports
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:20
+    quote: '- seL4 as a formally verified microkernel reference point.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-sel4-verified
+  claim_en: The module describes seL4 as a formally verified microkernel and uses it as a reference point; the claim of formal
+    verification is not tied to a cited paper or to its scope.
+  claim_ru: Модуль называет seL4 формально верифицированным микроядром и использует его как эталон; утверждение о формальной
+    верификации не привязано к статье или к её объёму.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m09-commercial-certified-rtos-background-implicit
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:20
+    quote: '- seL4 as a formally verified microkernel reference point.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-required-output
+  claim_en: 'Required output: a safety-aware platform selection matrix covering target domain and standard, criticality level
+    and certification assumptions, partitioning and fault-containment needs, toolchain and BSP evidence, lifecycle and vendor
+    support risks, and the selected platform with rationale.'
+  claim_ru: 'Обязательный результат: матрица выбора платформы с учётом безопасности: целевая область и стандарт, уровень критичности
+    и допущения сертификации, потребности в разделении и локализации отказов, свидетельства по toolchain и BSP, риски жизненного
+    цикла и поддержки вендора, выбранная платформа с обоснованием.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:24
+    quote: 'Students produce a safety-aware platform selection matrix:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-overclaim-stance
+  claim_en: 'Completion standard: the student can tell technical RTOS features from certification evidence and avoid overclaiming
+    safety from marketing text. This is the module''s stated rule for how safety claims are to be judged.'
+  claim_ru: 'Критерий завершения: студент отличает технические свойства RTOS от свидетельств сертификации и не завышает безопасность
+    на основании маркетинговых текстов. Это заявленное правило модуля о том, как оценивать утверждения о безопасности.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:35
+    quote: The student can distinguish technical RTOS features from certification evidence and can avoid overclaiming safety
+      from marketing text.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-lesson-titles-vs-platform-set
+  claim_en: The README names five lessons whose titles bring in SafeRTOS, embOS-Safe, ARINC 653, Jailhouse, Bao and Xen dom0less,
+    none of which is in the content.md platform set; content.md names Eclipse ThreadX and AUTOSAR, which the lesson titles
+    name only as AUTOSAR in lesson 02. The two lists describe the module differently.
+  claim_ru: README называет пять уроков, в заголовки которых входят SafeRTOS, embOS-Safe, ARINC 653, Jailhouse, Bao и Xen
+    dom0less; их нет в наборе платформ content.md; content.md называет Eclipse ThreadX и AUTOSAR, а в заголовках уроков встречается
+    только AUTOSAR (урок 02). Два списка описывают модуль по-разному.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/README.md:12
+    quote: 'Mixed-Criticality Systems & Embedded Hypervisors: Jailhouse, Bao, Xen dom0less, seL4-as-VMM'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/README.md:13
+    quote: 'Buy the certificate or qualify your own: SafeRTOS & embOS-Safe'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/content.md:16
+    quote: '- Eclipse ThreadX for compact RTOS deployments and MCU products.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-lessons-five
+  claim_en: 'Structure: the README lists five lessons in a fixed order (commercial RTOS architectures; certification evidence,
+    tool qualification, AUTOSAR and selection matrix; ARINC 653 partitioning and IMA; mixed-criticality hypervisors; SafeRTOS
+    and embOS-Safe certificates).'
+  claim_ru: 'Структура: README перечисляет пять уроков в фиксированном порядке (архитектуры коммерческих RTOS; доказательная
+    база сертификации, квалификация инструментов, AUTOSAR и матрица выбора; разделение ARINC 653 и IMA; гипервизоры смешанной
+    критичности; сертификаты SafeRTOS и embOS-Safe).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/README.md:9
+    quote: '| 01 | Commercial and Certified RTOS: VxWorks, INTEGRITY, PikeOS, seL4 /'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/README.md:11
+    quote: '| 03 | ARINC 653 Space/Time Partitioning & Integrated Modular Avionics /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-schedule
+  claim_en: module.yaml places the module in weeks 9 and 10 with availability_date 2026-09-17 and names the output a certification-aware
+    RTOS selection matrix; content.md calls the same output a safety-aware platform selection matrix.
+  claim_ru: module.yaml относит модуль к неделям 9 и 10, availability_date 2026-09-17, результат называется «certification-aware
+    RTOS selection matrix»; content.md называет тот же результат «safety-aware platform selection matrix».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/module.yaml:6
+    quote: 'weeks: - 9 - 10'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/module.yaml:10
+    quote: '- certification-aware RTOS selection matrix'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/module.yaml:12
+    quote: 'availability_date: ''2026-09-17'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m09-en-twin-torn
+  claim_en: 'contents/en.md repeats the end of the purpose paragraph as a stray bilingual fragment, and contents/ru.md breaks
+    off mid-sentence after "commercial или" with empty headings after it: the two twin files are damaged or unfinished, while
+    content.md holds the complete bilingual text.'
+  claim_ru: 'contents/en.md повторяет конец абзаца о цели как лишний двуязычный фрагмент, а contents/ru.md обрывается на полуслове
+    после «commercial или», далее идут пустые заголовки: два файла-двойника повреждены или не закончены, тогда как content.md
+    содержит полный двуязычный текст.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/contents/en.md:9
+    quote: 'certified RTOS platforms: evidence packages, tool qualification, safety manuals, long-term support, BSP ownership,
+      auditability и vendor accountability.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/09-commercial-certified-rtos/contents/ru.md:5
+    quote: Модуль объясняет, почему industrial teams часто выбирают commercial или
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

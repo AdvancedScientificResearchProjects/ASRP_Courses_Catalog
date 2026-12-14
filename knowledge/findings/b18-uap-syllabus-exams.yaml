@@ -1,0 +1,1160 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uaps-title
+  claim_en: 'The syllabus titles the course ''UAP Reverse Engineering: History, Evidence, Materials, Propulsion and Extended
+    Cognitive Perception''.'
+  claim_ru: 'Программа называет курс «Реверс-инжиниринг UAP: история, доказательства, материалы, движительные гипотезы и расширенное
+    когнитивное восприятие».'
+  type: definition
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:5
+    quote: 'UAP Reverse Engineering: History, Evidence, Materials, Propulsion and Extended'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:6
+    quote: Cognitive Perception**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-title-mismatch
+  claim_en: The syllabus title includes 'Extended Cognitive Perception'; the course.yaml title speaks instead of Observation,
+    Forensics, Propulsion Hypotheses and Technical Reconstruction.
+  claim_ru: В названии по программе есть «расширенное когнитивное восприятие»; в course.yaml название говорит вместо этого
+    о наблюдении, форензике, движительных гипотезах и технической реконструкции.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two titles of one course; the extrasensory-perception element appears only in the syllabus title.
+  scope_ru: Два названия одного курса; элемент «расширенное восприятие» есть только в названии программы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:6
+    quote: Cognitive Perception**
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:5
+    quote: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes. Scope equates 'Extended Cognitive Perception' with extrasensory perception; the syllabus does not define
+      the term (README names ECP beside extrasensory navigation as separate items). Fair reading, interpretive.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-format
+  claim_en: The format is 14 weeks, two lectures and one lab or seminar per week, and a final research dossier.
+  claim_ru: 'Формат: 14 недель, две лекции и одна лаборатория или семинар в неделю, финальное исследовательское досье.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:12
+    quote: 14 weeks, 2 lectures + 1 lab/seminar per week, final research dossier.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-count-mismatch
+  claim_en: Read plainly, 14 weeks of two lectures and one lab would give 28 lectures and 14 labs, while the README counts
+    8 lecture files and 16 lab pages.
+  claim_ru: При прямом прочтении 14 недель по две лекции и одной лаборатории дают 28 лекций и 14 лабораторных, а README считает
+    8 файлов лекций и 16 страниц лабораторных.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Lecture files may cover more than one lecture slot; the files do not say. The note records the difference only.
+  scope_ru: Файл лекции может покрывать несколько слотов; файлы этого не говорят. Заметка фиксирует лишь расхождение.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:12
+    quote: 14 weeks, 2 lectures + 1 lab/seminar per week
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:18
+    quote: 16 lab pages, 8 lecture files
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-outcomes-skills
+  claim_en: 'The stated learning outcomes are skills of evidence handling: building a provenance map, telling primary sources
+    from journalism and speculation, reading a patent record without overclaiming, designing a controlled material-analysis
+    workflow, and producing a bilingual source-graded dossier.'
+  claim_ru: 'Заявленные результаты обучения — навыки работы с доказательствами: построить карту провенанса, отличать первичные
+    источники от журналистики и спекуляций, читать патент без сверхвыводов, спроектировать контролируемый анализ материалов,
+    выпустить двуязычное досье с градацией источников.'
+  type: teaching
+  polarity: positive
+  scope_en: Outcomes are aims; no data on whether students reach them.
+  scope_ru: Результаты — цели; данных о том, достигают ли их студенты, нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:36
+    quote: build a provenance map for a UAP-related claim;
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:39
+    quote: read a patent record without overclaiming program continuity;
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:40
+    quote: design a controlled material-analysis workflow;
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:44
+    quote: produce a bilingual research dossier with source grading.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-no-single-method-proves
+  claim_en: One outcome is to explain why radiocarbon analysis, mass spectrometry and electron microscopy answer different
+    questions and why none alone proves exotic origin.
+  claim_ru: Один из результатов — объяснить, почему радиоуглеродный анализ, масс-спектрометрия и электронная микроскопия отвечают
+    на разные вопросы и почему ни один сам по себе не доказывает экзотическое происхождение.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:41
+    quote: explain why radiocarbon analysis, mass spectrometry and electron microscopy
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:42
+    quote: solve different questions and why none of them alone proves exotic origin;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-ecp-hypothesis-only
+  claim_en: The syllabus requires ECP and percipient work to be documented as hypothesis generation, not as proof; the calendar
+    (week 11) and the assignments repeat this.
+  claim_ru: Программа требует документировать работу ECP и перципиентов как генерацию гипотез, а не как доказательство; календарь
+    (неделя 11) и задания повторяют это.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A self-limiting rule on the course's own author-model layer.
+  scope_ru: Самоограничивающее правило для собственного слоя авторской модели курса.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:43
+    quote: document ECP/percipient work as hypothesis-generation, not as proof;
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:34
+    quote: ECP and percipients as hypothesis generation
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/assignments/README.md:19
+    quote: ECP protocol critique
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'SYLLABUS.md:43 supports the main claim. But ''the calendar (week 11) and the assignments repeat this'' is only
+      half true: COURSE_CALENDAR.md:34 says ''hypothesis generation'', while assignments/README.md:19 only lists ''ECP protocol
+      critique'' and says nothing about hypothesis versus proof. Narrow the claim to the syllabus and the calendar.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-assessment
+  claim_en: 'Assessment weights are: source provenance memos 20 %, lab notebooks 20 %, patent and industry map 15 %, ECP protocol
+    critique 15 %, final dossier 30 %.'
+  claim_ru: 'Веса оценивания: мемо по провенансу источников 20 %, лабораторные журналы 20 %, карта патентов и индустрии 15
+    %, критика протокола ECP 15 %, финальное досье 30 %.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:65
+    quote: Source provenance memos / Мемо по провенансу источников | 20%
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:67
+    quote: ECP protocol critique / Критика протокола КП | 15%
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:69
+    quote: Final dossier / Финальное досье | 30%
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-integrity-rule
+  claim_en: Claims about death, crime, classified programmes, hidden affiliation, medical effects or extraordinary physical
+    mechanisms require explicit evidence labels.
+  claim_ru: Утверждения о смерти, преступлении, секретных программах, скрытой аффилиации, медицинских эффектах или необычных
+    физических механизмах требуют явной метки уровня доказательности.
+  type: teaching
+  polarity: positive
+  scope_en: The only place in this batch where health (medical) effects are mentioned; it sets a rule, makes no claim of effect.
+  scope_ru: Единственное место в партии, где упомянуты медицинские эффекты; оно задаёт правило, но не заявляет эффекта.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/SYLLABUS.md:73
+    quote: Claims about death, crime, classified programs, hidden affiliation, medical effects or extraordinary physical mechanisms
+      require explicit evidence labels.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim is faithful to SYLLABUS.md:73-74, but scope_en says it is ''the only place in this batch where health (medical)
+      effects are mentioned''. Not so: AGENTS.md:49 forbids ''medical/diagnostic language'' in this batch. Scope contradicts
+      f-uapa-no-overclaiming; reword.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-calendar-flow
+  claim_en: 'The calendar plans five blocks over 14 weeks starting 5 January 2026: source grading, sensor forensics, dynamics
+    and subsystems, patents and propulsion lectures, and dossier defence.'
+  claim_ru: 'Календарь планирует пять блоков на 14 недель с 5 января 2026: оценка источников, сенсорная форензика, динамика
+    и подсистемы, патенты и движители, защита досье.'
+  type: observation
+  polarity: positive
+  scope_en: A schedule with fixed dates while the course is marked draft with no platform id (see f-uapp-draft-status).
+  scope_ru: Расписание с фиксированными датами при том, что курс помечен как черновик без id платформы (см. f-uapp-draft-status).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:11
+    quote: Source grading / Оценка источников :a1, 2026-01-05, 14d
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:19
+    quote: Dossier defense / Защита досье :a5, after a4, 14d
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-weekly-topics
+  claim_en: The weekly table runs from the evidence ladder and archive triage through sensors, materials and propulsion hypotheses,
+    a patent map and ECP, to a final dossier and peer review in week 14.
+  claim_ru: Недельная таблица идёт от шкалы доказательности и разбора архивов через сенсоры, материалы и движительные гипотезы,
+    патентную карту и ECP к финальному досье и взаимной рецензии на 14-й неделе.
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:24
+    quote: 'Course frame: UAP as research object / Рамка курса: UAP как объект исследования'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:36
+    quote: Reverse-engineering studio / Студия реверс-инжиниринга
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:37
+    quote: Presentation and defense / Презентация и защита
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-contested-topics
+  claim_en: Weeks 6 to 8 teach Element 115 and Dubna, electrogravitics and Biefeld-Brown, and EMDrive, superconductors and
+    metamaterials, with outputs framed as a technical note, a literature memo and an evidence audit.
+  claim_ru: Недели 6-8 посвящены элементу 115 и Дубне, электрогравитике и Бифельду-Брауну, EMDrive, сверхпроводникам и метаматериалам;
+    результаты оформлены как техническая заметка, литературный меморандум и аудит доказательств.
+  type: observation
+  polarity: positive
+  scope_en: The framing (memo, audit) treats the topics as claims to be examined, not as results.
+  scope_ru: Формулировки (меморандум, аудит) трактуют темы как утверждения для проверки, а не как результаты.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-propulsion-literature
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:29
+    quote: Element 115 and Dubna context / Элемент 115 и контекст Дубны
+    relation: supports
+  - source: uap-propulsion-literature
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:30
+    quote: Electrogravitics and Biefeld-Brown / Электрогравитика и Бифельд-Браун
+    relation: supports
+  - source: uap-propulsion-literature
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:31
+    quote: Evidence audit
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes. Scope reading (topics framed as claims to be examined) is interpretive; memo and audit outputs are in the
+      calendar.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gov-reports
+  claim_en: Week 3 compares government reports and observation programmes from ODNI, NASA and AARO.
+  claim_ru: Неделя 3 сравнивает государственные отчёты и программы наблюдения ODNI, NASA и AARO.
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-gov-reports
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:26
+    quote: ODNI/NASA/AARO comparison / Сравнение ODNI/NASA/AARO
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-trained-cognition
+  claim_en: Week 12 is framed as 'why use trained cognition when instruments are insufficient', with an instrument-gap case
+    study and a 'method justification' as output, which presents trained perception as a method to be justified.
+  claim_ru: Неделя 12 названа «зачем применять тренированное восприятие при нехватке приборов»; её содержание — разбор инструментального
+    разрыва, результат — «обоснование метода», то есть тренированное восприятие подано как метод, который нужно обосновать.
+  type: opinion
+  polarity: positive
+  scope_en: Sits beside week 11 and the syllabus rule that ECP is hypothesis generation only; the output 'justification' reads
+    as advocacy, which may be read either way.
+  scope_ru: Стоит рядом с неделей 11 и правилом программы, что ECP — только генерация гипотез; результат «обоснование» читается
+    как отстаивание, возможна и другая трактовка.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/COURSE_CALENDAR.md:35
+    quote: Why use trained cognition when instruments are insufficient / Зачем применять тренированное восприятие при нехватке
+      приборов | Instrument-gap case study / Разбор инструментального разрыва | Method justification
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-assignments-mismatch
+  claim_en: The assignment ladder diagram shows six steps ending in a capstone dossier, but the table lists five assignments
+    whose titles differ (the diagram's A5 is a lab protocol, the table's fifth is a dossier section).
+  claim_ru: Схема лестницы заданий показывает шесть шагов, заканчивающихся финальным досье, но в таблице пять заданий с другими
+    названиями (A5 на схеме — лабораторный протокол, пятое в таблице — раздел досье).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Diagram and table may describe different layers; the file does not say.
+  scope_ru: Схема и таблица могут описывать разные слои; файл не поясняет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/assignments/README.md:10
+    quote: A5 Lab protocol
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/assignments/README.md:20
+    quote: Biography/source/patent/presentation segment
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-ecp-critique-assignment
+  claim_en: The ECP assignment is a critique of a protocol (blinding, leakage, convergence, controls), not a performance of
+    ECP.
+  claim_ru: Задание по ECP — критика протокола (ослепление, утечки, конвергенция, контроли), а не выполнение ECP.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/assignments/README.md:19
+    quote: ECP protocol critique / Критика протокола КП | Blinding, leakage, convergence, controls
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-purpose
+  claim_en: The exam-gates file says these gates are the only ASRP mechanism that successfully grades discipline rather than
+    recall; no data supports the comparison.
+  claim_ru: Файл экзаменов-шлюзов утверждает, что эти шлюзы — единственный механизм ASRP, успешно оценивающий дисциплину,
+    а не запоминание; данных для сравнения нет.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:4
+    quote: These are the **only ASRP mechanism that successfully grades *discipline* rather than recall**.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-two-sided
+  claim_en: 'Every gate forbids both failure modes: credulous overclaims (''proven alien'') and cynical ones (''proven balloon''),
+    and requires ''unidentified; here is the grade and the missing datum''.'
+  claim_ru: 'Каждый шлюз запрещает оба вида ошибок: легковерные сверхвыводы («доказано инопланетное») и циничные («доказано
+    шар»), и требует «не опознано; вот уровень и недостающие данные».'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Records a symmetric rule well stated by the file; no student outcomes are shown.
+  scope_ru: Фиксирует симметричное правило, хорошо сформулированное в файле; результатов студентов нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:7
+    quote: Every gate forbids **both** failure modes — credulous *and* cynical overclaims
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:11
+    quote: '"proven alien / доказано инопланетное" | "proven balloon / доказано шар"'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:12
+    quote: unresolved disagreement = missing data, not evidence for either side
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-nonnegotiables
+  claim_en: Every gate requires a source grade A-E on each fact, a symmetric kill condition on each hypothesis, a correct
+    'may-NOT-conclude' line, and no use of 'proven' without independent reproduction.
+  claim_ru: Каждый шлюз требует оценку источника A-E для каждого факта, симметричное условие опровержения для каждой гипотезы,
+    верную строку «чего НЕЛЬЗЯ заключить» и запрещает «доказано» без независимого воспроизведения.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:19
+    quote: Every cited fact carries a **source grade A–E**.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:20
+    quote: Every hypothesis carries a **symmetric kill condition**
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:22
+    quote: The word "proven/доказано" is absent unless backed by independent reproduction.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-thresholds
+  claim_en: The six gates run from after module 1 to a capstone; M01 to M05 pass at 80 % with one non-waivable failure each,
+    and M06 needs at least 8/10 from a panel.
+  claim_ru: Шесть шлюзов идут от конца модуля 1 до финала; M01-M05 проходятся при 80 % с одним неснимаемым провалом каждый,
+    M06 требует не менее 8/10 от панели.
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:23
+    quote: EXAM-M01 — Evidence & Safety Frame (after L04)
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:25
+    quote: '**Threshold:** ≥80 %; the one non-waivable: a hypothesis stated without a kill condition ⇒ fail regardless of
+      score.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:46
+    quote: '**Threshold:** ≥8/10 from the panel'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-ait-rule
+  claim_en: Gate M03 treats promoting a case to AIT (advanced aerospace transport candidate) without independent range as
+    a failure, called the course's single founding rule.
+  claim_ru: Шлюз M03 считает провалом повышение случая до AIT (кандидата в передовой аэрокосмический транспорт) без независимой
+    дальности и называет это единственным основополагающим правилом курса.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:33
+    quote: promoting a case to AIT without independent range ⇒ fail (the course's single founding rule)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-aaro-null
+  claim_en: Gate M05 asks students to read 'the AARO Mg-Zn-Bi null', that is, a reported null result, and to build a reproducibility-package
+    template.
+  claim_ru: Шлюз M05 просит студентов прочитать «AARO Mg-Zn-Bi null», то есть сообщённый нулевой результат, и составить шаблон
+    пакета воспроизводимости.
+  type: observation
+  polarity: positive
+  scope_en: The report itself is not identified here.
+  scope_ru: Сам отчёт здесь не определён.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-aaro-null
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:40
+    quote: read the AARO Mg-Zn-Bi null; build the reproducibility-package template.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-capstone
+  claim_en: The final gate requires a full dossier and an oral defence of boundaries before a three-agent panel (subject,
+    source, sceptic); a null or undecided dossier with a clean audit trail scores full marks and an exotic verdict on grade-D
+    testimony fails.
+  claim_ru: Финальный шлюз требует полное досье и устную защиту границ перед панелью из трёх агентов (предмет, источники,
+    скептик); нулевое или неопределённое досье с чистым следом аудита получает полный балл, экзотический вердикт на показаниях
+    уровня D проваливается.
+  type: teaching
+  polarity: positive
+  scope_en: The panel is described as agents; whether the agents are AI or people is not stated in the file.
+  scope_ru: Панель названа агентами; AI это или люди, в файле не сказано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:44
+    quote: then **defend the boundaries orally** before a 3-agent panel (subject specialist + source specialist + sceptic)
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:46
+    quote: '**a null/undecided dossier with a clean audit trail scores full marks**; an exotic verdict on grade-D testimony
+      fails.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-one-competency
+  claim_en: The one competency no gate waives is the ability to state what a result does not prove.
+  claim_ru: Единственное умение, которого не снимает ни один шлюз, — способность сказать, чего результат не доказывает.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:48
+    quote: '*The ability to state what a result does not prove.*'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uaps-gates-standard
+  claim_en: The gates are said to follow section 5b of the ASRP enhanced standard.
+  claim_ru: Шлюзы, по их словам, следуют разделу 5b расширенного стандарта ASRP.
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-enhanced-standard
+    locator: courses/uap-reverse-engineering/exams/EXAM_GATES.md:4
+    quote: Per `enhanced-standard.md` §5b.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18

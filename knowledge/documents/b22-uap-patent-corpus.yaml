@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-uap-patent-corpus
+  path: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP course: detailed patent corpus (PAT-001 to PAT-014)'
+  title_ru: 'Курс по UAP: детальный корпус патентов (PAT-001…PAT-014)'
+  genre: reference
+  topic: uap-reverse-engineering-course
+  thesis_en: The corpus treats propulsion patents as public engineering claims, not proof, and gives each of fourteen cards
+    a conventional explanation, controls and a test design before any exotic reading.
+  thesis_ru: Корпус рассматривает патенты на движители как публичные инженерные утверждения, а не доказательства, и для каждой
+    из четырнадцати карточек даёт обычное объяснение, контроли и дизайн теста до экзотического прочтения.
+  rests_on:
+  - finding: f-uappat-patent-is-claim
+    relation: supports
+  - finding: f-uappat-card-structure
+    relation: supports
+  - finding: f-uappat-brown-null-matrix
+    relation: supports
+  - finding: f-uappat-ehd-before-gravity
+    relation: supports
+  - finding: f-uappat-frolov-not-accepted
+    relation: supports
+  source_base_en: 'Course-written reading notes on public patent documents (links printed per card) and two local ASRP archive
+    files. The patents were not opened in this pass; statements about them are the course''s own summaries. Strongly sceptical
+    in tone: the evidence rule and plausibility gates limit what the patents can support. No outside peer-reviewed science
+    is cited.'
+  source_base_ru: 'Учебные заметки курса о публичных патентных документах (ссылки в каждой карточке) и два локальных файла
+    архива ASRP. Патенты в этом проходе не открывались; утверждения о них — собственные резюме курса. Тон строго скептический:
+    правило доказательности и пороги правдоподобия ограничивают, что патенты могут подтверждать. Внешняя рецензируемая наука
+    не цитируется.'
+  links_internal:
+  - document: courses/uap-reverse-engineering/lectures
+    relation: part_of_series
+    note_en: Header links to Lecture 01 on reading propulsion patents.
+    note_ru: В шапке ссылка на лекцию 01 о чтении патентов на движители.
+    evidence: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:3
+  - document: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+    relation: related
+    note_en: Header links to the Patent Studio page.
+    note_ru: В шапке ссылка на страницу Patent Studio.
+    evidence: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:3
+  - document: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md
+    relation: related
+    note_en: Cards PAT-002 to PAT-004 are the patent base of the HV-capacitor lab.
+    note_ru: Карточки PAT-002…PAT-004 — патентная основа лаборатории HV-конденсатора.
+    evidence: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:136
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: 'Same idea in the research hub: a patent or application is a claim, not validation of the effect. The corpus
+      states it for propulsion patents; it does not retell that research claim.'
+    note_ru: 'Та же мысль в хабе: патент или заявка — claim, а не подтверждение эффекта. Корпус формулирует её для патентов
+      на движители, не пересказывая это исследовательское утверждение.'
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: The Chernobrov/Frolov card relies on the study archive that the study says records claims without validating
+      them.
+    note_ru: Карточка Черноброва/Фролова опирается на архив исследования, который, по словам исследования, фиксирует claims,
+      не подтверждая их.
+  links_other_hubs:
+  - target: 'course: UAP reverse engineering'
+    relation: part_of
+    note_en: Knowledge-layer file of the UAP reverse-engineering course.
+    note_ru: Файл слоя знаний курса по UAP reverse engineering.
+  open_questions_en:
+  - Patent contents (numbers, claims, applicants) were not checked against the patent pages; a later run should open them.
+  - The file states no draft status for the corpus; PAT-014 and the pending-searches table show work in progress.
+  open_questions_ru:
+  - Содержание патентов (номера, claims, заявители) не сверялось со страницами патентов; следующий запуск должен их открыть.
+  - Файл не называет статус черновика корпуса; PAT-014 и таблица отложенных поисков показывают работу в процессе.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] links_internal courses/uap-reverse-engineering/lectures/01-how-to-read-propulsion-patents.md
+      -> courses/uap-reverse-engineering/lectures (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b22

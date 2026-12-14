@@ -1,0 +1,632 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robsrc-meta
+  claim_en: The index header records course id, title, preparation date 2026-06-28 and source_count 35, with a note that summaries
+    are paraphrased and full ISO standards may require purchase.
+  claim_ru: Заголовок индекса фиксирует id и название курса, дату подготовки 2026-06-28 и source_count 35, с примечанием,
+    что пересказы парафразированы, а полные стандарты ISO могут требовать покупки.
+  type: observation
+  polarity: positive
+  scope_en: The 35 entries ROB-001 to ROB-035 are present in the file, matching source_count.
+  scope_ru: 35 записей ROB-001…ROB-035 присутствуют в файле, что совпадает с source_count.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:4
+    quote: 'prepared_on:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:5
+    quote: 'source_count: 35'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:6
+    quote: Summaries are paraphrased.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-fields
+  claim_en: Each source carries themes, a summary, course implications, cautions and a module mapping (M1 to M5); use and
+    caution fields repeat course_implications and cautions.
+  claim_ru: Каждый источник содержит темы, краткое содержание, следствия для курса, оговорки и привязку к модулям (M1–M5);
+    поля use и caution повторяют course_implications и cautions.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:19
+    quote: 'course_implications: Before writing command-level lessons'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:20
+    quote: 'cautions: Rolling documentation pages can change'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:28
+    quote: 'caution: Rolling documentation pages can change'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-distro-decision
+  claim_en: For the ROS 2 Lyrical Luth release page, the index says to decide before writing command-level lessons whether
+    the course targets Lyrical or an older ecosystem-stable distro such as Jazzy.
+  claim_ru: Для страницы релиза ROS 2 Lyrical Luth индекс говорит, что до написания командных уроков нужно решить, берёт ли
+    курс Lyrical или более старый стабильный дистрибутив вроде Jazzy.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-001
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:19
+    quote: decide whether the course targets Lyrical or an older ecosystem-stable distro such as Jazzy
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-sim-caution
+  claim_en: The Gazebo entry cautions that simulation fidelity depends on model assumptions and does not prove hardware safety.
+  claim_ru: Запись о Gazebo предупреждает, что точность симуляции зависит от допущений модели и не доказывает безопасность
+    оборудования.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b61-rob-ref002
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:236
+    quote: Simulation fidelity depends on model assumptions and does not prove hardware safety.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-orbslam-caution
+  claim_en: The ORB-SLAM2 entry cautions not to present the system as universally robust, since performance depends on texture,
+    lighting, motion, calibration and compute.
+  claim_ru: 'Запись об ORB-SLAM2 предупреждает не выдавать систему за универсально надёжную: качество зависит от текстуры,
+    освещения, движения, калибровки и вычислительных ресурсов.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-017
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:365
+    quote: Do not present as universally robust
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-icp-caution
+  claim_en: The ICP entry cautions that ICP can converge to wrong local minima and that students should test failure cases.
+  claim_ru: Запись об ICP предупреждает, что ICP может сходиться к неверным локальным минимумам и студентам стоит проверять
+    случаи отказа.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-020
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:429
+    quote: ICP can converge to wrong local minima
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-datasets-caution
+  claim_en: 'Dataset entries carry limits: KITTI has driving-domain bias and is no substitute for indoor data; TUM RGB-D conditions
+    are controlled compared with many deployments; EuRoC is more advanced than a first SLAM lab; Open X-Embodiment needs careful
+    framing around bias and evaluation limits.'
+  claim_ru: 'У датасетов указаны ограничения: KITTI смещён к домену вождения и не заменяет данные в помещении; условия TUM
+    RGB-D контролируемы по сравнению с реальными применениями; EuRoC сложнее первой лабы по SLAM; Open X-Embodiment требует
+    осторожной подачи из-за смещений и пределов оценки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-025
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:535
+    quote: driving-domain bias
+    relation: supports
+  - source: rob-026
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:557
+    quote: Dataset conditions are controlled compared with many real deployments.
+    relation: supports
+  - source: rob-027
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:579
+    quote: More advanced than a first SLAM lab.
+    relation: supports
+  - source: rob-028-robsrc
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:601
+    quote: Requires careful framing around bias
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-iso-caution
+  claim_en: The ISO entries caution that the public overview is not a compliance procedure, full requirements may need paid
+    access and expert interpretation, and student projects must not be implied to be certified.
+  claim_ru: Записи об ISO предупреждают, что публичный обзор — не процедура соответствия, полные требования могут требовать
+    платного доступа и экспертной трактовки, а студенческие проекты нельзя представлять сертифицированными.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-029
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:623
+    quote: Public overview is not a compliance procedure.
+    relation: supports
+  - source: rob-030
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:644
+    quote: Full requirements may require paid access and expert interpretation.
+    relation: supports
+  - source: rob-031
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:665
+    quote: Do not imply student projects are certified.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-industry-caution
+  claim_en: 'The industry and market entries (IFR press releases, Stanford AI Index) are marked as context only: not to drive
+    technical claims, not safety or performance evidence, and report summaries are secondary evidence.'
+  claim_ru: 'Отраслевые и рыночные записи (пресс-релизы IFR, Stanford AI Index) помечены как контекст: не должны определять
+    технические утверждения, не являются свидетельством безопасности или производительности, а сводки отчётов — вторичные
+    свидетельства.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-033
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:708
+    quote: Press release context should not drive technical claims.
+    relation: supports
+  - source: rob-034
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:729
+    quote: should not be used as safety or performance evidence
+    relation: supports
+  - source: rob-035
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:751
+    quote: Report-level summaries are secondary evidence.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-realtime-caution
+  claim_en: 'The ROS 2 real-time demo entry is an advanced topic: beginner lessons should avoid hard real-time claims.'
+  claim_ru: 'Запись о демо реального времени ROS 2 помечена как продвинутая тема: в начальных уроках не стоит делать утверждений
+    о жёстком реальном времени.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-006
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:129
+    quote: avoid making hard real-time claims in beginner lessons
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-calibration-caution
+  claim_en: The camera-calibration entry says quality depends on image diversity, pattern quality, lighting and careful residual
+    checks.
+  claim_ru: Запись о калибровке камеры говорит, что качество зависит от разнообразия снимков, качества шаблона, освещения
+    и внимательной проверки остатков.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-019
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:407
+    quote: Calibration quality depends on image diversity
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-microros-caution
+  claim_en: The micro-ROS entry says not to require it unless the course hardware includes supported microcontrollers.
+  claim_ru: Запись о micro-ROS говорит не требовать его, если оборудование курса не включает поддерживаемые микроконтроллеры.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-008
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:171
+    quote: Do not require unless the course hardware includes supported microcontrollers.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-nav2-caution
+  claim_en: The Nav2 entry cautions that navigation behaviour is highly robot- and environment-specific and examples require
+    tuning.
+  claim_ru: Запись о Nav2 предупреждает, что поведение навигации сильно зависит от робота и среды, а примеры требуют настройки.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-009-robsrc
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:193
+    quote: Navigation behavior is highly robot- and environment-specific
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsrc-nist
+  claim_en: The NIST entry describes a program page on robotic systems for smart manufacturing as context for test methods
+    and reproducible evaluation, and cautions it is orientation, not a lab protocol.
+  claim_ru: Запись о NIST описывает страницу программы по роботизированным системам для умного производства как контекст для
+    методов тестирования и воспроизводимой оценки и предупреждает, что это ориентир, а не протокол лаборатории.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-032
+    locator: courses/robotics/knowledge/deep-research/sources.yaml:687
+    quote: Program page is orientation, not a lab protocol by itself.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

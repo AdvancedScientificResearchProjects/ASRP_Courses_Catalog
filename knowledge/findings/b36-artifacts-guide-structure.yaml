@@ -1,0 +1,351 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b36-guide-structure-counts
+  claim_en: The course has 5 modules and 10 lessons.
+  claim_ru: В курсе 5 модулей и 10 уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-limit
+  claim_en: The reference ids per lesson show which sources a lesson names, not whether the lesson reproduces them correctly.
+  claim_ru: Ссылки-ID по урокам показывают, какие источники урок называет, а не верно ли он их воспроизводит.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:50
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-lesson-lengths
+  claim_en: 'Lesson texts are short: from 32 lines (lesson 5.2) to 86 lines (lesson 4.1); all other lessons are 33-46 lines.'
+  claim_ru: 'Тексты уроков короткие: от 32 строк (урок 5.2) до 86 строк (урок 4.1); остальные — 33–46 строк.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:48
+    quote: '| 5.2 | Ethics of influence, placebo/nocebo and limits of claims | Lesson: Ethics of influence, placebo/nocebo
+      and limits of claims | REF-001, REF-002, REF-004, REF-005 | 32 |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:45
+    quote: '| 4.1 | Sensors, feedback and embodied interaction | Lesson: Sensors, feedback and embodied interaction | REF-001,
+      REF-002, REF-004, REF-005, REF-006, REF-007, REF-008 | 86 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Pass with note: the line counts (32, 86, others 33-46) are all in COURSE_MAP.md:39-48; ''short'' is the writer''s
+      adjective, not the document''s.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-descriptions-templated
+  claim_en: 'Module and lesson descriptions repeat the title with a prefix (''Course module: …'', ''Lesson: …'').'
+  claim_ru: 'Описания модулей и уроков повторяют название с префиксом («Course module: …», «Lesson: …»).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:29
+    quote: 'Course module: The artifact as a system'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/MODULES.md:21
+    quote: 'Lesson: Object, user, context and protocol of use'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-module-folder
+  claim_en: Each module folder holds module.yaml, a module-level content.md and a README.md.
+  claim_ru: В каждой папке модуля есть module.yaml, content.md уровня модуля и README.md.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/MODULES.md:17
+    quote: '`module.yaml`, `content.md` (module-level text), `README.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-ref-per-lesson
+  claim_en: Lesson 4.2 cites four reference ids (REF-004, REF-006, REF-007, REF-008); lesson 5.1 cites REF-001, REF-003, REF-004,
+    REF-005.
+  claim_ru: Урок 4.2 цитирует четыре ссылки (REF-004, REF-006, REF-007, REF-008); урок 5.1 — REF-001, REF-003, REF-004, REF-005.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/MODULES.md:91
+    quote: 'Reference ids cited: REF-004, REF-006, REF-007, REF-008'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/MODULES.md:104
+    quote: 'Reference ids cited: REF-001, REF-003, REF-004, REF-005'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-generated
+  claim_en: The course map and banner are generated from the YAML files; the numbers on the guide pages are computed by a
+    script.
+  claim_ru: Карта курса и баннер сгенерированы из YAML-файлов; числа на страницах guide вычисляются скриптом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/COURSE_MAP.md:17
+    quote: Generated from `modules/*/module.yaml`
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-structure-figures
+  claim_en: The one scheme the course itself shows is a Mermaid module flow from the old README, redrawn as an EN/RU SVG pair;
+    navigation icons are generated and carry no content.
+  claim_ru: Единственная схема курса — Mermaid-поток модулей из старого README, перерисованный как пара SVG EN/RU; иконки
+    навигации сгенерированы и не несут содержания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/FIGURES.md:11
+    quote: The one scheme the course shows (a Mermaid block in the old README) is redrawn as an EN/RU SVG pair
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/FIGURES.md:20
+    quote: Navigation icons in `guide/assets/icons/` are generated and carry no content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36

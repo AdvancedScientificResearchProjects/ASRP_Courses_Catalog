@@ -1,0 +1,994 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-tpl-spec-purpose
+  claim_en: The authoring spec is the control document for writing the lessons of module 08 (Minor Arcana), modelled on the
+    book-style navigation of a sibling embedded-systems course, going 'deeper' and adding humour.
+  claim_ru: Спецификация авторинга — контрольный документ для написания уроков модуля 08 (Малые Арканы) по образцу книжной
+    навигации соседнего курса по встраиваемым системам, «глубже» и с юмором.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:3
+    quote: Control document for authoring `modules/08-praktikum-malyh-arkanov/lessons/<slug>/content.md`.
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:4
+    quote: This module goes **deeper** and adds humor.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-finished-examples
+  claim_en: The spec refers to 'the two finished examples L1/L3', i.e. says lessons 1 and 3 of module 08 exist as models,
+    while it sets the plan for lessons 4-12.
+  claim_ru: Спецификация ссылается на «два готовых примера L1/L3», то есть сообщает, что уроки 1 и 3 модуля 08 существуют
+    как образцы, а для уроков 4-12 задаёт план.
+  type: observation
+  polarity: positive
+  scope_en: Status claim made by the spec itself; the lessons were not read in this batch.
+  scope_ru: Утверждение о статусе, сделанное самой спецификацией; уроки в этой партии не читались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:6
+    quote: and the two finished examples L1/L3.
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:21
+    quote: '| # | Slug | Author-model focus (from lecture track) |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-three-layers
+  claim_en: 'Non-negotiable 1: three layers are always kept separate: author model, research/contested (SRC IDs, ''pedagogy,
+    never proof'') and operator discipline.'
+  claim_ru: 'Непреложное правило 1: три слоя всегда разделены: авторская модель, исследования/спорное (SRC ID, «педагогика,
+    а не доказательство») и дисциплина оператора.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:12
+    quote: 1. **Three layers, always separate:** `author_model` (the tradition's system) · `research/contested` (cite SRC-IDs;
+      pedagogy, never proof) · `operator discipline` (the transferable skill).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-no-claims
+  claim_en: Non-negotiable 3 bans claims of medical, diagnostic or healing effect, guaranteed prediction, 'science proved',
+    beginner summoning, work on the deceased, illness or others' past lives; symptoms are a stop-signal and a reason to see
+    a doctor.
+  claim_ru: Непреложное правило 3 запрещает утверждения о медицинском, диагностическом или лечебном эффекте, гарантированном
+    предсказании, «наука доказала», вызывании для новичков, работе с умершими, болезнью и чужими прошлыми жизнями; симптомы
+    — сигнал остановки и повод идти к врачу.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The spec's own limit on effect claims; it shows what lessons are required not to say.
+  scope_ru: Собственное ограничение спецификации на утверждения об эффектах; показывает, что уроки обязаны не говорить.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:14
+    quote: 3. **No claims:** no medical/diagnostic/healing, no guaranteed prediction, no "science proved…", no beginner summoning
+      / work on deceased / illness / others' "past lives". Symptoms = stop-signal → doctor.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-evidence-discipline
+  claim_en: Every strong claim in a lesson must carry an SRC ID from the course research map; diagram labels are Russian with
+    one English abstract line each.
+  claim_ru: Каждое сильное утверждение в уроке должно нести SRC ID из карты исследований курса; подписи диаграмм русские,
+    под каждой — одна английская строка-аннотация.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: esx-course-research-map-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:17
+    quote: 6. **Evidence discipline:** every strong claim → an SRC-ID from `course-research-map.md`. Mermaid diagram labels
+      in Russian + one English abstract line under each diagram.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-tarot-separate
+  claim_en: Tarot is declared a separate course/repository; module 08 must not be called 'the Tarot course' and refers to
+    Tarot only as a related separate course.
+  claim_ru: Таро объявлено отдельным курсом/репозиторием; модуль 08 нельзя называть «курсом Таро», на Таро он ссылается лишь
+    как на связанный отдельный курс.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:15
+    quote: 4. **Tarot is a SEPARATE course/repo.** Do not describe this module as "the Tarot course." Refer to Tarot only
+      as a *related, separate course* (attunement-to-arcana context) via the Related-courses line.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-bilingual
+  claim_en: 'The spec requires a bilingual body: every meaningful block in English, then its Russian equivalent, with headings
+    in the form EN / RU.'
+  claim_ru: 'Спецификация требует двуязычного тела: каждый значимый блок по-английски, затем русский эквивалент, заголовки
+    в виде EN / RU.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:16
+    quote: 5. **Bilingual body, not just headings:** every meaningful block is EN then its RU equivalent (paired). Headings
+      are `EN / RU`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-lesson-targets
+  claim_en: 'Target per lesson: 2500-4000 words and at least four Mermaid diagrams, with a worked example, a five-question
+    self-test, an exam and an English abstract.'
+  claim_ru: 'Цель на урок: 2500-4000 слов и не менее четырёх Mermaid-диаграмм, с разбором примера, самопроверкой из пяти вопросов,
+    экзаменом и английской аннотацией.'
+  type: observation
+  polarity: positive
+  scope_en: A target for writers, not a measurement of existing lessons.
+  scope_ru: Цель для авторов, а не измерение существующих уроков.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:57
+    quote: 'Target length: **2500–4000 words**, genuinely substantial. Minimum **4 Mermaid diagrams** per lesson'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:45
+    quote: '## 🧪 Worked example / Разбор   (a concrete mini-walkthrough)'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:52
+    quote: '## English Abstract / Английская аннотация'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-lesson-topics
+  claim_en: 'The per-lesson table plans lessons 4-12: Fire (energy, hands as sensor), Earth (structure, remote-viewing target
+    discipline), Water (time, presentiment as contested), Air (probability, ganzfeld criticism), Life, Death, threes and fours,
+    fives to aces as theory, and the magic circle as laboratory.'
+  claim_ru: 'Таблица уроков планирует уроки 4-12: Огонь (энергия, руки как сенсор), Земля (структура, дисциплина цели remote
+    viewing), Вода (время, presentiment как спорное), Воздух (вероятность, критика ganzfeld), Жизнь, Смерть, тройки и четвёрки,
+    пятёрки-тузы как теория, магический круг как лаборатория.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: esx-author-model-tradition-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:23
+    quote: 2 of Swords / Fire = energy. Anahata, polarization, hands as sensor;
+    relation: supports
+  - source: esx-author-model-tradition-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:26
+    quote: 'Past & future forks; scenario vs prophecy; ganzfeld/free-response criticism: post-hoc fitting is dangerous.'
+    relation: supports
+  - source: esx-author-model-tradition-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:29
+    quote: Death = spent/completed process; never applied to people in base course; police-psychic/forensic harm boundary;
+      neutral decay targets.
+    relation: supports
+  - source: esx-author-model-tradition-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:31
+    quote: 'The magic circle as a lab: author-model bounded zone + research lab frame;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-zener
+  claim_en: 'The Zener block in lesson 4: a 25-card run, guess logged before feedback, chance expectation 5/25 = 20% (5 hits);
+    a single high run is not proof; only pre-registered, repeated, properly randomised runs mean anything and results stay
+    contested; framed as attention/feedback training, never as proof of ESP.'
+  claim_ru: 'Блок Зенера в уроке 4: прогон из 25 карт, догадка фиксируется до обратной связи, ожидаемый случайный уровень
+    5/25 = 20% (5 попаданий); одиночный высокий прогон не доказательство; значение имеют лишь предрегистрированные, повторяемые,
+    правильно рандомизированные прогоны, и результаты остаются спорными; подача как тренировка внимания/обратной связи, а
+    не доказательство ESP.'
+  type: method
+  polarity: positive
+  scope_en: The chance level (20% for five symbols, 5 hits in 25) is a correct basic probability; the spec does not state
+    any observed result. It cites the Rhine source (SRC-003) and the ganzfeld line without giving their findings.
+  scope_ru: Случайный уровень (20% для пяти символов, 5 из 25) — верная базовая вероятность; наблюдаемых результатов спецификация
+    не приводит. Она ссылается на Rhine (SRC-003) и линию ganzfeld без их результатов.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: esx-rhine-zener-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:111
+    quote: 'Method: standard 25-card run (5×5), sender/receiver or clairvoyance mode, **guess logged before feedback**, double-blind
+      if possible.'
+    relation: supports
+  - source: esx-rhine-zener-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:111
+    quote: chance expectation = 5/25 = **20%** (5 hits)
+    relation: supports
+  - source: esx-rhine-zener-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:111
+    quote: Frame as **attention/feedback discipline training**, never as proof of ESP.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-humour
+  claim_en: Each lesson must carry at least three 'stand-up break' humour callouts, affectionate and skeptic-friendly; a joke
+    must never undercut a safety instruction or restate a forbidden claim as true.
+  claim_ru: Каждый урок должен нести не менее трёх юмористических врезок «стендап-пауза», доброжелательных и дружелюбных к
+    скептикам; шутка не должна подрывать инструкцию безопасности или подавать запрещённое утверждение как истинное.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:83
+    quote: 'Recurring device, **≥3 per lesson**, as a labelled callout so it never contaminates the serious layers:'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:89
+    quote: '**Hard rules:** never undercut a safety instruction with a joke;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-forbidden
+  claim_en: 'The spec bans verbatim: ''Science proved...'', ''you will be able to diagnose/heal'', ''predict the future precisely'',
+    ''work with the dead'', ''safe for everyone'', ''if it did not work you are weak''.'
+  claim_ru: 'Спецификация дословно запрещает: «Наука доказала…», «вы сможете диагностировать/лечить», «точно предсказывать
+    будущее», «работать с умершими», «безопасно для всех», «если не получилось — вы слабый».'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:119
+    quote: '## 7. Forbidden wording (verbatim ban)'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:120
+    quote: '"Наука доказала…", "вы сможете диагностировать/лечить", "точно предсказывать будущее", "работать с умершими",
+      "безопасно для всех", "если не получилось — вы слабый"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-related-courses
+  claim_en: The footer of every lesson names Tarot as a separate ASRP course linked to the extrasensory course and points
+    to a school platform.
+  claim_ru: Подвал каждого урока называет Таро отдельным курсом ASRP, связанным с курсом по экстрасенсорике, и даёт ссылку
+    на платформу школы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:117
+    quote: '`**Related courses / Связанные курсы:** Tarot is a separate ASRP course/repository (attunement to the Arcana)
+      linked to this extrasensory course.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-exam-structure
+  claim_en: 'The exam template: the student explains the model without promises, performs a scored task with a stated pass
+    threshold, and demonstrates a boundary skill; budget of 4 minor gates and 1 final exam across 12 lectures.'
+  claim_ru: 'Шаблон экзамена: ученик объясняет модель без обещаний, выполняет оцениваемую задачу с заявленным порогом сдачи
+    и демонстрирует граничный навык; бюджет — 4 малых зачёта и 1 итоговый экзамен на 12 лекций.'
+  type: method
+  polarity: positive
+  scope_en: 'The threshold is a placeholder: the rubric gives only ''e.g. 8/10 blind trials''.'
+  scope_ru: 'Порог — заготовка: рубрика даёт лишь «напр. 8/10 blind trials».'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:4
+    quote: '> Track budget: 4 minor gates + 1 final exam across 12 lectures'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:9
+    quote: 1. **Explains** the lecture's model with no medical/physical/predictive promises.
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:10
+    quote: 2. **Performs a scored task** — a blind or observational drill with a stated pass threshold.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-exam-blind
+  claim_en: The blind-test protocol requires sealed unknown targets, categories fixed in advance, raw signal logged before
+    feedback, hit/miss/ambiguous scoring with no post-hoc rewriting, and a report with no claim of proof.
+  claim_ru: Протокол слепого теста требует запечатанных неизвестных целей, категорий, заданных заранее, записи сырого сигнала
+    до обратной связи, оценки hit/miss/ambiguous без переписывания постфактум и отчёта без заявлений о доказательстве.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:30
+    quote: '- Targets sealed and unknown to the student (double-blind if a monitor is present).'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:32
+    quote: '- Raw signal logged **before** any feedback.'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:33
+    quote: '- Score = hit / miss / ambiguous; **no post-hoc rewriting** of the original protocol.'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:34
+    quote: '- Report states results **without** any claim of proof.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-exam-forbidden
+  claim_en: Exam forbidden wording includes 'Science proved the Minor Arcana', 'You will diagnose illness / locate people
+    / predict the future', 'safe for everyone' and 'if it did not work, you are weak'.
+  claim_ru: Запрещённые формулировки экзаменов включают «Наука доказала Малые Арканы», «Вы сможете диагностировать болезни
+    / искать людей / предсказывать будущее», «безопасна для всех» и «если не получилось, значит вы слабый».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:43
+    quote: '- "Science proved the Minor Arcana." / «Наука доказала Малые Арканы.»'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-exam.md:44
+    quote: '- "You will diagnose illness / locate people / predict the future."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-lecture-callout
+  claim_en: The lecture template puts a warning callout 'Author model vs science' near the top (the taxonomy is the author's,
+    tested for repeatability and protocol quality, with no medical or predictive guarantee) and a 'Boundary' note after each
+    research citation saying what it does and does not claim.
+  claim_ru: Шаблон лекции ставит наверху предупреждающую врезку «Модель автора и наука» (таксономия авторская, проверяется
+    повторяемость и качество протокола, без медицинской или предсказательной гарантии) и после каждой исследовательской ссылки
+    заметку «Граница» о том, что она утверждает и чего не утверждает.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-lecture.md:28
+    quote: '> ⚠️ **Author model vs science / Модель автора и наука.** <one-sentence framing that this is the author''s taxonomy,
+      tested for repeatability/protocol quality, with no medical/predictive guarantee.>'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-lecture.md:53
+    quote: '> **Boundary / Граница.** <what the citation does and does not claim.>'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-lecture-placeholders
+  claim_en: 'The lecture template is an unfilled form: placeholders such as <Title EN>, <objective 1>, <…> stand where lesson
+    text goes; it shows module 08 as ''Higher School'' practicum and links a Tarot context pack.'
+  claim_ru: 'Шаблон лекции — незаполненная форма: на месте текста урока стоят заготовки вида <Title EN>, <objective 1>, <…>;
+    он называет модуль 08 практикумом «Высшей школы» и ссылается на контекст-пак Таро.'
+  type: observation
+  polarity: positive
+  scope_en: 'A template, not a lesson: no content claims are made.'
+  scope_ru: 'Шаблон, а не урок: утверждений по содержанию нет.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-lecture.md:1
+    quote: '# Lecture N / Лекция N — <Title EN> / <Название RU>'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-lecture.md:38
+    quote: '- **EN** — <objective 1> / **EN** — <objective 2> / **EN** — <objective 3>'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-lecture.md:5
+    quote: '**Context Pack / Контекст-пак:** [PACK-M6-TARO](../../context-packs/PACK-M6-TARO.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-practicum-neutral
+  claim_en: The practicum template allows only neutral objects as targets ('no people, health, future'), requires one word
+    per mode recorded before any guess, marks interpretation as a guess, an exit sequence, and stop-signals (derealisation,
+    fear, chest/dizziness, obsessive rumination).
+  claim_ru: Шаблон практикума допускает только нейтральные объекты как цели («ни людей, ни здоровья, ни будущего»), требует
+    по одному слову на режим до догадки, помечает интерпретацию как догадку, последовательность выхода и стоп-сигналы (дереализация,
+    страх, грудь/головокружение, навязчивость).
+  type: method
+  polarity: positive
+  scope_en: The stop-signals show the template itself names physical and psychological risks of the practice.
+  scope_ru: Стоп-сигналы показывают, что сам шаблон называет физические и психологические риски практики.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-practicum.md:11
+    quote: '| Targets / Цели | Neutral objects only — no people, health, future. / Только нейтральные объекты — ни людей,
+      ни здоровья, ни будущего. |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-practicum.md:12
+    quote: '| Raw signal / Сырой сигнал | One word per mode, recorded **before** any guess.'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-practicum.md:17
+    quote: '| Safety / Безопасность | Stop-signals: derealization, fear, chest/dizziness, obsessive rumination.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-practicum-pre-post
+  claim_en: The practicum log has a 'pre/post indicators' column, but the template does not say what the indicators are.
+  claim_ru: В журнале практикума есть колонка «pre/post indicators», но шаблон не говорит, что это за показатели.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/course-design/templates/_TEMPLATE-practicum.md:19
+    quote: '**Log columns / Колонки журнала:** `target | mode | raw signal | interpretation (guess) | feedback | pre/post
+      indicators`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16
+- id: f-tpl-spec-rosa-boundary
+  claim_en: Lesson 4 is to cover the biofield boundary through Rosa 1998 and to host the primary Zener blind test.
+  claim_ru: Урок 4 должен раскрыть границу biofield через Rosa 1998 и принять основной слепой тест Зенера.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: esx-rosa-1998-tpl
+    locator: courses/extrasensory/knowledge/course-design/templates/AUTHORING-SPEC-M8.md:23
+    quote: '**Hosts the primary Zener blind test.** biofield boundary (Rosa 1998).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b16
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b16

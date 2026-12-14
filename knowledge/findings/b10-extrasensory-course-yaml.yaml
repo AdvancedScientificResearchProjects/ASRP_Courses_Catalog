@@ -1,0 +1,240 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-escyaml-identity
+  claim_en: 'The file declares a course (type: course, schema_version 2) with slug extrasensory-course and a platform id.'
+  claim_ru: 'Файл объявляет курс (type: course, schema_version 2) со слагом extrasensory-course и идентификатором платформы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/course.yaml:1
+    quote: 'type: course'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:4
+    quote: 'slug: extrasensory-course'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escyaml-title-en
+  claim_en: The English title names the programme as "metaphysical activation of extrasensory perception by unlocking low-activity
+    brain areas" through neurotraining, breath deviation, Tarot and high technology "as research".
+  claim_ru: Английское название формулирует программу как «метафизическую активацию экстрасенсорного восприятия путём разблокировки
+    малоактивных областей мозга» средствами нейротренинга, девиации дыхания, Таро и высоких технологий «как область исследований».
+  type: hypothesis
+  polarity: positive
+  scope_en: A title, not an argument; the yaml gives no mechanism or measurement.
+  scope_ru: Название, а не аргумент; yaml не даёт ни механизма, ни измерения.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/course.yaml:10
+    quote: 'en: ''Metaphysical activation of extrasensory perception by unlocking low-activity brain areas'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escyaml-title-ru-individual
+  claim_en: 'The Russian title is longer than the English one: it adds that the programme takes individual features into account,
+    including genetics and the human microbiome, within a "Body Food System", and calls Tarot a field of scientific research.'
+  claim_ru: 'Русское название длиннее английского: оно добавляет, что программа учитывает индивидуальные особенности, включая
+    генетику и микробиом человека, в рамках «Системы Питания Человеческого Тела» (Body Food System), и называет Таро областью
+    научных исследований.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: 'The two language titles differ in substance: genetics, microbiome and the Body Food System appear only in the
+    Russian title. This is a claim about scope (personalisation by genetics and microbiome) with no source or lesson reference
+    in the file.'
+  scope_ru: 'Названия на двух языках различаются по существу: генетика, микробиом и Body Food System есть только в русском
+    названии. Это заявление о содержании (персонализация по генетике и микробиому) без источника и ссылки на уроки в файле.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/course.yaml:8
+    quote: и системы Таро, как области научных исследований, с учетом индивидуальных особенностей, включая генетику
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:9
+    quote: и микробиом человека в рамках
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:10
+    quote: 'en: ''Metaphysical activation of extrasensory perception by unlocking low-activity brain areas: neurotraining,
+      breath deviation, Tarot and high technology as research'''
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escyaml-locales
+  claim_en: Default locale is ru; locales are ru and en.
+  claim_ru: Язык по умолчанию — ru; языки — ru и en.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/course.yaml:11
+    quote: 'default_locale: ru'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:12
+    quote: 'locales:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escyaml-description-ru
+  claim_en: The only description, in Russian, calls the repository a course repository on neuroengineering, extrasensory perception
+    "as an ASRP frame", neurotraining, safety and the evidence ladder; there is no English description.
+  claim_ru: Единственное описание, на русском, называет репозиторий курс-репозиторием по нейроинженерии, экстрасенсорному
+    восприятию «как ASRP-рамке», нейротренингу, safety и evidence ladder; английского описания нет.
+  type: definition
+  polarity: positive
+  scope_en: The wording "as an ASRP frame" marks extrasensory perception as ASRP's own framing rather than an established
+    topic.
+  scope_ru: Формулировка «как ASRP-рамке» отмечает экстрасенсорное восприятие как собственную рамку ASRP, а не как устоявшуюся
+    тему.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/course.yaml:15
+    quote: 'description:'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:16
+    quote: Курс-репозиторий по нейроинженерии, экстрасенсорному восприятию как ASRP-рамке, нейротренингу, safety
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/course.yaml:17
+    quote: и evidence ladder.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10

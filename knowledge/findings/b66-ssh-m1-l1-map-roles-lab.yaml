@@ -1,0 +1,519 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-m1l1-draft
+  claim_en: 'lesson.yaml marks the lesson status: draft with active: true; the content file is written out in full (explanation,
+    practice, safety, outcome), not a bare scaffold.'
+  claim_ru: 'lesson.yaml помечает урок status: draft при active: true; файл content написан полностью (разбор, практика, безопасность,
+    итог), а не голый каркас.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/lesson.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-goal
+  claim_en: 'Stated goal: before SSH, GDB and crash analysis, fix three things: where the course is heading (module map),
+    who is responsible for what (roles) and where practice is done (lab stand).'
+  claim_ru: 'Заявленная цель: перед SSH, GDB и анализом падений зафиксировать три вещи: куда движется курс (карта модулей),
+    кто за что отвечает (роли) и где выполняется практика (стенд).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:5
+    quote: Это вводный урок всего курса.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:7
+    quote: за что отвечает (роли) и где именно мы выполняем практику (лабораторный стенд).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-defensive-framing
+  claim_en: The course is framed as an engineering discipline of defending and diagnosing one's own systems, not as penetration
+    training; the observable result is artifacts (stand diagram, action journal, trace, core dump analysis), not a "successful
+    hack".
+  claim_ru: Курс подан как инженерная дисциплина защиты и диагностики своих систем, а не как тренинг по проникновению; наблюдаемый
+    результат — артефакты (схема стенда, журнал, trace, разбор core dump), а не «успешный взлом».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:10
+    quote: диагностики *своих* систем, а не как тренинг по проникновению
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:55
+    quote: а не в «успешном взломе».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-structure
+  claim_en: 'Structure: five modules from threat model to postmortem, in a linear order, each building on the artifacts of
+    the previous one; the M1 stand is reused in every later practice.'
+  claim_ru: 'Структура: пять модулей от модели угроз к постмортему в линейном порядке, каждый опирается на артефакты предыдущего;
+    стенд из M1 используется во всех последующих практиках.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:15
+    quote: Курс состоит из пяти модулей, идущих от модели угроз к
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:22
+    quote: стенд из M1 используется во всех последующих практиках.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-roles
+  claim_en: 'Drawing on the NIST SP 800-82 framing, the lesson sets out a minimal role set: asset owner (gives written permission),
+    engineer/defender, observer/reviewer; in the lab the learner combines the roles but must state which role and which permission
+    applies.'
+  claim_ru: 'Опираясь на framing NIST SP 800-82, урок выделяет минимальный набор ролей: владелец актива (даёт письменное разрешение),
+    инженер/защитник, наблюдатель/ревьюер; в учебной среде ученик совмещает роли, но обязан указывать роль и основание.'
+  type: review-statement
+  polarity: positive
+  scope_en: The lesson names the framing but gives no section of the standard; the role names are the lesson's own selection.
+  scope_ru: Урок называет framing, но не указывает раздел стандарта; названия ролей — выбор самого урока.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:25
+    quote: Опираясь на framing NIST SP 800-82 для операционных
+    relation: supports
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:28
+    quote: '*Владелец актива* (asset owner)'
+    relation: supports
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:36
+    quote: но обязаны явно отмечать, в какой роли
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-legal-claim
+  claim_en: The lesson states that the same action (port scan, process trace, memory read) is lawful on one's own stand and
+    a violation on someone else's host, and that access without consent "may be illegal"; no law or source is cited.
+  claim_ru: Урок утверждает, что один и тот же приём (скан портов, трассировка, чтение памяти) законен на своём стенде и является
+    нарушением на чужом хосте, а доступ без согласия «может быть незаконным»; закон или источник не названы.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in general terms; jurisdictions and laws are not named.
+  scope_ru: Сказано в общих словах; юрисдикции и законы не названы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:39
+    quote: является нарушением на чужом хосте.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:84
+    quote: и могут быть незаконны — даже если
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-lab-config
+  claim_en: 'Basic lab: a control machine with an SSH client (REF-003), a Linux VM or container as target debugged with GDB/strace
+    (REF-004, REF-007), optionally a real single-board computer or a QEMU emulator; the lab network is kept isolated so nothing
+    goes to external addresses.'
+  claim_ru: 'Базовый стенд: управляющая машина с SSH-клиентом (REF-003), Linux ВМ или контейнер как цель для отладки GDB/strace
+    (REF-004, REF-007), опционально реальная плата или эмулятор QEMU; сеть стенда изолирована, наружу ничего не уходит.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m1l1-ref003
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:44
+    quote: управляющая машина (ваш ноутбук/ПК) с SSH-клиентом [REF-003];
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:48
+    quote: или эмулятор QEMU, чтобы отрабатывать сценарии с ограниченными ресурсами.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:51
+    quote: ничего не уходило на внешние адреса.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-owasp
+  claim_en: The OWASP IoT Top 10 taxonomy is to be kept at hand as a checklist for classifying risks of embedded targets,
+    not as a full standard (REF-006).
+  claim_ru: Таксономию OWASP IoT Top 10 предлагается держать как чек-лист для классификации рисков embedded-целей, а не как
+    полный стандарт (REF-006).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m1l1-ref006
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:52
+    quote: удобно держать под рукой таксономию OWASP IoT Top 10 как чек-лист, а не как
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-practice
+  claim_en: 'Practice: draw a stand diagram, bring up a Linux VM or container and record the OpenSSH and kernel versions,
+    fill an asset table, keep a lab journal (observation, limit, next question) and write a one-sentence permission protocol;
+    three artifacts are handed in.'
+  claim_ru: 'Практика: нарисовать схему стенда, поднять Linux ВМ или контейнер и записать версии OpenSSH и ядра, заполнить
+    таблицу активов, вести журнал (наблюдение, ограничение, следующий вопрос) и записать протокол разрешения одной фразой;
+    сдаются три артефакта.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:64
+    quote: Запишите версию OpenSSH и ядра.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:72
+    quote: '*наблюдение* (что увидел), *ограничение* (чего не смог/где граница),'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:77
+    quote: 'Сдать нужно три артефакта: схему, заполненную таблицу активов и первую запись'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-safety
+  claim_en: All techniques of the course apply only to systems the learner owns or has written owner permission for; when
+    in doubt the action is not performed and is escalated to the asset owner.
+  claim_ru: Все приёмы курса применяются только к системам, которыми учащийся владеет или на которые есть письменное разрешение
+    владельца; при сомнении действие не выполняется и эскалируется владельцу актива.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:82
+    quote: Все приёмы курса применяются только к системам, которыми вы владеете или на
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:85
+    quote: При сомнении в полномочиях действие не выполняется, а
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m1l1-outcome
+  claim_en: 'Stated outcome: the learner can describe the five-module route, tell the roles apart, deploy an isolated stand
+    with a Linux target, and keep a journal and asset inventory with explicit permission; no assessment or measurement of
+    the outcome is described.'
+  claim_ru: 'Заявленный итог: ученик умеет описать маршрут из пяти модулей, различать роли, развернуть изолированный стенд
+    с Linux-целью и вести журнал и инвентаризацию с явным разрешением; оценка или измерение итога не описаны.'
+  type: prediction
+  polarity: positive
+  scope_en: Learning outcome only; no assessment criteria are given (the deep-research inventory lists missing rubrics).
+  scope_ru: Только учебный итог; критерии оценки не даны (инвентаризация deep-research называет отсутствие рубрик).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:91
+    quote: 'После урока ученик умеет: описать маршрут курса по пяти модулям, различать роли и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

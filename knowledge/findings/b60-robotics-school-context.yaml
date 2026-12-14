@@ -1,0 +1,584 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robsc-draft
+  claim_en: The document records the course status in course.yaml as draft, with Russian as the default language and modules/
+    as the published content root.
+  claim_ru: Документ фиксирует статус курса в course.yaml как draft, язык по умолчанию — русский, корень опубликованного содержимого
+    — modules/.
+  type: observation
+  polarity: positive
+  scope_en: 'course.yaml in the course repository also shows status: draft, matching this statement.'
+  scope_ru: 'course.yaml в репозитории курса также содержит status: draft, что совпадает с этим утверждением.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:8
+    quote: 'Status in `course.yaml`: `draft`'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:9
+    quote: 'Default language: Russian'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:10
+    quote: 'Published content root: `modules/`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-scaffold
+  claim_en: 'The document states that current lessons are scaffolded: they define outcomes, source-guidance rules and a small
+    practice format but do not yet contain domain-specific robotics instruction.'
+  claim_ru: 'Документ сообщает, что текущие уроки — каркасы: они задают результаты, правила работы с источниками и малый формат
+    практики, но ещё не содержат предметного обучения робототехнике.'
+  type: observation
+  polarity: positive
+  scope_en: 'A self-limiting statement: the course says its own lessons are not yet written. The two lesson files of module
+    1 exist and were not part of this batch.'
+  scope_ru: 'Самоограничивающее утверждение: курс сам говорит, что уроки ещё не написаны. Два файла уроков модуля 1 существуют
+    и в эту партию не входили.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:12
+    quote: The current lessons are scaffolded.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:12
+    quote: do not yet contain the domain-specific robotics instruction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-five-modules
+  claim_en: 'The course has five modules: system model, kinematics and control, sensors and perception, ROS 2 and simulation,
+    SLAM/planning/safety.'
+  claim_ru: 'В курсе пять модулей: системная модель, кинематика и управление, сенсоры и perception, ROS 2 и симуляция, SLAM/планирование/safety.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:16
+    quote: 'The course has five modules:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:18
+    quote: '`Системная модель робота`'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:22
+    quote: '`SLAM, planning и safety`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-order
+  claim_en: 'The document calls the module order defensible: from physical and system boundaries, to software integration,
+    to autonomy and safety.'
+  claim_ru: 'Документ считает порядок модулей обоснованным: от физических и системных границ к программной интеграции и затем
+    к автономности и безопасности.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:24
+    quote: This order is defensible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-assumptions
+  claim_en: Draft lessons should assume beginner-to-intermediate learners, one differential-drive mobile robot scenario, optional
+    manipulator examples, simulation first and low-power supervised hardware only with defined equipment and stop rules.
+  claim_ru: Черновые уроки должны предполагать учеников уровня от начального до среднего, один сценарий мобильного робота
+    с дифференциальным приводом, опциональные манипуляторы, сначала симуляцию и маломощное железо под присмотром только при
+    определённом оборудовании и stop rules.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:40
+    quote: Beginner-to-intermediate learners
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:41
+    quote: One baseline mobile robot scenario
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:43
+    quote: Simulation-first practice
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The source line 38 opens with "Unless the course owner decides otherwise"; the claim states the assumptions without
+      that caveat, so it reads firmer than the text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-research-journal
+  claim_en: Each lesson should end with observation, limitation, next question and evidence link (research-journal practice).
+  claim_ru: Каждый урок должен заканчиваться наблюдением, ограничением, следующим вопросом и ссылкой на доказательство (практика
+    исследовательского журнала).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:44
+    quote: each lesson should end with observation, limitation, next question, and evidence link
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-voice
+  claim_en: The course voice guidance says to write "under these assumptions" not "the robot understands", "estimated pose"
+    not "true position", and "validated in simulation" only for simulation conditions.
+  claim_ru: 'Руководство по голосу курса: писать «при этих допущениях», а не «робот понимает», «оценённая поза», а не «истинное
+    положение», и «проверено в симуляции» только для условий симуляции.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:50
+    quote: Say "under these assumptions" instead of "the robot understands".
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:51
+    quote: Say "estimated pose" instead of "true position"
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:52
+    quote: Say "validated in simulation" only for simulation conditions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-avoid
+  claim_en: 'The document lists wordings to avoid: simulation proves safety, a standard or dataset makes a system reliable
+    by itself, "fully safe", "guaranteed navigation", "works in any environment", and motor instructions without isolation,
+    E-stop and stop rules.'
+  claim_ru: 'Документ перечисляет формулировки, которых надо избегать: что симуляция доказывает безопасность, что стандарт
+    или датасет сам делает систему надёжной, «fully safe», «guaranteed navigation», «works in any environment», и инструкции
+    по запуску моторов без изоляции, E-stop и stop rules.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:57
+    quote: Claims that simulation proves physical safety.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:58
+    quote: Claims that a standard, package, or dataset makes the system reliable
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:59
+    quote: '"fully safe", "guaranteed navigation"'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:60
+    quote: Instructions that energize motors without setup
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-safety-note
+  claim_en: The document says the existing safety note already requires E-stop, speed limits and physical safety zones, and
+    that deep research should turn this into a repeatable safety-case workflow.
+  claim_ru: Документ говорит, что существующая заметка о безопасности уже требует E-stop, ограничений скорости и физических
+    зон безопасности, а deep research должен превратить это в повторяемый процесс safety case.
+  type: observation
+  polarity: positive
+  scope_en: The safety note itself is recorded in the safety document of this batch.
+  scope_ru: Сама заметка о безопасности записана в документе о безопасности этой партии.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:34
+    quote: The current safety note already requires E-stop
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-integration-lens
+  claim_en: 'Every practical lesson should ask four integration questions: physical interface, software interface, timing
+    and safety assumptions, and evidence that the assumptions held.'
+  claim_ru: 'Каждый практический урок должен задавать четыре вопроса интеграции: физический интерфейс, программный интерфейс,
+    допущения по времени и безопасности и свидетельство, что допущения выполнялись.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:66
+    quote: What physical interface is being commanded or measured?
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:69
+    quote: What evidence shows that the assumption held during the run?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-templates-planned
+  claim_en: 'Five templates (minimal robot charter, ROS graph contract, calibration log, field test protocol, safety case
+    lite) are planned: "Add these templates when lessons are expanded", so they do not yet exist.'
+  claim_ru: 'Пять шаблонов (минимальная хартия робота, контракт ROS-графа, журнал калибровки, протокол полевого теста, safety
+    case lite) запланированы: «Add these templates when lessons are expanded», то есть пока не созданы.'
+  type: observation
+  polarity: positive
+  scope_en: Whether the templates exist is not stated; the sentence is a plan.
+  scope_ru: Существуют ли шаблоны, не сказано; фраза — план.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:75
+    quote: 'Add these templates when lessons are expanded:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:77
+    quote: '`minimal-robot-charter.md`'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:81
+    quote: '`safety-case-lite.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the templates "do not yet exist", but the text (line 75) only says "Add these templates when lessons
+      are expanded"; its own scope admits existence is not stated. The plan is supported, the non-existence is not.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robsc-next-step
+  claim_en: 'The stated next step is not more abstract theory but turning each scaffold lesson into a practical artifact:
+    module 1 diagram and charter, module 2 frame tree and control trace, module 3 calibration report, module 4 ROS graph and
+    launch file, module 5 SLAM/Nav2 run and updated safety case.'
+  claim_ru: 'Заявленный следующий шаг — не больше теории, а превращение каждого урока-каркаса в практический артефакт: модуль
+    1 — диаграмма и хартия, модуль 2 — дерево frames и трасса управления, модуль 3 — отчёт о калибровке, модуль 4 — ROS-граф
+    и launch-файл, модуль 5 — запуск SLAM/Nav2 и обновлённый safety case.'
+  type: teaching
+  polarity: positive
+  scope_en: Planned work, not delivered work.
+  scope_ru: Запланированная работа, а не выполненная.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:85
+    quote: The next implementation step is not adding more abstract theory.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:87
+    quote: 'Module 1: system diagram and minimal robot charter.'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/school-context.md:91
+    quote: 'Module 5: SLAM/Nav2 run'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

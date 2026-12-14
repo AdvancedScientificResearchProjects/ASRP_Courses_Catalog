@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b34-m1-l2-planning
+  path: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md
+  title_en: 'Module 1, lesson 2: Planning, reasoning traces and limits of autonomy'
+  title_ru: 'Модуль 1, урок 2: планирование, трассы рассуждений и пределы автономии'
+  genre: course-fragment
+  topic: ai-agents-course
+  thesis_en: 'Planning patterns (interleaved ReAct, plan-and-execute, graph) are engineering choices; a reasoning trace is
+    a diagnostic tool, not proof; self-reflection without external evaluation can reinforce errors; autonomy has four named
+    limits (error accumulation, no stop guarantee, hallucinated steps, irreversible actions) that stop conditions, allowlists
+    and human approval address. Draft status: lesson.yaml says draft.'
+  thesis_ru: 'Паттерны планирования (ReAct, plan-and-execute, граф) это инженерный выбор; трасса рассуждений это диагностика,
+    а не доказательство; саморефлексия без внешней оценки может закреплять ошибки; у автономии четыре названных предела (накопление
+    ошибки, нет гарантии остановки, выдуманные шаги, необратимые действия), которые закрывают условия остановки, списки разрешённого
+    и одобрение человеком. Статус: lesson.yaml помечен draft.'
+  rests_on:
+  - finding: f-b34l2-purpose
+    relation: supports
+  - finding: f-b34l2-trace-faithfulness
+    relation: supports
+  - finding: f-b34l2-reflexion
+    relation: supports
+  - finding: f-b34l2-limits-list
+    relation: supports
+  - finding: f-b34l2-slider
+    relation: supports
+  - finding: f-b34l2-react-planning
+    relation: supports
+  - finding: f-b34l2-error-accum
+    relation: hypothesis_source
+  - finding: f-b34l2-outcome
+    relation: supports
+  source_base_en: 'Three cited works by REF id (ReAct, Reflexion, LangGraph docs), each attributed a specific point that was
+    not checked against the work. The pattern comparison, the error-accumulation claim and the slider metaphor are the lesson
+    own engineering judgement without data. Self-limiting: it states the trace caveat and the reflection trap. No ASRP study
+    is cited.'
+  source_base_ru: 'Три цитируемые работы по REF-id (ReAct, Reflexion, документация LangGraph); каждой приписан конкретный
+    тезис, который с работой не сверялся. Сравнение паттернов, тезис о накоплении ошибки и метафора ползунка это собственное
+    инженерное суждение без данных. Урок самоограничен: говорит об оговорке по трассам и ловушке рефлексии. Исследования ASRP
+    не цитируются.'
+  links_internal:
+  - document: courses/ai-agents/modules
+    relation: continues
+    note_en: Starts from the goal, state, action, observation loop of lesson 1.
+    note_ru: Опирается на цикл цель-состояние-действие-наблюдение из урока 1.
+    evidence: 'thematic (evidence line outside both records: content.md:5)'
+  - document: courses/ai-agents
+    relation: related
+    note_en: The research brief names ReAct, Reflexion and the same stop rules.
+    note_ru: Исследовательский бриф называет ReAct, Reflexion и те же правила остановки.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: AI Agents - from theory to living systems (ИИ-агенты)'
+    relation: part_of
+    note_en: Part of the course repository courses/ai-agents.
+    note_ru: Часть репозитория курса courses/ai-agents.
+  open_questions_en:
+  - Do the ReAct and Reflexion papers state the points attributed to them? Not checked.
+  - The claim that success probability falls with chain length has no source.
+  open_questions_ru:
+  - Говорят ли статьи ReAct и Reflexion то, что им приписано, не проверено.
+  - У тезиса о падении вероятности успеха с длиной цепочки нет источника.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_research: []
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation
+      -> courses/ai-agents/modules (the document record that holds this file). [assemble-hub] links_internal evidence ''content.md:5''
+      lies outside this and the linked record; kept as text under thematic. [assemble-hub] links_internal courses/ai-agents/knowledge/deep-research
+      -> courses/ai-agents (the document record that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

@@ -1,0 +1,61 @@
+run_id: run-courses-hub-ver-27
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/04-safety-legal-and-export-control
+  findings_checked: 32
+  passed: 31
+  failed: 1
+  failed_ids:
+  - f-uapsafe-other-hazards
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/01-eo-ir-radar-ads-b-astronomy-i-pogodnyy-kontekst
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+notes: 'All 67 findings, 131 quotes stand at their locators (quote_check.py before promotion: 0 errors; each quote read in
+  context in the full lesson, module README, content.md and module.yaml). Arithmetic recomputed: capacitor 0.5 x 1e-6 x 1e8
+  = 50 J; angular size 3 mrad = 3 / 15 / 60 m at 1 / 5 / 20 km; Wien 2898/T = 9.7 / 2.9 / 0.48 um; code example 200 px/s x
+  0.7/640 deg/px = 3.82 mrad/s gives 3.8 / 19.1 / 76.4 m/s, so the comment values 22 and 87 m/s (f-uapsens-code-comment-mismatch)
+  are a real slip while 4 m/s is right. Internal-inconsistency findings confirmed: tier count four versus five (L04), ">2"
+  versus "2+" metadata threshold, outcome 4 pointing to Q3 (parallax). 66 passed; own-text set to proven = the document says
+  this (no outside check; no source opened); study-text stay stated. Notes on passed findings: f-uapsafe-draft-status and
+  f-uapsm2-draft-status add the inference "not published / not on the platform" from status draft plus empty remote id (accepted,
+  status draft is the document''s own marker); f-uapsafe-flat-not-hedged calls the rule an exception to an "otherwise hedged
+  tone", an implication of "the one hedging failure that runs the wrong way"; f-uapsens-starlink-base-rate: the lesson does
+  claim a large share of formation reports qualitatively, the finding says no share is quantified, which is accurate; f-uapsm2-not-debunk-all
+  has a scope_ru that does not translate its scope_en (copy of the generic line) - fix in the writer text; document l04 links_internal
+  to the sensors lesson has relation cites but the note says the sensors lesson points back to L04 (direction reversed, document
+  record not changed). Checker note: check_knowledge reports K3 for course-file self locators hub-wide (not b27-specific);
+  quote_check now flags proven as writer-set because the verifier promoted own-text. No personal data, prices, contract terms
+  or student data recorded: the L04 finding on student EEG/genetics/GSR/dream data records only a prohibition; no price appears
+  in the three lessons/module. Core candidates not promoted (K12 needs falsifiability fields). Document records stay semantic
+  pending for the assembler; sources parts untouched. Failed reasons — f-uapsafe-other-hazards: The finding is attributed
+  to the recorded source radiation-safety-references (study-text). In the lesson (line 52) the parenthetical "radiation-safety
+  references, grade B" is attached only to the X-ray threshold sentence; the dielectric-absorption, corona and cryogen statements
+  and the "state the hazard, interlock, PPE" instruction carry no citation. Basis should be own-text with source self (then
+  it can be proven). The claim text itself matches the lesson.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b27-uap-m01-l04-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b27-uap-m02-l01-sensors.yaml
+  sha256: n/a
+- path: knowledge/findings/b27-uap-m02-sensor-forensics.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b27-uap-m01-l04-safety.yaml
+  sha256: null
+- path: knowledge/findings/b27-uap-m02-l01-sensors.yaml
+  sha256: null
+- path: knowledge/findings/b27-uap-m02-sensor-forensics.yaml
+  sha256: null

@@ -1,0 +1,70 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-review-prompt-extrasensory
+  path: docs/review-prompts/extrasensory.md
+  title_en: Deep review prompt for the extrasensory course
+  title_ru: Промпт глубокого ревью курса по экстрасенсорике
+  genre: practice-guide
+  topic: courses-hub-docs
+  thesis_en: The hub keeps a prompt that asks an external auditor to check every empirical claim of the extrasensory course
+    against the literature, to audit its evidence frame for self-consistency, and to produce a blind-test protocol in which
+    a chance-level result counts as a normal outcome; it names no effect claim of its own.
+  thesis_ru: Хаб хранит промпт, в котором внешнего аудитора просят сверить каждое эмпирическое утверждение курса по экстрасенсорике
+    с литературой, проверить его рамку доказательности на самосогласованность и составить протокол слепой проверки, где результат
+    на уровне случайности считается нормальным исходом; собственных утверждений об эффектах промпт не делает.
+  rests_on:
+  - finding: f-rp-extra-verify-system-voice-claims
+    relation: supports
+  - finding: f-rp-extra-chance-level-normal
+    relation: supports
+  - finding: f-rp-extra-evidence-frame-named
+    relation: supports
+  - finding: f-rp-extra-epistemic-positioning
+    relation: supports
+  - finding: f-rp-extra-areas-of-concern
+    relation: qualifies
+  - finding: f-rp-extra-no-effect-claims-in-prompt
+    relation: qualifies
+  source_base_en: 'The prompt''s own text only. It names the course''s evidence files by path and a few psychology mechanisms
+    and a course format as yardsticks, without references. It is a request, so what it says about the course (suspect areas,
+    missing lesson, linter blind spot) is a lead, not a verified result. It is balanced in intent: it asks for strengths that
+    must not be lost and for chance-level results to count as normal.'
+  source_base_ru: 'Только собственный текст промпта. Он называет файлы доказательной базы курса по путям, несколько психологических
+    механизмов и формат курса как мерки, без ссылок. Это запрос, поэтому сказанное о курсе (проблемные области, недостающий
+    урок, слепое пятно линтера) — зацепки, а не проверенные результаты. Он сбалансирован по замыслу: просит сохранить сильные
+    стороны и считать результат на уровне случайности нормальным.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    note_en: Both treat percipient-style and psi-style practice as hypothesis generation needing blinding; the prompt asks
+      for a blind protocol where chance level is a normal result.
+    note_ru: Оба рассматривают практики перципиентского и пси-типа как генерацию гипотез, требующую ослепления; промпт просит
+      слепой протокол, где результат на уровне случайности нормален.
+  links_other_hubs:
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: The course the prompt asks to audit (courses/extrasensory).
+    note_ru: Курс, который промпт просит проверить (courses/extrasensory).
+  open_questions_en:
+  - Whether a review was run with this prompt and where its report is; no date in the prompt.
+  - Whether the lessons actually contain the system-voice claims the prompt suspects (not checked here); lesson-level claims
+    about abilities and health belong to later batches.
+  - The prompt counts 24 lessons; a later checkout holds more lesson.yaml files, so counts need a re-check.
+  open_questions_ru:
+  - Запускалось ли ревью по этому промпту и где отчёт; даты в промпте нет.
+  - Содержат ли уроки утверждения в голосе системы, которые подозревает промпт (здесь не проверялось); утверждения уроков
+    о способностях и здоровье относятся к следующим батчам.
+  - Промпт считает 24 урока; в более поздней копии файлов lesson.yaml больше, поэтому числа нужно перепроверить.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

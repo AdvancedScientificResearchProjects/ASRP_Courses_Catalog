@@ -1,0 +1,63 @@
+run_id: run-courses-hub-ver-b59
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/robotics (README.md, course.yaml, arcanum.yaml)
+  findings_checked: 25
+  passed: 25
+  failed: 0
+  promoted_core: 9
+- path: courses/robotics/guide (COURSE_MAP.md, MODULES.md, FIGURES.md, README.md)
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  promoted_core: 8
+- path: courses/robotics/guide (OPEN.md, SOURCES.md, NO_LOSS.md)
+  findings_checked: 19
+  passed: 17
+  failed: 2
+  failed_ids:
+  - f-rob-open-hardware-matters
+  - f-rob-open-safety-vs-rule
+  promoted_core: 8
+- path: courses/robotics/guide (EVIDENCE.md, SAFETY.md)
+  findings_checked: 29
+  passed: 27
+  failed: 2
+  failed_ids:
+  - f-rob-ev-slam-papers
+  - f-rob-ev-gaps
+  promoted_core: 9
+- path: courses/microelectronics/modules/05-otladka-i-proekt/lessons/02-finalnyy-proekt/lesson.yaml
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 4
+notes: 'Batch b59 (robotics course passport, guide pages; microelectronics final-project lesson record). 92 findings checked, 88 passed, 4 failed. All 158 quotes opened at their locators and read in context; also compared with the underlying files of the robotics course (safety notes, open questions, research brief, school context, sources registry count 35). Failed: f-rob-open-hardware-matters: the text ties safety-case depth, materials list and assessments to the question whether physical hardware is required (OPEN.md:30); the claim generalises it to the hardware choice. | f-rob-open-safety-vs-rule: evidence item 1 labels an open-questions line with source robotics-safety-file, the rule it is set against is not quoted in the evidence, and the closing sentence is the writer''s synthesis. | f-rob-ev-slam-papers: only Part I is listed as SLAM foundations and called classic framing; Part II is listed as SLAM state and challenges. | f-rob-ev-gaps: the quote at EVIDENCE.md:118 only names the file; the rubrics item is at OPEN.md:75, not at the cited locator. Failed findings stay open. Passed own-text findings set to proven meaning the document says this; passed study-text stay stated. Absence claims (f-rob-pass-price-none, f-me-final-no-claims) pass but stay stated: an absence is not something the document says; absence confirmed by reading the files. f-rob-pass-no-guarantee and f-rob-ev-no-medical quote the rule only; the absence of health or ability claims was confirmed by reading the pages. Core promoted for the rests_on findings that passed (content hub, no empirical types, so falsifiability fields are not required, K12 clean); the microelectronics record has 4 core, below the recommended 5. Minor notes, not failures: f-rob-pass-module-list quotes two table rows, the order and the other three rows are in the same table; f-rob-open-blocking quotes four of six rows, the other two are in the same table (OPEN.md:31-32); f-rob-open-repo names three of four repository questions. Personal data: none recorded (the authorship finding omits the name; the project file names a private person in the README at line 58, not copied). No prices, contract terms or student data (the student-record sentence is a rule, not data). Health: no health, ability or result claim in the course files read. The pages state the course is private and nothing is published (remote_id empty); course.yaml status draft. Document and sources parts left semantic pending for the assembler. quote_check run in writer mode reports only the expected writer-limit messages for proven and core values; the standard checker reports no K12, K13 or K20 error for these findings (K3 self-locator errors come from parts not yet assembled).'
+prompt_version: knowledge-verify/1.2
+standard: asrp-knowledge/1.2
+inputs:
+- path: knowledge/findings/b59-robotics-passport.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-open-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-me-final-project-lesson.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b59-robotics-passport.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-open-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-robotics-guide-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b59-me-final-project-lesson.yaml
+  sha256: n/a

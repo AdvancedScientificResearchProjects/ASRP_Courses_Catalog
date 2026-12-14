@@ -1,0 +1,188 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-ver-b66
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/security-ssh-debugging/knowledge/deep-research/school-context.md
+  sha256: 847a61ebdd46e267811f817c5ea805eae8976ca94ec1929351c7c5c4043e8ff9
+- path: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+  sha256: 9c8b8f98f9ee07ebeba7794f0f6704288eb35899330dd4af6c50dd368f61952f
+- path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md
+  sha256: 0ea75288f24d6ebee5c81ff2cbc7c86f6ac9f3ddf11219e36722d4eef54805cb
+- path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md
+  sha256: f6f3f8278c7390748c2caa71ee26c66c1bada8c31661c3f220e395072f680e1d
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md
+  sha256: 63f24e42738ef4d375937aa71358e2e203be0f054602bf3524e37afb02c954d7
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md
+  sha256: 25b61b4277eb1c5bb0448172b9d6e9c6d96fbd49f2a652e39067f3da2a14d485
+- path: courses/security-ssh-debugging/modules/README.md
+  sha256: 7abc8c3dffbfb72daa6a98fad953d8c329cc32c1cbd226abed73c29fbe283910
+- path: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.md
+  sha256: f4cba53a1333518517ea73f53fce9593d6831e875eb16123963ab870ecec546b
+- path: courses/security-ssh-debugging/knowledge/safety/security-ssh-debugging-course-safety.md
+  sha256: d443291cef76dfb166d881e81f1739a8dd98a67ffb71fbf032c77cb539b022a0
+- path: courses/security-ssh-debugging/knowledge/source-materials/README.md
+  sha256: ad5bf7ed83ebce413e73dc4f98faae2bbb8f01f0f533bb1c7a5b8137161ef265
+outputs:
+- path: knowledge/findings/b66-ssh-deep-school-context.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-deep-sources.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-m1-l1-map-roles-lab.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-m1-l2-assets-threats-scope.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-m2-l1-keys-known-hosts.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-m2-l2-bastion-audit.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-modules-structure.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-research-references.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-safety-notes.yaml
+  sha256: null
+- path: knowledge/findings/b66-ssh-source-materials.yaml
+  sha256: null
+counts:
+  findings_checked: 86
+  passed: 81
+  failed: 5
+  promoted_core: 0
+documents:
+- path: courses/security-ssh-debugging/knowledge/deep-research/school-context.md
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-b66-sc-knowledge-layers
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields:
+  - 'f-b66-m2l1-ed25519, f-b66-m2l1-agent, f-b66-m2l1-known-hosts: evidence_level E1 -> E0 (type teaching makes no empirical
+    claim, K21); study-text basis and source kept'
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md
+  findings_checked: 11
+  passed: 9
+  failed: 2
+  failed_ids:
+  - f-b66-m2l2-draft-unknown
+  - f-b66-m2l2-practice
+  promoted_core: 0
+  normalised_fields:
+  - 'f-b66-m2l2-proxyjump, f-b66-m2l2-forwarding-kinds, f-b66-m2l2-server-side, f-b66-m2l2-agent-risk, f-b66-m2l2-audit: evidence_level
+    E1 -> E0 (type teaching makes no empirical claim, K21); study-text basis and source kept'
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/modules/README.md
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.md
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/knowledge/safety/security-ssh-debugging-course-safety.md
+  findings_checked: 5
+  passed: 4
+  failed: 1
+  failed_ids:
+  - f-b66-sf-body-rule
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+- path: courses/security-ssh-debugging/knowledge/source-materials/README.md
+  findings_checked: 4
+  passed: 3
+  failed: 1
+  failed_ids:
+  - f-b66-sm-four-layers
+  promoted_core: 0
+  notes_en: 'Every quote opened at its locator and checked against the source file (quote_check: 0 finding errors). Own-text
+    passes set proven (the document says this); study-text and flagged readings stay stated. No personal data, prices or student
+    data recorded.'
+  notes_ru: 'Каждая цитата открыта по локатору и сверена с файлом (quote_check: 0 ошибок по findings). Проходы own-text получили
+    proven (документ так говорит); study-text и помеченные трактовки остаются stated. Персональных данных, цен и данных студентов
+    нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

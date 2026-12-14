@@ -1,0 +1,62 @@
+run_id: run-courses-hub-ver-x02
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/01-gipoteza-gei
+  findings_checked: 35
+  passed: 33
+  failed: 2
+  promoted_core: 10
+  failed_ids:
+  - f-xgaia-literal-vs-metaphor
+  - f-xgaia-title-mismatch
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/02-kasty-kak-stadii-evolyutsii
+  findings_checked: 31
+  passed: 31
+  failed: 0
+  promoted_core: 10
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/03-reinkarnatsiya-i-soyuzniki
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 10
+notes: 'Batch x02 (extrasensory course, module 2, lessons 1-3). 93 findings, 134 quotes; quote_check shows 0 location errors;
+  every location read in context against the course files (RU text for lesson 1, EN text for lessons 2-3, homework and lesson.yaml
+  files). Passing own-text findings set to proven = the document says this; study-text findings (named articles, transcripts,
+  tradition, Lovelock) stay stated. Two findings set open. Core: findings named in each document rests_on that passed and
+  are own-text were promoted to tier core (10 per lesson incl. 9 hypothesis-type findings, for which falsifiable_by, alternatives
+  and assumptions were written by the verifier); castes-reincarnation (lesson 1) and not-mainstream (lesson 3) are study-text,
+  stay stated and raw. Fidelity: all three lessons label the content the author model (not science, not biology, no medical
+  promises); lesson 1 says the Gaia hypothesis is still a hypothesis; lesson 3 adds a safety boundary, practice gates and
+  a stop rule, and says reincarnation is not mainstream-supported; homework in each lesson disclaims certification of any
+  ability. The weaker side is recorded too: literal claims (living planet with macro-consciousness, telepathic exchange, twelve
+  sub-levels matched to zodiac signs, monad, past-incarnation allies) rest on no cited data. No draft/published status field
+  exists in lesson.yaml or homework.yaml of any lesson (absence checked in the files, recorded as open question by the writer).
+  No prices, student data, e-mails or private-person names recorded in the findings; the source line of lesson 1 names the
+  author (a public author) but no finding quotes the name. Document records stay semantic pending for the assembler; document
+  1 rests_on lists no failed finding. Document 1 open question about the Russian title ''first caste'' is still valid. The
+  writer-stage check of quote_check.py flags proven status by design. Failed reasons — f-xgaia-literal-vs-metaphor: Type internal-inconsistency
+  not supported. The two quotes concern different subjects (the planet is alive, line 38; the nervous-system picture is a
+  metaphor, line 90). The text does not contradict itself in the quoted places; a tension between line 42 (humanity is the
+  nervous system, stated flatly) and line 90 (metaphor) may exist but the finding does not quote it. f-xgaia-title-mismatch:
+  Claim says the lesson text defers ''the first caste'' to the next lesson; the quoted line defers the detailed treatment
+  of castes as stages, and the text never mentions a first caste. What the files do show is that the Russian title in lesson.yaml
+  adds ''and the first caste'' while the English title does not; that fact is not the inconsistency the finding describes.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/01-gipoteza-gei
+  sha256: null
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/02-kasty-kak-stadii-evolyutsii
+  sha256: null
+- path: courses/extrasensory/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/03-reinkarnatsiya-i-soyuzniki
+  sha256: null
+outputs:
+- path: knowledge/findings/x02-es-m02-l01-gaia-hypothesis.yaml
+  sha256: null
+- path: knowledge/findings/x02-es-m02-l02-castes-as-stages.yaml
+  sha256: null
+- path: knowledge/findings/x02-es-m02-l03-reincarnation-allies.yaml
+  sha256: null

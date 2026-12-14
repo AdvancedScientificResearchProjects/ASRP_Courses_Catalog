@@ -1,0 +1,620 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34oq-no-stack
+  claim_en: The file leaves open which implementation stack is primary for demos (a list of six frameworks or a minimal custom
+    loop); no stack is chosen.
+  claim_ru: Файл оставляет открытым, какой стек будет основным для демо (шесть фреймворков или минимальный собственный цикл);
+    стек не выбран.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:5
+    quote: 'Which implementation stack should be primary for demos: OpenAI Agents SDK,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-one-or-two
+  claim_en: It asks whether the course should teach one framework in depth or compare two stacks on the same task; undecided.
+  claim_ru: Спрашивает, учить ли один фреймворк глубоко или сравнивать два стека на одной задаче; не решено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:8
+    quote: Should the course teach one canonical framework deeply or compare two stacks
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-prereq
+  claim_en: Student prerequisites are not fixed; the file lists candidates (Python, TypeScript, API basics, vector databases,
+    prompt engineering, Docker).
+  claim_ru: Входные требования к студентам не заданы; файл перечисляет кандидатов (Python, TypeScript, основы API, векторные
+    базы, промпт-инжиниринг, Docker).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:10
+    quote: 'What student prerequisites should be assumed: Python, TypeScript, API basics,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-code-or-pseudo
+  claim_en: Whether lessons will carry runnable code or only pseudocode and checklists is undecided.
+  claim_ru: Будет ли в уроках запускаемый код или только псевдокод и чек-листы, не решено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:12
+    quote: Should lessons include runnable code in the course repo or only pseudocode and
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-faithfulness
+  claim_en: It raises the concern that model-generated reasoning is not always faithful and asks how visible reasoning traces
+    should be in exercises.
+  claim_ru: Поднимает опасение, что рассуждения модели не всегда достоверны, и спрашивает, насколько видимыми должны быть
+    трассы рассуждений в упражнениях.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:17
+    quote: How visible should reasoning traces be in student exercises, given concerns
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-safe-tools
+  claim_en: It asks which tools are safe enough for student demos and lists calculator, search, local file read/write and
+    mocks; no answer is given.
+  claim_ru: Спрашивает, какие инструменты достаточно безопасны для студенческих демо; перечислены калькулятор, поиск, чтение
+    и запись локальных файлов и заглушки; ответа нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:25
+    quote: 'Which tools are safe enough for student demos: calculator, search, local file'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-rag-metrics
+  claim_en: The first retrieval metrics for students are undecided (citation coverage, context precision/recall, groundedness
+    labels or task success).
+  claim_ru: Первые метрики извлечения для студентов не выбраны (покрытие цитатами, точность и полнота контекста, метки обоснованности
+    или успех задачи).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:29
+    quote: 'What retrieval metrics should students use first: answer citation coverage,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-forbidden-memory
+  claim_en: It asks which memory types to forbid in beginner exercises because of privacy or safety risk.
+  claim_ru: Спрашивает, какие типы памяти запретить в упражнениях для начинающих из-за рисков приватности и безопасности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:31
+    quote: What memory types should be explicitly forbidden in beginner exercises because
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-multi-agent-module
+  claim_en: It lists open questions for a third module (multi-agent patterns, shared state, single- versus multi-agent comparison),
+    so that module is still being designed.
+  claim_ru: Перечисляет открытые вопросы к третьему модулю (многоагентные паттерны, общее состояние, сравнение одно- и многоагентного
+    вариантов); значит, модуль ещё проектируется.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:34
+    quote: '## Module 3'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-complexity
+  claim_en: It worries about comparing single- and multi-agent versions without rewarding unnecessary complexity.
+  claim_ru: Беспокоится о сравнении одно- и многоагентных версий так, чтобы не поощрять лишнюю сложность.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:40
+    quote: How will students compare single-agent and multi-agent versions without
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-benchmarks
+  claim_en: The benchmark examples to show (AgentBench, GAIA, SWE-bench, OSWorld, SWE-agent or local tasks) are undecided.
+  claim_ru: Какие примеры бенчмарков показывать (AgentBench, GAIA, SWE-bench, OSWorld, SWE-agent или локальные задачи), не
+    решено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:45
+    quote: 'Which benchmark examples should be shown directly: AgentBench, GAIA,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-approval-policy
+  claim_en: The approval policy required before any external write action is an open question.
+  claim_ru: Политика одобрения перед любым внешним действием записи остаётся открытым вопросом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:49
+    quote: What approval policy should be required before any external write action?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-prod-modules
+  claim_en: Observability fields, cost control, mock versus real APIs and the improvement loop for the fifth module are all
+    posed as questions.
+  claim_ru: Поля наблюдаемости, контроль стоимости, заглушки против настоящих API и цикл улучшения для пятого модуля сформулированы
+    как вопросы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:53
+    quote: '## Module 5'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-source-work
+  claim_en: 'Source work still to do: pin versions and dates of framework docs, choose local ASRP/Arcanum articles for close
+    reading, add primary sources on prompt injection and industry incident examples.'
+  claim_ru: 'Предстоящая работа с источниками: зафиксировать версии и даты документации, выбрать локальные статьи ASRP/Arcanum
+    для чтения, добавить первичные источники по prompt injection и примеры инцидентов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:66
+    quote: Pin exact versions/dates for framework docs before implementation writing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34oq-no-claims
+  claim_en: The file makes no claim about effects on health, abilities or results; it is purely a list of questions.
+  claim_ru: Файл не заявляет эффектов на здоровье, способности или результаты; это только список вопросов.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/deep-research/open-questions.md:1
+    quote: '# Open Questions'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

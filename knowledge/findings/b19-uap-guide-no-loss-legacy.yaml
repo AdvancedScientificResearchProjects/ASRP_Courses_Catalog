@@ -1,0 +1,337 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapnl-kept-nothing-lost
+  claim_en: The previous root README is kept so that nothing is lost, as a byte-identical archive copy.
+  claim_ru: Прежний корневой README сохранён, чтобы ничего не потерялось, в виде побайтно идентичной архивной копии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/LEGACY.md:7
+    quote: kept so that nothing is lost. Byte-identical copy
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-legacy-not-claim
+  claim_en: The guide states that nothing on the legacy page is a claim of the showcase.
+  claim_ru: Руководство заявляет, что ничто на странице старого README не является утверждением витрины.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/LEGACY.md:9
+    quote: Nothing on this page is a claim of the showcase.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-legacy-headings
+  claim_en: The previous README had eleven headings, from Course Identity and Command Map to Safety Boundary and Local Setup.
+  claim_ru: В прежнем README было одиннадцать разделов, от Course Identity и Command Map до Safety Boundary и Local Setup.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/LEGACY.md:13
+    quote: Course Identity
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/LEGACY.md:21
+    quote: Evidence Posture
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/LEGACY.md:23
+    quote: Local Setup
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-owner-rule
+  claim_en: 'The stated owner''s rule is that only the presentation is restructured: nothing is deleted and no content file
+    is changed.'
+  claim_ru: 'Заявленное правило владельца: перестраивается только подача, ничего не удаляется и ни один файл содержания не
+    меняется.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/NO_LOSS.md:7
+    quote: only the presentation is restructured; nothing is deleted and no content file is changed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-tag-check
+  claim_en: The guide reports that the base tag holds 251 files and that at HEAD each has the same sha256 except README.md,
+    which was rewritten.
+  claim_ru: Руководство сообщает, что в базовом теге 251 файл и что на HEAD у каждого тот же sha256, кроме README.md, который
+    переписан.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/NO_LOSS.md:9
+    quote: It holds 251 files; at HEAD every one of them has the same sha256, except `README.md`, which was rewritten.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-added-files
+  claim_en: 'Only these were added: README.ru.md, guide, archive, showcase tools and showcase tests.'
+  claim_ru: 'Добавлены только: README.ru.md, guide, archive, инструменты и тесты витрины.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/NO_LOSS.md:11
+    quote: 'Added files only: `README.ru.md`, `guide/`, `archive/`, `tools/showcase/`, `tests/showcase/`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-verifier-checks
+  claim_en: A verification script checks that the archive equals the tagged README, that numbers, dates, identifiers and anchors
+    of the old README are still on the new one, that no relative link is broken and that no file was deleted or changed.
+  claim_ru: Скрипт проверки сверяет, что архив равен README из тега, что числа, даты, идентификаторы и якоря старого README
+    остались в новом, что нет битых относительных ссылок и что ни один файл не удалён и не изменён.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/NO_LOSS.md:12
+    quote: 'checks: the archive equals the tagged README (H1)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapnl-commands-no-results
+  claim_en: The page gives the four commands to run and says the exit code is the result, but reports no run result.
+  claim_ru: Страница даёт четыре команды для запуска и говорит, что результат — код выхода, но не приводит результата запуска.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/NO_LOSS.md:14
+    quote: 'Run (the exit code is the result):'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

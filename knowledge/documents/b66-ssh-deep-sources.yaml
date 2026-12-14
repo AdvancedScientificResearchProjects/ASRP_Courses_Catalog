@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-deep-sources
+  path: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+  author_en: null
+  series: null
+  title_en: 'Security, SSH and debugging course: deep-research source index (42 sources)'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: индекс источников deep-research (42 источника)'
+  genre: reference
+  topic: security-ssh-debugging-course
+  thesis_en: A structured index of 42 sources for the course (IETF RFCs, OpenSSH and GDB manuals, NIST and CISA guidance,
+    update-framework papers, 2024 incident write-ups), each with a use note and a caution; the cautions mostly limit how the
+    sources may be taught.
+  thesis_ru: Структурированный индекс 42 источников курса (RFC IETF, руководства OpenSSH и GDB, материалы NIST и CISA, работы
+    по фреймворкам обновлений, разборы инцидентов 2024), у каждого — заметка об использовании и предостережение; предостережения
+    в основном ограничивают подачу источников.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-ds-count
+    relation: supports
+  - finding: f-b66-ds-reliability
+    relation: qualifies
+  - finding: f-b66-ds-scope-limits
+    relation: supports
+  - finding: f-b66-ds-version-caution
+    relation: supports
+  - finding: f-b66-ds-secrets-caution
+    relation: supports
+  - finding: f-b66-ds-incident-cases
+    relation: supports
+  source_base_en: 'A source list: 36 external works named with title, URL and date (standards, official documentation, one
+    academic paper, media and dataset records) plus 6 local course files. Reliability is self-rated; the index records many
+    limits and cautions as faithfully as uses. No source was opened by the index writer or here.'
+  source_base_ru: 'Список источников: 36 внешних работ с названием, URL и датой (стандарты, официальная документация, одна
+    научная статья, медийные и датасетные записи) плюс 6 локальных файлов курса. Надёжность оценена самим курсом; индекс фиксирует
+    много ограничений и предостережений наравне с применением. Ни индекс, ни мы источники не открывали.'
+  links_internal:
+  - document: courses/security-ssh-debugging/knowledge/research
+    relation: expands
+    note_en: Extends the 8 base references (DR-041 says the package extends rather than replaces them).
+    note_ru: 'Расширяет 8 базовых ссылок (DR-041: пакет расширяет, а не заменяет их).'
+    evidence: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:732
+  - document: courses/security-ssh-debugging/knowledge/deep-research/school-context.md
+    relation: related
+    note_en: Local inventory prepared for the same package.
+    note_ru: Локальная инвентаризация для того же пакета.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - None of the 36 external works was opened; titles, URLs and dates are as printed. Are the DOIs, dates and the OpenSSH 9.8
+    context correct?
+  - Several sources are dated "current" (living documentation), so statements may change between access dates.
+  open_questions_ru:
+  - Ни одна из 36 внешних работ не открывалась; названия, URL и даты — как напечатано. Верны ли DOI, даты и контекст OpenSSH
+    9.8?
+  - Часть источников датирована "current" (живая документация), поэтому утверждения могут меняться между датами доступа.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.md
+      -> courses/security-ssh-debugging/knowledge/research (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

@@ -1,0 +1,566 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48sy-registry-meta
+  claim_en: The registry header states the course title, a generation date of 2026-06-28, 22 sources and a minimum of 12 required,
+    and notes that no large copyrighted passages were copied and that paid standards need separately licensed access for detailed
+    rule text.
+  claim_ru: Заголовок реестра указывает название курса, дату генерации 2026-06-28, 22 источника и требуемый минимум 12 и отмечает,
+    что крупные защищённые авторским правом отрывки не копировались, а для подробного текста правил платных стандартов нужен
+    отдельный лицензированный доступ.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:5
+    quote: 'total_sources: 22'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:6
+    quote: 'minimum_required_sources: 12'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:8
+    quote: No large copyrighted passages copied.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-count-matches
+  claim_en: The declared total of 22 matches the list, which runs from DRS-001 to DRS-022, and exceeds the stated minimum
+    of 12.
+  claim_ru: Заявленный итог 22 совпадает со списком от DRS-001 до DRS-022 и превышает указанный минимум 12.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:5
+    quote: 'total_sources: 22'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:527
+    quote: '- id: DRS-022'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-official-share
+  claim_en: The header says 20 of the 22 sources are official, academic, standards or project sources; the two entries whose
+    authority is labelled "official-style-engineering" are the two Memfault items, which fits 22 minus 2 equals 20.
+  claim_ru: Заголовок говорит, что 20 из 22 источников — официальные, академические, стандарты или проектные; две записи с
+    authority «official-style-engineering» — это два материала Memfault, что согласуется с 22 минус 2 равно 20.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:7
+    quote: 'official_academic_standards_or_project_sources: 20'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:459
+    quote: 'authority: official-style-engineering'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-caution-every-entry
+  claim_en: Every entry carries an explicit caution on its limits, for example that the MISRA text is licensed, that the CERT
+    wiki pages may change, that CMSIS leaves peripheral semantics to vendors and that the Holzmann paper is not a certification
+    standard.
+  claim_ru: У каждой записи есть явная оговорка о пределах, например что текст MISRA лицензирован, что страницы CERT wiki
+    могут меняться, что CMSIS оставляет семантику периферии вендорам и что работа Holzmann не является стандартом сертификации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:24
+    quote: Full guideline text is licensed; do not reproduce rule text without rights.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:71
+    quote: The wiki notes that work-in-progress pages may change
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:121
+    quote: peripheral semantics remain vendor-specific
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:540
+    quote: Not a certification standard and not a substitute for system-specific safety process.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-misra-framing
+  claim_en: The registry frames MISRA as a process and deviation discipline and not a copied checklist, and says the MISRA-to-CERT
+    mapping explains why the two overlap but are not interchangeable.
+  claim_ru: Реестр подаёт MISRA как дисциплину процесса и отклонений, а не копируемый чек-лист, и говорит, что сопоставление
+    MISRA и CERT объясняет, почему они пересекаются, но не взаимозаменяемы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:23
+    quote: Frame MISRA as a process and deviation discipline, not a copied checklist.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:46
+    quote: Use to explain why MISRA and CERT overlap but are not interchangeable.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-modules-uniform
+  claim_en: All 22 entries list the same five modules M1 to M5, so the module mapping does not say which source serves which
+    module.
+  claim_ru: Все 22 записи указывают одни и те же пять модулей M1-M5, так что привязка к модулям не говорит, какой источник
+    к какому модулю относится.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:27
+    quote: '- M1'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:31
+    quote: '- M5'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-year-inconsistency
+  claim_en: Every entry has year 2026, yet the MISRA addendum URL carries a 2025 upload path, so the year field is probably
+    the snapshot year, not the publication year; the file does not say which.
+  claim_ru: У каждой записи указан год 2026, но URL дополнения MISRA содержит путь загрузки 2025, поэтому поле year, вероятно,
+    означает год среза, а не публикации; файл этого не говорит.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:25
+    quote: 'year: 2026'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:39
+    quote: MISRA-C-2023-ADD3-CERT.pdf
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Not an internal inconsistency in the text: ''year: 2026'' and a 2025 upload path in a URL do not contradict each
+      other, and ''probably the snapshot year'' is the writer''s conjecture, not a statement of the file.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-duplicated-fields
+  claim_en: Each entry repeats its use and caution under two field names (use and use_in_course, caution and cautions) with
+    identical text, which is redundancy and not extra information.
+  claim_ru: Каждая запись повторяет применение и оговорку под двумя именами полей (use и use_in_course, caution и cautions)
+    с одинаковым текстом, то есть это избыточность, а не дополнительная информация.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:23
+    quote: 'use_in_course: Frame MISRA'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:32
+    quote: 'use: Frame MISRA'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-mcu-specific-manuals
+  claim_en: The registry includes manuals for two specific MCUs (STM32F405/407 RM0090 and nRF52840), each with a caution to
+    use the exact device documents, although the target MCU of the course is unspecified.
+  claim_ru: Реестр включает руководства для двух конкретных MCU (STM32F405/407 RM0090 и nRF52840) с оговоркой пользоваться
+    документами точного устройства, хотя целевой MCU курса не указан.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:302
+    quote: STM32F405/415, STM32F407/417 Reference Manual RM0090
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:330
+    quote: nRF52840 Product Specification
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''each with a caution to use the exact device documents'' fits DRS-013 (line 328: choose exact board) but not
+      DRS-014 (line 355: caution is about wireless stacks and SoftDevice/SDK constraints). The ''target MCU unspecified''
+      half comes from another file (school-context.md:82), not from sources.yaml.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-no-science
+  claim_en: Only one entry is a paper (Holzmann, a compact set of safety-critical coding rules); the other 21 are standards,
+    official documentation or engineering articles, so the registry holds no experimental studies.
+  claim_ru: Только одна запись — статья (Holzmann, компактный набор правил для критичного кода); остальные 21 — стандарты,
+    официальная документация или инженерные статьи, поэтому экспериментальных исследований реестр не содержит.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:530
+    quote: 'type: paper'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:538
+    quote: Compact safety-critical coding principles often cited in embedded reliability discussions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-blog-caution
+  claim_en: The one blog-style entry (Memfault Interrupt on watchdog practice) carries the caution that blog guidance should
+    be checked against the MCU reference manual and product constraints.
+  claim_ru: Единственная запись в формате блога (Memfault Interrupt о практике watchdog) сопровождается оговоркой, что рекомендации
+    блога нужно сверять с руководством MCU и ограничениями продукта.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:492
+    quote: Blog guidance should be checked against MCU reference manual and product constraints.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sy-space-framework-caution
+  claim_en: The NASA F Prime entry carries the caution that the complexity of a space-flight framework is beyond beginner
+    labs and should be used selectively.
+  claim_ru: Запись NASA F Prime сопровождается оговоркой, что сложность космического фреймворка выходит за рамки начальных
+    лабораторных и использовать его нужно выборочно.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/sources.yaml:517
+    quote: Space-flight framework complexity is beyond beginner labs; use selectively.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

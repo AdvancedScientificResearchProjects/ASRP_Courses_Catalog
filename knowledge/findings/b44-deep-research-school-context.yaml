@@ -1,0 +1,485 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44sc-source-map-four
+  claim_en: The existing source map names four course layers (protocol labs, telemetry schemas, IoT failure stories, open-source
+    broker/tool docs), and the deep-research layer is said to support all four directly.
+  claim_ru: Существующая карта источников называет четыре слоя курса (протокольные лаборатории, схемы телеметрии, истории
+    отказов IoT, документация брокеров и инструментов), и слой глубокого исследования, по заявлению, напрямую их поддерживает.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-source-map
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:5
+    quote: The existing `knowledge/source-materials/course-source-map.tsv` names four
+    relation: supports
+  - source: b44s-source-map
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:8
+    quote: '- `Protocol labs` - oscilloscope/logic analyzer traces, packet captures and'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-positioning
+  claim_en: 'Stated goal and positioning: an engineering course for students who build, debug and reason about telemetry systems,
+    not a vendor comparison or a protocol encyclopedia.'
+  claim_ru: 'Заявленная цель и позиционирование: инженерный курс для студентов, которые строят, отлаживают и анализируют системы
+    телеметрии, а не сравнение вендоров и не энциклопедия протоколов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:21
+    quote: This course should read as an engineering course for students who need to build,
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:22
+    quote: debug and reason about telemetry systems, not as a vendor comparison or a
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-tone
+  claim_en: 'Tone rules: start from an observable artifact, separate what a specification says from what a library or vendor
+    does, explain in Russian with protocol and field names kept in English, and make every practical lesson produce a small
+    artifact.'
+  claim_ru: 'Правила тона: начинать с наблюдаемого артефакта, отделять сказанное в спецификации от поведения библиотеки или
+    вендора, объяснять по-русски, сохраняя английские названия протоколов и полей, и чтобы каждый практический урок давал
+    небольшой артефакт.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:27
+    quote: '- start from an observable artifact: frame, waveform, packet, log line, metric;'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:32
+    quote: '- make every practical lesson produce a small artifact: capture, trace,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-safety-controlling
+  claim_en: The repository safety note (do not connect devices to industrial or public networks without segmentation, owner
+    permission and a rollback plan) is named the controlling boundary.
+  claim_ru: Заметка о безопасности репозитория (не подключать устройства к промышленным или публичным сетям без сегментации,
+    разрешения владельца и плана отката) названа определяющей границей.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-safety-note
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:37
+    quote: 'The safety note in this repo is the controlling boundary:'
+    relation: supports
+  - source: b44s-safety-note
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:39
+    quote: '> Не подключать устройства к промышленным или публичным сетям без сегментации,'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-defaults
+  claim_en: 'Defaults for practice: isolated lab networks, synthetic device IDs and payloads, local brokers and simulators
+    first, explicit permission before capture, no instructions for unauthorised network access, and redaction of credentials,
+    tokens, MAC addresses, serial numbers and personal telemetry.'
+  claim_ru: 'Умолчания для практики: изолированные лабораторные сети, синтетические идентификаторы и нагрузка, сначала локальные
+    брокеры и симуляторы, явное разрешение перед захватом, никаких инструкций по несанкционированному доступу, редактирование
+    учётных данных, токенов, MAC-адресов, серийных номеров и личной телеметрии.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:44
+    quote: '- isolated lab networks;'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:45
+    quote: '- synthetic device IDs and payloads;'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:47
+    quote: '- explicit permission before packet capture;'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:48
+    quote: '- no instructions for unauthorized network access;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-arc
+  claim_en: 'The learning arc has seven steps: observe the signal or packet, name the layer and fields, state the timing or
+    delivery requirement, break one condition in a lab, capture the failure, fix or mitigate, record residual risk and monitoring
+    signal.'
+  claim_ru: 'Учебная дуга из семи шагов: наблюдать сигнал или пакет, назвать уровень и поля, сформулировать требование к тайммингу
+    или доставке, сломать одно условие в лаборатории, зафиксировать отказ, исправить или смягчить, записать остаточный риск
+    и сигнал мониторинга.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:54
+    quote: 'The strongest learning arc for this course:'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:56
+    quote: 1. Observe the signal or packet.
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:62
+    quote: 7. Record the residual risk and monitoring signal.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-modules
+  claim_en: 'The arc is said to fit all five modules: layers and requirements; wiring, timing and faults; MQTT/CoAP state
+    and QoS; DDS/ROS 2/OPC UA discovery and gateways; schemas, metrics, traces, logs and secure ingestion.'
+  claim_ru: 'Дуга, как сказано, подходит всем пяти модулям: уровни и требования; подключение, тайминг и отказы; состояние
+    и QoS в MQTT/CoAP; обнаружение и шлюзы DDS/ROS 2/OPC UA; схемы, метрики, трассы, логи и безопасный приём.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:66
+    quote: '- Module 1: protocol layers, frames, state machines and requirements.'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:72
+    quote: '  secure ingestion.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-deliverables
+  claim_en: Five student deliverables are recommended (capture.md, protocol-decision.md, telemetry-schema.yaml, reliability-test.md,
+    security-boundary.md); they are recommendations, not shown to exist in lessons. They are student work products, and no
+    student data is recorded here.
+  claim_ru: Рекомендованы пять работ студентов (capture.md, protocol-decision.md, telemetry-schema.yaml, reliability-test.md,
+    security-boundary.md); это рекомендации, а не показанные в уроках работы. Это рабочие продукты студентов; данных студентов
+    здесь не записано.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:74
+    quote: '## Recommended Student Deliverables'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:76
+    quote: '- `capture.md`: what was captured, tool settings, source, permission, filter,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-avoid
+  claim_en: 'Avoid-list: do not present MQTT QoS, DDS reliability or CoAP confirmable delivery as end-to-end business guarantees,
+    do not treat RS-485 as a full protocol, use real captures only with permission and sanitising, do not mix labels without
+    cardinality discussion, and do not hide vendor behaviour behind generic claims.'
+  claim_ru: 'Список избегаемого: не подавать QoS MQTT, надёжность DDS и подтверждаемые сообщения CoAP как сквозные бизнес-гарантии,
+    не считать RS-485 полным протоколом, использовать реальные захваты только с разрешением и очисткой, не смешивать метки
+    без обсуждения кардинальности, не прятать поведение вендора за общими утверждениями.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:87
+    quote: '## What To Avoid'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:89
+    quote: '- Avoid presenting MQTT QoS, DDS reliability or CoAP confirmable messages as'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:91
+    quote: '- Avoid treating RS-485 as a full protocol.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44sc-no-claims
+  claim_en: The file makes no claim about health, abilities or results for learners, names no price and no student data; it
+    concerns positioning, safety defaults and deliverables.
+  claim_ru: Файл не делает утверждений о здоровье, способностях или результатах для учащихся, не называет цен и данных студентов;
+    он о позиционировании, умолчаниях безопасности и работах студентов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/school-context.md:19
+    quote: '## Editorial Positioning'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

@@ -1,0 +1,56 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-ci-validate-workflow
+  path: docs/ci/validate.yml
+  title_en: Parked GitHub Actions workflow that validates changed courses
+  title_ru: Отложенный воркфлоу GitHub Actions для проверки изменённых курсов
+  genre: reference
+  topic: courses-hub-docs
+  thesis_en: A GitHub Actions workflow that validates only the course submodules changed in a pull request is written but
+    not active (missing token scope, Actions down org-wide), so local gates are the gate.
+  thesis_ru: Воркфлоу GitHub Actions, проверяющий только изменённые в pull request субмодули курсов, написан, но не активен
+    (нет scope токена, Actions не работает во всей организации), поэтому воротами служат локальные проверки.
+  rests_on:
+  - finding: f-validate-yml-not-active
+    relation: qualifies
+  - finding: f-validate-yml-actions-down
+    relation: qualifies
+  - finding: f-validate-yml-checkout-no-submodules
+    relation: supports
+  - finding: f-validate-yml-runs-script
+    relation: supports
+  - finding: f-validate-yml-course-kit-unpinned
+    relation: qualifies
+  source_base_en: Only the file itself (workflow YAML with four comment lines). It names a private package and a local script;
+    no research is cited and nothing is claimed about course content.
+  source_base_ru: Только сам файл (YAML воркфлоу с четырьмя строками комментариев). Он называет приватный пакет и локальный
+    скрипт; исследования не цитируются, о содержании курсов ничего не заявляется.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: README.md
+    relation: related
+    note_en: The README describes this file as the parked CI version of the same check (README line 51).
+    note_ru: README описывает этот файл как отложенную CI-версию той же проверки (строка 51 README).
+    evidence: README.md:51
+  links_research: []
+  links_other_hubs:
+  - target: 'repository: course-kit'
+    relation: mentions
+    note_en: Package installed for validation.
+    note_ru: Пакет, устанавливаемый для проверки.
+  open_questions_en:
+  - Whether the workflow was ever activated or run; the file gives no date.
+  - What scripts/validate-changed-courses.sh actually checks (not read in this batch).
+  open_questions_ru:
+  - Активировался ли воркфлоу или запускался ли когда-либо; в файле нет даты.
+  - Что на самом деле проверяет scripts/validate-changed-courses.sh (в этом батче не читался).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

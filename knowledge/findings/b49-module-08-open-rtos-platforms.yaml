@@ -1,0 +1,312 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-m08-goal
+  claim_en: 'Stated purpose: to train RTOS selection judgement; open platforms are compared by kernel mechanisms, driver model,
+    configuration system, debuggability, licensing, supported hardware and evidence quality, not by popularity.'
+  claim_ru: 'Заявленная цель: тренировать суждение при выборе RTOS; открытые платформы сравниваются по механизмам ядра, модели
+    драйверов, системе конфигурации, отлаживаемости, лицензиям, поддерживаемому железу и качеству свидетельств, а не по популярности.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:5
+    quote: This module trains RTOS selection judgment. Students compare open platforms not
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-platform-roles
+  claim_en: The module describes five platforms by role (FreeRTOS minimal MCU kernel; Zephyr scalable with devicetree and
+    Kconfig; NuttX POSIX-like; RTEMS mission and scientific-instrument heritage; Erika Enterprise OSEK/AUTOSAR-oriented),
+    without citing documents.
+  claim_ru: Модуль описывает пять платформ по ролям (FreeRTOS — минимальное ядро MCU; Zephyr — масштабируемая, с devicetree
+    и Kconfig; NuttX — POSIX-подобная; RTEMS — наследие миссий и научных приборов; Erika Enterprise — ориентирована на OSEK/AUTOSAR),
+    не ссылаясь на документы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b49-m08-open-rtos-named
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:16
+    quote: '- FreeRTOS: minimal MCU kernel and clear primitives.'
+    relation: supports
+  - source: b49-m08-open-rtos-named
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:20
+    quote: '- Erika Enterprise: OSEK/AUTOSAR-oriented academic and automotive RTOS.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-required-output
+  claim_en: 'Required output: an open RTOS decision memo for a target product (constraints, task model, driver and networking
+    needs, build workflow, license and maintenance risks, test/debug evidence, recommendation with rejected alternatives).'
+  claim_ru: 'Обязательный результат: записка о выборе открытой RTOS для целевого изделия (ограничения, модель задач, потребности
+    драйверов и сети, процесс сборки, лицензионные и сопроводительные риски, свидетельства тестов/отладки, рекомендация с
+    отвергнутыми вариантами).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:24
+    quote: 'Students produce an open RTOS decision memo for a target product:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:32
+    quote: '- recommendation and rejected alternatives.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-completion
+  claim_en: 'Completion standard: the student can justify why a platform fits or does not fit a concrete product, with source
+    citations and measurable constraints. Intended outcome only.'
+  claim_ru: 'Критерий завершения: студент может обосновать, подходит ли платформа конкретному изделию, со ссылками на источники
+    и измеримыми ограничениями. Только намеченный результат.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:36
+    quote: The student can justify why a platform fits or does not fit a concrete product,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-lesson-count
+  claim_en: The module README lists eight lessons (FreeRTOS, Zephyr/NuttX/RTEMS, AUTOSAR/OSEK, POSIX profiles, ThreadX, uC/OS-III,
+    RIOT/Contiki-NG, memory-safe Rust), although the module text itself describes only platform roles and one memo.
+  claim_ru: README модуля перечисляет восемь уроков (FreeRTOS, Zephyr/NuttX/RTEMS, AUTOSAR/OSEK, профили POSIX, ThreadX, uC/OS-III,
+    RIOT/Contiki-NG, безопасный по памяти Rust), тогда как сам текст модуля описывает лишь роли платформ и одну записку.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/README.md:16
+    quote: '| 08 | Memory-Safe Embedded Rust'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/README.md:9
+    quote: '| 01 | FreeRTOS: Kernel, Tasks, Queues, Timers, Semaphores, Memory'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-twin-ru-thin
+  claim_en: 'The Russian twin (contents/ru.md, 44 words) is much shorter than the English text (150 words): it keeps the headings
+    but not the platform list or the output list.'
+  claim_ru: 'Русская версия (contents/ru.md, 44 слова) намного короче английской (150 слов): заголовки есть, но списка платформ
+    и списка результатов нет.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/contents/ru.md:3
+    quote: '## Цель'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m08-bilingual-content
+  claim_en: content.md repeats each English paragraph with a Russian paragraph beneath it (module 08 has no module.yaml or
+    contents files in this batch).
+  claim_ru: content.md повторяет каждый английский абзац русским абзацем под ним (module.yaml и файлов contents у модуля 08
+    в этой партии нет).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/content.md:3
+    quote: '## Purpose / Цель'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

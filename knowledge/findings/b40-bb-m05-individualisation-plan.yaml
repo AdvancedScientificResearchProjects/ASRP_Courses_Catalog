@@ -1,0 +1,1330 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-bb5-status-draft
+  claim_en: The module and both lessons are marked draft and active (module.yaml, both lesson.yaml, and the Status line of
+    each lesson).
+  claim_ru: Модуль и оба урока помечены draft и active (module.yaml, оба lesson.yaml и строка Status каждого урока).
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-structure
+  claim_en: 'Module 5 is Individualisation and plan with two lessons: Working with limitations and pain (red flags, modifications,
+    exercise selection) and An 8-week plan (programme template, tracking, review); it is the last module of the course.'
+  claim_ru: 'Модуль 5 — «Индивидуализация и план» из двух уроков: «Работа с ограничениями и болью» (red flags, модификации,
+    выбор упражнений) и «План на 8 недель» (шаблон программы, учёт, пересмотр); это последний модуль курса.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/README.md:5
+    quote: Red flags, modifications, exercise selection
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/README.md:6
+    quote: Program template, tracking, review
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:8
+    quote: 'Это финальный урок: здесь всё, что вы освоили — биомеханика, техника, объём,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-module-goal
+  claim_en: 'The module''s stated goal is to assemble the course into a personal system: limitations, available equipment,
+    goal, level, recovery and an 8-week training cycle.'
+  claim_ru: 'Заявленная цель модуля — собрать курс в персональную систему: ограничения, доступное оборудование, цель, уровень,
+    восстановление и 8-недельный тренировочный цикл.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/content.md:3
+    quote: 'Модуль собирает курс в персональную систему: ограничения, доступное'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-remote-id-empty
+  claim_en: The remote_id field is empty in module.yaml and both lesson.yaml files; no platform identifier is recorded.
+  claim_ru: Поле remote_id пусто в module.yaml и в обоих lesson.yaml; идентификатор на платформе не записан.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-goal
+  claim_en: Lesson 1 aims to give an algorithm for when to replace an exercise, reduce load, stop, or go to a specialist,
+    and says pain is a signal to read, not to ignore; it says the course teaches technique and load building but does not
+    treat or replace a doctor.
+  claim_ru: 'Урок 1 ставит цель дать алгоритм: когда упражнение заменить, когда снизить нагрузку, когда остановиться, когда
+    идти к специалисту; боль — сигнал, который читают, а не игнорируют; курс учит технике и построению нагрузки, но не лечит
+    и не заменяет врача.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:10
+    quote: 'Цель этого урока — дать вам спокойный, рабочий алгоритм: когда упражнение нужно **заменить**, когда **снизить
+      нагрузку**, когда **остановиться**, а когда идти к специалисту.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:10
+    quote: Курс учит технике и построению нагрузки, но он не лечит и не заменяет врача.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-two-sensations
+  claim_en: The lesson distinguishes working tension (burning, fatigue, mild soreness a day later, expected and passing) from
+    a warning signal (sharp, shooting or joint pain, numbness, a feeling that something is wrong); pain that grows from set
+    to set means stop.
+  claim_ru: Урок различает рабочее напряжение (жжение, усталость, лёгкая крепатура через день; ожидаемо и проходит) и тревожный
+    сигнал (резкая, простреливающая или суставная боль, онемение, ощущение, что что-то не так); боль, нарастающая от подхода
+    к подходу, означает остановку.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:16
+    quote: '**Рабочее напряжение** — это жжение в мышце под нагрузкой, усталость к концу подхода, лёгкая крепатура через день.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:18
+    quote: '**Тревожный сигнал** — резкая, простреливающая или суставная боль, онемение,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-gradual-load
+  claim_en: Citing ACSM REF-001, the lesson says progress in strength and form rests on gradual, managed increase of load
+    for a healthy body, and adds its own conclusion that acute pain breaks technique and is a direct path to a new injury.
+  claim_ru: Со ссылкой на ACSM, REF-001, урок говорит, что прогресс в силе и форме строится на постепенном, управляемом увеличении
+    нагрузки для здорового тела, и добавляет собственный вывод, что острая боль ломает технику и ведёт к новой травме.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:20
+    quote: Почему мы не «терпим»? Прогресс в силе и форме строится на постепенном, управляемом увеличении нагрузки для здорового
+      тела (ACSM, REF-001). Острая боль ломает технику движения, а сломанная техника — это уже не тот стимул, ради которого
+      вы пришли, и прямой путь к новой травме.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-stretch
+  claim_en: Citing REF-009, the lesson says long static stretching right before heavy sets can temporarily lower strength
+    output, depending on duration and context; it advises dynamic warm-up and light lead-up sets before working sets and deep
+    stretching after training or separately, and says there are no universal bans, only appropriateness.
+  claim_ru: Со ссылкой на REF-009, урок говорит, что длительная статическая растяжка прямо перед тяжёлыми подходами может
+    временно снижать силовой выход, и эффект зависит от длительности и контекста; он советует динамическую разминку и лёгкие
+    подводящие сеты перед рабочими подходами, глубокую растяжку — после тренировки или отдельно, и говорит, что универсальных
+    запретов нет, есть уместность.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:22
+    quote: А вот длительная статическая растяжка прямо перед тяжёлыми подходами может временно снижать силовой выход, и эффект
+      зависит от длительности и контекста (REF-009).
+    relation: supports
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:22
+    quote: Универсальных запретов здесь нет — есть уместность.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-healthy-adults
+  claim_en: 'The lesson limits its scope: everything in it is about healthy adults, progression recommendations are not a
+    rehabilitation protocol (REF-001), and with a diagnosis, chronic pain or a doctor''s restriction the rules change and
+    a specialist decides.'
+  claim_ru: 'Урок ограничивает свой охват: всё сказанное относится к здоровым взрослым, рекомендации по прогрессии не являются
+    реабилитационным протоколом (REF-001), а при диагнозе, хронической боли или ограничении от врача правила меняются и решает
+    специалист.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:24
+    quote: 'И важная рамка: всё это — про здоровых взрослых. Рекомендации по прогрессии не являются реабилитационным протоколом
+      (REF-001). Если есть диагноз, хроническая боль или ограничение от врача — правила меняются, и решает специалист.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-ladder
+  claim_en: 'The lesson teaches a ladder from soft to hard when something hurts: reduce load, change the movement variant,
+    replace the day or block, then stop and go to a specialist; the course summarises it as reduce, replace variant, replace
+    day, stop, specialist.'
+  claim_ru: 'Урок учит лестнице от мягкого к жёсткому, когда что-то болит: снизить нагрузку, сменить вариант движения, заменить
+    день или блок, затем остановиться и идти к специалисту; итог курса формулирует: снизить → заменить вариант → заменить
+    день → остановиться → к специалисту.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:28
+    quote: Когда что-то болит или мешает, идите по лестнице от мягкого к жёсткому.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:58
+    quote: 'лестницей решений: снизить → заменить вариант → заменить день → остановиться → к специалисту.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-exercise-swaps
+  claim_en: The lesson gives example swaps for pain in the knee (squat), shoulder (bench press) and lower back (deadlift),
+    such as shallower squat or leg press, neutral-grip dumbbells, or deadlift from a raised position; none cites a source.
+  claim_ru: 'Урок даёт примеры замен при боли в колене (присед), плече (жим лёжа) и пояснице (становая): присед в меньшую
+    глубину или жим ногами, нейтральный хват с гантелями, тяга с возвышения; ни один пример не ссылается на источник.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:33
+    quote: '- больно колено в приседе со штангой → присед в меньшую глубину, жим ногами в комфортной амплитуде, или сплит-присед
+      с опорой;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:35
+    quote: '- тянет поясницу в становой → тяга с возвышения, румынская в укороченной амплитуде, тяга в тренажёре.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-return-rule
+  claim_en: The lesson teaches returning after a limitation from the bottom (comfortable pain-free range, then weight, then
+    volume), says load should not cause sharp pain during or the next day, and that after 2-3 weeks a short diary shows what
+    resolves and what needs a specialist; the 2-3 week figure is uncited.
+  claim_ru: Урок учит возвращаться после ограничения снизу (комфортная амплитуда без боли, затем вес, затем объём), говорит,
+    что нагрузка не должна вызывать острую боль ни во время, ни на следующий день, и что через 2–3 недели короткий дневник
+    покажет, что уходит, а что требует специалиста; срок 2–3 недели источником не подкреплён.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:41
+    quote: '**Прогрессия после ограничения.** Возвращайтесь снизу: сначала комфортная амплитуда без боли, затем вес, затем
+      объём.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:41
+    quote: Через 2–3 недели вы увидите, что уходит, а что требует внимания специалиста.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-non-negotiable
+  claim_en: The lesson calls its stop conditions boundaries that are not negotiable (sharp pain, numbness, chest pain, severe
+    breathlessness, dizziness, pain that grows, an injury or inflammation that changes technique) and says the course does
+    not treat pain, does not diagnose and does not suit every condition, sending readers with chronic pain, injury, pregnancy
+    or cardiovascular, endocrine or other clinical conditions to a doctor or specialist.
+  claim_ru: Урок называет свои условия остановки границами, которые не обсуждаются (резкая боль, онемение, боль в груди, сильная
+    одышка, головокружение, нарастающая боль, травма или воспаление, меняющие технику), и говорит, что курс не лечит боль,
+    не ставит диагнозы и подходит не при любом состоянии, отправляя читательниц с хронической болью, травмой, беременностью,
+    сердечно-сосудистыми, эндокринными или иными клиническими состояниями к врачу или специалисту.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:45
+    quote: Это границы, которые не обсуждаются.
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:52
+    quote: Курс — это обучение технике и построению нагрузки. Он **не** лечит боль, не ставит диагнозы и не подходит при любом
+      состоянии.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-nutrition-referral
+  claim_en: The lesson says that in clinical conditions both training and 'all the more' nutrition should be agreed with a
+    doctor or specialist, not by video lessons.
+  claim_ru: Урок говорит, что при клинических состояниях тренировки и «тем более» питание согласовываются с врачом или профильным
+    специалистом, а не по видеоурокам.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:52
+    quote: тренировки и тем более питание согласовываются с врачом или профильным специалистом — не по видеоурокам.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l1-individualisation-claim
+  claim_en: The lesson's summary says the reader can now tell working tension from a warning signal and that pain becomes
+    information for adjusting the plan so that she keeps progressing safely; it calls this individualisation in practice.
+  claim_ru: 'Итог урока: читательница умеет отличать рабочее напряжение от тревожного сигнала, а боль становится информацией
+    для корректировки плана, так что она продолжает прогрессировать безопасно; это названо индивидуализацией на практике.'
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:58
+    quote: Вы умеете отличать рабочее напряжение от тревожного сигнала и владеете
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/01-rabota-s-ogranicheniyami-i-bolyu/content.md:59
+    quote: Это и есть индивидуализация на практике — программа подстраивается под ваше тело, а не наоборот.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-goal-horizon
+  claim_en: Lesson 2 aims to give a plan the learner will actually do and can repeat, not to wear herself out in eight weeks;
+    it claims eight weeks is long enough to fix technique and see a shift in strength and well-being and short enough not
+    to lose motivation, without a source.
+  claim_ru: Урок 2 ставит цель дать план, который читательница реально выполнит и сможет повторить, а не «убиться» за восемь
+    недель; он утверждает, что восемь недель достаточно, чтобы закрепить технику и увидеть сдвиг по силе и самочувствию, и
+    достаточно коротко, чтобы не потерять мотивацию, без источника.
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:9
+    quote: собирается в один рабочий 8-недельный цикл. Цель не в том,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:11
+    quote: 'выполните и сможете повторить. Восемь недель — удобный горизонт: достаточно, чтобы'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:12
+    quote: закрепить технику и увидеть сдвиг по силе и самочувствию, и достаточно коротко,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-not-bloated
+  claim_en: Lesson 2 states that a well-thought-out strength programme does not make a woman bloated or cost her femininity,
+    that hypertrophy is slow and manageable, and that the learner builds shape, strength and control. No source is given.
+  claim_ru: Урок 2 утверждает, что продуманная силовая программа не делает женщину «раздутой» и не отнимает женственность,
+    что гипертрофия идёт медленно и управляемо, а читательница строит форму, силу и контроль над телом. Источник не указан.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:13
+    quote: 'чтобы не потерять мотивацию. Сразу уберём миф: от продуманной силовой программы'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:14
+    quote: женщина не «раздувается» и не теряет женственность. Гипертрофия идёт медленно и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-acsm-three-levers
+  claim_en: 'Citing ACSM REF-001, the lesson says the professional frame of progression for healthy adults describes three
+    levers: gradually raise load, change volume sensibly and periodically refresh exercises without breaking technique, and
+    calls this the skeleton of the cycle.'
+  claim_ru: 'Со ссылкой на ACSM, REF-001, урок говорит, что профессиональная рамка прогрессии для здоровых взрослых описывает
+    три рычага: постепенно повышать нагрузку, осмысленно менять объём и периодически обновлять упражнения, не ломая технику;
+    это названо скелетом цикла.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:20
+    quote: Профессиональная рамка прогрессии для
+    relation: supports
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:21
+    quote: 'здоровых взрослых описывает три рычага: постепенно повышать нагрузку, осмысленно'
+    relation: supports
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:22
+    quote: менять объём и периодически обновлять упражнения, не ломая технику (ACSM, REF-001).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-volume-dose
+  claim_en: 'Citing Schoenfeld, REF-002, the lesson says weekly training volume (working sets per muscle group per week) is
+    the main driver of change in muscle, with a dose-response pattern: more quality volume usually gives more response in
+    muscle mass, but this is no reason to chase unlimited sets.'
+  claim_ru: 'Со ссылкой на Schoenfeld, REF-002, урок говорит, что недельный тренировочный объём (рабочие подходы на группу
+    мышц в неделю) — главный двигатель изменений в мышце, зависимость типа «доза–ответ»: больше качественного объёма обычно
+    даёт больший отклик по мышечной массе, но это не повод гнаться за бесконечным числом подходов.'
+  type: correlation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:25
+    quote: Главный двигатель изменений в мышце — недельный тренировочный объём, то есть
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:27
+    quote: 'носит характер «доза–ответ»: больше качественного объёма обычно даёт больше отклика'
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:28
+    quote: по мышечной массе, но это не повод гнаться за бесконечным числом подходов
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:29
+    quote: (Schoenfeld, REF-002).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A meta-analysis finding no dose-response between weekly set volume and muscle mass would count against
+    it.
+  falsifiable_by_ru: Мета-анализ без зависимости «доза–ответ» между недельным числом подходов и массой говорил бы против.
+  alternatives_en:
+  - Trained status and effort confound the association.
+  alternatives_ru:
+  - Связь смешивают тренированность и усилие.
+  assumptions_en:
+  - Lesson reports the paper correctly; not opened. The word 'main driver' is the lesson's, the register says weekly volume
+    as a parameter.
+  assumptions_ru:
+  - Урок верно передаёт работу; она не открывалась. Слово «главный двигатель» принадлежит уроку, реестр говорит о недельном
+    объёме как параметре.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-frequency-inference
+  claim_en: Citing REF-005, the lesson says training a muscle group more often is first a way to split weekly volume into
+    more manageable portions and practise the movement, and infers that at equal volume two sessions a week per group are
+    usually more convenient and tidier for technique than one heavy day; the second sentence is the lesson's own inference,
+    and the lesson also warns that strength and hypertrophy are related but not identical adaptations.
+  claim_ru: Со ссылкой на REF-005, урок говорит, что чаще тренировать группу мышц — прежде всего способ разложить недельный
+    объём на более управляемые порции и чаще практиковать движение, и выводит, что при равном объёме две тренировки в неделю
+    на группу обычно удобнее и аккуратнее по технике, чем один тяжёлый день; вторая фраза — собственный вывод урока, и урок
+    предупреждает, что сила и гипертрофия — связанные, но не тождественные адаптации.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:32
+    quote: Как распределить этот объём по неделе, решает частота. Тренировать группу мышц
+    relation: supports
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:34
+    quote: порции и чаще практиковать само движение, что важно для техники (REF-005). При
+    relation: supports
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:35
+    quote: равном объёме 2 тренировки в неделю на группу обычно удобнее и аккуратнее по
+    relation: supports
+  - source: training-frequency-strength-meta
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:36
+    quote: 'технике, чем всё за один тяжёлый день. Запомните разделение: сила и гипертрофия —'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-prescription
+  claim_en: 'The practice gives a concrete template: a main goal and start metrics, a base of main patterns plus 1-2 isolation
+    exercises with a safe substitute each, 2-3 sessions a week with each group trained twice, about 8-12 working sets per
+    large group per week, 8-12 repetitions not to complete failure at the start; the numbers are the lesson''s guide and only
+    loosely tied to REF-005 and REF-002.'
+  claim_ru: 'Практика даёт конкретный шаблон: главная цель и стартовые метрики, база основных паттернов плюс 1–2 изолирующих
+    упражнения с безопасной заменой, 2–3 тренировки в неделю с двукратной нагрузкой каждой группы, порядка 8–12 рабочих подходов
+    на крупную группу в неделю, 8–12 повторений не до полного отказа на старте; числа — ориентир урока и лишь слабо связаны
+    с REF-005 и REF-002.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:43
+    quote: 1. **Цель и стартовые метрики.** Запишите одну главную цель цикла (например,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:50
+    quote: 3. **Недельный split и объём.** Старт — 2-3 тренировки в неделю, каждую мышечную
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:51
+    quote: группу нагружаем 2 раза за неделю (REF-005).
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:52
+    quote: (ориентир — порядка 8-12 рабочих подходов на крупную группу в неделю) и оставьте
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-progression-rule
+  claim_en: The progression rule is to add a little weight or one set if the top of the repetition range was done cleanly
+    on two sessions in a row (REF-001), with technique more important than the number on the bar; the two-session trigger
+    is the lesson's own rule.
+  claim_ru: 'Правило прогрессии: если верх диапазона повторений выполнен чисто на двух тренировках подряд, добавить немного
+    веса или один подход (REF-001), техника важнее цифры на штанге; триггер «две тренировки подряд» — собственное правило
+    урока.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:55
+    quote: '4. **Правила прогрессии.** Двигайтесь маленькими шагами: если в подходе чисто'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:56
+    quote: выполнили верх диапазона повторений на двух тренировках подряд — добавьте немного
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:57
+    quote: веса или один подход (REF-001). Техника всегда важнее цифры на штанге.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-cycle-layout
+  claim_en: The lesson lays out the cycle roughly as weeks 1-2 technique and finding working weights, weeks 3-5 careful growth
+    of volume and load, week 6 lighter, weeks 7-8 reaching the cycle's best working weights and assessing the result, with
+    a deload around week 4 and a mandatory review at week 8; the lesson places the lighter week at week 6 in one place and
+    around week 4 in another.
+  claim_ru: 'Урок грубо раскладывает цикл: недели 1–2 — постановка техники и подбор рабочих весов, недели 3–5 — аккуратный
+    рост объёма и нагрузки, неделя 6 — облегчённая, недели 7–8 — выход на лучшие рабочие веса цикла и оценка результата, с
+    разгрузкой около 4-й недели и обязательным пересмотром на 8-й; урок ставит облегчённую неделю то на 6-ю, то около 4-й.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:61
+    quote: 6. **Точка пересмотра.** Запланируйте разгрузочную/лёгкую неделю около 4-й недели и
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:64
+    quote: 'Грубая раскладка цикла: недели 1-2 — постановка техники и подбор рабочих весов;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:65
+    quote: недели 3-5 — аккуратный рост объёма и нагрузки; неделя 6 — облегчённая;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-journal-review
+  claim_en: The lesson requires a journal of exercise, weight, repetitions, technique quality and well-being at each session,
+    calling it the main tool, and a plan review at week 8 (what grew, where stuck, what to change).
+  claim_ru: Урок требует вести журнал упражнения, веса, повторений, качества техники и самочувствия на каждой тренировке,
+    называя его главным инструментом, и пересмотр плана на 8-й неделе (что выросло, где застряло, что менять).
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:58
+    quote: 5. **Журнал.** На каждой тренировке отмечайте упражнение, вес, повторения, качество
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:62
+    quote: 'обязательный пересмотр плана на 8-й: что выросло, где застряло, что менять дальше.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-safety
+  claim_en: The lesson states the course is not medicine, physiotherapy or rehabilitation, lists stop conditions, sends readers
+    with pregnancy, injuries, chronic pain or cardiovascular, endocrine or other clinical conditions to a specialist for both
+    training and nutrition, says the plan does not replace this, and says no hard diets or cutting are included or intended.
+  claim_ru: Урок заявляет, что курс не медицина, не физиотерапия и не реабилитация, перечисляет условия остановки, отправляет
+    читательниц с беременностью, травмами, хронической болью, сердечно-сосудистыми, эндокринными или иными клиническими состояниями
+    к специалисту по тренировкам и питанию, говорит, что план этого не заменяет, и что жёстких диет и «сушек» здесь нет и
+    не предполагается.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:70
+    quote: Курс — это обучение технике и построению нагрузки, а не медицина, физиотерапия или
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:75
+    quote: хронической боли, сердечно-сосудистых, эндокринных или иных клинических состояниях
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:77
+    quote: заменяет. Никаких жёстких диет и «сушек» здесь нет и не предполагается.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb5-l2-evidence-based-claim
+  claim_en: The lesson's summary calls the resulting plan an individual, evidence-based approach in which the learner controls
+    load consciously, grows safely and can repeat the cycle; the lesson cites only general healthy-adult sources (REF-001,
+    REF-002, REF-005), and no result of the plan is reported.
+  claim_ru: Итог урока называет получившийся план индивидуальным, доказательно выстроенным подходом, в котором читательница
+    осознанно управляет нагрузкой, растёт безопасно и может повторять цикл; урок цитирует только общие источники по здоровым
+    взрослым (REF-001, REF-002, REF-005), и результатов плана не приводится.
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:85
+    quote: 'дата пересмотра. Это и есть индивидуальный, доказательно выстроенный подход:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/05-individualizatsiya-i-plan/lessons/02-plan-na-8-nedel/content.md:86
+    quote: вы управляете нагрузкой осознанно, растёте безопасно и можете повторять цикл,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40

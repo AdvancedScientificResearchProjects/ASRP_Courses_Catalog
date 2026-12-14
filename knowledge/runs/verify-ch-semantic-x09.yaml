@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-x09
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/05-energetika-fiksatsii-4-1
+  sha256: null
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/01-tochka-sborki-po-chakram
+  sha256: null
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/02-praktika-skanirovaniya
+  sha256: null
+outputs:
+- path: knowledge/findings/x09-es-m04-l05-fixation-homework.yaml
+  sha256: null
+- path: knowledge/findings/x09-es-m05-l01-assemblage-point.yaml
+  sha256: null
+- path: knowledge/findings/x09-es-m05-l02-hand-scanning.yaml
+  sha256: null
+counts:
+  findings_checked: 60
+  passed: 58
+  failed: 2
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/05-energetika-fiksatsii-4-1
+  findings_checked: 16
+  passed: 14
+  failed: 2
+  failed_ids:
+  - f-fixhw-items-from-lesson
+  - f-fixhw-cocoon-claim
+  promoted_core: 0
+  notes_en: 'All 16 quotes verbatim (quote_check 0 errors) and read in context. Two fail: items-from-lesson assigns the six
+    items to layers, which the homework leaves to the student; cocoon-claim calls the second graded claim an ASRP author-model
+    statement, a label the homework does not give (the lesson does, at lines 139 and 208, not quoted). Both stay open. Own-text
+    passes set proven (the document says this), study-text stay stated. Strengths confirmed: three explicit bans (no certifying,
+    no guaranteed results, no science-proved ESP), referral to a physician, no diet or supplement change. No personal data,
+    prices or student data. No core promoted (K12 fields absent).'
+  notes_ru: 'Все 16 цитат дословны и прочитаны в контексте. Две не прошли: items-from-lesson относит пункты к слоям, а задание
+    оставляет это студенту; cocoon-claim называет второе утверждение моделью ASRP, чего задание не говорит (урок говорит,
+    строки 139 и 208, но не процитирован). Обе остаются open. Own-text получили proven (документ так говорит). Персональных
+    данных, цен и данных студентов нет.'
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/01-tochka-sborki-po-chakram
+  findings_checked: 23
+  passed: 23
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'All 23 pass. Quotes verbatim (quote_check 0 errors). Weak-quote notes on passed findings: structure (previous-lesson
+    row line 16 not quoted), gradual, hw-log, hw-ladder (levels assigned by no key; labels come from the lesson summary).
+    Fair reading: the lesson states its author-system frame, admits the author cannot say what the symbols mean, marks the
+    highest level as speculative, gives the science reading of sleep paralysis next to the author reading, and notes that
+    no source is given for the brain-regions statement. Own-text set proven, study-text stay stated. No personal data, prices
+    or student data. No core promoted.'
+  notes_ru: Все 23 прошли, цитаты дословны. Урок честно называет себя авторской системой, признаёт, что смысл символов автору
+    неизвестен, даёт научное объяснение паралича сна рядом с авторским. Own-text получили proven, study-text остаются stated.
+    Персональных данных, цен и данных студентов нет.
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/02-praktika-skanirovaniya
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'All 21 pass. Quotes verbatim (quote_check 0 errors). Weak-quote notes: structure (previous and next in the Navigation
+    table), protocol-steps, takeaways, ru-science-note (second quote is a heading; absence of the ganzfeld note in en.md confirmed
+    by grep), blind-abstract (limited to the abstract). Fair reading: the lesson denies medical use and guarantees, calls
+    a null result normal, makes a barrier mandatory, ranks repeatability above hits, and the Russian twin carries a note that
+    ganzfeld results are disputed and poorly reproducible, which English lacks. Unsupported: effects such as flow direction
+    telling living from non-living are asserted with no data. Own-text set proven, study-text stay stated. No personal data,
+    prices or student data. No core promoted.'
+  notes_ru: 'Все 21 прошли, цитаты дословны. Урок отрицает медицинское применение и гарантии, считает нулевой результат нормой,
+    требует преграду, ставит повторяемость выше удач; в русской версии есть пометка о спорных результатах ганцфельда, в английской
+    нет. Не подкреплено: различение живого и неживого по направлению потока утверждается без данных. Персональных данных,
+    цен и данных студентов нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,620 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b32-reg-working-queue
+  claim_en: 'The registry calls itself a working queue: every source must eventually receive a provenance grade, access date,
+    archive status and claim map.'
+  claim_ru: 'Реестр называет себя рабочей очередью: каждый источник со временем должен получить уровень провенанса, дату доступа,
+    архивный статус и карту утверждений.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:16
+    quote: This registry is a working queue.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-draft-status
+  claim_en: The registry has 21 rows, each with an "initial status"; the page shows no provenance grade, access date or archive
+    status filled in for any row, so the stated aim is not yet met.
+  claim_ru: В реестре 21 строка с «начальным статусом»; ни для одной строки не заполнены уровень провенанса, дата доступа
+    или архивный статус, то есть заявленная цель пока не достигнута.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:16
+    quote: Every source must eventually receive a
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:22
+    quote: '| ID | Source / Источник | Type / Тип | Initial status / Начальный статус |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-hal5-pdf-row
+  claim_en: The registry lists the HAL5 2018 PDF as a primary presentation, downloaded into the course with text extracted.
+  claim_ru: Реестр указывает PDF HAL5 2018 как первичную презентацию, скачанную в курс с извлечённым текстом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:24
+    quote: Downloaded to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-hal5-program-row
+  claim_en: The HAL5 event page is registered as a primary source, saved locally, with date, speaker and title verified.
+  claim_ru: Страница события HAL5 зарегистрирована как первичный источник, сохранена локально; дата, докладчик и название
+    проверены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:25
+    quote: date/speaker/title verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-musha-separation
+  claim_en: For the Musha and Honda paper on the Biefeld-Brown effect the registry says the speculative ZPF interpretation
+    is treated separately from the measurement claim.
+  claim_ru: Для статьи Мусха и Хонды об эффекте Бифельда-Брауна реестр говорит, что спекулятивная ZPF-интерпретация рассматривается
+    отдельно от заявления об измерении.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-musha
+    locator: courses/uap-reverse-engineering/sources/README.md:26
+    quote: speculative ZPF interpretation treated separately from measurement claim
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-lab01-asym-capacitor
+  claim_en: Five technical or NASA-contractor sources are registered as used in lab 01 for asymmetric-capacitor force estimates,
+    atmosphere and vacuum controls, ion-wind calculation, EHD corona-flow modelling and electrode-geometry sensitivity.
+  claim_ru: 'Пять технических источников или отчётов подрядчика NASA зарегистрированы как использованные в лаборатории 01:
+    оценки силы асимметричного конденсатора, контроли в атмосфере и вакууме, расчёт ионного ветра, моделирование EHD-коронного
+    потока, чувствительность к геометрии электродов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-bahder
+    locator: courses/uap-reverse-engineering/sources/README.md:27
+    quote: Used in LAB-01 for asymmetric capacitor force estimates
+    relation: supports
+  - source: b32-reg-bahder
+    locator: courses/uap-reverse-engineering/sources/README.md:27
+    quote: Used in LAB-01 for atmospheric/vacuum asymmetric capacitor controls
+    relation: supports
+  - source: b32-reg-bahder
+    locator: courses/uap-reverse-engineering/sources/README.md:29
+    quote: Used in LAB-01 for ion-wind calculation and Brown-Biefeld analysis
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-tajmar-boundary
+  claim_en: A 2024 null-search paper is registered as used in lab 01 as a modern boundary on steady-field EM/gravity coupling
+    claims.
+  claim_ru: Статья 2024 года с нулевым поиском зарегистрирована как использованная в лаборатории 01 как современная граница
+    для утверждений о стационарной связи ЭМ-поля и гравитации.
+  type: null-result
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-tajmar
+    locator: courses/uap-reverse-engineering/sources/README.md:32
+    quote: Used in LAB-01 as modern boundary on steady-field EM/gravity coupling claims
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-dubna-separation
+  claim_en: The registry says the ASRP interview on Dubna and element 115 is used for lab 11 to separate Dubna/JINR facts
+    from Area S4/Lazar claims.
+  claim_ru: Реестр говорит, что интервью ASRP о Дубне и элементе 115 использовано для лаборатории 11, чтобы отделить факты
+    Дубны/ОИЯИ от утверждений об Area S4/Лазаре.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-dubna
+    locator: courses/uap-reverse-engineering/sources/README.md:33
+    quote: separate Dubna/JINR facts from Area S4/Lazar claims
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''b32-reg-dubna''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-linkedin-caution
+  claim_en: A LinkedIn article on two kinds of gravity is registered for a source audit of lab 12, with the caveat that LinkedIn
+    access may require an independent archive.
+  claim_ru: Статья LinkedIn о двух видах гравитации зарегистрирована для аудита источников лаборатории 12 с оговоркой, что
+    доступ к LinkedIn может потребовать независимого архива.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-linkedin
+    locator: courses/uap-reverse-engineering/sources/README.md:34
+    quote: LinkedIn access may require independent archive
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-lab12-comparison
+  claim_en: Three further sources (a popular-science article on Horzhavy gravity theory, an atomic-energy news item on alternative
+    gravity and dark matter) are registered for lab 12 theory and prediction comparison, and a Kozyrev archive for lab 09
+    source discovery.
+  claim_ru: Ещё источники (научно-популярная статья о теории гравитации Хоржавы, новость об альтернативной гравитации и тёмной
+    материи) зарегистрированы для сравнения теорий в лаборатории 12, а архив Козырева — для поиска источников в лаборатории
+    09.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b32-reg-elementy
+    locator: courses/uap-reverse-engineering/sources/README.md:35
+    quote: Used for LAB-12 theory comparison and prediction audit
+    relation: supports
+  - source: b32-reg-elementy
+    locator: courses/uap-reverse-engineering/sources/README.md:36
+    quote: Used for LAB-12 alternative-gravity/dark-matter model comparison
+    relation: supports
+  - source: b32-reg-elementy
+    locator: courses/uap-reverse-engineering/sources/README.md:37
+    quote: Used for LAB-09 source discovery on Kozyrev causal/asymmetric mechanics
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-secondary-high-caution
+  claim_en: Three secondary fact-check and journalism rows about a named person and a related institute are marked to extract
+    claims, check institute claims or legitimacy, or verify named claims, two with the words "High caution".
+  claim_ru: 'Три вторичные строки (фактчек и журналистика о названном лице и связанном институте) помечены: извлечь claims,
+    проверить claims института или легитимность, проверить названные claims; две — с пометкой «High caution».'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:41
+    quote: High caution; verify named claims
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:41
+    quote: High caution; verify independently
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-own-research-base
+  claim_en: The ASRP UAP study is registered as the canonical internal source base, and the extrasensory course as a bilingual
+    and evidence-style reference.
+  claim_ru: Исследование ASRP по UAP зарегистрировано как каноническая внутренняя база источников, курс extrasensory — как
+    образец двуязычия и стиля доказательности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:43
+    quote: Canonical internal source base
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:44
+    quote: Bilingual and evidence style reference
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-patent-queue
+  claim_en: A patent search queue lists searches for known propulsion-adjacent and historical electrogravitics patent families
+    (the Pais and T. T. Brown families), as queries to run, not as results.
+  claim_ru: Очередь поиска патентов перечисляет поиски известных близких к движителям и исторических электрогравитационных
+    патентных семейств (Pais, T. T. Brown) как запросы к выполнению, а не результаты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:54
+    quote: Known propulsion-adjacent patent family
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32
+- id: f-b32-reg-patent-company-assignee
+  claim_en: Some queued patent searches name company or institute assignees ("Company-assigned records", "Institute-assigned
+    records"); the registry gives no result for any query.
+  claim_ru: Часть очереди поиска патентов называет компании и институты как правообладателей; результата по запросам реестр
+    не даёт.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/sources/README.md:52
+    quote: Company-assigned records
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b32
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b32

@@ -1,0 +1,73 @@
+run_id: run-courses-hub-ver-b68
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/tarot/course.yaml (course.yaml, arcanum.yaml)
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: courses/tarot/guide (EVIDENCE.md, SAFETY.md)
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 0
+- path: courses/tarot/guide (SOURCES.md, OPEN.md)
+  findings_checked: 19
+  passed: 17
+  failed: 2
+  promoted_core: 0
+  failed_ids:
+  - f-tarop-predictive-exercises
+  - f-tarop-three-course-names
+- path: courses/tarot/guide (COURSE-MAP.md, MODULES.md)
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  promoted_core: 0
+- path: courses/tarot/README.md
+  findings_checked: 19
+  passed: 18
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-tarrd-no-claim-of-effect
+notes: 'Batch b68 (tarot course passport and guide). 74 findings, 130 quotes, quote_check 0 errors; each quote read in context.
+  Passing own-text findings set to proven = the document says this; study-text stay stated; failed three set open. Core: 35
+  findings named in document rests_on promoted to tier core (the two rests_on entries that failed were not promoted; the document
+  records still list them and need a rests_on fix by the assembler). Fidelity: draft status (status draft, empty remote_id),
+  stated goal, 5 modules / 10 lessons, evidence ladder fencing prediction, health effect and paranormal causation into level
+  4 (hypothesis only), no-promise safety frame and absent audience/level/prerequisites are recorded faithfully; the guide
+  shows no lesson-level effect claims and says so. No prices, student data, e-mails or private-person names recorded; the
+  course id is a platform id, the README names a public founder in a file the findings do not quote. Document records stay
+  semantic pending for the assembler. Failed reasons — f-tarop-predictive-exercises: Claim adds that predictive exercises
+  exist in the plan; the quoted open question only asks whether they should be reframed. f-tarop-three-course-names: Type
+  internal-inconsistency not supported; the text shows naming variation (two of the three names have the same wording), not
+  a contradiction. f-tarrd-no-claim-of-effect: Claim says the passport shows no result, measurement or test of any Tarot claim;
+  the quoted README lines say only that the showcase makes no claim or verdict of its own (the no-result wording is in guide/EVIDENCE.md).'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: courses/tarot/course.yaml (course.yaml, arcanum.yaml)
+  sha256: null
+- path: courses/tarot/guide (EVIDENCE.md, SAFETY.md)
+  sha256: null
+- path: courses/tarot/guide (SOURCES.md, OPEN.md)
+  sha256: null
+- path: courses/tarot/guide (COURSE-MAP.md, MODULES.md)
+  sha256: null
+- path: courses/tarot/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b68-tarot-course-yaml.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-evidence-safety.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-sources-open.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-readme.yaml
+  sha256: null

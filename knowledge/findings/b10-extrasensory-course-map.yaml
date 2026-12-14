@@ -1,0 +1,188 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-escmap-counts
+  claim_en: The page shows the course as nine modules and forty lessons, as a picture and a table.
+  claim_ru: Страница показывает курс как девять модулей и сорок уроков, картинкой и таблицей.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:11
+    quote: 'The course as a picture: <!--n:n_modules-->9<!--/n--> modules, <!--n:n_lessons-->40<!--/n--> lessons.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escmap-method
+  claim_en: Module titles are title.en of each module.yaml and lesson counts are the number of lesson.yaml files in each module;
+    the picture is a redraw of the passport's Mermaid scheme.
+  claim_ru: Названия модулей берутся из title.en каждого module.yaml, а число уроков — это число файлов lesson.yaml в каждом
+    модуле; картинка — перерисовка схемы Mermaid из паспорта.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:17
+    quote: Module titles are `title.en` of each `module.yaml`; lesson counts are the number of `lesson.yaml` files in each
+      module.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escmap-module-table
+  claim_en: 'The table gives nine modules with lesson counts 2, 4, 4, 5, 3, 3, 3, 12, 4 (sum 40) and folder paths; module
+    08 is "Minor Arcana Practicum: Higher School of the Operator" with 12 lessons.'
+  claim_ru: 'Таблица даёт девять модулей с числом уроков 2, 4, 4, 5, 3, 3, 3, 12, 4 (всего 40) и путями папок; модуль 08 —
+    «Практикум Младших арканов: Высшая школа оператора», 12 уроков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:21
+    quote: '| 01 | Introduction | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:24
+    quote: '| 04 | Sensitivity Awakening | 5 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:28
+    quote: '| 08 | Minor Arcana Practicum: Higher School of the Operator | 12 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10
+- id: f-escmap-mermaid-root
+  claim_en: The Mermaid scheme has the long course title as the root and nine module nodes under it, with no lesson nodes,
+    status marks or dependencies between modules.
+  claim_ru: В схеме Mermaid корнем служит длинное название курса, под ним девять узлов-модулей; узлов уроков, отметок статуса
+    и зависимостей между модулями нет.
+  type: observation
+  polarity: positive
+  scope_en: The scheme shows an unordered list of modules; whether the modules are meant to be taken in order is not stated
+    on the page.
+  scope_ru: Схема показывает неупорядоченный перечень модулей; предполагается ли прохождение модулей по порядку, на странице
+    не сказано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:35
+    quote: flowchart TD
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:37
+    quote: C --> M01["01 · Introduction"]
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/COURSE_MAP.md:45
+    quote: C --> M09["09 · Multidimensional World and the Unified Tradition"]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b10
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b10

@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b35-ai-agents-m04-evaluation-safety
+  path: courses/ai-agents/modules/04-evaluation-safety
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'AI agents course, module 4: Evaluation, safety and governance (module files and two lessons)'
+  title_ru: 'Курс «ИИ-агенты», модуль 4: Evaluation, safety и governance (файлы модуля и два урока)'
+  genre: course-fragment
+  topic: ai-agents-course
+  thesis_en: A draft module that teaches how to evaluate an agent with checkable binary success criteria and regression suites,
+    and how to contain it with sandbox, policy, approvals and blameless incident review; it states learner skill outcomes
+    only and openly says that no safeguard gives full protection.
+  thesis_ru: Черновой модуль о том, как оценивать агента проверяемыми бинарными критериями успеха и регрессионными наборами
+    и как удерживать его с помощью sandbox, политики, одобрений и разбора инцидентов без поиска виноватых; он заявляет только
+    результаты обучения и прямо говорит, что ни одна мера не даёт полной защиты.
+  rests_on:
+  - finding: f-b35-m4-module-draft
+    relation: supports
+  - finding: f-b35-m4-two-lessons
+    relation: supports
+  - finding: f-b35-m4-l1-engineering-claim
+    relation: supports
+  - finding: f-b35-m4-l1-swe-agent-binary-success
+    relation: supports
+  - finding: f-b35-m4-l1-swe-agent-caution
+    relation: qualifies
+  - finding: f-b35-m4-l1-reflexion-limit
+    relation: qualifies
+  - finding: f-b35-m4-l2-four-mechanisms
+    relation: supports
+  - finding: f-b35-m4-l2-sandbox-limit
+    relation: qualifies
+  - finding: f-b35-m4-l2-no-full-protection
+    relation: qualifies
+  - finding: f-b35-m4-l2-allowlist
+    relation: supports
+  - finding: f-b35-m4-l2-blameless-postmortem
+    relation: supports
+  - finding: f-b35-m4-result-claim
+    relation: qualifies
+  source_base_en: 'Teaching text of the course author, in Russian. Cites REF-001, 006, 007 and 008 by id with the reference
+    table''s cautions repeated (SWE-agent for software tasks only, Reflexion without external check, versioned docs); engineering
+    assertions (allowlist over denylist, rubber-stamping, regression as CI for agents) rest on general practice with no named
+    source. No data, benchmark figures or incident cases are shown; the incident in the practice is invented. Not read here:
+    the reference table and the safety page.'
+  source_base_ru: Учебный текст автора курса на русском. Ссылается на REF-001, 006, 007, 008 по id, оговорки справочной таблицы
+    повторены (SWE-agent только для программных задач, Reflexion без внешней проверки, версионируемая документация); инженерные
+    утверждения (allowlist лучше denylist, штамповка подтверждений, регрессия как CI для агентов) опираются на общую практику
+    без названного источника. Данных, цифр бенчмарков и реальных инцидентов нет; инцидент в практике придуман. Здесь не читались
+    справочная таблица и страница безопасности.
+  links_internal:
+  - document: courses/ai-agents/modules/03-multi-agent-coordination
+    relation: related
+    note_en: Module 3 raises the same human-approval and sandbox points that lesson 2 here develops.
+    note_ru: Модуль 3 поднимает те же темы подтверждения человеком и sandbox, которые здесь развивает урок 2.
+    evidence: thematic
+  - document: courses/ai-agents/modules/05-production-living-systems
+    relation: continues
+    note_en: Module 5 lesson 2 reuses approval gates and regression cases from the eval set.
+    note_ru: Урок 2 модуля 5 использует approval-gates и регрессионные кейсы из eval-набора.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: AI agents (ai-agents-course)'
+    relation: part_of
+    note_en: Module of the AI agents course; module.yaml and every lesson.yaml carry status draft.
+    note_ru: Модуль курса «ИИ-агенты»; в module.yaml и в каждом lesson.yaml стоит status draft.
+  open_questions_en:
+  - Do REF-001, 006, 007 and 008 say what the lessons attribute to them (hidden test set, direct conclusion of Reflexion)?
+  - Is a worked example (eval set or incident review) planned beyond the exercises?
+  - The module-frame goal and result text is generic; is a module-specific text planned?
+  open_questions_ru:
+  - Говорят ли REF-001, 006, 007 и 008 то, что им приписывают уроки (скрытый набор тестов, «прямой вывод» Reflexion)?
+  - Планируется ли разобранный пример (eval-набор или разбор инцидента) сверх упражнений?
+  - Текст цели и результата в рамке модуля общий; планируется ли текст для конкретного модуля?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b35

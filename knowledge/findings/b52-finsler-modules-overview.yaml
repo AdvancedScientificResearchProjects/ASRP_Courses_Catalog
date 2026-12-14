@@ -1,0 +1,439 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b52-finmod-five-modules
+  claim_en: 'The modules README presents the published course structure as five modules of two lessons each (ten lessons in
+    all): foundations, geodesics and sprays, connections and curvature, Randers and Zermelo applications, and a research workflow
+    and computation module.'
+  claim_ru: 'README модулей представляет публикуемую структуру курса как пять модулей по два урока (десять уроков): основания,
+    геодезические и sprays, связности и кривизна, приложения Рандерса и Цермело, исследовательский процесс и вычисления.'
+  type: observation
+  polarity: positive
+  scope_en: Modules 1-4 are read in this batch; module 5 is only listed here.
+  scope_ru: Модули 1-4 прочитаны в этом батче; модуль 5 здесь только перечислен.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:3
+    quote: Публикуемая структура курса `Финслерова геометрия`.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:7
+    quote: '| 1 | [Основания: нормы Минковского и Finsler metric](01-foundations-minkowski-finsler/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:8
+    quote: '| 2 | [Геодезические, spray и вариационная картина]'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:9
+    quote: '| 3 | [Connections, curvature и non-Riemannian tensors]'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:10
+    quote: '| 4 | [Randers metrics, Zermelo navigation и приложения]'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:11
+    quote: '| 5 | [Research workflow и вычисления](05-research-workflow-and-computation/) | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-all-draft
+  claim_en: All four module descriptors read here (modules 1-4) have status draft in module.yaml.
+  claim_ru: Все четыре дескриптора модулей, прочитанные здесь (модули 1-4), имеют в module.yaml статус draft.
+  type: observation
+  polarity: positive
+  scope_en: Draft status comes from the descriptor field; the README calls the structure "published", which the file does
+    not reconcile with status draft.
+  scope_ru: Статус draft берётся из поля дескриптора; README называет структуру «публикуемой», файл не согласует это со статусом
+    draft.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-draft-vs-published
+  claim_en: The modules README calls the structure publishable ("Публикуемая структура"), while every module descriptor read
+    here carries status draft; the files do not say which is current.
+  claim_ru: README модулей называет структуру публикуемой, тогда как каждый прочитанный дескриптор модуля несёт статус draft;
+    файлы не говорят, что из этого актуально.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: '"Публикуемая" can mean "intended for publication"; the wording does not exclude that reading.'
+  scope_ru: «Публикуемая» может означать «предназначенная для публикации»; формулировка не исключает такого прочтения.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/README.md:3
+    quote: Публикуемая структура курса
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Both texts shown at the quoted lines; the reading that the files do not say which is current is an absence statement,
+      so the record stays stated. RU: Оба текста стоят в указанных строках; прочтение, что файлы не говорят, что актуально,
+      — утверждение об отсутствии, поэтому запись остаётся stated.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-module-aims
+  claim_en: 'The four modules state their aims in English one-line descriptions: (1) tangent bundle, Minkowski norm, Finsler
+    structure, regularity, reversibility, relation to Riemannian geometry; (2) energy and length functionals, geodesic equation,
+    spray coefficients, exponential map; (3) Chern/Rund connection, Cartan tensor, Berwald and Landsberg quantities, flag
+    and Ricci curvature; (4) Randers metrics, navigation data, anisotropic media, optimal paths, optical geometry and physics
+    boundaries.'
+  claim_ru: 'Четыре модуля формулируют цели одной английской строкой: (1) касательное расслоение, норма Минковского, финслерова
+    структура, регулярность, обратимость, связь с римановой геометрией; (2) функционалы энергии и длины, уравнение геодезических,
+    коэффициенты spray, экспоненциальное отображение; (3) связность Черна/Рунда, тензор Картана, величины Бервальда и Ландсберга,
+    флаговая и риччи-кривизна; (4) метрики Рандерса, навигационные данные, анизотропные среды, оптимальные пути, оптическая
+    геометрия и границы физики.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:7
+    quote: 'description: "Tangent bundle, Minkowski norm, Finsler structure, regularity, reversibility and relation to Riemannian
+      geometry."'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/module.yaml:7
+    quote: 'description: "Energy/length functionals, geodesic equation, spray coefficients, exponential map and first computations."'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/module.yaml:7
+    quote: 'description: "Chern/Rund connection, Cartan tensor, Berwald/Landsberg quantities, flag curvature and Ricci curvature."'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/module.yaml:7
+    quote: 'description: "Randers metrics, navigation data, anisotropic media, optimal paths, optical geometry and physics
+      boundaries."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-outcome-claim
+  claim_en: 'Every module content file states the same learning outcome: after the module the student understands the key
+    definitions, can read the basic notation and ties statements to the sources in knowledge/research and knowledge/deep-research.
+    No assessment or evidence that learners reach this is shown.'
+  claim_ru: 'Каждый файл содержания модуля даёт один и тот же результат обучения: после модуля студент понимает ключевые определения,
+    умеет читать базовую нотацию и связывает утверждения с источниками из knowledge/research и knowledge/deep-research. Оценки
+    или свидетельств, что ученики этого достигают, не показано.'
+  type: prediction
+  polarity: positive
+  scope_en: A template sentence, identical in all four modules; the claim is about ability to read notation and cite sources,
+    not about health or other effects.
+  scope_ru: Шаблонная фраза, одинаковая во всех четырёх модулях; утверждение касается умения читать нотацию и цитировать источники,
+    а не здоровья или иных эффектов.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/content.md:9
+    quote: После модуля студент понимает ключевые определения, умеет читать базовую
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/content.md:9
+    quote: После модуля студент понимает ключевые определения, умеет читать базовую
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/03-connections-curvature-torsions/content.md:9
+    quote: После модуля студент понимает ключевые определения, умеет читать базовую
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/content.md:9
+    quote: После модуля студент понимает ключевые определения, умеет читать базовую
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-source-guidance
+  claim_en: Every module content file tells writers to use knowledge/research for mathematical sources, knowledge/deep-research
+    for expanded context and knowledge/safety for claim boundaries.
+  claim_ru: Каждый файл содержания модуля велит авторам использовать knowledge/research для математических источников, knowledge/deep-research
+    для расширенного контекста и knowledge/safety для границ утверждений.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/content.md:15
+    quote: Использовать `knowledge/research/` для математических источников,
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/content.md:15
+    quote: Использовать `knowledge/research/` для математических источников,
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/content.md:16
+    quote: '`knowledge/deep-research/` для expanded context и `knowledge/safety/` для'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-platform-ids-empty
+  claim_en: The module descriptors carry empty remote_id and thread_id fields, so no platform-side identifier is recorded
+    for the modules; they do carry a course_id.
+  claim_ru: Дескрипторы модулей несут пустые поля remote_id и thread_id, то есть идентификатор модуля на стороне платформы
+    не записан; course_id при этом указан.
+  type: observation
+  polarity: positive
+  scope_en: Consistent with the pointer note that no platform snapshot exists; the writer's inference from an empty field.
+  scope_ru: Согласуется с заметкой-указателем, что снимка платформы нет; вывод автора записи из пустого поля.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:4
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:11
+    quote: 'thread_id:'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/module.yaml:4
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-finmod-two-lessons-listed-each
+  claim_en: The module READMEs list two lessons each; for module 4 the second lesson ("Приложения и границы claims") is listed
+    in the README but its files are outside this batch.
+  claim_ru: README модулей перечисляют по два урока; для модуля 4 второй урок («Приложения и границы claims») указан в README,
+    но его файлы вне этого батча.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/README.md:8
+    quote: '- 1. [Randers metrics и Zermelo navigation](lessons/01-randers-metrics-and-zermelo-navigation/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/04-randers-zermelo-applications/README.md:9
+    quote: '- 2. [Приложения и границы claims](lessons/02-applications-with-epistemic-boundaries/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52

@@ -1,0 +1,672 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esgo-two-lists
+  claim_en: 'The Open questions page keeps two lists: what the course itself lists as undecided and what the repository does
+    not say; it states that nothing there is fixed or decided by the passport.'
+  claim_ru: 'Страница открытых вопросов ведёт два списка: что сам курс считает нерешённым и о чём репозиторий молчит; сказано,
+    что паспорт ничего там не фиксирует и не решает.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:8
+    quote: 'Two lists: what the course itself lists as undecided, and what this repository does not say. Nothing here is fixed
+      or decided by the passport.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-target-board
+  claim_en: The course lists as undecided the primary teaching board and MCU; without it register labs, pin limits, flash
+    and debug commands, power-mode exercises and HIL fixtures cannot be finalised.
+  claim_ru: Курс считает нерешённым выбор основной учебной платы и MCU; без него нельзя финализировать лабораторные по регистрам,
+    пределы выводов, команды прошивки и отладки, упражнения по режимам питания и стенды HIL.
+  type: observation
+  polarity: negative
+  scope_en: 'Planned, not yet written: lab content depends on this decision.'
+  scope_ru: 'Запланировано, не написано: содержание лабораторных зависит от решения.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:16
+    quote: '| 1 | Target board and MCU | A primary teaching board must be chosen.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: the open decision is quoted correctly, but the scope ''Planned, not yet written'' goes
+      beyond the text, which says only that the labs cannot be finalised without a board.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-toolchain-baseline
+  claim_en: The toolchain baseline (compiler, binutils, CMake/Make, OpenOCD/pyOCD, probe firmware, host OS) is undecided;
+    otherwise the build and debug lessons are not reproducible.
+  claim_ru: Базовый набор инструментов (компилятор, binutils, CMake/Make, OpenOCD/pyOCD, прошивка пробника, хост-ОС) не определён;
+    иначе уроки по сборке и отладке невоспроизводимы.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:17
+    quote: '| 2 | Toolchain baseline | Versions of the compiler, binutils, CMake/Make, OpenOCD/pyOCD, debug-probe firmware
+      and the host OS assumptions are needed; otherwise the build/debug lessons are not reproducible.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-cpp-scope
+  claim_en: The course is called C/C++ embedded but sets no C++ standard and no mandatory C++ topics; a split between C-first,
+    C++ optional or a C++ architecture track is needed.
+  claim_ru: 'Курс называется C/C++ embedded, но не задаёт стандарт C++ и обязательные темы C++; нужно решить: C-first, C++
+    по выбору или трек по архитектуре на C++.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:18
+    quote: '| 3 | C vs C++ scope | The course is called C/C++ embedded, but no C++ standard and no mandatory C++ topics are
+      set.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-misra-no-promise
+  claim_en: MISRA/CERT enforcement level is undecided and the course says full MISRA compliance cannot be promised without
+    a process and a licence.
+  claim_ru: Уровень проверки MISRA/CERT не определён, и курс говорит, что полное соответствие MISRA нельзя обещать без процесса
+    и лицензии.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:19
+    quote: '| 4 | MISRA/CERT enforcement level | It must be defined what is actually checked'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:19
+    quote: Full MISRA compliance cannot be promised without a process and a licence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-rtos-policy
+  claim_en: The RTOS policy (bare-metal only, FreeRTOS optional, Zephyr optional or an RTOS comparison) is undecided, although
+    modules 06-09 already cover QNX, TRON and several RTOS.
+  claim_ru: Политика по RTOS (только bare-metal, FreeRTOS или Zephyr по выбору либо сравнение RTOS) не определена, хотя модули
+    06-09 уже охватывают QNX, TRON и несколько RTOS.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:20
+    quote: '| 5 | RTOS policy | A choice is needed: bare-metal only, FreeRTOS optional, Zephyr optional, or an RTOS comparison.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:21
+    quote: Open RTOS Platforms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: the open RTOS-policy row is quoted correctly, but the ''although modules 06-09 already
+      cover QNX, TRON and several RTOS'' contrast is the writer''s inference; the cited MODULES.md:21 line names only ''Open
+      RTOS Platforms'', and no text calls it a contradiction.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-hil-infrastructure
+  claim_en: HIL infrastructure (boards, probes, power supplies, USB relays, UART adapters, CI runners) is not inventoried;
+    the course says HIL without a fixture inventory stays theory.
+  claim_ru: Инфраструктура HIL (платы, пробники, блоки питания, USB-реле, UART-адаптеры, CI-раннеры) не инвентаризирована;
+    курс говорит, что HIL без перечня стендов остаётся теорией.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:21
+    quote: HIL without a fixture inventory stays theory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-observability-and-safety-envelope
+  claim_en: 'Two further decisions are open: the observability backend (local UART/RTT logs and crash records versus an external
+    service) and the safety envelope for hardware labs (external loads, batteries, motors, mains voltage, radio, ESD).'
+  claim_ru: 'Ещё два решения открыты: бэкенд наблюдаемости (локальные логи UART/RTT и записи сбоев либо внешний сервис) и
+    допустимая область безопасности для аппаратных лабораторных (внешние нагрузки, батареи, моторы, сетевое напряжение, радио,
+    ESD).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:22
+    quote: '| 7 | Observability backend'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:23
+    quote: '| 8 | Safety envelope for hardware labs | Limits are needed for external loads'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-decisions-source-date
+  claim_en: The eight open decisions come from open-questions.md with a cut-off date of 2026-06-28; the guide translates the
+    Russian text.
+  claim_ru: Восемь открытых решений взяты из open-questions.md с датой среза 2026-06-28; руководство переводит русский текст.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:12
+    quote: (cut-off date 2026-06-28), section «Decisions Needed».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-title-translations-caveat
+  claim_en: 'The repository does not settle whether the English titles are authoritative: 9 lesson titles and 5 module titles
+    in yaml are Russian-only.'
+  claim_ru: 'Репозиторий не решает, авторитетны ли английские названия: 9 названий уроков и 5 названий модулей в yaml только
+    на русском.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:33
+    quote: '| 5 | Are the English titles authoritative? |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-source-page-id-mismatch
+  claim_en: 'Two different course page ids appear in the repository: the first row of the source registry links one id and
+    course.yaml carries another, and the repository does not explain the difference.'
+  claim_ru: 'В репозитории встречаются два разных идентификатора страницы курса: первая строка реестра источников ссылается
+    на один, а course.yaml содержит другой; различие не объяснено.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:31
+    quote: '| 3 | Which course page id is meant? |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-no-loss-rule
+  claim_en: 'The No-loss page states the owner rule for the showcase work: nothing is deleted and nothing is modified, only
+    the presentation is brought to one standard; the previous README is archived byte-identical.'
+  claim_ru: 'Страница No-loss формулирует правило владельца для витрины: ничего не удаляется и не изменяется, только презентация
+    приводится к одному стандарту; прежний README архивирован побайтно.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/NO_LOSS.md:8
+    quote: 'The owner''s rule for this work: nothing is deleted and nothing is modified; only the presentation is brought
+      to one standard.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/NO_LOSS.md:14
+    quote: byte-identical to `pre-showcase-2026-11:README.md`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-no-loss-checks
+  claim_en: 'No-loss claims are backed by scripts: a verifier compares sha256 of every tagged file with HEAD, and a command
+    pair (verify_no_loss.py and unit tests) gives the result by exit code; waivers are currently none.'
+  claim_ru: 'Утверждения no-loss подкреплены скриптами: проверка сравнивает sha256 каждого файла тега с HEAD, пара команд
+    (verify_no_loss.py и unit-тесты) даёт результат кодом выхода; исключений сейчас нет.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/NO_LOSS.md:16
+    quote: (sha256 of every tagged file is compared with HEAD)
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/NO_LOSS.md:25
+    quote: python3 -B tools/verify_no_loss.py
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/NO_LOSS.md:36
+    quote: (currently none)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-legacy-readme
+  claim_en: 'The previous README (bilingual, with a Mermaid course map, a table of contents and badges) is kept: verbatim
+    on the Russian page and byte-identical in the archive; the English page lists its headings only and says it makes no claim
+    of the showcase.'
+  claim_ru: 'Прежний README (двуязычный, с картой курса Mermaid, оглавлением и бейджами) сохранён: дословно на русской странице
+    и побайтно в архиве; английская страница перечисляет только заголовки и сообщает, что не делает утверждений витрины.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/LEGACY.md:8
+    quote: The previous root `README.md` of this repository, kept so that nothing is lost.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/LEGACY.md:10
+    quote: Nothing on this page is a claim of the showcase.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgo-no-effect-claims
+  claim_en: These pages make no claim about effects on health, abilities or results; they record undecided design choices
+    and preservation rules.
+  claim_ru: Эти страницы не заявляют эффектов на здоровье, способности или результаты; они фиксируют нерешённые проектные
+    выборы и правила сохранения.
+  type: observation
+  polarity: positive
+  scope_en: Absence statement about the pages read.
+  scope_ru: Утверждение об отсутствии в прочитанных страницах.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/OPEN.md:8
+    quote: 'Two lists: what the course itself lists as undecided, and what this repository does not say. Nothing here is fixed
+      or decided by the passport.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

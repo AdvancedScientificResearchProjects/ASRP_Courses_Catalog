@@ -1,0 +1,450 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b36-guide-safety-open-boundary
+  claim_en: 'Safety frame: do not promise supernatural effects, treatment or physical protection; electronic and wearable
+    devices must be designed for electrical and skin-contact safety.'
+  claim_ru: 'Рамка безопасности: не обещать сверхъестественных эффектов, лечения или физической защиты; электронные и носимые
+    устройства проектировать с учётом электрической безопасности и контакта с кожей.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b36-course-safety-file-b36-guide-safety-open
+    locator: courses/artifacts/guide/SAFETY.md:15
+    quote: Do not promise supernatural effects, treatment or physical protection; design any electronic/wearable devices according
+      to electrical and skin-contact safety.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''b36-course-safety-file-b36-guide-safety-open'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-lesson-safety
+  claim_en: 10 of 10 lesson texts have a section headed 'Safety'; the page does not summarise their wording.
+  claim_ru: В 10 из 10 текстов уроков есть раздел «Safety»; их формулировки страница не пересказывает.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/SAFETY.md:45
+    quote: 10 of 10 lesson `content.md` files have a section headed "Safety"
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/SAFETY.md:45
+    quote: the wording of the sections is not summarised here
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-contract
+  claim_en: 'Editing contract: lesson text is edited in content.md; YAML holds structure, indexes and IDs; remote_id stays
+    empty until synchronisation or publishing.'
+  claim_ru: 'Контракт редактирования: текст уроков правится в content.md; YAML хранит структуру, индексы и ID; remote_id пуст
+    до синхронизации или публикации.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/SAFETY.md:36
+    quote: The main lesson text is edited in `modules/<module>/lessons/<lesson>/content.md`.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/SAFETY.md:38
+    quote: '`remote_id` is left empty until synchronisation or publishing through the CLI.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-learner-records
+  claim_en: 'A showcase note (not from the repository): do not commit learners'' own records, diaries or measurements to the
+    repository.'
+  claim_ru: 'Примечание витрины (не из репозитория): не коммитить в репозиторий записи, дневники и измерения самих учащихся.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/SAFETY.md:59
+    quote: Do not commit learners' own records, diaries or measurements to this repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-unstated
+  claim_en: The repository does not state audience, level, prerequisites, individual lesson authors or an evidence class.
+  claim_ru: Репозиторий не указывает аудиторию, уровень, пререквизиты, авторов отдельных уроков и класс доказательности.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:17
+    quote: '| Audience | not stated |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:18
+    quote: '| Level | not stated |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:19
+    quote: '| Prerequisites | not stated |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:20
+    quote: '| Individual lesson authors | not named |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:21
+    quote: '| Evidence class | not named |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-platform-open
+  claim_en: 'Open: whether a live platform export exists for the course id, which artifact types students will produce, whether
+    authored manufacturing protocols, photos, BOM and observation logs exist.'
+  claim_ru: 'Открыто: есть ли живой экспорт с платформы для id курса, какие типы артефактов будут делать студенты, существуют
+    ли авторские протоколы изготовления, фото, BOM и журналы наблюдений.'
+  type: hypothesis
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:25
+    quote: Is there a live platform export for
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:26
+    quote: Which concrete types of artifacts will students produce
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:27
+    quote: Are there authored manufacturing protocols, photos, BOM, rituals/protocols of use and observation logs?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-safety-gaps
+  claim_en: 'Open safety gaps: standards available for citation, skin-irritation and contact-material sources, lithium-battery
+    hazards, four separate safety classes, privacy and biometric data handling.'
+  claim_ru: 'Открытые пробелы безопасности: доступные для цитирования стандарты, источники по раздражению кожи и контактным
+    материалам, опасности литиевых батарей, четыре отдельных класса безопасности, приватность и биометрические данные.'
+  type: hypothesis
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:33
+    quote: Add sources on skin irritation/contact materials for consumer wearables.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:34
+    quote: Add sources on lithium battery hazards in wearable prototypes.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:35
+    quote: Separate "ritual object", "design interface", "wearable electronics" and "research prototype" as different safety
+      classes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Pass with note: standards (OPEN.md:32) and privacy (:36) gaps are not among the quoted lines.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-editorial-open
+  claim_en: 'Open editorial decisions: the vocabulary of claims, whether ''magic machine'' needs a disclaimer in each module,
+    real electronic assemblies or only blueprints, how to check an artifact''s ''effect'', and which practices are prohibited.'
+  claim_ru: 'Открытые редакторские решения: словарь claims, нужен ли disclaimer к «магической машине» в каждом модуле, реальные
+    электронные сборки или только чертежи, как проверять «эффект» артефакта и какие практики запрещены.'
+  type: hypothesis
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:40
+    quote: Which vocabulary of claims to use
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:41
+    quote: May the term "magic machine" be used in lessons without a disclaimer in every module?
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:42
+    quote: Will the course include real electronic assemblies or only design blueprints?
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:43
+    quote: 'How to check the "effect" of an artifact: journaling, blinded self-observation, qualitative reflection, usability
+      test?'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:44
+    quote: 'Which practices are prohibited: skin stimulation, magnetic exposure, heat, electrical contact, ingestible materials,
+      sleep use?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-safety-open-production-data
+  claim_en: 'Planned production data: artifact to purpose, claim level, protocol and safety class; material to contact, electrical,
+    battery and privacy risks; version, provenance, BOM, assembly steps and test results; lesson to source IDs.'
+  claim_ru: 'Запланированные производственные данные: артефакт — цель, уровень claim, протокол и класс безопасности; материал
+    — риски контакта, электричества, батареи и приватности; версия, provenance, BOM, шаги сборки и результаты тестов; урок
+    — ID источников.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:48
+    quote: artifact -> purpose -> claim level -> protocol -> safety class;
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:49
+    quote: material -> skin/contact/electrical/battery/privacy risks;
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/OPEN.md:50
+    quote: version -> provenance -> BOM -> assembly steps -> test results;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Pass with note: ''planned'' is read from the heading ''Production Data to Capture''; the fourth to fifth items
+      are not quoted.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36

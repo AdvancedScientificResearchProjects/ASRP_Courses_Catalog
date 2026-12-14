@@ -1,0 +1,226 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ldnl-presentation-only
+  claim_en: 'The page says only the presentation was restructured: nothing was deleted or rewritten; only README.md was rewritten
+    and README.ru.md added, everything else is added (guide, archive, tools, tests).'
+  claim_ru: 'Страница говорит, что перестроена только подача: ничего не удалено и не переписано; переписан только README.md
+    и добавлен README.ru.md, всё остальное добавлено (guide, archive, tools, tests).'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:11
+    quote: 'Presentation only was restructured: nothing was deleted or rewritten.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-ldnl-archive-byte-identical
+  claim_en: The previous README is kept byte-identical in an archive file.
+  claim_ru: Прежний README сохранён байт-в-байт в архивном файле.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:13
+    quote: The previous README is kept byte-identical in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-ldnl-verifier-tests
+  claim_en: The page names a verifier that compares sha256 of every file with a git tag, unit tests that run it, a script
+    that regenerates the SVGs and a facts script whose check mode confirms that page numbers match the repository.
+  claim_ru: Страница называет верификатор, сравнивающий sha256 каждого файла с git-тегом, юнит-тесты, запускающие его, скрипт,
+    пересоздающий SVG, и скрипт фактов, чей режим проверки подтверждает, что числа на страницах совпадают с репозиторием.
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:14
+    quote: compares the new pages with the archived README and sha256 of every file with the git tag `pre-showcase-2026-11`
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:16
+    quote: confirms that the numbers on the pages match the repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-ldnl-checks-table
+  claim_en: 'A table lists checks H1 to H16: archive identity, presence of every URL, number, date and code span of the old
+    README, anchors and links, no file deleted or changed, no forbidden wording and no personal names of the platform snapshot,
+    EN/RU page and figure pairs, no Cyrillic on English pages.'
+  claim_ru: 'Таблица перечисляет проверки H1-H16: тождество архива, наличие каждого URL, числа, даты и фрагмента кода старого
+    README, якоря и ссылки, отсутствие удалённых и изменённых файлов, отсутствие запрещённых формулировок и личных имён из
+    снимка платформы, пары страниц и рисунков EN/RU, отсутствие кириллицы на английских страницах.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:20
+    quote: '| H1 | archive is byte-identical to the tagged README |'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:26
+    quote: '| H11-H12 | no forbidden wording and no personal names of the platform snapshot on the pages |'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:28
+    quote: '| H14 | English pages and English SVG contain no Cyrillic, except anchors and the language switch |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-ldnl-old-readme-no-images
+  claim_en: The page says the old README had no images; its one schema, a Mermaid block, is redrawn as an SVG pair and the
+    original block stays in the archive.
+  claim_ru: Страница говорит, что в старом README не было изображений; его единственная схема, блок Mermaid, перерисована
+    как пара SVG, а оригинальный блок остаётся в архиве.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/guide/NOLOSS.md:32
+    quote: The old README had no images; its one schema, a Mermaid block, is redrawn as an SVG pair, and the original block
+      stays in the archive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53

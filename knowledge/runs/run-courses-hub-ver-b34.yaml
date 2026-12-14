@@ -1,0 +1,60 @@
+run_id: run-courses-hub-ver-b34
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/ai-agents (modules 1-2 lessons and module files, knowledge/deep-research, knowledge/research, knowledge/safety,
+    knowledge/source-materials)
+  findings_checked: 153
+  passed: 153
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+notes: 'All 153 quotes stand verbatim at their locators (quote_check.py: 0 errors; window line..line+3) and each claim was
+  read against the whole source file, not only the quote. Own-text passes set to proven = the document says this (no external
+  check); study-text passes stay stated (ReAct, Toolformer, Reflexion, Generative Agents, SWE-agent, LangGraph retellings
+  and registry cautions: the course says a source says this, the papers were not opened). Weak-quote notes on passed findings
+  (claim true to the text, quote shows part): f-b34rb-injection-topic (OWASP mention is at research-brief.md:122, not quoted;
+  basis study-text with E0 is a slight mismatch), f-b34rb-modules, f-b34st-five-modules, f-b34st-m1-draft (remote id empty
+  at module.yaml:3 not quoted), f-b34src-registry (42 entries counted), f-b34src-local-entries (five local entries and their
+  cautions counted), f-b34src-no-grades (absence of access date and quote confirmed by reading the registry), f-b34st-mixed-lang
+  (draft status of other files is in sibling findings). f-b34sc-gap-no-content says no final lesson content yet while lessons
+  of modules 1-2 do carry full text: the finding records the document statement, which is out of date relative to the lessons,
+  not an error of the finding. Absence findings (no health or result claims) confirmed by reading the files; the lessons make
+  only ability outcomes ("the learner can ...") with no assessment shown, and the course safety notes promise no result. Sources
+  and document parts untouched: no personal data, prices or student data; no e-mail, phone or private names; the course UUID
+  is a public record id. No links_research in these documents (no research-hub study concerns AI agents). Core candidates
+  in rests_on not promoted (K12 needs falsifiability fields). Checker K3 errors on b34 self-locators and unresolved source
+  ids are the unassembled _parts state, same as other batches.'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/ai-agents (modules 1-2 lessons and module files, knowledge/deep-research, knowledge/research, knowledge/safety,
+    knowledge/source-materials)
+  sha256: null
+outputs:
+- path: knowledge/findings/b34-deep-research-open-questions.yaml
+  sha256: null
+- path: knowledge/findings/b34-deep-research-research-brief.yaml
+  sha256: null
+- path: knowledge/findings/b34-deep-research-school-context.yaml
+  sha256: null
+- path: knowledge/findings/b34-deep-research-sources.yaml
+  sha256: null
+- path: knowledge/findings/b34-m1-l1-agent-loop.yaml
+  sha256: null
+- path: knowledge/findings/b34-m1-l2-planning.yaml
+  sha256: null
+- path: knowledge/findings/b34-m2-l1-tool-calling.yaml
+  sha256: null
+- path: knowledge/findings/b34-m2-l2-memory-rag.yaml
+  sha256: null
+- path: knowledge/findings/b34-modules-1-2-structure.yaml
+  sha256: null
+- path: knowledge/findings/b34-research-references.yaml
+  sha256: null
+- path: knowledge/findings/b34-safety-notes.yaml
+  sha256: null
+- path: knowledge/findings/b34-source-materials.yaml
+  sha256: null

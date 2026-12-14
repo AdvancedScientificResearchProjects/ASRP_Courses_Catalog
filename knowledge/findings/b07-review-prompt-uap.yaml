@@ -1,0 +1,844 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-rp-uap-prompt-nature
+  claim_en: The file is a prompt for an external reviewer of the UAP reverse-engineering course, a specialist in scientific
+    method, sensor-data analysis and source criticism; it asks for an audit with source checks and ready artefacts, and tells
+    the reviewer not to create or change files.
+  claim_ru: Файл — промпт для внешнего рецензента курса по обратной инженерии НЛО, специалиста по научной методологии, анализу
+    сенсорных данных и источниковедению; просит аудит с проверкой источников и готовые артефакты и велит не создавать и не
+    менять файлы.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:3
+    quote: 'Роль: внешний рецензент — специалист по научной методологии, анализу сенсорных'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:109
+    quote: Файлы не создавай и не меняй, верни отчёт текстом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-course-size
+  claim_en: 'The prompt states the scale of the course: 6 modules, 12 lessons, 8 lectures and 16 labs, with course folders
+    for assignments, readings, projects and sources.'
+  claim_ru: 'Промпт называет масштаб курса: 6 модулей, 12 уроков, 8 лекций и 16 лабораторных, с папками заданий, чтений, проектов
+    и источников.'
+  type: observation
+  polarity: positive
+  scope_en: As counted by the prompt; a later checkout shows 14 lesson.yaml and 9 lecture files (writer's spot check), so
+    the state may have moved.
+  scope_ru: Как посчитано в промпте; в более поздней копии 14 lesson.yaml и 9 файлов лекций (выборочная проверка автора записи),
+    так что состояние могло измениться.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:13
+    quote: 1. Все 12 `modules/**/lessons/**/content.md`.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:14
+    quote: 2. Все 8 файлов `lectures/*.md`.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:15
+    quote: 3. Все 16 файлов `labs/LAB-*.md` + `labs/README.md` + `labs/article-patent-lab-matrix.md`.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:16
+    quote: 4. `course.yaml`, `arcanum.yaml`, все 6 `module.yaml`, все 12 `lesson.yaml`,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-four-registers
+  claim_en: The prompt states that the course has four mutually inconsistent registers of sources (sources/README.md, knowledge/research
+    tsv files, deep-research sources.yaml, course-source-map.tsv) and asks to merge them into one table with an evidence level,
+    availability and verdict for each source.
+  claim_ru: Промпт утверждает, что в курсе четыре несогласованных реестра источников (sources/README.md, tsv-файлы knowledge/research,
+    sources.yaml в deep-research, course-source-map.tsv), и просит свести их в одну таблицу с уровнем доказательности, доступностью
+    и вердиктом по каждому источнику.
+  type: claim-check
+  polarity: positive
+  scope_en: 'Not verified: the registers were not opened.'
+  scope_ru: 'Не проверено: реестры не открывались.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:33
+    quote: В курсе четыре несогласованных реестра (`sources/README.md`,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:36
+    quote: ID во всех реестрах | что это | тип (первоисточник / рецензируемое /
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-unusable-sources
+  claim_en: The prompt asks the reviewer to list the sources that are not admissible as the basis of a teaching lab and to
+    propose verifiable replacements; it implies, without showing, that such sources exist in the course.
+  claim_ru: Промпт просит рецензента выписать источники, недопустимые как основание учебной лабораторной, и предложить проверяемые
+    замены; он подразумевает, не показывая, что такие источники в курсе есть.
+  type: hypothesis
+  polarity: positive
+  scope_en: A request to check, not a finding.
+  scope_ru: Просьба проверить, а не находка.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:39
+    quote: кем цитируется в курсе | вердикт`. Отдельно выпиши все источники, которые
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:40
+    quote: недопустимы как основание учебной лабы, и предложи замену на проверяемый
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-ref-mismatch
+  claim_en: The prompt asks the reviewer to compare every REF-NNN in the lessons with the TSV registers and tabulate mismatches,
+    including where a reference leads the student astray, and to propose a numbering rule that IDs are immutable.
+  claim_ru: Промпт просит рецензента сопоставить каждый REF-NNN в уроках с TSV-реестрами и составить таблицу расхождений,
+    включая случаи, где ссылка уводит студента не туда, и предложить правило нумерации «ID неизменяемы».
+  type: hypothesis
+  polarity: positive
+  scope_en: A request to check, not a finding.
+  scope_ru: Просьба проверить, а не находка.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:43
+    quote: '### B. Сквозная проверка ссылок REF'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:44
+    quote: 'Пройди все `REF-NNN` в 12 уроках, сопоставь с TSV, построй таблицу расхождений:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-lab-readiness-statuses
+  claim_en: 'The prompt sets the questions for each of the 16 labs: is there a primary source for the claim, an independent
+    critique or null replication, is it sufficient to run, is a safety gate assigned, and is the verdict ready, needs work
+    or roadmap.'
+  claim_ru: 'Промпт задаёт вопросы по каждой из 16 лабораторных: есть ли первичный источник утверждения, независимая критика
+    или нулевая репликация, достаточно ли для выполнения, назначен ли safety-гейт, и каков вердикт: готова, доработать или
+    roadmap.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:48
+    quote: '### C. Аудит лабораторного трека'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:49
+    quote: 'Для каждой из 16 лаб: `лаба | есть ли первичный источник claim | есть ли'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:51
+    quote: назначен | вердикт (готова / доработать / roadmap)`. Для каждой лабы, где не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-physics-works-named
+  claim_en: 'The prompt names works that it says the labs should cite: Biefeld-Brown and Tajmar 2004; EMDrive (White et al.
+    2016, Tajmar SpaceDrive 2021); Podkletnov 1992 and Hathaway et al. 2003; the Dean Drive and Davis 1962; element 115 (Oganessian
+    2004, Rudolph 2013); NUBASE; and asks for full details with DOI.'
+  claim_ru: 'Промпт называет работы, которые, по его словам, лабораторные должны цитировать: Biefeld-Brown и Tajmar 2004;
+    EMDrive (White и др. 2016, Tajmar SpaceDrive 2021); Podkletnov 1992 и Hathaway и др. 2003; Dean Drive и Davis 1962; элемент
+    115 (Oganessian 2004, Rudolph 2013); NUBASE; и просит полные выходные данные с DOI.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-physics-literature-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:53
+    quote: работы, которые должны там быть — с
+    relation: supports
+  - source: uap-physics-literature-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:54
+    quote: 'авторами, годами, журналами, DOI (Biefeld–Brown и Tajmar 2004; EMDrive: White'
+    relation: supports
+  - source: uap-physics-literature-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:55
+    quote: et al. 2016 и Tajmar SpaceDrive 2021; Podkletnov 1992 и Hathaway et al. 2003;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-ecp-structural-contradiction
+  claim_en: The prompt states that the ECP component takes 15 percent of the grade, two weeks of the calendar, assignment
+    A4 and module 07 on the course map, yet is completely absent from the lessons, and asks for a detailed analysis with three
+    options and their consequences for academic defensibility.
+  claim_ru: Промпт утверждает, что компонент ECP занимает 15 % оценки, две недели календаря, задание A4 и модуль 07 в карте,
+    но полностью отсутствует в уроках, и просит подробный разбор с тремя вариантами решения и их последствиями для академической
+    защитимости.
+  type: claim-check
+  polarity: positive
+  scope_en: A writer's spot check found a row for module 07 in modules/README.md and a 15 percent line for ECP protocol critique
+    in SYLLABUS.md, consistent with the prompt; absence from lessons was not checked.
+  scope_ru: Выборочная проверка автора записи нашла строку модуля 07 в modules/README.md и строку 15 % за критику протокола
+    ECP в SYLLABUS.md, что согласуется с промптом; отсутствие в уроках не проверялось.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:57
+    quote: '### D. Разбор структурного противоречия ECP'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:58
+    quote: ECP занимает 15 % оценки, две недели календаря, задание A4 и модуль 07 в карте —
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:59
+    quote: 'и полностью отсутствует в уроках. Разбери это отдельно и подробно: как это'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-capstone-unresolved-top-mark
+  claim_en: The prompt requires the capstone rubric to give the highest score to a verdict of 'unresolved / insufficient data'
+    when it is argued correctly, and asks that this be written into the rubric explicitly.
+  claim_ru: Промпт требует, чтобы рубрика капстоуна давала высший балл вердикту «unresolved / insufficient data» при корректной
+    аргументации, и просит прописать это в рубрике явно.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:78
+    quote: '3. **`assignments/rubrics.md`** — рубрики для всех заданий: критерии, уровни,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:79
+    quote: 'баллы, примеры работ на разных уровнях. Обязательно: вердикт «unresolved /'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:80
+    quote: insufficient data» в капстоуне должен получать высший балл при корректной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-zero-lesson-no-artefact
+  claim_en: The prompt proposes a draft 'zeroth lesson' titled 'We have no artefact', stating what that means for each of
+    the six modules, which treats the absence of a physical artefact as the starting position of the course.
+  claim_ru: Промпт предлагает черновик «нулевого урока» «У нас нет артефакта» с разбором того, что это значит для каждого
+    из шести модулей, то есть считает отсутствие физического артефакта исходной позицией курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:84
+    quote: '5. **Черновик «нулевого урока»** «У нас нет артефакта»: структура, содержание,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:85
+    quote: что это означает для каждого из 6 модулей, упражнение.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-known-answer-cases
+  claim_en: The prompt asks for five worked control cases with a known ordinary explanation (AARO resolved cases, Petrozavodsk
+    1977, Kosmos-955 and others), and for reproducible calculation notebooks built on open data (OpenSky, Hessdalen, AARO
+    clips).
+  claim_ru: Промпт просит пять разобранных контрольных кейсов с известным обычным объяснением (разрешённые дела AARO, Петрозаводск-1977,
+    Космос-955 и др.) и воспроизводимые расчётные ноутбуки на открытых данных (OpenSky, Hessdalen, клипы AARO).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-cases-and-data-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:86
+    quote: 6. **Набор контрольных кейсов с известным ответом** — 5 разобранных случаев,
+    relation: supports
+  - source: uap-cases-and-data-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:87
+    quote: где правильный вывод «обычное объяснение» (AARO resolved cases,
+    relation: supports
+  - source: uap-cases-and-data-named
+    locator: docs/review-prompts/uap-reverse-engineering.md:91
+    quote: открытые данные (OpenSky, Hessdalen, клипы AARO), шаблон.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-outcomes-mismatch
+  claim_en: The prompt asks how to reformulate the learning outcomes so that they match the content, and for a paragraph for
+    the README on what the course does not contain, which implies the author suspects the stated outcomes exceed the content.
+  claim_ru: Промпт спрашивает, как переформулировать результаты обучения, чтобы они соответствовали содержанию, и просит для
+    README абзац о том, чего в курсе нет, что подразумевает подозрение автора, что заявленные результаты превышают содержание.
+  type: hypothesis
+  polarity: positive
+  scope_en: An implication of the request; the learning outcomes were not read in this batch.
+  scope_ru: Вывод из просьбы; результаты обучения в этом батче не читались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:97
+    quote: '9. **Предложение по названию и позиционированию**: 2–3 варианта названия курса с'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:98
+    quote: обоснованием, абзац «чего в курсе нет» для README, и как переформулировать
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:99
+    quote: learning outcomes, чтобы они соответствовали содержанию.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-speculation-as-frame
+  claim_en: The prompt asks for a separate epistemic section on what the course really teaches, where speculation is presented
+    as a frame, and what would make the course intellectually honest while keeping its value.
+  claim_ru: Промпт просит отдельный эпистемический раздел о том, чему курс учит на самом деле, где спекуляция подаётся как
+    рамка и что нужно, чтобы курс был интеллектуально честным, сохранив ценность.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:105
+    quote: 'сильные стороны, которые нельзя потерять. Отдельно — эпистемический статус:'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:106
+    quote: чему курс учит на самом деле, где спекуляция подаётся как рамка, и что нужно,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:107
+    quote: чтобы курс был интеллектуально честным и при этом сохранил ценность.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-safety-gates-linter
+  claim_en: The prompt asks for a linter that checks that every REF in lessons exists in the registry, that every level-4
+    claim has a paired critical source, that local paths exist and that safety gates cover all labs.
+  claim_ru: Промпт просит линтер, проверяющий, что каждый REF в уроках есть в реестре, у каждого утверждения уровня 4 есть
+    парный критический источник, локальные пути существуют, а safety-гейты покрывают все лабораторные.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:93
+    quote: 8. **Реальный `knowledge/tools/kb_lint.py`** — код или подробный псевдокод
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:94
+    quote: 'линтера, который проверяет: каждый REF в уроках есть в реестре, у claim'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:95
+    quote: уровня 4 есть парный критический источник, локальные пути существуют,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-benchmark-fields
+  claim_en: 'The prompt names fields to benchmark the course against: scientific methodology and evidence handling, image
+    and video forensics, sensor-data analysis (radar, EO/IR, ADS-B), and the history of verified and refuted physical claims.'
+  claim_ru: 'Промпт называет области для сопоставления курса: научная методология и работа со свидетельствами, форензика изображений
+    и видео, анализ сенсорных данных (радар, EO/IR, ADS-B) и история проверенных и опровергнутых физических утверждений.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:64
+    quote: '### E. Внешний бенчмарк'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:65
+    quote: 'Сравни с тем, как поставлены курсы по: научной методологии и работе со'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:66
+    quote: свидетельствами; форензике изображений и видео; анализу сенсорных данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-balance-strengths
+  claim_en: The prompt asks for strengths that must not be lost, listed separately, and for the course to remain valuable
+    and keep its topic while becoming academically defensible.
+  claim_ru: Промпт просит отдельно перечислить сильные стороны, которые нельзя потерять, и чтобы курс сохранил ценность и
+    тему, став академически защитимым.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:68
+    quote: Что из их структуры даёт этому курсу академическую защитимость без потери темы.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:104
+    quote: severity (критично / важно / стоит поправить), суть, рекомендация. Отдельно —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-uap-no-effect-claims
+  claim_en: The prompt does not claim that the course demonstrates any UAP, device or physical effect; its framing is sceptical
+    (verdicts of unresolved, ordinary explanations as correct answers) and it records no health or ability claim.
+  claim_ru: Промпт не утверждает, что курс демонстрирует какой-либо НЛО, устройство или физический эффект; его рамка скептическая
+    (вердикты unresolved, обычные объяснения как верные ответы), утверждений о здоровье или способностях в нём нет.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:87
+    quote: где правильный вывод «обычное объяснение» (AARO resolved cases,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/uap-reverse-engineering.md:79
+    quote: 'баллы, примеры работ на разных уровнях. Обязательно: вердикт «unresolved /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

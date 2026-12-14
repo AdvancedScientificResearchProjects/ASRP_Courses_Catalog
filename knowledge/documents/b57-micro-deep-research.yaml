@@ -1,0 +1,98 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-micro-deep-research
+  path: courses/microelectronics/knowledge/deep-research
+  title_en: 'Microelectronics course: deep-research pack (README, research brief, school context, open questions, source register)'
+  title_ru: 'Курс микроэлектроники: пакет глубокого исследования (README, конспект, школьный контекст, открытые вопросы, реестр
+    источников)'
+  genre: research-report
+  topic: microelectronics-course
+  thesis_en: A research pack dated 2026-06-28 recommends widening the course from five beginner modules toward CMOS, timing,
+    memory, SoC, EDA, FPGA/ASIC and manufacturing, backed by a register of 32 mostly vendor, standards and academic sources;
+    by its own account it is expansion scaffolding, and its curriculum, lab-kit and tooling decisions are still open.
+  thesis_ru: Пакет исследования от 2026-06-28 рекомендует расширить курс с пяти начальных модулей в сторону CMOS, таймингов,
+    памяти, SoC, EDA, FPGA/ASIC и производства; опора - реестр из 32 преимущественно производительских, стандартных и академических
+    источников; по собственным словам это строительные леса расширения, а решения по плану курса, набору оборудования и инструментам
+    остаются открытыми.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-mdr-expansion-scaffolding
+    relation: supports
+  - finding: f-mdr-source-policy
+    relation: supports
+  - finding: f-mdr-main-abstraction
+    relation: supports
+  - finding: f-mdr-main-cmos
+    relation: supports
+  - finding: f-mdr-main-timing
+    relation: supports
+  - finding: f-mdr-main-eda
+    relation: supports
+  - finding: f-mdr-main-fpga
+    relation: supports
+  - finding: f-mdr-main-measurement
+    relation: supports
+  - finding: f-mdr-expansion-path
+    relation: supports
+  - finding: f-mdr-source-cautions
+    relation: qualifies
+  source_base_en: Five files. The brief's ten 'main findings' are curriculum recommendations, each tied to register IDs (DR-001
+    to DR-032) of vendor documents, standards, courseware and tool documentation; the writer opened none of them, and the
+    register's year field reads 2026 for every entry, so the sources are identified by title and URL only. The pack separates
+    technical claims from industry and media context and flags weak sources itself (advocacy, forecast, media). It is candid
+    that it is scaffolding and lists what is open. No claim about health, abilities or results; no price.
+  source_base_ru: 'Пять файлов. Десять «главных выводов» конспекта - рекомендации по плану курса, каждая привязана к идентификаторам
+    реестра (DR-001-DR-032): документы производителей, стандарты, учебные материалы и документация инструментов; писатель
+    ни один не открывал, а поле года в реестре равно 2026 у всех записей, поэтому источники опознаны только по названию и
+    URL. Пакет отделяет технические утверждения от отраслевого и медийного контекста и сам помечает слабые источники (лоббирование,
+    прогнозы, медиа). Он откровенен, что это леса, и перечисляет открытое. Утверждений о здоровье, способностях или результатах
+    нет; цен нет.'
+  links_internal:
+  - document: courses/microelectronics/knowledge/source-materials
+    relation: cites
+    note_en: The school context names the source-map TSV and repeats its first five school sources.
+    note_ru: Школьный контекст называет TSV с картой источников и повторяет её первые пять школьных источников.
+    evidence: school-context.md:26
+  - document: courses/microelectronics/knowledge/safety
+    relation: cites
+    note_en: The school context restates the safety layer as a contract with nine constraints.
+    note_ru: Школьный контекст пересказывает слой безопасности как контракт с девятью ограничениями.
+    evidence: school-context.md:42
+  - document: courses/microelectronics/knowledge/research
+    relation: related
+    note_en: The older ten-entry reference register overlaps this pack's 32-source register (NXP I2C, SN74HC00).
+    note_ru: Прежний реестр из десяти ссылок пересекается с реестром этого пакета из 32 источников (NXP I2C, SN74HC00).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: school articles SCHOOL-001 to SCHOOL-005 (arcanum12th-documents)
+    relation: cites
+    note_en: Listed as local school sources for editorial continuity, not for technical claims.
+    note_ru: Перечислены как локальные школьные источники для редакторской преемственности, а не для технических утверждений.
+  - target: 'course: embedded-systems'
+    relation: same_topic
+    note_en: The course description names embedded-system links; no specific course is named in these files.
+    note_ru: Описание курса называет связи со встраиваемыми системами; конкретный курс в этих файлах не назван.
+  open_questions_en:
+  - Do the 32 registered sources say what the ten main findings need? None was opened here.
+  - Which of the curriculum decisions (beginner versus two-level, FPGA path, ASIC demos) has the owner taken since 2026-06-28?
+  - 'The register''s year field is 2026 for every source: is it an access year? Publication years are not given.'
+  - Do the optional advanced modules exist anywhere? The modules folder in this batch holds only module 1.
+  open_questions_ru:
+  - Говорят ли 32 источника реестра то, что нужно десяти главным выводам? Ни один здесь не открывали.
+  - Какие из решений по плану курса (начальный или двухуровневый, путь FPGA, демо ASIC) принял владелец после 2026-06-28?
+  - 'Поле года в реестре равно 2026 у всех источников: это год доступа? Годы публикации не указаны.'
+  - Существуют ли необязательные продвинутые модули где-либо? Папка модулей в этой партии содержит только модуль 1.
+  as_of: '2026-06-28'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Grouping: one document for the five files of knowledge/deep-research (README, research-brief, school-context,
+      open-questions, sources.yaml); the register''s 32 sources are recorded as source records, not as one finding each. [assemble]
+      2 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  origin: agent:2026-12-13:run-courses-hub-b57

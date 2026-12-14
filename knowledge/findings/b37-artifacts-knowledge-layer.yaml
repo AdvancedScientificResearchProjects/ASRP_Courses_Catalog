@@ -1,0 +1,903 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-artkn-refs-primary-list
+  claim_en: The research folder describes itself as a primary (first) list of external sources for the course, with the TSV
+    file as the main index.
+  claim_ru: Папка исследований описывает себя как первичный (первый) список внешних источников для курса, главным индексом
+    служит TSV-файл.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/research/README.md:3
+    quote: Первичный список внешних источников для курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-rule-no-claim-without-context
+  claim_en: 'The usage rule: a claim from a source must not be carried into a lesson without checking the source context,
+    its level of evidence and the limits given in its caution field.'
+  claim_ru: 'Правило использования: утверждение из источника нельзя переносить в урок без проверки контекста источника, уровня
+    доказательности и ограничений из поля caution.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/research/README.md:7
+    quote: 'Правило использования: не переносить claim в урок без проверки контекста источника,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-eight-refs
+  claim_en: 'The reference list holds eight entries (REF-001 to REF-008): two museums, one journal, one philosophy paper,
+    one placebo review, one conference, one standards overview and one maker-guide site; the Markdown and TSV copies carry
+    the same eight.'
+  claim_ru: 'Список ссылок содержит восемь записей (REF-001–REF-008): два музея, один журнал, одну философскую статью, один
+    обзор о плацебо, одну конференцию, один обзор стандартов и один сайт руководств для мейкеров; копии в Markdown и TSV содержат
+    те же восемь.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.md:5
+    quote: '| REF-001 | [Egyptian Amulets]'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.md:12
+    quote: '| REF-008 | [Wearable electronics guides]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-ancient-beliefs
+  claim_en: For the Met page the list cautions against carrying ancient beliefs over as technical claims; the page is a baseline
+    for historical material culture.
+  claim_ru: Для страницы Метрополитен-музея список предостерегает от переноса древних верований как технических утверждений;
+    страница служит основой по исторической материальной культуре.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:2
+    quote: Не переносить ancient beliefs as technical claims.
+    relation: supports
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.md:5
+    quote: Не переносить ancient beliefs as technical claims.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-bm-records
+  claim_en: For the British Museum collection search the list notes that object records vary in detail.
+  claim_ru: Для поиска по коллекции Британского музея список отмечает, что записи об объектах различаются по подробности.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-british-museum-amulet
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:3
+    quote: Object records vary in detail.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-journal
+  claim_en: For the Material Religion journal the list says to use article-level sources for claims, so the journal page itself
+    supports no specific claim.
+  claim_ru: Для журнала Material Religion список говорит использовать для утверждений источники уровня статьи, то есть страница
+    журнала сама не подтверждает конкретных утверждений.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-material-religion-journal
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:4
+    quote: Use article-level sources for claims.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-extended-mind
+  claim_en: For The Extended Mind the list says it gives philosophical framing for objects as cognitive scaffolds, not empirical
+    proof of a device.
+  claim_ru: Для «The Extended Mind» список говорит, что она даёт философскую рамку для объектов как когнитивных опор, а не
+    эмпирическое доказательство действия устройства.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-clark-chalmers-1998
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:5
+    quote: Philosophical framing, not empirical device proof.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-placebo
+  claim_en: For the placebo review the list says it is used for expectation and placebo/nocebo caution, and that medical claims
+    require clinical evidence.
+  claim_ru: Для обзора о плацебо список говорит, что он используется для осторожности в вопросах ожидания и плацебо/ноцебо
+    и что медицинские утверждения требуют клинических доказательств.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-benedetti-placebo
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:6
+    quote: Medical claims require clinical evidence.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-tei
+  claim_en: For the ACM TEI conference the list says to use paper-level citations for each artifact, so the conference page
+    is a venue, not a source of specific claims.
+  claim_ru: Для конференции ACM TEI список говорит использовать для каждого артефакта цитаты уровня статьи, то есть страница
+    конференции — это площадка, а не источник конкретных утверждений.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-acm-tei-artkn
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:7
+    quote: Use paper-level citations per artifact.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-standards-paid
+  claim_en: For the ISO overview the list says it only helps to find standards and that specific standards may be paid.
+  claim_ru: Для обзора ISO список говорит, что он лишь помогает найти стандарты и что конкретные стандарты могут быть платными.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-iso-wearable-search
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:8
+    quote: Specific standards may be paid.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-caution-maker-docs
+  claim_en: For the Adafruit guides the list says they are maker documents for prototyping examples, not certification guidance.
+  claim_ru: Для руководств Adafruit список говорит, что это документы для мейкеров с примерами прототипирования, а не руководство
+    по сертификации.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-adafruit-wearables
+    locator: courses/artifacts/knowledge/research/artifacts-course-references.tsv:9
+    quote: Maker docs, not certification guidance.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-safety-no-promises
+  claim_en: 'The safety note says: do not promise supernatural effects, healing or physical protection, and design any electronic
+    or wearable device for electrical and skin-contact safety.'
+  claim_ru: 'Заметка о безопасности говорит: не обещать сверхъестественные эффекты, лечение или физическую защиту, а любые
+    электронные и носимые устройства проектировать с учётом электрической безопасности и безопасности контакта с кожей.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/safety/artifacts-course-safety.md:3
+    quote: Не обещать сверхъестественные эффекты, лечение или физическую защиту;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-safety-training-not-guarantee
+  claim_en: 'Editorial rule: practices are to be worded as training and research, not as a guarantee of a result.'
+  claim_ru: 'Редакционное правило: практики формулируются как учебные и исследовательские, а не как гарантия результата.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/safety/artifacts-course-safety.md:7
+    quote: Формулировать практики как учебные и исследовательские, а не как гарантию результата.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-safety-stop-conditions
+  claim_en: 'Editorial rule: note prerequisites, stop conditions and when to turn to a specialist.'
+  claim_ru: 'Редакционное правило: отмечать предпосылки, условия остановки и случаи обращения к специалисту.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/safety/artifacts-course-safety.md:8
+    quote: Отмечать prerequisite, условия остановки и сценарии обращения к специалисту.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-safety-no-medical-replacement
+  claim_en: 'Editorial rule: practices of body or consciousness must not promise treatment, diagnosis or replacement of a
+    doctor.'
+  claim_ru: 'Редакционное правило: практики тела и сознания не должны обещать лечение, диагностику или замену врача.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/safety/artifacts-course-safety.md:10
+    quote: Для практик тела/сознания не обещать лечение, диагностику или замену врача.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-safety-generic-rule
+  claim_en: The safety note also carries a rule about unauthorised access for technical courses, which has no bearing on this
+    course and reads as shared template text.
+  claim_ru: Заметка о безопасности содержит также правило о несанкционированном доступе для технических курсов, которое к
+    этому курсу не относится и выглядит как общий шаблонный текст.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/safety/artifacts-course-safety.md:9
+    quote: Для технических курсов не давать инструкции несанкционированного доступа.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote supports only the rule itself (line 9). ''Has no bearing on this course'' and ''reads as shared template
+      text'' are the writer''s inference, not in the text; the course has wearable-electronics lessons, so the rule''s reach
+      is not settled by the document. Reword to: the safety note carries a rule against instructions for unauthorised access
+      for technical courses.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-map-school-terms
+  claim_en: The source map plans to gather terminology, typology and practical usage scenarios from the school materials on
+    artifacts.
+  claim_ru: Карта источников планирует собрать терминологию, типологию и практические сценарии использования из школьных материалов
+    об артефактах.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-school-materials-layer
+    locator: courses/artifacts/knowledge/source-materials/course-source-map.tsv:2
+    quote: Собрать терминологию, типологию и практические сценарии использования.
+    relation: supports
+  - source: art-school-materials-layer
+    locator: courses/artifacts/knowledge/source-materials/README.md:7
+    quote: Собрать терминологию, типологию и практические сценарии использования.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-map-oral-to-bom
+  claim_en: The source map plans to turn oral production practices into a bill of materials, steps, checks and a journal.
+  claim_ru: Карта источников планирует перевести устные практики изготовления в спецификацию, шаги, проверки и журнал.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-oral-production-practice
+    locator: courses/artifacts/knowledge/source-materials/course-source-map.tsv:3
+    quote: Перевести устные практики в bill of materials, steps, checks, journal.
+    relation: supports
+  - source: art-oral-production-practice
+    locator: courses/artifacts/knowledge/source-materials/README.md:8
+    quote: Перевести устные практики в bill of materials, steps, checks, journal.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-map-hypothesis-vs-claim
+  claim_en: The source map says media texts about devices and artifacts are to be used to separate research hypotheses from
+    checkable engineering claims.
+  claim_ru: Карта источников говорит, что медиатексты об устройствах и артефактах нужны, чтобы отделить исследовательские
+    гипотезы от проверяемых инженерных утверждений.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-media-asrp-device-texts
+    locator: courses/artifacts/knowledge/source-materials/course-source-map.tsv:4
+    quote: Отделить исследовательские гипотезы от проверяемых engineering claims.
+    relation: supports
+  - source: art-media-asrp-device-texts
+    locator: courses/artifacts/knowledge/source-materials/README.md:9
+    quote: Отделить исследовательские гипотезы от проверяемых engineering claims.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-map-museum-evidence-layer
+  claim_en: The source map names museum and historical materials as the evidence layer for the cultural functions of amulets,
+    not for their effects.
+  claim_ru: Карта источников называет музейные и исторические материалы слоем доказательств для культурных функций амулетов,
+    а не для их эффектов.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/source-materials/course-source-map.tsv:5
+    quote: Использовать как evidence layer для культурных функций амулетов.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/knowledge/source-materials/README.md:10
+    quote: Использовать как evidence layer для культурных функций амулетов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artkn-map-copy
+  claim_en: The source-materials README is a Markdown copy of the four-row TSV map (two school rows, two media rows), and
+    no file is linked from any row.
+  claim_ru: README папки source-materials — копия в Markdown четырёхстрочной TSV-карты (две школьные строки, две медийные),
+    и ни одна строка не ссылается на файл.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/knowledge/source-materials/README.md:3
+    quote: Карта внутренних материалов для курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37

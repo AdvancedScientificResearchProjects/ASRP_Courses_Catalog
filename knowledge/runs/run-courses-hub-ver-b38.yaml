@@ -1,0 +1,106 @@
+run_id: run-courses-hub-ver-b38
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/artifacts/modules/04-magic-machines-wearables
+  findings_checked: 29
+  passed: 28
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b38m4-status-draft
+- path: courses/artifacts/modules/05-evaluation-ethics
+  findings_checked: 25
+  passed: 25
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/arcanum.yaml
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/guide/EVIDENCE.md
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/guide/COURSE_MAP.md
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/guide/FIGURES.md
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/guide/MODULES.md
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/README.md
+  findings_checked: 16
+  passed: 15
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b38bbp-remote-id
+notes: 'Batch b38 (Body Building passport, guide pages, arcanum.yaml; Artifacts module 04 wearables and module 05 evaluation
+  and ethics). 100 findings; all 192 quotes stand at their locators (quote_check: 0 quote errors); each read in the context
+  of the file. Own-text findings that pass are set to proven = the document says this; study-text stay stated; no outside
+  check of the cited works (all sources probable, not opened). 2 failed, kept open with the reason. Fidelity: draft status,
+  the Body Building course boundary (not a medical service), stop rules, the course own statement that its science does not
+  support universal result promises, the reference list cautions, the module 4 and 5 honesty frames (no cure or protection
+  promises, self-suggestion named, observation protocol with baseline, a null result valued) are recorded faithfully; effect
+  claims (a wearable loop changes attention and state; expectation effects are documented physiology) rest on the lesson own
+  assertion plus named works and carry E0/E1 only. Minor, not failing: several study-text findings that cite a named REF or
+  file sit at E0 while sibling findings sit at E1 (Addendum A would give E1); in the Body Building passport and evidence findings
+  the "growth secrets / stimuli" sentence and the "science base" sentence carry swapped source ids (bb-research-brief vs bb-literature-implicit)
+  though both stand in the same quoted brief. No personal data, prices, student data or contract terms recorded; the student-data
+  finding records a rule that student records must not be committed, not data. Core candidates not promoted. quote_check lists
+  "writer may only set" for proven, expected at the verifier stage; K3 errors in check_knowledge come from document records
+  not yet merged (same as b30). Failed reasons — f-b38bbp-remote-id: The README does not support the absence claim: README
+  line 156 calls modules/ the "Published course structure"; the quotes show only that remote_id stays empty until sync and
+  a publish command sequence. f-b38m4-status-draft: Status draft and empty module remote_id are shown, but "not yet synchronised
+  to the platform" is not stated in the Artifacts files and lesson remote_id lines are not quoted; the claim says more than
+  the text.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: findings/b38-artifacts-m04-wearables.yaml
+  sha256: n/a
+- path: findings/b38-artifacts-m05-evaluation-ethics.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-arcanum-yaml.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-evidence.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-course-map.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-figures.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-modules.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-passport.yaml
+  sha256: n/a
+outputs:
+- path: findings/b38-artifacts-m04-wearables.yaml
+  sha256: n/a
+- path: findings/b38-artifacts-m05-evaluation-ethics.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-arcanum-yaml.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-evidence.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-course-map.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-figures.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-guide-modules.yaml
+  sha256: n/a
+- path: findings/b38-bodybuilding-passport.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

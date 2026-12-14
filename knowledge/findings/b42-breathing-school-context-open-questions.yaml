@@ -1,0 +1,535 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b42-ctx-draft-state
+  claim_en: The school-context file says the course is already assembled as a CourseKit draft with five modules (physiology
+    and baseline; safety screening; slow breathing; HRV and biofeedback; integration and practice).
+  claim_ru: Файл school-context говорит, что курс уже собран как CourseKit draft из пяти модулей (физиология и baseline; safety;
+    медленное дыхание; HRV и biofeedback; интеграция и практика).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:8
+    quote: Курс уже собран как CourseKit draft
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:16
+    quote: '`05-integration-practice`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-no-platform-snapshot
+  claim_en: The file states that no platform snapshot exists in the repository and that local context does not show a pulled
+    live school export for the course, so published lesson bodies are not available here.
+  claim_ru: Файл фиксирует, что снимка платформы в репозитории нет и локальный контекст не показывает выгруженного живого
+    экспорта школы для курса, то есть опубликованных тел уроков здесь нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:32
+    quote: No `knowledge/platform-snapshot/` is present in this repo.
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:33
+    quote: does not show a pulled live school export for course ID
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-usable-vs-later
+  claim_en: 'The file separates what is usable now (module and lesson skeletons, safety boundary, initial references, school
+    and media hubs as context) from what should be pulled later: published lesson bodies, exercises and homework, author practice
+    protocols (duration, cadence, prerequisites, stop rules), video and audio practice assets, and any clinical or safety
+    review notes.'
+  claim_ru: 'Файл отделяет то, что пригодно сейчас (скелеты модулей и уроков, граница safety, первичные ссылки, хабы школы
+    и медиа как контекст), от того, что надо подтянуть позже: опубликованные тела уроков, упражнения и домашние задания, авторские
+    протоколы практик (длительность, каденс, prerequisites, stop rules), видео/аудио практик и заметки клинического или safety-ревью.'
+  type: observation
+  polarity: positive
+  scope_en: States which parts of the course are not yet in the repository.
+  scope_ru: Фиксирует, каких частей курса в репозитории ещё нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:38
+    quote: module and lesson skeletons in `modules/`;
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:45
+    quote: published lesson bodies, exercises and homework from the platform;
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:48
+    quote: any clinical/safety review notes if the school has them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-lesson-source-plan
+  claim_en: The file suggests source families for each of ten planned lessons (two per module), for example Russo 2017 and
+    Zaccaro 2018 for lesson 1 of module 1, and Lehrer and Gevirtz with Shaffer and Ginsberg for the HRV basics lesson; these
+    are suggestions, not links already made in lesson text.
+  claim_ru: Файл предлагает семейства источников для каждого из десяти запланированных уроков (по два на модуль), например
+    Russo 2017 и Zaccaro 2018 для урока 1 модуля 1 и Lehrer/Gevirtz с Shaffer/Ginsberg для урока по основам HRV; это предложения,
+    а не ссылки, уже сделанные в тексте уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:54
+    quote: '| Russo 2017, Zaccaro 2018, physiology explainers, safety notes. |'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:60
+    quote: '| Lehrer/Gevirtz, Shaffer/Ginsberg, HRV data-quality sources. |'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:50
+    quote: '## Recommended Local Links'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-local-materials
+  claim_en: The file lists local school and media hubs as context, naming media items on stress, sleep, consciousness and
+    lucid dreaming and school documents touching consciousness and the autonomic nervous system; it labels the references
+    file as an initial layer.
+  claim_ru: 'Файл перечисляет локальные хабы школы и медиа как контекст: медиа-материалы про стресс, сон, сознание и осознанные
+    сны и школьные документы о сознании и автономной нервной системе; справочный файл назван начальным слоем.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:27
+    quote: Includes stress, sleep, consciousness and lucid-dreaming adjacent materials.
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:28
+    quote: Includes materials touching consciousness, autonomous nervous system and dream course fragments.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-open-export-and-review
+  claim_en: The open-questions file asks whether a published course export exists and whether the course has any medical or
+    clinical safety review; neither is answered in the folder.
+  claim_ru: Файл открытых вопросов спрашивает, есть ли опубликованный экспорт курса и есть ли у курса медицинское или clinical
+    safety-ревью; на оба вопроса в папке ответа нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:5
+    quote: Есть ли опубликованный course export для
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:8
+    quote: Есть ли медицинская или clinical safety review для курса?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-open-school-practices
+  claim_en: It asks which breathing practices the school already uses (cadence, duration, posture, audio cues, journal, stop
+    rules) and whether separate tracks are needed (beginner, stress regulation, HRV, sleep and lucid dreaming, sport and learning).
+  claim_ru: Он спрашивает, какие дыхательные практики школа уже использует (каденс, длительность, поза, аудио-подсказки, дневник,
+    stop rules) и нужны ли отдельные треки (для начинающих, регуляция стресса, HRV, сон и осознанные сны, спорт и обучение).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:6
+    quote: 'Какие дыхательные практики уже используются в школе: cadence, duration,'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:10
+    quote: сон/осознанные сны, спорт/обучение?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-evidence-gaps
+  claim_en: 'The file lists evidence gaps still to fill: a panic and anxiety review with a clinical boundary, current sources
+    on breath-hold and hyperventilation risks, sources on nasal and diaphragmatic breathing without overstated claims, data
+    quality of consumer wearables, and a separation of slow breathing, pranayama, Wim Hof-style methods, Buteyko and clinical
+    respiratory physiotherapy.'
+  claim_ru: 'Файл перечисляет пробелы доказательств, которые ещё надо закрыть: обзор по panic/anxiety с clinical boundary,
+    современные источники о рисках задержек дыхания и гипервентиляции, источники о носовом и диафрагмальном дыхании без преувеличения,
+    качество данных потребительских wearables и разделение медленного дыхания, pranayama, методов в стиле Wim Hof, Buteyko
+    и клинической респираторной физиотерапии.'
+  type: observation
+  polarity: negative
+  scope_en: Admission by the course team that part of the source base is missing, as of the build date 2026-06-28.
+  scope_ru: Признание команды курса, что часть базы источников отсутствует, на дату сборки 2026-06-28.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:14
+    quote: Добавить отдельный обзор по дыханию при panic/anxiety с явной clinical
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:18
+    quote: Добавить источники по nasal breathing и diaphragmatic breathing без
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:21
+    quote: Развести slow breathing, pranayama, Wim Hof-style methods, Buteyko и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-editorial-decisions-open
+  claim_en: 'Editorial decisions are open: whether the course includes breath holds at all or leaves them outside the beginner
+    track, the minimum medical disclaimer before each practice, which diary metrics are mandatory, whether audio-guided practices
+    are needed, and how much HRV technical detail suits a non-engineering audience.'
+  claim_ru: 'Редакционные решения не приняты: включать ли задержки дыхания вообще или оставить их за пределами beginner track,
+    какой минимальный medical disclaimer нужен перед каждой практикой, какие метрики дневника обязательны, нужны ли audio-guided
+    практики и какой уровень технической детализации HRV допустим для неинженерной аудитории.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:26
+    quote: Будет ли курс включать задержки дыхания вообще, или оставит их за пределами
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:28
+    quote: Какой минимальный medical disclaimer нужен перед каждой практикой?
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:32
+    quote: Какой уровень технической детализации по HRV допустим для неинженерной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-production-data
+  claim_en: 'The file names the production data still to capture: lesson to source IDs, practice to prerequisites, stop rules,
+    expected sensation and red flags, cadence to duration and adaptation rule, and HRV metric to device and data-quality caveat,
+    plus a glossary (CO2, O2, respiratory rate, vagal tone, RMSSD, resonance breathing and others).'
+  claim_ru: 'Файл называет производственные данные, которые ещё надо собрать: урок → ID источников, практика → prerequisites
+    → stop rules → ожидаемое ощущение → red flags, каденс → длительность → правило адаптации, метрика HRV → устройство → оговорка
+    о качестве данных, а также глоссарий (CO2, O2, respiratory rate, vagal tone, RMSSD, resonance breathing и др.).'
+  type: observation
+  polarity: positive
+  scope_en: 'Planned, not done: the lesson to source linking is not yet in the lesson text.'
+  scope_ru: 'Запланировано, не сделано: связи урок → источник в тексте уроков ещё нет.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:37
+    quote: lesson -> source IDs from `sources.yaml`;
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/open-questions.md:40
+    quote: HRV metric -> device/source -> data quality caveat;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-ctx-source-map-not-final
+  claim_en: The school-context file says the source-to-module map 'should be expanded' once source IDs from the registry are
+    accepted, i.e. the map is a starting point and the registry IDs are not yet accepted.
+  claim_ru: Файл school-context говорит, что карту «источник → модуль» «надо расширить» после принятия ID источников из реестра,
+    то есть карта — отправная точка, а ID реестра ещё не приняты.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/school-context.md:26
+    quote: '| Should be expanded after source IDs from `sources.yaml` are accepted. |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42

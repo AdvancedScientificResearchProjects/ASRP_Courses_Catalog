@@ -1,0 +1,80 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-me-safety
+  path: courses/microelectronics/guide/SAFETY.md
+  title_en: 'Microelectronics course: safety and editing rules'
+  title_ru: 'Курс по микроэлектронике: правила безопасности и редактирования'
+  genre: practice-guide
+  topic: microelectronics-course
+  thesis_en: The course confines its basic practicals to low-voltage breadboard circuits and lists nine lab rules, a measurement
+    checklist and editorial risks; the guide page quotes them and does not check that the lessons follow them.
+  thesis_ru: Курс ограничивает базовые практикумы низковольтными схемами на макетной плате и перечисляет девять правил лаборатории,
+    чек-лист измерений и редакционные риски; страница руководства цитирует их и не проверяет, следуют ли им уроки.
+  rests_on:
+  - finding: f-me56-saf-scope
+    relation: supports
+  - finding: f-me56-saf-rule-mains
+    relation: supports
+  - finding: f-me56-saf-rule-poweroff
+    relation: supports
+  - finding: f-me56-saf-rule-instrument-inputs
+    relation: supports
+  - finding: f-me56-saf-checklist
+    relation: supports
+  - finding: f-me56-saf-lessons-unchecked
+    relation: qualifies
+  - finding: f-me56-saf-risk-breadboard-scale
+    relation: qualifies
+  source_base_en: 'All content is the course''s own safety file, its research brief, its open-questions file and its old README,
+    quoted by path and line (Russian passages translated and marked). It is practical engineering guidance; no outside study
+    is retold, no health or outcome claim is made, and there is no price. Strength: the rules are concrete, the course admits
+    what breadboards cannot teach (high-speed design), and decoders are not to be treated as truth. Limit: no standard is
+    cited for the rules, and the page does not verify the lessons against them.'
+  source_base_ru: 'Всё содержание — собственный файл безопасности курса, его research brief, файл открытых вопросов и старый
+    README, процитированные по пути и строке (русские фрагменты переведены и помечены). Это практические инженерные указания;
+    чужих исследований не пересказывается, заявлений о здоровье или результате и цен нет. Сильная сторона: правила конкретны,
+    курс признаёт, чему макетная плата научить не может (высокоскоростное проектирование), и декодеры не следует считать истиной.
+    Предел: для правил не названо стандартов, а страница не сверяет с ними уроки.'
+  author_en: null
+  series:
+    id: microelectronics-guide
+    part: 4
+    of: 6
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/microelectronics
+    relation: repeats_idea
+    note_en: The passport repeats the lab rules and the editing contract.
+    note_ru: Паспорт повторяет правила лаборатории и редакторский контракт.
+    evidence: courses/microelectronics/guide/SAFETY.md:21
+  - document: courses/microelectronics/guide/OPEN.md
+    relation: repeats_idea
+    note_en: The editorial risks listed here are also listed on the open-questions page.
+    note_ru: Редакционные риски отсюда перечислены и на странице открытых вопросов.
+    evidence: courses/microelectronics/guide/SAFETY.md:52
+  links_research: []
+  links_other_hubs:
+  - target: 'reference: JESD625 ESD handling guidance (JEDEC)'
+    relation: same_topic
+    note_en: The lab rule on ESD care matches the topic of reference REF-009 in the reference list; the page does not link
+      them.
+    note_ru: Правило об ESD совпадает по теме со ссылкой REF-009 в списке литературы; страница их не связывает.
+  open_questions_en:
+  - Do the Safety sections of the ten lessons match the nine lab rules? Not checked.
+  - Is the practicals-only-low-voltage boundary enforced by anything beyond the text?
+  - 'The ESD rule: is REF-009 (JESD625) the source behind it?'
+  open_questions_ru:
+  - Совпадают ли разделы «Безопасность» десяти уроков с девятью правилами лаборатории? Не проверено.
+  - Обеспечивается ли граница «только низкое напряжение» чем-то кроме текста?
+  - 'Правило об ESD: стоит ли за ним REF-009 (JESD625)?'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/microelectronics/README.md -> courses/microelectronics (the document record
+      that holds this file). [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic'' (closed list) for ''reference:
+      JESD625 ESD handling guidance (JEDEC)''.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

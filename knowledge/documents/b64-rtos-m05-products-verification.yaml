@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  author_en: null
+  series:
+    id: rtos-embedded-os-course-modules
+    part: 5
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b64
+  links_research: []
+  genre: course-fragment
+  topic: rtos-embedded-os-course
+  path: courses/rtos-embedded-os/modules/05-rtos-products-verification
+  title_en: 'RTOS course, module 5: RTOS ecosystems and verification (FreeRTOS, Zephyr, CMSIS-RTOS2; trace, tests, evidence)'
+  title_ru: 'Курс «RTOS», модуль 5: RTOS-экосистемы и проверка (FreeRTOS, Zephyr, CMSIS-RTOS2; trace, тесты, evidence)'
+  thesis_en: Module 5 (draft) teaches comparing FreeRTOS, Zephyr and CMSIS-RTOS2 by checkable properties and treating every
+    real-time claim as a hypothesis until a reproducible measurement with stated conditions supports it; an observed maximum
+    is not a WCET. Ability outcomes are stated as intentions only.
+  thesis_ru: Модуль 5 (черновик) учит сравнивать FreeRTOS, Zephyr и CMSIS-RTOS2 по проверяемым свойствам и считать любой real-time
+    claim гипотезой, пока его не подтвердит воспроизводимое измерение с указанными условиями; наблюдённый максимум — не WCET.
+    Результаты-умения заявлены лишь как намерения.
+  rests_on:
+  - finding: f-b64-rtos-m05-products-verification-l1-freertos
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l1-zephyr
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l1-cmsis
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l1-rm-assumptions
+    relation: qualifies
+  - finding: f-b64-rtos-m05-products-verification-l1-no-guarantee
+    relation: qualifies
+  - finding: f-b64-rtos-m05-products-verification-l2-claim-hypothesis
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l2-four-quantities
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l2-rm-hypothesis
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l2-max-not-wcet
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-l2-probe-effect
+    relation: qualifies
+  - finding: f-b64-rtos-m05-products-verification-outcome-claim
+    relation: supports
+  - finding: f-b64-rtos-m05-products-verification-draft
+    relation: qualifies
+  source_base_en: 'Own teaching text in Russian (two lessons plus generic module files) citing the course reference register:
+    REF-001 to REF-004, REF-007 and REF-008 in brackets next to individual statements; the works were not opened. Product
+    comparisons (footprint, strengths, entry difficulty) are given without measurements. The lessons are explicitly self-limiting
+    about timing claims (no guarantee, probe effect, maximum is not WCET). No health claim, no price, no personal data; result
+    claims are only stated learning outcomes.'
+  source_base_ru: 'Собственный учебный текст на русском (два урока и общие файлы модуля) со ссылками на реестр курса: REF-001–REF-004,
+    REF-007 и REF-008 в скобках рядом с отдельными утверждениями; работы не открывались. Сравнения продуктов (footprint, сильные
+    стороны, сложность входа) даны без измерений. Уроки явно самоограничивают тайминговые утверждения (нет гарантии, probe
+    effect, максимум — не WCET). Утверждений о здоровье, цен и персональных данных нет; утверждения о результатах — только
+    заявленные цели обучения.'
+  links_internal:
+  - document: courses/rtos-embedded-os/modules/04-memory-isr-drivers
+    relation: continues
+    note_en: Lesson 1 builds on modules 1 to 4 ("модули 1–4").
+    note_ru: Урок 1 опирается на модули 1–4.
+    evidence: courses/rtos-embedded-os/modules/05-rtos-products-verification/lessons/01-freertos-zephyr-cmsis-rtos2-vybor-i-tradeoffs/content.md:5
+  - document: courses/rtos-embedded-os/modules/02-scheduler-tasks
+    relation: related
+    note_en: Lesson 2 formalises the latency measurement methods first practised in module 2.
+    note_ru: Урок 2 формализует методы измерения latency, впервые отработанные в модуле 2.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Module 5 (last) of the RTOS and embedded OS course.
+    note_ru: Модуль 5 (последний) курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - 'The module and both lessons are still draft: when will they be reviewed or published?'
+  - Do the product documents say what lesson 1 attributes to them (footprint, driver model, portability)? The works were not
+    opened.
+  - The lesson names seL4 as a different class of system; does the course plan a module on it?
+  open_questions_ru:
+  - 'Модуль и оба урока всё ещё черновики: когда они будут проверены или опубликованы?'
+  - Говорят ли документации продуктов то, что приписывает им урок 1 (footprint, модель драйверов, переносимость)? Работы не
+    открывались.
+  - Урок называет seL4 другим классом систем; планируется ли в курсе модуль о нём?
+  id: d-b64-rtos-m05-products-verification

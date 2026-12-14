@@ -1,0 +1,1892 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-clireview-scope
+  claim_en: The review's object is the course command-line tool (arcanum12th-cli) and the course-kit, tested on three real
+    courses of the hub (extrasensory, embedded-systems, uap-reverse-engineering) by reading code and running functions on
+    real files; nothing was sent to the network or the platform.
+  claim_ru: 'Объект разбора: CLI курсов (arcanum12th-cli) и course-kit, проверенные на трёх реальных курсах хаба (extrasensory,
+    embedded-systems, uap-reverse-engineering) чтением кода и прогонами функций на реальных файлах; в сеть и на платформу
+    ничего не отправлялось.'
+  type: method
+  polarity: null
+  scope_en: Three of the hub's 15 courses, one date (2026-09-07).
+  scope_ru: Три из 15 курсов хаба, одна дата (2026-09-07).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:4
+    quote: 'Данные: три реальных курса в'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:5
+    quote: Ничего в сеть и на платформу не отправлялось.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-pdf-unprotected
+  claim_en: 'The review states that nothing in the CLI protects copyrighted PDFs: 21 files in 6 private-only folders of the
+    extrasensory course (from named publishers) are already tracked by git and not ignored.'
+  claim_ru: 'Разбор утверждает, что CLI ничем не защищает копирайтные PDF: 21 файл в 6 папках private-only курса extrasensory
+    (от названных издательств) уже отслеживается git и не игнорируется.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:9
+    quote: Во всём CLI нет ни одной проверки на
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:9
+    quote: 21 файл в 6 папках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-pdf-readme-forbids
+  claim_en: A README inside the private-only folders itself forbids publishing them, which the review uses to show that the
+    files are meant to stay private.
+  claim_ru: README внутри папок private-only сам запрещает их публикацию; разбор использует это, чтобы показать, что файлы
+    должны оставаться приватными.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:108
+    quote: Их собственный README прямо запрещает публикацию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-pdf-tracked-check
+  claim_en: As evidence the review prints a git check-ignore result (exit=1, not ignored) and a git ls-files listing, and
+    says the PDFs are already in history.
+  claim_ru: В доказательство разбор приводит результат git check-ignore (exit=1, не игнорируется) и список git ls-files и
+    говорит, что PDF уже в истории.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:130
+    quote: 'exit=1 # не игнорируется'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:140
+    quote: и уже в истории.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-pdf-gitignore-mechanism
+  claim_en: 'The review explains the path: the CLI writes only .arcanum/ into .gitignore, stages everything with git add -A,
+    and --public is a single flag, so one command could publish the PDFs.'
+  claim_ru: 'Разбор объясняет путь: CLI вписывает в .gitignore только .arcanum/, стейджит всё через git add -A, а --public
+    это один флаг, так что одна команда могла бы опубликовать PDF.'
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:119
+    quote: Ни `private-only/`, ни `*.pdf`.
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:9
+    quote: публикует их одной командой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-pdf-private-caveat
+  claim_en: The review judges the 'repository is private' reassurance worthless because the hub is going to publish and --public
+    is one flag; the plan to publish is not itself shown in this document.
+  claim_ru: Разбор считает оговорку «репозиторий приватный» бесполезной, потому что хаб собирается публиковать, а --public
+    это один флаг; сам план публикации в документе не показан.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:142
+    quote: хаб собирается публиковать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-leak-check-not-privacy
+  claim_en: The review states that leak_check.py detects cross-language leakage in split bilingual text, not leakage of private
+    material, and cannot reason about PDFs at all.
+  claim_ru: Разбор утверждает, что leak_check.py ловит утечку одного языка в другой при сплите двуязычного текста, а не утечку
+    приватных материалов, и вообще не может рассуждать о PDF.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:93
+    quote: утечку одного естественного языка в текст другого после сплита двуязычного файла.
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:100
+    quote: Модуль физически не способен рассуждать о PDF
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-flag-off
+  claim_en: The strip_navigation switch is on only in the extrasensory course; embedded-systems and uap-reverse-engineering
+    leave it off, so navigation links go to the platform.
+  claim_ru: Переключатель strip_navigation включён только в курсе extrasensory; в embedded-systems и uap-reverse-engineering
+    он выключен, так что навигация уезжает на платформу.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:41
+    quote: для двух курсов из трёх strip не работает вообще
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:10
+    quote: '`strip_navigation: true` есть только у extrasensory'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-two-conventions
+  claim_en: The code recognises exactly two navigation conventions; the markdown-table convention used by extrasensory modules
+    does not exist in the code and is missed silently.
+  claim_ru: Код распознаёт ровно две конвенции навигации; markdown-таблица, которую используют модули extrasensory, в коде
+    не предусмотрена и молча пропускается.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:29
+    quote: Итого распознаётся ровно ДВЕ конвенции.
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:58
+    quote: Функция всегда возвращает строку.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-embedded-works
+  claim_en: 'What works: for embedded-systems the paired NAV-comment convention is stripped correctly in 157 files, though
+    the course has the switch off.'
+  claim_ru: 'Что работает: для embedded-systems парная конвенция NAV-комментариев удаляется корректно в 157 файлах, хотя у
+    курса переключатель выключен.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:45
+    quote: 157 файлов с NAV-комментариями
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:45
+    quote: Единственная конвенция, которая реально обслуживается.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-uap-single
+  claim_en: In the uap course 16 lesson files carry single NAV markers without closers; the stripper removes 0 bytes from
+    all of them.
+  claim_ru: В курсе uap 16 файлов уроков содержат одиночные NAV-маркеры без закрывающих; вырезатель удаляет из всех ровно
+    0 байт.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:47
+    quote: Таких файлов 16, во всех удалено ровно 0.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-eats-text
+  claim_en: 'With unbalanced NAV markers the regex swallows author text: one match covered 39,903 of 88,807 characters of
+    a real uap file, and a minimal synthetic case reproduces the loss.'
+  claim_ru: 'При несбалансированных NAV-маркерах регулярка съедает авторский текст: один матч покрыл 39 903 из 88 807 символов
+    реального файла uap; минимальный синтетический пример воспроизводит потерю.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:73
+    quote: из 88 807 (span 8159–48062) — почти половина файла.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:71
+    quote: Строка авторского текста исчезает целиком, тихо, без диагностики.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-eats-limit
+  claim_en: 'Self-limiting note: the file where the loss was measured sits in .asrp/ and is not in the current publish plan;
+    the review calls that a coincidence, not a safeguard, and notes the author sees no diff because stripping happens in memory.'
+  claim_ru: 'Самоограничение: файл, где измерена потеря, лежит в .asrp/ и не входит в текущий план публикации; разбор называет
+    это совпадением, а не защитой, и отмечает, что автор не увидит диффа, так как вырезание идёт в памяти.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:81
+    quote: в текущей раскладке в publish-план не попадает
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:81
+    quote: Но это не защита, а совпадение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-nav-heading-latent
+  claim_en: 'The second way of swallowing text (a Navigation heading followed by a level-3 heading) is a latent defect: 0
+    occurrences in the current data across 48 matches.'
+  claim_ru: 'Второй путь потери текста (заголовок Navigation перед заголовком третьего уровня) латентный дефект: 0 случаев
+    в текущих данных на 48 срабатываний.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:83
+    quote: во всех 48 срабатываниях следующим заголовком оказался
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:83
+    quote: Так что это латентный дефект, а не активный
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-modes-per-course
+  claim_en: 'Which content mode each course uses: extrasensory has separate_files written in 85 files (the splitter is not
+    called); embedded-systems and uap use the default bilingual mode (splitter called, on all 52 embedded lessons).'
+  claim_ru: 'Какой режим содержимого у какого курса: у extrasensory separate_files прописан в 85 файлах (сплиттер не вызывается);
+    embedded-systems и uap используют режим bilingual по умолчанию (сплиттер вызывается, на всех 52 уроках embedded).'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:164
+    quote: прописан в 85 файлах (все 40
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:165
+    quote: вызывается на всех 52 уроках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-legacy-not-published
+  claim_en: 'What holds today: in extrasensory the legacy content.md files sit beside contents/en.md and contents/ru.md, but
+    only content_by_language goes into the publish plan, so the legacy file is not uploaded; the course README declares it
+    a non-source.'
+  claim_ru: 'Что держится сегодня: в extrasensory легаси content.md лежат рядом с contents/en.md и contents/ru.md, но в план
+    публикации идёт только content_by_language, так что легаси-файл не загружается; README курса объявляет его неисточником.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:172
+    quote: Но в publish-план идёт только
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:170
+    quote: README курса объявляет его неисточником.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-legacy-one-key
+  claim_en: The protection against publishing legacy content.md rests on one content_mode key per entity with no course-level
+    default; a new lesson without the key, or a typo, would silently publish the legacy file.
+  claim_ru: Защита от публикации легаси content.md держится на одном ключе content_mode на сущность без курс-уровневого дефолта;
+    новый урок без ключа или опечатка молча опубликует легаси-файл.
+  type: hypothesis
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:174
+    quote: защита состоит ровно из одного
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:174
+    quote: Любой новый урок, созданный без этого ключа, молча получит
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-split-all-52
+  claim_en: Run on all 52 real embedded-systems lessons, the bilingual splitter duplicated text into both languages (median
+    +12,478 characters per lesson) and the project's own leak check fired 1,742 times, with leaks in 52 of 52 lessons.
+  claim_ru: На всех 52 реальных уроках embedded-systems двуязычный сплиттер дублировал текст в оба языка (медиана +12 478
+    символов на урок), а собственный leak check сработал 1742 раза, утечки в 52 уроках из 52.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:182
+    quote: Медиана по курсу
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:192
+    quote: утечка есть в 52 уроках из 52
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-split-no-failure
+  claim_en: 'The review explains the cause: in every uncertain case the splitter copies text into both languages (stated as
+    a policy in the code), so there is no failure mode and no error in the output.'
+  claim_ru: 'Разбор объясняет причину: во всех неуверенных случаях сплиттер копирует текст в оба языка (в коде это заявлено
+    как политика), поэтому режима отказа нет и ошибок в выводе нет.'
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:211
+    quote: у сплиттера нет режима отказа
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:211
+    quote: Во всех неуверенных случаях он копирует текст в оба языка
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-split-selfdiag-guess
+  claim_en: The review infers from the leak check firing on every lesson that either the linter was not run on these courses
+    or its signal is ignored; it does not check which.
+  claim_ru: 'Из того, что leak check срабатывает на каждом уроке, разбор делает вывод: либо линтер не запускался на этих курсах,
+    либо его сигнал игнорируется; какой вариант верен, не проверено.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:202
+    quote: либо линтер не запускался на этих курсах, либо его сигнал игнорируется.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-details-parsed
+  claim_en: 'What works: details blocks are parsed on the normal path in embedded-systems (615 blocks, 0 treated as malformed).'
+  claim_ru: 'Что работает: блоки details в embedded-systems разбираются штатно (615 блоков, 0 признано некорректными).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:243
+    quote: штатно разбираются (615 блоков, 0 malformed)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-details-depth
+  claim_en: The nesting depth of details is counted by substring, so a mention of the tag in prose shifts block boundaries;
+    the review found such imbalance in 6 embedded-systems files.
+  claim_ru: Глубина вложенности details считается подстрокой, поэтому упоминание тега в прозе сдвигает границы блока; разбор
+    нашёл такой перекос в 6 файлах embedded-systems.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:217
+    quote: подстрокой, без разбора разметки
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:223
+    quote: такой перекос есть в 6 файлах курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-details-unclosed
+  claim_en: A synthetic unclosed details tag makes the whole rest of the file go to both language outputs with no error.
+  claim_ru: Синтетический незакрытый тег details приводит к тому, что весь остаток файла попадает в оба языковых вывода без
+    ошибки.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:233
+    quote: Весь остаток урока целиком дублируется в оба языка.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-resume-intact-only
+  claim_en: The review says that resuming publish apply is correct only if the progress file is intact; the order of writing
+    (API call, then progress) is judged correct.
+  claim_ru: Разбор говорит, что возобновление publish apply корректно, только если файл прогресса цел; порядок записи (сначала
+    вызов API, потом прогресс) признан правильным.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:14
+    quote: корректно, только если файл прогресса цел.
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:252
+    quote: Порядок записи корректен
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-resume-nonatomic
+  claim_en: Progress is written non-atomically and a corrupted progress file is treated as empty, which would silently replay
+    the whole plan; the review read the code and did not reproduce a kill.
+  claim_ru: Прогресс пишется неатомарно, а повреждённый файл прогресса трактуется как пустой, что молча приведёт к полному
+    переигрышу плана; разбор читал код и обрыв не воспроизводил.
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:256
+    quote: без temp-файла, `os.replace` и `fsync`
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:258
+    quote: При этом повреждённый файл прогресса трактуется как
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:434
+    quote: да, чтением кода (обрыв не воспроизводил)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-resume-title-dup
+  claim_en: Deduplication compares the unsplit bilingual title with the remote split title, which the review says never matches,
+    so a replayed create would make a duplicate; the index fallback could instead overwrite another entity.
+  claim_ru: Дедупликация сравнивает нерасщеплённый билингвальный title с расщеплённым удалённым, что, по разбору, не совпадёт
+    никогда, так что повторный create создаст дубликат; фолбэк по index, наоборот, мог бы перезаписать чужую сущность.
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:275
+    quote: не совпадёт никогда
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:278
+    quote: 'Итог: при билингвальном заголовке'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-resume-stale-cache
+  claim_en: On exhausted retries the code silently falls back to a stale cached snapshot; a comment promises a warning but
+    the body is pass, which the review expects to cause duplicate entities.
+  claim_ru: При исчерпании повторов код молча берёт устаревший кэш-снапшот; комментарий обещает предупреждение, но тело это
+    pass, что, по разбору, приведёт к дубликатам сущностей.
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:288
+    quote: но тело — `pass`, предупреждение не выдаётся.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-read-not-retried
+  claim_en: 'Fair reading: the code comment itself explains that read requests are not retried because a disconnect may mean
+    the request was already processed; the review lists the consequence but records the reason.'
+  claim_ru: 'Честное прочтение: комментарий в коде сам объясняет, что чтение не ретраится, потому что обрыв может означать
+    уже обработанный запрос; разбор перечисляет последствие, но фиксирует причину.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:286
+    quote: потому что `RemoteDisconnected` может означать уже обработанный запрос.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-state-clean-skipped
+  claim_en: After an apply that skipped operations, state is updated unconditionally, so status and diff would say 'no local
+    changes' although skipped entities are missing on the platform.
+  claim_ru: После apply с пропущенными операциями состояние обновляется безусловно, поэтому status и diff скажут «локальных
+    изменений нет», хотя пропущенных сущностей на платформе нет.
+  type: mechanism
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:290
+    quote: обновляются безусловно
+    relation: supports
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:290
+    quote: «локальных изменений нет»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-retry-skipped-limit
+  claim_en: The --retry-skipped option is recoverable only while the progress file is intact and the plan checksum matches;
+    rebuilding the plan discards progress.
+  claim_ru: Опция --retry-skipped восстановима, только пока файл прогресса цел и контрольная сумма плана совпадает; пересборка
+    плана отбрасывает прогресс.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:297
+    quote: прогресс отброшен, информация о пропущенном утеряна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-validate-regex
+  claim_en: 'The validator does not parse YAML: it reads top-level key names with a regex and checks values only for the homework
+    type fields, so enums, formats and minimums in the schemas are dead.'
+  claim_ru: 'Валидатор не парсит YAML: он читает имена ключей верхнего уровня регекспом и проверяет значения только для полей
+    типа homework, так что enum, формат и минимумы в схемах не работают.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-kit-source-code
+    locator: docs/reviews/2026-09-07-cli-review.md:303
+    quote: не парсит YAML.
+    relation: supports
+  - source: course-kit-source-code
+    locator: docs/reviews/2026-09-07-cli-review.md:305
+    quote: Значения не валидируются
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-validate-uap-ok
+  claim_en: The validator printed OK with return code 0 for the uap course although it uses the placeholder pending-platform-course-id
+    (7 schema violations); the course is a work in progress that lacks its platform identity.
+  claim_ru: Валидатор напечатал OK с кодом 0 для курса uap, хотя в нём стоит заглушка pending-platform-course-id (7 нарушений
+    схемы); курс не закончен и не имеет платформенного идентификатора.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:370
+    quote: errors=0
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:375
+    quote: валидатор печатает `OK`, `rc=0`, а схемы дают
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds 'the course is a work in progress that lacks its platform identity'; the review says only that the course
+      has a placeholder instead of a UUID (line 375) and calls nothing a work in progress. Errors=0/OK/7 violations are confirmed.
+      Reword without the 'work in progress' clause.
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-validate-extrasensory-real
+  claim_en: 'What works: for extrasensory all 15 validator errors are genuine (for example 12 lessons of module 08 lack the
+    active key) and no schema violation was missed; the missing-file check is the validator''s unique strength.'
+  claim_ru: 'Что работает: для extrasensory все 15 ошибок валидатора настоящие (например, у 12 уроков модуля 08 нет ключа
+    active), схемных нарушений не пропущено; проверка наличия файлов это уникальная сильная сторона валидатора.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:373
+    quote: все 15 ошибок настоящие, пропущенных схемных нарушений нет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-validate-embedded-slug
+  claim_en: In embedded-systems modules 06-13 use a slug instead of a UUID as id; the validator reports 192 errors but is
+    silent about these 8 schema violations and registers the slug as legitimate.
+  claim_ru: В embedded-systems модули 06-13 используют slug вместо UUID в id; валидатор выдаёт 192 ошибки, но молчит об этих
+    8 нарушениях схемы и заносит slug в реестр как легитимный.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:374
+    quote: 8 схемных нарушений валидатор молча пропускает
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:369
+    quote: errors=192
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-silent-failure-pattern
+  claim_en: 'The review''s overall conclusion: the CLI almost never fails where it should; its policy of copying to both,
+    treating as bilingual, returning empty progress or serving a stale cache turns each unrecognised situation into a wrong
+    but successful publish.'
+  claim_ru: 'Общий вывод разбора: CLI почти никогда не падает там, где стоило бы; политика «скопируй в оба / трактуй как bilingual
+    / верни пустой прогресс / отдай кэш» превращает каждую нераспознанную ситуацию в неверный, но успешный результат публикации.'
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum-cli-code-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:420
+    quote: CLI почти никогда не падает там, где стоило бы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-fix-cheap
+  claim_en: 'The review judges the validator fix obvious and cheap: replace the regex helpers with yaml.safe_load and jsonschema,
+    both already in the environment, and keep only file-presence and cross-file checks.'
+  claim_ru: 'Разбор считает исправление валидатора очевидным и дешёвым: заменить регексп-помощники на yaml.safe_load и jsonschema
+    (обе библиотеки уже в окружении), оставив только проверки наличия файлов и межфайловые.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-kit-source-code
+    locator: docs/reviews/2026-09-07-cli-review.md:383
+    quote: Развязка очевидна и дешёва
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-table-counts
+  claim_en: The findings table lists 8 blockers, 20 serious items and 10 minor items, each with file:line and how it was verified
+    (run, grep or code reading).
+  claim_ru: Таблица находок содержит 8 блокеров, 20 серьёзных и 10 мелких пунктов, каждый с файлом:строкой и способом проверки
+    (прогон, grep или чтение кода).
+  type: observation
+  polarity: null
+  scope_en: Counts made by the writer from the table headings; not stated in a sentence.
+  scope_ru: Счёт сделан автором записи по заголовкам таблицы; в одном предложении не заявлен.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:426
+    quote: '### Блокеры'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:439
+    quote: '### Серьёзное'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-cli-review.md:464
+    quote: '### Мелочи'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Counts 8/20/10 match the headings (B1-B8, S1-S20, M1-M10), but the claim says each item has file:line and how
+      it was verified; the minor-items table (line 466) has only file:line, no ''Проверено'' column. Reword: blockers and
+      serious items carry a verification column, minor items only file:line.'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-spec-direction-right
+  claim_en: The review says the format spec guessed the right directions, but several of its rules were calibrated on a broken
+    tool; explicit paired navigation markers (rule E.2) are called its main confirmed conclusion.
+  claim_ru: Разбор говорит, что спецификация формата в целом угадала верные направления, но несколько её правил откалиброваны
+    по сломанному инструменту; явные парные маркеры навигации (правило E.2) названы главным подтверждённым выводом.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:481
+    quote: Спека в целом угадала правильные направления
+    relation: supports
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:485
+    quote: Это главный вывод разбора.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-spec-rewrite
+  claim_en: The review lists ten spec rules to rewrite, for example CRS604 cannot be introduced as an error with the current
+    splitter because it would block all 52 embedded lessons on the first run.
+  claim_ru: Разбор перечисляет десять правил спецификации к переписыванию, например CRS604 нельзя вводить как ошибку при текущем
+    сплиттере, потому что он заблокирует все 52 урока embedded при первом запуске.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:497
+    quote: CRS604 нельзя вводить как E при текущем сплиттере.
+    relation: supports
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:494
+    quote: '### Надо переписать'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-spec-no-invariants
+  claim_en: The review says the spec has no section on publishing invariants (atomic state writes, stale snapshot behaviour,
+    idempotent re-apply).
+  claim_ru: Разбор говорит, что в спецификации нет раздела об инвариантах публикации (атомарность записи состояния, поведение
+    при устаревшем снапшоте, идемпотентный повторный apply).
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:502
+    quote: Раздела про инварианты публикации в спеке нет.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-spec-copyright-gap
+  claim_en: The review states that the spec has no rule class for copyright and private materials, calls this the only finding
+    with an external legal cost, and proposes new error rules plus a CLI change.
+  claim_ru: Разбор говорит, что в спецификации нет класса правил о копирайте и приватных материалах, называет это единственной
+    находкой с внешней юридической ценой и предлагает новые правила-ошибки и изменение CLI.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:503
+    quote: в спеке отсутствует полностью.
+    relation: supports
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:503
+    quote: единственная находка разбора с внешней юридической ценой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08
+- id: f-clireview-spec-content-mode
+  claim_en: The review recommends making a course-level content_mode mandatory in arcanum.yaml and an unknown value an error.
+  claim_ru: Разбор рекомендует сделать курс-уровневый content_mode обязательным в arcanum.yaml, а неизвестное значение ошибкой.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: course-format-spec-clireview
+    locator: docs/reviews/2026-09-07-cli-review.md:508
+    quote: Курс-уровневый `content_mode` сделать обязательным в `arcanum.yaml`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b08

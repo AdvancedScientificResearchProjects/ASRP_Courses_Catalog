@@ -1,0 +1,37 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-verify-b08
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: docs/reviews/2026-09-07-cli-review.md
+  sha256: 0e726e342e96bc842aa08de08b8fd081aac77ba78926b87c1322a1d8cd51b7b2
+outputs:
+- path: knowledge/findings/b08-cli-review.yaml
+  sha256: null
+counts:
+  findings_checked: 42
+  passed: 40
+  failed: 2
+  promoted_core: 0
+documents:
+- path: docs/reviews/2026-09-07-cli-review.md
+  findings_checked: 42
+  passed: 40
+  failed: 2
+  failed_ids:
+  - f-clireview-validate-uap-ok
+  - f-clireview-table-counts
+  promoted_core: 0
+  notes_en: 'Quotes verified verbatim at locators (quote_check 0 errors). No personal data, prices or student data recorded
+    (publisher names only). Proven set only on 3 own-text findings; own-data measurements (counts, runs) are what the review
+    reports and were not re-run, so they stay stated. Core candidates not promoted: K12 needs falsifiability fields for mechanism
+    findings and the writer rests_on list is guidance. Minor: f-clireview-spec-content-mode is typed teaching but is a recommendation.'
+  notes_ru: 'Цитаты дословно подтверждены по локаторам (quote_check: 0 ошибок). Персональных данных, цен и данных студентов
+    нет (только названия издательств). proven выставлен только трём own-text находкам; измерения own-data (числа, прогоны)
+    не перезапускались, поэтому остаются stated. Кандидаты в core не повышены. Мелочь: f-clireview-spec-content-mode имеет
+    тип teaching, но это рекомендация.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

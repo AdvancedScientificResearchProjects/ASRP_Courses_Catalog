@@ -1,0 +1,812 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44rb-frame
+  claim_en: 'Stated goal: the course should teach protocol thinking as an observable engineering practice, where frame shape,
+    timing, state, errors, delivery guarantees, schema contracts and security boundaries are visible in traces, captures or
+    logs.'
+  claim_ru: 'Заявленная цель: курс должен учить мышлению протоколами как наблюдаемой инженерной практике, где форма кадра,
+    тайминг, состояние, ошибки, гарантии доставки, контракты схем и границы безопасности видны в трассах, захватах или логах.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:5
+    quote: 'The course should teach protocol thinking as an observable engineering practice:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-through-line
+  claim_en: The brief's through-line is not which protocol is best but which layer owns which failure mode and how to prove
+    it.
+  claim_ru: Сквозная линия брифа - не какой протокол лучше, а какой уровень отвечает за какой вид отказа и как это доказать.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:8
+    quote: through-line is not "which protocol is best", but "which layer owns which
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:9
+    quote: failure mode, and how do we prove it?"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-timing-first
+  claim_en: 'Teaching stance: UART, SPI and I2C should be taught timing-first (logic-analyzer traces, deliberate faults such
+    as clock error, inversion, swapped TX/RX, wrong stop or parity), not as wiring recipes.'
+  claim_ru: 'Позиция преподавания: UART, SPI и I2C учить прежде всего через тайминг (трассы логического анализатора, намеренные
+    неисправности: ошибка тактирования, инверсия, перепутанные TX/RX, неверные стоп-бит или чётность), а не как схемы подключения.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:15
+    quote: UART, SPI and I2C are often introduced as simple wiring recipes, but the useful
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:16
+    quote: 'learning surface is timing and sampling:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-spi-no-standard
+  claim_en: SPI is said to have no single universal system-level standard; device datasheets define mode, bit order, word
+    size, chip-select behaviour, maximum clock and timing, so students must read a datasheet before writing code. Recommended
+    sources S009-S014 are named by registry id.
+  claim_ru: Говорится, что у SPI нет единого универсального системного стандарта; режим, порядок бит, размер слова, поведение
+    chip-select, максимальную частоту и тайминг задают даташиты устройств, поэтому студенты должны прочитать даташит до написания
+    кода. Рекомендованные источники S009-S014 названы по идентификаторам реестра.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:21
+    quote: '- SPI has no single universal system-level standard. Device datasheets define'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-i2c-electrical
+  claim_en: I2C is described as a bus with electrical and protocol constraints (pull-ups, open-drain signalling, addressing,
+    ACK/NACK, arbitration, clock stretching); pull-up sizing and bus capacitance are treated as part of protocol correctness.
+  claim_ru: I2C описана как шина с электрическими и протокольными ограничениями (подтяжки, открытый сток, адресация, ACK/NACK,
+    арбитраж, растяжение такта); выбор подтяжек и ёмкость шины считаются частью корректности протокола.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:25
+    quote: '- I2C is a bus with electrical and protocol constraints: pull-ups, open-drain'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-rs485-electrical
+  claim_en: RS-485 is described as an electrical layer that defines neither addressing nor collision handling; those come
+    from higher protocols such as Modbus RTU. CAN is placed at the data-link layer with arbitration, error detection and fault
+    confinement.
+  claim_ru: RS-485 описан как электрический уровень, не определяющий ни адресацию, ни обработку коллизий; их дают протоколы
+    выше, например Modbus RTU. CAN отнесён к канальному уровню с арбитражем, обнаружением ошибок и ограничением неисправных
+    узлов.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:39
+    quote: '- RS-485 is an electrical layer. It does not define addressing, collision'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-no-rs485-protocol
+  claim_en: 'Course rule: do not say "RS-485 protocol" unless the electrical interface is meant.'
+  claim_ru: 'Правило курса: не говорить «протокол RS-485», если не имеется в виду электрический интерфейс.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:43
+    quote: 'Course implication: avoid saying "RS-485 protocol" unless the text explicitly'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-modbus-unsafe
+  claim_en: 'Modbus is valued as a teaching protocol because it is simple and, by default, unsafe: legacy protocols rely on
+    network placement; Modbus TCP must not be presented as safe on a flat or public network, and security needs segmentation,
+    TLS/mTLS where available, authorisation design and monitoring.'
+  claim_ru: 'Modbus ценится как учебный протокол за простоту и небезопасность по умолчанию: устаревшие протоколы полагаются
+    на размещение в сети; Modbus TCP нельзя подавать как безопасный в плоской или публичной сети, безопасность требует сегментации,
+    TLS/mTLS где возможно, продуманной авторизации и мониторинга.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:49
+    quote: '### 3. Modbus is valuable because it is simple and unsafe by default'
+    relation: supports
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:61
+    quote: '- Do not imply that Modbus TCP is safe on a flat or public network. Security'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-mqtt-coap-differ
+  claim_en: 'Teaching stance: MQTT (brokered publish/subscribe) and CoAP (constrained REST-like, usually UDP) are not interchangeable;
+    the lab models one sensor scenario twice and compares payload size, state placement, retries, caching, firewall/NAT effects
+    and capture readability.'
+  claim_ru: 'Позиция преподавания: MQTT (публикация/подписка через брокер) и CoAP (ограниченный REST-подобный, обычно поверх
+    UDP) не взаимозаменяемы; лабораторная дважды моделирует один сценарий датчика и сравнивает размер полезной нагрузки, размещение
+    состояния, повторы, кэширование, влияние файрвола/NAT и читаемость захватов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:69
+    quote: 'MQTT and CoAP should not be framed as interchangeable "IoT protocols":'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:78
+    quote: 'Course implication: use the same sensor scenario twice. First model it as MQTT'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-dds-qos
+  claim_en: DDS and ROS 2 make data-distribution policies explicit (reliability, durability, history, depth, deadline, lifespan,
+    liveliness); the stated risk is complexity, since QoS incompatibility can look like random message loss to beginners.
+  claim_ru: 'DDS и ROS 2 делают политики распространения данных явными (надёжность, долговечность, история, глубина, срок,
+    время жизни, живость); названный риск - сложность: несовместимость QoS может выглядеть для новичков как случайная потеря
+    сообщений.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:87
+    quote: DDS and ROS 2 are useful for robotics/industrial telemetry because they make
+    relation: supports
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:89
+    quote: message loss to beginners.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-qos-lab
+  claim_en: 'Course rule: include at least one exercise on an incompatible reliability, durability or queue-depth setting
+    ("why did the subscriber receive nothing?").'
+  claim_ru: 'Правило курса: включить минимум одно упражнение по несовместимым настройкам надёжности, долговечности или глубины
+    очереди («почему подписчик ничего не получил?»).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:97
+    quote: '- Include at least one "why did the subscriber receive nothing?" exercise using'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-schema-is-contract
+  claim_en: 'Opinion: telemetry fails downstream when names, units, timestamps and labels are inconsistent, so schema design
+    is part of communication-protocol design; students map one event into OpenTelemetry, Prometheus and InfluxDB models and
+    record what is lost.'
+  claim_ru: 'Мнение: телеметрия ломается ниже по потоку, когда имена, единицы, метки времени и метки несогласованы, поэтому
+    проектирование схем - часть проектирования протоколов связи; студенты переносят одно событие в модели OpenTelemetry, Prometheus
+    и InfluxDB и фиксируют потери.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:104
+    quote: Telemetry fails downstream when names, units, timestamps and labels are
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-reliability-layered
+  claim_en: 'Opinion: reliability is not a single QoS setting but accumulates across signal integrity, framing, retransmission,
+    ordering, buffering, session recovery, storage, schema quality and alerting; a five-step pattern (define requirement,
+    find the layer, capture the failure, change one variable, record remaining risk) keeps the course from becoming a protocol
+    catalogue.'
+  claim_ru: 'Мнение: надёжность - не одна настройка QoS, а накопление по целостности сигнала, кадрированию, повторной передаче,
+    упорядочению, буферизации, восстановлению сессий, хранению, качеству схем и оповещению; пятишаговый приём (требование,
+    уровень, захват отказа, смена одной переменной, остаточный риск) удерживает курс от превращения в каталог протоколов.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:124
+    quote: Reliability is not a single QoS setting. It is accumulated across physical
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-capture-privacy
+  claim_en: 'Teaching rule: captures can contain credentials, personal data and topology, so labs default to isolated test
+    networks and synthetic payloads; any real capture needs explicit permission, minimisation and redaction.'
+  claim_ru: 'Правило преподавания: захваты могут содержать учётные данные, персональные данные и топологию, поэтому лабораторные
+    по умолчанию идут в изолированных сетях с синтетической нагрузкой; любой реальный захват требует явного разрешения, минимизации
+    и редактирования.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:141
+    quote: Wireshark/TShark and logic analyzers are central to the course, but captures can
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:143
+    quote: Labs should use isolated test networks and synthetic payloads by default. Any
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-security-baseline
+  claim_en: Security is to be taught as a minimum baseline (unique device identity, secure update, TLS/mTLS or OSCORE, authorisation
+    by topic or resource, secret handling, segmentation, fail-closed industrial links), pointing to sources S004, S008, S031-S033
+    by registry id.
+  claim_ru: Безопасность предлагается преподавать как минимальную базу (уникальная идентичность устройства, безопасное обновление,
+    TLS/mTLS или OSCORE, авторизация по теме или ресурсу, обращение с секретами, сегментация, отказ в закрытое состояние для
+    промышленных каналов) со ссылкой на источники S004, S008, S031-S033 по реестру.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:148
+    quote: '### 9. Edge telemetry security needs a baseline, not scattered tips'
+    relation: supports
+  - source: b44s-registry-b44rb
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:159
+    quote: 'Recommended sources: `S004`, `S008`, `S031`, `S032`, `S033`.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-planned-artifacts
+  claim_en: Five curriculum artifacts are only suggested (trace pack of faulty captures, protocol decision matrix, telemetry
+    schema template, capture hygiene checklist, reliability budget worksheet); the brief does not say any exists, and the
+    open-questions file lists a broken-capture dataset as still to build.
+  claim_ru: Пять учебных артефактов только предложены (набор трасс с неисправностями, матрица выбора протокола, шаблон схемы
+    телеметрии, чек-лист гигиены захватов, таблица бюджета надёжности); бриф не говорит, что хоть один существует, а файл
+    открытых вопросов называет набор испорченных захватов ещё не созданным.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:161
+    quote: '## Suggested Curriculum Artifacts'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:163
+    quote: '- Trace pack: UART, I2C, SPI, CAN, Modbus RTU and MQTT/CoAP pcaps with known'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-source-quality
+  claim_en: 'Source-quality rule: normative semantics come from standards and RFCs; vendor notes may fill in where formal
+    standards are paywalled; case studies show tradeoffs and are not universal recommendations.'
+  claim_ru: 'Правило качества источников: нормативная семантика берётся из стандартов и RFC; заметки вендоров допустимы там,
+    где формальные стандарты платные; кейсы показывают компромиссы и не являются универсальными рекомендациями.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:176
+    quote: '- Normative protocol semantics should come from standards/RFCs/specifications.'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:179
+    quote: '- Engineering case studies are useful for tradeoffs and scale pressure, but they'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44rb-no-effect-claims
+  claim_en: The brief makes no claim about effects on health, abilities or learning results, names no price, and cites no
+    ASRP research; every claim is an engineering teaching stance or a pointer to a registry source.
+  claim_ru: Бриф не делает утверждений об эффектах на здоровье, способности или результаты обучения, не называет цен и не
+    ссылается на исследования ASRP; всякое утверждение - инженерная позиция преподавания или указание на источник реестра.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/deep-research/research-brief.md:5
+    quote: 'The course should teach protocol thinking as an observable engineering practice:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

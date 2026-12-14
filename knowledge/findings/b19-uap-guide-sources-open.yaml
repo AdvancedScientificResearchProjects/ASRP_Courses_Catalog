@@ -1,0 +1,672 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapso-registry-queue
+  claim_en: 'The source registry (21 SRC rows) calls itself a working queue: every source must ''eventually'' receive a provenance
+    grade, access date, archive status and claim map.'
+  claim_ru: 'Реестр источников (21 строка SRC) называет себя рабочей очередью: каждый источник должен «со временем» получить
+    оценку происхождения, дату доступа, архивный статус и карту утверждений.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-sources-readme
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:19
+    quote: This registry is a working queue. Every source must eventually receive a
+    relation: supports
+  - source: uap-sources-readme
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:20
+    quote: provenance grade, access date, archive status and claim map.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-counts
+  claim_en: The guide counts 21 rows with an SRC id in the registry and 100 rows in the reference table, and does not split
+    the table by type because the type column is not uniform.
+  claim_ru: Руководство насчитывает 21 строку с SRC-идентификатором в реестре и 100 строк в таблице ссылок и не разбивает
+    таблицу по типам, потому что колонка типа неоднородна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:9
+    quote: 21 rows with an `SRC-` id
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:11
+    quote: 100 rows
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:11
+    quote: The `type` column of the file is not uniform, so the passport does not split the count by type.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-primary-talk
+  claim_en: The primary files kept in the repository are one December 2018 talk on anti-gravity (PDF, text, programme page)
+    and a source note.
+  claim_ru: 'Первичные файлы в репозитории: один доклад декабря 2018 года об антигравитации (PDF, текст, страница программы)
+    и заметка об источнике.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-hal5-files
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:25
+    quote: sources/primary/HAL5-2018-anti-gravity-source-note.md
+    relation: supports
+  - source: uap-hal5-files
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:26
+    quote: HAL5-Dec2018-Talk-AntiGravity.pdf
+    relation: supports
+  - source: uap-hal5-files
+    locator: courses/uap-reverse-engineering/guide/SOURCES.md:28
+    quote: hal5-program-2018-12.html
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-not-decided
+  claim_en: The open-questions page says the guide decides none of the listed gaps and changes no source file.
+  claim_ru: Страница открытых вопросов говорит, что руководство не решает ни один из перечисленных пробелов и не меняет ни
+    одного исходного файла.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:7
+    quote: The passport does not decide any of these and changes no source file.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-audience-not-stated
+  claim_en: Neither course.yaml nor the original README says who the course is for or at what level; the README calls the
+    calendar a week-by-week MIT-style schedule.
+  claim_ru: Ни course.yaml, ни исходный README не говорят, для кого курс и какого он уровня; README называет календарь недельным
+    графиком в стиле MIT.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapso
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:9
+    quote: Audience and level are not stated.
+    relation: supports
+  - source: uap-archived-readme-uapso
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:9
+    quote: week-by-week MIT-style schedule
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-not-published
+  claim_en: The course id is still 'pending-platform-course-id' and remote_id is empty; the repository does not say when or
+    whether the course is published on the platform.
+  claim_ru: Идентификатор курса всё ещё «pending-platform-course-id», remote_id пуст; репозиторий не говорит, когда и будет
+    ли курс опубликован на платформе.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-course-yaml
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:10
+    quote: '`remote_id` is empty and `id` is `pending-platform-course-id`'
+    relation: supports
+  - source: uap-course-yaml
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:10
+    quote: the repository does not say when or whether the course is published on the platform
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-lectures-vs-files
+  claim_en: The syllabus promises 14 weeks with 2 lectures and 1 lab or seminar per week, but the repository has 8 lecture
+    files and 16 lab pages, and does not say how they correspond.
+  claim_ru: Учебный план обещает 14 недель по 2 лекции и 1 лабораторной или семинару в неделю, но в репозитории 8 файлов лекций
+    и 16 страниц лабораторных, и о соответствии он не говорит.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:11
+    quote: «14 weeks, 2 lectures + 1 lab/seminar per week»
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:11
+    quote: the repository has 8 lecture files (`lectures/`) and 16 lab pages (`labs/`)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-author-spelling
+  claim_en: An author's surname is spelled two ways across repository files; the guide quotes both as written.
+  claim_ru: Фамилия автора пишется двумя способами в файлах репозитория; руководство цитирует оба написания как есть.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapso
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:12
+    quote: Author spelling.
+    relation: supports
+  - source: uap-archived-readme-uapso
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:12
+    quote: Quoted as written.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-module-names
+  claim_en: The original README names the modules more briefly than module.yaml does (for example 'Evidence Safety Frame'
+    versus 'Evidence Frame and Research Safety'); the guide shows the module.yaml titles and keeps the original table in the
+    archived README.
+  claim_ru: Исходный README называет модули короче, чем module.yaml (например, «Evidence Safety Frame» против «Evidence Frame
+    and Research Safety»); руководство показывает названия из module.yaml, а исходную таблицу оставляет в архивном README.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:13
+    quote: The original README names modules shorter than `module.yaml`
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:13
+    quote: against «Evidence Frame and Research Safety»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-grades-unchecked
+  claim_en: The guide does not check how many registry sources already have a provenance grade.
+  claim_ru: Руководство не проверяет, сколько источников реестра уже получили оценку происхождения.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:14
+    quote: the passport does not check how many already have one.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-prerequisites-unchecked
+  claim_en: The prerequisite ladder names other courses and their repositories; those are not part of this repository and
+    are not checked by the guide.
+  claim_ru: Лестница пререквизитов называет другие курсы и их репозитории; они не входят в этот репозиторий и руководством
+    не проверяются.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:15
+    quote: those repositories are not part of this one and are not checked here.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-diagrams-not-redrawn
+  claim_en: 86 Mermaid blocks of the repository are listed only and not redrawn as SVG.
+  claim_ru: 86 блоков Mermaid репозитория только перечислены и не перерисованы в SVG.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:16
+    quote: 86 Mermaid blocks of the repository are listed only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-line-range-fix
+  claim_en: The previous guide cited evidence-policy.md lines 13-35 although the file has 34 lines; the guide now cites 13-34.
+  claim_ru: Прежний вариант руководства ссылался на строки 13-35 файла evidence-policy.md, хотя в нём 34 строки; теперь цитируются
+    13-34.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/OPEN.md:17
+    quote: the file has 34 lines, so the passport now cites 13-34.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-no-image-files
+  claim_en: The repository holds no raster or vector image files of its own; its schemes are Mermaid blocks inside Markdown
+    files, 92 blocks in 68 files, of which the guide redraws 6.
+  claim_ru: Собственных растровых или векторных изображений в репозитории нет; его схемы — блоки Mermaid внутри Markdown,
+    92 блока в 68 файлах, из которых руководство перерисовало 6.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/FIGURES.md:7
+    quote: The repository holds no raster or vector image files of its own
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/FIGURES.md:56
+    quote: 92 blocks in 68 files
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/FIGURES.md:58
+    quote: '**Redrawn by the passport: 6 blocks**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapso-illustrations-generated
+  claim_en: The hero banner and navigation icons are marked as generated illustrations, not screenshots.
+  claim_ru: Баннер и навигационные значки помечены как сгенерированные иллюстрации, а не снимки экрана.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/FIGURES.md:53
+    quote: generated illustration, not a screenshot
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

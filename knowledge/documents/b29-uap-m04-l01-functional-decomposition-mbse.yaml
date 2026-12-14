@@ -1,0 +1,112 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b29-uap-m04-l01-functional-decomposition-mbse
+  path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md
+  title_en: 'UAP Reverse Engineering, module 04 lesson 01: functional decomposition, requirements inference and MBSE'
+  title_ru: 'UAP Reverse Engineering, модуль 04, урок 01: функциональная декомпозиция, вывод требований и MBSE'
+  genre: course-fragment
+  topic: uap-reverse-engineering-course
+  thesis_en: 'An observation can be treated as the specification of an unknown system: decomposing it into five functions
+    and inferring each requirement against a physical bound produces a list of signatures to look for (heat, efflux), but
+    a required subsystem is a falsifiable question, never proof that it exists.'
+  thesis_ru: 'Наблюдение можно рассматривать как техническое задание неизвестной системы: разложение на пять функций и вывод
+    каждого требования против физической границы дают список сигнатур для поиска (тепло, выхлоп), но требуемая подсистема
+    — проверяемый вопрос, а не доказательство её существования.'
+  author_en: null
+  series:
+    id: uap-re-module-04
+    part: 1
+    of: 2
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b29m4l1-requirement-not-existence
+    relation: supports
+  - finding: f-b29m4l1-conditional-either-or
+    relation: supports
+  - finding: f-b29m4l1-falsifier-list-output
+    relation: supports
+  - finding: f-b29m4l1-five-functions
+    relation: supports
+  - finding: f-b29m4l1-signature-chain
+    relation: supports
+  - finding: f-b29m4l1-energy-budget-numbers
+    relation: supports
+  - finding: f-b29m4l1-exotic-needs-exotic-contested
+    relation: supports
+  - finding: f-b29m4l1-frame-no-existence
+    relation: supports
+  - finding: f-b29m4l1-change-your-mind
+    relation: supports
+  - finding: f-b29m4l1-energy-example-time-gap
+    relation: qualifies
+  - finding: f-b29m4l1-sources-bare-list
+    relation: qualifies
+  - finding: f-b29m4l1-draft-status
+    relation: qualifies
+  source_base_en: 'Mostly the lesson''s own reasoning: a five-function decomposition, requirement and signature tables, and
+    two arithmetic worked examples that are internally correct (50 g is about 490 m/s2; 1000 kg at 500 m/s needs 1.25x10^8
+    J; 62.5 MW at 300 K needs about 0.14 km2 of blackbody radiator). Outside items are named but not cited with titles or
+    links: REF-ODNI, REF-NASA, REF-AARO, the INCOSE handbook, ICD 203 and the no-signalling theorem, plus two course files
+    and the embedded-systems Buran module. Bounds such as "no known crewed airframe > ~15 g" and the range error of 40 percent
+    carry no source. The lesson is strongly self-limiting: it says that a requirement is not existence, that either exotic
+    physics or a wrong range follows from a missing signature, and that one may not conclude exotic from an inferred requirement
+    alone. It makes no claim about health, abilities or learning results; no prices or personal data. Grouping used: content.md
+    and lesson.yaml of lesson 01 recorded as one document.'
+  source_base_ru: 'В основном собственные рассуждения урока: разложение на пять функций, таблицы требований и сигнатур и два
+    арифметических примера, которые внутренне верны (50 g — около 490 м/с2; 1000 кг при 500 м/с требуют 1,25x10^8 Дж; 62,5
+    МВт при 300 К требуют около 0,14 км2 чёрного радиатора). Внешние пункты названы, но без названий и ссылок: REF-ODNI, REF-NASA,
+    REF-AARO, руководство INCOSE, ICD 203 и теорема о запрете сигнализации, а также два файла курса и модуль «Буран» курса
+    embedded-systems. Границы вроде «нет известных пилотируемых планеров > ~15 g» и ошибка дальности 40 процентов источника
+    не имеют. Урок сильно самоограничен: требование не есть существование, из отсутствия сигнатуры следует либо экзотическая
+    физика, либо неверная дальность, и нельзя заключать об экзотике из одного выведенного требования. Утверждений о здоровье,
+    способностях или результатах обучения нет; цен и персональных данных нет. Группировка: content.md и lesson.yaml урока
+    01 записаны как один документ.'
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules/04-reverse-engineering-method
+    relation: part_of_series
+    note_en: Lesson 1 of 2 of module 04; the module README links to it.
+    note_ru: Урок 1 из 2 модуля 04; README модуля ссылается на него.
+    evidence: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/README.md:18
+  - document: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/02-conventional-aerospace-explanations-balloons-drones-aircraft-satellites/content.md
+    relation: related
+    note_en: Same frame sentence and the same kill-condition logic; module 03 lesson 02 sends unmatched cases here.
+    note_ru: Та же рамочная фраза и та же логика условий опровержения; урок 02 модуля 03 передаёт несовпавшие случаи сюда.
+    evidence: thematic
+  - document: courses/uap-reverse-engineering/knowledge/engineering/technology-matrix.md
+    relation: cites
+    note_en: Named in the Sources list and the provenance line.
+    note_ru: Названа в списке источников и в строке происхождения.
+    evidence: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:150
+  links_research:
+  - target: uap-reverse-engineering:p-no-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The research study treats its own results as descriptive, not validation; this lesson likewise says an inferred
+      requirement is a question, never proof of existence. The lesson does not retell the study.
+    note_ru: Исследование считает свои результаты описательными, а не подтверждением; этот урок так же говорит, что выведенное
+      требование — вопрос, а не доказательство существования. Урок не пересказывает исследование.
+    finding: f-b29m4l1-requirement-not-existence
+  links_other_hubs:
+  - target: 'course: embedded-systems (Buran module M15) and robotics, named as prerequisites'
+    relation: cites
+    note_en: Named in the "what you already know" section and in the Buran template section.
+    note_ru: Названы в разделе «что вы уже знаете» и в разделе-шаблоне «Буран».
+  - target: 'course: UAP Reverse Engineering (module 04 lesson 01)'
+    relation: part_of
+    note_en: Course status draft.
+    note_ru: Статус курса draft.
+  open_questions_en:
+  - Where are REF-ODNI, REF-NASA and REF-AARO defined, and what do they say about the bounds used here?
+  - What supports the bound "no known crewed airframe > ~15 g" and the range error of 40 percent?
+  - The no-signalling theorem is named for the impossibility of faster-than-light communication; a later check should compare
+    this with what the theorem actually states.
+  - Lesson 2 of module 04 is outside this batch.
+  open_questions_ru:
+  - Где определены REF-ODNI, REF-NASA и REF-AARO и что они говорят о границах, используемых здесь?
+  - Что поддерживает границу «нет известных пилотируемых планеров > ~15 g» и ошибку дальности 40 процентов?
+  - Теорема о запрете сигнализации названа для невозможности сверхсветовой связи; последующая проверка должна сравнить это
+    с тем, что теорема на самом деле утверждает.
+  - Урок 2 модуля 04 вне этого пакета.
+  origin: agent:2026-12-13:run-courses-hub-b29

@@ -1,0 +1,68 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b62-rtos-guide-evidence-sources
+  path: courses/rtos-embedded-os/guide
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'RTOS course guide: evidence and boundary, sources and platform workflow, figures'
+  title_ru: 'Гайд курса RTOS: доказательность и границы, источники и порядок публикации, иллюстрации'
+  genre: reference
+  topic: rtos-course
+  thesis_en: The guide lists the draft RTOS course's evidence guardrails (no deadline guarantee without measurement, no 'always
+    better' or 'faster' claims, lab result is not proof), its 8-entry reference list with cautions and 25-entry source list,
+    and states plainly that local school materials are missing, submodules are empty and publishing has not been run.
+  thesis_ru: Гайд перечисляет редакторские защиты доказательности чернового курса RTOS (нет гарантии дедлайна без измерений,
+    нет «всегда лучше» и «быстрее», результат лабораторной не доказательство), его список литературы из 8 записей с предостережениями
+    и список из 25 источников и прямо говорит, что локальные материалы школы отсутствуют, субмодули пусты, а публикация не
+    запускалась.
+  rests_on:
+  - finding: f-b62-rtosev-no-verdict
+    relation: supports
+  - finding: f-b62-rtosev-guard-deadline
+    relation: supports
+  - finding: f-b62-rtosev-guard-inheritance
+    relation: supports
+  - finding: f-b62-rtosev-guard-lab
+    relation: supports
+  - finding: f-b62-rtosev-cautions
+    relation: supports
+  - finding: f-b62-rtossrc-local-missing
+    relation: supports
+  - finding: f-b62-rtossrc-workflow-not-run
+    relation: supports
+  source_base_en: 'Presentation pages quoting repository tables and files. Named sources are real classical works (rate-monotonic
+    scheduling, priority inheritance, WCET, IEC 61508) and vendor documentation, listed with URLs or DOIs, but none is retold:
+    the pages list them and relay the course''s own cautions. Four school and media source groups are named by theme only
+    and are missing. No health or ability claims; no prices or student data. Grouping: EVIDENCE, SOURCES and FIGURES as one
+    document.'
+  source_base_ru: 'Страницы-витрина, цитирующие таблицы и файлы репозитория. Названные источники — реальные классические работы
+    (rate-monotonic, наследование приоритета, WCET, IEC 61508) и документация производителей, с URL или DOI, но ни одна не
+    пересказывается: страницы их перечисляют и передают предостережения самого курса. Четыре группы материалов школы и медиа
+    названы только темой и отсутствуют. Утверждений о здоровье или способностях нет; цен и данных учеников нет. Группировка:
+    EVIDENCE, SOURCES и FIGURES как один документ.'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: RTOS and embedded OS (rtos-embedded-os-course)'
+    relation: part_of
+    note_en: Guide page of the course repository.
+    note_ru: Страница гайда репозитория курса.
+  open_questions_en:
+  - Whether the lessons follow the guardrails is not shown by these pages.
+  - The works are listed, not retold; no lesson text was compared with them.
+  open_questions_ru:
+  - Следуют ли уроки этим защитам, эти страницы не показывают.
+  - Работы перечислены, а не пересказаны; тексты уроков с ними не сравнивались.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/rtos-embedded-os/guide/EVIDENCE.md'' -> ''courses/rtos-embedded-os/guide'': one
+      path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3
+      self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal to courses/rtos-embedded-os/guide
+      dropped: it is inside this record''s own path.'
+  origin: agent:2026-12-13:run-courses-hub-b62

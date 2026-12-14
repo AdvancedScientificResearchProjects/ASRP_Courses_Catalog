@@ -1,0 +1,278 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-lec-scope
+  claim_en: The lectures index announces 26 lessons across 13 modules and calls each lesson a complete bilingual (EN/RU) lecture;
+    it lists modules 01-13 with two lessons each.
+  claim_ru: Указатель лекций объявляет 26 уроков в 13 модулях и называет каждый урок законченной двуязычной (EN/RU) лекцией;
+    в нём перечислены модули 01-13 по два урока.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:6
+    quote: _26 lessons across 13 modules / 26 уроков в 13 модулях._
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:3
+    quote: Each lesson is a complete bilingual (EN/RU) lecture.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-lec-count-mismatch
+  claim_en: 'The two indexes disagree on size: the lectures index counts 26 lessons in 13 modules (two each), while the modules
+    index shows 52 lessons in 15 modules (module 08 has 8 lessons, 09 has 5, 14 has 10, 15 has 7).'
+  claim_ru: 'Два указателя расходятся в размере: указатель лекций считает 26 уроков в 13 модулях (по два), а указатель модулей
+    показывает 52 урока в 15 модулях (в модуле 08 — 8 уроков, в 09 — 5, в 14 — 10, в 15 — 7).'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Lectures index omits modules 14-15 and lists only two lessons for modules 08 and 09; the reason (older snapshot
+    or deliberate subset) is not stated.
+  scope_ru: Указатель лекций не включает модули 14-15 и даёт только два урока для модулей 08 и 09; причина (старый снимок
+    или намеренное подмножество) не названа.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:6
+    quote: _26 lessons across 13 modules / 26 уроков в 13 модулях._
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:14
+    quote: '| 08 | Open RTOS Platforms'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:20
+    quote: '| 14 | DRAKON visual algorithmic language'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-lec-completeness-claim
+  claim_en: The index calls itself the full lecture set of the course ("Full lecture set"), yet its own count (26 lessons,
+    13 modules) is lower than the module index count; the claim of completeness is not backed inside the file.
+  claim_ru: Указатель называет себя полным набором лекций курса («Full lecture set»), но его собственное число (26 уроков,
+    13 модулей) ниже числа в указателе модулей; утверждение о полноте внутри файла не подкреплено.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:3
+    quote: Full lecture set of the course, organized by module.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-lec-standards-named
+  claim_en: Lesson titles name quality and safety standards (MISRA/CERT style; ISO 26262, IEC 61508, IEC 62304, DO-178C) as
+    lesson topics, without citing the standards themselves.
+  claim_ru: Названия уроков называют стандарты качества и безопасности (стиль MISRA/CERT; ISO 26262, IEC 61508, IEC 62304,
+    DO-178C) темами уроков, не ссылаясь на сами стандарты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b49-lec-standards-named
+    locator: courses/embedded-systems/lectures/README.md:80
+    quote: Safety-стандарты (ISO 26262/IEC 61508/IEC 62304/DO-178C) и верификация
+    relation: supports
+  - source: b49-lec-standards-named
+    locator: courses/embedded-systems/lectures/README.md:36
+    quote: 'MISRA/CERT Style: Local Quality Rules'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-lec-no-status
+  claim_en: The lectures index states no draft or final status for the lectures and no learner outcome; it is a navigation
+    table of links.
+  claim_ru: Указатель лекций не называет статус лекций (draft или final) и не заявляет результатов для учеников; это навигационная
+    таблица ссылок.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:8
+    quote: '## Navigation / Навигация'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-lec-module-names
+  claim_en: The table names the 13 modules in English with a Russian twin (MCU, C/C++ correctness, peripherals, build/test/debug,
+    power/reliability, QNX, TRON, open RTOS, commercial/certified RTOS, buses/distributed, safety/security, capstone, assembly/microarchitecture).
+  claim_ru: Таблица называет 13 модулей по-английски с русским двойником (MCU, корректность C/C++, периферия, сборка/тесты/отладка,
+    питание/надёжность, QNX, TRON, открытые RTOS, коммерческие/сертифицируемые RTOS, шины/распределённые системы, safety/security,
+    capstone, ассемблер/микроархитектура).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:23
+    quote: '| 12 | **Capstone Product Studio'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/lectures/README.md:24
+    quote: '| 13 | **Assembly, Machine Code and Microarchitecture'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

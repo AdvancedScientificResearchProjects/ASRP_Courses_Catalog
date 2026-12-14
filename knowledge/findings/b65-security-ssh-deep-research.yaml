@@ -1,0 +1,792 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-sshc-dr-purpose
+  claim_en: The deep-research README says the package records the research base for a course on safe remote access, SSH, Linux/embedded
+    diagnostics, firmware resilience, logs and incident response, for further editorial work on lessons, labs and safety framing.
+  claim_ru: README глубокого исследования говорит, что пакет фиксирует исследовательскую базу курса о безопасном удалённом
+    доступе, SSH, диагностике Linux/embedded, устойчивости прошивки, журналах и реагировании на инциденты — для дальнейшей
+    редакторской работы над уроками, лабораториями и рамкой безопасности.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:7
+    quote: Этот пакет фиксирует исследовательскую базу для курса про безопасный удаленный доступ
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-frame
+  claim_en: 'The key frame: the course should be practical but not exploit-first, with a permitted lab, safe diagnostics,
+    minimal collateral damage, verifiable action logs, stop rules, secret protection and correct escalation.'
+  claim_ru: 'Ключевая рамка: курс должен быть практическим, но не «эксплойт прежде всего», с разрешённым стендом, безопасной
+    диагностикой, минимумом побочного ущерба, проверяемыми журналами действий, правилами остановки, защитой секретов и корректной
+    эскалацией.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:18
+    quote: Курс должен быть практическим, но не exploit-first.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-package
+  claim_en: 'The package consists of four named files: research brief, school context, source registry (sources.yaml) and
+    open questions.'
+  claim_ru: 'Пакет состоит из четырёх названных файлов: исследовательский бриф, контекст школы, реестр источников (sources.yaml)
+    и открытые вопросы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:11
+    quote: research-brief.md
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:12
+    quote: school-context.md
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:13
+    quote: sources.yaml
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:14
+    quote: open-questions.md
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-source-kinds
+  claim_en: The README says the registry includes SSH RFC and syslog standards, official OpenSSH, GDB, OpenOCD, systemd, Linux
+    Audit and man pages, NIST and CISA materials, incident write-ups on regreSSHion and XZ Utils, and local course materials.
+  claim_ru: README говорит, что реестр включает стандарты SSH/RFC и syslog, официальные страницы OpenSSH, GDB, OpenOCD, systemd,
+    Linux Audit и man-страницы, материалы NIST и CISA, разборы инцидентов regreSSHion и XZ Utils и локальные материалы курса.
+  type: observation
+  polarity: positive
+  scope_en: Description of the registry in the README; the registry is not in this batch and the entries were not checked.
+  scope_ru: Описание реестра в README; сам реестр не входит в партию, записи не проверялись.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-sources-yaml
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:24
+    quote: стандарты SSH/RFC и syslog
+    relation: supports
+  - source: sshc-sources-yaml
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:25
+    quote: официальные страницы OpenSSH, GDB, OpenOCD, systemd, Linux Audit и man-pages
+    relation: supports
+  - source: sshc-sources-yaml
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:26
+    quote: NIST и CISA материалы
+    relation: supports
+  - source: sshc-sources-yaml
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:27
+    quote: incident writeups по regreSSHion/OpenSSH и XZ Utils
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-access-date
+  claim_en: The research base was accessed on 2026-06-28; the brief and open questions carry the same date.
+  claim_ru: Внешние источники просмотрены 2026-06-28; бриф и открытые вопросы несут ту же дату.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:3
+    quote: 'Дата доступа к внешним источникам: 2026-06-28.'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:3
+    quote: 'Дата доступа: 2026-06-28.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-three-principles
+  claim_en: 'The brief says deep research confirms that a strong version of the course rests on three principles: a permitted
+    scope of work, observability of every action and a version-aware approach to tools.'
+  claim_ru: 'Бриф говорит, что глубокое исследование подтверждает: сильная версия курса держится на трёх принципах — разрешённый
+    контур работ, наблюдаемость каждого действия и учёт версий инструментов.'
+  type: opinion
+  polarity: positive
+  scope_en: The brief names no work for the word 'confirms'; the registry may hold the basis.
+  scope_ru: Бриф не называет работ за словом «подтверждает»; основание может быть в реестре.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-deep-research-implicit
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:5
+    quote: Deep research подтверждает, что сильная версия курса должна держаться на трех принципах
+    relation: supports
+  - source: sshc-deep-research-implicit
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:5
+    quote: разрешенный контур работ, наблюдаемость каждого действия и version-aware подход к инструментам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-themes
+  claim_en: 'The brief names five through-line themes: safe engineering access, debugging without destroying state, embedded
+    and OT context, firmware secrets and updates, incident response and forensics.'
+  claim_ru: 'Бриф называет пять сквозных тем: безопасный инженерный доступ, отладка без разрушения состояния, контекст embedded
+    и OT, прошивка, секреты и обновления, реагирование на инциденты и криминалистика.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:9
+    quote: Безопасный инженерный доступ
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:10
+    quote: Отладка без разрушения состояния
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:11
+    quote: Embedded и OT-контекст
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:12
+    quote: Firmware, секреты и обновления
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:13
+    quote: Incident response и forensics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-modules-plan
+  claim_en: The brief lays out five modules to include, matching the five modules of the course, with roles, assets, SSH key
+    lifecycle, debugging limits, signed updates, triage and postmortem; it is a recommendation, not the lessons themselves.
+  claim_ru: 'Бриф раскладывает пять модулей для включения в курс, соответствующих пяти модулям курса: роли, активы, жизненный
+    цикл ключей SSH, пределы отладки, подписанные обновления, триаж и постмортем; это рекомендация, а не сами уроки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:17
+    quote: '### Модуль 1. Модель угроз и учебный стенд'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:24
+    quote: '### Модуль 2. SSH как инженерный канал доступа'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:32
+    quote: '### Модуль 3. Отладка Linux и embedded-систем'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:39
+    quote: '### Модуль 4. Прошивка, секреты и обновления'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:46
+    quote: '### Модуль 5. Инциденты и postmortem'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-labs-planned
+  claim_en: The brief proposes ten lab directions (SSH baseline, hardening, bastion, forwarding risk, core dump, strace/journal,
+    gdbserver, embedded debug, signed update, incident tabletop) as planned practice on toy systems and local VMs.
+  claim_ru: Бриф предлагает десять направлений лабораторных (базовый SSH, усиление, бастион, риск проброса, дамп памяти, strace/journal,
+    gdbserver, отладка embedded, подписанное обновление, учения по инциденту) как планируемую практику на учебных системах
+    и локальных VM.
+  type: hypothesis
+  polarity: positive
+  scope_en: These are proposals; the open-questions file shows the lab environment is still undecided.
+  scope_ru: Это предложения; файл открытых вопросов показывает, что стенд ещё не выбран.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:62
+    quote: '## Практические лабораторные направления'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:64
+    quote: SSH baseline lab
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:73
+    quote: Incident tabletop
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-xz-case
+  claim_en: The brief proposes teaching the XZ Utils case as detection through a performance anomaly and community disclosure,
+    without reproducing the attack.
+  claim_ru: Бриф предлагает разбирать случай XZ Utils как обнаружение через аномалию производительности и раскрытие сообществом,
+    без воспроизведения атаки.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-xz-utils-case
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:44
+    quote: разбор XZ Utils как кейса обнаружения через performance anomaly и community disclosure, без воспроизведения атаки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-stop-rules
+  claim_en: 'The brief lists the stop rules of module 1: an unknown system, someone else''s IP or device, a production database,
+    real personal data, an irreversible command, no backup or recovery.'
+  claim_ru: 'Бриф перечисляет правила остановки модуля 1: неизвестная система, чужой IP или устройство, рабочая база, реальные
+    персональные данные, необратимая команда, отсутствие резервной копии или восстановления.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:22
+    quote: 'Stop rules: неизвестная система, чужой IP/устройство, production-база, реальные персональные данные, команда с
+      необратимым эффектом, отсутствие backup/recovery.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-risks
+  claim_en: 'The brief lists six risks and limits: dual use, production impact, secrets in artifacts, version drift, false
+    confidence and firmware bricking.'
+  claim_ru: 'Бриф перечисляет шесть рисков и ограничений: двойное назначение, влияние на рабочие системы, секреты в артефактах,
+    дрейф версий, ложную уверенность и окирпичивание прошивки.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:55
+    quote: '**Dual-use риск**'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:56
+    quote: '**Production impact**'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:57
+    quote: '**Секреты в артефактах**'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:58
+    quote: '**Version drift**'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:59
+    quote: '**False confidence**'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:60
+    quote: '**Firmware bricking**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-postmortem-no-blame
+  claim_en: The brief says a postmortem should record reproducible causes and improvements, not who is to blame.
+  claim_ru: Бриф говорит, что постмортем должен фиксировать воспроизводимые причины и улучшения, а не виновного.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:13
+    quote: Postmortem должен фиксировать не виноватого, а воспроизводимые причины и улучшения.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-lesson-sections
+  claim_en: The brief recommends that each lesson have the sections Boundary, Prerequisites, Practice, Evidence, Stop rules
+    and Sanitization; the guide's count of actual lesson headings shows only Practice and Safety among them (Repro in one
+    lesson).
+  claim_ru: Бриф рекомендует, чтобы в каждом уроке были разделы Boundary, Prerequisites, Practice, Evidence, Stop rules и
+    Sanitization; счёт заголовков реальных уроков в руководстве показывает из них только Practice и Safety (Repro — в одном
+    уроке).
+  type: observation
+  polarity: negative
+  scope_en: Heading names as counted and translated by the guide; the lesson files are outside this batch, so this is a gap
+    between recommendation and reported structure, not a verified defect.
+  scope_ru: Названия заголовков как их посчитало и перевело руководство; файлы уроков вне партии, так что это расхождение
+    между рекомендацией и сообщённой структурой, а не проверенный дефект.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-research-brief
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:77
+    quote: 'В каждом уроке иметь секции: `Boundary`, `Prerequisites`, `Practice`, `Evidence`, `Stop rules`, `Sanitization`.'
+    relation: qualifies
+  - source: self
+    locator: courses/security-ssh-debugging/guide/MODULES.md:140
+    quote: Counted from the `##` headings of the 10 lesson `content.md` files
+    relation: qualifies
+  - source: self
+    locator: courses/security-ssh-debugging/guide/MODULES.md:148
+    quote: '| Safety | 10 |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-editorial
+  claim_en: The brief recommends commands only for the local lab with a version check, incident write-ups as narrative and
+    risk framing and not as exploit labs, marking sensitive fields per artifact, and ending each lab with an engineering log.
+  claim_ru: Бриф рекомендует давать команды только для локального стенда с проверкой версии, использовать разборы инцидентов
+    как повествование и рамку рисков, а не как лаборатории эксплойтов, указывать чувствительные поля каждого артефакта и завершать
+    каждую лабораторную инженерным журналом.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:78
+    quote: Команды давать только для локального стенда
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:79
+    quote: а не как exploit lab
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:80
+    quote: какие поля считаются sensitive
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md:81
+    quote: Лаборатории должны завершаться инженерным журналом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-dr-context-file
+  claim_en: The README names a school-context file listing what already exists locally in README, course.yaml, modules and
+    knowledge; that file is outside this batch.
+  claim_ru: README называет файл school-context.md о том, что уже есть локально в README, course.yaml, modules и knowledge;
+    сам файл вне этой партии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/README.md:12
+    quote: что уже есть локально в `README.md`, `course.yaml`, `modules/` и `knowledge/`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

@@ -1,0 +1,481 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48sc-repo-modules
+  claim_en: 'The note says the target repository already holds a CourseKit structure with five modules: MCU memory and toolchain;
+    C/C++ for embedded correctness; peripherals and driver boundaries; build, test and debug; reliability, power and operation.'
+  claim_ru: 'Записка говорит, что целевой репозиторий уже содержит структуру CourseKit с пятью модулями: MCU, память и toolchain;
+    C/C++ для корректности embedded; периферия и границы драйверов; сборка, тестирование и отладка; надёжность, питание и
+    эксплуатация.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:11
+    quote: Целевой репозиторий уже содержит CourseKit-структуру с пятью модулями
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:17
+    quote: Надежность, питание и эксплуатация
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-draft-skeletons
+  claim_en: The note states that the lessons are for now only draft skeletons, so the deep research is a foundation layer
+    for future filling and not a correction of finished lessons.
+  claim_ru: Записка заявляет, что уроки пока заданы только как draft skeletons, поэтому глубокое исследование — опорный слой
+    для будущего наполнения, а не исправление готовых уроков.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:19
+    quote: Уроки сейчас заданы как draft skeletons.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:19
+    quote: а не как исправление готовых уроков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-source-map-themes
+  claim_en: The note says the internal source map defines four directions (board practicums, code review rubrics, engineering
+    incident writeups, vendor application notes) and gives a research interpretation of each; the materials are described
+    only at the level of a map.
+  claim_ru: Записка говорит, что внутренняя карта источников задаёт четыре направления (практикумы с платами, рубрики code
+    review, разборы инженерных инцидентов, vendor application notes) и даёт исследовательскую интерпретацию каждого; материалы
+    описаны лишь на уровне карты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b48sc-s1
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:23
+    quote: задает четыре внутренних направления
+    relation: supports
+  - source: b48sc-s1
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:32
+    quote: пока описаны только на уровне карты
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-no-internal-materials
+  claim_en: The note records that no specific boards, probe models, toolchain versions, HIL fixtures or code review rubrics
+    were found in the local files, and no internal incident writeups or school code review documents among the inspected files.
+  claim_ru: Записка фиксирует, что в локальных файлах не найдено конкретных плат, моделей probe, версий toolchain, HIL-стендов
+    и рубрик code review, а среди просмотренных файлов нет внутренних разборов инцидентов и школьных документов по code review.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:32
+    quote: Конкретных плат, probe-моделей, toolchain versions, HIL fixtures или code review rubrics в локальных файлах не
+      найдено.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:86
+    quote: No internal incident writeups or school code review documents
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-editorial-style
+  claim_en: 'The note recommends an engineering style: explain limits through observable artifacts (map file, disassembly,
+    test log, reset reason), do not promise "reliability" without an evidence loop, show safety boundaries before power exercises,
+    and separate general Cortex-M/C principles from a particular board or vendor SDK.'
+  claim_ru: 'Записка рекомендует инженерный стиль: объяснять ограничения через наблюдаемые артефакты (map-файл, дизассемблер,
+    тестовый лог, причина reset), не обещать «надёжность» без evidence loop, показывать границы безопасности перед упражнениями
+    с питанием и отделять общие принципы Cortex-M/C от конкретной платы и SDK вендора.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:39
+    quote: не обещать "надежность" без evidence loop
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:41
+    quote: отделять общие принципы Cortex-M/C от конкретной платы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-learning-loop
+  claim_en: 'The note proposes a seven-step loop for each practical lesson: state a hardware/software assumption, find confirmation
+    in a source, make a minimal firmware change, build a reproducible artifact, flash or simulate, record evidence, and hold
+    a short review against a local rubric.'
+  claim_ru: 'Записка предлагает семишаговый цикл для каждого практического урока: сформулировать допущение о железе/ПО, найти
+    подтверждение в источнике, сделать минимальное изменение прошивки, собрать воспроизводимый артефакт, прошить или запустить
+    в симуляторе, зафиксировать evidence и провести короткий review по локальной рубрике.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:48
+    quote: Сформулировать hardware/software assumption.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:54
+    quote: Провести short review по локальной rubric.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-source-confirmation
+  claim_en: Step two of the loop says to confirm each assumption in Arm/CMSIS, the vendor reference manual or compiler, linker
+    and debug documentation.
+  claim_ru: Второй шаг цикла говорит подтверждать каждое допущение в Arm/CMSIS, руководстве вендора или документации компилятора,
+    линкера и отладчика.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48sc-s3
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:49
+    quote: 'Найти подтверждение в source: Arm/CMSIS, vendor reference manual'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-rubric-seeds
+  claim_en: 'The note gives rubric seeds for code review: vendor/CMSIS names for register access, no writes to reserved bits,
+    safe read-modify-write, bounded ISR work with synchronized shared state, explicit integer widths, documented driver blocking
+    and ownership, host tests plus a board/simulator smoke path, and logs with enough context.'
+  claim_ru: 'Записка даёт заготовки рубрики для code review: имена вендора/CMSIS для доступа к регистрам, без записи в reserved-биты,
+    безопасный read-modify-write, ограниченная работа ISR с синхронизированным общим состоянием, явная ширина целых, документированное
+    блокирование и владение в драйвере, host-тесты плюс smoke-путь на плате/симуляторе и логи с достаточным контекстом.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:58
+    quote: 'Code review rubric should include:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:61
+    quote: no write to reserved bits
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-safety-context
+  claim_en: 'The note says the local safety file already fixes a rule to work with power, GPIO, motors and batteries only
+    by datasheet and through protective circuits, and draws implications: current limits and flyback protection for external
+    loads, safe supply instructions and stop conditions for power-mode labs, regional/legal caution for radio exercises, and
+    documented powering to avoid back-powering through I/O or SWD.'
+  claim_ru: 'Записка говорит, что локальный safety-файл уже фиксирует правило работать с питанием, GPIO, моторами и батареями
+    только по datasheet и через защитные схемы, и делает выводы: ограничения тока и flyback-защита для внешних нагрузок, безопасное
+    питание и условия остановки для лабораторных по режимам питания, региональная и правовая осторожность для радио, документированное
+    питание, чтобы не подавать питание обратно через I/O или SWD.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b48sc-s2
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:71
+    quote: Локальный safety-файл уже фиксирует правило
+    relation: supports
+  - source: b48sc-s2
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:77
+    quote: radio/BLE exercises need regional/legal caution
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48sc-known-gaps
+  claim_en: 'The note lists its known gaps: target MCU or board, required OS and toolchain, whether C++ is mandatory, and
+    HIL equipment and CI runner constraints are not specified.'
+  claim_ru: 'Записка перечисляет свои известные пробелы: не указаны целевой MCU или плата, требуемая ОС и toolchain, обязателен
+    ли C++, а также HIL-оборудование и ограничения CI-раннера.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:82
+    quote: Target MCU/board is not specified.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:83
+    quote: Required OS/toolchain is not specified.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:84
+    quote: Whether C++ is mandatory or optional is not specified.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/school-context.md:85
+    quote: HIL equipment and CI runner constraints are not specified.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

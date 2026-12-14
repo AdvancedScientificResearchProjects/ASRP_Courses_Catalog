@@ -1,0 +1,540 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esax-assignments-purpose
+  claim_en: The assignments README says assignments turn lectures and labs into graded engineering artifacts, each with source
+    references, assumptions, commands or diagrams, failure modes and a short bilingual engineering note.
+  claim_ru: 'README заданий говорит, что задания превращают лекции и лабораторные в оцениваемые инженерные артефакты: каждая
+    сдача включает ссылки на источники, допущения, команды или диаграммы, режимы отказа и краткую двуязычную заметку.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:3
+    quote: Assignments convert lectures and labs into graded engineering artifacts. Each
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:4
+    quote: submission must include source references, assumptions, commands or diagrams,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-assignment-map-four
+  claim_en: 'Four assignments are mapped: PS-01 embedded C and memory (weeks 2-3), PS-02 scheduling, priority inversion and
+    WCET (5-6), PS-03 RTOS comparison of QNX, TRON and one chosen RTOS (7-10), PS-04 safety-security case (13-15).'
+  claim_ru: 'Карта содержит четыре задания: PS-01 Embedded C и память (недели 2-3), PS-02 scheduling, priority inversion и
+    WCET (5-6), PS-03 сравнение RTOS: QNX, TRON и один выбранный (7-10), PS-04 safety-security case (13-15).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:15
+    quote: '| PS-01 | Embedded C and memory discipline'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:16
+    quote: '| PS-02 | Scheduling, priority inversion and WCET'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:17
+    quote: '| PS-03 | RTOS comparison: QNX, TRON and one chosen RTOS'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:18
+    quote: '| PS-04 | Safety-security case for an embedded product'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-assignment-weights
+  claim_en: The four assignments carry weights of 20%, 25%, 30% and 25% (sum 100%).
+  claim_ru: 'Веса четырёх заданий: 20 %, 25 %, 30 % и 25 % (в сумме 100 %).'
+  type: definition
+  polarity: positive
+  scope_en: Course grading weights, not prices.
+  scope_ru: Веса оценивания курса, не цены.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:15
+    quote: '| 20% |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:16
+    quote: '| 25% |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:17
+    quote: '| 30% |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:18
+    quote: '| 25% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-submission-standard
+  claim_en: Every assignment must include a problem statement and platform, a source list with evidence labels, assumptions
+    and constraints, an implementation or diagram, a validation method, known limitations and a reviewer checklist.
+  claim_ru: Каждое задание должно включать постановку и платформу, список источников с метками evidence, допущения и ограничения,
+    реализацию или диаграмму, метод валидации, известные ограничения и чек-лист рецензента.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:24
+    quote: '- problem statement and selected platform;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:25
+    quote: '- source list with evidence labels;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:29
+    quote: '- known limitations;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-grading-rule-unsupported
+  claim_en: 'Grading rule: unsupported claims lose credit, and a short answer with exact evidence beats a long answer that
+    hides assumptions.'
+  claim_ru: 'Правило оценивания: утверждения без опоры теряют баллы; короткий ответ с точным evidence лучше длинного, скрывающего
+    допущения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:38
+    quote: Unsupported claims lose credit. A short answer with exact evidence is better
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-exam-aim-reasoning
+  claim_en: The exam track aims to check reasoning under constraints, not memorised API names; exams are open-reference but
+    source-graded and answers must separate known facts, assumptions and evidence.
+  claim_ru: Экзаменационный трек проверяет рассуждение в условиях ограничений, а не запоминание названий API; экзамены open-reference,
+    но с оценкой по источникам, ответы разделяют известные факты, допущения и evidence.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:3
+    quote: The exam track checks whether students can reason under constraints, not
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:4
+    quote: 'whether they memorized API names. Exams are open-reference but source-graded:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:5
+    quote: answers must separate known facts, assumptions and evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-midterm-scope
+  claim_en: The midterm covers memory map and startup, linker script, embedded C correctness and volatile, interrupt safety,
+    driver contracts and basic scheduling; the deliverable is a written solution plus one architecture diagram and one timing
+    argument.
+  claim_ru: Промежуточный экзамен охватывает memory map и startup, linker script, корректность embedded C и volatile, безопасность
+    прерываний, контракты драйверов и базовый scheduling; сдаётся письменное решение, одна диаграмма архитектуры и один timing-аргумент.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:13
+    quote: 'The midterm covers:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:15
+    quote: '- memory map and startup path;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:22
+    quote: 'Deliverable: written solution plus one architecture diagram and one timing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-final-defense
+  claim_en: The final is a 20-minute oral defence of a capstone product covering requirements and hazards, hardware-software
+    architecture, RTOS or no-RTOS choice, timing and failure evidence, and a safety-security argument.
+  claim_ru: 'Финал — устная защита capstone-продукта за 20 минут: требования и hazards, архитектура hardware-software, выбор
+    RTOS или no-RTOS, timing и failure evidence, safety-security аргумент.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:27
+    quote: 'Each student defends a capstone product in 20 minutes:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:29
+    quote: 1. requirements and hazards / requirements и hazards;
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:33
+    quote: 5. safety-security argument / safety-security argument.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-exam-criteria
+  claim_en: 'Exam evaluation criteria and weights: correct technical reasoning 35%, evidence and source discipline 25%, failure-mode
+    awareness 20%, communication clarity 20%.'
+  claim_ru: 'Критерии и веса экзамена: корректное техническое рассуждение 35 %, дисциплина evidence и источников 25 %, понимание
+    failure modes 20 %, ясность коммуникации 20 %.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:39
+    quote: '| Correct technical reasoning / Корректное техническое рассуждение | 35% |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:40
+    quote: '| Evidence and source discipline / Дисциплина evidence и источников | 25% |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:41
+    quote: '| Failure-mode awareness / Понимание failure modes | 20% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-no-effect-claims
+  claim_en: Neither file claims any effect on health, abilities or career results; both describe grading rules and deliverables
+    only. No price or student record appears.
+  claim_ru: Ни один из двух файлов не заявляет эффектов на здоровье, способности или карьерные результаты; оба описывают только
+    правила оценивания и сдаваемые материалы. Цен и данных студентов нет.
+  type: observation
+  polarity: positive
+  scope_en: Absence statement about the two files read.
+  scope_ru: Утверждение об отсутствии в двух прочитанных файлах.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:3
+    quote: The exam track checks whether students can reason under constraints, not
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:3
+    quote: Assignments convert lectures and labs into graded engineering artifacts. Each
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esax-bilingual-mixed
+  claim_en: The two files are written in English with Russian glosses mixed into table cells and lists; they set no schedule
+    dates, only week ranges.
+  claim_ru: Оба файла написаны по-английски с русскими глоссами в ячейках таблиц и списках; календарных дат нет, только диапазоны
+    недель.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/assignments/README.md:13
+    quote: '| # | Assignment / Задание | Weeks / Недели | Output / Результат | Weight / Вес |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/exams/README.md:37
+    quote: '| Criterion / Критерий | Weight / Вес |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

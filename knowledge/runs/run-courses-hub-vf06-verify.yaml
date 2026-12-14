@@ -1,0 +1,29 @@
+run_id: run-courses-hub-vf06-verify
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/census/content-courses.md
+  findings_checked: 42
+  passed: 38
+  failed: 4
+  failed_ids:
+  - f-censusc-scope-five-courses
+  - f-censusc-schema-base-identical
+  - f-censusc-uap-provenance-patent-links
+  - f-censusc-no-effect-claims
+  promoted_core: 0
+notes: 'Quotes verified verbatim at locators (quote_check: only K18 document-path
+  errors in the document part). Repository checks (tarot/lucid status draft, tarot
+  module files identical to ai-agents except H1, extrasensory structure) confirmed.
+  No personal data, prices or student data recorded; the contact e-mail printed at
+  line 3 is not copied. Source note for uap patent-corpus repeats the "lessons" overreach.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b06-content-courses.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b06-content-courses.yaml
+  sha256: n/a

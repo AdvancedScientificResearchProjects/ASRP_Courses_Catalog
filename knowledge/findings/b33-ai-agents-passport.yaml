@@ -1,0 +1,1036 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-aipass-goal
+  claim_en: 'The course''s own subject line: a course on designing AI agents, covering reasoning/action loops, tools, memory,
+    multi-agent coordination, evaluation, safety, observability and production deployment.'
+  claim_ru: 'Собственная формулировка предмета курса: курс о проектировании ИИ-агентов — циклы рассуждения/действия, инструменты,
+    память, координация нескольких агентов, оценка, безопасность, наблюдаемость и промышленное развёртывание.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/course.yaml:6
+    quote: reasoning/action loops, tools, memory, multi-agent coordination, evaluation, safety, observability and production
+      deployment
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-draft-status
+  claim_en: 'course.yaml marks the course status as draft and active: true; the passport says nothing further about what remains
+    unwritten.'
+  claim_ru: 'course.yaml отмечает статус курса как draft и active: true; паспорт ничего не говорит о том, что ещё не написано.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/course.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-remote-id-empty
+  claim_en: The remote_id field of course.yaml is empty, and the README says it stays empty until synchronisation or publishing
+    through the CLI; the files do not say whether publishing has happened.
+  claim_ru: Поле remote_id в course.yaml пустое, а README говорит, что оно остаётся пустым до синхронизации или публикации
+    через CLI; файлы не говорят, была ли публикация.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/course.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:186
+    quote: is left empty until synchronisation or publishing through the CLI
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-structure-counts
+  claim_en: The passport gives the structure as 5 modules, 10 lessons, 8 reference entries and 42 entries in the deep-research
+    source registry.
+  claim_ru: Паспорт описывает структуру как 5 модулей, 10 уроков, 8 записей в списке литературы и 42 записи в реестре источников
+    deep-research.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:9
+    quote: 5 modules, 10 lessons
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:25
+    quote: 5 modules, 10 lessons, 8 references
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-module-list
+  claim_en: The five modules, in order, are Agent foundations; Tools, memory and RAG; Multi-agent coordination; Evaluation,
+    safety and governance; Living production systems, with two lessons each.
+  claim_ru: 'Пять модулей по порядку: Основы агента; Инструменты, память и RAG; Координация нескольких агентов; Оценка, безопасность
+    и управление; Живые производственные системы, по два урока в каждом.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:81
+    quote: Agent foundations | 2
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:82
+    quote: Tools, memory and RAG | 2
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:83
+    quote: Multi-agent coordination | 2
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:84
+    quote: Evaluation, safety and governance | 2
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:85
+    quote: Living production systems | 2
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-lesson-sections
+  claim_en: The passport says every lesson content.md has the same five sections (what it is and why, breakdown, practice,
+    safety, summary), checked for all ten files.
+  claim_ru: Паспорт сообщает, что в каждом content.md урока одни и те же пять разделов (что это и зачем, разбор, практика,
+    безопасность, итог); проверено по всем десяти файлам.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:110
+    quote: Every lesson `content.md` has the same 5 sections
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-descriptions-formulaic
+  claim_en: 'The module and lesson descriptions in the passport only repeat the title ("Course module: <title>", "Lesson:
+    <title>"), so the structure files carry no separate summary of what each lesson teaches.'
+  claim_ru: 'Описания модулей и уроков в паспорте лишь повторяют название («Course module: <название>», «Lesson: <название>»),
+    так что файлы структуры не содержат отдельного описания содержания уроков.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:89
+    quote: 'Course module: Agent foundations'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:99
+    quote: 'Lesson: Agent loop: goal, state, action, observation'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-lesson-text-russian
+  claim_en: 'The lesson text is Russian (default_language: ru); English pages of the showcase are translations.'
+  claim_ru: 'Текст уроков русский (default_language: ru); английские страницы витрины — переводы.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:26
+    quote: The lesson text is Russian
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/arcanum.yaml:3
+    quote: 'default_language: ru'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-not-stated
+  claim_en: The passport states that the repository does not state audience, level, prerequisites or individual lesson authors;
+    it also names no evidence class.
+  claim_ru: Паспорт сообщает, что репозиторий не называет аудиторию, уровень, предварительные требования и авторов отдельных
+    уроков, а также не называет класс доказательности.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:29
+    quote: Audience, level, prerequisites, individual lesson authors
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:57
+    quote: The repository does not state a class
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:56
+    quote: The repository names no individual lesson authors.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-no-evidence-class
+  claim_en: The repository names no evidence class; each source in its registers carries a type, a use and a caution, and
+    there is no common evidence scale.
+  claim_ru: Репозиторий не называет класс доказательности; у каждого источника в реестрах есть тип, назначение и оговорка,
+    общей шкалы доказательности нет.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:27
+    quote: The repository names no evidence class; each source carries a `type`, a `use` and a `caution`
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:141
+    quote: The course does not label its sources with a common evidence scale
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-safety-boundary
+  claim_en: 'The course''s stated safety boundary: do not give agents access to production secrets, payments, infrastructure
+    or external actions without a sandbox, allowlist, logging, human approval and rollback.'
+  claim_ru: 'Заявленная курсом граница безопасности: не давать агентам доступ к production-секретам, платежам, инфраструктуре
+    и внешним действиям без песочницы, allowlist, логирования, одобрения человеком и отката.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ai-agents-safety-file-aipass
+    locator: courses/ai-agents/README.md:120
+    quote: Do not give agents access to production secrets, payments, infrastructure or external actions without a sandbox,
+      allowlist, logging, human approval and rollback.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-engineered-loop
+  claim_en: The research brief frames an AI agent as an engineered loop around a model (goal, state, plan, action, observation,
+    evaluation, controlled continuation) and puts the practical centre in bounded, inspectable systems rather than in autonomy
+    as a slogan.
+  claim_ru: Исследовательская записка описывает ИИ-агента как спроектированный цикл вокруг модели (цель, состояние, план,
+    действие, наблюдение, оценка, контролируемое продолжение) и ставит практический центр в ограниченные, проверяемые людьми
+    системы, а не в «автономию» как лозунг.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ai-agents-research-brief-aipass
+    locator: courses/ai-agents/README.md:128
+    quote: 'The course should present an AI agent as an engineered loop around a model:'
+    relation: supports
+  - source: ai-agents-research-brief-aipass
+    locator: courses/ai-agents/README.md:130
+    quote: The practical center is not "autonomy" as a slogan, but the design of bounded
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-registers
+  claim_en: 'Source registers named by the passport: a reference list of 8 entries (7 paper, 1 official-docs) and a deep-research
+    registry of 42 entries (14 paper, 10 framework-docs, 7 official-docs, 5 local-context, 2 industry-material, 2 official-policy,
+    2 safety-standard).'
+  claim_ru: 'Реестры источников, названные в паспорте: список литературы из 8 записей (7 статей, 1 официальная документация)
+    и реестр deep-research из 42 записей (14 статей, 10 документаций фреймворков, 7 официальных документаций, 5 локального
+    контекста, 2 отраслевых материала, 2 официальные политики, 2 стандарта безопасности).'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ai-agents-reference-register-aipass
+    locator: courses/ai-agents/README.md:138
+    quote: '8 entries; types as the file labels them: 7 paper, 1 official-docs'
+    relation: supports
+  - source: ai-agents-sources-registry-aipass
+    locator: courses/ai-agents/README.md:139
+    quote: 14 paper, 10 framework-docs, 7 official-docs, 5 local-context, 2 industry-material, 2 official-policy, 2 safety-standard
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-private
+  claim_en: The passport records that the course repository is private on GitHub, checked with gh repo view on 2026-11-20.
+  claim_ru: Паспорт фиксирует, что репозиторий курса приватный на GitHub, проверено через gh repo view 2026-11-20.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:19
+    quote: (checked with `gh repo view`, 2026-11-20)
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:13
+    quote: '`ai-agents-course` | PRIVATE'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-showcase-no-claim
+  claim_en: The passport says it only quotes and translates files of the repository and that nothing on the page is a claim
+    of the showcase itself.
+  claim_ru: Паспорт говорит, что он лишь цитирует и переводит файлы репозитория и что ничто на странице не является утверждением
+    самой витрины.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:17
+    quote: Nothing here is a claim of the showcase itself.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:116
+    quote: The showcase does not judge; it quotes what the course itself says.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-learner-records
+  claim_en: A showcase note says student work, lab logs and other records of learners must not be committed to the repository;
+    the passport marks it as not quoted from the repository.
+  claim_ru: Заметка витрины говорит, что работы студентов, лабораторные журналы и другие записи учащихся нельзя коммитить
+    в репозиторий; паспорт помечает её как не цитату из репозитория.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:155
+    quote: student work, lab logs and other records of learners must not be committed to this repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-safety-section-per-lesson
+  claim_en: The passport says each lesson has a Safety section and that the research brief asks for stop rules early in every
+    exercise.
+  claim_ru: Паспорт сообщает, что в каждом уроке есть раздел «Безопасность», а исследовательская записка просит ранние правила
+    остановки в каждом упражнении.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:157
+    quote: Each lesson has a "Safety" section
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:157
+    quote: The research brief asks for stop rules early in every exercise
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-source-layers
+  claim_en: 'The passport lists the source layers of the repository: course.yaml, modules, a knowledge layer (safety, source
+    map, research/reference), source-materials, research, two document submodules (Arcanum12th documents, ASRP.media materials)
+    and the CLI submodule.'
+  claim_ru: 'Паспорт перечисляет слои источников репозитория: course.yaml, модули, слой знаний (безопасность, карта источников,
+    исследования и литература), source-materials, research, два субмодуля документов (документы Arcanum12th, материалы ASRP.media)
+    и субмодуль CLI.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:168
+    quote: Safety, source map, research/reference layer.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:171
+    quote: Submodule with Arcanum12th documents.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/README.md:172
+    quote: Submodule with ASRP.media materials.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-publish-workflow
+  claim_en: 'The platform workflow is: arcanum12th status, plan publish --local-structure, then publish apply with the course
+    id as confirmation; arcanum.yaml sets mode non-destructive.'
+  claim_ru: 'Порядок работы с платформой: arcanum12th status, plan publish --local-structure, затем publish apply с подтверждением
+    по id курса; arcanum.yaml задаёт режим non-destructive.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:200
+    quote: arcanum12th plan publish --local-structure
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/arcanum.yaml:7
+    quote: 'mode: non-destructive'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-no-loss
+  claim_en: The passport says the previous README is kept byte-identical in an archive file and that a script compares sha256
+    of every file against a git tag.
+  claim_ru: Паспорт сообщает, что прежний README сохранён побайтово в архивном файле, а скрипт сверяет sha256 каждого файла
+    с git-тегом.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ai-agents-archive-readme
+    locator: courses/ai-agents/README.md:208
+    quote: The previous README is kept byte-identical in
+    relation: supports
+  - source: ai-agents-archive-readme
+    locator: courses/ai-agents/README.md:208
+    quote: compares sha256 of every file against the git tag
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-course-id
+  claim_en: The platform course id appears in arcanum.yaml, course.yaml and the passport as the same value.
+  claim_ru: Идентификатор курса на платформе одинаков в arcanum.yaml, course.yaml и паспорте.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/arcanum.yaml:2
+    quote: 'course_id: 8ca42d7c-962e-40bb-98ae-00bc8cb34ea1'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/course.yaml:2
+    quote: 'id: 8ca42d7c-962e-40bb-98ae-00bc8cb34ea1'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aipass-prerequisites-open
+  claim_en: The passport quotes the research notes' own open question on prerequisites (Python, TypeScript, API basics, vector
+    databases, prompt engineering, Docker), so prerequisites are undecided, not absent by design.
+  claim_ru: Паспорт цитирует собственный открытый вопрос заметок об исследовании о предварительных требованиях (Python, TypeScript,
+    основы API, векторные базы, промпт-инжиниринг, Docker); то есть требования не решены, а не исключены намеренно.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/README.md:55
+    quote: 'What student prerequisites should be assumed: Python, TypeScript, API basics, vector databases, prompt engineering,
+      Docker?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: record_status open -> stated (the record states what the document says; the underlying question stays open in the
+      document). proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33

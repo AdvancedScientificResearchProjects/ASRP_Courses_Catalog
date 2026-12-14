@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b34-m2-l1-tool-calling
+  path: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md
+  title_en: 'Module 2, lesson 1: Tool calling, schemas, permissions and error handling'
+  title_ru: 'Модуль 2, урок 1: вызов инструментов, схемы, разрешения и обработка ошибок'
+  genre: course-fragment
+  topic: ai-agents-course
+  thesis_en: 'Tool calling works beyond a demo only with three engineered layers: a strict schema, validation plus permissions
+    (allowlist, human approval for external changes) and errors treated as structured observations with bounded retries; the
+    lesson teaches it through a paper design of one read_file tool. Draft status: lesson.yaml says draft.'
+  thesis_ru: 'Вызов инструментов работает за пределами демо только при трёх спроектированных слоях: строгая схема, проверка
+    плюс разрешения (список разрешённого, одобрение человеком для внешних изменений) и ошибки как структурированные наблюдения
+    с ограниченными повторами; урок учит этому через бумажный проект инструмента read_file. Статус: lesson.yaml помечен draft.'
+  rests_on:
+  - finding: f-b34l3-def
+    relation: supports
+  - finding: f-b34l3-three-layers
+    relation: supports
+  - finding: f-b34l3-strict-schema
+    relation: supports
+  - finding: f-b34l3-validate
+    relation: supports
+  - finding: f-b34l3-permission-classes
+    relation: supports
+  - finding: f-b34l3-error-observation
+    relation: supports
+  - finding: f-b34l3-toolformer-limit
+    relation: qualifies
+  - finding: f-b34l3-outcome
+    relation: supports
+  source_base_en: Three works cited by REF id (Toolformer, ReAct, SWE-agent), each with a narrow attributed point, not opened;
+    Toolformer is explicitly limited to a research setting. The schema, validation and permission rules are the lesson own
+    engineering practice without citation. No ASRP study is cited.
+  source_base_ru: Три работы по REF-id (Toolformer, ReAct, SWE-agent), каждой приписан узкий тезис, ни одна не открыта; Toolformer
+    прямо ограничен исследовательской постановкой. Правила схемы, проверки и разрешений это собственная инженерная практика
+    без цитат. Исследования ASRP не цитируются.
+  links_internal:
+  - document: courses/ai-agents/modules
+    relation: continues
+    note_en: Builds on the action-to-observation step of the agent loop.
+    note_ru: Развивает шаг действие-наблюдение из цикла агента.
+    evidence: 'thematic (evidence line outside both records: content.md:8)'
+  - document: courses/ai-agents/modules
+    relation: part_of_series
+    note_en: Second lesson of module 2.
+    note_ru: Второй урок модуля 2.
+    evidence: thematic
+  - document: courses/ai-agents
+    relation: cites
+    note_en: Links to the safety notes.
+    note_ru: Ссылается на заметки о безопасности.
+    evidence: 'thematic (evidence line outside both records: content.md:102)'
+  links_other_hubs:
+  - target: 'course: AI Agents - from theory to living systems (ИИ-агенты)'
+    relation: part_of
+    note_en: Part of the course repository courses/ai-agents.
+    note_ru: Часть репозитория курса courses/ai-agents.
+  open_questions_en:
+  - The attributions to Toolformer, ReAct and SWE-agent are not checked against the papers.
+  - '"Breaks in reality" has no incident data.'
+  open_questions_ru:
+  - Приписанные Toolformer, ReAct и SWE-agent тезисы не сверялись с работами.
+  - У «ломается в реальности» нет данных об инцидентах.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_research: []
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation
+      -> courses/ai-agents/modules (the document record that holds this file). [assemble-hub] links_internal evidence ''content.md:8''
+      lies outside this and the linked record; kept as text under thematic. [assemble-hub] links_internal courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding
+      -> courses/ai-agents/modules (the document record that holds this file). [assemble-hub] links_internal courses/ai-agents/knowledge/safety
+      -> courses/ai-agents (the document record that holds this file). [assemble-hub] links_internal evidence ''content.md:102''
+      lies outside this and the linked record; kept as text under thematic.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

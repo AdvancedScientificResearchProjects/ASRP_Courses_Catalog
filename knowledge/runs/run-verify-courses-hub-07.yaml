@@ -1,0 +1,94 @@
+standard: asrp-knowledge/1.2
+run_id: run-verify-courses-hub-07
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models: {}
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: docs/review-prompts/embedded-systems.md
+  sha256: a0adca3ce0f06cd3a8925d078e70b9edda5f35c9ca81f791bf31bbcb40b71ee1
+- path: docs/review-prompts/extrasensory.md
+  sha256: d8b48f71530bab5dd968b4cb25baeb1dd838a41ce28a69748c99582c21f914e3
+- path: docs/review-prompts/uap-reverse-engineering.md
+  sha256: 83274f7a1cc4e28493a43311bbf4f6e598fb90abc8967249d91fa3e1673ce0bd
+- path: docs/census/scaffold-courses.md
+  sha256: fa1997db07a8886e61f34f749ea061b94a59abaeb62e90b0cc484742fd0cc182
+- path: docs/ci/validate.yml
+  sha256: 60396d2adc904d928af440e660b690d97f00329c9e619f87bc1f6f9c1a1bc243
+outputs:
+- path: knowledge/findings/b07-review-prompt-embedded-systems.yaml
+  sha256: null
+- path: knowledge/findings/b07-review-prompt-extrasensory.yaml
+  sha256: null
+- path: knowledge/findings/b07-review-prompt-uap.yaml
+  sha256: null
+- path: knowledge/findings/b07-scaffold-courses.yaml
+  sha256: null
+- path: knowledge/findings/b07-validate-yml.yaml
+  sha256: null
+counts:
+  findings_checked: 74
+  passed: 72
+  failed: 2
+  promoted_core: 23
+documents:
+- path: docs/review-prompts/embedded-systems.md
+  findings_checked: 15
+  passed: 14
+  failed: 1
+  failed_ids:
+  - f-rp-embedded-lesson-yaml-count
+  promoted_core: 3
+  notes_en: 'Quotes verbatim. 14 of 15 pass. f-rp-embedded-lesson-yaml-count failed: 52 lesson files versus 29 lesson.yaml
+    is not a contradiction inside the text. The prompt asserts gaps and errors it does not show; the findings record them
+    as the prompt''s assertions only. The prompt''s local repository path (line 7) is not recorded. No prices or student data.'
+  notes_ru: 'Цитаты дословны. 14 из 15 прошли. f-rp-embedded-lesson-yaml-count не прошёл: 52 файла уроков против 29 lesson.yaml
+    не противоречие внутри текста. Промпт утверждает пробелы и ошибки, не показывая их; находки фиксируют это только как утверждения
+    промпта. Локальный путь (строка 7) не записан.'
+- path: docs/review-prompts/extrasensory.md
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Quotes verbatim; 16 of 16 pass. The prompt makes no effect claim of its own and asks for chance-level results
+    to count as normal. Findings are about what the prompt asks, not what the course teaches. No personal data or prices.
+  notes_ru: Цитаты дословны; 16 из 16 прошли. Промпт сам не заявляет эффектов и просит считать результат на уровне случайности
+    нормальным. Находки о том, что просит промпт, а не чему учит курс. Персональных данных и цен нет.
+- path: docs/review-prompts/uap-reverse-engineering.md
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Quotes verbatim; 17 of 17 pass. The prompt's framing is sceptical (unresolved verdicts can earn the top mark).
+    Its assertions about the course (four registers, ECP gap) are recorded as the prompt's own and not verified against the
+    course. No personal data or prices.
+  notes_ru: Цитаты дословны; 17 из 17 прошли. Рамка промпта скептическая (вердикт unresolved может получить высший балл).
+    Его утверждения о курсе (четыре реестра, пробел ECP) записаны как слова промпта и не сверялись с курсом. Персональных
+    данных и цен нет.
+- path: docs/census/scaffold-courses.md
+  findings_checked: 19
+  passed: 18
+  failed: 1
+  failed_ids:
+  - f-census-scaffold-frame-word-inconsistency
+  promoted_core: 7
+  notes_en: 'Quotes verbatim. 18 of 19 pass. f-census-scaffold-frame-word-inconsistency failed: the text qualifies its own
+    ''byte for byte'' wording. Own-data findings (the census reporting its own counts) stay ''stated'': they say what the
+    census reports, not that the counts are right. No personal data or prices.'
+  notes_ru: 'Цитаты дословны. 18 из 19 прошли. f-census-scaffold-frame-word-inconsistency не прошёл: текст сам уточняет формулировку
+    «побайтово». Находки own-data остаются ''stated'': они говорят, что сообщает перепись, а не что числа верны. Персональных
+    данных и цен нет.'
+- path: docs/ci/validate.yml
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: All quotes verbatim; claims match the file. The workflow is parked and states it is not active. No personal data,
+    prices or secrets (secret names only as placeholders).
+  notes_ru: Все цитаты дословны; утверждения соответствуют файлу. Воркфлоу отложен и сам говорит, что не активен. Персональных
+    данных, цен, секретов нет (имена секретов только как заглушки).
+notes: Strict default-reject semantic verifier; not the writer of the records.

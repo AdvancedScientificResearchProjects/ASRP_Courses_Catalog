@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-review-prompt-uap-reverse-engineering
+  path: docs/review-prompts/uap-reverse-engineering.md
+  title_en: Deep review prompt for the UAP reverse-engineering course
+  title_ru: Промпт глубокого ревью курса по обратной инженерии НЛО
+  genre: practice-guide
+  topic: courses-hub-docs
+  thesis_en: 'The hub keeps a prompt that asks a methodology reviewer to audit the UAP reverse-engineering course: source
+    registers, REF links, the 16-lab track and a structural gap around ECP, with the demand that an ''unresolved'' verdict
+    can earn the top mark; its framing is sceptical and it claims no UAP or device effect.'
+  thesis_ru: 'Хаб хранит промпт, в котором рецензента по методологии просят проверить курс по обратной инженерии НЛО: реестры
+    источников, ссылки REF, трек из 16 лабораторных и структурный пробел вокруг ECP, с требованием, чтобы вердикт «unresolved»
+    мог получить высший балл; рамка скептическая, утверждений об НЛО или эффектах устройств он не делает.'
+  rests_on:
+  - finding: f-rp-uap-ecp-structural-contradiction
+    relation: supports
+  - finding: f-rp-uap-four-registers
+    relation: supports
+  - finding: f-rp-uap-capstone-unresolved-top-mark
+    relation: supports
+  - finding: f-rp-uap-physics-works-named
+    relation: supports
+  - finding: f-rp-uap-speculation-as-frame
+    relation: qualifies
+  - finding: f-rp-uap-no-effect-claims
+    relation: qualifies
+  source_base_en: 'The prompt''s own text only. It names physics and engineering works by author and year without titles or
+    DOI, and cases and open datasets without references; it asserts defects in the course (four registers, an ECP gap) without
+    showing them. It is a request, so what it says about the course is a lead. It is a strong example of a sceptical framing:
+    unresolved verdicts and ordinary explanations are set as correct answers.'
+  source_base_ru: 'Только собственный текст промпта. Он называет работы по физике и инженерии по автору и году без названий
+    и DOI, а случаи и открытые данные без ссылок; утверждает дефекты курса (четыре реестра, пробел вокруг ECP), не показывая
+    их. Это запрос, поэтому сказанное о курсе — зацепки. Это сильный пример скептической рамки: вердикты unresolved и обычные
+    объяснения заданы как верные ответы.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research:
+  - target: uap-reverse-engineering:p-no-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The study limits its own results to descriptive and hypothesis generation; the prompt asks the course to teach
+      the same caution (unresolved as a top-scoring verdict).
+    note_ru: Исследование ограничивает свои результаты описательными и генерацией гипотез; промпт просит, чтобы курс учил
+      той же осторожности (unresolved как вердикт с высшим баллом).
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    note_en: The ECP component of the course is the percipient practice that the hub claim treats as hypothesis generation
+      only.
+    note_ru: Компонент ECP курса — практика перципиентов, которую утверждение хаба считает только генерацией гипотез.
+  links_other_hubs:
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: The course the prompt asks to audit (courses/uap-reverse-engineering).
+    note_ru: Курс, который промпт просит проверить (courses/uap-reverse-engineering).
+  - target: 'hub doc: docs/review-prompts/embedded-systems.md and docs/review-prompts/extrasensory.md'
+    relation: same_topic
+    note_en: Sibling review prompts with the same structure.
+    note_ru: Соседние промпты ревью той же структуры.
+  open_questions_en:
+  - Whether a review was run with this prompt and where its report is; no date in the prompt.
+  - Whether the four registers and the ECP gap exist as asserted (a spot check found the module 07 row and the 15 percent
+    line, but not the lesson-level absence).
+  - Lesson and lecture counts differ from a later checkout (12 lessons and 8 lectures in the prompt, 14 lesson.yaml and 9
+    lecture files now).
+  open_questions_ru:
+  - Запускалось ли ревью по этому промпту и где отчёт; даты в промпте нет.
+  - Существуют ли четыре реестра и пробел вокруг ECP, как утверждено (выборочная проверка нашла строку модуля 07 и строку
+    15 %, но не отсутствие в уроках).
+  - Число уроков и лекций отличается от более поздней копии (в промпте 12 уроков и 8 лекций, сейчас 14 lesson.yaml и 9 файлов
+    лекций).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

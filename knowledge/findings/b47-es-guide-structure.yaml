@@ -1,0 +1,650 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esgs-guide-purpose
+  claim_en: The guide README presents detail pages behind a front page, each in English and Russian with quotations carrying
+    path:line, covering map, modules, evidence, safety, sources, figures, open questions, no-loss and the preserved old README.
+  claim_ru: 'README руководства описывает страницы деталей за титульной страницей: каждая на английском и русском, цитаты
+    с path:line; охватывают карту, модули, evidence, safety, источники, рисунки, открытые вопросы, no-loss и сохранённый старый
+    README.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/README.md:7
+    quote: Detail pages behind the front page. Every page exists in English and in Russian; quotations carry `path:line`.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/README.md:17
+    quote: '**[Open questions](OPEN.md)**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-counts-15-52
+  claim_en: The guide states the course has 15 modules and 52 lessons, counted from module.yaml and lesson.yaml files.
+  claim_ru: Руководство сообщает, что в курсе 15 модулей и 52 урока, подсчитанных по файлам module.yaml и lesson.yaml.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:8
+    quote: 15 modules, 52 lessons, counted from the `module.yaml` and `lesson.yaml` files.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-module-list-core
+  claim_en: Modules 01-05 cover MCU and toolchain, C/C++ correctness, peripherals and drivers, build/test/debug, and reliability/power;
+    modules 06-07 are deep cases on QNX and TRON/T-Kernel; 08-09 open and commercial/certified RTOS; 10 drivers and buses;
+    11 safety, security and verification; 12 capstone; 13 assembly and microarchitecture.
+  claim_ru: 'Модули 01-05: MCU и toolchain, корректность C/C++, периферия и драйверы, build/test/debug, надёжность и питание;
+    06-07 — глубокие кейсы QNX и TRON/T-Kernel; 08-09 — открытые и коммерческие/сертифицированные RTOS; 10 — драйверы и шины;
+    11 — safety, security и verification; 12 — capstone; 13 — ассемблер и микроархитектура.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:14
+    quote: '| 01 | MCU, memory and toolchain †'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:19
+    quote: '| 06 | QNX Deep Case'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:24
+    quote: '| 11 | Safety, Security and Verification'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:25
+    quote: '| 12 | Capstone Product Studio'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-module-list-extra
+  claim_en: Modules 14 (DRAKON visual algorithmic language, 10 lessons) and 15 (Energia-Buran onboard computing and control,
+    7 lessons) extend the course beyond the generic embedded topics.
+  claim_ru: Модули 14 (визуальный алгоритмический язык ДРАКОН, 10 уроков) и 15 (бортовые вычисления и управление Энергия-Буран,
+    7 уроков) расширяют курс за пределы общих тем embedded.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:27
+    quote: '| 14 | DRAKON visual algorithmic language'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:28
+    quote: '| 15 | Energia-Buran onboard computing & control'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: modules 14 and 15 and their lesson counts are quoted correctly, but ''extend the course
+      beyond the generic embedded topics'' is the writer''s characterisation, not in the text.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-module-lesson-spread
+  claim_en: 'Lesson counts per module are uneven: most modules have 2 lessons, module 08 has 8, module 14 has 10, module 15
+    has 7 and module 09 has 5.'
+  claim_ru: 'Число уроков по модулям неравномерно: в большинстве по 2 урока, в модуле 08 — 8, в 14 — 10, в 15 — 7, в 09 —
+    5.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:21
+    quote: 'Open RTOS Platforms | Course module: Open RTOS Platforms | 8'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:22
+    quote: 'Commercial and Certified RTOS | Course module: Commercial and Certified RTOS | 5'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:27
+    quote: DRAKON visual algorithmic language | 10
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:28
+    quote: 'Course module: Energia-Buran onboard computing & control | 7'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-module-descriptions-placeholder
+  claim_en: 'The module descriptions in module.yaml are generic: each reads "Course module:" followed by the module title,
+    so the yaml carries no separate statement of module goals.'
+  claim_ru: 'Описания модулей в module.yaml шаблонные: каждое читается как «Course module:» плюс название модуля, отдельной
+    формулировки целей модуля в yaml нет.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:12
+    quote: Description (translation of `module.yaml` `description`)
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:14
+    quote: 'Course module: MCU, memory and toolchain'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:27
+    quote: 'Course module: DRAKON visual algorithmic language'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: the ''Course module: <title>'' descriptions are quoted correctly, but ''the yaml carries
+      no separate statement of module goals'' is not in the guide, and module.yaml files also carry an outputs list.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-titles-translated
+  claim_en: Nine lesson titles and five module titles are Russian-only in the yaml files; the English titles in the guide
+    are marked as translations.
+  claim_ru: Девять названий уроков и пять названий модулей в yaml только на русском; английские названия в руководстве помечены
+    как переводы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:87
+    quote: † The `title` in the yaml file is in Russian only (or Russian-first)
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:89
+    quote: Of 52 lessons, 9 have an English title taken from the archived README
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-architecture-three-layers
+  claim_en: 'The repository architecture note (last updated 2026-07-01) describes three layers: source and knowledge material,
+    publishable modules and platform workflow.'
+  claim_ru: 'Заметка об архитектуре репозитория (обновлена 2026-07-01) описывает три слоя: материалы источников и знаний,
+    публикуемые модули и платформенный процесс.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/COURSE_MAP.md:16
+    quote: The repository's own architecture note `.asrp/architecture.md` (last updated 2026-07-01) describes three layers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-traceability-aim
+  claim_en: 'The architecture note states its aim in its own words: every publishable lesson should be traceable to source
+    context, safe wording and platform metadata.'
+  claim_ru: 'Заметка об архитектуре формулирует цель так: каждый публикуемый урок должен прослеживаться до контекста источников,
+    безопасных формулировок и метаданных платформы.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/COURSE_MAP.md:36
+    quote: 'The note''s own words: «The repository''s job is to make every publishable lesson traceable to source context,
+      safe wording and platform metadata.»'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-map-redrawn
+  claim_en: The course map is a redraw of a Mermaid block of the archived README; each of the 15 boxes is one module.yaml
+    with a lesson count computed from lesson.yaml files, and the original is kept.
+  claim_ru: Карта курса — перерисовка блока Mermaid из архивного README; каждый из 15 блоков — один module.yaml с числом уроков,
+    вычисленным по lesson.yaml, оригинал сохранён.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/COURSE_MAP.md:10
+    quote: Redrawn from the Mermaid block of the archived README.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/COURSE_MAP.md:12
+    quote: Each box is one `module.yaml` (number, title, lesson count computed from the `lesson.yaml` files).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-mermaid-count
+  claim_en: The guide counts 709 Mermaid blocks in 177 pre-existing files; the repository held no image files at the base
+    tag, only Mermaid blocks and remote badges.
+  claim_ru: Руководство насчитывает 709 блоков Mermaid в 177 ранее существовавших файлах; на базовом теге в репозитории не
+    было файлов изображений, только блоки Mermaid и удалённые бейджи.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/FIGURES.md:36
+    quote: 'Total: **709 Mermaid blocks in 177 pre-existing files**'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/FIGURES.md:34
+    quote: 'None: at the tag `pre-showcase-2026-11` the repository holds no `.png`, `.jpg`, `.gif`, `.webp` or `.svg` file.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-mermaid-heaviest
+  claim_en: Mermaid blocks are most numerous in module 14 (166 blocks in 31 files) and module 08 (103 blocks in 25 files).
+  claim_ru: Больше всего блоков Mermaid в модуле 14 (166 блоков в 31 файле) и модуле 08 (103 блока в 25 файлах).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/FIGURES.md:49
+    quote: '| 08 Open RTOS Platforms | 25 | 103 |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/guide/FIGURES.md:55
+    quote: '| 14 DRAKON visual algorithmic language | 31 | 166 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-generated-images-not-screenshots
+  claim_en: The hero banners and navigation icons of the guide are generated illustrations, not screenshots.
+  claim_ru: Баннеры и навигационные иконки руководства — сгенерированные иллюстрации, а не скриншоты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/FIGURES.md:29
+    quote: '- Hero banners: [EN](assets/banner/hero-banner.en.svg) · [RU](assets/banner/hero-banner.ru.svg) — generated illustrations,
+      not screenshots.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-esgs-no-effect-claims
+  claim_en: The guide pages about structure state no effect on health, abilities or results and no price; they list titles,
+    counts and file paths only.
+  claim_ru: Страницы руководства о структуре не заявляют эффектов на здоровье, способности или результаты и цен; они перечисляют
+    названия, числа и пути файлов.
+  type: observation
+  polarity: positive
+  scope_en: Absence statement about the pages read.
+  scope_ru: Утверждение об отсутствии в прочитанных страницах.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/guide/MODULES.md:8
+    quote: 15 modules, 52 lessons, counted from the `module.yaml` and `lesson.yaml` files.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

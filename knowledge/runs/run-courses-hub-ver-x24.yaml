@@ -1,0 +1,59 @@
+run_id: run-courses-hub-ver-x24
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/03-kanaly-ida-pingala-sushumna (lesson
+    text)
+  findings_checked: 32
+  passed: 31
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-x24ch-draft-damage
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/03-kanaly-ida-pingala-sushumna/homework
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/04-edinaya-traditsiya (lesson.yaml)
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  promoted_core: 0
+notes: 'Batch x24 (extrasensory course M9: lesson 03 text, its homework, lesson 04 lesson.yaml). 44 findings, 80 quotes, all
+  verbatim at their locators (quote_check: 0 errors). Each quote read in context in the lesson EN text, the RU twin where
+  cited, homework.yaml and homework EN text. Own-text findings that pass are set to proven = the document says this; no outside
+  check of yoga-tradition, nasal-cycle or breathing literature. Study-text findings stay stated. Fidelity: the lesson frames
+  (tradition and model, not proven anatomy; Ida/Pingala not equal to autonomic branches; kundalini not a physiological claim;
+  no forcing; no medical promises; nasal cycle a documented correlate, not proof) and the unsupported items (nasal-cycle facts,
+  arousal-lowering effect, caduceus origin, "every responsible teacher") are recorded as faithfully as the teaching content.
+  Accepted with notes: f-x24ch-model-vs-science-health (the word "only" in "the only effect statement" is slightly strong,
+  since the practicum also speaks of training balance and attention and of logging "calmer and more even"; the lesson does
+  state no health or ability effect for the channel model); f-x24hw-text-damage (the cause "automatic replacement" is the
+  writer inference, the typos themselves are verbatim); f-x24l4-unity-presupposed (reads the title as presenting unity; the
+  file has no further text). The lesson.yaml and homework.yaml carry no draft or published marker, as recorded. Sources are
+  probable or unresolved, not opened; fine at this stage. No personal data, prices, student data or contract terms found (the
+  homework score 100 is a grading maximum). Document records and sources stay as written; core candidates not promoted. Failed
+  reasons — f-x24ch-draft-damage: The claim lists three kinds of damage. Quotes at lines 108 (numbered point without heading)
+  and 129 (truncated sentence fragment where the breath section heading is missing) support two; the third, that the lesson-map
+  diagram is cut short (en.md lines 27-41, dangling nodes and "Handle --> PI"), is not quoted, and the quote at line 66 shows
+  a stray bracket in the table note, not the diagram or the breath heading. The finding says more than its evidence; stays
+  open.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/x24-es-m09-l03-channels.yaml
+  sha256: n/a
+- path: knowledge/findings/x24-es-m09-l03-channels-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x24-es-m09-l04-unified-tradition-yaml.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/x24-es-m09-l03-channels.yaml
+  sha256: n/a
+- path: knowledge/findings/x24-es-m09-l03-channels-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x24-es-m09-l04-unified-tradition-yaml.yaml
+  sha256: n/a

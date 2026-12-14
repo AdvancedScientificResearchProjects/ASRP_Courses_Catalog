@@ -1,0 +1,1853 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-me56-ev-no-verdict
+  claim_en: The evidence page quotes the repository files and passes no verdict of its own; Russian passages are translated
+    and marked.
+  claim_ru: Страница доказательности цитирует файлы репозитория и собственного вердикта не выносит; русские фрагменты переведены
+    и помечены.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/EVIDENCE.md:11
+    quote: The showcase quotes the repository files and passes no verdict of its own.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-boundary
+  claim_en: 'The course''s boundary: the basic course works only with low-voltage circuits on a breadboard; the repository
+    does not name an evidence class.'
+  claim_ru: 'Граница курса: базовый курс работает только с низковольтными схемами на макетной плате; репозиторий не называет
+    класс доказательности.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-lab-safety-file
+    locator: courses/microelectronics/guide/EVIDENCE.md:15
+    quote: The basic course works only with low-voltage circuits on a breadboard.
+    relation: supports
+  - source: microelectronics-lab-safety-file
+    locator: courses/microelectronics/guide/EVIDENCE.md:28
+    quote: The repository does not name an evidence class for the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-source-policy
+  claim_en: 'Source policy of the deep-research folder: academic, official, standards and vendor documentation for technical
+    claims; industry and media sources only for context, marked industry_secondary or media_secondary.'
+  claim_ru: 'Политика источников папки deep-research: академические, официальные, стандартные и вендорские документы для технических
+    утверждений; отраслевые и медийные источники только для контекста, помечены industry_secondary или media_secondary.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-readme
+    locator: courses/microelectronics/guide/EVIDENCE.md:21
+    quote: Use academic, official, standards, and vendor documentation for technical
+    relation: supports
+  - source: microelectronics-deep-research-readme
+    locator: courses/microelectronics/guide/EVIDENCE.md:23
+    quote: chiplets, EUV, fab investment, and packaging trends; those entries are marked
+    relation: supports
+  - source: microelectronics-deep-research-readme
+    locator: courses/microelectronics/guide/EVIDENCE.md:24
+    quote: '`industry_secondary` or `media_secondary` in `sources.yaml`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-is-package
+  claim_en: The research brief lists 10 main findings and is, in the page's words, a research package, not a lesson; so the
+    10 findings are recommendations for teaching, not lesson content that exists.
+  claim_ru: Research brief перечисляет 10 основных выводов и, по словам страницы, является исследовательским пакетом, а не
+    уроком; значит 10 выводов — рекомендации по преподаванию, а не существующее содержание уроков.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:32
+    quote: it is a research package, not a lesson
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Verifier: EVIDENCE.md:32 says the brief ''is a research package, not a lesson''. The clause ''so the 10 findings
+      are recommendations for teaching, not lesson content that exists'' is an inference the page does not state; ''not a
+      lesson'' does not say whether the findings are in lessons. Stays open.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-digital-abstraction
+  claim_en: 'Digital logic should be taught as an abstraction over analog voltages: bits are stable because circuits agree
+    on thresholds, noise margins, timing and loading assumptions.'
+  claim_ru: 'Цифровую логику следует преподавать как абстракцию над аналоговыми напряжениями: биты устойчивы, потому что схемы
+    согласуют пороги, запасы помехоустойчивости, тайминг и нагрузку.'
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:34
+    quote: Digital logic should be taught as an abstraction over analog voltages.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-cmos-centre
+  claim_en: 'CMOS should become the centre of the logic explanation: inverter, PMOS/NMOS pull networks, NAND/NOR, fanout,
+    floating inputs, dynamic power, leakage, decoupling and layout.'
+  claim_ru: 'CMOS должен стать центром объяснения логики: инвертор, подтягивающие сети PMOS/NMOS, NAND/NOR, fanout, плавающие
+    входы, динамическая мощность, утечки, развязка и топология.'
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:38
+    quote: CMOS should become the center of the logic explanation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-timing-thread
+  claim_en: 'Timing deserves its own thread before any FPGA or ASIC work: propagation delay, setup, hold, clock period, skew,
+    metastability, static timing analysis.'
+  claim_ru: 'Тайминг заслуживает отдельной линии до любой работы с FPGA или ASIC: задержка распространения, setup, hold, период
+    такта, перекос, метастабильность, статический анализ.'
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:42
+    quote: Timing deserves its own thread before any FPGA or ASIC work
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-memory-progression
+  claim_en: 'Memory should progress from feedback to hierarchy: RS latch, D latch, flip-flop, register file, SRAM, DRAM, non-volatile
+    memory, cache, memory-mapped peripherals.'
+  claim_ru: 'Память следует вести от обратной связи к иерархии: RS-защёлка, D-защёлка, триггер, регистровый файл, SRAM, DRAM,
+    энергонезависимая память, кэш, периферия, отображённая на память.'
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:46
+    quote: Memory should progress from feedback to hierarchy
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-riscv-anchor
+  claim_en: RISC-V is called the best open anchor for SoC context, because public specifications let the course separate ISA,
+    microarchitecture, RTL, bus/peripheral design and firmware boundary.
+  claim_ru: RISC-V назван лучшим открытым якорем для контекста SoC, так как публичные спецификации позволяют разделить ISA,
+    микроархитектуру, RTL, проектирование шин и периферии и границу с прошивкой.
+  type: opinion
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:50
+    quote: RISC-V is the best open anchor for SoC context
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-eda-flow
+  claim_en: EDA should be taught as a flow (HDL/RTL, testbench, simulation, synthesis, constraints, place-and-route, timing
+    reports, DRC/LVS, PDK, GDS); Yosys, Verilator, OpenROAD and SKY130 are called enough for a teaching flow.
+  claim_ru: EDA следует преподавать как поток (HDL/RTL, testbench, симуляция, синтез, ограничения, place-and-route, отчёты
+    по таймингу, DRC/LVS, PDK, GDS); Yosys, Verilator, OpenROAD и SKY130 названы достаточными для учебного потока.
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:54
+    quote: EDA should be taught as a flow
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-fpga-bridge
+  claim_en: 'FPGA is called the safest practical bridge to ASIC thinking: students practise RTL, simulation, synthesis, constraints
+    and timing closure on FPGA tools, then compare with an ASIC RTL-to-GDS flow.'
+  claim_ru: 'FPGA назван самым безопасным практическим мостом к мышлению ASIC: студенты практикуют RTL, симуляцию, синтез,
+    ограничения и закрытие тайминга на инструментах FPGA и затем сравнивают с потоком RTL-GDS для ASIC.'
+  type: opinion
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:58
+    quote: FPGA is the safest practical bridge to ASIC thinking.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-measurement-limits
+  claim_en: 'Measurement labs should teach limits: a logic analyzer samples digital thresholds, an oscilloscope shows analog
+    edge shape, noise, bandwidth and probe effects, and protocol decoders are aids, not proof.'
+  claim_ru: 'Измерительные практикумы должны учить пределам: логический анализатор выборочно фиксирует цифровые пороги, осциллограф
+    показывает форму фронтов, шум, полосу и влияние щупов, а декодеры протоколов — помощь, а не доказательство.'
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:62
+    quote: Protocol decoders are aids, not proof
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-manufacturing-limit
+  claim_en: Manufacturing content should explain why PDKs and design rules exist, and should not imply that students can fabricate
+    chips locally.
+  claim_ru: Содержание о производстве должно объяснять, зачем нужны PDK и правила проектирования, и не должно подразумевать,
+    что студенты могут изготавливать чипы локально.
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:66
+    quote: It should not imply students can fabricate chips locally
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-brief-context-secondary
+  claim_en: Supply chain, EUV, chiplets and fab investment are useful motivation but secondary context, to be clearly separated
+    from technical fundamentals.
+  claim_ru: Цепочки поставок, EUV, чиплеты и инвестиции в фабрики — полезная мотивация, но вторичный контекст, который нужно
+    чётко отделять от технических основ.
+  type: teaching
+  polarity: positive
+  scope_en: A recommendation in the research brief; the guide page quotes it and cites source-catalogue ids (DR-…) that were
+    not opened.
+  scope_ru: Рекомендация research brief; страница руководства цитирует её и называет id каталога источников (DR-…), которые
+    не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:70
+    quote: they are secondary context and should be clearly separated from technical fundamentals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-expansion-proposed
+  claim_en: 'A proposed expansion path (not implemented, per the page): keep the five-module beginner path; add deepening
+    boxes (CMOS inverter, thresholds, pull-ups, timing, sample rate, decoupling); add an optional advanced module on RTL,
+    simulation, synthesis and timing; another on PDK, layout rules, manufacturing and ASIC/FPGA comparison; keep supply-chain
+    readings as horizon context.'
+  claim_ru: 'Предложенный путь расширения (не внедрён, по словам страницы): сохранить начальный путь из пяти модулей; добавить
+    врезки (инвертор CMOS, пороги, подтяжки, тайминг, частота выборки, развязка); добавить необязательный продвинутый модуль
+    по RTL, симуляции, синтезу и тайминге; ещё один по PDK, правилам топологии, производству и сравнению ASIC/FPGA; оставить
+    чтения о цепочках поставок как контекст горизонта.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:86
+    quote: (a proposal of the research brief, not an implemented change)
+    relation: supports
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:88
+    quote: Keep the existing five-module beginner path.
+    relation: supports
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:90
+    quote: Add an optional advanced module on RTL, simulation, synthesis, and timing.
+    relation: supports
+  - source: microelectronics-deep-research-brief
+    locator: courses/microelectronics/guide/EVIDENCE.md:91
+    quote: Add an optional advanced module on PDK, layout rules, manufacturing, and ASIC/FPGA comparison.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref001-cramming
+  claim_en: The course's reference list names Cramming more components onto integrated circuits (Electronics Magazine) for
+    'History of integrated circuits and of component density', with the caution 'A historical source, not a practical instruction'.
+  claim_ru: Список литературы курса называет Cramming more components onto integrated circuits (Electronics Magazine) для
+    «История интегральных схем и плотности компонентов» с оговоркой «Исторический источник, не практическая инструкция».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/guide/EVIDENCE.md:100
+    quote: History of integrated circuits and of component density
+    relation: supports
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/guide/EVIDENCE.md:100
+    quote: A historical source, not a practical instruction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref002-ion
+  claim_en: The course's reference list names Design of ion-implanted MOSFET's with very small physical dimensions (IEEE Journal
+    of Solid-State Circuits) for 'Scaling/MOSFET context', with the caution 'Advanced level, not for the first practicals'.
+  claim_ru: Список литературы курса называет Design of ion-implanted MOSFET's with very small physical dimensions (IEEE Journal
+    of Solid-State Circuits) для «Контекст масштабирования и MOSFET» с оговоркой «Продвинутый уровень, не для первых практикумов».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/guide/EVIDENCE.md:101
+    quote: Scaling/MOSFET context
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/guide/EVIDENCE.md:101
+    quote: Advanced level, not for the first practicals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref003-intro
+  claim_en: The course's reference list names Introduction to VLSI Systems (Addison-Wesley) for 'VLSI design context', with
+    the caution 'Background only'.
+  claim_ru: Список литературы курса называет Introduction to VLSI Systems (Addison-Wesley) для «Контекст проектирования СБИС»
+    с оговоркой «Только фон».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mead-conway-1980-vlsi
+    locator: courses/microelectronics/guide/EVIDENCE.md:102
+    quote: VLSI design context
+    relation: supports
+  - source: mead-conway-1980-vlsi
+    locator: courses/microelectronics/guide/EVIDENCE.md:102
+    quote: Background only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref004-ne555
+  claim_en: The course's reference list names NE555 Precision Timers (Texas Instruments datasheet) for 'NE555 pinout, timing
+    equations, operating limits', with the caution 'Check the specific revision/manufacturer'.
+  claim_ru: Список литературы курса называет NE555 Precision Timers (Texas Instruments datasheet) для «Распиновка NE555, формулы
+    времени, рабочие пределы» с оговоркой «Проверять конкретную ревизию и производителя».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: micro-ref-004
+    locator: courses/microelectronics/guide/EVIDENCE.md:103
+    quote: NE555 pinout, timing equations, operating limits
+    relation: supports
+  - source: micro-ref-004
+    locator: courses/microelectronics/guide/EVIDENCE.md:103
+    quote: Check the specific revision/manufacturer
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref005-um10204
+  claim_en: The course's reference list names UM10204 I2C-bus specification and user manual (NXP) for 'I2C electrical/protocol
+    reference', with the caution 'Use as the primary source for I2C'.
+  claim_ru: Список литературы курса называет UM10204 I2C-bus specification and user manual (NXP) для «Электрический и протокольный
+    справочник по I2C» с оговоркой «Использовать как первичный источник по I2C».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: micro-ref-005
+    locator: courses/microelectronics/guide/EVIDENCE.md:104
+    quote: I2C electrical/protocol reference
+    relation: supports
+  - source: micro-ref-005
+    locator: courses/microelectronics/guide/EVIDENCE.md:104
+    quote: Use as the primary source for I2C
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref006-sn74hc00
+  claim_en: The course's reference list names SN74HC00 Quadruple 2-Input Positive-NAND Gates (Texas Instruments datasheet)
+    for 'CMOS logic levels and NAND gate reference', with the caution 'Levels depend on VCC and family'.
+  claim_ru: Список литературы курса называет SN74HC00 Quadruple 2-Input Positive-NAND Gates (Texas Instruments datasheet)
+    для «Уровни CMOS-логики и справочник по вентилю NAND» с оговоркой «Уровни зависят от VCC и семейства».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/guide/EVIDENCE.md:105
+    quote: CMOS logic levels and NAND gate reference
+    relation: supports
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/guide/EVIDENCE.md:105
+    quote: Levels depend on VCC and family
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref007-saleae
+  claim_en: The course's reference list names Saleae Logic documentation (Saleae) for 'Logic analyzer workflow and protocol
+    decoding', with the caution 'Vendor-specific UI'.
+  claim_ru: Список литературы курса называет Saleae Logic documentation (Saleae) для «Работа с логическим анализатором и декодирование
+    протоколов» с оговоркой «Интерфейс зависит от вендора».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-ref-007-saleae-docs
+    locator: courses/microelectronics/guide/EVIDENCE.md:106
+    quote: Logic analyzer workflow and protocol decoding
+    relation: supports
+  - source: microelectronics-ref-007-saleae-docs
+    locator: courses/microelectronics/guide/EVIDENCE.md:106
+    quote: Vendor-specific UI
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref008-mt101
+  claim_en: The course's reference list names MT-101 Decoupling Techniques (Analog Devices) for 'Decoupling and measurement
+    habits', with the caution 'Advanced details simplify for beginners'.
+  claim_ru: Список литературы курса называет MT-101 Decoupling Techniques (Analog Devices) для «Развязка питания и привычки
+    измерений» с оговоркой «Продвинутые детали упрощаются для начинающих».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: micro-ref-008
+    locator: courses/microelectronics/guide/EVIDENCE.md:107
+    quote: Decoupling and measurement habits
+    relation: supports
+  - source: micro-ref-008
+    locator: courses/microelectronics/guide/EVIDENCE.md:107
+    quote: Advanced details simplify for beginners
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref009-jesd625
+  claim_en: The course's reference list names JESD625 ESD handling guidance (JEDEC) for 'ESD handling frame', with the caution
+    'Some docs may require account/access'.
+  claim_ru: Список литературы курса называет JESD625 ESD handling guidance (JEDEC) для «Рамка обращения с ESD» с оговоркой
+    «Некоторые документы могут требовать аккаунта или доступа».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jedec-jesd625
+    locator: courses/microelectronics/guide/EVIDENCE.md:108
+    quote: ESD handling frame
+    relation: supports
+  - source: jedec-jesd625
+    locator: courses/microelectronics/guide/EVIDENCE.md:108
+    quote: Some docs may require account/access
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-ref010-art
+  claim_en: The course's reference list names The Art of Electronics (Cambridge University Press) for 'Engineering background
+    and intuition', with the caution 'Secondary source'.
+  claim_ru: Список литературы курса называет The Art of Electronics (Cambridge University Press) для «Инженерный фон и интуиция»
+    с оговоркой «Вторичный источник».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-ref-010-art-of-electronics
+    locator: courses/microelectronics/guide/EVIDENCE.md:109
+    quote: Engineering background and intuition
+    relation: supports
+  - source: microelectronics-ref-010-art-of-electronics
+    locator: courses/microelectronics/guide/EVIDENCE.md:109
+    quote: Secondary source
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-reference-registry
+  claim_en: The reference list has 10 entries (2 book, 2 datasheet, 2 paper, 2 standard, 1 app-note, 1 docs); the catalogue
+    knowledge/deep-research/sources.yaml declares 32 sources, 1 of them a media_article.
+  claim_ru: В списке литературы 10 записей (2 книги, 2 даташита, 2 статьи, 2 стандарта, 1 app-note, 1 docs); каталог knowledge/deep-research/sources.yaml
+    декларирует 32 источника, один из них media_article.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-references-tsv-me56
+    locator: courses/microelectronics/guide/EVIDENCE.md:96
+    quote: '10 entries (types as the file labels them: 2 book, 2 datasheet, 2 paper, 2 standard, 1 app-note, 1 docs)'
+    relation: supports
+  - source: microelectronics-deep-research-sources-yaml
+    locator: courses/microelectronics/guide/EVIDENCE.md:113
+    quote: 'declares `source_count: 32` and lists 32 entries'
+    relation: supports
+  - source: microelectronics-deep-research-sources-yaml
+    locator: courses/microelectronics/guide/EVIDENCE.md:113
+    quote: 1 media_article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-ev-own-gaps
+  claim_en: The course lists its own gaps in an open-questions file; the guide gives all of them on a separate page.
+  claim_ru: Курс сам перечисляет свои пробелы в файле открытых вопросов; руководство приводит их все на отдельной странице.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-open-questions
+    locator: courses/microelectronics/guide/EVIDENCE.md:124
+    quote: The course lists its own gaps in `knowledge/deep-research/open-questions.md`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-layers
+  claim_en: 'Source layers: modules (published structure), knowledge, source-materials map, research layer, two documents
+    submodules and a CLI submodule; the .gitmodules file has three entries.'
+  claim_ru: 'Слои источников: modules (опубликованная структура), knowledge, карта source-materials, слой research, два субмодуля
+    документов и субмодуль CLI; в .gitmodules три записи.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/SOURCES.md:15
+    quote: 'Published course structure: modules and lessons.'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/SOURCES.md:29
+    quote: '(three entries: `knowledge/arcanum12th-documents`, `knowledge/asrp.media-documents`, `clis/arcanum12th-cli`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-map-counts
+  claim_en: 'The course source map has 9 rows: 7 school materials and 2 media materials; every row has use and caution notes.'
+  claim_ru: 'Карта источников курса содержит 9 строк: 7 материалов школы и 2 материала медиа; в каждой строке есть пометки
+    use и caution.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:33
+    quote: 'maps source, module and risk: 9 rows; by layer: media 2, school 7.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-map-cautions
+  claim_en: 'Cautions in the source map: the main school material must be checked against safety; the bit model must not be
+    mixed with physical levels without explanation; the RS latch needs a demonstration of the invalid state; I2C needs open-drain
+    and supply levels explained; the QNX autopilot material is too advanced and only a horizon; the Dubna reverse-engineering
+    media piece must not be used as a technical source.'
+  claim_ru: 'Оговорки карты источников: главный материал школы сверять с безопасностью; модель бита не смешивать с физическими
+    уровнями без объяснения; для RS-защёлки нужна демонстрация недопустимого состояния; для I2C объяснить open-drain и уровни
+    питания; материал о QNX слишком сложен и годится лишь как горизонт; медиа-материал о Дубне нельзя использовать как технический
+    источник.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:37
+    quote: Check practicals against safety
+    relation: supports
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:38
+    quote: Do not mix the bit model with physical levels without explanation
+    relation: supports
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:39
+    quote: Metastability/invalid state needs a demonstration, at least conceptual
+    relation: supports
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:41
+    quote: Be sure to explain open-drain/open-collector and supply levels
+    relation: supports
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:42
+    quote: Too advanced for a basic course; only as a horizon
+    relation: supports
+  - source: microelectronics-source-map-tsv
+    locator: courses/microelectronics/guide/SOURCES.md:44
+    quote: Do not use as a technical source
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-001
+  claim_en: The source map lists the school material 'Electronics and Microelectronics' (SCHOOL-001) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «Electronics and Microelectronics» (SCHOOL-001) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-001
+    locator: courses/microelectronics/guide/SOURCES.md:37
+    quote: Electronics and Microelectronics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-002
+  claim_en: The source map lists the school material 'Bits and Bytes Demystified' (SCHOOL-002) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «Bits and Bytes Demystified» (SCHOOL-002) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-002
+    locator: courses/microelectronics/guide/SOURCES.md:38
+    quote: Bits and Bytes Demystified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-003
+  claim_en: The source map lists the school material 'RS Latch Explained' (SCHOOL-003) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «RS Latch Explained» (SCHOOL-003) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-003
+    locator: courses/microelectronics/guide/SOURCES.md:39
+    quote: RS Latch Explained
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-004
+  claim_en: The source map lists the school material 'Communication Protocols' (SCHOOL-004) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «Communication Protocols» (SCHOOL-004) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-004
+    locator: courses/microelectronics/guide/SOURCES.md:40
+    quote: Communication Protocols
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-005
+  claim_en: The source map lists the school material 'Understanding the I2C Bus' (SCHOOL-005) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «Understanding the I2C Bus» (SCHOOL-005) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-005
+    locator: courses/microelectronics/guide/SOURCES.md:41
+    quote: Understanding the I2C Bus
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-006
+  claim_en: The source map lists the school material 'Profiling Autopilot Systems on QNX' (SCHOOL-006) as a source for the
+    course.
+  claim_ru: Карта источников указывает материал школы «Profiling Autopilot Systems on QNX» (SCHOOL-006) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-006
+    locator: courses/microelectronics/guide/SOURCES.md:42
+    quote: Profiling Autopilot Systems on QNX
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-school-007
+  claim_en: The source map lists the school material 'TRON Japan 1980s' (SCHOOL-007) as a source for the course.
+  claim_ru: Карта источников указывает материал школы «TRON Japan 1980s» (SCHOOL-007) как источник курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-school-007
+    locator: courses/microelectronics/guide/SOURCES.md:43
+    quote: TRON Japan 1980s
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-media-001
+  claim_en: The source map lists the ASRP.media material 'Dubna Area S4 reverse engineering' (MEDIA-001) as low-priority context.
+  claim_ru: Карта источников указывает материал ASRP.media «Dubna Area S4 reverse engineering» (MEDIA-001) как контекст низкого
+    приоритета.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-media-001
+    locator: courses/microelectronics/guide/SOURCES.md:44
+    quote: Dubna Area S4 reverse engineering
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-media-002
+  claim_en: The source map lists the ASRP.media material 'You have - match' (MEDIA-002) as low-priority context.
+  claim_ru: Карта источников указывает материал ASRP.media «You have - match» (MEDIA-002) как контекст низкого приоритета.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-map-media-002
+    locator: courses/microelectronics/guide/SOURCES.md:45
+    quote: You have - match
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-architecture-gates
+  claim_en: The repository architecture (as drawn in .asrp/architecture.md) has quality gates between the knowledge layer
+    and the modules, and an agent whose knowledge passes safety and evidence gates into modules.
+  claim_ru: Архитектура репозитория (по рисунку в .asrp/architecture.md) имеет проверочные ворота между слоем знаний и модулями
+    и агента, чьи знания проходят ворота безопасности и доказательности в модули.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-asrp-architecture-me56
+    locator: courses/microelectronics/guide/SOURCES.md:53
+    quote: with Quality gates between the knowledge layer and the modules
+    relation: supports
+  - source: microelectronics-asrp-architecture-me56
+    locator: courses/microelectronics/guide/SOURCES.md:61
+    quote: knowledge passes safety and evidence gates into modules
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-src-workflow-not-run
+  claim_en: The page says nothing in the repository shows that the publishing workflow has been run (all remote_id fields
+    empty); arcanum.yaml sets non-destructive mode.
+  claim_ru: Страница говорит, что ничто в репозитории не показывает запуска процесса публикации (все remote_id пусты); arcanum.yaml
+    задаёт режим non-destructive.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/SOURCES.md:79
+    quote: 'Nothing in this repository shows that the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/SOURCES.md:79
+    quote: '`arcanum.yaml` sets `mode: non-destructive`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

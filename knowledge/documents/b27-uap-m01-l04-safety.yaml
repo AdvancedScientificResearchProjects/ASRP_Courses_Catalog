@@ -1,0 +1,102 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b27-uap-m01-l04-safety
+  path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/04-safety-legal-and-export-control
+  author_en: null
+  series:
+    id: uap-reverse-engineering-lessons
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP Reverse Engineering, Module 01 lesson 04: Safety, Legal and Export-Control Boundary (content.md and lesson.yaml,
+    grouped as one lesson)'
+  title_ru: 'Курс «Реверс-инжиниринг UAP», модуль 01, урок 04: безопасность, право и экспортный контроль (content.md и lesson.yaml,
+    сгруппированы в один урок)'
+  genre: course-fragment
+  topic: uap-course
+  thesis_en: 'A draft lesson that states the course''s safety, legal and privacy limits flatly: five lab tiers H0-H4 (H3 gets
+    no procedure, H4 is refused), export control taught about but never circumvented, no witness or student personal data,
+    with H0 paper work as the course''s default and success criterion.'
+  thesis_ru: 'Черновой урок, который прямо формулирует границы курса по безопасности, праву и приватности: пять уровней лабораторий
+    H0–H4 (для H3 нет процедуры, H4 — отказ), экспортный контроль изучается, но не обходится, персональных данных свидетелей
+    и студентов нет; работа на бумаге H0 — норма и критерий успеха курса.'
+  rests_on:
+  - finding: f-uapsafe-goal
+    relation: supports
+  - finding: f-uapsafe-draft-status
+    relation: qualifies
+  - finding: f-uapsafe-flat-not-hedged
+    relation: supports
+  - finding: f-uapsafe-h3-no-procedure
+    relation: supports
+  - finding: f-uapsafe-h4-refuse
+    relation: supports
+  - finding: f-uapsafe-export-publish-rule
+    relation: supports
+  - finding: f-uapsafe-pii-rules
+    relation: supports
+  - finding: f-uapsafe-contested-transparency
+    relation: supports
+  - finding: f-uapsafe-success-criterion
+    relation: supports
+  - finding: f-uapsafe-evidence-first-harm-reduction
+    relation: qualifies
+  source_base_en: 'Own course text. The lesson leans on three named references (the course''s safety file, ITAR/EAR public
+    texts, the ASRP memory policy), one unnamed ''radiation-safety references'' and standard physics worked in the text; none
+    was opened. The X-ray threshold and the Wassenaar participant count are stated with their limits or without sources. No
+    outside study is cited. The lesson is a boundary document: it makes no claim about effects on health, abilities or results
+    beyond safety hazards of equipment and a short claim that evidence-first discipline reduces harm to the field. Marked
+    draft, critic review pending. No price, no student data.'
+  source_base_ru: 'Собственный текст курса. Урок опирается на три названных справочника (файл безопасности курса, публичные
+    тексты ITAR/EAR, политика памяти ASRP), один безымянный «справочники по радиационной безопасности» и стандартную физику,
+    разобранную в тексте; ничто не открывалось. Порог рентгена и число участников Вассенара приведены с оговорками или без
+    источников. Внешних исследований не цитируется. Урок — документ о границах: он не заявляет эффектов на здоровье, способности
+    или результаты, кроме опасностей оборудования и короткого тезиса, что дисциплина доказательств снижает вред для области.
+    Помечен черновиком, критическая проверка в ожидании. Цен и данных студентов нет.'
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/01-eo-ir-radar-ads-b-astronomy-i-pogodnyy-kontekst
+    relation: cites
+    note_en: The module 02 lesson points back to this lesson for k-anonymity and export limits.
+    note_ru: Урок модуля 02 отсылает к этому уроку за k-анонимностью и экспортными ограничениями.
+    evidence: thematic
+  - document: courses/uap-reverse-engineering/modules
+    relation: part_of_series
+    note_en: Lesson 04 of module 01; navigation links L03 before and module 02 after (content.md:2).
+    note_ru: Урок 04 модуля 01; навигация ведёт к L03 и модулю 02 (content.md:2).
+    evidence: content.md:2
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-uapsafe-frame-no-origin
+    note_en: The sibling UAP study calls its own results descriptive and not validation; the lesson likewise refuses to assert
+      origin.
+    note_ru: Родственное исследование UAP называет свои результаты описательными, а не валидацией; урок так же отказывается
+      утверждать происхождение.
+  links_other_hubs:
+  - target: 'course: Embedded Systems Programming'
+    relation: mentions
+    note_en: Named as background for the safety-security case (content.md:15).
+    note_ru: Назван как база для safety-security case (content.md:15).
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: part_of
+    note_en: The course this lesson belongs to.
+    note_ru: Курс, которому принадлежит урок.
+  open_questions_en:
+  - Is the course's safety file (knowledge/safety/uap-reverse-engineering-safety.md) consistent with this lesson's tiers?
+  - Are the ITAR/EAR section ranges and the Wassenaar count of 42 states accurate as of today?
+  - What is the unnamed 'radiation-safety references, grade B' source for the 10-20 kV X-ray range?
+  open_questions_ru:
+  - Согласуется ли файл безопасности курса (knowledge/safety/uap-reverse-engineering-safety.md) с уровнями этого урока?
+  - Точны ли диапазоны разделов ITAR/EAR и число 42 государств Вассенара на сегодня?
+  - Что за безымянные «справочники по радиационной безопасности, класс B» стоят за диапазоном рентгена 10–20 кВ?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/uap-reverse-engineering/modules/01-evidence-safety-frame -> courses/uap-reverse-engineering/modules
+      (the document record that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b27

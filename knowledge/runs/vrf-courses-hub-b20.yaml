@@ -1,0 +1,37 @@
+run_id: vrf-courses-hub-b20
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- {path: courses/uap-reverse-engineering/knowledge/claims/chrono.yaml, findings_checked: 19, passed: 18, failed: 1, failed_ids: [f-chrono-0020-ctc], promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/claims/gov.yaml, findings_checked: 11, passed: 11, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/deep-research/open-questions.md, findings_checked: 9, passed: 9, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/deep-research/README.md, findings_checked: 8, passed: 8, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/deep-research/research-brief.md, findings_checked: 16, passed: 16, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/deep-research/school-context.md, findings_checked: 12, passed: 12, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/case-studies/element-115-moscovium-science.md, findings_checked: 20, passed: 20, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/case-studies/gershtein-archive-source-criticism.md, findings_checked: 16, passed: 16, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/case-studies/hessdalen-nimitz-sensor-cases.md, findings_checked: 14, passed: 14, failed: 0, promoted_core: 0}
+- {path: courses/uap-reverse-engineering/knowledge/course-design/mit-ocw-adaptation.md, findings_checked: 7, passed: 7, failed: 0, promoted_core: 0}
+notes: 'Totals 132 checked, 131 passed, 1 failed. Failed f-chrono-0020-ctc: the claim says the status is "a math result,
+  not engineering", but chrono.yaml:61 has status PLANNIBLE (sic) and that phrase is only the trailing comment; it stays open
+  (no rescue rewording). own-text findings that pass are proven (the document says this); study-text stay stated. Passed with
+  thin evidence (true of the file but the quote covers only part): f-chrono-modules (M6-L22 is at line 72), f-oq-purpose (group
+  headings are not quoted), f-sc-study-layer (line 28 not quoted), f-gov-purpose (quote sits on line 3, locator says 4). Not
+  promoted to core (K12 fields not filled); candidates: f-chrono-0001-grade-d, f-chrono-0001-untestable, f-chrono-0001-kill,
+  f-chrono-0010-null, f-chrono-0010-inconsistency, f-gov-0001-load-bearing, f-gov-0004-limit, f-rb-frame, f-rb-dossier-contents,
+  f-rb-unresolved, f-el115-fste-unconfirmed, f-el115-22-orders, f-gersh-models-as-generators, f-hn-no-verdict, f-ocw-ecp-useful.
+  Even-handed: the corner records both well-hedged statements (grades, null, kill condition, open questions) and unsupported
+  ones (null B grade with no named study, ECP usefulness with no cited result). No personal data, prices, contract terms or
+  student data recorded. Seen in source (not recorded): a local absolute user path in deep-research/school-context.md:5; a named
+  creator in the file headers of claims/*.yaml. Documents record links_internal with course-relative paths, which quote_check
+  flags only as no-such-document (same as earlier batches). Cross-file note: README.md says sources.yaml holds 38 URLs while
+  gov.yaml says its harvest fetched 84 records; not an error of either record, worth a later look. Link verification (documents
+  and sources parts) was not done: document records stay semantic pending.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- {path: knowledge/findings/b20-*.yaml, sha256: n/a}
+outputs:
+- {path: knowledge/findings/b20-*.yaml, sha256: n/a}

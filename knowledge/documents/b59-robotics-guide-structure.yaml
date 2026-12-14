@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-rob-guide-structure
+  path: courses/robotics/guide
+  title_en: 'Robotics course guide: structure pages (guide index, course map, modules and lessons, figures)'
+  title_ru: 'Руководство по курсу робототехники: страницы структуры (индекс, карта курса, модули и уроки, рисунки)'
+  genre: reference
+  topic: robotics-course
+  thesis_en: 'Four showcase pages map the course: 5 modules of 2 lessons each, no lesson published (all remote_id empty),
+    lesson texts in Russian, lengths from 36 to 98 lines, the same five headings in every lesson, and a count of which reference
+    ids each lesson names; the pages count and list but do not judge lesson quality.'
+  thesis_ru: 'Четыре страницы витрины описывают курс: 5 модулей по 2 урока, ни один урок не опубликован (все remote_id пусты),
+    тексты уроков на русском, длина от 36 до 98 строк, одинаковые пять заголовков в каждом уроке и подсчёт идентификаторов
+    литературы в каждом уроке; страницы считают и перечисляют, но качество уроков не оценивают.'
+  rests_on:
+  - finding: f-rob-str-five-by-two
+    relation: supports
+  - finding: f-rob-str-lesson-list
+    relation: supports
+  - finding: f-rob-str-remote-empty
+    relation: supports
+  - finding: f-rob-str-lesson-lengths
+    relation: supports
+  - finding: f-rob-str-same-headings
+    relation: supports
+  - finding: f-rob-str-ref-caveat
+    relation: qualifies
+  - finding: f-rob-str-descriptions-templated
+    relation: qualifies
+  - finding: f-rob-str-no-data-charts
+    relation: supports
+  source_base_en: 'The pages are generated from the course''s module.yaml and lesson.yaml files and from reference ids found
+    in lesson texts; they cite no outside work. Strength: counts are exact and the pages admit what they do not check (whether
+    lessons reproduce sources correctly, content of submodules). Limit: lesson texts are not summarised, so what each lesson
+    teaches, and whether the shorter lessons are complete or drafts, is not shown. No health, ability or result claim and
+    no price appear.'
+  source_base_ru: 'Страницы сгенерированы из module.yaml и lesson.yaml курса и из идентификаторов литературы, найденных в
+    текстах уроков; внешних работ они не цитируют. Сильная сторона: подсчёты точны, и страницы признают, что не проверяют
+    (воспроизводят ли уроки источники верно, содержимое субмодулей). Предел: тексты уроков не пересказаны, поэтому не видно,
+    чему учит каждый урок и завершены ли короткие уроки или это черновики. Утверждений о здоровье, способностях или результате
+    и цен нет.'
+  author_en: null
+  series:
+    id: robotics-course-showcase
+    part: 2
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/robotics
+    relation: part_of_series
+    note_en: Detail pages behind the front-page passport; the passport repeats the module and lesson tables.
+    note_ru: Страницы подробностей за паспортом на первой странице; паспорт повторяет таблицы модулей и уроков.
+    evidence: courses/robotics/guide/README.md:3
+  links_research: []
+  links_other_hubs:
+  - target: 'platform: Arcanum12th'
+    relation: part_of
+    note_en: remote_id fields are the platform's identifiers; all are empty.
+    note_ru: Поля remote_id — идентификаторы платформы; все пусты.
+  open_questions_en:
+  - Are the short lessons (36 and 43 lines) complete or still outlines? Only line counts are shown, and the course record
+    course.yaml carries draft status.
+  - Lesson descriptions repeat the titles; a human should decide whether authored descriptions are wanted.
+  - No research-catalog thesis covers robotics; no research link was recorded.
+  open_questions_ru:
+  - Завершены ли короткие уроки (36 и 43 строки) или это пока наброски? Показаны только числа строк, а запись курса course.yaml
+    имеет статус draft.
+  - Описания уроков повторяют названия; человеку решить, нужны ли авторские описания.
+  - Ни один тезис каталога исследований не касается робототехники; связей с исследованиями не записано.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal to courses/robotics/guide dropped: it is inside this record''s own path.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

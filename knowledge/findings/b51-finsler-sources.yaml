@@ -1,0 +1,736 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-fin-src-count
+  claim_en: The guide says the course reference list file holds 18 entries, each with a URL, a use and a caution column, and
+    that the showcase has not checked the sources themselves.
+  claim_ru: Гид сообщает, что файл списка литературы курса содержит 18 позиций, у каждой есть URL, назначение и предостережение,
+    и что витрина сами источники не проверяла.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:33
+    quote: holds <!--n:n_refs-->18<!--/n--> entries.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:33
+    quote: The showcase has not checked the sources themselves.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-types
+  claim_en: The 18 references are labelled by the repository as 3 textbooks, 3 peer-reviewed papers, 3 reference articles,
+    2 monographs, 2 preprints, 2 survey chapters, 1 survey, 1 survey preprint and 1 edited volume.
+  claim_ru: Репозиторий метит 18 ссылок как 3 учебника, 3 рецензируемые статьи, 3 справочные статьи, 2 монографии, 2 препринта,
+    2 обзорные главы, 1 обзор, 1 обзорный препринт и 1 редактированный том.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:56
+    quote: 'Types as the file labels them: 3 textbook, 3 peer_reviewed_paper, 3 reference_article, 2 monograph, 2 preprint,
+      2 survey_chapter, 1 survey, 1 survey_preprint, 1 edited_volume.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-catalog-count-mismatch
+  claim_en: The guide gives the reference list as 18 entries and calls sources.yaml the machine-readable catalog, but sources.yaml
+    in the deep-research layer holds 27 entries (counted by this run, including the platform page, the local tooling note
+    and the school hub); the two lists are not the same size. This may simply be a broader catalog, which the guide does not
+    say.
+  claim_ru: Гид указывает список литературы из 18 позиций и называет sources.yaml машиночитаемым каталогом, но sources.yaml
+    в слое deep research содержит 27 записей (подсчёт этого прогона, включая страницу платформы, заметку о локальных инструментах
+    и хаб школы); списки разного размера. Возможно, каталог просто шире, но гид этого не говорит.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Count made by this run on the file; the nine extra entries are research follow-ups (heat flow, interpolation,
+    spacetimes) and context pointers.
+  scope_ru: Подсчёт сделан этим прогоном; девять лишних записей это исследовательские продолжения (тепловой поток, интерполяция,
+    пространства-времена) и указатели контекста.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:33
+    quote: holds <!--n:n_refs-->18<!--/n--> entries.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:56
+    quote: The machine-readable catalog is [`knowledge/deep-research/sources.yaml`]
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:277
+    quote: '- id: FIN-ASRP-DOCS-HUB'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-layers
+  claim_en: The source layers are course metadata, published modules, a knowledge folder (safety, source map, research layer),
+    school materials, scientific research and deep-research context, plus two document submodules and a CLI submodule.
+  claim_ru: 'Слои источников: метаданные курса, опубликованные модули, папка knowledge (безопасность, карта источников, исследовательский
+    слой), школьные материалы, научные работы и контекст deep research, плюс два подмодуля документов и подмодуль CLI.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:23
+    quote: Safety, source map, research/reference layer.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:25
+    quote: Scientific publications, monographs, lecture notes and technical references.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:26
+    quote: Extended research/media/school context for developing lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-media-layer
+  claim_en: Of the media layer the source-materials README says to use it only for language and orientation, not as proof.
+  claim_ru: О медиаслое README материалов источников говорит использовать его только для языка и ориентации, не как доказательство.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:62
+    quote: Use only for language and orientation, not proof.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-source-map-caution
+  claim_en: 'The two-row source map attaches a caution to the research layer: verify notation and theorem assumptions before
+    teaching.'
+  claim_ru: 'Карта источников из двух строк прикладывает к исследовательскому слою предостережение: проверить нотацию и предположения
+    теорем перед преподаванием.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:60
+    quote: Verify notation and theorem assumptions before teaching
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-antonelli-caution
+  claim_en: For the monograph on sprays and Finsler spaces with applications in physics and biology, the catalogue cautions
+    that its applications need modern verification before course claims; the course does not take the biology or physics applications
+    as established.
+  claim_ru: Для монографии о спреях и пространствах Финслера с приложениями в физике и биологии каталог предостерегает, что
+    её приложения нужно современно проверить до заявлений курса; курс не принимает приложения в биологии и физике как установленные.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-antonelli-1993
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:52
+    quote: 'title: The Theory of Sprays and Finsler Spaces with Applications in Physics and Biology'
+    relation: supports
+  - source: fin-antonelli-1993
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:59
+    quote: 'caution: Applications need modern verification before course claims.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-randers-caution
+  claim_en: The 1941 Randers paper is listed as the original source of the Randers metric with a caution that its physics
+    framing is historical and must not be presented as current consensus.
+  claim_ru: Работа Рандерса 1941 года указана как первоисточник метрики Рандерса с предостережением, что её физическая рамка
+    историческая и не должна подаваться как нынешний консенсус.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-randers-1941
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:140
+    quote: 'use: Original Randers metric source and historical bridge to asymmetric metrics.'
+    relation: supports
+  - source: fin-randers-1941
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:141
+    quote: 'caution: Physics framing is historical; do not present as current physical consensus.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-spacetime-caution
+  claim_en: 'Finsler spacetime papers are listed with cautions: treat as specialised theoretical physics, not an established
+    replacement for general relativity, and with an explicit epistemic boundary in lessons.'
+  claim_ru: 'Работы о пространстве-времени Финслера указаны с предостережениями: считать специализированной теоретической
+    физикой, не установленной заменой общей теории относительности, и с явной эпистемической границей в уроках.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-pfeifer-wohlfarth-2012-spacetimes
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:230
+    quote: 'caution: Treat as specialized theoretical physics, not established replacement for general relativity.'
+    relation: supports
+  - source: fin-pfeifer-wohlfarth-2012-spacetimes
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:240
+    quote: 'caution: Requires explicit epistemic boundary in lessons.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-reference-cautions
+  claim_en: 'The three online reference articles carry cautions: Scholarpedia as orientation not sole proof source, nLab as
+    a community reference to verify against textbooks, the Encyclopedia of Mathematics as possibly terse and outdated.'
+  claim_ru: 'Три онлайн-справочные статьи снабжены предостережениями: Scholarpedia как ориентир, не единственный источник
+    доказательств; nLab как общественный справочник для сверки с учебниками; Энциклопедия математики как возможно краткая
+    и устаревшая.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-reference-articles
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:113
+    quote: 'caution: Use as orientation, not as sole proof source.'
+    relation: supports
+  - source: fin-reference-articles
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:123
+    quote: 'caution: Community reference; verify against textbooks.'
+    relation: supports
+  - source: fin-reference-articles
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:132
+    quote: 'caution: May be terse and outdated; pair with modern sources.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-textbook-cautions
+  claim_en: 'Textbook entries carry use cautions: cite and paraphrase the copyrighted textbook, use exact notation carefully
+    because conventions vary, and use textbooks rather than the Chern survey for formal definitions and proofs.'
+  claim_ru: 'У записей об учебниках есть предостережения по использованию: цитировать и пересказывать учебник, защищённый
+    авторским правом; аккуратно с нотацией, так как соглашения различаются; для формальных определений и доказательств брать
+    учебники, а не обзор Черна.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-textbooks
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:15
+    quote: 'caution: Survey language; use textbooks for formal definitions and proofs.'
+    relation: supports
+  - source: fin-textbooks
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:27
+    quote: 'caution: Copyrighted textbook; cite and paraphrase, do not reproduce chapters.'
+    relation: supports
+  - source: fin-textbooks
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:38
+    quote: 'caution: Use exact notation carefully because conventions vary across authors.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-advanced-cautions
+  claim_en: 'Research-level entries are marked as not for elementary compression or as advanced extensions: the Ohta survey
+    and the Javaloyes-Sanchez definition papers.'
+  claim_ru: 'Записи исследовательского уровня помечены как не подлежащие сжатию в элементарные уроки или как продвинутые расширения:
+    обзор Оты и работы Хавалойеса-Санчеса об определении.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: fin-advanced-research-papers
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:170
+    quote: 'caution: Use to mark advanced generalizations; beginner course should start with standard positive-definite Finsler
+      metrics.'
+    relation: supports
+  - source: fin-advanced-research-papers
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:190
+    quote: 'caution: Research-level; avoid compressing into elementary lessons.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-platform-pointer
+  claim_en: The catalogue records that the public platform page did not expose lesson content during setup and is to be used
+    only as an identity or source pointer.
+  claim_ru: Каталог фиксирует, что публичная страница платформы при настройке не показывала содержимого уроков и должна использоваться
+    только как указатель идентичности или источника.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:263
+    quote: 'caution: Public page did not expose lesson content during setup; use only as identity/source pointer.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-no-finsler-school-lesson
+  claim_en: The catalogue records that no direct Finsler-specific lesson was found in the school documents hub during an initial
+    local search, and that CourseKit is a tooling source, not mathematical evidence.
+  claim_ru: Каталог фиксирует, что при первичном локальном поиске в хабе школьных документов не найдено прямого урока по Финслеру,
+    а CourseKit это инструментальный источник, не математическое доказательство.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:285
+    quote: 'caution: No direct Finsler-specific lesson was found during initial local search.'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:276
+    quote: 'caution: Tooling source, not mathematical evidence.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-generated-date
+  claim_en: The machine-readable catalogue was generated on 2026-06-28 for the deep research of the course.
+  claim_ru: Машиночитаемый каталог сформирован 2026-06-28 для deep research курса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/knowledge/deep-research/sources.yaml:3
+    quote: 'generated_at: ''2026-06-28'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-src-list-unchecked
+  claim_en: 'The guide leaves the reference list unchecked: it prints the entries as the file gives them and does not verify
+    the sources.'
+  claim_ru: 'Гид оставляет список литературы непроверенным: печатает записи как в файле и источники не проверяет.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/SOURCES.md:33
+    quote: the table shows ID, type, year and title as the file gives them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51

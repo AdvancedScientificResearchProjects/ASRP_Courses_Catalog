@@ -1,0 +1,357 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-m06-goal
+  claim_en: 'Stated purpose: QNX serves as a microkernel reference point, to study how architecture changes when most services
+    live outside the kernel and communicate by explicit messages.'
+  claim_ru: 'Заявленная цель: QNX служит эталоном микроядра, чтобы изучить, как меняется архитектура, когда большинство сервисов
+    живёт вне ядра и общается явными сообщениями.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b49-m06-qnx-named
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:5
+    quote: This module gives students a serious microkernel reference point. QNX is used
+    relation: supports
+  - source: b49-m06-qnx-named
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:7
+    quote: communicate by explicit messages.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-relevance-claim
+  claim_en: 'Claim of relevance, uncited: the microkernel case is said to be central for automotive, industrial, medical,
+    robotics and autonomous systems where fault containment and trace evidence matter.'
+  claim_ru: 'Утверждение о значимости без ссылок: микроядерный кейс назван центральным для автомобильных, промышленных, медицинских,
+    робототехнических и автономных систем, где важны изоляция отказов и трассировка.'
+  type: opinion
+  polarity: positive
+  scope_en: Concerns the relevance of the topic to industries, not a measured result.
+  scope_ru: Касается значимости темы для отраслей, а не измеренного результата.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:8
+    quote: medical, robotics and autonomous systems where fault containment and trace
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-core-questions
+  claim_en: Five core questions frame the module (kernel versus user space, effect of synchronous IPC on latency and failure
+    propagation, resource managers as drivers, what trace data shows that logs cannot, when a microkernel helps a safety case
+    or adds complexity).
+  claim_ru: Модуль задают пять вопросов (что в ядре, а что в пространстве пользователя; влияние синхронного IPC на задержку
+    и распространение отказов; resource managers как драйверы; что показывает трассировка, чего не показывают логи; когда
+    микроядро помогает safety case, а когда усложняет).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:17
+    quote: '- When does a microkernel help a safety case, and when does it add complexity?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-required-output
+  claim_en: 'Required output: a QNX architecture memo (decomposition, message flow with blocking points, priority and timeout
+    policy, fault containment argument, trace plan, comparison with FreeRTOS/Zephyr/Linux).'
+  claim_ru: 'Обязательный результат: архитектурная записка по QNX (декомпозиция, поток сообщений с точками блокировки, политика
+    приоритетов и тайм-аутов, аргумент об изоляции отказов, план трассировки, сравнение с FreeRTOS/Zephyr/Linux).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:21
+    quote: 'Students produce a QNX architecture memo:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:28
+    quote: '- comparison against FreeRTOS/Zephyr/Linux design.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-completion
+  claim_en: 'Completion standard names costs as well as benefits: the student must explain IPC overhead, blocking chains,
+    driver placement, service restart and observability, not only advantages. Intended outcome only.'
+  claim_ru: 'Критерий завершения называет и издержки, и выгоды: студент должен объяснить накладные расходы IPC, цепочки блокировок,
+    размещение драйверов, перезапуск сервисов и наблюдаемость, а не только преимущества. Только намеченный результат.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/en.md:33
+    quote: 'and explain both benefits and risks: IPC overhead, blocking chains, driver'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-ru-partial
+  claim_en: The Russian twin of this module (contents/ru.md) carries only the Purpose text; its three later headings (main
+    questions, required output, completion criterion) stand empty, so the RU and EN texts differ in substance.
+  claim_ru: Русская версия модуля (contents/ru.md) содержит только текст цели; три последующих заголовка (главные вопросы,
+    обязательный результат, критерий завершения) пусты, так что RU и EN различаются по существу.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/ru.md:10
+    quote: '## Главные вопросы'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/contents/ru.md:14
+    quote: '## Критерий завершения'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-status-field
+  claim_en: module.yaml names outputs ("QNX architecture memo", "trace analysis"), a week number and an availability date,
+    but carries no status field, so draft or final status is not stated there.
+  claim_ru: module.yaml называет результаты («QNX architecture memo», «trace analysis»), номер недели и дату доступности,
+    но поля status нет, поэтому статус draft или final там не указан.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/module.yaml:8
+    quote: '- QNX architecture memo'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/module.yaml:11
+    quote: 'availability_date: ''2026-08-27'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m06-bilingual-content
+  claim_en: content.md repeats each English paragraph with a Russian paragraph beneath it; contents/en.md and contents/ru.md
+    hold the same text split by language.
+  claim_ru: content.md повторяет каждый английский абзац русским абзацем под ним; contents/en.md и contents/ru.md содержат
+    тот же текст, разделённый по языкам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/06-qnx-deep-case/content.md:3
+    quote: '## Purpose / Цель'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

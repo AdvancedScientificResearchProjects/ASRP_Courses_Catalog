@@ -1,0 +1,128 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-ver-b46
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways
+  sha256: null
+- path: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality
+  sha256: null
+- path: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion
+  sha256: null
+- path: courses/communication-protocols/modules/05-telemetry-observability
+  sha256: null
+- path: courses/embedded-systems
+  sha256: null
+- path: courses/embedded-systems/README.md
+  sha256: 2a676f6d507eb626de0547d98cb0bcbc1c5969ae551c73d822c1898f206f92a1
+outputs:
+- path: knowledge/findings/b46-comm-m04-l02-opcua-lesson-yaml.yaml
+  sha256: null
+- path: knowledge/findings/b46-comm-m05-l01-schema-timestamps-quality.yaml
+  sha256: null
+- path: knowledge/findings/b46-comm-m05-l02-signals-secure-ingestion.yaml
+  sha256: null
+- path: knowledge/findings/b46-comm-m05-module-files.yaml
+  sha256: null
+- path: knowledge/findings/b46-emb-course-metadata-files.yaml
+  sha256: null
+- path: knowledge/findings/b46-emb-readme-passport.yaml
+  sha256: null
+counts:
+  findings_checked: 80
+  passed: 77
+  failed: 3
+  promoted_core: 37
+documents:
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+- path: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality
+  findings_checked: 23
+  passed: 22
+  failed: 1
+  failed_ids:
+  - f-b46l1-open-absent-vs-zero
+  promoted_core: 8
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+- path: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - f-b46l2-open-cert-rotation
+  promoted_core: 6
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+- path: courses/communication-protocols/modules/05-telemetry-observability
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+- path: courses/embedded-systems
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-b46em-sync-mode
+  promoted_core: 6
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+- path: courses/embedded-systems/README.md
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  notes_en: All quotes verbatim at their locators and read in context (quote_check 0 errors). Own-text findings that pass
+    are set to proven = the document says this; no outside check of the technical content. Study-text findings stay stated.
+    Draft status, stated goals, structure and the document's own caveats recorded faithfully. No personal data, prices, student
+    data or secrets found (the creator's name in the README card was correctly not recorded; the "no student records" line
+    is marked by the README as a showcase note).
+  notes_ru: 'Все цитаты дословны и прочитаны в контексте (quote_check: 0 ошибок). Прошедшие own-text находки получают proven
+    = документ это говорит; техническое содержание снаружи не проверялось. Study-text остаются stated. Статус черновика, заявленные
+    цели, структура и оговорки самого документа записаны верно. Персональных данных, цен, данных студентов и секретов нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,548 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34l1-loop
+  claim_en: 'The lesson defines an agent as a loop, not a single model request: goal, state, action, observation, repeated
+    until the goal is met or a stop condition fires.'
+  claim_ru: 'Урок определяет агента как цикл, а не один запрос к модели: цель, состояние, действие, наблюдение, повтор до
+    достижения цели или условия остановки.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:5
+    quote: Агент — это не один запрос к модели, а цикл.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-goal
+  claim_en: 'A goal must be checkable: there must be a condition showing it is reached; a vague goal breaks the loop because
+    the agent cannot tell when to stop.'
+  claim_ru: 'Цель должна быть проверяемой: нужно условие достижения; размытая цель ломает цикл, потому что агент не знает,
+    когда остановиться.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:19
+    quote: Цель должна быть проверяемой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-state-gap
+  claim_en: It says the real state of the world and the agent representation of it diverge, and that most engineering errors
+    come from this divergence. No data or source is given for "most".
+  claim_ru: Говорит, что реальное состояние мира и его представление в агенте расходятся и что большая часть инженерных ошибок
+    происходит из-за этого. Данных или источника для «большей части» нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:26
+    quote: агента. Они расходятся, и большая часть инженерных ошибок — именно из-за этого
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-react
+  claim_en: The lesson says the pattern of reasoning, then acting, then reading an observation was formalised by ReAct (Yao
+    et al.), cited as REF-001.
+  claim_ru: Урок говорит, что связку «рассуждать, действовать, читать наблюдение» формализовал ReAct (Yao et al.), ссылка
+    REF-001.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:38
+    quote: паттерн ReAct (Yao et al.), где модель чередует шаги reasoning и acting в одном
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-trace-caveat
+  claim_en: It attributes to the ReAct source the caveat that text reasoning traces are not a guaranteed faithful reflection
+    of the model logic, but a useful working artefact, not proof of correctness. Whether the paper itself says this is not
+    checked here.
+  claim_ru: Приписывает источнику ReAct оговорку, что текстовые трассы рассуждений не гарантированно отражают логику модели,
+    а служат рабочим артефактом, не доказательством правильности. Говорит ли так сама статья, здесь не проверено.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:40
+    quote: 'Ключевая оговорка из того же источника: текстовые «trace рассуждений» не являются'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-assumption-not-fact
+  claim_en: It labels its own trace advice an engineering assumption, not a fact, and tells the learner to treat a trace as
+    a debugging signal, not truth.
+  claim_ru: Называет собственный совет о трассах инженерным допущением, а не фактом, и велит считать трассу сигналом для отладки,
+    а не истиной.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:42
+    quote: рабочий артефакт, но не доказательство правильности. Это инженерное допущение, а
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-stop
+  claim_en: A loop must have stop conditions (goal reached, step or token budget spent, repeated action, human needed); an
+    agent without a step limit is an engineering risk.
+  claim_ru: Цикл обязан иметь условия остановки (цель достигнута, исчерпан бюджет шагов или токенов, повтор действия, нужен
+    человек); агент без предела шагов это инженерный риск.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:46
+    quote: Цикл обязательно должен иметь **условия остановки**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-pseudocode
+  claim_en: The lesson gives a minimal pseudocode loop (state, policy, execute, update, MAX_STEPS) and maps policy to LLM
+    plus prompt, execute to the tool layer and update to context and memory management.
+  claim_ru: Урок даёт минимальный псевдокод цикла (state, policy, execute, update, MAX_STEPS) и сопоставляет policy с LLM
+    и промптом, execute со слоем инструментов, update с управлением контекстом и памятью.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:62
+    quote: Здесь `policy` — это LLM плюс промпт, `execute` — слой инструментов, `update` —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-practice
+  claim_en: 'Practice: build by hand a journal of one agent loop (step, state, action, observation) on a narrow, checkable
+    goal, for at least three steps, ending with an observation, a limitation and a next question.'
+  claim_ru: 'Практика: вручную собрать журнал одного цикла агента (шаг, состояние, действие, наблюдение) на узкой проверяемой
+    цели, минимум три шага, с итоговыми наблюдением, ограничением и следующим вопросом.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:68
+    quote: Соберите **трассу одного агентного цикла вручную** — без кода модели, чтобы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-script-vs-loop
+  claim_en: 'Quality check: if actions do not depend on observations, it is a script, not a loop.'
+  claim_ru: 'Проверка качества: если действия не зависят от наблюдений, это не цикл, а скрипт.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:85
+    quote: шаг, где наблюдение изменило следующее действие. Если действия не зависят от
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-action-limit
+  claim_en: 'Safety: the action is the only place an agent affects the outside world, so it is where limits belong; training
+    loops stay in a sandbox with read-only tools or copies, a step limit and a log of every action.'
+  claim_ru: 'Безопасность: действие это единственное место влияния агента на внешний мир, потому ограничения ставят там; учебные
+    циклы держат в песочнице с read-only инструментами или копиями, лимитом шагов и журналом.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:90
+    quote: Действие (`action`) — единственное место, где агент влияет на внешний мир, и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-not-guarantee
+  claim_en: The lesson calls its practice educational, not a guarantee of a result.
+  claim_ru: Урок называет практику учебной, а не гарантией результата.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:95
+    quote: учебная практика, а не гарантия результата
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l1-outcome
+  claim_en: 'Stated outcome: the learner can name and tell apart the four loop roles, explain why an agent is a feedback loop,
+    state stop conditions, treat a trace as a signal not truth and hand-build a loop journal. The claim is an ability outcome
+    with no assessment shown.'
+  claim_ru: 'Заявленный результат: ученик умеет называть и различать четыре роли цикла, объяснять, почему агент это цикл с
+    обратной связью, указывать условия остановки, считать трассу сигналом, а не истиной, и вручную собрать журнал цикла. Это
+    заявление об умении без показанной оценки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/01-agent-loop-goal-state-action-observation/content.md:101
+    quote: 'После урока ученик умеет: называть и различать четыре роли цикла (goal, state,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

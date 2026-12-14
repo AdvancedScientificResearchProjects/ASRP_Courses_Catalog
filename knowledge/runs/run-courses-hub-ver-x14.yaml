@@ -1,0 +1,58 @@
+run_id: run-courses-hub-ver-x14
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/01-praktika-so-stihiyami/homework
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-m8l1hw-ru-twin-grammar
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/02-yazyk-chisel-ot-dvoek-do-tuzov (lesson text and homework)
+  findings_checked: 22
+  passed: 19
+  failed: 3
+  promoted_core: 0
+  failed_ids:
+  - f-m8l2-crv-template
+  - f-m8l2-text-damage
+  - f-m8l2-hw-access-table
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/03-safety-vhod-uderzhanie-vyhod (lesson text and homework)
+  findings_checked: 25
+  passed: 25
+  failed: 0
+  promoted_core: 0
+notes: 'Failure reasons are in each failed finding''s verification.notes. Batch x14 (extrasensory course, module 8 lessons 1-3: homework 1, lecture 2 with homework, lecture 3 with homework). 58 findings,
+  88 quotes, all verbatim at their locators (quote_check: 0 errors; one locator in l03 is off by one line, noted). Each quote read in context
+  in the lesson, homework and yaml files. Own-text findings that pass are set to proven = the document says this; no outside check of
+  the esoteric, remote-viewing or physiology claims. Study-text findings stay stated. Fidelity: the author-model frame (difficulty scale
+  not a claim about reality), the twos-only base course, the "no conclusion" boxes (no certified ability, no diagnosis, no guaranteed result,
+  science has not proven ESP, not medically indicated), the CRV caveat (evaluations contested, nothing claims it works), the four hard
+  boundaries and the medical and doctor-referral language of lecture 3 are recorded faithfully; unsupported items (every serious training
+  program uses graded competence, every structured perception program placed a mental-hygiene stage first, governments spent millions to
+  find people guess after the answer, slow breathing lowers reactivity) are flagged by the writer as no-source. Document records
+  (links_internal, links_research same_topic, rests_on) were read and are consistent with the findings; the two hub claim ids exist in
+  the research catalog; they stay semantic pending for the assembler. Core candidates in rests_on not promoted. No personal data, prices,
+  student data or contract terms recorded (the only public person named is the CRV author as a statement to classify). Open points noted
+  for the coordinator: lecture 3 calls itself Module A gate while a line says Module B drills; the homework 2 English text has a garbled
+  item 1 (en.md:13) not recorded as a finding.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/x14-es-m08-l01-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x14-es-m08-l02-numbers-ladder.yaml
+  sha256: n/a
+- path: knowledge/findings/x14-es-m08-l03-safety-gate.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/x14-es-m08-l01-homework.yaml
+  sha256: n/a
+- path: knowledge/findings/x14-es-m08-l02-numbers-ladder.yaml
+  sha256: n/a
+- path: knowledge/findings/x14-es-m08-l03-safety-gate.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

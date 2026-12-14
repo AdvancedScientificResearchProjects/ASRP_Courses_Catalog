@@ -1,0 +1,1057 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapp-goal
+  claim_en: 'The course description states its goal: a bilingual EN/RU engineering course that separates ordinary aerial objects
+    from anomalous candidates, then studies sensor data, aerospace constraints, materials, patents, propulsion claims, reproducible
+    experiments and source-graded dossiers.'
+  claim_ru: 'Описание курса задаёт цель: двуязычный EN/RU инженерный курс, отделяющий обычные воздушные объекты от аномальных
+    кандидатов и затем изучающий сенсорные данные, аэрокосмические ограничения, материалы, патенты, движительные гипотезы,
+    воспроизводимые эксперименты и досье с градацией источников.'
+  type: definition
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:6
+    quote: Bilingual EN/RU engineering course that separates ordinary aerial objects from anomalous candidates
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:17
+    quote: separates ordinary aerial objects from anomalous candidates
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-propulsion-claims-framing
+  claim_en: The description calls anti-gravity and electromagnetic propulsion 'claims' to be studied, together with 'reproducible
+    circuit-level experiments', and not established technology.
+  claim_ru: Описание называет антигравитационные и электромагнитные движительные идеи «утверждениями», которые изучаются вместе
+    с «воспроизводимыми экспериментами уровня схем», а не установленной технологией.
+  type: definition
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:6
+    quote: anti-gravity/electromagnetic propulsion claims, reproducible circuit-level experiments
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: course.yaml:6 lists 'anti-gravity/electromagnetic propulsion claims, reproducible circuit-level experiments' among
+      things studied. The words 'and not established technology' are the writer's gloss; the description does not say it.
+      Drop that clause or quote a text that says it.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-draft-status
+  claim_en: The course file records status draft while also marking the course active.
+  claim_ru: Файл курса записывает статус draft и одновременно помечает курс активным.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The only explicit draft marker in the batch for this course; no file here says which lessons are finished.
+  scope_ru: Единственная явная пометка черновика в партии для этого курса; ни один файл здесь не говорит, какие уроки готовы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-platform-not-registered
+  claim_en: 'The course has no platform id yet: the id is ''pending-platform-course-id'' in course.yaml and arcanum.yaml,
+    and remote_id is empty.'
+  claim_ru: 'У курса ещё нет id на платформе: id равен «pending-platform-course-id» в course.yaml и arcanum.yaml, remote_id
+    пуст.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:2
+    quote: 'id: pending-platform-course-id'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/arcanum.yaml:2
+    quote: 'course_id: pending-platform-course-id'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-structure-counts
+  claim_en: The README gives the structure as 6 modules, 14 lessons, 16 lab pages, 8 lecture files and 14 weeks, with 21 source-registry
+    rows and a 100-row reference table.
+  claim_ru: 'README даёт структуру: 6 модулей, 14 уроков, 16 страниц лабораторных, 8 файлов лекций и 14 недель; 21 строка
+    реестра источников и таблица ссылок на 100 строк.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:18
+    quote: 6 modules, 14 lessons, 16 lab pages, 8 lecture files, 14 weeks
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:18
+    quote: source registry 21 `SRC-` rows, reference table 100 rows
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-modules
+  claim_en: 'Six modules are listed: Evidence Frame and Research Safety, Observation and Sensor Forensics, Flight Dynamics
+    and Aerospace Classification, Reverse-Engineering Method and Subsystems, Materials Signatures and Laboratory Verification,
+    and Research Program Patents and Capstone Dossier.'
+  claim_ru: 'Перечислено шесть модулей: рамка доказательности и безопасность исследования, наблюдение и сенсорная форензика,
+    динамика полёта и аэрокосмическая классификация, метод реверс-инжиниринга и подсистемы, материалы и лабораторная проверка,
+    исследовательская программа, патенты и финальное досье.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:79
+    quote: Evidence Frame and Research Safety
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:81
+    quote: Flight Dynamics and Aerospace Classification
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:84
+    quote: Research Program, Patents and Capstone Dossier
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-lessons
+  claim_en: 'Fourteen lessons are listed: four in module 1 and two in each of modules 2 to 6; the SUMMARY page mirrors the
+    same module and lesson list.'
+  claim_ru: 'Перечислено четырнадцать уроков: четыре в модуле 1 и по два в модулях 2-6; страница SUMMARY повторяет тот же
+    перечень.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:88
+    quote: 'What Is UAP: Observation, Claim and Hypothesis'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:101
+    quote: Ethics, Disclosure, Publication and Long-Term Engineering Backlog
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/SUMMARY.md:31
+    quote: '01 — The Case-Study Dossier: Data, Alternatives, Confidence'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-written-vs-planned
+  claim_en: The README is a passport over existing course files that evaluates nothing itself, and it states the repository
+    is private; it does not itself say which files are finished.
+  claim_ru: README — паспорт поверх существующих файлов курса, сам он ничего не оценивает, и он сообщает, что репозиторий
+    закрытый; какие файлы готовы, он сам не говорит.
+  type: observation
+  polarity: positive
+  scope_en: Written status is read from the README's own wording; lesson files were not opened here.
+  scope_ru: Статус написанного читается по формулировкам README; файлы уроков здесь не открывались.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:13
+    quote: 'Course passport: a presentation layer over the course files. Nothing is evaluated here'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:13
+    quote: This repository is **private** on GitHub
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-evidence-posture-source-first
+  claim_en: 'The course''s evidence posture is ''source first'': no claim without a cited patent, paper, archive page or dataset.'
+  claim_ru: 'Позиция курса по доказательствам — «источник прежде всего»: ни одного утверждения без цитируемого патента, статьи,
+    архивной страницы или набора данных.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:19
+    quote: '`evidence_posture: source_first_no_unsupported_claims`'
+    relation: supports
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:117
+    quote: Source first | no claim without a cited patent, paper, archive page or dataset
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-ordinary-first
+  claim_en: 'Ordinary explanations come first: balloons, aircraft, clouds, sensor artifacts, EHD, heat, vibration and cable
+    forces are checked before exotic models.'
+  claim_ru: 'Обычные объяснения идут первыми: шары, самолёты, облака, артефакты сенсоров, EHD, нагрев, вибрация и силы кабелей
+    проверяются до экзотических моделей.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:118
+    quote: Ordinary explanations first | balloons, aircraft, clouds, sensor artifacts, EHD, heat, vibration and cable forces
+      are checked before exotic models
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-patents-are-claims
+  claim_en: 'Patents are treated as claims: patent metadata is not proof of deployment or working technology, and named inventors
+    are metadata and not hidden-program assertions.'
+  claim_ru: 'Патенты трактуются как утверждения: метаданные патента не доказывают внедрение или работающую технологию, а имена
+    изобретателей — метаданные, а не утверждения о скрытых программах.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:120
+    quote: Patents are claims | patent metadata is not proof of deployment or working technology
+    relation: supports
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:121
+    quote: People are not dossiers | public inventor names are metadata, not hidden-program assertions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-lab-bounded
+  claim_en: 'Lab work is bounded: home-safe supervised hardware and certified-lab-only work are kept separate.'
+  claim_ru: 'Лабораторная работа ограничена: домашняя безопасная работа под наблюдением и работа только в сертифицированной
+    лаборатории разделены.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:119
+    quote: Lab work is bounded | home-safe, supervised hardware and certified-lab-only work are separated
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-claim-levels
+  claim_en: The course grades claims in five levels from L0 Speculative (no stable source or only rumour) to L4 Instrumental
+    or experimental (reproducible measurement with method details).
+  claim_ru: 'Курс градуирует утверждения по пяти уровням: от L0 «спекулятивное» (нет устойчивого источника или только слухи)
+    до L4 «инструментальное или экспериментальное» (воспроизводимое измерение с деталями метода).'
+  type: definition
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-evidence-policy
+    locator: courses/uap-reverse-engineering/README.md:131
+    quote: L0 | Speculative | No stable source or only rumor
+    relation: supports
+  - source: uap-evidence-policy
+    locator: courses/uap-reverse-engineering/README.md:135
+    quote: L4 | Instrumental or experimental | Reproducible measurement with method details
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-three-layers
+  claim_en: The course separates mainstream science, contested research and an author model (ASRP frameworks such as ECP,
+    percipient training and extrasensory navigation); the author model may guide hypotheses but does not replace measurement,
+    controls or public records.
+  claim_ru: Курс разделяет общепринятую науку, спорные исследования и авторскую модель (рамки ASRP вроде ECP, обучения перципиентов
+    и экстрасенсорной навигации); авторская модель может направлять гипотезы, но не заменяет измерения, контроли и публичные
+    записи.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A rule of the course about how its own frameworks may be used; it does not report any test of them.
+  scope_ru: Правило курса о том, как можно использовать его собственные рамки; о проверке этих рамок не сообщается.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-evidence-policy
+    locator: courses/uap-reverse-engineering/README.md:147
+    quote: '**Author-model:** ASRP frameworks such as ECP, percipient'
+    relation: supports
+  - source: uap-evidence-policy
+    locator: courses/uap-reverse-engineering/README.md:148
+    quote: training and extrasensory navigation. These may guide hypothesis generation but
+    relation: supports
+  - source: uap-evidence-policy
+    locator: courses/uap-reverse-engineering/README.md:149
+    quote: do not replace measurement, controls or public records.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-no-origin-claim
+  claim_en: The course states that it does not assert extraterrestrial origin, does not teach lawbreaking or secrecy circumvention,
+    and does not publish sensitive coordinates or personal data.
+  claim_ru: Курс заявляет, что не утверждает внеземное происхождение, не учит нарушению закона и обходу секретности и не публикует
+    чувствительные координаты и персональные данные.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-safety-notes
+    locator: courses/uap-reverse-engineering/README.md:160
+    quote: The course does not assert extraterrestrial origin, does not teach
+    relation: supports
+  - source: uap-safety-notes
+    locator: courses/uap-reverse-engineering/README.md:187
+    quote: circumvention, does not publish sensitive coordinates or personal data, and does
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-falsification-rule
+  claim_en: 'Editorial rules: do not assert object origin without evidence, and every reverse-engineering claim must include
+    a falsification criterion.'
+  claim_ru: 'Редакционные правила: не утверждать происхождение объекта без доказательств, и каждое утверждение реверс-инжиниринга
+    должно включать критерий опровержения.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-safety-notes
+    locator: courses/uap-reverse-engineering/README.md:166
+    quote: Do not assert object origin without evidence.
+    relation: supports
+  - source: uap-safety-notes
+    locator: courses/uap-reverse-engineering/README.md:170
+    quote: Every reverse-engineering claim must include a falsification criterion.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-hazard-boundary
+  claim_en: The course gives no instructions for hazardous high-voltage, radioactive, cryogenic, high-power RF or destructive
+    material work outside qualified supervision.
+  claim_ru: Курс не даёт инструкций по опасным работам с высоким напряжением, радиоактивными, криогенными, мощными РЧ и разрушающими
+    материалами вне квалифицированного надзора.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-archived-readme
+    locator: courses/uap-reverse-engineering/README.md:188
+    quote: not provide instructions for hazardous high-voltage, radioactive, cryogenic,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-no-student-records
+  claim_en: A showcase note, labelled as not quoted from the repository, says student records, homework submissions and personal
+    data do not belong in the repository.
+  claim_ru: 'Пометка витрины, обозначенная как не цитата из репозитория, говорит: записи студентов, домашние работы и персональные
+    данные не должны храниться в репозитории.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:191
+    quote: Do not commit student records.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-audience-not-stated
+  claim_en: The README says the repository states neither the audience nor the level of the course.
+  claim_ru: README говорит, что репозиторий не указывает ни аудиторию, ни уровень курса.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:21
+    quote: The repository states neither the audience nor the level of the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-prerequisite
+  claim_en: 'The README quotes the prerequisite ladder: admission requires the listed prerequisites, and Embedded Systems
+    Programming is marked a hard gate.'
+  claim_ru: 'README цитирует лестницу пререквизитов: допуск требует перечисленных пререквизитов, а курс по встраиваемым системам
+    отмечен как жёсткий барьер.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-prerequisite-ladder
+    locator: courses/uap-reverse-engineering/README.md:48
+    quote: admission requires the prerequisites below
+    relation: supports
+  - source: uap-prerequisite-ladder
+    locator: courses/uap-reverse-engineering/README.md:61
+    quote: '**HARD GATE**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-sources-working-queue
+  claim_en: The README says the source registry has 21 rows and that the file calls itself a working queue; the 100-row reference
+    table has a non-uniform type column.
+  claim_ru: README говорит, что в реестре источников 21 строка и что файл сам называет себя рабочей очередью; в таблице ссылок
+    на 100 строк столбец типа неоднороден.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-source-registries
+    locator: courses/uap-reverse-engineering/README.md:174
+    quote: the file calls itself a working queue
+    relation: supports
+  - source: uap-source-registries
+    locator: courses/uap-reverse-engineering/README.md:176
+    quote: The `type` column of the file is not uniform
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-language-mismatch
+  claim_en: The course declares Russian as the default language and bilingual EN/RU content, while the book configuration
+    sets language en and multilingual false.
+  claim_ru: Курс объявляет русский языком по умолчанию и двуязычное содержание, а конфигурация книги задаёт language en и
+    multilingual false.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: A small configuration difference; it may only concern the web-book build.
+  scope_ru: Небольшое расхождение конфигурации; возможно, касается только сборки веб-книги.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/course.yaml:7
+    quote: 'default_language: ru'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/book.toml:4
+    quote: language = "en"
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/book.toml:5
+    quote: multilingual = false
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes. The 'bilingual EN/RU' half rests on course.yaml:6 (not quoted); verified there.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18
+- id: f-uapp-showcase-history
+  claim_en: The README was rewritten as a passport in a showcase pass; the earlier README is kept in an archive file and a
+    tag.
+  claim_ru: README переписан как паспорт в проходе-витрине; прежний README сохранён в архивном файле и теге.
+  type: observation
+  polarity: positive
+  scope_en: Statement of what the file says; the file was not checked against any outside work.
+  scope_ru: Что говорит файл; сверка с внешними работами не проводилась.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/README.md:207
+    quote: Tag `pre-showcase-2026-11` marks the repository before this work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b18
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b18

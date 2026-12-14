@@ -1,0 +1,54 @@
+run_id: vrf-courses-hub-b17
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/knowledge/glossary
+  findings_checked: 37
+  passed: 37
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/deep-research
+  findings_checked: 47
+  passed: 47
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules
+  findings_checked: 32
+  passed: 32
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/practices
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 0
+notes: 'All 143 quotes stand verbatim at their locators (quote_check 0 errors apart from its writer-only rule, which flags records
+  a verifier has set to proven). No personal data, prices, contract terms or student data recorded. own-text findings that pass
+  are proven (the document says this), 80 in all; study-text and the seven repository-fact or absence findings (f-esxpr-no-outcome-data,
+  f-esxmod-no-status-no-price, f-esxgl-map-path-broken, f-esxmod-m1/m2/m4-index-mismatch, f-esxmod-m5-diagram-twin-differs) stay
+  stated, with the check described in verification.notes. Three minor notes recorded on findings (f-esxdr-psychokinesis-warning,
+  f-esxdr-interoception-caution, f-esxgl-sci-layer-frame). Not promoted to core; candidates are the rests_on findings of each document
+  record. The study-text findings with named sources (AIR 1995, Rhine, Mossbridge, PEAR) record only that the glossary names them;
+  no cited work was opened.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b17-extrasensory-glossary.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-deep-research.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-modules-1-6.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-practices.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b17-extrasensory-glossary.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-deep-research.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-modules-1-6.yaml
+  sha256: n/a
+- path: knowledge/findings/b17-extrasensory-practices.yaml
+  sha256: n/a

@@ -1,0 +1,83 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-m2-l1-keys-known-hosts
+  path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+  author_en: null
+  series:
+    id: security-ssh-debugging-lessons
+    part: 3
+    of: 10
+  title_en: 'Module 2, lesson 1: keys, agents, known_hosts and basic hardening (content and lesson.yaml)'
+  title_ru: 'Модуль 2, урок 1: ключи, агенты, known_hosts и базовый hardening (content и lesson.yaml)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: A lesson that teaches key-based SSH authentication with ed25519 and a passphrase, safe use of ssh-agent, host
+    verification through known_hosts, and a minimal sshd_config hardening checked with sshd -t, all done on the learner's
+    own stand.
+  thesis_ru: Урок учит аутентификации по ключам ed25519 с парольной фразой, безопасному использованию ssh-agent, проверке
+    хостов через known_hosts и минимальному hardening sshd_config с проверкой sshd -t — всё на своём стенде.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-m2l1-goal
+    relation: supports
+  - finding: f-b66-m2l1-draft
+    relation: supports
+  - finding: f-b66-m2l1-agent
+    relation: supports
+  - finding: f-b66-m2l1-known-hosts
+    relation: supports
+  - finding: f-b66-m2l1-hardening
+    relation: supports
+  - finding: f-b66-m2l1-port-limit
+    relation: qualifies
+  - finding: f-b66-m2l1-outcome
+    relation: supports
+  source_base_en: The lesson's own teaching on common OpenSSH practice, with the OpenSSH manual pages cited by REF-003 for
+    most mechanisms and several recommendations (ed25519, passphrase, port change) given without a source. It admits one limit
+    (port change is not protection) and warns about sensitive data. No health, ability or price claim.
+  source_base_ru: Собственное преподавание общеизвестной практики OpenSSH; man pages OpenSSH цитируются как REF-003 для большинства
+    механизмов, ряд рекомендаций (ed25519, парольная фраза, смена порта) даны без источника. Урок признаёт одно ограничение
+    (смена порта — не защита) и предупреждает о чувствительных данных. Утверждений о здоровье, способностях и цене нет.
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya
+    relation: continues
+    note_en: Builds on the M1 threat model and uses the M1 stand.
+    note_ru: Опирается на модель угроз M1 и стенд из M1.
+    evidence: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:10
+  - document: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal
+    relation: part_of_series
+    note_en: Next lesson of module 2; repeats the ForwardAgent versus ProxyJump point.
+    note_ru: Следующий урок модуля 2; повторяет тезис ForwardAgent против ProxyJump.
+    evidence: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:26
+  - document: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+    relation: related
+    note_en: The source index lists ForwardAgent as a risky convenience mode (DR-007).
+    note_ru: Индекс источников называет ForwardAgent рискованным режимом удобства (DR-007).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - Are the sshd_config options and ssh-add flags named here correct for the OpenSSH versions in the lab? The lesson fixes
+    no tested baseline (the deep-research inventory lists a missing version matrix).
+  open_questions_ru:
+  - Верны ли названные здесь опции sshd_config и флаги ssh-add для версий OpenSSH в лаборатории? Урок не фиксирует tested
+    baseline (инвентаризация deep-research называет отсутствие матрицы версий).
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md''
+      -> ''courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md
+      -> courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya (the
+      document record that holds this file). [assemble-hub] links_internal courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md
+      -> courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

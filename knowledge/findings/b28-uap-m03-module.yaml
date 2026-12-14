@@ -1,0 +1,282 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapm3-status-draft
+  claim_en: The module's metadata marks it as draft and carries a placeholder platform course id ('pending-platform-course-id'),
+    so it is not yet tied to a published platform course. The file lists two lessons.
+  claim_ru: Метаданные модуля помечают его как черновик и содержат заглушку идентификатора курса на платформе ('pending-platform-course-id'),
+    то есть он ещё не привязан к опубликованному курсу платформы. В файле перечислены два урока.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/module.yaml:4
+    quote: 'course_id: pending-platform-course-id'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3-purpose
+  claim_en: 'The module''s stated purpose: translate observations into motion constraints (range, angular rate, acceleration,
+    turn radius, thermal signature, apparent silence, energy budget).'
+  claim_ru: 'Заявленная цель модуля: переводить наблюдения в ограничения движения (дальность, угловая скорость, ускорение,
+    радиус поворота, тепловая сигнатура, кажущаяся бесшумность, энергетический бюджет).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/content.md:5
+    quote: 'This module translates observations into motion constraints: range, angular'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3-engineering-boundary
+  claim_en: 'The module''s engineering boundary: an AIT (advanced transport) candidate label is permitted only after ordinary
+    aerospace explanations fail at the data level, and even then it means an engineering candidate, not a confirmed non-human
+    craft.'
+  claim_ru: 'Инженерная граница модуля: метка кандидата AIT допускается только после того, как обычные аэрокосмические объяснения
+    не проходят на уровне данных, и даже тогда она означает инженерного кандидата, а не подтверждённый нечеловеческий аппарат.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/content.md:15
+    quote: Only after ordinary aerospace explanations fail at the data level does the course permit an AIT candidate label.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/content.md:16
+    quote: candidate", not "confirmed non-human craft".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3-required-output
+  claim_en: The required output is a classification worksheet that distinguishes misidentification, conventional aerospace
+    object, insufficient data and advanced-transport candidate.
+  claim_ru: Обязательный результат — классификационный лист, различающий ошибочную идентификацию, обычный аэрокосмический
+    объект, недостаточность данных и кандидата в перспективный транспорт.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/content.md:25
+    quote: The student prepares a classification worksheet that distinguishes
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/content.md:26
+    quote: misidentification, conventional aerospace object, insufficient data and
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3-structure
+  claim_en: 'The module has two lessons: Kinematics, Acceleration, Energy Budget and Uncertainty, and Conventional Explanations
+    and AIT Candidate Threshold. Its README diagram runs from range, size and time base to a kinematic envelope, then to ordinary
+    aerospace, then to the AIT threshold.'
+  claim_ru: 'В модуле два урока: «Кинематика, ускорение, энергетический бюджет и неопределённость» и «Обычные объяснения и
+    порог кандидата AIT». Диаграмма README идёт от дальности, размера и временной базы к кинематическому конверту, затем к
+    обычной аэрокосмике и к порогу AIT.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/README.md:18
+    quote: '- 1. [Kinematics, Acceleration, Energy Budget and Uncertainty / Кинематика, ускорение, энергетический бюджет и
+      неопределенность](lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/README.md:19
+    quote: '- 2. [Conventional Explanations and AIT Candidate Threshold / Обычные объяснения и порог кандидата AIT](lessons/02-conventional-aerospace-explanations-balloons-drones-aircraft-satellites/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/README.md:14
+    quote: K --> O["Ordinary aerospace / Обычная аэрокосмика"]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3-description
+  claim_en: The module's metadata description frames its job as separating balloons, clouds, drones, aircraft and satellites
+    from advanced aerospace transport candidates. The module files make no claim about health, abilities or results and mention
+    no price or student data.
+  claim_ru: Описание в метаданных формулирует задачу модуля как отделение шаров, облаков, дронов, самолётов и спутников от
+    кандидатов в перспективный аэрокосмический транспорт. Файлы модуля не заявляют влияния на здоровье, способности или результаты
+    и не упоминают цен и данных студентов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/module.yaml:7
+    quote: 'Course module: separating balloons, clouds, drones, aircraft and satellites from advanced aerospace transport
+      candidates.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28

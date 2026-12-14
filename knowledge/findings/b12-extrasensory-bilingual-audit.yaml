@@ -1,0 +1,570 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-esxaudit-purpose
+  claim_en: The file is a repository-wide checklist for converting every Markdown page of the course into real EN/RU content.
+  claim_ru: Файл — чеклист по всему репозиторию для перевода каждой Markdown-страницы курса в реальный EN/RU-формат.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:5
+    quote: This file is a repository-wide checklist for converting every Markdown page to real EN/RU content.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-generated
+  claim_en: The audit was generated on 2026-10-15.
+  claim_ru: Аудит сгенерирован 2026-10-15.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:3
+    quote: 'Generated: 2026-10-15.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-heuristic-limit
+  claim_en: The classification is a heuristic by script counts; even the best status still needs human review, and 'mixed-but-unbalanced'
+    means only 'likely not fully paired'.
+  claim_ru: Классификация — эвристика по подсчёту письменностей; даже лучший статус требует ручной проверки, а «mixed-but-unbalanced»
+    значит лишь «вероятно, нет полного парного перевода».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: It measures Cyrillic and Latin characters per file, not translation quality.
+  scope_ru: Измеряет число кириллических и латинских символов в файле, а не качество перевода.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:5
+    quote: The heuristic is intentionally strict enough to flag pages where headings are bilingual but body text is not.
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:11
+    quote: still needs human review
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:12
+    quote: likely not fully paired
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-counts
+  claim_en: The summary counts 364 partial-or-good, 108 mixed-but-unbalanced, 0 ru-only, 39 en-only and 1 empty-or-code files,
+    512 in all.
+  claim_ru: 'Сводка: 364 partial-or-good, 108 mixed-but-unbalanced, 0 ru-only, 39 en-only и 1 empty-or-code, всего 512 файлов.'
+  type: observation
+  polarity: positive
+  scope_en: The total 512 is the sum of the five printed counts and equals the number of file rows in the table.
+  scope_ru: Итог 512 — сумма пяти напечатанных чисел; он равен числу строк файлов в таблице.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:21
+    quote: '| `partial-or-good` | 364 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:22
+    quote: '| `mixed-but-unbalanced` | 108 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:23
+    quote: '| `ru-only` | 0 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:24
+    quote: '| `en-only` | 39 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:25
+    quote: '| `empty-or-code` | 1 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-pairing-gap
+  claim_en: By its own count about one file in five is English-only or likely unbalanced (147 of 512), so full EN/RU coverage
+    was not yet reached at generation time.
+  claim_ru: По собственному подсчёту около пятой части файлов английские или, вероятно, несбалансированные (147 из 512), то
+    есть полное EN/RU-покрытие на момент генерации не достигнуто.
+  type: observation
+  polarity: positive
+  scope_en: 147 is 108 plus 39 (derived). Per-language twin files (contents/en.md, contents/ru.md) are single-language by
+    design and are flagged by the same heuristic, so part of the gap is an artefact of the method.
+  scope_ru: 147 — сумма 108 и 39 (выведено). Языковые близнецы (contents/en.md, contents/ru.md) по замыслу одноязычны и попадают
+    в те же метки, поэтому часть разрыва — артефакт метода.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:22
+    quote: '| `mixed-but-unbalanced` | 108 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:24
+    quote: '| `en-only` | 39 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 147 of 512 is 28.7 percent, about three files in ten, not 'about one in five' (that would be about 102). Numbers
+      108+39=147 are right; the ratio is wrong.
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-twin-artifact
+  claim_en: For one Module 8 homework the English twin is rated en-only and the Russian twin mixed-but-unbalanced, although
+    each is a single-language file.
+  claim_ru: Для одного домашнего задания модуля 8 английский близнец оценён как en-only, а русский как mixed-but-unbalanced,
+    хотя каждый — одноязычный файл.
+  type: observation
+  polarity: positive
+  scope_en: Illustrates why the rating of per-language files is not a measure of missing translation.
+  scope_ru: Показывает, почему оценка одноязычных файлов не мера отсутствующего перевода.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:500
+    quote: homework/contents/en.md` | `en-only` | 0 | 2579 |
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:501
+    quote: homework/contents/ru.md` | `mixed-but-unbalanced` | 2948 | 70 |
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-en-only-pages
+  claim_en: Among the en-only pages are the top-level course page, a language-branch workflow standard, a deep-research open-questions
+    file, and several lesson and module English files.
+  claim_ru: 'Среди en-only страниц: страница курса верхнего уровня, стандарт ветвления языков, файл открытых вопросов deep-research
+    и ряд английских файлов уроков и модулей.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:45
+    quote: '| `course.md` | `en-only` | 0 | 983 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:48
+    quote: '| `docs/standards/ASRP_LANGUAGE_BRANCH_WORKFLOW.md` | `en-only` | 0 | 1160 |'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:87
+    quote: '| `knowledge/deep-research/open-questions.md` | `en-only` | 0 | 2548 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-modules-listed
+  claim_en: The checklist shows module folders 01 to 09 (introduction, castes, foundation, sensitivity, mechanics, Tarot and
+    elements, integration, Minor Arcana practicum, multidimensional world and unified tradition).
+  claim_ru: В чеклисте есть папки модулей с 01 по 09 (вступление, касты, фундамент, сенситивность, механика, Таро и стихии,
+    интеграция, практикум Малых Арканов, многомерный мир и единая традиция).
+  type: observation
+  polarity: positive
+  scope_en: Module 9 is absent from the structure proposal, which lists modules 1-8. Whether written lesson files exist for
+    it is shown by the rows (lessons 01-04).
+  scope_ru: Модуля 9 нет в предложении структуры, где модули 1-8. Наличие написанных файлов уроков для него видно по строкам
+    (уроки 01-04).
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:278
+    quote: modules/01-vstuplenie/README.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:526
+    quote: modules/09-mnogomernyj-mir-i-edinaya-traditsiya/README.md
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-written-lessons
+  claim_en: Rows exist for lesson folders with their own content.md, contents/en.md and contents/ru.md and a homework folder,
+    for example all 12 lessons of the Minor Arcana practicum, so these exist as written files, not only as plan.
+  claim_ru: Есть строки папок уроков с собственными content.md, contents/en.md и contents/ru.md и папкой homework, например
+    для всех 12 уроков практикума Малых Арканов, то есть они существуют как написанные файлы, а не только как план.
+  type: observation
+  polarity: positive
+  scope_en: Only file existence and script counts are shown; completeness or quality of the lessons is not.
+  scope_ru: Показано только существование файлов и счёт символов; полнота и качество уроков не показаны.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:520
+    quote: modules/08-praktikum-malyh-arkanov/lessons/12-magicheskij-krug-kak-laboratoriya/content.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:523
+    quote: modules/08-praktikum-malyh-arkanov/lessons/12-magicheskij-krug-kak-laboratoriya/homework/content.md
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-lesson-divergence
+  claim_en: 'The built lesson folders differ from the proposal: module 2 has two folders numbered 03, and module 4 has a fifth
+    lesson (energetics of fixation 4.1) not in the proposal''s four.'
+  claim_ru: 'Построенные папки уроков отличаются от предложения: в модуле 2 две папки с номером 03, в модуле 4 пятый урок
+    (энергетика фиксации 4.1), которого нет среди четырёх в предложении.'
+  type: observation
+  polarity: positive
+  scope_en: Folder names show structure only; whether the extra lessons are drafts is not shown.
+  scope_ru: Имена папок показывают лишь структуру; являются ли дополнительные уроки черновиками, не видно.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:311
+    quote: modules/02-kasty-i-evolyutsiya-soznaniya/lessons/03-reinkarnatsiya-i-soyuzniki/contents/en.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:317
+    quote: modules/02-kasty-i-evolyutsiya-soznaniya/lessons/03-tretya-kasta/contents/en.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:378
+    quote: modules/04-probuzhdenie-sensitivnosti/lessons/05-energetika-fiksatsii-4-1/content.md
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-agent-tooling
+  claim_en: The course repository also holds agent command files for assessing the course, generating and publishing homework,
+    reviewing lessons, and planning publication and transfer of materials to the platform.
+  claim_ru: 'В репозитории курса есть также командные файлы для агентов: оценка курса, генерация и публикация домашних заданий,
+    ревью уроков, план публикации и перенос материалов на платформу.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:35
+    quote: command - homework - generate-and-publish.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:38
+    quote: command - platform - publish plan.md
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:39
+    quote: command - platform - transfer materials.md
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12
+- id: f-esxaudit-empty-thread
+  claim_en: One thread file is empty or code only (no natural language).
+  claim_ru: Один файл треда пустой или содержит только код (естественного языка нет).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md:542
+    quote: '| `threads/ca944567-d654-4df6-a4c0-811c551ef0ec/content.md` | `empty-or-code` | 0 | 0 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf12
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-10-15'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b12

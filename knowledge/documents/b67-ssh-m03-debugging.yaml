@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b67-ssh-m03-debugging
+  path: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded
+  title_en: 'Security, SSH and debugging course, module 3: debugging Linux and embedded systems (GDB, core dumps, logs, strace,
+    reproducibility)'
+  title_ru: 'Курс «Безопасность, SSH и отладка», модуль 3: отладка Linux и embedded-систем (GDB, core dumps, логи, strace,
+    воспроизводимость)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: 'Module 3 (draft) of the security-ssh-debugging course teaches debugging as evidence first: symbols with GDB,
+    gdbserver and core dumps, then journals, strace and a minimal reproduction, with sensitive artifacts handled carefully
+    and work confined to the learner''s own systems. It claims ability outcomes only as stated intentions, with no assessment.'
+  thesis_ru: 'Модуль 3 (черновик) курса по безопасности, SSH и отладке учит отладке «сначала свидетельства»: символы с GDB,
+    gdbserver и core dumps, затем журналы, strace и минимальное воспроизведение; чувствительные артефакты — с осторожностью,
+    работа только на собственных системах. Результаты-умения заявлены лишь как намерения, без оценки.'
+  rests_on:
+  - finding: f-b67-debug-l1-goal
+    relation: supports
+  - finding: f-b67-debug-l1-gdbserver-split
+    relation: supports
+  - finding: f-b67-debug-l1-coredump-secrets
+    relation: supports
+  - finding: f-b67-debug-l1-safety-limits
+    relation: supports
+  - finding: f-b67-debug-l2-goal
+    relation: supports
+  - finding: f-b67-debug-l2-strace-timing-heisenbug
+    relation: supports
+  - finding: f-b67-debug-l2-repro-principle
+    relation: supports
+  - finding: f-b67-debug-module-outcome-claim
+    relation: supports
+  - finding: f-b67-debug-l2-safety-limits
+    relation: supports
+  - finding: f-b67-debug-module-draft
+    relation: qualifies
+  source_base_en: Own teaching text in Russian (two lessons plus generic module files), with four reference-register codes
+    (REF-003, REF-004, REF-007, REF-008) cited in square brackets or parentheses next to individual statements; the register
+    in the course repository gives bodies and URLs but the works were not opened, and the module text names no years or sections.
+    Many tool-behaviour statements (symbol stripping, gdbserver encryption, journal structure) carry no reference. The lessons
+    are written as practical exercises on the learner's own bench. No health claim, no price, no personal data; the only result
+    claims are the stated learning outcomes, which no document here tests.
+  source_base_ru: Собственный учебный текст на русском (два урока и общие файлы модуля) с четырьмя кодами реестра ссылок (REF-003,
+    REF-004, REF-007, REF-008) в скобках рядом с отдельными утверждениями; реестр в репозитории курса даёт органы и URL, но
+    работы не открывались, годы и разделы в тексте не названы. Многие утверждения о поведении инструментов (вырезание символов,
+    шифрование gdbserver, структура журнала) ссылок не имеют. Уроки построены как практические упражнения на собственном стенде.
+    Утверждений о здоровье, цен и персональных данных нет; единственные утверждения о результатах — заявленные цели обучения,
+    которые ни один документ здесь не проверяет.
+  author_en: null
+  series:
+    id: security-ssh-debugging-course-modules
+    part: 3
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/04-firmware-secrets-updates
+    relation: related
+    note_en: Module 4 lesson 1 reuses the strace and core-dump warnings of this module when it discusses leaking secrets through
+      diagnostics.
+    note_ru: Урок 1 модуля 4 повторяет предупреждения этого модуля о strace и core dump, когда говорит об утечке секретов
+      через диагностику.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/modules/05-incident-response
+    relation: related
+    note_en: Module 5 uses strace and coredumpctl as artifact-collection tools and repeats the same sensitivity warnings.
+    note_ru: Модуль 5 использует strace и coredumpctl как инструменты сбора артефактов и повторяет те же предупреждения о
+      чувствительности.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging (asrp.security-ssh-debugging-course)'
+    relation: part_of
+    note_en: Module 3 of the security, SSH and debugging course.
+    note_ru: Модуль 3 курса по безопасности, SSH и отладке.
+  open_questions_en:
+  - 'The module and both lessons are still draft: when will they be reviewed or published?'
+  - Which claims rest on REF-003, REF-004, REF-007 and REF-008 as printed in those works? The register works were not opened.
+  - Unreferenced tool-behaviour statements (stripped symbols, unencrypted gdbserver) are not tied to any source.
+  open_questions_ru:
+  - 'Модуль и оба урока остаются черновиком: когда их проверят или опубликуют?'
+  - Какие утверждения действительно стоят на REF-003, REF-004, REF-007 и REF-008 в самих работах? Работы реестра не открывались.
+  - Утверждения о поведении инструментов без ссылок (вырезанные символы, незашифрованный gdbserver) не привязаны к источникам.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

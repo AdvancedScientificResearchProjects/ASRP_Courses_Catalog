@@ -1,0 +1,591 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34l4-three
+  claim_en: 'The lesson topic is three mechanisms: memory stores state, retrieval fetches a relevant piece from a large store,
+    grounding makes the answer rest on traceable data. Without them an agent forgets context or confidently invents.'
+  claim_ru: 'Тема урока три механизма: память хранит состояние, извлечение достаёт нужный фрагмент из большого хранилища,
+    обоснование заставляет ответ опираться на отслеживаемые данные. Без них агент забывает контекст или уверенно выдумывает.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:7
+    quote: извлечение (retrieval) и заземление (grounding) — и есть тема урока.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-four-types
+  claim_en: 'It distinguishes four memory types by analogy with agent engineering practice: working (context window), episodic
+    (log of past steps), semantic (general facts) and procedural (instructions and skills).'
+  claim_ru: 'Различает четыре типа памяти по аналогии с инженерной практикой агентов: рабочая (контекстное окно), эпизодическая
+    (журнал шагов), семантическая (общие факты) и процедурная (инструкции и навыки).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:15
+    quote: '**Типы памяти.** Полезно различать четыре уровня по аналогии с инженерной практикой'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-genagents
+  claim_en: It says Generative Agents (REF-004) implements episodic memory as a "memory stream" with importance scoring and
+    retrieval by relevance and recency.
+  claim_ru: Говорит, что в Generative Agents (REF-004) эпизодическая память реализована как «поток памяти» с оценкой важности
+    и извлечением по релевантности и свежести.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-generative-agents
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:22
+    quote: наблюдения получал. В работе Generative Agents это реализовано как «поток памяти»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-reflexion
+  claim_en: 'It says Reflexion (REF-006) shows a related idea: verbal reflection on past attempts stored as memory for the
+    next try.'
+  claim_ru: 'Говорит, что Reflexion (REF-006) показывает родственную идею: словесную рефлексию над прошлыми попытками, записанную
+    как память для следующей.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-006-reflexion
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:24
+    quote: (REF-004). Reflexion показывает родственную идею — словесная рефлексия над прошлыми
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-not-biological
+  claim_en: 'Engineering honesty: agent memory is not biological memory but a store plus a write and retrieval policy; the
+    architect decides what to write and when.'
+  claim_ru: 'Инженерная честность: «память» агента это не биологическая память, а хранилище плюс политика записи и извлечения;
+    что и когда записывать, решает архитектор.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:31
+    quote: 'Важная инженерная честность: «память» агента — это не биологическая память, а'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-rag
+  claim_en: 'It describes the basic RAG pattern: split documents into chunks, compute embeddings, store in a vector index,
+    embed the question and fetch nearest chunks, insert them into the context. No source is cited for RAG itself.'
+  claim_ru: 'Описывает базовый паттерн RAG: резать документы на чанки, считать эмбеддинги, класть в векторный индекс, считать
+    эмбеддинг вопроса и находить ближайшие чанки, вставлять их в контекст. Источник для самого RAG не назван.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:36
+    quote: Базовый паттерн RAG (retrieval-augmented
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-retrieval-quality
+  claim_en: Retrieval quality is said to depend on chunk granularity, the embedding model, top-k and a relevance threshold;
+    a common mistake is to return junk chunks and still let the model answer from them.
+  claim_ru: Качество извлечения, по уроку, зависит от размера чанков, модели эмбеддингов, top-k и порога релевантности; частая
+    ошибка вернуть мусорные чанки и всё равно отвечать по ним.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:40
+    quote: Качество retrieval зависит от
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-grounding
+  claim_en: Grounding means each factual claim shows its source, "found in source" is told from "model inference", and the
+    answer says "I do not know" when retrieval finds nothing relevant.
+  claim_ru: Обоснование означает, что у каждого фактического утверждения виден источник, «найдено в источнике» отличается
+    от «вывода модели», а при отсутствии релевантного результата ответ говорит «не знаю».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:45
+    quote: '**Grounding (заземление).** Это требование, чтобы утверждения ответа были подкреплены'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-grounding-limit
+  claim_en: It says grounding reduces hallucinations but does not remove them, since a model can misread a correct source.
+    No data is given for the reduction.
+  claim_ru: Говорит, что обоснование снижает галлюцинации, но не устраняет их, так как модель может неверно прочитать верный
+    источник. Данных о снижении нет.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:49
+    quote: Заземление снижает галлюцинации, но не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-practice
+  claim_en: 'Practice: build a memory journal for one run (step, memory type, what was written, source) and a retrieval block
+    with scores and a threshold. The example scores and the token sentence are illustrative.'
+  claim_ru: 'Практика: собрать журнал памяти для одного прогона (шаг, тип памяти, что записано, источник) и блок извлечения
+    с оценками и порогом. Оценки и фраза о токене в примере иллюстративны.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:55
+    quote: Соберите минимальный «журнал памяти» для одного агентного прогона.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-leak
+  claim_en: 'Safety: memory and retrieval can become a leak channel for secrets, personal data or other sessions content;
+    isolate memory per user or task, log writes and reads, and do not store production secrets or payment data without need.'
+  claim_ru: 'Безопасность: память и извлечение легко становятся каналом утечки секретов, персональных данных и содержимого
+    чужих сессий; изолировать память по пользователю или задаче, логировать запись и чтение, не хранить секреты и платёжные
+    данные без нужды.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:76
+    quote: Память и retrieval легко превращаются в канал утечки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-injection
+  claim_en: It tells not to let the agent act on retrieved text as on a trusted command because of the prompt injection risk
+    through documents.
+  claim_ru: Велит не давать агенту действовать по извлечённому тексту как по доверенной команде из-за риска prompt injection
+    через документы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:81
+    quote: действовать по извлечённому тексту как по доверенной команде (риск prompt injection
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-own-data
+  claim_en: All practices are said to be educational and on the learner own data.
+  claim_ru: Все практики, по уроку, учебные и на собственных данных.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:82
+    quote: Все практики — учебные и на своих данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l4-outcome
+  claim_en: 'Stated outcome: the learner tells the four memory types apart, knows the retrieval cycle, requires grounding
+    with explicit sources and an honest "I do not know", and can build a memory and retrieval trace. An ability claim, no
+    assessment shown.'
+  claim_ru: 'Заявленный результат: ученик различает четыре типа памяти, знает цикл извлечения, требует обоснования с явными
+    источниками и честного «не знаю» и может собрать трассу памяти и извлечения. Заявление об умении, оценки не показано.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/content.md:87
+    quote: После урока ученик различает рабочую, эпизодическую, семантическую и процедурную
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

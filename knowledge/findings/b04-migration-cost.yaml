@@ -1,0 +1,2893 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-migcost-purpose-no-choice
+  claim_en: The document says it does not pick between option A (courses become arcanum12th-native) and option B (GitHub stays
+    a draft); it only gives the volume of work of each.
+  claim_ru: Документ сам говорит, что не выбирает между вариантом А (курсы становятся arcanum12th-native) и вариантом Б (GitHub
+    остаётся черновиком), а только даёт объём работы каждого.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:7
+    quote: Этот документ не выбирает вариант.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:7
+    quote: Он даёт объём работы каждого в файлах, уроках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-purpose-no-hours
+  claim_en: The document leaves person-hours out on purpose, saying they cannot be computed from a repository and any figure
+    would be invented.
+  claim_ru: 'Документ намеренно не даёт человеко-часов: их нельзя посчитать из репозитория, любая цифра была бы выдумкой.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:8
+    quote: Трудозатрат в человеко-часах здесь нет намеренно
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:9
+    quote: любая цифра была бы выдумкой.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-method-language-estimate
+  claim_en: Language of a file is judged by a Latin-to-Cyrillic ratio; the author calls this an estimate that shows no gross
+    misses on a sample.
+  claim_ru: Язык файла определяется по доле латиницы к кириллице; автор называет это оценкой, без грубых промахов на выборке.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:36
+    quote: Это оценка, но грубых промахов на выборке не даёт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-no-scripts-quoted
+  claim_en: The numbers come with method descriptions (how a divergence or a broken link is counted) but no script or raw
+    output is stored in the document.
+  claim_ru: Числа сопровождаются описанием метода (как считается расхождение или битая ссылка), но скрипт и сырой вывод в
+    документе не приведены.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:149
+    quote: 'Метод: построчное сравнение `content.md` с объединённым содержимым'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:193
+    quote: Ссылка считается битой, если относительный путь
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-both-columns-undecided
+  claim_en: The document states that both columns describe a choice that has not been made today, and that the section on
+    staying as-is shows what not choosing costs.
+  claim_ru: Документ указывает, что обе колонки описывают выбор, который сегодня не сделан, а раздел «остаться как сейчас»
+    показывает цену отсутствия выбора.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:25
+    quote: Обе колонки описывают выбор, который сегодня не сделан.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-portfolio-size
+  claim_en: 'Portfolio as counted on 2026-09-07: 15 repositories, 89 modules, 223 lessons, 88 homework tasks, 802 publishable
+    Markdown files, 18.8 MB of lesson text.'
+  claim_ru: 'Портфель по замеру 2026-09-07: 15 репозиториев, 89 модулей, 223 урока, 88 домашних заданий, 802 публикуемых markdown-файла,
+    18,8 МБ текста уроков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:13
+    quote: 'Портфель: 15 репозиториев, 89 модулей, 223 урока, 88 домашних заданий,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-written-vs-stubs
+  claim_en: Five courses are written; the other ten are stubs of 5 modules and 10 lessons of template text each, with no homework.
+  claim_ru: Пять курсов написаны; остальные десять — заготовки по 5 модулей и 10 уроков шаблонного текста, без домашних заданий.
+  type: observation
+  polarity: positive
+  scope_en: Draft-status split of the 15 courses at 2026-09-07; this is the document's count, not a rating of quality.
+  scope_ru: Разделение 15 курсов по готовности на 2026-09-07; это подсчёт документа, а не оценка качества.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:14
+    quote: 802 публикуемых markdown-файла, 18,8 МБ текста уроков. Пять курсов написаны,
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:15
+    quote: десять — заготовки (по 5 модулей и 10 уроков шаблонного текста, домашних заданий нет).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-stubs-150-nodes
+  claim_en: The ten stub courses hold 150 nodes, none with a contents/ folder; 42 are bilingual and 108 single-language.
+  claim_ru: Десять курсов-заготовок содержат 150 узлов, ни у одного нет каталога contents/; 42 двуязычных и 108 одноязычных.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:69
+    quote: 150 узлов, `contents/` нет ни у одного.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:83
+    quote: '| **итого** | **150** | **42** | **108** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-stubs-cheapest-point
+  claim_en: 'Stubs are the cheapest point of intervention: changing the language layout now, before lessons are written, costs
+    150 renames and 42 splits on template files.'
+  claim_ru: 'Заготовки — самая дешёвая точка вмешательства: менять языковую раскладку сейчас, до написания уроков, означает
+    150 переименований и 42 разделения шаблонных файлов.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:85
+    quote: Заготовки — самая дешёвая точка вмешательства
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:87
+    quote: когда каждый файл — шаблон в несколько килобайт, а не готовый текст.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-stubs-clean-scaffold
+  claim_en: The eight stub courses other than microelectronics, artifacts and body-building have no service blocks in their
+    lesson files, because the lessons are not yet written.
+  claim_ru: У заготовок, кроме microelectronics, artifacts и body-building, в файлах уроков нет служебных блоков, потому что
+    уроки ещё не написаны.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:262
+    quote: блоков нет вовсе — их каркас чист, потому что уроки ещё не написаны.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-homework-only-two-courses
+  claim_en: Homework tasks exist only in two courses (embedded 52, extrasensory 36); uap, lucid-dreams, tarot and the ten
+    stubs have none.
+  claim_ru: Домашние задания есть только в двух курсах (embedded 52, extrasensory 36); в uap, lucid-dreams, tarot и десяти
+    заготовках их нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:544
+    quote: Домашние задания существуют только в двух курсах (embedded 52, extrasensory 36);
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:545
+    quote: в uap, lucid-dreams, tarot и десяти заготовках их **ноль**.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-homework-gap-content-defect
+  claim_en: The document calls the 135 lessons without homework a content defect, not a format defect, the same under option
+    A and B.
+  claim_ru: Документ называет 135 уроков без домашних заданий дефектом содержания, а не формата, одинаковым для вариантов
+    А и Б.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:547
+    quote: это дефект содержания, а не формата, и он одинаков в А и Б.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tarot-template-modules
+  claim_en: In tarot all five module-level content.md files are the verbatim stub template, yet by size (97,698 bytes) the
+    course looks alive; the document says no option cures this and that a readiness metric is needed.
+  claim_ru: У tarot все пять модульных content.md — дословный шаблон заготовки, но по объёму (97 698 байт) курс выглядит живым;
+    документ говорит, что ни один вариант этого не лечит и нужна метрика готовности.
+  type: observation
+  polarity: positive
+  scope_en: Tarot is also listed among the five 'handwritten' courses in the portfolio table; the document does not reconcile
+    the two statements.
+  scope_ru: Tarot также числится среди пяти «рукописных» курсов в таблице портфеля; документ эти два утверждения не согласует.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:524
+    quote: у tarot все пять модульных `content.md` — дословный шаблон заготовки, а по объёму
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:525
+    quote: (97 698 байт) курс выглядит живым. Ни один вариант развилки этого не лечит.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-readiness-metric-independent
+  claim_en: 'The readiness metric (N-6) does not depend on the A/B choice: the owner needs to know how ready each course is
+    whichever way content is published.'
+  claim_ru: 'Метрика готовности (N-6) не зависит от развилки: владельцу нужно знать, насколько готов каждый курс, независимо
+    от способа выгрузки.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:522
+    quote: 'Она вообще не зависит от развилки: владельцу нужно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-ten-stubs-open-question
+  claim_en: The document leaves open whether the ten stubs are future courses or abandoned scaffolds, and says that if they
+    are dropped, about a third of the node count vanishes from both columns.
+  claim_ru: Документ оставляет открытым, будут ли десять заготовок будущими курсами или брошенными каркасами, и отмечает,
+    что при отказе от них около трети узлов уходит из обеих колонок.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:673
+    quote: 10 заготовок — это будущие курсы или брошенные каркасы?
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:676
+    quote: и обе колонки итоговой таблицы уменьшаются примерно на треть по числу узлов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-history-activity
+  claim_en: The five written courses were started 23-28 June 2026 with last commits on 7 September 2026; 135 commits touched
+    modules/ and 1,485 lesson .md files were touched, about 600 a month.
+  claim_ru: Пять рукописных курсов начаты 23–28 июня 2026, последние коммиты 7 сентября 2026; 135 коммитов затронули modules/,
+    1 485 касаний файлов уроков, около 600 в месяц.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:552
+    quote: начаты 23–28 июня 2026, последние коммиты — 7 сентября 2026, то есть корпус живёт
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:562
+    quote: '| **итого** | **135** | **1 485** |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:564
+    quote: '**1 485 касаний файлов уроков за 2,4 месяца — порядка 600 касаний в месяц.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-two-courses-migrated
+  claim_en: 'The document corrects an earlier note: two courses (embedded-systems and extrasensory), not one, have moved to
+    separate_files, both in the same half-finished state with the legacy content.md not removed.'
+  claim_ru: 'Документ поправляет прежнюю запись: на separate_files перешли два курса (embedded-systems и extrasensory), а
+    не один, оба в одном половинчатом состоянии, легаси content.md не удалён.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:123
+    quote: на `separate_files` перешли два курса, а не один.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:128
+    quote: легаси `content.md` не удалён.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-n1-statement-outdated
+  claim_en: The document says the claim 'embedded did not follow the decision' is outdated, citing a commit message that mentions
+    publishing to the platform.
+  claim_ru: Документ говорит, что утверждение «embedded решению не последовал» устарело, ссылаясь на сообщение коммита о публикации
+    на платформу.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:126
+    quote: То есть утверждение «embedded решению не последовал» устарело
+    relation: supports
+  - source: course-repos-git-history
+    locator: docs/MIGRATION_COST.md:124
+    quote: '`40facee «Migrate to separate_files content_mode;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-two-representations-201
+  claim_en: '201 of 399 nodes exist in two representations at once (legacy content.md and contents/): 117 in embedded-systems
+    and 84 in extrasensory.'
+  claim_ru: '201 из 399 узлов существует одновременно в двух представлениях (легаси content.md и contents/): 117 в embedded-systems
+    и 84 в extrasensory.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:142
+    quote: '**201 узел** сейчас существует в двух представлениях одновременно.'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:140
+    quote: '| **итого** | **197** | **1** | **201** | **399** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-divergence-161
+  claim_en: 161 of the 201 double-representation nodes have diverged by prose (103 in embedded-systems, 58 in extrasensory),
+    with 3,241 prose lines present only in the legacy file; only 40 differ in service lines alone.
+  claim_ru: 161 из 201 узла с двумя представлениями разошёлся по прозе (103 в embedded-systems, 58 в extrasensory), 3 241
+    строка прозы есть только в легаси-файле; лишь 40 различаются только служебными строками.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:163
+    quote: '**161 узел из 201 нельзя удалить автоматически.**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:161
+    quote: '| **итого** | **201** | **161** | **3 241** | **1 223 299** | — | — | **1 732** |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:166
+    quote: удаляемых узлов — 40 (все различия служебные).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-divergence-loss-chars
+  claim_en: Deleting the legacy copies by script would irreversibly lose 1,223,299 characters of prose that exist only in
+    content.md.
+  claim_ru: Удаление легаси-копий скриптом безвозвратно уничтожит 1 223 299 символов прозы, существующей только в content.md.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:423
+    quote: безвозвратно теряется **1 223 299 символов прозы**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-divergence-review-edits
+  claim_en: 'A known case of divergence: edits from an outside review landed only in content.md, not the published representation;
+    the document says it is one of the 161, not an exception.'
+  claim_ru: 'Известный случай расхождения: правки внешнего ревью легли только в content.md, а не в публикуемое представление;
+    документ называет его одним из 161, а не исключением.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:173
+    quote: не исключение, а один из 161.
+    relation: supports
+  - source: course-repos-git-history
+    locator: docs/MIGRATION_COST.md:409
+    quote: '| коммит `62fbcf8` | не исправлено |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-bilingual-156-of-404
+  claim_en: '156 of the 404 files in already created contents/ folders are still bilingual (116 of 234 in embedded, 40 of
+    170 in extrasensory): the folder-per-language layout exists but the languages were not separated.'
+  claim_ru: '156 из 404 файлов в уже созданных каталогах contents/ остались двуязычными (116 из 234 в embedded, 40 из 170
+    в extrasensory): раскладка есть, а языки не разделены.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:49
+    quote: '**156 из 404 файлов в уже созданных каталогах'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:51
+    quote: файл-на-язык создан, а разделение языков внутри него не произошло.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-bilingual-student-risk
+  claim_en: The document says that with half the embedded files bilingual, the platform would give a Russian-speaking student
+    English text.
+  claim_ru: Документ говорит, что при двуязычности половины файлов embedded платформа отдаст русскому студенту английский
+    текст.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:53
+    quote: платформа отдаст русскому студенту
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-unpaired-markers
+  claim_en: Files with unbalanced <details> or code-fence markers (29 in embedded-systems, 1 in uap) would be copied whole
+    into both languages by the splitter and must be repaired first.
+  claim_ru: Файлы с непарными <details> или кодовыми блоками (29 в embedded-systems, 1 в uap) сплиттер копирует целиком в
+    оба языка, их нужно сначала чинить.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:101
+    quote: 29 файлов embedded и 1 файл uap нельзя пропускать через сплиттер
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-mermaid-917
+  claim_en: 917 mermaid blocks (714 embedded, 188 extrasensory, 15 uap) are copied verbatim into both languages; the document
+    later says the platform renders mermaid natively, so prerendering is not needed.
+  claim_ru: 917 блоков mermaid (714 embedded, 188 extrasensory, 15 uap) копируются дословно в оба языка; позже документ говорит,
+    что платформа поддерживает mermaid штатно, пререндер не нужен.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:107
+    quote: 'в портфеле **917**: 714 в embedded-systems, 188 в extrasensory, 15 в uap.'
+    relation: supports
+  - source: platform-website-code
+    locator: docs/MIGRATION_COST.md:324
+    quote: '**платформа поддерживает mermaid штатно**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-seven-languages
+  claim_en: The platform knows seven languages (ru, ua, en, es, kz, de, fr) while both migrated courses use two; the numbers
+    are given as scale of the schema, not as a translation plan.
+  claim_ru: Платформа знает семь языков (ru, ua, en, es, kz, de, fr), оба мигрированных курса используют два; числа даны как
+    масштаб схемы, а не как план перевода.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:113
+    quote: '`ru`, `ua`, `en`,'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:116
+    quote: Числа приведены не как план перевода, а как масштаб схемы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-broken-links-884
+  claim_en: Of 2,630 relative links in publishable lesson bodies, 884 are broken in 154 files (845 embedded-systems, 39 uap);
+    729 can be fixed by script and 155 need a human.
+  claim_ru: Из 2 630 относительных ссылок в публикуемых телах уроков 884 битые в 154 файлах (845 embedded-systems, 39 uap);
+    729 чинятся скриптом, 155 требуют человека.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:203
+    quote: '| **итого** | **652** | **2 630** | **884** | **154** | **729** | **155** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-extrasensory-links-fixed
+  claim_en: 1,044 broken links of extrasensory were fixed by one commit and that course now has zero unresolvable relative
+    links; the document uses this as a price reference for a fixable defect class.
+  claim_ru: 1 044 битые ссылки extrasensory исправлены одним коммитом, сегодня в курсе ноль неразрешимых относительных ссылок;
+    документ использует это как цену-ориентир устранимого класса дефектов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:207
+    quote: '**Первая: 1 044 битые ссылки extrasensory уже починены.**'
+    relation: supports
+  - source: course-repos-git-history
+    locator: docs/MIGRATION_COST.md:207
+    quote: Коммит `8c75795 «complete course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-embedded-links-775
+  claim_en: In embedded-systems 775 of 889 relative links in published contents/ files (87 %) are broken, against 70 of 796
+    in legacy content.md; the document ascribes this to files moved one level deeper with paths copied verbatim.
+  claim_ru: В embedded-systems 775 из 889 относительных ссылок в публикуемых файлах contents/ (87 %) битые, против 70 из 796
+    в легаси content.md; документ объясняет это сдвигом файлов на уровень глубже при дословном копировании путей.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:216
+    quote: '- публикуемые `contents/*.md`: 889 относительных ссылок, битых **775 (87 %)**.'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:219
+    quote: уровнем глубже, пути скопированы дословно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-missing-source-material
+  claim_en: 135 broken embedded links point to a knowledge/arcanum12th-documents/documents/ path that does not exist in the
+    course; the document calls this missing material, not a migration defect, and says it persists under both options.
+  claim_ru: 135 битых ссылок embedded ведут в путь knowledge/arcanum12th-documents/documents/, которого в курсе нет; документ
+    называет это отсутствующим материалом, а не миграционным дефектом, и говорит, что он остаётся при обоих вариантах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:225
+    quote: на `knowledge/arcanum12th-documents/documents/…`, которого в курсе нет вовсе.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:226
+    quote: Это не миграционный дефект, а отсутствующий материал
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-all-relative-links-unresolved
+  claim_en: The document says all 2,630 relative links, including the 809 healthy ones in extrasensory, do not resolve on
+    the platform at all, because it has no repository file structure; the claim about no link-rewriting tool rests on its
+    context-upload review.
+  claim_ru: Документ говорит, что все 2 630 относительных ссылок, включая 809 здоровых в extrasensory, на платформе не разрешаются
+    в принципе, поскольку там нет файловой структуры репозитория; утверждение об отсутствии инструмента переписывания опирается
+    на обзор загрузки контекста.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:235
+    quote: '**на платформе не разрешаются'
+    relation: supports
+  - source: review-context-upload
+    locator: docs/MIGRATION_COST.md:240
+    quote: '`docs/reviews/2026-09-07-context-upload-research.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''review-context-upload''] (Addendum C rule
+      3).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-service-blocks-312
+  claim_en: 'Counting the 802 publishable bodies: an H1 duplicating the YAML title is in 799 files; 312 files hold at least
+    one other service block (navigation, breadcrumbs, source tables, provenance footers, context tables).'
+  claim_ru: 'По 802 публикуемым телам: H1, дублирующий title из YAML, есть в 799 файлах; ещё хотя бы один служебный блок (навигация,
+    хлебные крошки, таблицы источников, провенанс, контекст) — в 312 файлах.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:249
+    quote: '| H1 в теле при `title` в YAML (N-3) | **799 из 802** | автоматически |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:259
+    quote: '**Файлов, содержащих хотя бы один служебный блок (не считая H1): 312 из 802.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-service-blocks-expensive-part
+  claim_en: The document judges the H1 removal cheap and mechanical, and the costly part to be 268 semi-automatic cases (122
+    source tables, 74 provenance footers, 72 context tables) that must be sorted into YAML fields.
+  claim_ru: Документ считает удаление H1 дешёвым и механическим, а дорогой частью — 268 полуавтоматических случаев (122 таблицы
+    источников, 74 провенанса, 72 контекста), которые надо разложить по полям YAML.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:265
+    quote: самая дешёвая правка из всех перечисленных, полностью механическая.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:267
+    quote: (122 таблицы источников + 74 провенанса + 72 контекста)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-yaml-i18n-counts
+  claim_en: Of 1,532 human-readable string fields in YAML, 243 glue two languages with ' / ' and only 2 already use the canonical
+    {language, content} list; automatic splitting needs manual checks because ' / ' also occurs inside titles.
+  claim_ru: Из 1 532 человекочитаемых строковых полей YAML 243 склеивают два языка через « / » и лишь 2 уже в каноническом
+    виде {language, content}; авторазбиение требует ручной проверки, потому что « / » встречается и внутри заголовков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:281
+    quote: '| человекочитаемых полей строкой | **1 532** (title 1 007, description 374, summary 151) |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:283
+    quote: '| уже в каноническом виде `{language, content}` | **2** (оба в `threads/…/thread.yaml`) |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:299
+    quote: встречается и внутри самих заголовков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-nothing-rewrites-links
+  claim_en: Relative-link rewriting at upload exists nowhere (CLI, API or site); the document calls it the first blocker for
+    option A and wants an unresolved link to be a publication error.
+  claim_ru: Переписывания относительных ссылок при выгрузке нет нигде (CLI, API, сайт); документ называет это первым блокером
+    варианта А и хочет, чтобы неразрешённая ссылка была ошибкой публикации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-context-upload
+    locator: docs/MIGRATION_COST.md:339
+    quote: 'Его нет нигде: ни в CLI,'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:343
+    quote: Неразрешённая ссылка должна быть ошибкой публикации, а не молчаливым
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''review-context-upload''] (Addendum C rule
+      3).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-no-private-guard
+  claim_en: The upload CLI has no check for private-only/, copyright or file type; a --public flag publishes a repository
+    with PDFs in one command without warning; the format spec has no copyright risk class.
+  claim_ru: В CLI выгрузки нет проверки на private-only/, копирайт или тип файла; флаг --public публикует репозиторий с PDF
+    одной командой без предупреждения; в спеке формата нет класса риска «копирайт».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-cli-review
+    locator: docs/MIGRATION_COST.md:349
+    quote: В CLI нет ни одной проверки
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:352
+    quote: репозиторий с PDF одной командой без предупреждения.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:353
+    quote: '«копирайт» нет вовсе: CRS7xx — про размер, LFS'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''review-cli-review''] (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-validator-weak
+  claim_en: The CLI validator collects keys by regex and validates almost no values; test runs gave extrasensory 15 errors,
+    embedded-systems 192 errors with 8 silently skipped violations, and uap printed OK despite 7 violations.
+  claim_ru: Валидатор CLI собирает ключи регекспом и почти не проверяет значения; прогоны дали extrasensory 15 ошибок, embedded-systems
+    192 ошибки при 8 молча пропущенных нарушениях, uap выдал OK при 7 нарушениях.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:355
+    quote: собирает ключи регекспом, значения не валидируются нигде кроме `homework.type`
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:358
+    quote: embedded-systems 192 ошибки при 8 молча пропущенных схемных нарушениях,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-dedup-corrupts-platform
+  claim_en: Matching of local to remote entities in publish apply does not work, which can create duplicates or silently update
+    another entity; the document calls it the only item that damages data on the platform rather than in the repository.
+  claim_ru: Сопоставление локальных и удалённых сущностей в publish apply не работает, что даёт дубликаты или тихое обновление
+    чужой сущности; документ называет это единственным пунктом, портящим данные на платформе, а не в репозитории.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-cli-review
+    locator: docs/MIGRATION_COST.md:360
+    quote: Сопоставление локальной сущности с удалённой
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:366
+    quote: при повторной выгрузке портит данные **на платформе**, а не в репозитории.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''review-cli-review''] (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-already-exists
+  claim_en: 'Not to be built because it already works: the document-API client, native mermaid rendering, per-language markdown
+    storage, and the safe content modes (separate_files, single_language, platform_translated) in which the splitter is not
+    called.'
+  claim_ru: 'Строить не надо, уже работает: клиент к API документов, штатный mermaid, хранение markdown по языкам, безопасные
+    режимы (separate_files, single_language, platform_translated), где сплиттер не вызывается.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:319
+    quote: '**Не надо строить — уже есть и работает:**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:330
+    quote: '`platform_translated` безопасны'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-tooling-splitter-removed
+  claim_en: 'The splitter is to be deleted by decision N-1, and the document''s analysis is said to confirm this: 52 of 52
+    embedded lessons wrong, median inflation +12,478 characters per lesson, 1,742 hits of its own leak check.'
+  claim_ru: 'Сплиттер по решению N-1 удаляется, и разбор документа, по его словам, это подтверждает: 52 из 52 уроков embedded
+    неверны, медиана раздувания +12 478 символов на урок, 1 742 сработки собственного leak_check.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:387
+    quote: количественно (52 из 52 уроков embedded неверны,
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:388
+    quote: 1 742 сработки собственного `leak_check`,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-leak-check-not-protection
+  claim_en: 'The document corrects a reading of leak_check: it detects cross-language leaks in split content and cannot protect
+    private material, so it must not be cited as proof that leaks are controlled.'
+  claim_ru: 'Документ поправляет трактовку leak_check: он ищет межъязыковые утечки в разделённом контенте и не защищает приватные
+    материалы, поэтому его нельзя приводить как довод, что утечка контролируется.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:392
+    quote: это детектор межъязыковых утечек
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:395
+    quote: Использовать его как аргумент «утечка контролируется» нельзя.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-spec-rules-84-42
+  claim_en: The format spec holds 84 CRS rules of which 42 are implemented in the prototype linter; under option B about 41
+    rules, roughly half the standard, would fall away.
+  claim_ru: Спека формата содержит 84 правила CRS, из них 42 реализованы в прототипе линтера; при варианте Б отпадает порядка
+    41 правила, примерно половина стандарта.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:465
+    quote: '**84 правила**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:479
+    quote: Итого отпадает порядка 41 правила из 84, то есть примерно половина стандарта.
+    relation: supports
+  - source: course-format-spec-migcost
+    locator: docs/MIGRATION_COST.md:465
+    quote: '`docs/COURSE_FORMAT_SPEC.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-migration-extrasensory-table
+  claim_en: 'Migration of extrasensory (July-September 2026): 1,044 broken links fixed; legacy copies not removed (84 nodes),
+    prose diverged in 58 nodes, 40 of 170 files still bilingual.'
+  claim_ru: 'Миграция extrasensory (июль–сентябрь 2026): 1 044 битые ссылки исправлены; легаси не удалены (84 узла), проза
+    разошлась в 58 узлах, 40 из 170 файлов остались двуязычными.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:402
+    quote: '**Что произошло при миграции extrasensory (одна волна, июль–сентябрь 2026):**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:410
+    quote: '| Языки не разделились в самих `contents/` | 40 файлов из 170 | не исправлено |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-migration-embedded-table
+  claim_en: 'Migration of embedded-systems (one commit): 775 of 889 relative links broken, 117 nodes in two representations,
+    103 diverged by prose, 116 of 234 files bilingual, 29 files with unbalanced markers; all marked not fixed.'
+  claim_ru: 'Миграция embedded-systems (один коммит): 775 из 889 относительных ссылок битые, 117 узлов в двух представлениях,
+    103 разошлись по прозе, 116 из 234 файлов двуязычные, 29 файлов с небалансом маркеров; всё отмечено как не исправленное.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:412
+    quote: '**Что произошло при миграции embedded-systems (коммит `40facee`):**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:419
+    quote: '| Языки не разделились | **116 файлов из 234** | не исправлено |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-risk-main-is-half-done
+  claim_en: The document judges that the main risk of option A is not a technical error but repeating the same half-done execution
+    (create the new representation, keep the old one), which it says ended both prior migrations the same way.
+  claim_ru: Документ считает главным риском варианта А не техническую ошибку, а повторение того же половинчатого исполнения
+    (создать новое представление и не убрать старое), чем, по его словам, закончились обе прошлые миграции.
+  type: hypothesis
+  polarity: positive
+  scope_en: Two precedents only; the statement is an interpretation, not a tested forecast.
+  scope_ru: Только два прецедента; это интерпретация, а не проверенный прогноз.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:442
+    quote: 'половинчатого исполнения**: создать новое представление и не убрать старое.'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:443
+    quote: Оба прецедента закончились именно так, оба раза без злого умысла
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-option-b-permanent-divergence
+  claim_en: The document predicts that under option B divergence becomes the permanent state, and that review edits must be
+    carried twice, once to the repository and once to the platform by hand.
+  claim_ru: 'Документ предсказывает, что при варианте Б расхождение становится постоянным состоянием, а правки ревью приходится
+    переносить дважды: в репозиторий и вручную на платформу.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:571
+    quote: '**Расхождение становится постоянным состоянием, а не аварией.**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:574
+    quote: '**Ревью теряет адресата.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-option-b-no-diff-no-check
+  claim_en: The document says there is no basis to expect better results between repository and platform than inside one repository,
+    because no diff is available and no automatic check is planned; it admits it does not know whether the platform keeps
+    lesson version history.
+  claim_ru: 'Документ говорит, что нет оснований ожидать лучшего результата между репозиторием и платформой, чем внутри одного
+    репозитория: diff недоступен, автоматическая сверка не планируется; признаёт, что не знает, есть ли история версий урока
+    на платформе.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:585
+    quote: Ожидать лучшего результата между репозиторием и платформой, где diff недоступен,
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:691
+    quote: '**Есть ли на платформе история версий урока?**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-reversibility-asymmetry
+  claim_en: Option A is reversible at any time; option B is reversible only while the platform is not filled, because after
+    hand edits to 250 lessons each lesson needs a decision on which text wins.
+  claim_ru: Вариант А обратим в любой момент; вариант Б обратим только пока платформа не наполнена, потому что после ручной
+    правки 250 уроков по каждому надо решать, чей текст главнее.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:612
+    quote: '**А обратим, Б обратим только пока платформа не наполнена.**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:606
+    quote: требует решить по каждому уроку, чей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-owner-key-question
+  claim_en: 'The document puts one question first: who edits a course after launch, the author in the repository or an editor
+    on the platform; it says the answer rules out option B or makes option A not worth it.'
+  claim_ru: Документ ставит первым вопрос, кто редактирует курс после запуска — автор в репозитории или редактор на платформе;
+    по его словам, ответ исключает вариант Б или обесценивает вариант А.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:653
+    quote: '**Кто редактирует курс после запуска — автор в репозитории или редактор на платформе?**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:655
+    quote: вариант Б невозможен ни при какой стоимости миграции
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-owner-questions-unanswerable
+  claim_en: The document says its numbers answer how much work, not the eleven listed owner questions, none of which can be
+    derived from the repository.
+  claim_ru: Документ говорит, что его числа отвечают на вопрос «сколько работы», но не на одиннадцать перечисленных вопросов
+    владельцу, ни один из которых нельзя вывести из репозитория.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:648
+    quote: Числа выше отвечают на вопрос «сколько работы». Они не отвечают на следующие вопросы,
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:649
+    quote: и ни один из них нельзя вывести из репозитория.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-question-languages-open
+  claim_en: 'The number of languages actually planned is left open: with seven languages option B means 1,750 manual operations
+    for a first upload, with two languages 500.'
+  claim_ru: 'Число реально планируемых языков оставлено открытым: при семи языках вариант Б — 1 750 ручных операций на первую
+    выгрузку, при двух — 500.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:666
+    quote: '**Сколько языков реально планируется?**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:668
+    quote: на первую выгрузку и столько же на каждый следующий цикл правок.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-copyright-103-files
+  claim_en: A copyright audit counted 103 copyright-sensitive files (about 470.8 MB) in three repositories, 15 of them in
+    private-only/ folders with a written ban on publication and 46 living in git history; the CLI has no protection against
+    uploading them.
+  claim_ru: Аудит копирайта насчитал 103 копирайтных файла (около 470,8 МБ) в трёх репозиториях, из них 15 в каталогах private-only/
+    с письменным запретом публикации и 46 в истории git; защиты от их выгрузки в CLI нет.
+  type: observation
+  polarity: positive
+  scope_en: 'Legal-sensitive item: the figures are the audit''s, repeated by this document; no legal status is assessed here.'
+  scope_ru: 'Юридически чувствительный пункт: цифры принадлежат аудиту и повторены документом; правовой статус здесь не оценивается.'
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-copyright-audit
+    locator: docs/MIGRATION_COST.md:492
+    quote: '`docs/reviews/2026-09-07-copyright-audit.md`'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:492
+    quote: '**103 копирайтных файла, ≈470.8 МБ**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:494
+    quote: '**15 файлов в шести'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:497
+    quote: Защиты от их выгрузки в CLI нет вовсе.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-copyright-only-privacy-holds
+  claim_en: No publishable lesson body references private-only/ or private/, and all 15 repositories and the hub are PRIVATE
+    on GitHub; the document says the question becomes acute when they go public.
+  claim_ru: Ни одно публикуемое тело урока не ссылается на private-only/ или private/, а все 15 репозиториев и хаб на GitHub
+    приватные; документ говорит, что вопрос станет острым при переводе в public.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:499
+    quote: '**ни одно публикуемое тело урока'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:502
+    quote: Все 15 репозиториев и хаб сегодня PRIVATE на GitHub
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-copyright-only-barrier
+  claim_en: The document says the only thing between 103 copyright-sensitive files and a leak is that all repositories are
+    private, and that making the repositories public is the trigger.
+  claim_ru: Документ говорит, что единственное, что стоит между 103 копирайтными файлами и утечкой, — приватность репозиториев;
+    перевод в public — триггер.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:704
+    quote: единственное, что стоит между 103 копирайтными файлами и утечкой.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-external-sources-302
+  claim_en: Embedded-systems links to 302 PDFs by external URL; the document says that if a source becomes unavailable the
+    lesson loses its evidence base, so external link integrity matters under either option.
+  claim_ru: Embedded-systems ссылается на 302 PDF по внешним URL; документ говорит, что при недоступности источника урок теряет
+    доказательную базу, поэтому целостность внешних ссылок нужна при любом варианте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:512
+    quote: 302 ссылки на PDF по внешним URL
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:513
+    quote: урок теряет доказательную базу.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-pdf-size-limit
+  claim_en: The extrasensory PDFs total 447 MB against an upload limit of 15 MiB, so separate storage, external links or not
+    uploading them is needed.
+  claim_ru: PDF extrasensory занимают 447 МБ при лимите загрузки 15 МиБ, поэтому нужно отдельное хранилище, внешние ссылки
+    или отказ от выгрузки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:382
+    quote: Лимит загрузки — 15 МиБ
+    relation: supports
+  - source: platform-website-code
+    locator: docs/MIGRATION_COST.md:382
+    quote: '`upload-limits.ts:16-18`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-text-volume-concentration
+  claim_en: 'Of 18,766,939 bytes of publishable text, 92 % sits in two courses: embedded-systems 14,059,932 and extrasensory
+    3,268,859.'
+  claim_ru: 'Из 18 766 939 байт публикуемого текста 92 % приходится на два курса: embedded-systems 14 059 932 и extrasensory
+    3 268 859.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:540
+    quote: 'Объём текста: **18 766 939 байт**'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:541
+    quote: То есть 92 % объёма приходится на два курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-stay-as-is-claims-vs-fact
+  claim_en: 'The document sets claimed against actual state: file-per-language declared but 156 of 404 files bilingual; one
+    source of truth declared but 201 nodes in two representations; publishable content clean declared but 312 files hold service
+    blocks.'
+  claim_ru: 'Документ сопоставляет заявленное и фактическое: файл-на-язык заявлен, но 156 из 404 файлов двуязычны; один источник
+    истины заявлен, но 201 узел в двух представлениях; чистота публикуемого контента заявлена, но 312 файлов содержат служебные
+    блоки.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:626
+    quote: '| Что заявлено | Что фактически |'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:629
+    quote: '| Один источник истины на урок | **201 узел в двух представлениях**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-stay-as-is-ongoing-cost
+  claim_en: 'The document says the cost of staying as-is is ongoing, not one-off: about 600 lesson-file touches a month go
+    into a corpus where 161 nodes already have two diverging representations.'
+  claim_ru: 'Документ говорит, что цена состояния «как сейчас» текущая, а не разовая: около 600 касаний файлов уроков в месяц
+    идут в корпус, где 161 узел уже имеет два расходящихся представления.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:634
+    quote: 'Стоимость этого состояния не разовая, а текущая:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-work-done-toward-a
+  claim_en: The document says part of the work is already done in the direction of option A (202 nodes with contents/, 42
+    linter rules, the 84-rule spec, fixed extrasensory links, a platform i18n sample) and would lose about half its value
+    under option B.
+  claim_ru: Документ говорит, что часть работы уже сделана в направлении варианта А (202 узла с contents/, 42 правила линтера,
+    спека из 84 правил, исправленные ссылки extrasensory, образец i18n с платформы) и при варианте Б обесценится примерно
+    наполовину.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:639
+    quote: 'и её не придётся делать заново: 202 узла с каталогами `contents/`, 42 правила'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:642
+    quote: примерно наполовину (см. Б1).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-platform-answered-questions
+  claim_en: 'Two platform questions that were open earlier are reported as now answered: mermaid is supported natively, and
+    relative links are not rewritten anywhere, so all 2,630 block upload under option A.'
+  claim_ru: 'Два вопроса о платформе, ранее открытые, названы решёнными: mermaid поддерживается штатно, а относительные ссылки
+    нигде не переписываются, поэтому все 2 630 блокируют выгрузку при варианте А.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:681
+    quote: 'теперь имеют ответ и решению не мешают:'
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:685
+    quote: '**относительную ссылку платформа не переписывает нигде**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04
+- id: f-migcost-platform-doc-no-module-link
+  claim_en: The platform's document entity has only a nullable courseId and no link to module or lesson, so context tables
+    and mandatory-source tables can be moved only to course level; the document marks this as platform work (database migration
+    and API changes).
+  claim_ru: У документа на платформе есть только nullable courseId, связи с модулем и уроком нет, поэтому таблицы контекста
+    и обязательных источников можно вынести лишь на уровень курса; документ относит это к работе на платформе (миграция БД
+    и правки API).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MIGRATION_COST.md:378
+    quote: у `documents` есть только nullable `courseId`.
+    relation: supports
+  - source: self
+    locator: docs/MIGRATION_COST.md:380
+    quote: Это работа на платформе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b04
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b04

@@ -1,0 +1,64 @@
+run_id: run-courses-hub-ver-b50
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/embedded-systems (templates/lab-report-template.md; modules 08-13 content, contents/en|ru, README, module.yaml;
+    modules 14-15 README and module.yaml; projects, readings and sources README)
+  findings_checked: 85
+  passed: 84
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b50-m09-lesson-titles-vs-platform-set
+notes: 'Batch b50 (embedded-systems course: lab report template, modules 08-15, projects, readings and sources READMEs). All
+  quotes stand at their locators and were read in context, including the twin files contents/en.md and contents/ru.md (damage
+  claims for modules 08-13 confirmed against the full files). Own-text findings that pass are set to proven = the document
+  says this; nothing outside the files was checked (platform characterisations, seL4 verification, Buran and DRAKON title
+  claims are study-text and stay stated). Fidelity: stated goals and ability targets (no outcome data given, as the writer
+  says), evidence-first rules (claims only with traceable evidence, what-is-not-proven statement, no tutorial for safety claims),
+  draft status of modules 14-15, the non-clinical wording of the health-monitor track and the source registry limits are recorded
+  faithfully; the writer also flagged unsupported items (no source for platform and industry generalisations, no grading scale
+  in the template, no access dates in the registry). Minor wording notes, not failures: f-b50-m15-pilot-myth says "to be dispelled"
+  while the title only says "pilot myth"; f-b50-m11-standards-covered "does not claim to prepare for certification" is an
+  absence in the file, true but not a quoted statement; f-b50-srcs-own-articles relies on the corner convention that arcanum12th
+  pages are ASRP publications (not printed in the registry). No personal data, prices, student data (template fields are blank)
+  or contract terms found. Health: only a non-clinical educational monitor track; no health or ability effect claims. Core
+  candidates not promoted. Document and sources parts left semantic pending for the assembler. Failed reasons — f-b50-m09-lesson-titles-vs-platform-set:
+  The README lesson titles and the content.md platform set are two different kinds of list: titles name lesson topics, the
+  set names platforms the module surveys. That the titles add SafeRTOS, ARINC 653, Jailhouse, Bao, Xen and omit ThreadX is
+  a difference in coverage, not two contradicting statements, so type internal-inconsistency is not supported. The facts quoted
+  are accurate; kept open.'
+prompt_version: knowledge-verify/1.0
+standard: asrp-knowledge/1.2
+inputs:
+- path: courses/embedded-systems (templates/lab-report-template.md; modules 08-13 content, contents/en|ru, README, module.yaml;
+    modules 14-15 README and module.yaml; projects, readings and sources README)
+  sha256: null
+outputs:
+- path: knowledge/findings/b50-es-lab-report-template.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m08-open-rtos-platforms.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m09-commercial-certified-rtos.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m10-drivers-buses-distributed.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m11-safety-security-verification.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m12-capstone-product-studio.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m13-assembly-microarchitecture.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m14-drakon-visual-language.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-m15-buran-case-study.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-projects-readme.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-readings-readme.yaml
+  sha256: null
+- path: knowledge/findings/b50-es-sources-readme.yaml
+  sha256: null

@@ -1,0 +1,644 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-artmod-publishable-structure
+  claim_en: The modules README calls itself the "publishable" structure of the course and lists five modules with two lessons
+    each; module 5 lies outside batch b37.
+  claim_ru: README модулей называет себя «публикуемой» структурой курса и перечисляет пять модулей по два урока; модуль 5
+    вне батча b37.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/README.md:3
+    quote: Публикуемая структура курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-five-modules
+  claim_en: The structure table lists five modules (artifact as system; material, symbol, design; making and documentation;
+    magic machines and wearables; evaluation, ethics and operation), two lessons each, ten lessons in all.
+  claim_ru: Таблица структуры перечисляет пять модулей (артефакт как система; материал, символ и дизайн; производство и документация;
+    магические машины и wearables; оценка, этика и эксплуатация) по два урока, всего десять уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/README.md:7
+    quote: '| 1 | [Артефакт как система](01-artifact-as-system/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/README.md:11
+    quote: '| 5 | [Оценка, этика и эксплуатация](05-evaluation-ethics/) | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-status-draft
+  claim_en: Each of the four module descriptors in this batch carries status draft, so the whole published structure is a
+    draft.
+  claim_ru: Каждый из четырёх дескрипторов модулей в этом батче имеет статус draft, то есть вся публикуемая структура — черновик.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-publishable-vs-draft
+  claim_en: The README calls the structure "publishable" while every module descriptor is marked draft; the two are compatible
+    if "publishable" means "meant to be published", but the README gives no date or release step.
+  claim_ru: README называет структуру «публикуемой», тогда как каждый дескриптор модуля помечен draft; это совместимо, если
+    «публикуемая» значит «предназначенная к публикации», но README не называет ни даты, ни шага выпуска.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/README.md:3
+    quote: Публикуемая структура курса
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Both quotes verified. The claim itself says the two are compatible; the type internal-inconsistency is a loose
+      label, the wording is fair.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-remote-id-empty
+  claim_en: The remote_id field is empty in all four module descriptors, which shows no module has been linked to a platform
+    record in this checkout.
+  claim_ru: Поле remote_id пусто во всех четырёх дескрипторах модулей, то есть ни один модуль в этой копии не связан с записью
+    на платформе.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Empty remote_id is verified in all four module.yaml files; 'shows no module is linked' is a mild inference and
+      is limited to this checkout.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-goal-template
+  claim_en: 'The stated goal of each module is the same sentence: to give the learner a working map of the topic, basic terminology
+    and checkable practical actions for the next stage of the course; the four module goals do not differ by topic.'
+  claim_ru: 'Заявленная цель каждого модуля — одно и то же предложение: дать ученику рабочую карту темы, базовую терминологию
+    и проверяемые практические действия для следующего этапа курса; цели четырёх модулей не различаются по теме.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-result-template
+  claim_en: 'The stated result of each module is the same: the learner can explain the key limits of the topic, do a minimal
+    practice and record the outcome in an engineering or research journal; no health, ability or other effect is promised.'
+  claim_ru: 'Заявленный результат каждого модуля один и тот же: ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать итог в инженерный или исследовательский журнал; ни здоровье, ни способности, ни иной эффект
+    не обещаются.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-source-guidance
+  claim_en: Each module tells the author to use knowledge/source-materials for the author and media frame and knowledge/research
+    for checkable publications, standards and documentation.
+  claim_ru: Каждый модуль предписывает использовать knowledge/source-materials для авторской и медийной рамки и knowledge/research
+    для проверяемых публикаций, стандартов и документации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-local-knowledge-layer
+    locator: courses/artifacts/modules/01-artifact-as-system/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: art-local-knowledge-layer
+    locator: courses/artifacts/modules/02-material-symbol-design/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: art-local-knowledge-layer
+    locator: courses/artifacts/modules/03-making-and-documentation/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: art-local-knowledge-layer
+    locator: courses/artifacts/modules/04-magic-machines-wearables/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-placeholder-descriptions
+  claim_en: 'The descriptions of modules and lessons only repeat the title ("Module of the course: ..."), so the descriptors
+    carry no separate summary.'
+  claim_ru: 'Описания модулей и уроков лишь повторяют название («Модуль курса: …»), так что дескрипторы не содержат отдельного
+    резюме.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/module.yaml:7
+    quote: 'description: "Модуль курса: Артефакт как система"'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:7
+    quote: 'description: "Модуль курса: Магические машины и wearables"'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/lesson.yaml:7
+    quote: 'description: "Урок: Объект, пользователь, контекст и protocol of use"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-m1-lessons
+  claim_en: 'Module 1 README lists two lessons: object, user, context and protocol of use; and amulet, talisman, instrument:
+    working definitions.'
+  claim_ru: 'README модуля 1 перечисляет два урока: «Объект, пользователь, контекст и protocol of use» и «Амулет, талисман,
+    инструмент: рабочие определения».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/README.md:7
+    quote: '- 1. [Объект, пользователь, контекст и protocol of use]'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/01-artifact-as-system/README.md:8
+    quote: '- 2. [Амулет, талисман, инструмент: рабочие определения]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-m2-lessons
+  claim_en: 'Module 2 README lists two lessons: materials, form, texture and wearability; and symbolic layers: sign, memory,
+    ritual, identity.'
+  claim_ru: 'README модуля 2 перечисляет два урока: «Материалы, форма, текстура и носимость» и «Символические слои: знак,
+    память, ритуал, идентичность».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/README.md:7
+    quote: '- 1. [Материалы, форма, текстура и носимость]'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/02-material-symbol-design/README.md:8
+    quote: '- 2. [Символические слои: знак, память, ритуал, идентичность]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-m3-lessons
+  claim_en: 'Module 3 README lists two lessons: manufacturing process map; and versioning, provenance and observation journal.'
+  claim_ru: 'README модуля 3 перечисляет два урока: «Технологическая карта изготовления» и «Версионирование, provenance и
+    журнал наблюдений».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/README.md:7
+    quote: '- 1. [Технологическая карта изготовления]'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/03-making-and-documentation/README.md:8
+    quote: '- 2. [Версионирование, provenance и журнал наблюдений]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37
+- id: f-artmod-m4-lessons
+  claim_en: 'Module 4 README lists two lessons: sensors, feedback and embodied interaction; and power, enclosure, durability
+    and privacy.'
+  claim_ru: 'README модуля 4 перечисляет два урока: «Сенсоры, feedback и embodied interaction» и «Power, enclosure, durability
+    и privacy».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/README.md:7
+    quote: '- 1. [Сенсоры, feedback и embodied interaction]'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/README.md:8
+    quote: '- 2. [Power, enclosure, durability и privacy]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-verify-courses-hub-b37
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b37

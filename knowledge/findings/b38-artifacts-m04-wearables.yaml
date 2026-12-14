@@ -1,0 +1,1349 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b38m4-status-draft
+  claim_en: The module file and both lesson files carry status draft and an empty remote_id, so the module is marked as not
+    final and not yet synchronised to the platform.
+  claim_ru: 'Файл модуля и оба файла уроков имеют status draft и пустой remote_id: модуль помечен как не финальный и ещё не
+    синхронизирован с платформой.'
+  type: observation
+  polarity: positive
+  scope_en: Module 4 only; draft status of other modules is not in this batch.
+  scope_ru: Только модуль 4; статус других модулей не входит в партию.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The files show status draft on module and both lessons and an empty remote_id on the module. The conclusion "not
+      yet synchronised to the platform" is not stated in the Artifacts course files (the rule that empty remote_id means not
+      synchronised is in the Body Building README) and lesson remote_id lines are not quoted; the claim says more than the
+      cited text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-structure
+  claim_en: Module 4 is titled "Магические машины и wearables" (Magic machines and wearables), is module index 4 of the course
+    and lists two lessons.
+  claim_ru: Модуль 4 называется «Магические машины и wearables», имеет индекс 4 в курсе и перечисляет два урока.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:6
+    quote: 'title: "Магические машины и wearables"'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:5
+    quote: 'index: 4'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:16
+    quote: 'slug: 01-sensory-feedback-i-embodied-interaction'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/module.yaml:20
+    quote: 'slug: 02-power-enclosure-durability-i-privacy'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-goal
+  claim_en: Lesson 1 states its goal as learning to design an amulet or wearable whose effect is observable and repeatable
+    at the level of attention, rhythm and gesture, not a promise of supernatural power.
+  claim_ru: 'Урок 1 формулирует цель: научиться проектировать амулет или wearable так, чтобы эффект был наблюдаемым и повторяемым
+    на уровне внимания, ритма и жеста, а не обещанием сверхъестественной силы.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:9
+    quote: Цель — научиться проектировать амулет или wearable так, чтобы его эффект был наблюдаемым и повторяемым на уровне
+      внимания, ритма и жеста, а не обещанием сверхъестественной силы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-changes-state
+  claim_en: The lesson says an artifact becomes a "magic machine" when it is built into the body and behaviour of the wearer
+    and, by sensing and returning a signal, changes the wearer's state and attention; no data or study is given for the effect.
+  claim_ru: Урок говорит, что артефакт становится «магической машиной», когда встроен в тело и поведение носителя и, улавливая
+    и возвращая сигнал, меняет состояние и внимание носителя; данных или исследований об этом эффекте не приведено.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:5
+    quote: Артефакт становится «магической машиной» не тогда, когда внутри него мигает плата,
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:7
+    quote: что-то возвращает обратно и через это меняет твоё состояние и внимание.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-three-layers
+  claim_en: 'The lesson separates three layers of a wearable artifact: the sensor (input), the feedback (the device''s answer)
+    and embodied interaction (the body-object loop).'
+  claim_ru: 'Урок разделяет три слоя носимого артефакта: сенсор (вход), feedback (ответ устройства) и embodied interaction
+    (телесная петля «человек ↔ вещь»).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:8
+    quote: про три связанных слоя носимого артефакта — сенсор (вход), feedback (ответ устройства)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-museum-anchors
+  claim_en: The lesson says museum collections show that amulets worked for centuries as bodily anchors rather than as instruments,
+    citing two museum references (REF-001, REF-002).
+  claim_ru: 'Урок говорит, что музейные коллекции показывают: амулеты веками работали как телесные якоря, а не как приборы;
+    ссылки на два музейных источника (REF-001, REF-002).'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:19
+    quote: Музейные коллекции показывают, что амулеты веками работали как телесные якоря, а не как
+    relation: supports
+  - source: art-british-museum-amulet
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:20
+    quote: приборы [REF-001][REF-002].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-frame-limit
+  claim_en: 'The lesson limits its own frame: it describes cultural and physiological functions and does not carry ancient
+    beliefs over as technical claims.'
+  claim_ru: 'Урок ограничивает собственную рамку: описывает культурные и физиологические функции и не переносит древние верования
+    как технические утверждения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:21
+    quote: 'Важно держать рамку: мы'
+    relation: supports
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:22
+    quote: описываем культурные и физиологические функции, а не переносим древние верования как
+    relation: supports
+  - source: art-met-egyptian-amulets
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:23
+    quote: технические утверждения [REF-001].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-feedback-props
+  claim_en: The lesson says good feedback is timely, distinguishable and meaningful.
+  claim_ru: Урок говорит, что хороший feedback своевременный, различимый и осмысленный.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:26
+    quote: 'Хороший feedback обладает тремя свойствами: он своевременный (близок по'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-expectation
+  claim_en: The lesson says the way a person interprets a device signal in advance noticeably affects the experienced effect,
+    and attributes this to research on expectation and placebo/nocebo (REF-005).
+  claim_ru: Урок говорит, что заранее заданная интерпретация сигнала устройства заметно влияет на переживаемый эффект, и относит
+    это к исследованиям ожидания и плацебо/ноцебо (REF-005).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-benedetti-placebo
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:28
+    quote: 'понимает, что он значит). Здесь работает и слой ожидания: то, как человек заранее'
+    relation: supports
+  - source: art-benedetti-placebo
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:30
+    quote: которую в исследованиях описывают через механизмы ожидания и плацебо/ноцебо [REF-005].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-honest-feedback
+  claim_en: 'The lesson teaches that feedback is designed honestly: it marks an event or rhythm but does not heal and does
+    not guarantee an outcome.'
+  claim_ru: 'Урок учит, что feedback проектируют честно: он маркирует событие или ритм, но не «лечит» и не гарантирует исход.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:31
+    quote: 'Поэтому feedback проектируют честно: он маркирует событие или ритм, но не «лечит» и не'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-extended-mind
+  claim_en: The lesson retells the "extended mind" framing as describing objects as cognitive supports, external elements
+    that become part of thinking and memory (REF-004).
+  claim_ru: 'Урок пересказывает рамку «расширенного ума»: объекты как когнитивные опоры, внешние элементы, ставшие частью
+    мышления и памяти (REF-004).'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-clark-chalmers-1998
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:36
+    quote: Философская рамка «расширенного ума» прямо описывает объекты как когнитивные опоры —
+    relation: supports
+  - source: art-clark-chalmers-1998
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:37
+    quote: внешние элементы, которые становятся частью процесса мышления и памяти [REF-004].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-tangible-design
+  claim_en: The lesson cites embodied/tangible interaction as a design discipline that systematises how gestures, material
+    and feedback combine into interaction (REF-006).
+  claim_ru: Урок ссылается на дисциплину embodied/tangible interaction, систематизирующую, как жесты, материал и обратная
+    связь складываются во взаимодействие (REF-006).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-ref-006-acm-tei
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:38
+    quote: Дизайнерская дисциплина embodied / tangible interaction систематизирует, как телесные
+    relation: supports
+  - source: art-ref-006-acm-tei
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:39
+    quote: жесты, материал и обратная связь складываются во взаимодействие [REF-006].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-loop-mechanism
+  claim_en: The lesson proposes that an amulet-as-device works through the loop gesture, sensor, feedback, change of attention,
+    new gesture, and that a symbol is fixed by repeated bodily action rather than by a property of the material; it gives
+    no test of this beyond the practice journal.
+  claim_ru: Урок предполагает, что амулет-как-устройство работает через петлю «жест → сенсор → feedback → изменение внимания
+    → новый жест», а символ закрепляется повторяемым телесным действием, а не свойством материала; проверки, кроме журнала
+    практики, не даёт.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:40
+    quote: 'курса это значит: амулет-как-устройство работает через петлю «жест → сенсор → feedback →'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:42
+    quote: или кольца-якоря — символ закрепляется через повторяемое телесное действие, а не через
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:43
+    quote: свойство материала самого по себе.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-engineering-refs
+  claim_en: The lesson says prototype guides to wearable electronics give working build examples (REF-008) and a standards
+    layer exists for serial wearable devices (REF-007); a mock-up prototype is enough for the lesson.
+  claim_ru: Урок говорит, что прототипные гайды по носимой электронике дают рабочие примеры сборки (REF-008), а для серийных
+    устройств есть слой стандартов (REF-007); для урока достаточно макета.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-adafruit-wearables
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:46
+    quote: Прототипные гайды по wearable-электронике дают рабочие примеры
+    relation: supports
+  - source: art-iso-wearable-search
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:47
+    quote: сборки [REF-008], а для серийных решений существует слой стандартов на носимые
+    relation: supports
+  - source: art-iso-wearable-search
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:48
+    quote: устройства [REF-007]. На уровне урока нам достаточно макетного прототипа.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-practice
+  claim_en: The practice asks the learner to design one embodied-interaction loop and keep a trace journal of 5 repetitions,
+    then write an observation, a limitation (what is not verifiable or may be self-suggestion) and a next question.
+  claim_ru: 'Практика: спроектировать одну петлю embodied interaction, вести trace-журнал на 5 повторов и записать наблюдение,
+    ограничение (что не проверяемо или могло быть самовнушением) и следующий вопрос.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:52
+    quote: Спроектируй и зафиксируй **одну петлю embodied interaction** для своего артефакта.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:60
+    quote: 4. **Сделай trace-журнал на 5 повторов.**
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:61
+    quote: 5. **Запиши вывод по форме:** наблюдение (что реально менялось), ограничение (что не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-self-suggestion
+  claim_en: The practice names self-suggestion as a possible explanation of what the learner notes and tells the learner to
+    record what cannot be verified.
+  claim_ru: Практика называет самовнушение возможным объяснением того, что отмечает ученик, и велит записывать то, что нельзя
+    проверить.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:62
+    quote: проверяемо / могло быть самовнушением), следующий вопрос (что улучшить в петле).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-safety-frame
+  claim_en: The lesson says the artifact is a teaching and research tool for focusing attention, not a medical, psychotherapeutic
+    or protective device, and tells the learner not to promise treatment, diagnosis, protection or a guaranteed outcome.
+  claim_ru: Урок говорит, что артефакт — учебный и исследовательский инструмент фокусировки внимания, а не медицинское, психотерапевтическое
+    или защитное устройство, и велит не обещать лечение, диагностику, защиту или гарантированный исход.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:70
+    quote: Артефакт здесь — учебный и исследовательский инструмент фокусировки внимания, а не
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:72
+    quote: медицинское, психотерапевтическое или защитное устройство. Не обещай носителю лечения,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-hardware-safety
+  claim_en: The lesson tells the learner to design any electronics and skin contact by electrical and skin-contact safety
+    rules (low voltage, no skin heating, no long pressure) and to stop the practice and see a specialist if it causes distress,
+    anxiety or discomfort; it links a course safety file.
+  claim_ru: Урок велит проектировать электронику и контакт с кожей по правилам электро- и кожной безопасности (низкое напряжение,
+    без нагрева кожи, без длительного давления) и остановить практику и обратиться к специалисту при дистрессе, тревоге или
+    дискомфорте; даёт ссылку на файл безопасности курса.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:73
+    quote: не «исцеляет» и не заменяет специалиста. Любую электронику и контакт с кожей проектируй
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:75
+    quote: длительного давления. Если практика вызывает дистресс, тревогу или дискомфорт — останови
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l1-outcome
+  claim_en: The lesson says that afterwards the learner can separate an observable effect from an expectation effect and rely
+    on cultural, cognitive and engineering sources without turning the research frame into a promise of a supernatural result.
+  claim_ru: Урок говорит, что после него ученик умеет отделять наблюдаемый эффект от эффекта ожидания и опираться на культурный,
+    когнитивный и инженерный слои источников, не превращая исследовательскую рамку в обещание сверхъестественного результата.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:83
+    quote: различимым и осмысленным feedback; вести trace-журнал и отделять наблюдаемый эффект от
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/01-sensory-feedback-i-embodied-interaction/content.md:84
+    quote: эффекта ожидания; и опираться на культурный, когнитивный и инженерный слои источников
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-four-pillars
+  claim_en: 'Lesson 2 treats a wearable through four load-bearing pillars: power, enclosure, durability and privacy.'
+  claim_ru: 'Урок 2 рассматривает wearable через четыре несущие опоры: питание, корпус, долговечность и приватность.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:5
+    quote: 'Этот урок собирает четыре несущих опоры любого wearable: **питание (power)**, **корпус (enclosure)**, **долговечность
+      (durability)** и **приватность (privacy)**.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-lipo-protection
+  claim_en: The lesson says a Li-Po battery gives energy but needs protection (charge controller, over-discharge and short-circuit
+    protection, temperature control) and that energy touching the body is always a safety question.
+  claim_ru: Урок говорит, что Li-Po даёт энергию, но требует защиты (контроллер заряда, защита от переразряда и короткого
+    замыкания, контроль температуры), а энергия, которой касается тело, — всегда вопрос безопасности.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:9
+    quote: 'Li-Po даёт энергию, но требует защиты: контроллер заряда, защита от переразряда и короткого, контроль температуры.'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:9
+    quote: Энергия, которой касается тело, — это всегда вопрос безопасности, а не только удобства.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-maker-docs-limit
+  claim_en: The lesson says maker documentation on wearable electronics (REF-008) shows typical builds but itself warns that
+    these are prototype guides, not certification.
+  claim_ru: Урок говорит, что maker-документация по носимой электронике (REF-008) показывает типовые сборки, но сама предупреждает,
+    что это прототипные руководства, а не сертификация.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-adafruit-wearables
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:9
+    quote: Maker-документация по носимой электронике (REF-008) показывает типовые сборки на мягких аккумуляторах и проводящей
+      нити, но прямо предупреждает, что это прототипные руководства, а не сертификация.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-energy-budget
+  claim_en: The lesson teaches to compute the energy budget first (active current, sleep current, battery capacity) and only
+    then promise a lifetime.
+  claim_ru: Урок учит сначала считать энергобюджет (ток в активном режиме, ток в сне, ёмкость батареи) и только потом обещать
+    время жизни.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:9
+    quote: 'Базовый принцип проектировщика: считать энергетический бюджет заранее — ток в активном режиме, ток в сне, ёмкость
+      батареи — и только потом обещать «время жизни».'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-enclosure
+  claim_en: The lesson says the enclosure protects electronics, insulates skin from voltage and heat and carries the symbolic
+    form, and cites the embodied-interaction tradition (REF-006) for the point that the enclosure is also the interface.
+  claim_ru: 'Урок говорит, что корпус защищает электронику, изолирует кожу от напряжения и тепла и держит символическую форму,
+    и ссылается на традицию embodied interaction (REF-006): корпус — это и интерфейс.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-ref-006-acm-tei
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:11
+    quote: 'Embodied-interaction традиция (REF-006) подчёркивает: корпус — это и интерфейс, форма диктует, как тело держит,
+      носит и «читает» вещь.'
+    relation: supports
+  - source: art-ref-006-acm-tei
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:11
+    quote: 'Он решает три задачи: защита электроники, изоляция кожи от напряжения и тепла, и форма, удерживающая символический
+      смысл артефакта.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-durability-testing
+  claim_en: The lesson says durability is checked by reproducible stress rather than opinion, cites standards overviews (REF-007)
+    as a frame while noting that specific documents are often paid, and calls a years-long durability promise without a test
+    log a promise, not engineering.
+  claim_ru: Урок говорит, что долговечность проверяется воспроизводимым стрессом, а не мнением, ссылается на обзоры стандартов
+    (REF-007), отмечая, что документы часто платные, и называет обещание «прослужит годы» без журнала испытаний обещанием,
+    а не инженерией.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-iso-wearable-search
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:13
+    quote: Международные обзоры стандартов носимых устройств (REF-007) дают рамку, по которой формулируют требования к прочности
+      и испытаниям, хотя конкретные документы часто платные.
+    relation: supports
+  - source: art-iso-wearable-search
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:13
+    quote: Артефакт, который «должен прослужить годы», без журнала испытаний — это обещание, а не инженерия.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-privacy
+  claim_en: The lesson makes privacy a pillar and teaches data minimisation (collect only what is needed, store locally where
+    possible, encrypt transmission, give the owner control and deletion), and uses the extended-mind framing (REF-004) to
+    call a data leak a breach of personal boundaries.
+  claim_ru: Урок делает приватность опорой и учит минимизации данных (собирать только нужное, хранить локально, шифровать
+    передачу, давать владельцу контроль и удаление), а рамку extended mind (REF-004) использует, чтобы назвать утечку данных
+    нарушением личных границ.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: art-clark-chalmers-1998
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:15
+    quote: 'Базовый принцип — **минимизация данных**: собирать только необходимое, хранить локально по возможности, шифровать
+      передачу, давать владельцу понятный контроль и удаление.'
+    relation: supports
+  - source: art-clark-chalmers-1998
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:15
+    quote: (рамка extended mind, REF-004); это делает утечку данных не технической мелочью, а нарушением личных границ.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-practice
+  claim_en: The practice is a one-page artifact specification map covering power, enclosure, durability (3 stress scenarios
+    with tests and pass/fail criteria) and privacy, ending with one observation, one limitation and one next question; the
+    lesson says a paper specification is enough and forbids wiring a Li-Po to the skin without a proven charging and protection
+    circuit.
+  claim_ru: Практика — одностраничная спецификация-карта артефакта по power, enclosure, durability (3 стресс-сценария с тестами
+    и критерием «прошёл/не прошёл») и privacy с одним наблюдением, ограничением и вопросом; урок говорит, что достаточно бумажной
+    спецификации, и запрещает подключать Li-Po к коже без проверенной схемы заряда и защиты.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:19
+    quote: Составь **спецификацию-карту артефакта** (одна страница, журнал)
+    relation: supports
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:27
+    quote: Не строй и не подключай Li-Po к коже без проверенной схемы заряда и защиты — на этом этапе достаточно бумажной
+      спецификации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-safety-frame
+  claim_en: The lesson says the artifact does not heal, diagnose or protect physically, tells the designer not to promise
+    this, and treats data about the body as the owner's personal boundary.
+  claim_ru: Урок говорит, что артефакт не лечит, не диагностирует и не защищает физически, велит не обещать этого и считает
+    данные о теле личной границей владельца.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:31
+    quote: Артефакт не лечит, не диагностирует и не защищает физически — не обещай этого ни в дизайне, ни в описании. Данные
+      о теле — личная граница владельца, а не ресурс.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38
+- id: f-b38m4-l2-outcome
+  claim_en: The lesson says that afterwards the learner can compute a rough energy budget, choose enclosure and skin-contact
+    materials, turn expected durability into reproducible stress tests and apply data minimisation.
+  claim_ru: Урок говорит, что после него ученик умеет считать грубый энергобюджет, выбирать материалы корпуса и контакта с
+    кожей, переводить ожидаемую долговечность в воспроизводимые стресс-тесты и применять минимизацию данных.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/artifacts/modules/04-magic-machines-wearables/lessons/02-power-enclosure-durability-i-privacy/content.md:35
+    quote: считать грубый энергобюджет, выбирать материалы корпуса и контакта с кожей, переводить ожидаемую долговечность
+      в воспроизводимые стресс-тесты с критериями, применять минимизацию данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b38
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b38

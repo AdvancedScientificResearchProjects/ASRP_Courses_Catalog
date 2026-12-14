@@ -1,0 +1,983 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson file marks the lesson as a draft (status draft, active true).
+  claim_ru: Файл урока помечает его как черновик (status draft, active true).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-status-draft
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson opens with the premise that telemetry is useful only as far as it can be trusted.
+  claim_ru: Урок открывается тезисом, что телеметрия полезна ровно настолько, насколько ей можно доверять.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:5
+    quote: Телеметрия полезна ровно настолько, насколько ей можно доверять.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-trust-premise
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'The same stream of numbers is working data or rubbish depending on whether sender and receiver agree on three
+    things: schema, units and moment of time; data-quality flags are added on top.'
+  claim_ru: Один и тот же поток чисел — рабочие данные или мусор в зависимости от согласия отправителя и получателя о схеме,
+    единицах и моменте времени; сверху добавляются признаки качества.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:5
+    quote: договорились ли отправитель и получатель о трёх вещах
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-three-agreements
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'A schema is a contract: every telemetry field needs a stable name, an explicit type and a fixed meaning; hierarchical
+    dot-names in one style are recommended.'
+  claim_ru: 'Схема — это контракт: у каждого поля телеметрии стабильное имя, явный тип и зафиксированный смысл; рекомендуются
+    иерархические dot-имена в одном стиле.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:9
+    quote: Схема — это контракт.
+    relation: supports
+    source: self
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:9
+    quote: Хорошая практика — иерархические dot-имена (`engine.coolant.temperature`)
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-schema-contract
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: OpenTelemetry formalises naming through semantic conventions so that backends of different vendors read the data
+    in the same way (stated with register id REF-007).
+  claim_ru: OpenTelemetry формализует именование через семантические конвенции, чтобы бэкенды разных вендоров понимали данные
+    одинаково (со ссылкой REF-007).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:9
+    quote: OpenTelemetry формализует это через семантические конвенции
+    relation: supports
+    source: b46-ref-007
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-otel-semconv
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: In industry the same role is played by OPC UA information modelling, where nodes, types and their semantics are
+    described formally (REF-005).
+  claim_ru: 'В индустрии ту же роль играет информационное моделирование OPC UA: узлы, типы и семантика описываются формально
+    (REF-005).'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:9
+    quote: информационное моделирование OPC UA — узлы, типы и их семантика описываются формально (REF-005)
+    relation: supports
+    source: b46-ref-005
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-opcua-infomodel
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: CBOR represents structures compactly, but the discipline of fields is still the designer's task; the format alone
+    does not guarantee it (REF-003). A self-limiting statement.
+  claim_ru: CBOR компактно представляет структуры, но дисциплина полей остаётся за проектировщиком; формат сам её не гарантирует
+    (REF-003). Самоограничивающее утверждение.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:9
+    quote: дисциплину полей всё равно задаёте вы, формат сам по себе её не гарантирует (REF-003)
+    relation: supports
+    source: cp-ref-003
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-cbor-limit
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: A value without a unit is an incomplete statement; units are fixed in the schema, not in comments, SI units are
+    canonical, and units are not mixed in one field.
+  claim_ru: Значение без единицы — незавершённое утверждение; единицы фиксируются в схеме, а не в комментариях, канонические
+    — единицы СИ, в одном поле их не смешивают.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:11
+    quote: Значение без единицы — это незавершённое утверждение.
+    relation: supports
+    source: self
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:11
+    quote: использовать единицы СИ как канонические
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-units-rule
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: 'The lesson tells the loss of Mars Climate Orbiter (1999) as a unit mismatch: one module worked in pound-force
+    seconds, another expected newton seconds. No reference is given.'
+  claim_ru: 'Урок рассказывает о потере Mars Climate Orbiter (1999) как о рассогласовании единиц: один модуль работал в фунт-силах
+    на секунду, другой ожидал ньютон-секунды. Ссылка не дана.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:11
+    quote: потеря Mars Climate Orbiter (1999) из-за того, что один модуль работал в фунт-силах·секунда
+    relation: supports
+    source: b46-mars-climate-orbiter-loss
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-mars-orbiter
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Engineering conclusion from the orbiter story: the unit is part of the field type, and conversion should happen
+    in one explicit place, not on the way.'
+  claim_ru: 'Инженерный вывод из истории с аппаратом: единица — часть типа поля, а конвертация происходит в одном явном месте,
+    а не по дороге.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:11
+    quote: конвертация должна происходить в одном явном месте
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-convert-once
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson calls time the most frequent cause of unnoticed telemetry bugs; no data or reference is given for the
+    ranking.
+  claim_ru: Урок называет время самой частой причиной незаметных багов телеметрии; данных или ссылки для такого ранжирования
+    нет.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:13
+    quote: Время — самая частая причина незаметных багов телеметрии.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-time-top-cause
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: Wall clock (UTC) suits correlating events across devices but can jump on NTP sync or time-zone change; a monotonic
+    clock never goes back and suits durations but is not tied to the calendar.
+  claim_ru: Настенные часы (UTC) пригодны для корреляции событий между устройствами, но могут «прыгать» при синхронизации
+    NTP или смене часового пояса; монотонные не идут назад и подходят для длительностей, но не привязаны к календарю.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:14
+    quote: но могут «прыгать» при синхронизации NTP или смене часового пояса
+    relation: supports
+    source: b46-timekeeping-literature-implicit
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:15
+    quote: не идут назад и подходят для измерения длительностей, но не привязаны к календарю
+    relation: supports
+    source: b46-timekeeping-literature-implicit
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-wall-vs-monotonic
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Practical rule: measure durations with a monotonic clock and mark events with UTC in ISO 8601 or Unix epoch.'
+  claim_ru: 'Практическое правило: длительности измерять монотонными часами, события маркировать UTC в формате ISO 8601 или
+    Unix epoch.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:16
+    quote: длительности измеряйте монотонными часами, а события маркируйте UTC в формате ISO 8601
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-time-rule
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: NTP gives accuracy of the order of milliseconds, PTP (IEEE 1588) sub-microsecond accuracy when strict correlation
+    is needed; no reference is printed for the figures.
+  claim_ru: NTP даёт точность порядка миллисекунд, PTP (IEEE 1588) — суб-микросекундную, когда нужна жёсткая корреляция; ссылки
+    на эти значения нет.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:16
+    quote: NTP даёт точность порядка миллисекунд, PTP (IEEE 1588) — суб-микросекундную
+    relation: supports
+    source: b46-ieee-1588-ptp
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-ntp-ptp-accuracy
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: On embedded nodes without an RTC the time before first synchronisation is unreliable and should be shown by a
+    quality flag.
+  claim_ru: На встраиваемых узлах без RTC время до первой синхронизации недостоверно, и это нужно отражать флагом качества.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:16
+    quote: На встраиваемых узлах без RTC время до первой синхронизации недостоверно
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-no-rtc-flag
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: OPC UA attaches a StatusCode (Good, Uncertain, Bad) to each value (REF-005); the lesson calls it a convenient
+    model beyond OPC UA.
+  claim_ru: OPC UA прикрепляет к каждому значению StatusCode (Good, Uncertain, Bad) (REF-005); урок называет это удобной моделью
+    и за пределами OPC UA.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:18
+    quote: OPC UA, например, прикрепляет к каждому значению `StatusCode` — Good/Uncertain/Bad (REF-005)
+    relation: supports
+    source: b46-ref-005
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-opcua-statuscode
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Minimal quality flags: validity (range-check), freshness (staleness, stuck sensor), source (measured, estimated,
+    interpolated) and time-sync status; better to send value plus Uncertain than silently pass a number the consumer takes
+    for truth.'
+  claim_ru: 'Минимальные флаги качества: валидность (range-check), свежесть (устаревание, «залипший» сенсор), источник (измерено,
+    оценено, интерполировано), статус синхронизации времени; лучше передать значение с Uncertain, чем молча отдать число,
+    которое примут за истину.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:18
+    quote: 'Минимальный набор флагов качества: валидность (прошло ли range-check), свежесть'
+    relation: supports
+    source: self
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:18
+    quote: лучше передать «значение + Uncertain», чем молча отдать число
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-quality-flags
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Practice: design one telemetry message as a contract table, encode it in CBOR, and add a range-check that sets
+    quality Bad for a coolant temperature outside -40..130 C without dropping the record.'
+  claim_ru: 'Практика: спроектировать одно сообщение телеметрии как таблицу-контракт, закодировать в CBOR и добавить range-check,
+    ставящий quality Bad для температуры вне -40..130 °C без отбрасывания записи.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:33
+    quote: если `coolant.temp` вне [-40, 130] °C → выставить quality `Bad` и не отбрасывать запись
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-practice-range-check
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: method
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'The lesson leaves one question to the learner: how to tell absence of data from a valid zero.'
+  claim_ru: 'Урок оставляет ученику один вопрос: как отличить отсутствие данных от валидного нуля.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:34
+    quote: «как отличить отсутствие данных от валидного нуля?»
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-open-absent-vs-zero
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: open
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    notes: The lesson only offers this as an example of a next question ("например") for the learner to write down; it does
+      not leave it as an open question, so type hypothesis is not supported and the claim says more than the text.
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: Packet captures and telemetry logs may contain secrets (tokens, keys, coordinates) and must be cleaned before
+    publishing or passing on (REF-008).
+  claim_ru: Захваты пакетов и логи телеметрии могут содержать секреты (токены, ключи, координаты); перед публикацией или передачей
+    их нужно очищать (REF-008).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:38
+    quote: Захваты пакетов и логи телеметрии могут содержать секреты (токены, ключи, координаты)
+    relation: supports
+    source: b46-ref-008
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-sanitise-captures
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Boundary: exercises with real hardware only on one''s own benches, with segmentation, owner permission and a
+    rollback plan; the course frame is diagnosis and protection of own systems, not access to others''.'
+  claim_ru: 'Граница: упражнения с реальным оборудованием только на своих стендах, с сегментацией, разрешением владельца и
+    планом отката; рамка курса — диагностика и защита собственных систем, а не доступ к чужим.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:38
+    quote: Рамка курса — диагностика и защита собственных систем, а не доступ к чужим.
+    relation: supports
+    source: self
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:38
+    quote: без сегментации, разрешения владельца и плана rollback
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-own-systems-boundary
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Result claim: after the lesson the learner can design a telemetry schema as a contract, record units as part
+    of the field type, set timestamps correctly and attach quality flags. No way of checking is stated.'
+  claim_ru: 'Заявленный результат: после урока ученик умеет проектировать схему телеметрии как контракт, фиксировать единицы
+    как часть типа поля, корректно ставить метки времени и сопровождать значения признаками качества. Способ проверки не назван.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:42
+    quote: После урока ученик умеет проектировать телеметрическую схему как контракт
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-outcome-ability
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson says these practices turn a stream of numbers into data that can be trusted on the next layers of observability.
+  claim_ru: Урок говорит, что эти практики превращают поток чисел в данные, которым можно доверять на следующих слоях observability.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md:42
+    quote: Это превращает «поток чисел» в данные, которым можно доверять
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l1-outcome-trust
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author

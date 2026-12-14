@@ -1,0 +1,215 @@
+standard: asrp-knowledge/1.2
+run_id: verify-courses-hub-b45
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/communication-protocols/modules/01-protocol-thinking/lessons/01-sloi-frames-timing-errors-i-state-machines
+  sha256: null
+- path: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power
+  sha256: null
+- path: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug
+  sha256: null
+- path: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults
+  sha256: null
+- path: courses/communication-protocols/modules/03-iot-messaging/lessons/01-mqtt-topics-qos-retained-messages-i-sessions
+  sha256: null
+- path: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns
+  sha256: null
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery
+  sha256: null
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways
+  sha256: null
+- path: courses/communication-protocols/modules
+  sha256: null
+- path: courses/communication-protocols/knowledge/research
+  sha256: null
+- path: courses/communication-protocols/knowledge/safety/communication-protocols-telemetry-course-safety.md
+  sha256: e445c48ed4ce8056d62cffd3020d65610b4d93fc26282eebcd32e59c9949857c
+- path: courses/communication-protocols/knowledge/source-materials
+  sha256: null
+outputs:
+- path: knowledge/findings/b45-cp-m1-l1-layers-frames-states.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m1-l2-requirements-budget.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m2-l1-uart-i2c-spi.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m2-l2-can-rs485.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m3-l1-mqtt.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m3-l2-coap-cbor.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m4-l1-dds-ros2.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-m4-l2-opc-ua.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-modules-structure.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-references.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-safety.yaml
+  sha256: null
+- path: knowledge/findings/b45-cp-source-materials.yaml
+  sha256: null
+counts:
+  findings_checked: 140
+  passed: 137
+  failed: 3
+  promoted_core: 66
+documents:
+- path: courses/communication-protocols/modules/01-protocol-thinking/lessons/01-sloi-frames-timing-errors-i-state-machines
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults
+  findings_checked: 14
+  passed: 13
+  failed: 1
+  failed_ids:
+  - f-b45-cp-m2-l2-can-rs485-arbitration
+  promoted_core: 5
+  notes_en: 'Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source. Failed: claim goes beyond the quoted
+    text; stays open.'
+  notes_ru: 'Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон. Не прошла: утверждение шире цитаты; остаётся open.'
+- path: courses/communication-protocols/modules/03-iot-messaging/lessons/01-mqtt-topics-qos-retained-messages-i-sessions
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/modules
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/knowledge/research
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 4
+  notes_en: Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source.
+  notes_ru: Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон.
+- path: courses/communication-protocols/knowledge/safety/communication-protocols-telemetry-course-safety.md
+  findings_checked: 5
+  passed: 4
+  failed: 1
+  failed_ids:
+  - f-b45-cp-safety-no-health-promises
+  promoted_core: 2
+  notes_en: 'Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source. Failed: claim goes beyond the quoted
+    text; stays open.'
+  notes_ru: 'Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон. Не прошла: утверждение шире цитаты; остаётся open.'
+- path: courses/communication-protocols/knowledge/source-materials
+  findings_checked: 6
+  passed: 5
+  failed: 1
+  failed_ids:
+  - f-b45-cp-source-materials-purpose
+  promoted_core: 2
+  notes_en: 'Every quote opened at its locator and found verbatim; claims compared with the lesson text. No personal data,
+    prices or student data. Own-text findings set to proven (the document says this); study-text findings stay stated. E1
+    lowered to E0 where the only evidence is the unnamed engineering-background source. Failed: claim goes beyond the quoted
+    text; stays open.'
+  notes_ru: 'Все цитаты открыты по локаторам и дословны; утверждения сверены с текстом урока. Персональных данных, цен и данных
+    учеников нет. Находки own-text стали proven (документ так говорит); study-text остаются stated. E1 снижен до E0, где единственная
+    опора — безымянный инженерный фон. Не прошла: утверждение шире цитаты; остаётся open.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

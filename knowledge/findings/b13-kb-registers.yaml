@@ -1,0 +1,746 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b13-kb-registers-entities-count
+  claim_en: 'The entity register lists 215 entries: 160 sources, 20 concepts, 16 claims, 15 videos and 4 practices (count
+    from the file; the file has columns id, type, title, path, status).'
+  claim_ru: 'Реестр сущностей содержит 215 записей: 160 источников, 20 понятий, 16 утверждений, 15 видео и 4 практики (подсчёт
+    по файлу; колонки id, type, title, path, status).'
+  type: observation
+  polarity: positive
+  scope_en: Counts by this record; the register has no DOC- or MEDIA- rows (the backlog says the submodules were not checked
+    out).
+  scope_ru: Подсчёт по записи; строк DOC- и MEDIA- в реестре нет (бэклог говорит, что субмодули не были выкачаны).
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:1
+    quote: id type title path status
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-src-verified
+  claim_en: Source rows carry a status (for example verified, lead); entries are catalogued by title only, and no entry in
+    the register shows the text of any study.
+  claim_ru: Строки источников несут статус (например verified, lead); записи даны только с названиями, и ни одна запись реестра
+    не показывает текст исследования.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b13-esx-register-src-catalog
+    locator: courses/extrasensory/knowledge/entities.tsv:21
+    quote: SRC-005 source Extra-Sensory Perception After Sixty Years research/catalog/sources.tsv lead
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-claim-contested-esp
+  claim_en: The claims register tags ESP/ganzfeld effects as 'peer_reviewed_contested' (CLAIM-003) and the biofield as a measurable
+    phenomenon as a contested area (CLAIM-005).
+  claim_ru: Реестр утверждений относит эффекты ESP/ганцфельда к peer_reviewed_contested (CLAIM-003), а биополе как измеримый
+    феномен — к спорной области (CLAIM-005).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:199
+    quote: CLAIM-003 claim ESP/ганцфельд дают статистически спорные эффекты claims/claims.tsv peer_reviewed_contested
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:201
+    quote: CLAIM-005 claim Биополе как измеримый феномен — спорная область claims/claims.tsv peer_reviewed_contested
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-claim-health-unsupported
+  claim_en: 'Three health-related claims are tagged unsupported_or_high_risk: that the biofield can diagnose or treat disease
+    (CLAIM-004), that giving up meat or alcohol opens extrasensory abilities (CLAIM-012), and that meditation or altered states
+    are safe for everyone without caveat (CLAIM-013); the ''10% of the brain'' claim (CLAIM-011) has the same tag.'
+  claim_ru: 'Три связанных со здоровьем утверждения помечены unsupported_or_high_risk: биополем можно диагностировать или
+    лечить болезни (CLAIM-004), отказ от мяса или алкоголя открывает способности (CLAIM-012), медитация и ИСС безопасны для
+    всех без оговорок (CLAIM-013); то же у утверждения «10% мозга» (CLAIM-011).'
+  type: observation
+  polarity: positive
+  scope_en: The register records these as claims to frame or refuse, not as claims the course makes.
+  scope_ru: Реестр записывает их как утверждения, которые нужно обрамить или отвергнуть, а не как утверждения курса.
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:200
+    quote: CLAIM-004 claim Биополем можно диагностировать или лечить болезни claims/claims.tsv unsupported_or_high_risk
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:208
+    quote: CLAIM-012 claim Отказ от мяса/алкоголя «открывает» экстрасенсорные способности claims/claims.tsv unsupported_or_high_risk
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:209
+    quote: CLAIM-013 claim Медитация/ИСС безопасны для всех без оговорок claims/claims.tsv unsupported_or_high_risk
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:207
+    quote: CLAIM-011 claim Человек использует только 10% мозга claims/claims.tsv unsupported_or_high_risk
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-claim-mainstream
+  claim_en: 'Only two claims are tagged mainstream_supported: lucid dreams are a real studied phenomenon (CLAIM-008) and the
+    neurophysiology of perception (motor/sensory cortex, homunculus) is established (CLAIM-016).'
+  claim_ru: 'Лишь два утверждения помечены mainstream_supported: осознанные сны — реальный изучаемый феномен (CLAIM-008) и
+    нейрофизиология восприятия (моторная/сенсорная кора, гомункулус) установлена (CLAIM-016).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:204
+    quote: CLAIM-008 claim Осознанные сны — реальный изучаемый феномен claims/claims.tsv mainstream_supported
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:212
+    quote: CLAIM-016 claim Нейрофизиология восприятия (моторная/сенсорная кора, гомункулус) — установленная claims/claims.tsv
+      mainstream_supported
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-claim-contested-pk-police
+  claim_en: Presentiment (CLAIM-009), influencing random-number generators by intention (CLAIM-010), police use of psychics
+    (CLAIM-014) and aeroions healing and boosting the brain (CLAIM-015) are all tagged peer_reviewed_contested.
+  claim_ru: Presentiment (CLAIM-009), влияние намерением на генераторы случайных чисел (CLAIM-010), использование экстрасенсов
+    полицией (CLAIM-014) и лечение и усиление мозга аэроионами (CLAIM-015) помечены peer_reviewed_contested.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:206
+    quote: CLAIM-010 claim Намерением можно влиять на генераторы случайных чисел (PK) claims/claims.tsv peer_reviewed_contested
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:205
+    quote: 'CLAIM-009 claim Presentiment: тело реагирует до случайного будущего стимула claims/claims.tsv peer_reviewed_contested'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:210
+    quote: CLAIM-014 claim Полиция эффективно использует экстрасенсов в расследованиях claims/claims.tsv peer_reviewed_contested
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:211
+    quote: CLAIM-015 claim Аэроионы/«живой воздух» лечат и резко усиливают мозг claims/claims.tsv peer_reviewed_contested
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-claim-history
+  claim_en: Remote-viewing government programmes (CLAIM-001) and laboratory study of ESP since the 1930s (CLAIM-002) are tagged
+    research_history, that is, a fact of research and not of the phenomenon.
+  claim_ru: Госпрограммы по remote viewing (CLAIM-001) и лабораторное изучение ESP с 1930-х (CLAIM-002) помечены research_history,
+    то есть как факт исследования, а не феномена.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:197
+    quote: CLAIM-001 claim Существовали госпрограммы по дистанционному восприятию (remote viewing) claims/claims.tsv research_history
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:198
+    quote: CLAIM-002 claim Экстрасенсорику (ESP) изучали лабораторно с 1930-х claims/claims.tsv research_history
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-author-model-claims
+  claim_en: Author-model claims in the register include that the assemblage point sets the perception mode (CLAIM-006) and
+    that castes are biologically or genetically fixed human types (CLAIM-007); both carry the author_model tag, not a science
+    tag.
+  claim_ru: Утверждения авторской модели в реестре включают, что точка сборки определяет режим восприятия (CLAIM-006) и что
+    касты — биологически или генетически закреплённые типы людей (CLAIM-007); оба с меткой author_model, а не научной.
+  type: observation
+  polarity: positive
+  scope_en: A genetic claim about types of people is tagged author_model; it is the register's label, and the claim is not
+    tested here.
+  scope_ru: Генетическое утверждение о типах людей помечено author_model; это метка реестра, само утверждение здесь не проверялось.
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:203
+    quote: CLAIM-007 claim Касты — биологически/генетически закреплённые типы людей claims/claims.tsv author_model
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:202
+    quote: CLAIM-006 claim Точка сборки определяет режим восприятия claims/claims.tsv author_model
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-concept-layers
+  claim_en: 'Twenty concepts carry a layer tag: for example castes, chakras, assemblage point and the Sefirot tree are author_model;
+    biofield/cocoon, ESP, presentiment, PK/RNG and medical intuition are contested_research; remote viewing and aeroions are
+    research_history; neuroanatomy is mainstream; the ''10% brain'' idea is myth; lucid dreams are research_bridge.'
+  claim_ru: 'Двадцать понятий имеют метку слоя: например касты, чакры, точка сборки и Древо Сефирот — author_model; биополе/кокон,
+    ESP, presentiment, PK/RNG и медицинская интуиция — contested_research; remote viewing и аэроионы — research_history; нейроанатомия
+    — mainstream; идея «10% мозга» — myth; осознанные сны — research_bridge.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:187
+    quote: CONCEPT-011 concept медицинская интуиция glossary/concepts.tsv contested_research
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:194
+    quote: CONCEPT-018 concept миф «10% мозга» glossary/concepts.tsv myth
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:181
+    quote: CONCEPT-005 concept осознанные сны glossary/concepts.tsv research_bridge
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-practices-canonical
+  claim_en: 'Four practices are marked canonical: hand scanning (projections of chakras, element grid), a dream or lucid-dream
+    diary, a three-state diary (mental/emotional/physical) and sensitivity training by ice/heat contrast.'
+  claim_ru: 'Четыре практики помечены canonical: сканирование рукой (проекции чакр, сетка стихий), дневник сновидений / осознанных
+    снов, дневник трёх состояний (ментальное/эмоциональное/физическое) и тренировка чувствительности (контраст льда и тепла).'
+  type: observation
+  polarity: positive
+  scope_en: '''canonical'' marks the repository''s status of the practice, not a proof of effect.'
+  scope_ru: «canonical» — статус практики в репозитории, а не доказательство эффекта.
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:216
+    quote: PRACTICE-004 practice Тренировка чувствительности (контраст льда/тепла) practices/practices.tsv canonical
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/entities.tsv:213
+    quote: PRACTICE-001 practice Сканирование рукой (проекции чакр, сетка стихий) practices/practices.tsv canonical
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-videos-list
+  claim_en: 'The video list holds 16 items: castes parts I-XI (11 videos), extrasensory basics parts 1-4 (4 videos) and one
+    video on ''tradition'' (VK), about 17 h 37 min in total by the listed durations.'
+  claim_ru: 'Список видео содержит 16 позиций: касты, части I-XI (11 видео), основы экстрасенсорики, части 1-4 (4 видео),
+    и одно видео о «предании» (VK), около 17 ч 37 мин по указанным длительностям.'
+  type: observation
+  polarity: positive
+  scope_en: Total computed by this record from the listed durations.
+  scope_ru: Сумма посчитана этой записью по указанным длительностям.
+  tier: raw
+  basis: own-data
+  record_status: open
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: b13-esx-author-video-lectures
+    locator: courses/extrasensory/knowledge/videos.tsv:1
+    quote: order block part youtube_id duration title
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-quote-bank-empty-ish
+  claim_en: The quote bank holds two short usable fragments with source id, location, use and risk columns; it is marked thin
+    in the backlog.
+  claim_ru: Банк цитат содержит два коротких пригодных фрагмента с колонками source_id, location, use, risk; бэклог называет
+    его тонким.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/quote-bank.tsv:1
+    quote: source_id location quote use risk
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-quote-bank-science-claim
+  claim_en: One banked fragment shows the lecturer saying that this 'is in fact just science, only more advanced'; the bank
+    flags it for use only with the frame 'the author's position, not a confirmed status' (risk medium).
+  claim_ru: Один сохранённый фрагмент показывает слова лектора, что это «на самом деле просто наука, просто она более совершенная»;
+    банк помечает его для использования только с рамкой «позиция автора, не подтверждённый статус» (риск medium).
+  type: observation
+  polarity: positive
+  scope_en: A statement from video VIDEO-014 (location '~ср. лекции'); the lecturer is the course author.
+  scope_ru: Высказывание из видео VIDEO-014 (место «~ср. лекции»); лектор — автор курса.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/quote-bank.tsv:3
+    quote: это на самом деле просто наука, просто она более совершенная
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/quote-bank.tsv:3
+    quote: показать претензию автора на научность — давать С рамкой «это позиция автора, не подтверждённый статус»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-quote-bank-sanity
+  claim_en: The other banked fragment urges not to slide into 'shizotericism' and to keep adequacy; the bank uses it as a
+    frame of criticality and sobriety.
+  claim_ru: Другой сохранённый фрагмент призывает не уходить в «шизотерику» и сохранять адекватность; банк использует его
+    как рамку критичности и трезвости.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/quote-bank.tsv:2
+    quote: не уходить в шизотерику. Очень важно сохранять адекватность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-template-risks
+  claim_en: The material-analysis template asks the analyst to mark risks (medical claims, evidence status, commercial elements,
+    social sharpness, political statements, pseudoscientific tone, beginner overload) and to separate where logic is strong
+    from where it depends on the author's model or rhetoric.
+  claim_ru: Шаблон анализа материала требует отмечать риски (медицинские claims, доказательность, коммерческие элементы, социальную
+    резкость, политические утверждения, псевдонаучный тон, перегруз новичка) и отделять сильную логику от той, что держится
+    на авторской модели или риторике.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/material-analysis-template.md:57
+    quote: 'Mark risks: medical claims, evidence status, commercial elements, social sharpness, political statements, pseudoscientific
+      tone and beginner overload.'
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/knowledge/material-analysis-template.md:33
+    quote: Separately mark where the logic is strong and where it depends on the author's model or rhetoric.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13
+- id: f-b13-kb-registers-template-guide
+  claim_en: 'The template is a guide, not a rigid form: sections cover sources, short verdict, main idea, internal logic,
+    concept map, role in the course, what to take or not take, links, editorial strategy and a final decision.'
+  claim_ru: 'Шаблон — ориентир, а не жёсткая форма: разделы охватывают источники, короткий вердикт, главную идею, внутреннюю
+    логику, карту понятий, роль в курсе, что брать и что не брать, связи, редакторскую стратегию и итоговое решение.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/extrasensory/knowledge/material-analysis-template.md:3
+    quote: Use this as a guide, not as a rigid form.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b13
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b13

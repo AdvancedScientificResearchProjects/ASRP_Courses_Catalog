@@ -1,0 +1,780 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-research-brief-axis
+  claim_en: 'The brief says the course should be led not as an API survey but as teaching to formulate and verify timing claims:
+    what must meet a deadline, under what load, on which board, with which RTOS configuration, confirmed by what measurement.'
+  claim_ru: 'Записка считает, что курс стоит вести не как обзор API, а как обучение формулированию и проверке временных claims:
+    что именно должно уложиться в deadline, при какой нагрузке, на какой плате, с какой конфигурацией RTOS и каким измерением
+    подтверждено.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:11
+    quote: Deep research подтверждает, что курс лучше вести не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-rtos-not-automatic
+  claim_en: 'Key editorial principle: an RTOS does not make a system real-time by itself; a real-time claim appears only after
+    bounded design, a measurable workload, analysis of scheduler, synchronization and memory paths, and evidence (trace, timing
+    logs, hardware timestamps).'
+  claim_ru: 'Ключевой редакторский принцип: RTOS не делает систему real-time автоматически; real-time claim появляется только
+    после bounded design, измеримой нагрузки, анализа путей планировщика, синхронизации и памяти и evidence (trace, timing
+    logs, аппаратные timestamp).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:16
+    quote: RTOS не делает систему real-time автоматически.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-liu-layland-limits
+  claim_en: The brief treats the Liu and Layland models and later static-priority theory as a language for thinking, and says
+    their assumptions rarely hold fully on embedded devices because of ISRs, drivers, DMA, caches, shared buses, critical
+    sections, allocator behaviour and tickless idle.
+  claim_ru: Записка считает модели Liu и Layland и последующую static-priority theory языком мышления и говорит, что их допущения
+    редко выполняются полностью на embedded-устройствах из-за ISR, драйверов, DMA, кэшей, общих шин, критических секций, поведения
+    аллокатора и tickless idle.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:23
+    quote: Фундаментальные модели Liu & Layland и последующая static-priority theory нужны
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-fixed-priority-baseline
+  claim_en: The brief recommends fixed-priority preemptive scheduling as the baseline for labs, and rate-monotonic and EDF
+    as analytical reference models, not promises about any real RTOS.
+  claim_ru: Записка рекомендует fixed-priority preemptive scheduling как базу для labs, а RM и EDF - как аналитические reference-модели,
+    а не обещание поведения конкретной RTOS.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:29
+    quote: Для курса практичнее опираться на fixed-priority preemptive scheduling как
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-scheduler-outcomes
+  claim_en: 'Stated minimum learning outcomes for the scheduler part: the student distinguishes latency, response time, jitter,
+    deadline miss and throughput, describes a task set by period, deadline and budget, reproduces priority inversion, and
+    does not carry a textbook schedulability result to a real device without stating assumptions.'
+  claim_ru: 'Заявленный минимум результатов обучения по планировщику: студент различает latency, response time, jitter, deadline
+    miss и throughput, описывает набор задач через period, deadline и budget, воспроизводит priority inversion и не переносит
+    учебный результат schedulability на реальное устройство без указания допущений.'
+  type: teaching
+  polarity: positive
+  scope_en: Intended outcomes, written as a plan; no assessment data is given.
+  scope_ru: Намеченные результаты, записанные как план; данных об оценивании нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:44
+    quote: студент не переносит textbook schedulability result на реальное устройство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-isr-short
+  claim_en: 'Interrupts are to be taught as a separate source of nondeterminism: an ISR should be short and bounded and hand
+    work to task, workqueue or thread context.'
+  claim_ru: 'Прерывания предлагается преподавать как отдельный источник недетерминизма: ISR должен быть коротким и ограниченным
+    и передавать работу в контекст задачи, workqueue или потока.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:49
+    quote: Interrupt path должен преподаваться как отдельный источник nondeterminism.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-isr-not-better
+  claim_en: 'The brief forbids the claim ''an ISR is faster, so it is better to do everything in the ISR'': an ISR shortens
+    event reaction but can worsen predictability of the whole system if the work is long or blocks interrupts.'
+  claim_ru: 'Записка запрещает claim «ISR быстрее, значит лучше всё делать в ISR»: ISR сокращает реакцию на событие, но может
+    ухудшить предсказуемость всей системы, если работа длинная или блокирует прерывания.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:62
+    quote: Нужно явно запретить claims вида
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-memory-determinism
+  claim_en: 'Memory policy is called part of determinism: dynamic allocation after init can be acceptable in a teaching or
+    soft real-time context, but a hard real-time claim needs a proven bounded allocation and free path, a fragmentation strategy
+    and defined failure behaviour.'
+  claim_ru: 'Политика памяти названа частью детерминизма: динамическая аллокация после init допустима в учебном или soft real-time
+    контексте, но для hard real-time claim нужно доказать bounded-путь выделения и освобождения, стратегию фрагментации и
+    поведение при отказе.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:69
+    quote: Memory policy является частью determinism.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-fast-vs-realtime
+  claim_en: Determinism is defined as bounded behaviour under stated conditions; 'fast' and 'real-time' are different claims,
+    and a low average latency can hide an unacceptable worst-case path.
+  claim_ru: Детерминизм определён как bounded behavior при заявленных условиях; «быстро» и «real-time» - разные claims, а
+    низкая средняя latency может скрывать неприемлемый worst-case путь.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:92
+    quote: Детерминизм в курсе нужно формулировать как bounded behavior under stated
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-wcet-concept-only
+  claim_en: The brief says timing-analysis papers, especially the WCET survey, should supply vocabulary and not overload the
+    course with formal methods; it is enough to explain the difference between measured worst observed time and an analytical
+    worst-case upper bound.
+  claim_ru: Записка говорит, что статьи по timing-анализу, особенно обзор WCET, нужны для понятийного аппарата, а не для перегруза
+    формальными методами; достаточно объяснить разницу между измеренным worst observed time и аналитической верхней границей
+    worst-case.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wcet-and-static-priority-papers
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:107
+    quote: Timing-analysis papers, особенно WCET survey, стоит использовать для
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-evidence-dossier
+  claim_en: A lab evidence dossier should state RTOS and version, board or simulator, compiler and optimisation, configuration,
+    workload, measurement method, observed values, and a limitation statement of what the setup proves and does not prove.
+  claim_ru: Evidence dossier лабораторной должен содержать RTOS и версию, плату или симулятор, компилятор и оптимизацию, конфигурацию,
+    нагрузку, метод измерения, наблюдаемые значения и limitation statement - что установка доказывает и чего не доказывает.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:121
+    quote: 'Evidence dossier для lab должен включать:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-trace-tools
+  claim_en: The brief calls Zephyr Twister useful as an example of a system test runner for embedded targets and simulators,
+    and trace tools such as SEGGER SystemView useful for visualising context switches, ISR activity and blocking.
+  claim_ru: Записка называет Zephyr Twister полезным примером системного test runner для embedded-целей и симуляторов, а трассировщики
+    вроде SEGGER SystemView - полезными для визуализации переключений контекста, активности ISR и блокировок.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b63-brief-zephyr-twister
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:117
+    quote: Zephyr Twister полезен как пример системного
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-safety-no-cert
+  claim_en: The safety part must not promise certification; IEC 61508 is used only as a frame of thinking (hazard, risk reduction,
+    requirements, traceability, verification evidence, configuration control), and 'the system is safe' must not be inferred
+    from using an RTOS or passing a lab.
+  claim_ru: Часть про safety не должна обещать сертификацию; IEC 61508 используется только как рамка мышления (hazard, снижение
+    риска, требования, traceability, verification evidence, configuration control), а «система безопасна» нельзя выводить
+    из использования RTOS или прохождения lab.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: iec-61508
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:133
+    quote: Safety часть курса не должна обещать сертификацию.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-safety-rules
+  claim_en: 'Editorial safety policy: experiments only on training boards, simulators or isolated lab setups; no change to
+    timing of production devices without a rollback plan and owner approval; certification claims only with a reference to
+    a specific certified product, version and scope.'
+  claim_ru: 'Редакторская политика safety: эксперименты только на учебных платах, симуляторах или изолированных установках;
+    не менять timing production-устройств без плана отката и согласия владельца; certification claims только со ссылкой на
+    конкретный сертифицированный продукт, версию и scope.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:142
+    quote: нельзя менять timing production devices без rollback plan и owner approval;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-lab-track
+  claim_en: A recommended track of ten labs is proposed (real-time vocabulary, scheduler, timer and tickless, synchronization,
+    priority inversion, memory, ISR-to-task, driver boundary, RTOS comparison, evidence); it is a plan, not a description
+    of written lessons.
+  claim_ru: Предложен рекомендуемый трек из десяти labs (словарь real-time, планировщик, timer и tickless, синхронизация,
+    priority inversion, память, ISR-to-task, граница драйвера, сравнение RTOS, evidence); это план, а не описание написанных
+    уроков.
+  type: teaching
+  polarity: positive
+  scope_en: Planned; school-context.md says labs are a recommended track and not existing local classes.
+  scope_ru: План; school-context.md говорит, что labs - рекомендуемый трек, а не существующие занятия.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:174
+    quote: 'Real-time vocabulary lab: измерить latency и jitter простого periodic task.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-module-mapping
+  claim_en: 'The brief maps its advice onto the five modules: terminology and measured requirements (module 1), observable
+    task behaviour (2), blocking time and priority inversion (3), memory and interrupts as part of determinism (4), ecosystem
+    comparison with evidence before claims (5).'
+  claim_ru: 'Записка накладывает советы на пять модулей: терминология и измеряемые требования (1), наблюдаемое поведение задач
+    (2), время блокировки и priority inversion (3), память и прерывания как часть детерминизма (4), сравнение экосистем с
+    evidence перед claims (5).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:197
+    quote: Module 1 should establish terminology and measured requirements.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-guard-deadline
+  claim_en: 'Editorial guardrails forbid writing ''an RTOS guarantees the deadline'' without workload, configuration and evidence,
+    and forbid mixing an observed lab result with proof: a lab result is evidence for a bounded classroom setup.'
+  claim_ru: 'Редакторские guardrails запрещают писать «RTOS гарантирует deadline» без нагрузки, конфигурации и evidence и
+    запрещают смешивать наблюдаемый результат lab с proof: результат lab - evidence для ограниченной учебной установки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:207
+    quote: Не писать "RTOS гарантирует deadline" без workload, config и evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-research-brief-guard-inheritance
+  claim_en: The guardrails also warn against claiming that priority inheritance solves all priority inversion issues (it reduces
+    one failure mode; deadlocks, long critical sections and wrong lock ordering remain), that static allocation is always
+    better, or that one RTOS is faster than another in general.
+  claim_ru: Guardrails также предостерегают от claims, что priority inheritance решает все проблемы priority inversion (она
+    уменьшает один failure mode; deadlock, длинные критические секции и неверный порядок блокировок остаются), что static
+    allocation всегда лучше или что одна RTOS вообще быстрее другой.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md:209
+    quote: она уменьшает конкретный failure mode, но deadlocks, long critical sections
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

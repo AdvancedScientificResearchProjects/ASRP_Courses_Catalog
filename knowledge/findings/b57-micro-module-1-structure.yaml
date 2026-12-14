@@ -1,0 +1,448 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-mm1-five-modules
+  claim_en: 'The course navigator lists five modules of two lessons each: tools, components and signals, digital logic, timers
+    and interfaces, debugging and project.'
+  claim_ru: 'Навигатор курса перечисляет пять модулей по два урока: инструменты, компоненты и сигналы, цифровая логика, таймеры
+    и интерфейсы, отладка и проект.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/README.md:24
+    quote: Safety, breadboard, multimeter, oscilloscope/logic analyzer context
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:25
+    quote: R, C, diodes, transistors, switching and signal shape
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:26
+    quote: Bits, voltage levels, gates, latch and memory
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:27
+    quote: NE555, pulse generation, I2C and protocol thinking
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:28
+    quote: Logic analyzer, debug workflow, final build
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-flow
+  claim_en: 'The navigator''s flow diagram runs M1 to M5 in a line with named practices: breadboard and multimeter, RS latch,
+    I2C scan, and a final mini-project marked as the assessment.'
+  claim_ru: 'Диаграмма потока в навигаторе идёт линейно от M1 к M5 с названными практиками: макетная плата и мультиметр, RS-триггер,
+    сканирование I2C и итоговый мини-проект, помеченный как оценка.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/README.md:9
+    quote: M1["M1<br/>Инструменты"] --> M2["M2<br/>Компоненты"]
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:14
+    quote: M1 -. "practice" .-> B["Breadboard + multimeter"]
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:15
+    quote: M3 -. "practice" .-> R["RS latch"]
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:16
+    quote: M4 -. "practice" .-> I["I2C scan"]
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:17
+    quote: M5 -. "assessment" .-> P["Final mini-project"]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-status-draft
+  claim_en: The module file marks module 1 as draft.
+  claim_ru: Файл модуля помечает модуль 1 как черновик.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-empty-ids
+  claim_en: The module file has the keys remote_id and thread_id with no value, i.e. no platform identifier is recorded in
+    this file.
+  claim_ru: В файле модуля ключи remote_id и thread_id пусты, то есть идентификатор платформы в этом файле не записан.
+  type: observation
+  polarity: positive
+  scope_en: The file does not itself say what an empty remote_id means; reading it as 'not published' is an inference.
+  scope_ru: Сам файл не говорит, что значит пустой remote_id; чтение «не опубликовано» - вывод.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:11
+    quote: 'thread_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-description
+  claim_en: The module file describes module 1 as the course frame, safety, breadboard, multimeter and basic measurements.
+  claim_ru: Файл модуля описывает модуль 1 как рамку курса, безопасность, макетную плату, мультиметр и базовые измерения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:7
+    quote: 'description: Рамка курса, safety, макетная плата, мультиметр и базовые измерения.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-two-lessons
+  claim_en: 'Module 1 has two lessons: ''What is microelectronics'' (course contract, from component to system) and ''Breadboard
+    and measurements'' (breadboard, power, multimeter, first checks).'
+  claim_ru: 'В модуле 1 два урока: «Что такое микроэлектроника» (контракт курса, от компонента к системе) и «Макетная плата
+    и измерения» (макетная плата, питание, мультиметр, первые проверки).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/README.md:5
+    quote: От компонента к системе, course contract
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/README.md:6
+    quote: Breadboard, power, multimeter, first checks
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:15
+    quote: 'path: lessons/01-chto-takoe-mikroelektronika/content.md'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/module.yaml:19
+    quote: 'path: lessons/02-maketnaya-plata-i-izmereniya/content.md'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-working-method
+  claim_en: 'The module text sets one working method: understand the circuit first, assemble it with power off, then switch
+    on with a current limit and measure.'
+  claim_ru: 'Текст модуля задаёт один способ работы: сначала понять схему, собрать без питания, затем включить с ограничением
+    тока и измерить.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/content.md:3
+    quote: 'Модуль задает безопасный и инженерный способ работы: сначала понять схему,'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/content.md:4
+    quote: потом собрать ее без питания, затем включить с ограничением тока и измерить.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-instruments
+  claim_en: The module text says the student gets to know the breadboard, multimeter, power supply, oscilloscope and logic
+    analyzer as tools for testing hypotheses.
+  claim_ru: Текст модуля говорит, что студент знакомится с макетной платой, мультиметром, источником питания, осциллографом
+    и логическим анализатором как с инструментами проверки гипотез.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/content.md:6
+    quote: Студент знакомится с макетной платой, мультиметром, источником питания,
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/content.md:7
+    quote: осциллографом и логическим анализатором как инструментами проверки гипотез.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mm1-instrument-gap
+  claim_en: 'The module text and navigator promise an introduction to the oscilloscope and logic analyzer, but the two lesson
+    texts do not teach them: the logic analyzer appears only as a later horizon in lesson 2, and neither lesson text mentions
+    an oscilloscope.'
+  claim_ru: 'Текст и навигатор модуля обещают знакомство с осциллографом и логическим анализатором, но тексты двух уроков
+    их не учат: логический анализатор в уроке 2 стоит лишь как горизонт на будущее, осциллограф ни один из уроков не упоминает.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Checked by search of the two lesson files in this batch for the Russian and English words for oscilloscope; no
+    hit.
+  scope_ru: Проверено поиском в двух файлах уроков этой партии по русскому и английскому слову «осциллограф»; совпадений нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/content.md:7
+    quote: осциллографом и логическим анализатором как инструментами проверки гипотез.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/README.md:24
+    quote: Safety, breadboard, multimeter, oscilloscope/logic analyzer context
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya/content.md:91
+    quote: 'Как horizon: когда дойдёте до цифровых схем, к этим же привычкам добавится'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The navigator row says only 'oscilloscope/logic analyzer context' (README.md:24), which is weaker than the 'introduction'
+      the claim attributes to it; module content.md:6-7 does say the student gets to know both instruments. That the two lesson
+      files do not teach them is an absence found by search, not a quoted statement, and module 5 (not in this batch) lists
+      the logic analyzer, so a planned later lesson is not excluded. The quotes are accurate; the type internal-inconsistency
+      and the 'navigator promises' wording go further than the text. Kept open; a reworded finding (module text says X; lessons
+      1-2 contain no oscilloscope teaching) would pass.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

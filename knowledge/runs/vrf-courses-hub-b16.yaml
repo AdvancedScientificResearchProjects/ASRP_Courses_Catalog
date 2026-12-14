@@ -1,0 +1,76 @@
+run_id: vrf-courses-hub-b16
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/knowledge/course-design/templates
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/deep-research
+  findings_checked: 18
+  passed: 17
+  failed: 1
+  failed_ids:
+  - f-dr-course-title
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-design/master-program-extrasensory-higher-school.md
+  findings_checked: 33
+  passed: 33
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-design/minor-arcana-lecture-track.md
+  findings_checked: 26
+  passed: 25
+  failed: 1
+  failed_ids:
+  - f-mat-basis-named
+  promoted_core: 0
+- path: courses/extrasensory/knowledge/course-design/visual-schemes-atlas.md
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  promoted_core: 0
+notes: 'Failed: f-mat-basis-named: Privacy: the evidence quote at minor-arcana-lecture-track.md:5 contains the first name
+  of a private person ("author-model" plus a first name; redacted here). Names of private persons are not recorded. Shorten the quote to "Eeyatus 2MA
+  benchmark, research corpus." (still verbatim at line 5) or drop that evidence item; the claim itself is supported. | f-dr-course-title:
+  The clause "it does not use the title of the extrasensory course repository" is the writer''s observation of absence, not
+  a statement of the text; the quotes show only the course id (README.md:3) and the course title (README.md:7). Remove the
+  clause. || No personal data (other than the one first name above), prices, contract terms or student data recorded; the
+  document and sources parts of b16 contain no names. own-text findings that pass are set to proven (the document says this);
+  study-text stay stated. Nothing promoted to core (K12 needs falsifiability fields). Core candidates: f-mph-draft-status,
+  f-mph-diagnosis-author-model, f-mph-science-layer-not-proof, f-mph-not-weekend-gift, f-dr-working-thesis, f-dr-do-not-write,
+  f-dr-contested-esp, f-tpl-spec-no-claims, f-tpl-spec-forbidden, f-mat-science-not-proof, f-mat-forbidden-wording, f-atl-three-layers.
+  Minor wording notes, not failures: scope of f-atl-research-pairing says "same pairing as in the master programme and lecture
+  track" but the atlas lists SRC-138 and the range 122-127 where the master programme lists 134,137 and 122,123,124,127; scope
+  of f-mat-science-not-proof (keeps the system from being tested) and of f-dr-author-model-label (admits not supported by
+  science) read more into the text than it states; id f-mph-no-outcome-data does not match its claim (safety framing). links_internal
+  ids between b16 documents resolve only after assembly. Cross-check outside the repo files: Rosa 1998 listed as a negative
+  result in knowledge/research/course-research-map.md:32; modules/ has nine modules and no tracks/ folder (scopes of f-mph-seven-modules-base,
+  f-mph-full-version-undecided are correct).'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: findings/b16-authoring-templates.yaml
+  sha256: n/a
+- path: findings/b16-deep-research-pack.yaml
+  sha256: n/a
+- path: findings/b16-master-program.yaml
+  sha256: n/a
+- path: findings/b16-minor-arcana-track.yaml
+  sha256: n/a
+- path: findings/b16-visual-atlas.yaml
+  sha256: n/a
+outputs:
+- path: findings/b16-authoring-templates.yaml
+  sha256: n/a
+- path: findings/b16-deep-research-pack.yaml
+  sha256: n/a
+- path: findings/b16-master-program.yaml
+  sha256: n/a
+- path: findings/b16-minor-arcana-track.yaml
+  sha256: n/a
+- path: findings/b16-visual-atlas.yaml
+  sha256: n/a

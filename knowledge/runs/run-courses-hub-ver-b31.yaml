@@ -1,0 +1,33 @@
+run_id: run-courses-hub-ver-b31
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/modules/06-research-program-capstone/lessons/01-case-study-dossier-dannye-alternativy-confidence
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/06-research-program-capstone
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/05-materials-signatures/lessons/02-metamaterials-debris-claims-i-vosproizvodimost-analiza
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+notes: 'All 87 quotes stand at their locators (quote_check.py: 65 findings, 0 errors) and each was read in context in the three lesson/module files. Own-text findings that passed are set to proven (the document says this); study-text findings stay stated; the internal-inconsistency finding f-uapm6l1-capstone-checklist-vs-module is true to the text (the lists differ) but whether it is a contradiction is a reading, so it stays stated. Core candidates in rests_on are not promoted (K12 needs falsifiability fields; none promoted, as in ver-b23). Even-handed reading: the lessons state limits carefully (frame says no source establishes extraterrestrial origin, a null dossier earns full marks, a reproducible anomaly is not an origin, the base-rate zero is not proof of absence, not all fragments are mundane) and the same texts leave unsupported the transferable-skill claim, the five-minutes-versus-weeks claim, typical error-budget figures, the frequency of laundering and fragment patterns, and rely on unnamed or unopened sources (turret literature, reproducibility literature, ICD 203, NTSB, AARO and other grade-A reports). No health or ability effect claims. Weak points on passed findings: wording nit in f-uapm6l1-sources-named-not-referenced; quote-partial notes recorded in verification.notes. No personal data, prices or student data in the three source files or the records. Document-level and sources parts were read; links_research targets are same_topic/thematic, which fits.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b31-uap-m06-l01-case-study-dossier.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b31-uap-m06-l01-case-study-dossier.yaml
+  sha256: n/a

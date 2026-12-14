@@ -1,0 +1,695 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b43-cpr-course-status-draft
+  claim_en: 'The course metadata marks the course as a draft (status: draft, active: true) and leaves remote_id empty, i.e.
+    not yet synchronised with the platform.'
+  claim_ru: 'Метаданные курса помечают курс как черновик (status: draft, active: true) и оставляют remote_id пустым, то есть
+    курс ещё не синхронизирован с платформой.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/course.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-goal-reliable-data-exchange
+  claim_en: The course describes itself as a course on designing reliable data exchange, from UART/CAN/I2C/SPI and field buses
+    to MQTT/CoAP/DDS, telemetry schemas and observability (original Russian in course.yaml).
+  claim_ru: 'Курс описывает себя как курс о проектировании надёжного обмена данными: от UART/CAN/I2C/SPI и полевых шин до
+    MQTT/CoAP/DDS, схем телеметрии и наблюдаемости (оригинал на русском в course.yaml).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/course.yaml:6
+    quote: 'Курс о проектировании надежного обмена данными: от UART/CAN/I2C/SPI и полевых шин до MQTT/CoAP/DDS, схем телеметрии
+      и наблюдаемости.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-structure-5-10-8-38
+  claim_en: 'The passport states the structure: 5 modules, 10 lessons, 8 entries in the course reference list and 38 entries
+    in the deep-research source file.'
+  claim_ru: 'Паспорт называет структуру: 5 модулей, 10 уроков, 8 записей в списке ссылок курса и 38 записей в файле источников
+    глубокого исследования.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files-b43-cpr
+    locator: courses/communication-protocols/README.md:25
+    quote: 5 modules, 10 lessons, 8 entries in
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files-b43-cpr'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-five-sections-per-lesson
+  claim_en: The passport says every lesson content.md has the same five sections (What it is and why, Analysis, Practice,
+    Safety, Summary), checked for all 10 files.
+  claim_ru: Паспорт говорит, что в каждом content.md урока одни и те же пять разделов (что это и зачем, разбор, практика,
+    безопасность, итог), проверено для всех 10 файлов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files-b43-cpr
+    locator: courses/communication-protocols/README.md:109
+    quote: Every lesson `content.md` has the same 5 sections
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files-b43-cpr'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-language-russian
+  claim_en: 'The lesson text is Russian (default_language: ru); the English pages of the passport are translations, marked
+    as such.'
+  claim_ru: 'Текст уроков русский (default_language: ru); английские страницы паспорта — переводы с пометкой.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:26
+    quote: 'The lesson text is Russian (`default_language: ru`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-not-stated-audience-level
+  claim_en: 'The passport states what the repository leaves unsaid: audience, level, prerequisites and individual lesson authors.'
+  claim_ru: 'Паспорт называет то, что репозиторий не говорит: аудиторию, уровень, предпосылки и авторов отдельных уроков.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:28
+    quote: Not stated by the repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-no-evidence-class
+  claim_en: The passport says the repository names no evidence class; each source carries a type, a use and a caution instead.
+  claim_ru: Паспорт говорит, что репозиторий не называет класс доказательности; вместо этого каждый источник несёт тип, назначение
+    и оговорку.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:27
+    quote: The repository names no evidence class
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-safety-frame-networks
+  claim_en: The course's own safety frame, quoted by the passport, is not to connect devices to industrial or public networks
+    without segmentation, the owner's permission and a rollback plan.
+  claim_ru: 'Собственная рамка безопасности курса, цитируемая паспортом: не подключать устройства к промышленным или публичным
+    сетям без сегментации, разрешения владельца и плана отката.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-safety-file
+    locator: courses/communication-protocols/README.md:117
+    quote: Do not connect devices to industrial or public networks without segmentation, the owner's permission and a rollback
+      plan.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). [assemble] independence.asrp_affiliated
+      → yes: rests on asrp-affiliated source(s) [''cp-safety-file''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-editorial-no-guarantee-no-treatment
+  claim_en: The editorial rules quoted by the passport say to word practices as educational and research practices, not a
+    guarantee of a result, and for body/consciousness practices not to promise treatment, diagnosis or a replacement for a
+    doctor.
+  claim_ru: 'Редакционные правила, цитируемые паспортом: формулировать практики как учебные и исследовательские, а не как
+    гарантию результата, и для практик тела/сознания не обещать лечение, диагностику или замену врача.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-safety-file
+    locator: courses/communication-protocols/README.md:125
+    quote: Word practices as educational and research practices, not as a guarantee of a result.
+    relation: supports
+  - source: cp-safety-file
+    locator: courses/communication-protocols/README.md:128
+    quote: For body/consciousness practices, do not promise treatment, diagnosis or a replacement for a doctor.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). [assemble] independence.asrp_affiliated
+      → yes: rests on asrp-affiliated source(s) [''cp-safety-file''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-own-open-questions-paywalled-standards
+  claim_en: The passport quotes the course's own open questions, for example that the formal ISO 11898 CAN and TIA/EIA-485
+    standards are paywalled and the course must decide whether to rely on paid standards or on vendor notes.
+  claim_ru: Паспорт цитирует собственные открытые вопросы курса, например что формальные стандарты ISO 11898 CAN и TIA/EIA-485
+    платные и курсу нужно решить, опираться ли на платные стандарты или на заметки производителей.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-open-questions
+    locator: courses/communication-protocols/README.md:132
+    quote: Formal ISO 11898 CAN and TIA/EIA-485 standards are paywalled.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-open-questions''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-no-common-evidence-scale
+  claim_en: The passport states that the course does not label its sources with a common evidence scale; each source carries
+    a type, a use and a caution.
+  claim_ru: Паспорт утверждает, что курс не помечает источники общей шкалой доказательности; каждый источник несёт тип, назначение
+    и оговорку.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:138
+    quote: The course does not label its sources with a common evidence scale
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-registers-counts
+  claim_en: 'The passport counts the registers: 8 reference entries (5 standard, 2 official-docs, 1 standard-docs) and 38
+    deep-research entries of 13 types, as the files label them.'
+  claim_ru: 'Паспорт считает реестры: 8 записей списка ссылок (5 standard, 2 official-docs, 1 standard-docs) и 38 записей
+    глубокого исследования 13 типов, как их помечают файлы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-reference-register
+    locator: courses/communication-protocols/README.md:142
+    quote: '8 entries; types as the file labels them: 5 standard, 2 official-docs, 1 standard-docs.'
+    relation: supports
+  - source: cp-deep-research-register
+    locator: courses/communication-protocols/README.md:143
+    quote: 38 entries; types as the file labels them
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-deep-research-register'',
+      ''cp-reference-register''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-remote-id-until-publish
+  claim_en: The editing contract says remote_id is left empty until synchronisation or publishing through the CLI; publishing
+    is a separate planned step with a confirmation of the course id.
+  claim_ru: Редакторский контракт говорит, что remote_id остаётся пустым до синхронизации или публикации через CLI; публикация
+    — отдельный запланированный шаг с подтверждением id курса.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:188
+    quote: '`remote_id` is left empty until synchronisation or publishing through the CLI.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-showcase-not-a-claim
+  claim_en: The passport says it is built from the repository files, translates the Russian lesson text, and that nothing
+    in it is a claim of the showcase itself; it quotes and does not judge.
+  claim_ru: Паспорт говорит, что составлен из файлов репозитория, переводит русский текст уроков и что ничего в нём не является
+    утверждением самой витрины; он цитирует и не оценивает.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:17
+    quote: Nothing here is a claim of the showcase itself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-no-learner-records
+  claim_en: The passport adds a showcase note (not from the repository) that learners' own records, diaries or measurements
+    must not be committed to the repository.
+  claim_ru: 'Паспорт добавляет примечание витрины (не из репозитория): записи, дневники и измерения учеников не коммитить
+    в репозиторий.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:159
+    quote: Do not commit learners' own records, diaries or measurements to this repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpr-private-repository
+  claim_en: The passport records the repository as private on GitHub (checked 2026-11-20).
+  claim_ru: Паспорт фиксирует, что репозиторий закрытый на GitHub (проверено 2026-11-20).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/README.md:19
+    quote: This repository is **private on GitHub** (checked 2026-11-20).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43

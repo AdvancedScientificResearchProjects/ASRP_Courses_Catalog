@@ -1,0 +1,99 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cli-review
+  path: docs/reviews/2026-09-07-cli-review.md
+  title_en: Adversarial review of arcanum12th-cli on real courses (2026-09-07)
+  title_ru: Состязательный разбор arcanum12th-cli на реальных курсах (2026-09-07)
+  genre: review
+  topic: course-tooling
+  thesis_en: 'A code-reading and test-run review of the course publishing tool on three real courses finds that it rarely
+    fails loudly: it can silently eat author text, duplicate text across languages, replay a publish plan or pass a course
+    with a placeholder id; it has no protection for copyrighted PDFs already tracked in the extrasensory course; and the format
+    spec needs rewrites and a new copyright rule class.'
+  thesis_ru: 'Разбор чтением кода и тестовыми прогонами инструмента публикации курсов на трёх реальных курсах показывает,
+    что он редко падает громко: может молча съесть авторский текст, продублировать текст в оба языка, переиграть план публикации
+    или пропустить курс с заглушкой вместо id; защиты для копирайтных PDF, уже отслеживаемых в курсе extrasensory, нет; спецификации
+    формата нужны правки и новый класс правил о копирайте.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-clireview-scope
+    relation: supports
+  - finding: f-clireview-pdf-unprotected
+    relation: supports
+  - finding: f-clireview-pdf-gitignore-mechanism
+    relation: supports
+  - finding: f-clireview-leak-check-not-privacy
+    relation: supports
+  - finding: f-clireview-nav-eats-text
+    relation: supports
+  - finding: f-clireview-split-all-52
+    relation: supports
+  - finding: f-clireview-split-no-failure
+    relation: supports
+  - finding: f-clireview-resume-nonatomic
+    relation: supports
+  - finding: f-clireview-validate-regex
+    relation: supports
+  - finding: f-clireview-silent-failure-pattern
+    relation: supports
+  - finding: f-clireview-spec-copyright-gap
+    relation: supports
+  source_base_en: 'Technical engineering review in Russian with no English twin. It rests on the reviewer''s own runs of functions
+    on real course files (counts such as 39,903 of 88,807 characters, 1,742 leak hits, 52 of 52 lessons), on code read by
+    file and line, and on the hub''s format spec; it cites no outside science. It admits limits: a kill during writing was
+    not reproduced, one measured file is outside the publish plan, one defect is latent with 0 current cases, and a code comment
+    explains why reads are not retried. It names three courses by older short paths. It makes no claim about effects of any
+    course on health, abilities or learning results, and it does not describe course goals or syllabi. It touches draft status
+    only indirectly (a placeholder platform id in the uap course, a missing active key in 12 extrasensory lessons).'
+  source_base_ru: 'Технический инженерный разбор на русском без английского двойника. Опирается на собственные прогоны функций
+    на реальных файлах курсов (числа вроде 39 903 из 88 807 символов, 1742 сработки, 52 урока из 52), на код, прочитанный
+    по файлам и строкам, и на спецификацию формата хаба; внешней науки не цитирует. Признаёт пределы: обрыв при записи не
+    воспроизводился, один измеренный файл вне плана публикации, один дефект латентный (0 случаев сейчас), а комментарий в
+    коде объясняет, почему чтение не ретраится. Три курса названы старыми короткими путями. Утверждений о влиянии курсов на
+    здоровье, способности или результаты обучения нет; цели и программы курсов не описаны. Статуса черновика касается лишь
+    косвенно (заглушка платформенного id в uap, отсутствие ключа active у 12 уроков extrasensory).'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc: docs/COURSE_FORMAT_SPEC.md'
+    relation: cites
+    note_en: Checks the format spec rule by rule and says which rules to keep, rewrite or add (docs/reviews/2026-09-07-cli-review.md:481).
+    note_ru: Сверяет спецификацию формата по правилам и говорит, какие держать, переписать или добавить (docs/reviews/2026-09-07-cli-review.md:481).
+  - target: 'repository: arcanum12th-cli and course-kit (arcanum12th-core)'
+    relation: mentions
+    note_en: The tool under review.
+    note_ru: Проверяемый инструмент.
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: mentions
+    note_en: Copyrighted PDFs in private-only folders; separate_files mode.
+    note_ru: Копирайтные PDF в папках private-only; режим separate_files.
+  - target: 'course: embedded-systems-programming-course'
+    relation: mentions
+    note_en: Bilingual split measured on 52 lessons.
+    note_ru: Двуязычный сплит измерен на 52 уроках.
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: mentions
+    note_en: Placeholder platform id; single NAV markers.
+    note_ru: Заглушка платформенного id; одиночные NAV-маркеры.
+  open_questions_en:
+  - Were the measured numbers (21 PDFs, 1,742 leak hits, 39,903 characters) true on 2026-09-07 and are they still true in
+    the current course repositories and CLI?
+  - Were the defects fixed after the review? The document is dated and no later status is shown.
+  - Does the hub intend to publish publicly (the document says so, no plan is shown)?
+  open_questions_ru:
+  - Верны ли измеренные числа (21 PDF, 1742 сработки, 39 903 символа) на 2026-09-07 и верны ли они сейчас в репозиториях курсов
+    и CLI?
+  - Исправлены ли дефекты после разбора? Документ датирован, позднейший статус не показан.
+  - Собирается ли хаб публиковаться публично (документ так говорит, план не показан)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-verify-b08
+    verified_at: '2026-12-14'
+    notes: 'Grouping: one document record for the single file of batch b08. f-clireview-validate-uap-ok removed from rests_on
+      (failed verification).'
+  as_of: '2026-09-07'
+  origin: agent:2026-12-13:run-courses-hub-b08

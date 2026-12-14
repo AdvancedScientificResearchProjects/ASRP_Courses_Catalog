@@ -1,0 +1,427 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-sc-goal
+  claim_en: The course root README is described as a practical course on safe remote access, diagnostics and debugging of
+    Linux/embedded systems without destroying device state.
+  claim_ru: README курса описан как практический курс по безопасному удалённому доступу, диагностике и отладке Linux/embedded-систем
+    без разрушения состояния устройства.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:9
+    quote: описывает его как практический курс по безопасному удаленному доступу, диагностике и отладке Linux/embedded-систем
+      без разрушения состояния устройства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-draft-status
+  claim_en: 'course.yaml is recorded as status: draft with active: true, so the course is in use but not marked final.'
+  claim_ru: 'course.yaml записан как status: draft при active: true: курс используется, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:10
+    quote: '`status: draft`, `active: true`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-structure
+  claim_en: 'The course has 5 modules with 2 lessons each: threat model and lab stand, SSH as an engineering channel, Linux
+    and embedded debugging, firmware/secrets/updates, incidents and postmortem.'
+  claim_ru: 'В курсе 5 модулей по 2 урока: модель угроз и стенд, SSH как инженерный канал, отладка Linux и embedded, прошивка/секреты/обновления,
+    инциденты и postmortem.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:15
+    quote: показывает 5 модулей и по 2 урока в каждом
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:28
+    quote: '`Инциденты и postmortem`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-module-template
+  claim_en: 'All module-level content.md files are said to share one frame: build a working map of the topic, basic terms,
+    minimal practice, a result in a journal.'
+  claim_ru: 'Все module-level content.md, по записи, задают одну рамку: рабочая карта темы, базовая терминология, минимальная
+    практика, результат в журнале.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:34
+    quote: 'Все module-level `content.md` сейчас задают одинаковую рамку:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:38
+    quote: выполнить минимальную практику;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-lessons-skeleton
+  claim_en: The file says all lesson-level content.md files are still skeletons (Outcome, Core Notes, Practice) and that deep
+    research is needed to turn them into concrete safe lessons and labs.
+  claim_ru: Файл говорит, что все lesson-level content.md пока каркасные (Outcome, Core Notes, Practice) и что deep research
+    нужен, чтобы превратить их в конкретные безопасные уроки и лаборатории.
+  type: observation
+  polarity: positive
+  scope_en: Written on 2026-06-28 (access date); the lesson files in this batch have since been filled.
+  scope_ru: Написано 2026-06-28 (дата доступа); уроки из этого батча с тех пор заполнены.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:42
+    quote: 'Все lesson-level `content.md` сейчас также каркасные: `Outcome`, `Core Notes`, `Practice`.'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:42
+    quote: Deep research нужен как раз для превращения этих каркасов в конкретные безопасные уроки и лаборатории.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-gaps-listed
+  claim_en: 'The file lists local gaps for the next authoring pass: no concrete commands, artifacts, diagrams, stop rules
+    or grading criteria; no map of sensitive data; no recommended stand description; no lab rubrics; no version matrix for
+    OpenSSH/systemd/GDB/auditd.'
+  claim_ru: 'Файл перечисляет пробелы для следующего прохода: нет конкретных команд, артефактов, диаграмм, правил остановки
+    и критериев оценки; нет карты чувствительных данных; нет описания стенда; нет рубрик; нет матрицы версий OpenSSH/systemd/GDB/auditd.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:58
+    quote: Lesson content пока не раскрывает конкретные команды, evidence artifacts, diagrams, stop rules и grading criteria.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:59
+    quote: Нет отдельной карты чувствительных данных
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:60
+    quote: Нет описания рекомендуемого стенда
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:61
+    quote: Нет lab rubrics для проверки результата
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:62
+    quote: Нет version matrix по OpenSSH/systemd/GDB/auditd
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-gaps-vs-lessons
+  claim_en: 'The gap list says lessons do not yet describe a stand or concrete commands, but the M1 lesson 1 describes a basic
+    stand configuration and the M2 lesson 1 gives concrete ssh-keygen steps: the gap list is older than the lesson text.'
+  claim_ru: 'Список пробелов говорит, что в уроках нет описания стенда и конкретных команд, но урок 1 модуля 1 описывает базовую
+    конфигурацию стенда, а урок 1 модуля 2 даёт конкретные шаги ssh-keygen: список пробелов старше текста уроков.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:60
+    quote: Нет описания рекомендуемого стенда
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:42
+    quote: 'Базовая конфигурация для этого курса:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:61
+    quote: 'Сгенерируйте ключ с парольной фразой:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Contradiction between the gap list and lesson text confirmed (school-context.md:58,60 vs M1 L1 content.md:41-48
+      and M2 L1 content.md:61); 'the gap list is older' is the writer's reading (the file is dated 2026-06-28), so kept stated,
+      not proven.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-safety-contract
+  claim_en: 'The main safety contract is: no access, scanning or debugging techniques on other people''s systems without written
+    permission; all practice happens on a training stand.'
+  claim_ru: 'Главный safety contract: не применять техники доступа, сканирования и отладки на чужих системах без письменного
+    разрешения; вся практика на учебном стенде.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:54
+    quote: все практики выполняются на учебном стенде
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-sc-knowledge-layers
+  claim_en: The knowledge layer is described as source-materials, research, safety and two nested corner repositories; source-materials
+    names four planned layers and research already holds 8 base references.
+  claim_ru: Слой knowledge описан как source-materials, research, safety и два вложенных репозитория-угла; source-materials
+    называет четыре запланированных слоя, research уже содержит 8 базовых ссылок.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:46
+    quote: описывает слои `source-materials/`, `research/`, `safety/`, `arcanum12th-documents/`, `asrp.media-documents/`.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/school-context.md:53
+    quote: уже включают 8 базовых references
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says four 'planned' layers and 'two nested corner repositories'; line 46-51 only lists layers/folders
+      and a 'map of internal materials'. 'Planned' and 'nested corner repositories' are the writer's inference, not in the
+      text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-m1-l1-map-roles-lab
+  path: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda
+  author_en: null
+  series:
+    id: security-ssh-debugging-lessons
+    part: 1
+    of: 10
+  title_en: 'Module 1, lesson 1: course map, roles and lab environment (content and lesson.yaml)'
+  title_ru: 'Модуль 1, урок 1: карта курса, роли и лабораторная среда (content и lesson.yaml)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: An introductory lesson that fixes the five-module route, a minimal set of roles tied to written permission, and
+    an isolated lab stand on which all later practice is done, with a journal and asset table as the deliverables.
+  thesis_ru: Вводный урок, фиксирующий маршрут из пяти модулей, минимальный набор ролей, привязанных к письменному разрешению,
+    и изолированный стенд для всей дальнейшей практики; результаты — журнал и таблица активов.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-m1l1-goal
+    relation: supports
+  - finding: f-b66-m1l1-structure
+    relation: supports
+  - finding: f-b66-m1l1-draft
+    relation: supports
+  - finding: f-b66-m1l1-defensive-framing
+    relation: supports
+  - finding: f-b66-m1l1-roles
+    relation: supports
+  - finding: f-b66-m1l1-outcome
+    relation: supports
+  - finding: f-b66-m1l1-legal-claim
+    relation: qualifies
+  source_base_en: Mostly the lesson's own teaching. Five references from the course index are cited by REF id (NIST SP 800-82,
+    OpenSSH, GDB, strace, OWASP IoT) without page or section; the legal statement about lawful and unlawful use cites nothing.
+    No health, ability or price claim; the only outcome claim is a skill list without assessment.
+  source_base_ru: В основном собственное преподавание урока. Пять ссылок из индекса курса приводятся по id REF (NIST SP 800-82,
+    OpenSSH, GDB, strace, OWASP IoT) без страницы или раздела; юридическое утверждение о законном и незаконном использовании
+    ничего не цитирует. Утверждений о здоровье, способностях и цене нет; единственное утверждение о результате — перечень
+    умений без оценки.
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya
+    relation: continues
+    note_en: Next lesson builds the threat model on the stand set up here.
+    note_ru: Следующий урок строит модель угроз на стенде, собранном здесь.
+    evidence: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:22
+  - document: courses/security-ssh-debugging/modules
+    relation: part_of_series
+    note_en: Lesson 1 of module 1 in the course module list.
+    note_ru: Урок 1 модуля 1 в списке модулей курса.
+    evidence: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/README.md:7
+  - document: courses/security-ssh-debugging/knowledge/safety/security-ssh-debugging-course-safety.md
+    relation: cites
+    note_en: Links to the safety notes.
+    note_ru: Ссылается на заметки по безопасности.
+    evidence: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:87
+  - document: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+    relation: related
+    note_en: Later lesson reuses the stand.
+    note_ru: Более поздний урок использует стенд.
+    evidence: courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md:22
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - Do the roles and permission practice follow the NIST SP 800-82 text, or only its general framing?
+  - What law is meant by "may be illegal", and in which jurisdiction?
+  open_questions_ru:
+  - Следуют ли роли и практика разрешений тексту NIST SP 800-82 или лишь его общей рамке?
+  - Какой закон имеется в виду под «может быть незаконно» и в какой юрисдикции?
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda/content.md''
+      -> ''courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/01-karta-kursa-roli-i-laboratornaya-sreda'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya/content.md
+      -> courses/security-ssh-debugging/modules/01-model-ugroz-i-stend/lessons/02-aktivy-ugrozy-i-granitsy-testirovaniya (the
+      document record that holds this file). [assemble-hub] links_internal relation part_of -> part_of_series (closed list)
+      for courses/security-ssh-debugging/modules/README.md. [assemble-hub] links_internal courses/security-ssh-debugging/modules/README.md
+      -> courses/security-ssh-debugging/modules (the document record that holds this file). [assemble-hub] links_internal
+      courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md
+      -> courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+      (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

@@ -1,0 +1,871 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-census-scaffold-purpose
+  claim_en: The census describes itself as an inventory of the structure of ten scaffold courses, made to build a single format
+    and JSON Schema; it says it is not a quality assessment.
+  claim_ru: Перепись описывает себя как инвентарь структуры десяти курсов-заготовок для построения единого формата и JSON
+    Schema; сама говорит, что это не оценка качества.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:3
+    quote: 'Дата: 2026-09-07. Инвентарь (не оценка качества) структуры десяти курсов-заготовок в'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-draft-skeleton
+  claim_en: The census marks its own status as a draft skeleton whose sections are filled in as they are checked.
+  claim_ru: Перепись помечает собственный статус как черновик-скелет, разделы которого заполняются по мере проверки.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:10
+    quote: 'Статус: ЧЕРНОВИК-СКЕЛЕТ, разделы заполняются по мере проверки.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-ten-courses
+  claim_en: 'The census covers ten scaffold courses: ai-agents, artifacts, body-building, breathing-practices, communication-protocols,
+    finsler-geometry, microelectronics, robotics, rtos-embedded-os, security-ssh-debugging.'
+  claim_ru: 'Перепись охватывает десять курсов-заготовок: ai-agents, artifacts, body-building, breathing-practices, communication-protocols,
+    finsler-geometry, microelectronics, robotics, rtos-embedded-os, security-ssh-debugging.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:6
+    quote: 'Курсы: ai-agents, artifacts, body-building, breathing-practices,'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:8
+    quote: rtos-embedded-os, security-ssh-debugging.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-draft-courses
+  claim_en: The census states that these are scaffold courses (5 modules with 2 lessons each, draft text), and that every
+    course.yaml carries status draft and every module.yaml and lesson.yaml carries draft status.
+  claim_ru: Перепись утверждает, что это заготовки (по 5 модулей и по 2 урока, черновой текст), а в каждом course.yaml стоит
+    status draft; в module.yaml и lesson.yaml тоже draft.
+  type: observation
+  polarity: positive
+  scope_en: Ten scaffold courses as inspected on the census date (2026-09-07).
+  scope_ru: Десять курсов-заготовок на дату переписи (2026-09-07).
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:33
+    quote: '- Итог: это действительно заготовки (по 5 модулей × 2 урока, черновой текст),'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:120
+    quote: '| `status` | 9 | строка (enum) | `draft` (везде `draft`) | да |'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:147
+    quote: '| `status` | 50/50 | строка (enum) | `draft` | да |'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:170
+    quote: '| `status` | 100/100 | строка (enum) | `draft` | да |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-identical-frame
+  claim_en: 'The census states that the skeleton of all ten courses is identical except for course-specific names: same depth,
+    same service files, the same modules/NN-slug/{README.md, content.md, module.yaml, lessons/...} structure.'
+  claim_ru: 'Перепись утверждает, что каркас всех десяти курсов идентичен, кроме курс-специфичных имён: одинаковая глубина,
+    одинаковые служебные файлы, одна структура modules/NN-slug/{...}.'
+  type: observation
+  polarity: positive
+  scope_en: Ten courses, pairwise comparison against ai-agents.
+  scope_ru: Десять курсов, попарное сравнение с ai-agents.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:14
+    quote: '- Каркас всех десяти курсов идентичен побайтово, кроме курс-специфичных имён:'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:80
+    quote: '- `modules/NN-slug/{README.md, content.md, module.yaml, lessons/NN-slug/{content.md, lesson.yaml}}` —'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-file-counts
+  claim_en: 'The census gives file counts: 64 files in eight courses and 65 in breathing-practices and finsler-geometry (one
+    extra source file in knowledge/); 41 markdown files in eight courses and 42 in three.'
+  claim_ru: 'Перепись приводит число файлов: 64 у восьми курсов и 65 у breathing-practices и finsler-geometry (лишний файл
+    источника в knowledge/); 41 markdown у восьми и 42 у трёх.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:39
+    quote: 'Подтверждено количественно: 64 файла у восьми курсов, 65 у breathing-practices и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-body-building-gap
+  claim_en: The census records that body-building is the only one of ten courses without course.yaml; its human-readable metadata
+    sits as prose in README.md, and the census treats this as a missing required file, not a variant convention.
+  claim_ru: Перепись фиксирует, что body-building — единственный из десяти курсов без course.yaml; человекочитаемые метаданные
+    лежат прозой в README.md, и перепись трактует это как пропуск обязательного файла, а не вариант конвенции.
+  type: observation
+  polarity: positive
+  scope_en: The state of the repository on the census date.
+  scope_ru: Состояние репозитория на дату переписи.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:85
+    quote: '- **body-building** — отсутствует `course.yaml` (единственный курс без него);'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:240
+    quote: (missing required file), который нужно исправить при переходе к формату, а не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-fixed-schema
+  claim_en: The census states that the top-level key sets of course.yaml, arcanum.yaml, module.yaml and lesson.yaml are fully
+    fixed, with no optional fields or variations found, and treats them as a ready draft of a JSON Schema.
+  claim_ru: Перепись утверждает, что наборы ключей course.yaml, arcanum.yaml, module.yaml и lesson.yaml полностью фиксированы,
+    опциональных полей и вариаций не найдено, и считает их готовым черновиком JSON Schema.
+  type: observation
+  polarity: positive
+  scope_en: 9 course.yaml, 10 arcanum.yaml, 50 module.yaml, 100 lesson.yaml; the document says some were read in detail (7
+    and 4) and the rest checked by grep.
+  scope_ru: 9 course.yaml, 10 arcanum.yaml, 50 module.yaml, 100 lesson.yaml; часть прочитана подробно (7 и 4), остальное проверено
+    grep.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:19
+    quote: '`module.yaml`, `lesson.yaml`) — фиксированный, полностью обязательный набор'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:105
+    quote: верхнего уровня оказался **полностью фиксированным** — вариаций (опциональных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-yaml-roles
+  claim_en: 'The census distinguishes the two YAML files of a course: course.yaml is the catalogue card (title, description,
+    slug, status), arcanum.yaml is the configuration of CLI synchronisation with the platform; three keys are stored twice.'
+  claim_ru: 'Перепись разделяет два YAML-файла курса: course.yaml — каталожная карточка (title, description, slug, status),
+    arcanum.yaml — конфиг CLI-синхронизации с платформой; три ключа хранятся дважды.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:21
+    quote: '- `course.yaml` и `arcanum.yaml` разделены по смыслу: первый — каталожная'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:196
+    quote: 'Вывод: `course.yaml` — человекочитаемая карточка курса для каталога/платформы'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-content-monolingual
+  claim_en: 'The census states that lesson and module content.md files are single-language (Russian), with no YAML front matter
+    and no navigation blocks: 0 of 150 files begin with anything but a single heading.'
+  claim_ru: 'Перепись утверждает, что content.md уроков и модулей одноязычны (русский), без YAML front-matter и без навигационных
+    блоков: 0 из 150 файлов начинаются с чего-либо, кроме одного заголовка.'
+  type: observation
+  polarity: positive
+  scope_en: 150 content.md files across the ten courses; checked by script and grep as stated.
+  scope_ru: 150 файлов content.md по десяти курсам; проверено скриптом и grep, как сказано в тексте.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:25
+    quote: '- `content.md` везде одноязычный (русский), без front-matter и без служебных'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:332
+    quote: Front-matter внутри `content.md` НЕТ ни в одном из 150 файлов `content.md`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-bilingual-service-files
+  claim_en: The census states that EN/RU line-by-line bilingualism is a convention of service files (README.md, .asrp/commands/*),
+    not of published lesson content.
+  claim_ru: Перепись утверждает, что построчная двуязычность EN/RU — конвенция служебных файлов (README.md, .asrp/commands/*),
+    а не публикуемого содержимого уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:28
+    quote: '- Двуязычность (EN/RU построчно через «/») — конвенция служебных файлов'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-agent-commands
+  claim_en: The census states that .asrp/commands/ holds the same template set of 6 files in all ten courses (differing only
+    by the substituted course name) and fixes a planning, confirm, apply principle for platform operations.
+  claim_ru: Перепись утверждает, что .asrp/commands/ — один шаблонный набор из 6 файлов во всех десяти курсах (отличается
+    только подставленным именем курса) с принципом planning, confirm, apply для операций с платформой.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:30
+    quote: '- `.asrp/commands/` — единый шаблонный набор из 6 файлов, идентичный по всем'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:375
+    quote: Есть и явный принцип безопасности, одинаковый во всех курсах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-apply-needs-confirm
+  claim_en: 'The census records the safety rule found in the course command files: a platform publish apply may be run only
+    after the user explicitly confirms, not merely because a review, audit or sync check was requested.'
+  claim_ru: 'Перепись фиксирует правило безопасности из командных файлов курсов: применение публикации на платформу допускается
+    только после явного подтверждения пользователя, а не просто по запросу на review, аудит или проверку синхронизации.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:378
+    quote: применять только после явного подтверждения пользователя; `arcanum12th publish
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:379
+    quote: apply` нельзя запускать просто по факту запроса на review/audit/sync check.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-naming-drift
+  claim_en: 'The census records inconsistent file naming across the courses: research and safety files sometimes carry a -course-
+    suffix and sometimes not, and microelectronics uses an arbitrary safety file name.'
+  claim_ru: 'Перепись фиксирует разнобой имён файлов: у файлов research и safety суффикс -course- то есть, то нет, а у microelectronics
+    произвольное имя safety-файла.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:75
+    quote: Это воспроизводится во всех десяти курсах один в один, различаются только
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:79
+    quote: '`microelectronics-references.md`; единого суффикса нет, это не унифицировано).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-foreign-source-files
+  claim_en: The census attributes the extra 65th file to an extraneous source file in breathing-practices and a platform-course
+    source file in finsler-geometry.
+  claim_ru: Перепись объясняет 65-й файл посторонним файлом-источником в breathing-practices и файлом platform-course в finsler-geometry.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:87
+    quote: '- **breathing-practices** — добавлен файл `knowledge/asrp-extrasens-4.1_dyhanie.md`'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:89
+    quote: '- **finsler-geometry** — добавлен `knowledge/source-materials/platform-course.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-standard-from-existing
+  claim_en: The census recommends building the standard as a fixation of the existing de-facto conventions rather than an
+    invention, while correcting the two named deviations (missing course.yaml, inconsistent file names).
+  claim_ru: Перепись рекомендует строить стандарт как фиксацию существующих де-факто конвенций, а не как изобретение, исправляя
+    два названных отклонения (нет course.yaml, разнобой имён файлов).
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:34
+    quote: каркас формата у них уже де-факто стандартизован — стандарт можно строить
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:415
+    quote: 9. **Единственные отклонения, которые стандарт должен явно исправлять, а не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-frame-word-inconsistency
+  claim_en: The census calls the skeleton identical byte for byte, yet later says the file lists and file contents differ
+    (by course names), so the wording 'byte for byte' is used loosely.
+  claim_ru: Перепись называет каркас идентичным побайтово, но далее говорит, что списки и содержимое файлов различаются (подстановками
+    имён курса), так что слово «побайтово» употреблено нестрого.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The document explains the difference as name substitution only; the record notes a wording slip, not a factual
+    error.
+  scope_ru: Документ объясняет различие только подстановкой имён; запись отмечает небрежность формулировки, а не фактическую
+    ошибку.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:14
+    quote: '- Каркас всех десяти курсов идентичен побайтово, кроме курс-специфичных имён:'
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:363
+    quote: Содержимое файлов побайтово различается между курсами (разные md5), но разница —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed: line 14 already says the skeleton is identical byte for byte ''except course-specific names'', and line
+      363 says the byte difference is only the substituted course name. The text is consistent with itself; the finding (type
+      internal-inconsistency) says more than the text does, and its own scope admits a wording slip only.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-no-effect-claims
+  claim_en: 'The census makes no claim about health, abilities or results of any course: it describes file structure, metadata
+    fields and conventions only, and says it is an inventory, not a quality assessment.'
+  claim_ru: 'Перепись не делает утверждений о здоровье, способностях или результатах какого-либо курса: она описывает только
+    структуру файлов, поля метаданных и конвенции и говорит, что это инвентарь, а не оценка качества.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:3
+    quote: 'Дата: 2026-09-07. Инвентарь (не оценка качества) структуры десяти курсов-заготовок в'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-census-scaffold-method-limits
+  claim_en: 'The census states how it checked: pairwise diff of file lists, grep over all 50 module.yaml and 100 lesson.yaml,
+    head -1 over content.md files, and a grep for navigation phrases in ai-agents only; the navigation check covers ai-agents/modules,
+    not the other nine courses.'
+  claim_ru: 'Перепись описывает методы проверки: попарный diff списков файлов, grep по всем 50 module.yaml и 100 lesson.yaml,
+    head -1 по content.md и grep навигационных фраз только по ai-agents; проверка навигации охватывает ai-agents/modules,
+    а не остальные девять курсов.'
+  type: method
+  polarity: positive
+  scope_en: Checks as described by the document; not repeated by the writer except a spot check of counts.
+  scope_ru: Проверки как описаны в документе; автор записи повторил только выборочную проверку чисел.
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/scaffold-courses.md:43
+    quote: Попарный `diff` списков файлов (пути нормализованы, содержимое `modules/` сверено
+    relation: supports
+  - source: self
+    locator: docs/census/scaffold-courses.md:285
+    quote: по `ai-agents/modules` — ноль совпадений. `content.md` — чистый текст урока/модуля.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

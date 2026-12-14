@@ -1,0 +1,1193 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b29m4l1-learning-job
+  claim_en: The stated learning job is to treat an observation as the specification of an unknown system, decompose it functionally,
+    infer the requirement each function imposes and turn "what would be required" into a falsifiable engineering question.
+  claim_ru: 'Заявленная задача урока: рассматривать наблюдение как техническое задание неизвестной системы, декомпозировать
+    его функционально, вывести требование каждой функции и превратить «что потребовалось бы» в проверяемый инженерный вопрос.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:10
+    quote: turn "what would be required" into a falsifiable engineering question
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-frame-no-existence
+  claim_en: The lesson frames reverse-engineering as a disciplined speculation method that never asserts the inferred subsystem
+    exists, and states that UAP are unidentified observations and an engineering problem.
+  claim_ru: Урок трактует реверс как дисциплинированный метод спекуляции, который никогда не утверждает существования выведенной
+    подсистемы, и говорит, что UAP — неидентифицированные наблюдения и инженерная задача.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:12
+    quote: Reverse-engineering here is a disciplined speculation method — it never asserts the inferred subsystem exists.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-no-artefact
+  claim_en: The lesson says that there is mostly no captured artefact, only an observation, and asks what subsystems, costs
+    in mass, power and heat, and known bounds would be involved if the observation were a real object doing the manoeuvre.
+  claim_ru: Урок говорит, что захваченного артефакта (в основном) нет, есть лишь наблюдение, и спрашивает, какие подсистемы,
+    затраты массы, мощности и тепла и какие известные границы были бы задействованы, если бы наблюдение было реальным объектом,
+    выполняющим маневр.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:23
+    quote: We do **not** have a captured artefact (mostly).
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:23
+    quote: This is **requirements inference under uncertainty**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-five-functions
+  claim_en: A flying system is split into five function groups (sense and navigation, actuate and propel, communicate, structure,
+    power); for each the lesson asks for the inferred requirement, its uncertainty, the bound it must satisfy and whether
+    it survives, and says the power and structure group "usually" carries the bound that kills exotic claims.
+  claim_ru: Летающая система делится на пять групп функций (восприятие и навигация, привод и движение, связь, конструкция,
+    питание); для каждой урок требует вывести требование, его неопределённость, границу, которой оно должно удовлетворять,
+    и выдержит ли оно, и говорит, что группа питания и конструкции «обычно» несёт границу, убивающую экзотические утверждения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:26
+    quote: 'A flying system has five canonical function groups:'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:39
+    quote: the power/structure group carries the bound that usually kills exotic claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-requirement-not-existence
+  claim_en: The lesson holds that "a subsystem would be required" is a question, not a conclusion, that "it would need exotic
+    tech" does not mean "it is exotic tech", and that the slip "S would be required, therefore S exists, therefore the object
+    is exotic" inserts the unstated premise that the observation is correctly stated.
+  claim_ru: Урок утверждает, что «подсистема потребовалась бы» — вопрос, а не вывод, что «нужна экзотическая техника» не значит
+    «это экзотическая техника», а ошибка «S потребовалась бы, значит S существует, значит объект экзотичен» вставляет неявную
+    посылку, что наблюдение сформулировано верно.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:60
+    quote: '"It would need exotic tech" ≠ "it is exotic tech."'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:90
+    quote: 'Invalid (the slip): "S would be required, therefore S exists, therefore the object is exotic."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-conditional-either-or
+  claim_en: 'The honest form of the inference keeps the condition visible: either exotic physics, or the assumed range or
+    mass is wrong; the lesson says a requirement sheet is a falsifier checklist, not a proof of existence.'
+  claim_ru: 'Честная форма вывода держит условие видимым: либо экзотическая физика, либо допущение о дальности или массе неверно;
+    урок говорит, что лист требований — перечень опровергателей, а не доказательство существования.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:92
+    quote: 'The honest form keeps the conditional visible: either exotic physics, or the'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:92
+    quote: The requirements sheet is a falsifier checklist, not a proof of existence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-worked-50g-sheet
+  claim_en: A worked sheet takes the charitable claim that a macroscopic object of about 1 tonne sustained a 50 g turn (about
+    490 m/s2, a structural load of about 5x10^5 N) and lists for each function a requirement, a bound and the signature to
+    hunt (an efflux, a control efflux, a km2-class heat beacon); it cites "no known crewed airframe > ~15 g" as the structural
+    bound without a source.
+  claim_ru: Разобранный лист берёт щедрое допущение, что объект около 1 т выдерживал поворот с 50 g (около 490 м/с2, конструкционная
+    нагрузка около 5x10^5 Н), и перечисляет для каждой функции требование, границу и сигнатуру для поиска (выхлоп, управляющий
+    выхлоп, тепловой маяк масштаба км2); границу «нет известных пилотируемых планеров > ~15 g» приводит без источника.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:52
+    quote: no known crewed airframe > ~15 g
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:55
+    quote: '**a km²-class heat beacon**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Checked. Note: the worked sheet lists structure, actuate/propel, control, power, sense/nav, while the five canonical
+      groups list communicate instead of control.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-falsifier-list-output
+  claim_en: 'The lesson says the method outputs not "it is exotic" but a falsifier list: if a 50 g-turning 1-tonne object
+    shows neither an efflux nor a heat beacon, either it is exotic or the assumption about range or mass is wrong.'
+  claim_ru: 'Урок говорит, что метод выдаёт не «это экзотика», а список опровергателей: если объект в 1 т, поворачивающий
+    с 50 g, не показывает ни выхлопа, ни теплового маяка, то либо он экзотичен, либо допущение о дальности или массе неверно.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:58
+    quote: The method's output is not "it is exotic" — it is a **falsifier list**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-signature-chain
+  claim_en: A table maps each inferred requirement to a mandatory signature (efflux, plume, radiator in long-wave infrared)
+    and says the absence of a mandatory signature is the falsifier even at distance; one row states that faster-than-light
+    communication is impossible, naming the no-signalling theorem without a reference.
+  claim_ru: Таблица сопоставляет каждому выведенному требованию обязательную сигнатуру (выхлоп, факел, радиатор в длинноволновом
+    ИК) и говорит, что отсутствие обязательной сигнатуры — опровергатель даже на расстоянии; одна строка утверждает, что сверхсветовая
+    связь невозможна, называя теорему о запрете сигнализации без ссылки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:84
+    quote: Absence of a mandatory signature is the falsifier, even at distance.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:82
+    quote: '| FTL comms | impossible (no-signalling theorem) | the requirement itself is dead |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-no-signalling-claim
+  claim_en: The lesson states that faster-than-light communication is impossible and cites the no-signalling theorem for it,
+    without a reference or discussion of what the theorem covers.
+  claim_ru: Урок утверждает, что сверхсветовая связь невозможна, и ссылается на теорему о запрете сигнализации, без ссылки
+    и без обсуждения того, что теорема охватывает.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b29m4l1-no-signalling
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:82
+    quote: impossible (no-signalling theorem)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-interface-contracts
+  claim_en: The lesson teaches that decomposition needs stated interface contracts between subsystems and that a high-power
+    requirement leads through the thermal interface (radiator) and the structural interface (radiator area) to a long-wave
+    infrared signature.
+  claim_ru: Урок учит, что декомпозиция требует заявленных контрактов интерфейсов между подсистемами и что требование высокой
+    мощности ведёт через тепловой интерфейс (радиатор) и конструкционный интерфейс (площадь радиатора) к сигнатуре в длинноволновом
+    ИК.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:95
+    quote: a high-power requirement imposes a thermal-interface constraint (the radiator)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-buran-template
+  claim_en: The lesson names the Buran module of the embedded-systems course as the methodological template (reconstructing
+    the onboard computer from surviving documentation, separating known, inferred and speculated, never claiming the reconstruction
+    equals the original) and says reconstruction is graded and bounded even with real hardware heritage.
+  claim_ru: Урок называет модуль «Буран» курса embedded-systems методическим шаблоном (реконструкция бортового компьютера
+    по сохранившейся документации, разделение известного, выведенного и спекулятивного, без утверждения, что реконструкция
+    равна оригиналу) и говорит, что реконструкция градуирована и ограничена даже при реальном аппаратном наследии.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b29m4l1-embedded-systems-buran
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:98
+    quote: The embedded-systems course's Buran module (M15) is the methodological template
+    relation: supports
+  - source: b29m4l1-embedded-systems-buran
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:98
+    quote: never claim the reconstruction equals the original
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-closed-system
+  claim_en: The lesson says reverse-engineering assumes a closed system and that the assumption breaks when an external coupling
+    (hidden tether, beamed power, mother ship) would change the energy or momentum budget; an untestable external coupling
+    is "not an explanation, it is a patch".
+  claim_ru: Урок говорит, что реверс предполагает замкнутую систему и что допущение нарушается, если внешнее сопряжение (скрытый
+    трос, передача энергии лучом, носитель) изменило бы баланс энергии или импульса; непроверяемое внешнее сопряжение — «не
+    объяснение, а заплатка».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:101
+    quote: An untestable external coupling is not an explanation, it is a patch.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-energy-budget-numbers
+  claim_en: In a full worked example a 1000 kg object changing velocity by 500 m/s in 2 s needs 1.25x10^8 J, about 62.5 MW,
+    and at 300 K a perfect blackbody radiator of about 0.14 km2 (about 370 m x 370 m), an unmissable long-wave infrared source
+    whose absence is the kill condition; the lesson calls this the cheapest and most decisive test in the course.
+  claim_ru: В полном разобранном примере объект 1000 кг, меняющий скорость на 500 м/с за 2 с, требует 1,25x10^8 Дж, около
+    62,5 МВт, а при 300 К — абсолютно чёрный радиатор около 0,14 км2 (около 370 м x 370 м), неупустимый источник в длинноволновом
+    ИК, отсутствие которого — условие опровержения; урок называет это самым дешёвым и решающим тестом курса.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:104
+    quote: E = 1/2 * 1000 * 500^2 = 1.25 * 10^8 J
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:104
+    quote: A = P / (sigma * T^4)
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:104
+    quote: The energy budget is the cheapest, most decisive test in the course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-energy-example-time-gap
+  claim_en: The micro-practice example says "instantaneous" delta-v of 1 km/s and gives power of about 5x10^8 W for 1 t, which
+    holds only for a 1-second interval that the example itself does not state (the 1 s appears only in test question 3).
+  claim_ru: В микро-практике «мгновенное» изменение скорости на 1 км/с и мощность около 5x10^8 Вт для 1 т верны лишь для интервала
+    в 1 секунду, который сам пример не называет (1 с появляется только в вопросе 3 теста).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:63
+    quote: 'Observation: "instantaneous Δv = 1 km/s, no visible reaction mass".'
+    relation: qualifies
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:63
+    quote: 'Requirement: P ~ 5×10⁸ W for a 1 t object.'
+    relation: qualifies
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:124
+    quote: Δv = 1 km/s in 1 s, no heat trail.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Arithmetic and quotes checked (1 km/s, 1 t gives 5x10^8 J, so 5x10^8 W only over 1 s; 1 s is stated only at line
+      124). An omission or unstated assumption, labelled inconsistency by the writer.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-mass-budget
+  claim_en: The lesson says that a "1000 kg object at 500 g" would need so much structural, power and radiator mass that the
+    subsystems would exceed 1000 kg, so a mass-budget check is a sanity bound and the cheapest test after the energy budget;
+    no mass numbers are given.
+  claim_ru: Урок говорит, что «объект 1000 кг при 500 g» потребовал бы столько массы конструкции, питания и радиаторов, что
+    подсистемы превысили бы 1000 кг, так что проверка массового баланса — это проверка на разумность и самый дешёвый тест
+    после энергобаланса; числа масс не приводятся.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:113
+    quote: which together would consume far more than 1000 kg
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-change-your-mind
+  claim_en: The lesson names "what specific observation would change your conclusion?" as the most diagnostic question in
+    UAP analysis (ICD 203) and says that inability to name a falsifier, in either direction (exotic or ordinary), is the signature
+    of a closed mind.
+  claim_ru: Урок называет «какое именно наблюдение изменило бы ваш вывод?» самым диагностичным вопросом анализа UAP (ICD 203)
+    и говорит, что неспособность назвать опровергатель, в любую сторону (экзотика или обычное), — признак закрытого ума.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b29m4l1-icd-203
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:107
+    quote: '''what specific observation would change your conclusion?'''
+    relation: supports
+  - source: b29m4l1-icd-203
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:107
+    quote: Inability to name a falsifier is the signature of a closed mind, in either direction.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-incose-vocabulary
+  claim_en: The lesson uses INCOSE systems-engineering vocabulary (function, requirement, interface, allocation, verification)
+    and applies the same MBSE discipline to an object that can only be observed.
+  claim_ru: Урок использует словарь системной инженерии INCOSE (функция, требование, интерфейс, распределение, верификация)
+    и применяет ту же дисциплину MBSE к объекту, который можно только наблюдать.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b29m4l1-incose-handbook
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:110
+    quote: This lesson uses INCOSE systems-engineering vocabulary
+    relation: supports
+  - source: b29m4l1-incose-handbook
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:110
+    quote: '*allocation* (which subsystem carries which requirement)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-glove-principle
+  claim_en: 'The lesson borrows from forensic reasoning the principle that an inferred subsystem must "fit" the evidence:
+    a high-power system with no heat, a high-g system with no efflux, a high-energy system with no radiation each fails, and
+    an absent mandatory signature means the inference fails.'
+  claim_ru: 'Урок заимствует из судебной логики принцип, что выведенная подсистема должна «подходить» к свидетельствам: система
+    высокой мощности без тепла, высоких g без выхлопа, высокой энергии без излучения не проходит, а отсутствие обязательной
+    сигнатуры означает провал вывода.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:116
+    quote: A 'high-power' system with no heat; a 'high-g' system with no efflux
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-exotic-needs-exotic-contested
+  claim_en: Asked whether "if it needs exotic tech, it is exotic", the lesson sets two positions (the requirement exceeds
+    known tech so the exotic exists, grade D; the requirement rests on a range-dependent observation so either exotic tech
+    or a wrong range, grade A reasoning) and says one may not conclude exotic from an inferred requirement alone.
+  claim_ru: На вопрос «если нужна экзотическая техника, то это экзотика?» урок сопоставляет две позиции (требования превосходят
+    известную технику, значит экзотика существует — класс D; требования выведены из наблюдения, зависящего от дальности, значит
+    либо экзотическая техника, либо неверная дальность — рассуждение класса A) и говорит, что нельзя заключать об экзотике
+    из одного выведенного требования.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:68
+    quote: '**You may NOT conclude** exotic from an inferred requirement alone.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-capstone-lab
+  claim_en: The capstone lab is a paper-only requirements-inference sheet with a null (an ordinary subsystem plus a different
+    range satisfies the requirement), an error budget of range plus or minus 40 percent, mass and efficiency guesses, and
+    the statement that even a genuine bound violation means "unidentified-requires-exotic-physics", not "origin-established".
+  claim_ru: Капстон-лаборатория — бумажный лист вывода требований с нулевой гипотезой (обычная подсистема и другая дальность
+    удовлетворяют требованию), бюджетом ошибок дальность плюс-минус 40 процентов, оценками массы и КПД и утверждением, что
+    даже настоящее нарушение границы означает «неопознанное, требующее экзотической физики», а не «происхождение установлено».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:71
+    quote: '**Error budget:** range ±40 %, mass guess, efficiency guess.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:71
+    quote: '"unidentified-requires-exotic-physics", not "origin-established"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-checkpoint-answer-key
+  claim_en: The checkpoint has five multiple-choice items whose keyed answers restate the lesson (five function groups; a
+    required subsystem establishes a falsifiable question, not existence; extraordinary power with no thermal signature means
+    exotic or a wrong observation; requirements come from an observation plus assumed range and mass; "needs exotic implies
+    is exotic" is the overclaim), plus two short-answer items and a practical task of a five-function sheet with falsifiers.
+  claim_ru: В контрольной пять вопросов с выбором ответа, ключ которых повторяет урок (пять групп функций; требуемая подсистема
+    устанавливает проверяемый вопрос, а не существование; чрезвычайная мощность без теплового следа означает экзотику или
+    неверное наблюдение; требования выводятся из наблюдения и допущенных дальности и массы; «нужна экзотика значит экзотика»
+    — чрезмерное утверждение), плюс два коротких вопроса и практическое задание — лист из пяти функций с опровергателями.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:130
+    quote: 'Answers</b></summary>1 — a. 2 — b. 3 — b. 4 — b. 5 — b — overclaim: requirement ≠ existence.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:137
+    quote: '**Do:** take one observation; build the 5-function requirements sheet with bound checks.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-safety-paper-only
+  claim_en: The lesson is paper-only (H0) with no hardware, and says exports should discuss physics, not build parameters.
+  claim_ru: Урок только бумажный (H0), без оборудования, и говорит, что при выгрузке нужно обсуждать физику, а не параметры
+    постройки.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:140
+    quote: 'H0 paper. No hardware. Export: discuss physics, not build parameters.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-sources-bare-list
+  claim_en: The Sources section names REF-ODNI, REF-NASA and REF-AARO (grade A), two course files by path and the INCOSE handbook
+    (grade B); none of the outside items has a title, date or link, and the grade letters are the lesson's own labels.
+  claim_ru: Раздел «Источники» называет REF-ODNI, REF-NASA и REF-AARO (класс A), два файла курса по пути и руководство INCOSE
+    (класс B); ни у одного внешнего пункта нет названия, даты или ссылки, а буквы классов — собственные метки урока.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:149
+    quote: '`REF-ODNI`, `REF-NASA`, `REF-AARO` (grade A).'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-no-effect-claims
+  claim_en: The lesson makes no claim about health, abilities or learning results; its outcomes are skills (decompose an observation,
+    infer requirements with uncertainty, tell "would be required" from "exists").
+  claim_ru: Урок не делает утверждений о здоровье, способностях или результатах обучения; его цели — умения (декомпозировать
+    наблюдение, вывести требования с неопределённостью, различать «потребовалось бы» и «существует»).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md:20
+    quote: State the difference between "a subsystem would be required" and "a subsystem exists"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29
+- id: f-b29m4l1-draft-status
+  claim_en: The lesson file is marked status draft, active, with an empty remote_id (not yet linked to a platform lesson).
+  claim_ru: Файл урока помечен status draft, active, remote_id пуст (урок ещё не связан с платформой).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b29
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: status draft, active true and empty remote_id confirmed in lesson.yaml (active at line 10, not quoted).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b29

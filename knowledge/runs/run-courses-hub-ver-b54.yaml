@@ -1,0 +1,124 @@
+run_id: run-courses-hub-ver-b54
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: knowledge/findings/b54-ld-deep-research-brief.yaml
+  findings_checked: 31
+  passed: 31
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-deep-research-context.yaml
+  findings_checked: 33
+  passed: 32
+  failed: 1
+  failed_ids:
+  - f-ld-sc-live-api-zero
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-deep-research-open-questions.yaml
+  findings_checked: 14
+  passed: 13
+  failed: 1
+  failed_ids:
+  - f-ld-oq-fresh-papers
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-guide-safety.yaml
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - f-ld-gs-remote-id-empty
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-guide-sources.yaml
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-knowledge-base.yaml
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  failed_ids:
+  - f-ld-kb-videos-catalog
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-modules.yaml
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-safety-sleep-practices.yaml
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b54-ld-source-materials.yaml
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b54 (Lucid Dreams course: guide pages SAFETY and SOURCES, MODULES, knowledge README, safety-sleep-practices,
+  source-materials, deep-research brief/context/open-questions). All 247 quotes stand at their locators (quote_check: 0 errors);
+  each read in context against the source files, and counts re-checked (28 video rows with part IX absent and 23 in the block;
+  sources.yaml 47 entries, 15 types, 21 peer-reviewed; 7 lessons in 4 modules). Passed own-text findings set to proven = the
+  document says this (this includes ''Open: ...'' question records: the document says the question is open, not that it is
+  answered); passed study-text findings stay stated. Fidelity: the course states its own safety boundary (not treatment, no
+  guaranteed lucid dream, specialist for clinical conditions) and editorial bans on medical promises; the source map quarantines
+  three health-claim materials (adrenochrome fragment and two ASRP.media health articles) and the brief grades evidence (strong
+  for eye-signal verification, mixed for induction, promising but small for nightmare and motor use); the safety and brief
+  files say plainly what is unsupported. The course makes no effect claim of its own; health or ability effects appear only
+  as hedged items or as materials marked not to be promised. Draft status: the catalogue calls the module 1 lesson ''draft
+  content''; the lesson texts themselves are outside this batch. No prices, student data, e-mails or phones recorded. Named
+  subjects are public researchers and course authors cited by name; one course/platform UUID and public YouTube ids appear
+  in quotes or sources (not secrets). The backup repository address printed in school-context.md was not recorded. Core candidates
+  not promoted (K12 needs falsifiability fields); document records and research links left semantic pending for the assembler.
+  Observation for the writer: guide/SAFETY.md calls the added no-diaries line ''not a quotation from the repository'', which
+  the record correctly keeps as own-text. Failed reasons — f-ld-sc-live-api-zero: The file reports two different exports (backup:
+  53 lessons; live author API: 0 course lessons) as separate lists and never says they should agree; no contradiction inside
+  the text, so type internal-inconsistency is not supported (same ruling as b30 aaro-chain). The two values are quoted correctly.
+  f-ld-oq-fresh-papers: The question is quoted correctly, but the clause ''this implies recent papers are listed without full-text
+  review'' is the writer''s inference, not in the text. f-ld-gs-remote-id-empty: The quote says only that remote_id stays
+  empty until sync or publication through the CLI. The added clause that this marks lessons as not yet published is the writer''s
+  inference; the page does not say it. f-ld-kb-videos-catalog: Counts (28 rows; 1 intro, 23 art-of-dreaming, 3 lecture rows,
+  1 course row) are right, but ''guest lecturer'' is not in videos.tsv; the file names a lecturer and gives no guest status.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b54-ld-deep-research-brief.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-deep-research-context.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-deep-research-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-guide-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-guide-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-knowledge-base.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-modules.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-safety-sleep-practices.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-source-materials.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b54-ld-deep-research-brief.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-deep-research-context.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-deep-research-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-guide-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-guide-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-knowledge-base.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-modules.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-safety-sleep-practices.yaml
+  sha256: n/a
+- path: knowledge/findings/b54-ld-source-materials.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

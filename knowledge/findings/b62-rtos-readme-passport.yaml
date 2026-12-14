@@ -1,0 +1,861 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b62-rtos-goal
+  claim_en: 'The course description (Russian) states the subject: RTOS architecture, task scheduling, synchronization, memory,
+    drivers and verification of real-time behaviour on embedded platforms.'
+  claim_ru: 'Описание курса (на русском) задаёт предмет: архитектура RTOS, планирование задач, синхронизация, память, драйверы
+    и проверка real-time поведения на embedded-платформах.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/course.yaml:6
+    quote: 'description: "Курс по архитектуре RTOS, планированию задач, синхронизации, памяти, драйверам и проверке real-time
+      поведения на embedded-платформах."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-draft
+  claim_en: The course metadata marks the course status as draft and leaves remote_id empty; the README adds that remote_id
+    is empty in all 15 course, module and lesson files, so nothing is published from the repository.
+  claim_ru: Метаданные курса помечают статус draft и оставляют remote_id пустым; README добавляет, что remote_id пуст во всех
+    15 файлах курса, модулей и уроков, то есть из репозитория ничего не опубликовано.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/course.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:26
+    quote: '`remote_id` is empty in all 15 `course.yaml` / `module.yaml` / `lesson.yaml` files, so nothing is published from
+      this repository yet.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-structure
+  claim_en: The README states the structure as 5 modules and 10 lessons, 8 reference-list entries, and a deep-research layer
+    that declares 25 sources.
+  claim_ru: 'README указывает структуру: 5 модулей, 10 уроков, 8 записей в списке литературы и слой deep-research, заявляющий
+    25 источников.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:9
+    quote: '**A course repository for the Arcanum12th platform: 5 modules, 10 lessons**'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:25
+    quote: '- **Structure.** 5 modules, 10 lessons, 8 references in `knowledge/research/rtos-embedded-os-course-references.tsv`;
+      the deep-research layer declares 25 sources.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-module-titles
+  claim_en: 'The five modules are: real-time system model; scheduler and tasks; synchronization and priority inversion; memory,
+    ISR and drivers; RTOS ecosystems and verification, two lessons each.'
+  claim_ru: 'Пять модулей: модель real-time системы; планировщик и задачи; синхронизация и инверсия приоритетов; память, ISR
+    и драйверы; экосистемы RTOS и верификация, по два урока.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:75
+    quote: '| 1 | Real-time system model | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:76
+    quote: '| 2 | Scheduler and tasks | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:77
+    quote: '| 3 | Synchronization and priority inversion | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:78
+    quote: '| 4 | Memory, ISR and drivers | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:79
+    quote: '| 5 | RTOS ecosystems and verification | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-lessons-boilerplate
+  claim_en: 'Module and lesson descriptions in the metadata only repeat the titles (''Course module: ...'', ''Lesson: ...'');
+    no separate lesson summaries are given at this level.'
+  claim_ru: 'Описания модулей и уроков в метаданных лишь повторяют названия («Course module: ...», «Lesson: ...»); отдельных
+    резюме уроков на этом уровне нет.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:83
+    quote: '| 1 | Real-time system model | Course module: Real-time system model |'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:93
+    quote: '| 1.1 | Hard/soft real-time, latency and jitter | Lesson: Hard/soft real-time, latency and jitter |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-not-stated
+  claim_en: The README says the repository does not state the audience, level or prerequisites, and names no individual lesson
+    authors.
+  claim_ru: README говорит, что репозиторий не называет аудиторию, уровень и пререквизиты и не указывает авторов отдельных
+    уроков.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:30
+    quote: '- **Not stated by the repository.** Audience, level, prerequisites, individual lesson authors.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:58
+    quote: The repository names no individual lesson authors.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-no-evidence-class
+  claim_en: The README says the repository does not state an evidence class for the course.
+  claim_ru: README говорит, что репозиторий не указывает класс доказательности курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:59
+    quote: '| Evidence class | The repository does not state a class;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-evidence-rule
+  claim_en: 'The course''s own rule: do not write ''an RTOS guarantees the deadline'' without workload, config and evidence;
+    a lab result is evidence for a bounded classroom setup, not proof.'
+  claim_ru: 'Правило самого курса: не писать «RTOS гарантирует дедлайн» без нагрузки, конфигурации и доказательств; результат
+    лабораторной — свидетельство для ограниченной учебной постановки, не доказательство.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62-rtos
+    locator: courses/rtos-embedded-os/README.md:28
+    quote: '- **Evidence position.** The course''s own rule: do not write "an RTOS guarantees the deadline" without workload,
+      config and evidence; a lab result is evidence for a bounded classroom setup, not proof'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-realtime-principle
+  claim_en: 'The README quotes a key editorial principle: an RTOS does not make a system real-time automatically; a real-time
+    claim appears only after a bounded design, a measurable workload, analysis of scheduler, synchronization and memory paths
+    and evidence such as a trace, timing logs or hardware timestamps.'
+  claim_ru: 'README цитирует ключевой редакторский принцип: RTOS не делает систему real-time автоматически; заявление о real-time
+    появляется только после ограниченного дизайна, измеримой нагрузки, анализа путей планировщика, синхронизации и памяти
+    и доказательств вроде трассы, логов времени или аппаратных меток.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief-b62-rtos
+    locator: courses/rtos-embedded-os/README.md:122
+    quote: '> Key editorial principle: an RTOS does not make a system real-time automatically. A real-time claim appears only
+      after a bounded design, a measurable workload, an analysis of the scheduler / synchronization / memory paths and evidence
+      in the form of a trace, timing logs or hardware timestamp measurements.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-health-boundary
+  claim_en: The safety note quoted in the README tells authors to word practices as educational and research ones, not as
+    a guarantee of a result, and, for body or mind practices, not to promise treatment, diagnosis or replacement of a doctor.
+  claim_ru: Заметка безопасности, процитированная в README, велит формулировать практики как образовательные и исследовательские,
+    а не как гарантию результата, а для практик тела и разума не обещать лечение, диагноз или замену врача.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rtos-safety-note-b62-rtos
+    locator: courses/rtos-embedded-os/README.md:112
+    quote: '> - Formulate practices as educational and research ones, not as a guarantee of a result.'
+    relation: supports
+  - source: rtos-safety-note-b62-rtos
+    locator: courses/rtos-embedded-os/README.md:118
+    quote: '> - For body/mind practices, do not promise treatment, diagnosis or replacement of a doctor.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-safety-frame
+  claim_en: 'The safety frame: run all real-time scheduling experiments on teaching boards or simulators and do not change
+    the timing of production devices without a rollback plan.'
+  claim_ru: 'Рамка безопасности: все эксперименты с планированием реального времени проводить на учебных платах или симуляторах
+    и не менять тайминг рабочих устройств без плана отката.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rtos-safety-note-b62-rtos
+    locator: courses/rtos-embedded-os/README.md:110
+    quote: '> Run all real-time scheduling experiments on teaching boards or simulators; do not change the timing of production
+      devices without a rollback plan.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-passport-stance
+  claim_en: The passport says that everything in it is taken from files of the repository and that nothing in it is a claim
+    of the showcase itself; Russian passages are given in marked translation.
+  claim_ru: Паспорт говорит, что всё в нём взято из файлов репозитория и ничто не является утверждением самой витрины; русские
+    фрагменты даны в помеченном переводе.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:17
+    quote: '> Course passport. Everything below is taken from files of this repository.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:17
+    quote: Nothing here is a claim of the showcase itself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-registries
+  claim_en: 'The README counts two source registries from the files: a reference list of 8 entries (4 official-docs, 2 paper,
+    1 standard, 1 tool-docs) with a caution column, and a deep-research list of 25 (14 official_docs, 4 academic, 4 school,
+    3 standard).'
+  claim_ru: 'README считает два реестра источников по файлам: список литературы из 8 записей (4 official-docs, 2 paper, 1
+    standard, 1 tool-docs) с колонкой caution и список deep-research из 25 (14 official_docs, 4 academic, 4 school, 3 standard).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:130
+    quote: '8 entries, types as the file labels them: 4 official-docs, 2 paper, 1 standard, 1 tool-docs. Each entry has a
+      `caution` column.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:131
+    quote: '25 entries listed, `source_type` values as the file labels them: 14 official_docs, 4 academic, 4 school, 3 standard.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-no-ranking
+  claim_en: The README says it does not rank the course's claims and points to the register's caution fields as the place
+    to read them.
+  claim_ru: README говорит, что не ранжирует утверждения курса, и указывает на поля caution реестра как место, где их читать.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:133
+    quote: This page does not rank the course's claims; the course's own `caution` and `cautions` fields are the place to
+      read them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-learner-records
+  claim_en: A showcase note (not a quotation from the repository) says student work, lab logs and other learner records must
+    not be committed to the repository.
+  claim_ru: Заметка витрины (не цитата репозитория) говорит, что работы учеников, лабораторные журналы и другие записи учеников
+    нельзя коммитить в репозиторий.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:139
+    quote: 'Showcase note (not a quotation from the repository): student work, lab logs and other records of learners must
+      not be committed to this repository.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-language
+  claim_en: The lesson text is Russian (default_language ru); English pages are marked translations.
+  claim_ru: Текст уроков русский (default_language ru); английские страницы — помеченные переводы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:27
+    quote: '- **Language.** The lesson text is Russian (`default_language: ru`); English pages are translations, marked as
+      such.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/arcanum.yaml:3
+    quote: 'default_language: ru'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-visibility
+  claim_en: The README says the repository is private on GitHub (checked 2026-11-20).
+  claim_ru: README говорит, что репозиторий приватный на GitHub (проверено 2026-11-20).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:19
+    quote: This repository is **private on GitHub** (checked 2026-11-20).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-platform-settings
+  claim_en: The platform settings file sets mode non-destructive and the content root to modules.
+  claim_ru: Файл настроек платформы задаёт режим non-destructive и корень содержимого modules.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/arcanum.yaml:7
+    quote: 'mode: non-destructive'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/arcanum.yaml:4
+    quote: 'content_root: modules'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtos-no-loss
+  claim_en: The README states the previous README is kept byte-identical in the archive, and that a script compares sha256
+    of every file against a git tag.
+  claim_ru: README указывает, что прежний README хранится побайтно в архиве, а скрипт сравнивает sha256 всех файлов с git-тегом.
+  type: observation
+  polarity: positive
+  scope_en: The check was not run by this writer.
+  scope_ru: Проверку писатель не запускал.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/README.md:202
+    quote: The previous README is kept byte-identical in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62

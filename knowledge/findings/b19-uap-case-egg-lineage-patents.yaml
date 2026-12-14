@@ -1,0 +1,545 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapeg-role
+  claim_en: The case study is placed in module 4 (reverse-engineering method) and drawn from the ASRP study archive.
+  claim_ru: Разбор отнесён к модулю 4 (метод реверс-инжиниринга) и взят из архива исследования ASRP.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:3
+    quote: 'Роль в курсе: 04-reverse-engineering-method.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-purpose
+  claim_en: The case study teaches how to build an industrial layer under a UAP narrative from public sources (corporate genealogy
+    and patent metadata) without presenting correlation as proof.
+  claim_ru: Разбор учит строить «индустриальный слой» под нарративом о UAP из публичных источников (корпоративная генеалогия
+    и патентные метаданные), не выдавая корреляцию за доказательство.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:7
+    quote: не выдавая корреляцию за доказательство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-chain
+  claim_en: 'A contractor lineage is documented from open data: EG&G (1947), URS (2002), AECOM (2014), Amentum (2020), plus
+    a merger with Jacobs CMS (2024); it is graded L3 and said to need no link to UAP.'
+  claim_ru: 'Цепочка преемственности подрядчика задокументирована по открытым данным: EG&G (1947) → URS (2002) → AECOM (2014)
+    → Amentum (2020), плюс слияние с Jacobs CMS (2024); оценено L3 и, как сказано, не требует связи с UAP.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-sec-10k
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:7
+    quote: EG&G (1947) → URS (2002) → AECOM (2014) → Amentum (2020), плюс слияние с Jacobs CMS (2024)
+    relation: supports
+  - source: uap-sec-10k
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:13
+    quote: Цепочка EG&G→URS→AECOM→Amentum существует (10-K, M&A, пресс-релизы) | L3
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-employer-statement
+  claim_en: One public claimant has said since 1989 that his official employer at S-4 was EG&G; the case study grades this
+    L1, a self-report without confirmation, and not an employment record.
+  claim_ru: Один публичный заявитель с 1989 года называет EG&G своим официальным работодателем на S-4; разбор оценивает это
+    как L1, самоотчёт без подтверждения, а не запись о найме.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-lazar-testimony
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:15
+    quote: Лазар с 1989 г. называет EG&G своим работодателем на S-4 | L1 (свидетельство)
+    relation: supports
+  - source: uap-lazar-testimony
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:24
+    quote: заявление Лазара о работодателе — это самоотчёт, а не запись о найме
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-inventors
+  claim_en: An inventory of 11 named inventors who appear via EG&G assignees (Justia, USPTO) is graded L2 to L3 for metadata;
+    the specific patent numbers are deferred to a check pass.
+  claim_ru: Инвентарь из 11 именованных изобретателей, всплывающих по правопреемникам EG&G (Justia, USPTO), оценён L2-L3 по
+    метаданным; конкретные номера патентов отложены на проверочный проход.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-justia-uspto
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:16
+    quote: 11 изобретателей всплывают по правопреемникам EG&G (Justia/USPTO) | L2→L3 (метаданные, номера отложены)
+    relation: supports
+  - source: uap-justia-uspto
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:22
+    quote: после сверки конкретных номеров USPTO/Justia — отложено на проверочный проход
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-patent-topics
+  claim_en: 'That patent topics (detonators, sealed systems, oscillators) are relevant to UAP is graded L0: standard defence
+    instrumentation needing no ''new physics''.'
+  claim_ru: 'Релевантность тем патентов (детонаторы, гермосистемы, осцилляторы) для UAP оценена L0: стандартное оборонное
+    приборостроение, не требующее «новой физики».'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:17
+    quote: Тематики патентов (детонаторы, гермосистемы, осцилляторы) релевантны НАЯ | L0
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:17
+    quote: Стандартное оборонное приборостроение, не требующее «новой физики»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-closed-loop
+  claim_en: A 'closed loop' linking the claimant, element 115, a Russian-American laboratory collaboration and Amentum as
+    a fuel pipeline is graded L0, hypothesis only, with coincidence of national-laboratory operator consortia and retrospective
+    graph fitting as alternatives.
+  claim_ru: '«Замкнутый контур» заявитель, элемент 115, российско-американское лабораторное сотрудничество и Amentum как конвейер
+    топлива оценён L0, только гипотеза; альтернативы: совпадение операторских консорциумов нацлабораторий и ретроспективная
+    подгонка графа.'
+  type: hypothesis
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:18
+    quote: L0 (только гипотеза)
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:18
+    quote: Совпадение операторских консорциумов нацлабораторий; ретроспективная подгонка графа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-not-asserted
+  claim_en: The case study says it is neither verifiable nor asserted that EG&G, Amentum or any named company did reverse-engineering
+    of UAP, that any inventor applied their work to UAP, or that a patent link means programme continuity; the archive denies
+    this explicitly.
+  claim_ru: Разбор говорит, что не проверяемо и не утверждается, что EG&G, Amentum или другая названная компания вела реверс-инжиниринг
+    UAP, что какой-либо изобретатель применял свою работу к UAP, что патентная привязка означает программную преемственность;
+    архив прямо это отрицает.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:26
+    quote: 'НЕ проверяемо и НЕ утверждается:'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:26
+    quote: Архив прямо это отрицает.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-author-model-boundary
+  claim_en: The ASRP author-model layer (a perceptual 'scan' of executive role classes) is to be used only as a hypothesis
+    generator and layer label; percipient observation is not factual diagnosis; statements about a named person's psychology,
+    intentions or 'hidden activity' are out of scope as defamation class.
+  claim_ru: Слой авторской модели ASRP («сканы» перципиентов по ролевым классам руководителей) используется только как генератор
+    гипотез и пометка слоя; перципиентное наблюдение не есть фактическая диагностика; заявления о психологии, намерениях или
+    «скрытой деятельности» конкретного человека вне рамок как класс диффамации.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:28
+    quote: '**только как генератор гипотез и пометку слоя**, никогда как доказательство'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:28
+    quote: Перципиентное наблюдение ≠ фактическая диагностика.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-exercise
+  claim_en: The exercise has students label three separate facts by level (L3 lineage, L1 employer statement, L2 patent list)
+    before they see the final graph, then identify the logical jump in the 'closed loop' (a shared operator consortium is
+    not a technology pipeline).
+  claim_ru: 'Упражнение: студенты маркируют три отдельных факта по уровням (L3 цепочка, L1 заявление о работодателе, L2 список
+    патентов), пока не видели итоговый граф, затем находят логический скачок в «замкнутом контуре» (общий операторский консорциум
+    не равен конвейеру технологии).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:34
+    quote: Попросите промаркировать каждый уровнем L0–L4 до того, как они увидят «итоговый граф».
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:35
+    quote: общий операторский консорциум нацлаборатории не равен конвейеру технологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-node-level
+  claim_en: 'The method conclusion: an OSINT graph is a map of the hypothesis space and a navigator to public sources, but
+    building it does not close a hypothesis, and the evidence level of a node is not inherited by its edges.'
+  claim_ru: 'Вывод для метода: OSINT-граф полезен как карта пространства гипотез и навигатор по публичным источникам, но его
+    построение не закрывает гипотезу; уровень доказательности узла не наследуется рёбрами.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:39
+    quote: Уровень доказательности узла не наследуется рёбрами.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapeg-sources-primary
+  claim_en: The case study's primary sources are SEC EDGAR 10-K filings (FY24) of seven companies, Justia Patents and USPTO
+    Public Search, and the archived testimony corpus.
+  claim_ru: 'Первичные источники разбора: документы SEC EDGAR 10-K (FY24) семи компаний, Justia Patents и USPTO Public Search
+    и архивный корпус показаний.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-sec-10k
+    locator: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md:46
+    quote: 'Первичные: SEC EDGAR 10-K (Amentum/Leidos/LMT/BA/RTX/NOC/Honeywell FY24)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

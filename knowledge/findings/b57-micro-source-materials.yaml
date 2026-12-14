@@ -1,0 +1,375 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-msm-curated-map
+  claim_en: The README is a curated map of materials taken from the attached submodules, split into seven school articles
+    and two ASRP.media articles, each with a use note and the modules it serves.
+  claim_ru: 'README - курированная карта материалов из подключённых субмодулей: семь школьных статей и две статьи ASRP.media,
+    у каждой пометка об использовании и модули.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/README.md:3
+    quote: Curated-карта материалов из подключенных submodules.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-main-source
+  claim_en: The map calls the school article 'Electronics and Microelectronics' the main source material for the course (breadboard,
+    basic components, NE555, digital logic, logic analyzer) for all five modules.
+  claim_ru: Карта называет школьную статью 'Electronics and Microelectronics' главным исходным материалом курса (макетная
+    плата, базовые компоненты, NE555, цифровая логика, логический анализатор) для всех пяти модулей.
+  type: observation
+  polarity: positive
+  scope_en: The article itself was not opened; this records what the map says it covers.
+  scope_ru: Статья не открывалась; записано, что о её охвате говорит карта.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: school-001-msm
+    locator: courses/microelectronics/knowledge/source-materials/README.md:9
+    quote: 'Главный исходный материал: макетная плата, базовые компоненты, NE555, цифровая логика, логический анализатор.'
+    relation: supports
+  - source: school-001-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:2
+    quote: SCHOOL-001 school high M1,M2,M3,M4,M5
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-school-uses
+  claim_en: 'The map assigns four further school articles to modules 3 and 4: bits and bytes, the RS latch as the basic memory
+    element, communication protocols, and I2C wiring with pull-ups and addressing.'
+  claim_ru: 'Карта относит ещё четыре школьные статьи к модулям 3 и 4: биты и байты, RS-триггер как базовый элемент памяти,
+    протоколы связи и подключение I2C с подтяжками и адресацией.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: school-002-msm
+    locator: courses/microelectronics/knowledge/source-materials/README.md:10
+    quote: Биты, байты, представление информации.
+    relation: supports
+  - source: school-003-msm
+    locator: courses/microelectronics/knowledge/source-materials/README.md:11
+    quote: Базовый элемент памяти и переход от логики к состоянию.
+    relation: supports
+  - source: school-004-msm
+    locator: courses/microelectronics/knowledge/source-materials/README.md:12
+    quote: 'Протокольное мышление: как устройства договариваются о передаче данных.'
+    relation: supports
+  - source: school-005-msm
+    locator: courses/microelectronics/knowledge/source-materials/README.md:13
+    quote: I2C wiring, pull-ups, addressing, SDA/SCL.
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-school-006-007
+  claim_en: The map puts two further school articles, on autopilot profiling on QNX and on the TRON operating system, in module
+    5; it calls the first too advanced for the basic course (horizon only) and the second optional history.
+  claim_ru: Карта относит ещё две школьные статьи, о профилировании автопилота на QNX и об операционной системе TRON, к модулю
+    5; первую она называет слишком продвинутой для базового курса (только как горизонт), вторую - необязательной историей.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: school-006
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:7
+    quote: Слишком продвинутый для базового курса; только как horizon
+    relation: supports
+  - source: school-007
+    locator: courses/microelectronics/knowledge/source-materials/README.md:15
+    quote: История embedded/real-time systems. Optional context.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-school-cautions
+  claim_en: 'The table attaches cautions to school articles: check the practices against safety; do not mix the bit model
+    with physical levels without explanation; the RS latch needs a conceptual demonstration of metastability or an invalid
+    state; separate the physical layer from the protocol; explain open-drain or open-collector and supply levels for I2C.'
+  claim_ru: 'Таблица снабжает школьные статьи предостережениями: сверять практики с безопасностью; не смешивать битовую модель
+    с физическими уровнями без пояснения; для RS-триггера нужна хотя бы концептуальная демонстрация метастабильности или недопустимого
+    состояния; разделять физический слой и протокол; для I2C объяснять открытый сток или открытый коллектор и уровни питания.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: school-001-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:2
+    quote: Проверять практики через safety
+    relation: supports
+  - source: school-002-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:3
+    quote: Не смешивать битовую модель с физическими уровнями без пояснения
+    relation: supports
+  - source: school-003-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:4
+    quote: Нужна демонстрация metastability/invalid state хотя бы концептуально
+    relation: supports
+  - source: school-004-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:5
+    quote: Разделять физический слой и протокол
+    relation: supports
+  - source: school-005-msm
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:6
+    quote: Обязательно объяснить open-drain/open-collector и уровни питания
+    relation: supports
+  independence:
+    independent_sources: 5
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-media-background
+  claim_en: The map lists two ASRP.media articles, one on Dubna, Area S4, EG&G and reverse engineering and one titled 'You
+    have - match!', for module 5 as background only; it says to use the first only as discussion or background and not as
+    a technical source.
+  claim_ru: Карта перечисляет две статьи ASRP.media, о Дубне, Area S4, EG&G и reverse engineering и 'You have - match!', для
+    модуля 5 только как фон; первую разрешено использовать лишь как повод для обсуждения или фон, а не как технический источник.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: media-001
+    locator: courses/microelectronics/knowledge/source-materials/README.md:21
+    quote: Медийный контекст reverse engineering и hardware mythology. Использовать только как discussion/background.
+    relation: supports
+  - source: media-001
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:9
+    quote: Не использовать как технический источник
+    relation: supports
+  - source: media-002
+    locator: courses/microelectronics/knowledge/source-materials/README.md:22
+    quote: Контекст ASRP systems/technology. Optional background.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msm-priority-tiers
+  claim_en: 'The table ranks the materials: five school articles high priority, one medium, one low; both media articles low.'
+  claim_ru: 'Таблица ранжирует материалы: пять школьных статей высокого приоритета, одна среднего, одна низкого; обе медиа-статьи
+    низкого.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:2
+    quote: SCHOOL-001 school high M1,M2,M3,M4,M5
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:3
+    quote: SCHOOL-002 school high M3
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:4
+    quote: SCHOOL-003 school high M3
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:5
+    quote: SCHOOL-004 school high M4
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:6
+    quote: SCHOOL-005 school high M4
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:7
+    quote: SCHOOL-006 school medium M5
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:8
+    quote: SCHOOL-007 school low M5
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:9
+    quote: MEDIA-001 media low M5
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/source-materials/course-source-map.tsv:10
+    quote: MEDIA-002 media low M5
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

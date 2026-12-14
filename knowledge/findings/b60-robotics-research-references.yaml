@@ -1,0 +1,316 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robref-purpose
+  claim_en: The research README calls the folder the primary list of external sources for the Robotics course and names the
+    TSV as the main index.
+  claim_ru: README исследований называет папку первичным списком внешних источников курса «Робототехника» и указывает TSV
+    как главный индекс.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/research/README.md:3
+    quote: Первичный список внешних источников для курса `Робототехника`.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/README.md:5
+    quote: 'Главный индекс: `robotics-course-references.tsv`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robref-use-rule
+  claim_en: 'Rule: do not move a claim into a lesson without checking the source context, level of evidence and the limitations
+    in the caution field.'
+  claim_ru: 'Правило: не переносить claim в урок без проверки контекста источника, уровня доказательности и ограничений из
+    поля caution.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/research/README.md:7
+    quote: не переносить claim в урок без проверки контекста источника,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robref-eight
+  claim_en: 'The reference index lists eight sources: four official documentation sites (ROS 2, Gazebo, MoveIt, Nav2), two
+    SLAM papers, one handbook and one ISO safety overview.'
+  claim_ru: 'Индекс ссылок содержит восемь источников: четыре официальных сайта документации (ROS 2, Gazebo, MoveIt, Nav2),
+    две статьи по SLAM, один справочник и один обзор безопасности ISO.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:2
+    quote: ROS 2 Documentation
+    relation: supports
+  - source: b61-rob-ref002
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:3
+    quote: Gazebo Documentation
+    relation: supports
+  - source: b61-rob-ref003
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:4
+    quote: MoveIt Documentation
+    relation: supports
+  - source: rob-009
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:5
+    quote: Navigation2 Documentation
+    relation: supports
+  - source: rob-014
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:6
+    quote: 'Simultaneous Localization and Mapping: Part I'
+    relation: supports
+  - source: rob-015
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:7
+    quote: 'Simultaneous Localization and Mapping: Part II'
+    relation: supports
+  - source: b61-rob-ref007
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:8
+    quote: Springer Handbook of Robotics
+    relation: supports
+  - source: b61-rob-ref008
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:9
+    quote: Robots and robotic devices safety overview
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes on content. Evidence rows use recorded source ids with basis own-text and independent_sources 0; basis should
+      arguably be study-text, so it stays stated, not proven.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robref-cautions
+  claim_en: 'Every reference carries a caution: fix the ROS distro and version, simulation fidelity is not physical validation,
+    APIs change across distros, navigation needs hardware-specific tuning, SLAM papers are classic framing needing current
+    supplements, and full ISO standards may be paid and context-specific.'
+  claim_ru: 'Каждая ссылка снабжена оговоркой: фиксировать distro и версию ROS, точность симуляции — не физическая валидация,
+    API меняются между дистрибутивами, навигация требует настройки под железо, статьи по SLAM — классическая рамка, требующая
+    современных дополнений, полные стандарты ISO могут быть платными и контекстно-зависимыми.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:2
+    quote: Для курса фиксировать distro/version.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:3
+    quote: Sim fidelity is not physical validation.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:4
+    quote: API changes across ROS distros.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:5
+    quote: Requires hardware-specific tuning.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:6
+    quote: Classic framing; supplement with current ROS implementation.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:9
+    quote: Full standards may be paid and context-specific.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim lists "SLAM papers are classic framing needing current supplements" for both SLAM papers; the TSV gives that
+      caution only for Part I (line 6). Part II (line 7) carries a different caution ("Algorithm details need math support")
+      that the claim omits. Claim says more than the text for Part II.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robref-handbook
+  claim_en: The handbook entry (Springer Handbook of Robotics) is marked as a reference map and not a lesson-by-lesson source.
+  claim_ru: Запись справочника (Springer Handbook of Robotics) помечена как карта предмета, а не источник для каждого урока.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/knowledge/research/robotics-course-references.tsv:8
+    quote: Book/reference, not lesson-by-lesson source.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes on content. Evidence uses a recorded source id under own-text; kept stated, not proven (same basis note
+      as f-robref-eight).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robref-md-duplicate
+  claim_en: The Markdown table repeats the same eight entries as the TSV with a Type column and links.
+  claim_ru: Markdown-таблица повторяет те же восемь записей, что и TSV, с колонкой Type и ссылками.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.md:5
+    quote: '| REF-001 |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/research/robotics-course-references.md:12
+    quote: '| REF-008 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

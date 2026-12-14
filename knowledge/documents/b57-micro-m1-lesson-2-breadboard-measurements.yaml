@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-micro-m1-lesson-2-breadboard-measurements
+  path: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya
+  title_en: 'Microelectronics course, module 1, lesson 2: Breadboard and measurements'
+  title_ru: 'Курс микроэлектроники, модуль 1, урок 2: Макетная плата и измерения'
+  genre: course-fragment
+  topic: microelectronics-course
+  thesis_en: A draft lesson that teaches breadboard layout, its parasitic limits, three multimeter measurements and Ohm's
+    law through a 5 V LED-and-220-ohm circuit, with a measure-before-you-trust habit as its stated aim.
+  thesis_ru: Черновой урок, который учит устройству макетной платы, её паразитным ограничениям, трём измерениям мультиметром
+    и закону Ома на схеме светодиода с резистором 220 Ом при 5 В; заявленная цель - привычка измерять, прежде чем доверять.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-ml2-status-draft
+    relation: supports
+  - finding: f-ml2-purpose-habit
+    relation: supports
+  - finding: f-ml2-meter-modes
+    relation: supports
+  - finding: f-ml2-ohms-law
+    relation: supports
+  - finding: f-ml2-current-estimate
+    relation: supports
+  - finding: f-ml2-parasitics
+    relation: qualifies
+  - finding: f-ml2-decoupling
+    relation: supports
+  - finding: f-ml2-ammeter-short
+    relation: supports
+  - finding: f-ml2-outcome
+    relation: qualifies
+  source_base_en: 'Mostly the lesson''s own teaching with standard electronics practice and no source: Ohm''s law, meter modes,
+    LED drops, the 20 mA limit and the parasitic numbers (fractions of an ohm, a few pF) are unsourced. Three short citations
+    by code: SCHOOL-001 (pitch, logic analyzer horizon), Analog Devices MT-101 (decoupling), Saleae Logic (analyzer). The
+    closing section states learner abilities as a goal, with no assessment shown. Safety limits are explicit. Nothing about
+    health.'
+  source_base_ru: 'В основном собственное преподавание урока со стандартной практикой электроники без источника: закон Ома,
+    режимы мультиметра, падения на светодиодах, предел 20 мА и паразитные числа (доли ома, единицы пФ) без источника. Три
+    коротких ссылки по коду: SCHOOL-001 (шаг, горизонт с анализатором), Analog Devices MT-101 (развязка), Saleae Logic (анализатор).
+    Итог формулирует умения учащихся как цель, без показанной оценки. Границы безопасности названы прямо. О здоровье ничего
+    нет.'
+  links_internal:
+  - document: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika
+    relation: continues
+    note_en: The navigation table names lesson 1 as the previous lesson.
+    note_ru: Таблица навигации называет урок 1 предыдущим.
+    evidence: content.md:12
+  - document: courses/microelectronics/knowledge/safety
+    relation: cites
+    note_en: The Safety section links to the course safety file.
+    note_ru: Раздел «Безопасность» ссылается на файл безопасности курса.
+    evidence: content.md:98
+  links_research: []
+  links_other_hubs:
+  - target: 'school article: Electronics and Microelectronics (SCHOOL-001)'
+    relation: cites
+    note_en: Cited for the breadboard pitch and the logic analyzer horizon.
+    note_ru: Ссылка по шагу макетной платы и горизонту с логическим анализатором.
+  - target: 'course module: 02-komponenty-i-signaly, lesson 01 (next lesson)'
+    relation: cites
+    note_en: The navigation table links to the first lesson of module 2 (not in this batch).
+    note_ru: Таблица навигации ссылается на первый урок модуля 2 (вне этой партии).
+  open_questions_en:
+  - Do the unsourced numbers (0.1 inch pitch; fractions of an ohm; a few pF; 20 mA) match the cited school article or standard
+    practice?
+  - Lesson 1 promised that lesson 2 would return to measurement accuracy and thresholds at other supply voltages; lesson 2
+    does not, see lesson 1 record.
+  - 'Lesson 1 uses a 330 ohm resistor and lesson 2 uses 220 ohm: different circuits, no conflict.'
+  open_questions_ru:
+  - Совпадают ли числа без источника (шаг 0,1 дюйма; доли ома; единицы пФ; 20 мА) с цитируемой школьной статьёй или стандартной
+    практикой?
+  - Урок 1 обещал, что урок 2 вернётся к точности измерений и порогам при другом напряжении питания; урок 2 этого не делает,
+    см. запись урока 1.
+  - 'Урок 1 использует резистор 330 Ом, урок 2 - 220 Ом: разные схемы, конфликта нет.'
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Grouping: one document for the lesson content.md (lesson.yaml of lesson 2 is outside this batch).'
+  origin: agent:2026-12-13:run-courses-hub-b57

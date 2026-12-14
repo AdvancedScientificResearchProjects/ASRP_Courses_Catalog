@@ -1,0 +1,233 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48ss-purpose
+  claim_en: The file defines a safety-security case as the argument that the risk controls of the system are defined, implemented,
+    verified and honestly limited, and says it is not a claim that the system is "safe" because it worked in a demo.
+  claim_ru: Файл определяет safety-security case как аргумент, что контроли рисков системы определены, реализованы, проверены
+    и честно ограничены, и говорит, что это не утверждение, что система «безопасна», потому что сработала на демо.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:5
+    quote: is the argument that the system's risk controls are
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:6
+    quote: It is not a claim that the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48ss-argument-pattern
+  claim_en: 'The argument pattern has eight layers: item definition, hazards, threats, requirements, architecture (partitioning,
+    watchdogs, degraded modes, safe state), implementation (code review, static analysis, defensive C rules), verification
+    (unit, integration, HIL/SIL, fault injection) and residual risk.'
+  claim_ru: 'Шаблон аргумента имеет восемь слоёв: описание item, опасности, угрозы, требования, архитектура (разделение, watchdog,
+    деградированные режимы, безопасное состояние), реализация (code review, статический анализ, защитные правила C), верификация
+    (unit, integration, HIL/SIL, fault injection) и остаточный риск.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48ss-s1
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:17
+    quote: '| Item definition / Описание item |'
+    relation: supports
+  - source: b48ss-s1
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:24
+    quote: '| Residual risk / Остаточный риск |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48ss-hazard-vocabulary
+  claim_en: The hazards layer asks for a hazard log with severity, exposure and controllability "or equivalent", without naming
+    the standard these terms come from.
+  claim_ru: Слой опасностей требует журнал опасностей с severity, exposure и controllability «или эквивалентом», не называя
+    стандарт, откуда эти термины.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48ss-s1
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:18
+    quote: severity/exposure/controllability or equivalent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48ss-template-steps
+  claim_en: 'The minimal template has seven steps: define the item and context, list hazards and threats separately, convert
+    risks to requirements, link requirements to architecture, link decisions to implementation artifacts, link artifacts to
+    tests and fault injection, and state what remains unproven.'
+  claim_ru: 'Минимальный шаблон имеет семь шагов: определить item и контекст, перечислить опасности и угрозы отдельно, превратить
+    риски в требования, связать требования с архитектурой, связать решения с артефактами реализации, связать артефакты с тестами
+    и fault injection и указать, что осталось недоказанным.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:28
+    quote: Define the item and operating context.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:34
+    quote: State what remains unproven.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48ss-rule-no-demo
+  claim_en: The rule says no system is called safe because it works in a demo and that safety is argued through traceability
+    and evidence; residual risk is recorded as explicit accepted limitations.
+  claim_ru: Правило говорит, что ни одну систему нельзя называть безопасной потому, что она работает на демо, и что безопасность
+    доказывается через прослеживаемость и evidence; остаточный риск записывается как явно принятые ограничения.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:38
+    quote: No system is called safe because it works in a demo.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/safety-security-case.md:24
+    quote: explicit accepted limitations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

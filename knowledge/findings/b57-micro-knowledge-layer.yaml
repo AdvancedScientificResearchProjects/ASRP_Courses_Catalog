@@ -1,0 +1,232 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-mkl-service-layer
+  claim_en: The knowledge folder README calls itself a service layer of the electronics and microelectronics course; it is
+    not lesson text.
+  claim_ru: README папки knowledge называет её служебным слоем курса по электронике и микроэлектронике; это не текст уроков.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:3
+    quote: Служебный слой курса по электронике и микроэлектронике.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mkl-five-files
+  claim_en: 'The README indexes five files of the layer: a safety frame, a navigator of school and ASRP.media material, a
+    source-to-module table, a list of papers, standards and datasheets, and a reference catalog table.'
+  claim_ru: 'README перечисляет пять файлов слоя: рамку безопасности, навигатор по материалам школы и ASRP.media, таблицу
+    источник-модуль, список публикаций, стандартов и datasheets и таблицу-каталог ссылок.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:7
+    quote: Safety-рамка для макетной платы, питания, ESD и измерений.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:8
+    quote: Навигатор по материалам школы и ASRP.media.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:9
+    quote: Табличный маппинг источников на модули.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:10
+    quote: Научные публикации, стандарты, datasheets и reference notes.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/README.md:11
+    quote: Табличный reference catalog.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mkl-school-submodule
+  claim_en: The README says the school repository arcanum12th-documents is attached as a source and holds Arcanum12th documents
+    on electronics, digital logic and protocols.
+  claim_ru: README сообщает, что школьный репозиторий arcanum12th-documents подключён как источник и содержит документы Arcanum12th
+    по электронике, цифровой логике и протоколам.
+  type: observation
+  polarity: positive
+  scope_en: Description of a submodule; the submodule folder is empty in this clone and was not read.
+  scope_ru: Описание субмодуля; папка субмодуля в этом клоне пуста и не читалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: arcanum12th-documents-repo
+    locator: courses/microelectronics/knowledge/README.md:17
+    quote: Документы Arcanum12th по электронике, цифровой логике и протоколам.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mkl-media-submodule
+  claim_en: The README says the media repository asrp.media-documents is attached as a source and supplies ASRP media context
+    on technology, reverse engineering and applied systems.
+  claim_ru: README сообщает, что медиа-репозиторий asrp.media-documents подключён как источник и даёт медиа-контекст ASRP
+    по технологиям, reverse engineering и прикладным системам.
+  type: observation
+  polarity: positive
+  scope_en: Description of a submodule; the submodule folder is empty in this clone and was not read.
+  scope_ru: Описание субмодуля; папка субмодуля в этом клоне пуста и не читалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-media-documents-repo
+    locator: courses/microelectronics/knowledge/README.md:18
+    quote: Медиа-контекст ASRP по технологиям, reverse engineering и прикладным системам.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-mkl-primary-vendor-rule
+  claim_en: The reference layer's stated rule is to use primary or vendor sources for technical details; it describes the
+    layer as classic papers, official standards, datasheets and vendor documentation.
+  claim_ru: 'Заявленное правило слоя ссылок: для технических деталей брать первичные или производительские источники; слой
+    описан как классические статьи, официальные стандарты, datasheets и документация производителей.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/research/README.md:3
+    quote: 'Reference layer for the microelectronics course: classic papers, official'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/research/README.md:4
+    quote: Use primary or vendor sources
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

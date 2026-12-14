@@ -1,0 +1,2185 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uaplab-l03-goal
+  claim_en: 'LAB-03 states its goal: turn the Musha/Honda dynamical Biefeld-Brown claim into a reproducible course exercise
+    (extract parameters, recalculate ordinary and speculative models, design a safe null test).'
+  claim_ru: 'LAB-03 заявляет цель: превратить claim Musha/Honda о динамическом Biefeld-Brown в воспроизводимое упражнение
+    курса (извлечь параметры, пересчитать обычные и speculative модели, спроектировать безопасный нулевой тест).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:35
+    quote: Turn the Musha/Honda dynamical Biefeld-Brown claim into a reproducible course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-reported-shift
+  claim_en: The lab's parameter table lists a reported maximum weight shift of 1.92 g, about 3% of the disc weight, as the
+    anomaly target; it is a figure taken from the cited paper, not measured by the course.
+  claim_ru: Таблица параметров лаборатории даёт reported максимальный сдвиг веса 1,92 г, около 3% веса диска, как целевой
+    уровень аномалии; цифра взята из цитируемой статьи, курс её не измерял.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: musha-2008-jbis-uaplab
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:69
+    quote: 1.92 g, about 3% of disc weight
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-acdc-ratio
+  claim_en: The lab lists a reported AC/DC ratio of 2.77 +/- 0.87 as the replication metric, again as a value from the source.
+  claim_ru: Лаборатория приводит reported отношение AC/DC 2,77 +/- 0,87 как метрику репликации, снова как значение из источника.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: musha-2008-jbis-uaplab
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:70
+    quote: 2.77 +/- 0.87
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-ionwind-comparator
+  claim_en: The source's own conventional ion-wind estimate is listed as about 1.3e-3 g for the listed AC values, far below
+    the reported 1.92 g shift; the lab uses it as the ordinary comparator.
+  claim_ru: Собственная обычная оценка ion-wind источника — около 1,3e-3 г для указанных AC-значений, намного ниже reported
+    сдвига 1,92 г; лаборатория использует её как обычный компаратор.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: musha-2008-jbis-uaplab
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:71
+    quote: about 1.3e-3 g for listed AC values
+    relation: supports
+  - source: musha-2008-jbis-uaplab
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:69
+    quote: 1.92 g, about 3% of disc weight
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-honda-allegedly
+  claim_en: The report template words the Honda measurement as what Honda 'allegedly measured', keeping the experimental claim
+    at arm's length from the lab's own findings.
+  claim_ru: Шаблон отчёта формулирует измерение Honda как то, что Honda «как утверждается, измерила», держа экспериментальный
+    claim на расстоянии от собственных выводов лаборатории.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: honda-1996-report
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:171
+    quote: What Musha claims and what Honda allegedly measured
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-zpf-last
+  claim_en: 'The ZPF (zero-point field) interpretation is labelled speculative and ''least-assumed-last'': it is discussed
+    only after ordinary effects are bounded below the claimed signal.'
+  claim_ru: 'Интерпретация ZPF (поле нулевых колебаний) названа speculative и «least-assumed-last»: обсуждается лишь после
+    того, как обычные эффекты ограничены ниже заявленного сигнала.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:160
+    quote: The ZPF interpretation is treated as the least-assumed-last model.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:26
+    quote: Speculative ZPF model audit
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-drift-pass
+  claim_en: 'A home-safe drift bench teaches measurement discipline: pass if the student detects a 10-20 mg calibration step
+    while showing drift and handling artifacts stay below the claimed anomaly scale.'
+  claim_ru: 'Домашний стенд дрейфа учит дисциплине измерений: зачёт, если студент видит калибровочный шаг 10-20 мг и показывает,
+    что дрейф и артефакты ниже масштаба заявленной аномалии.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:122
+    quote: 'Pass criterion: the student can detect a 10-20 mg calibration step while showing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-safety
+  claim_en: The lab says it is not an instruction to build a high-voltage pulse generator at home; high-voltage work needs
+    instructor approval, certified current-limited equipment, enclosure, interlock, discharge procedure and a second trained
+    observer.
+  claim_ru: Лаборатория говорит, что не является инструкцией по сборке высоковольтного генератора дома; HV-работа требует
+    утверждения преподавателя, сертифицированного источника с ограничением тока, корпуса, interlock, процедуры разряда и второго
+    наблюдателя.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:47
+    quote: This lab is **not** an instruction to build a high-voltage pulse generator at
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l03-pass-criteria
+  claim_en: The lab passes when the student can explain the claim numerically, give a drift-controlled plan and name at least
+    three ordinary mechanisms to exclude before invoking ZPF or gravity coupling.
+  claim_ru: Лабораторная засчитывается, когда студент численно объясняет claim, даёт план с контролем дрейфа и называет не
+    менее трёх обычных механизмов, которые нужно исключить до обращения к ZPF или гравитации.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:180
+    quote: The lab passes when the student can explain the Musha/Honda claim numerically,
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-03-dynamical-biefeld-brown-musha-honda.md:182
+    quote: ordinary mechanisms that must be excluded before invoking ZPF or gravity
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l04-goal
+  claim_en: LAB-04 treats inertial-drive claims as conservation-of-momentum problems rather than visual demonstrations of
+    shaking hardware.
+  claim_ru: LAB-04 рассматривает claims инерционного движителя как задачи сохранения импульса, а не визуальные демонстрации
+    трясущегося устройства.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:17
+    quote: Test inertial-drive claims as conservation-of-momentum problems, not as visual
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l04-dean
+  claim_en: The claim under test comes from the Dean patent US2886976A (moving-mass geometry and claimed translation); the
+    lab only extracts the geometry and claimed movement.
+  claim_ru: Проверяемый claim взят из патента Dean US2886976A (геометрия движущихся масс и claimed перемещение); лаборатория
+    лишь извлекает геометрию и claimed движение.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: dean-us2886976a
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:27
+    quote: Dean US2886976A | Extract moving-mass geometry and claimed translation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l04-full-cycle
+  claim_en: Net displacement may be reported only after a full-cycle average, with a fixed-frame control and logged vibration
+    and surface contact.
+  claim_ru: Чистое смещение можно отчитывать только после усреднения за полный цикл, с fixed-frame контролем и журналом вибрации
+    и контакта с поверхностью.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:36
+    quote: Report net displacement only after a full-cycle average
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l05-goal
+  claim_en: LAB-05 turns rotating-material field claims into a controlled sensor experiment able to reject magnetic pickup,
+    vibration and bearing-load artifacts.
+  claim_ru: LAB-05 превращает claims поля вращающегося материала в контролируемый сенсорный эксперимент, способный отвергать
+    магнитную наводку, вибрацию и нагрузки подшипников.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-05-rotating-material-field-audit.md:17
+    quote: Convert rotating-material field claims into a controlled sensor experiment that
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l05-wallace
+  claim_en: 'The lab names two Wallace patents as claim sources: a secondary gravitational field claim (US3626605A) and a
+    dynamic force-field claim (US3626606A), plus a Laithwaite gyroscope lineage; it states the claims, it does not endorse
+    them.'
+  claim_ru: 'Лаборатория называет два патента Wallace как источники claims: вторичное гравитационное поле (US3626605A) и динамическое
+    силовое поле (US3626606A), плюс линию Laithwaite по гироскопам; она излагает claims, не одобряя их.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: wallace-us3626605a
+    locator: courses/uap-reverse-engineering/labs/LAB-05-rotating-material-field-audit.md:28
+    quote: Wallace US3626605A | Secondary gravitational field claim
+    relation: supports
+  - source: wallace-us3626606a
+    locator: courses/uap-reverse-engineering/labs/LAB-05-rotating-material-field-audit.md:29
+    quote: Wallace US3626606A | Dynamic force-field claim
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l05-residual
+  claim_en: The last work step asks the student to state whether any residual signal survives ordinary artifacts, leaving
+    the outcome open.
+  claim_ru: Последний шаг просит указать, выжил ли какой-либо остаточный сигнал после обычных артефактов; исход оставлен открытым.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-05-rotating-material-field-audit.md:38
+    quote: State whether any residual signal survives ordinary artifacts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l06-goal
+  claim_en: LAB-06 audits resonant-cavity thrust claims by quantifying losses (heat, expansion, cable and Lorentz forces)
+    before any balance motion is read as propulsion.
+  claim_ru: LAB-06 аудирует claims тяги резонаторной полости через учёт потерь (тепло, расширение, кабельные силы и силы Лоренца)
+    до того, как движение весов считается тягой.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-06-resonant-cavity-loss-audit.md:18
+    quote: Audit resonant-cavity thrust claims by quantifying losses before interpreting
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l06-shawyer
+  claim_en: The claim source is Shawyer's patent GB2399601A (resonant-cavity propulsion) and EMDrive reports, used for thermal
+    and metrology comparison.
+  claim_ru: Источник claim — патент Shawyer GB2399601A (резонаторный движитель) и отчёты EMDrive для сравнения тепла и метрологии.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: shawyer-gb2399601a
+    locator: courses/uap-reverse-engineering/labs/LAB-06-resonant-cavity-loss-audit.md:28
+    quote: Shawyer GB2399601A | Resonant-cavity propulsion claim
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l06-low-power
+  claim_en: Hardware is limited to low-power RF and simulation unless a qualified RF supervisor approves; no high-power microwave
+    construction.
+  claim_ru: Железо ограничено маломощным RF и симуляцией, если квалифицированный RF-руководитель не утвердил; сборка мощных
+    микроволновых систем запрещена.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-06-resonant-cavity-loss-audit.md:56
+    quote: Low-power RF and simulation only unless a qualified RF supervisor approves the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l07-goal
+  claim_en: 'LAB-07 turns high-energy electromagnetic and gravitational-wave patent language into numbers: fields, energy
+    density, cavity volume, Q, heat load and detector threshold.'
+  claim_ru: 'LAB-07 переводит язык патентов о high-energy EM и гравитационных волнах в числа: поля, плотность энергии, объём
+    полости, Q, тепловую нагрузку, порог детектора.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:17
+    quote: Turn high-energy electromagnetic and gravitational-wave patent language into
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l07-pais-patents
+  claim_en: 'Three Pais patents are the claim sources: inertial mass reduction craft (US10144532B2), electromagnetic field
+    generator (US10135366B2) and high-frequency gravitational wave generator (US10322827B2).'
+  claim_ru: 'Три патента Pais — источники claims: аппарат снижения инерционной массы (US10144532B2), генератор ЭМ-поля (US10135366B2)
+    и генератор высокочастотных гравитационных волн (US10322827B2).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: pais-us10144532b2
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:28
+    quote: Pais US10144532B2 | Inertial mass reduction craft
+    relation: supports
+  - source: pais-us10135366b2
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:29
+    quote: Pais US10135366B2 | Electromagnetic field generator
+    relation: supports
+  - source: pais-us10322827b2
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:30
+    quote: Pais US10322827B2 | High-frequency gravitational wave generator
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l07-classify
+  claim_en: Each claim is to be classified as calculable, underspecified or physically implausible; the lab thus allows a
+    negative verdict.
+  claim_ru: Каждый claim нужно классифицировать как вычислимый, недоопределённый или физически неправдоподобный; лаборатория
+    допускает отрицательный вердикт.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:38
+    quote: 5. Classify each claim as calculable, underspecified or physically implausible
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l07-calc-only
+  claim_en: 'The lab is calculation and simulation only: no high-energy resonator, plasma, pulsed-power or microwave build.'
+  claim_ru: 'Лаборатория — только расчёт и симуляция: без сборки high-energy резонатора, плазмы, импульсной мощности или микроволн.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:59
+    quote: Calculation and simulation only. No high-energy resonator, plasma, pulsed-power
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l08-goal
+  claim_en: LAB-08 separates plasma-power and room-temperature-superconductivity claims from propulsion claims and audits
+    whether the required evidence exists.
+  claim_ru: LAB-08 отделяет claims плазменной энергии и сверхпроводимости при комнатной температуре от claims движителя и
+    проверяет, есть ли нужные доказательства.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-08-pais-plasma-materials-plausibility.md:17
+    quote: Separate plasma-power and room-temperature-superconductivity claims from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l08-pais-claims
+  claim_en: 'The sources are two Pais patent applications: a plasma compression fusion device (US20190295733A1) and a piezoelectric
+    room-temperature superconductor claim (US20190348597A1).'
+  claim_ru: 'Источники — две заявки Pais: плазменное компрессионное термоядерное устройство (US20190295733A1) и claim пьезоэлектрического
+    сверхпроводника при комнатной температуре (US20190348597A1).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: pais-us20190295733a1
+    locator: courses/uap-reverse-engineering/labs/LAB-08-pais-plasma-materials-plausibility.md:28
+    quote: Pais US20190295733A1 | Plasma compression fusion device
+    relation: supports
+  - source: pais-us20190348597a1
+    locator: courses/uap-reverse-engineering/labs/LAB-08-pais-plasma-materials-plausibility.md:29
+    quote: Pais US20190348597A1 | Piezoelectric room-temperature superconductor claim
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l08-replication
+  claim_en: One work step is to check the requirement for independent replication of these claims.
+  claim_ru: Один из шагов — проверить требования независимой репликации этих claims.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-08-pais-plasma-materials-plausibility.md:36
+    quote: 4. Check for independent replication requirements
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l09-goal
+  claim_en: LAB-09 treats Kozyrev's time-asymmetry and causal-mechanics claims as historical protocols to be reconstructed,
+    instrumented and falsified.
+  claim_ru: LAB-09 рассматривает claims Козырева об асимметрии времени и causal mechanics как исторические протоколы, которые
+    нужно реконструировать, инструментировать и фальсифицировать.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-09-kozyrev-time-asymmetry-protocol.md:17
+    quote: Treat Kozyrev's time-asymmetry and causal-mechanics claims as historical
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l09-grade
+  claim_en: Evidence is to be graded as historical, reproducible or unresolved, with controls for heat, vibration, expectation
+    and timing lag and a blind run order.
+  claim_ru: Доказательность оценивается как историческая, воспроизводимая или неразрешённая, с контролем тепла, вибрации,
+    ожидания и задержки и слепым порядком запусков.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-09-kozyrev-time-asymmetry-protocol.md:37
+    quote: 5. Grade evidence as historical, reproducible or unresolved
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l09-no-bio-claims
+  claim_en: The safety boundary says there are no claims about biological or personal properties of participants.
+  claim_ru: 'Граница безопасности говорит: без claims о биологических или личных свойствах участников.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-09-kozyrev-time-asymmetry-protocol.md:56
+    quote: Historical reconstruction and low-energy metrology only. No claims about
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-09-kozyrev-time-asymmetry-protocol.md:57
+    quote: biological or personal properties of participants.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l10-goal
+  claim_en: LAB-10 audits the Frolov/Chernobrov time-rate claim as a protocol-design problem, using the ASRP Chernobrov archive
+    and the public patent identifier RU2003110067A.
+  claim_ru: LAB-10 аудирует claim Фролова/Черноброва о темпе времени как задачу проектирования протокола, используя архив
+    ASRP по Черноброву и публичный идентификатор патента RU2003110067A.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-10-frolov-chernobrov-time-rate-audit.md:17
+    quote: Audit the Frolov/Chernobrov time-rate claim as a protocol-design problem, using
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l10-separate-claims
+  claim_en: The first step is to separate the patent text, the conference paper and the media claim, and the last is to report
+    what remains unverified.
+  claim_ru: Первый шаг — разделить текст патента, конференционную статью и медийный claim, последний — отчитаться, что остаётся
+    непроверенным.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-chernobrov-archive
+    locator: courses/uap-reverse-engineering/labs/LAB-10-frolov-chernobrov-time-rate-audit.md:33
+    quote: 1. Separate patent text, conference paper and media claim
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-10-frolov-chernobrov-time-rate-audit.md:37
+    quote: 5. Report what remains unverified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l10-bio-confounds
+  claim_en: Biological and material confounds appear only as protocol variables; the safety boundary excludes any human-subject
+    exposure experiment and any high-energy device build unless separately approved.
+  claim_ru: Биологические и материальные факторы входят только как переменные протокола; граница безопасности исключает эксперимент
+    с воздействием на людей и сборку high-energy устройства без отдельного утверждения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-10-frolov-chernobrov-time-rate-audit.md:35
+    quote: 3. Add biological and material confound controls only as protocol variables
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-10-frolov-chernobrov-time-rate-audit.md:56
+    quote: Protocol design only unless separately approved. No human-subject exposure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l11-goal
+  claim_en: LAB-11 separates public nuclear facts about element 115 from claims about recovered craft fuel, then maps isotope
+    half-lives and stability claims.
+  claim_ru: LAB-11 отделяет публичные ядерные факты об элементе 115 от claims о топливе извлечённого аппарата, затем строит
+    карту изотопов, периодов полураспада и claims стабильности.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-11-element-115-isotope-evidence-map.md:17
+    quote: Separate public nuclear facts about element 115 from claims about recovered
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l11-speculation
+  claim_en: The lab separates confirmed synthesis from stable-isotope speculation and grades the Area S4/Lazar claims separately;
+    it also asks what material test would be needed.
+  claim_ru: Лаборатория разделяет подтверждённый синтез и speculation о стабильном изотопе, оценивает claims Area S4/Lazar
+    отдельно и спрашивает, какой material test был бы нужен.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-11-element-115-isotope-evidence-map.md:35
+    quote: 3. Separate confirmed synthesis from stable-isotope speculation
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-11-element-115-isotope-evidence-map.md:36
+    quote: 4. Grade Area S4/Lazar claims separately
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l11-sources
+  claim_en: Its sources are an ASRP/Dubna interview (course narrative and claim boundary) and Dubna/JINR superheavy-element
+    records (public synthesis and isotope facts); no individual publication is cited.
+  claim_ru: Источники — интервью ASRP/Dubna (нарратив курса и граница claims) и записи Дубны/ОИЯИ о сверхтяжёлых элементах
+    (публичные факты синтеза и изотопов); отдельные публикации не названы.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-dubna-interview
+    locator: courses/uap-reverse-engineering/labs/LAB-11-element-115-isotope-evidence-map.md:28
+    quote: ASRP/Dubna interview
+    relation: supports
+  - source: jinr-records
+    locator: courses/uap-reverse-engineering/labs/LAB-11-element-115-isotope-evidence-map.md:29
+    quote: Dubna/JINR superheavy-element records
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l12-goal
+  claim_en: LAB-12 compares two-gravity, Horzhavy-style and alternative-gravity/dark-matter claims against general relativity,
+    observations and falsifiable predictions.
+  claim_ru: LAB-12 сравнивает claims двух видов гравитации, эффекты типа Хоржавы и alternative gravity/dark-matter с ОТО,
+    наблюдениями и фальсифицируемыми предсказаниями.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-12-gravity-theory-comparison-notebook.md:17
+    quote: Compare two-gravity, Horzhavy-style and alternative-gravity/dark-matter claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l12-metaphors
+  claim_en: The work package marks unsupported metaphors separately and ends in a falsification table.
+  claim_ru: Пакет работ отдельно отмечает неподдержанные метафоры и завершается таблицей фальсификации.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-12-gravity-theory-comparison-notebook.md:37
+    quote: 4. Mark unsupported metaphors separately
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l12-sources
+  claim_en: Three articles are named as sources (a two-gravity article, an Elementy article on Horava and an Atomic Energy
+    article on alternative gravity) without authors, years or links.
+  claim_ru: Названы три статьи (о двух видах гравитации, статья Elementy о Хоржаве, статья Atomic Energy об alternative gravity)
+    без авторов, годов и ссылок.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: two-gravity-article
+    locator: courses/uap-reverse-engineering/labs/LAB-12-gravity-theory-comparison-notebook.md:28
+    quote: Two-gravity article
+    relation: supports
+  - source: elementy-horzhavy-article
+    locator: courses/uap-reverse-engineering/labs/LAB-12-gravity-theory-comparison-notebook.md:29
+    quote: Elementy Horzhavy article
+    relation: supports
+  - source: atomic-energy-article
+    locator: courses/uap-reverse-engineering/labs/LAB-12-gravity-theory-comparison-notebook.md:30
+    quote: Atomic Energy alternative-gravity article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l13-goal
+  claim_en: LAB-13 reviews superconducting gravity-coupling claims as cryogenic measurement protocols with strict artifact
+    controls.
+  claim_ru: LAB-13 рассматривает claims сверхпроводниковой связи с гравитацией как криогенные измерительные протоколы со строгим
+    контролем артефактов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-13-superconductor-gravity-coupling-review.md:17
+    quote: Review superconducting gravity-coupling claims as cryogenic measurement
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l13-podkletnov
+  claim_en: The Podkletnov/Ning Li lineage is named as the 'claimed shielding/coupling baseline'; the word 'claimed' marks
+    it as an assertion, not a result.
+  claim_ru: Линия Podkletnov/Ning Li названа «claimed baseline экранирования/связи»; слово claimed отмечает это как утверждение,
+    а не результат.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: podkletnov-ning-li
+    locator: courses/uap-reverse-engineering/labs/LAB-13-superconductor-gravity-coupling-review.md:27
+    quote: Claimed shielding/coupling baseline
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l13-separate
+  claim_en: The material claim is to be separated from the gravity claim, with independent replication requirements specified.
+  claim_ru: Material claim нужно отделить от gravity claim, задав требования независимой репликации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-13-superconductor-gravity-coupling-review.md:36
+    quote: 5. Separate material claim from gravity claim
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l14-goal
+  claim_en: LAB-14 measures whether a material coupon shows ordinary or structured electromagnetic behaviour before any exotic
+    material narrative is invoked.
+  claim_ru: LAB-14 измеряет, имеет ли образец обычное или структурированное электромагнитное поведение, прежде чем привлекать
+    экзотические интерпретации.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-14-metamaterial-coupon-measurement.md:17
+    quote: Measure whether a material coupon has ordinary or structured electromagnetic
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l14-ordinary
+  claim_en: S-parameter results are compared with ordinary layered or waveguide explanations; the sample is not to be altered
+    destructively without custody approval and only low-power RF is used.
+  claim_ru: S-параметры сравниваются с обычными слоистыми или волноводными объяснениями; образец нельзя разрушать без утверждения
+    custody, используется только маломощный RF.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-14-metamaterial-coupon-measurement.md:37
+    quote: 5. Compare to ordinary layered or waveguide explanations
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-14-metamaterial-coupon-measurement.md:55
+    quote: Low-power RF only. Do not destructively alter unknown samples without custody
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l14-debris-claims
+  claim_en: The comparison target is 'UAP debris/metamaterial claims', named without a specific document or sample.
+  claim_ru: Объект сравнения — «claims UAP debris/metamaterial», названные без конкретного документа или образца.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-debris-claims
+    locator: courses/uap-reverse-engineering/labs/LAB-14-metamaterial-coupon-measurement.md:28
+    quote: UAP debris/metamaterial claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l15-goal
+  claim_en: LAB-15 designs a defensible material-analysis plan (custody, non-destructive first pass, SEM/XRF/MS/isotope questions)
+    for UAP debris, isotope or Element 115 claims.
+  claim_ru: LAB-15 проектирует защищаемый план анализа материала (custody, неразрушающий первый проход, вопросы SEM/XRF/MS/изотопов)
+    для claims о UAP debris, изотопах или Element 115.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-15-material-analysis-plan.md:17
+    quote: Design a defensible material-analysis plan for UAP debris, isotope or Element
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l15-destructive
+  claim_en: Destructive testing is allowed only where justified, and no destructive or hazardous-material test without custody
+    approval and a qualified laboratory.
+  claim_ru: Разрушающий тест допустим только если оправдан, и без утверждения custody и квалифицированной лаборатории разрушающие
+    или опасные тесты запрещены.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-15-material-analysis-plan.md:35
+    quote: 4. Define when destructive testing is justified
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-15-material-analysis-plan.md:54
+    quote: No destructive or hazardous-material test without custody approval and a
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l16-goal
+  claim_en: LAB-16 teaches patent OSINT for EG&G, HoloChron Engineering, Institute for Exotic Science and related entities
+    while preventing unsupported hidden-program claims.
+  claim_ru: LAB-16 учит patent OSINT по EG&G, HoloChron Engineering, Institute for Exotic Science и связанным организациям,
+    не допуская неподдержанных claims о скрытых программах.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:17
+    quote: Teach patent OSINT for EG&G, HoloChron Engineering, Institute for Exotic Science
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l16-limits
+  claim_en: The lab requires clustering by topic without person dossiers, logging negative searches and stating what metadata
+    does and does not prove; it bars claims about hidden activity, psychology, intentions or program participation of named
+    people.
+  claim_ru: Лаборатория требует кластеризовать по теме без dossier на людей, логировать отрицательные поиски и указывать,
+    что метаданные доказывают и не доказывают; запрещены claims о скрытой деятельности, психологии, намерениях и участии именованных
+    людей в программах.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:36
+    quote: 3. Cluster by topic without creating person dossiers
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:38
+    quote: 5. State what the metadata does and does not prove
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:57
+    quote: Public-record OSINT only. No claims about hidden activity, psychology,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-l16-sources
+  claim_en: Sources are public patent records (USPTO Patent Public Search, Google Patents, Justia) and an ASRP EG&G patent
+    inventory, which supplies a local baseline.
+  claim_ru: Источники — публичные патентные записи (USPTO Patent Public Search, Google Patents, Justia) и патентный инвентарь
+    ASRP по EG&G (локальный baseline).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-eg-g-inventory
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:28
+    quote: EG&G inventory
+    relation: supports
+  - source: uspto-public-records
+    locator: courses/uap-reverse-engineering/labs/LAB-16-corporate-patent-osint-pass.md:30
+    quote: USPTO/Justia/Google Patents
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-all-structure
+  claim_en: 'Every lab in this batch has the same shape: a goal, source anchors, a numbered work package, required plots,
+    a safety boundary and an output list; the sections called ''Source Anchors'' name patents or articles whose claims are
+    audited, not confirmed.'
+  claim_ru: 'Каждая лаборатория партии устроена одинаково: цель, источники, пронумерованный пакет работ, обязательные графики,
+    граница безопасности и результат; разделы «Источники» называют патенты или статьи, чьи claims аудируются, а не подтверждаются.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:15
+    quote: '## Goal / Цель'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:52
+    quote: '## Safety Boundary / Граница безопасности'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-04-inertial-drive-center-of-mass.md:60
+    quote: '## Output / Результат'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23
+- id: f-uaplab-all-generic-literature
+  claim_en: Each lab also cites generic reference classes (metrology, detector, RF, nuclear-data, forensic references) with
+    no author, title or link; they are method pointers, not named studies.
+  claim_ru: Каждая лаборатория также называет общие классы литературы (метрология, детекторы, RF, ядерные данные, forensic)
+    без автора, названия и ссылки; это указатели на методы, а не названные исследования.
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: uap-labs-literature-implicit
+    locator: courses/uap-reverse-engineering/labs/LAB-07-pais-energy-density-calculator.md:47
+    quote: Classical EM energy-density and gravitational-wave detector literature
+    relation: supports
+  - source: uap-labs-literature-implicit
+    locator: courses/uap-reverse-engineering/labs/LAB-15-material-analysis-plan.md:42
+    quote: SEM/EDS and XRF method references
+    relation: supports
+  - source: uap-labs-literature-implicit
+    locator: courses/uap-reverse-engineering/labs/LAB-13-superconductor-gravity-coupling-review.md:45
+    quote: Superconductivity measurement references
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:run-courses-hub-ver-b23
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b23

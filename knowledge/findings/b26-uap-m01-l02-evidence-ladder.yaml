@@ -1,0 +1,1484 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uap-l02-draft-status
+  claim_en: The lesson file is marked status draft in its metadata, and its footer says the lesson went through consilium-loop
+    round 3 with the critic still pending.
+  claim_ru: В метаданных урок помечен status draft, а в подвале сказано, что урок прошёл consilium-loop R3, критик ещё не
+    отработал.
+  type: claim-check
+  polarity: positive
+  scope_en: lesson.yaml of lesson 02; footer at content.md:195
+  scope_ru: lesson.yaml урока 02; подвал в content.md:195
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Second half of the claim (footer: consilium-loop round 3, critic pending) is not shown by the evidence quote,
+      which is only lesson.yaml ''status: draft'' (line 9; locator corrected from :8). The footer is recorded separately in
+      f-uap-l02-footer-critic-pending. Reword to the metadata status alone and the finding passes.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-footer-critic-pending
+  claim_en: The provenance footer states the lesson came out of consilium-loop round 3 with the critic still pending.
+  claim_ru: 'Подвал происхождения: урок получен в consilium-loop R3, критик ещё не отработал.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:195
+    quote: consilium-loop R3, critic-pending
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-learning-job
+  claim_en: 'Stated goal: grade any source A-E in 30 seconds, preserve the lineage of a datum so it stays admissible, and
+    attack your own preferred hypothesis as hard as the exotic one.'
+  claim_ru: 'Заявленная цель: оценить любой источник по A-E за 30 секунд, сохранить происхождение факта, чтобы он остался
+    допустимым, и атаковать собственную гипотезу так же жёстко, как экзотическую.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:10
+    quote: Grade any source A–E in 30 seconds, preserve the lineage of a datum so it stays admissible, and attack *your own*
+      preferred hypothesis as hard as the exotic one.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-frame-no-et-origin
+  claim_en: The lesson frames UAP as unidentified observations and an engineering problem and says no source in it establishes
+    extraterrestrial origin.
+  claim_ru: Урок рамкой задаёт UAP как неидентифицированные наблюдения и инженерную задачу и заявляет, что ни один источник
+    в нём не устанавливает внеземное происхождение.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:12
+    quote: No source here establishes extraterrestrial origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-outcomes-list
+  claim_en: 'Four learning outcomes: grade a document A-E; explain why a patent is A-for-claim and D-for-works; build a chain-of-custody
+    record; apply a kill condition symmetrically.'
+  claim_ru: 'Четыре цели: оценить документ по A-E; объяснить, почему патент A-для-заявления и D-для-работы; построить цепочку
+    хранения; применять критерий опровержения симметрично.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:18
+    quote: Grade a document A–E and state what that grade may support (`→ Q1, Q2`).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-grade-is-document-property
+  claim_en: The A-E grade is a property of the document, not of how much one likes its conclusion; the conclusion sits on
+    a separate ladder.
+  claim_ru: Градация A-E - свойство документа, а не того, нравится ли вывод; вывод находится на отдельной лестнице.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:24
+    quote: 'A property of the **document**, not of how much you like its conclusion:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-grade-table-a
+  claim_en: Grade A is a primary official record (government report, granted patent by number, court or legislative record,
+    agency dataset); it may support any statement about what the record says.
+  claim_ru: Класс A - первичная официальная запись (правительственный отчёт, выданный патент по номеру, судебная или законодательная
+    запись, данные агентства); обосновывает любое утверждение о том, что запись говорит.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:28
+    quote: primary official record (gov report, granted patent by number, court/legislative record, agency dataset)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-grade-table-b-c-d
+  claim_en: Grade B is peer-reviewed literature (supports a technical claim within scope); C is reputable press (supports
+    only that a report exists, not a mechanism); D is claim or testimony (supports only its own existence and content, always
+    attributed).
+  claim_ru: Класс B - рецензируемая литература (техническое утверждение в рамках области); C - уважаемая пресса (только существование
+    отчёта, не механизм); D - заявление или показание (только собственное существование и содержание, с атрибуцией).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:30
+    quote: reputable press (named reporter, named sources) | the *existence* of a report; context. **Not** a mechanism
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:29
+    quote: peer-reviewed literature (DOI paper) | a technical claim, within scope
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-grade-e-supports-nothing
+  claim_en: 'Grade E (anonymous or unsourced) supports nothing: it may be discussed as an object of study but never be a premise.'
+  claim_ru: 'Класс E (анонимное или без источника) не обосновывает ничего: его можно обсуждать как объект изучения, но никогда
+    как предпосылку.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:34
+    quote: (1) Grade E supports nothing — it may be *discussed* as an object of study, never a premise.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-patent-a-claim-d-works
+  claim_en: 'A patent is grade A for what it claims and grade D for whether it works: a grant is not a device and an assignment
+    is not a programme.'
+  claim_ru: 'Патент - класс A для того, что он заявляет, и класс D для того, работает ли оно: выдача не есть устройство, а
+    переуступка не есть программа.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:34
+    quote: '**A patent is grade A for what it claims, grade D for whether it works** — grant ≠ device; assignment ≠ programme.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-citation-not-proof-of-model
+  claim_en: A citation supports a claim but does not prove the course model.
+  claim_ru: Цитата обосновывает утверждение, но не доказывает модель курса.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:34
+    quote: (3) A citation supports a claim; it does not prove the course model.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-no-fabricated-urls
+  claim_en: 'Never fabricate a URL: mark it UNVERIFIED if not fetched; a 403 from .gov or .mil to bots is neither a 404 nor
+    absence.'
+  claim_ru: 'Не выдумывать URL: помечать UNVERIFIED, если не загружен; 403 от .gov или .mil для ботов - не 404 и не отсутствие.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:34
+    quote: (4) Never fabricate a URL — `UNVERIFIED` if not fetched.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-aaro-grade-a-limits
+  claim_en: 'Worked example: from AARO Historical Record Report Vol. I the lesson allows the statement that AARO states it
+    found no verifiable evidence of recovered extraterrestrial technology, and forbids reading that as no exotic technology
+    anywhere (the null is on recovery, not existence).'
+  claim_ru: 'Разобранный пример: из отчёта AARO Historical Record Vol. I урок допускает утверждение, что AARO заявляет об
+    отсутствии проверяемых свидетельств извлечённой внеземной технологии, и запрещает читать это как «экзотики нигде нет»
+    (нуль относится к извлечению, а не к существованию).'
+  type: claim-check
+  polarity: positive
+  scope_en: Retelling of the report in a grading example; the report was not opened
+  scope_ru: Пересказ отчёта в примере градации; отчёт не открывался
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-aaro-historical-record-vol1
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:51
+    quote: AARO states it found no verifiable evidence of recovered extraterrestrial technology.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-gov-record-states-not-true
+  claim_en: A grade-A government record establishes what it says, not that what it says is true; an agency can err and a search
+    can be incomplete, so grade the record, not its claims about the world.
+  claim_ru: Запись класса A устанавливает, что она говорит, а не истинность сказанного; агентство может ошибаться, поиск может
+    быть неполным - оценивается запись, а не её утверждения о мире.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:136
+    quote: 'The discipline: grade the *record*, not its *claims about the world*.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-null-on-recovery-not-concealment
+  claim_en: 'The lesson calls the inference "AARO found nothing, therefore exotic technology is hidden" an overclaim: a null
+    on recovery does not imply concealment.'
+  claim_ru: 'Урок называет вывод «AARO ничего не нашёл, значит экзотическая технология скрыта» чрезмерным утверждением: нуль
+    по извлечению не означает сокрытия.'
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:165
+    quote: a null on recovery does not imply concealment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-circular-citation-one-source
+  claim_en: 'One message copied N times is not N sources: a cluster of 30 forum posts, 5 blog rewrites and 2 videos quoting
+    one anonymous leak counts as one grade-E source.'
+  claim_ru: 'Одно сообщение, скопированное N раз, - не N источников: 30 постов, 5 блогов и 2 видео, цитирующих один анонимный
+    слив, - это один источник класса E.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:73
+    quote: A cluster of 30 forum posts, 5 blog rewrites, and 2 YouTube videos that all quote the same single anonymous leak
+      is **one grade-E source**, not 38.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-circular-detector-agent
+  claim_en: The lesson says a circular-citation-detector agent automates the trace; it describes the skill as expecting the
+    trap. No agent or its output is shown in this lesson.
+  claim_ru: Урок говорит, что агент circular-citation-detector автоматизирует трассировку; навык - ожидать ловушку. Сам агент
+    и его результаты в уроке не показаны.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:73
+    quote: (The `circular-citation-detector` agent automates this; the skill is to *expect* the trap.)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-provenance-fields
+  claim_en: A datum needs provenance fields (URL, title, author, publisher, dates, archive copy with hash, language, primary
+    or secondary, authentication status, cited page or timecode); video needs transcript and timecodes and a quote is never
+    cited without a timecode.
+  claim_ru: Факту нужны поля происхождения (URL, название, автор, издатель, даты, архивная копия с хэшем, язык, первичный/вторичный,
+    статус аутентификации, страница или таймкод); для видео - транскрипт и таймкоды, цитата без таймкода не допускается.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:77
+    quote: '**archive copy + hash**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:78
+    quote: '**Never cite a quote without a timecode.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-custody-worked-record
+  claim_en: The worked custody record shows one datum from a public DoD-released clip with owner, dates, archive copy path,
+    hash placeholder and transfers; every field is mandatory and a blank field downgrades the datum.
+  claim_ru: 'Образец записи цепочки хранения для одного факта из публично выпущенного клипа DoD: владелец, даты, путь к копии,
+    заглушка хэша, передачи; каждое поле обязательно, пустое понижает градацию.'
+  type: method
+  polarity: positive
+  scope_en: The hash in the record is a placeholder (sha256=<...>); no real clip or hash is shown
+  scope_ru: Хэш в записи - заглушка; реальный клип и хэш не показаны
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:121
+    quote: Every field is mandatory; a blank field downgrades the datum.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-kill-condition-rule
+  claim_en: Every hypothesis ships with its own kill condition, an observation that would falsify it.
+  claim_ru: Каждая гипотеза поставляется со своим критерием опровержения - наблюдением, которое её опровергло бы.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:87
+    quote: Every hypothesis ships with its own kill condition — an **observation** that would falsify it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-symmetry-rule
+  claim_en: 'The load-bearing rule: kill conditions apply to ordinary explanations too ("it was a balloon" is a hypothesis
+    needing a test); a course that falsifies only the exotic side is differently credulous.'
+  claim_ru: 'Несущее правило: критерии опровержения применяются и к обычным объяснениям («это был шар» - тоже гипотеза, требующая
+    проверки); курс, опровергающий только экзотику, иначе доверчив.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:97
+    quote: A course that only falsifies the exotic side is not sceptical — it is just differently credulous.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-kill-gallery
+  claim_en: A gallery pairs four ordinary hypotheses with four exotic ones, each with a kill condition; for "interdimensional"
+    the kill condition is no testable prediction (mark untestable), and a row without a kill condition leaves the table.
+  claim_ru: Галерея сопоставляет четыре обычные гипотезы и четыре экзотические, у каждой есть критерий; для «межпространственного»
+    - нет проверяемого предсказания (пометить непроверяемым); строка без критерия исключается.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:133
+    quote: A row without a kill condition is a belief and leaves the table.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-experts-disagree-not-evidence
+  claim_en: Unresolved expert disagreement plus an unread data channel is missing data, not evidence for either side; treating
+    the disagreement as evidence for the exotic option is called a logical error.
+  claim_ru: Нерешённое расхождение экспертов плюс непрочитанный канал данных - отсутствие данных, а не довод ни за одну сторону;
+    считать расхождение доводом за экзотику - логическая ошибка.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:102
+    quote: '**This is a logical error.** An unresolved disagreement + an unread data channel = *missing data*, not evidence
+      for either side.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-dod-unidentified-aaro-no-tech
+  claim_en: The lesson treats as solid regardless of the disagreement the grade-A record that the DoD calls the objects unidentified
+    and AARO found no recovered technology.
+  claim_ru: 'Урок считает твёрдым независимо от спора класс-A запись: DoD называет объекты неидентифицированными, AARO не
+    нашёл извлечённой технологии.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-aaro-historical-record-vol1
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:102
+    quote: 'What is solid regardless: the grade-A record (DoD calls it unidentified; AARO found no recovered tech).'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-claim-levels-l0-l4
+  claim_en: 'Claim levels L0-L4 describe the support behind a statement: L0 speculative, L1 secondary (press), L2 archive-supported,
+    L3 primary public record, L4 instrumental or experimental; a claim must not borrow a higher level than its sources earn.'
+  claim_ru: 'Уровни утверждений L0-L4 описывают поддержку: L0 спекулятивный, L1 вторичный (пресса), L2 архивный, L3 первичная
+    публичная запись, L4 инструментальный; утверждение не должно заимствовать уровень выше, чем дают источники.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-evidence-policy
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:139
+    quote: 'The rule: never let a claim silently borrow a higher level than its sources earn.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-red-team-yourself
+  claim_en: Before submitting a dossier, spend 15 minutes writing the strongest argument against your own lead hypothesis;
+    if that case is stronger, switch.
+  claim_ru: Перед сдачей досье потратить 15 минут на сильнейший аргумент против собственной ведущей гипотезы; если он сильнее
+    - сменить гипотезу.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:142
+    quote: spend 15 minutes writing the case for the hypothesis you *do not* hold, using your own evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-sources-examined
+  claim_en: A dossier lists what was examined as well as what was cited, so a reader can see the search space and judge cherry-picking.
+  claim_ru: Досье перечисляет и просмотренные, и процитированные источники, чтобы читатель видел пространство поиска и мог
+    оценить отбор.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:145
+    quote: 'The rule: list both'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-independence-test
+  claim_en: Two sources are independent if neither derives from the other; three tests (shared author, publisher or funder;
+    same primary document; later source citing earlier) and any yes means count as one origin.
+  claim_ru: Два источника независимы, если ни один не происходит от другого; три теста (общий автор, издатель или финансист;
+    один первичный документ; поздний цитирует ранний), при любом «да» считать одним источником.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:148
+    quote: If any answer is 'yes', the sources may not be independent — count them as one origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-multi-witness-converge
+  claim_en: The lesson asserts that most UAP multiple-witness reports fail the independence test because witnesses read the
+    same initial report and their accounts converge from a shared source. No count or case is given.
+  claim_ru: 'Урок утверждает, что большинство UAP-отчётов с несколькими свидетелями не проходят тест независимости: свидетели
+    читали один первичный отчёт, и показания сходятся из-за общего источника. Ни числа, ни случая не приведено.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Unquantified generalisation, no cases cited
+  scope_ru: Обобщение без чисел, случаи не приведены
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:148
+    quote: Most UAP 'multiple witness' reports fail at (2) or (3)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-evidence-policy-constitution
+  claim_en: The course evidence-policy is called the constitution of the course (claim levels, source grades, four-layer separation,
+    kill-condition requirement, does-NOT-establish mandate, independence rule) and compared to ICD 203 as a public, auditable
+    standard.
+  claim_ru: Политика доказательности названа конституцией курса (уровни, градации, четыре слоя, критерий опровержения, обязательство
+    «не устанавливает», независимость) и сравнена с ICD 203 как публичный проверяемый стандарт.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-evidence-policy
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:151
+    quote: Every lesson, every agent, every dossier operates within this policy.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-icd203-comparison
+  claim_en: The lesson calls the policy the course equivalent of ICD 203 for intelligence analysis; it does not show the policy
+    matches that standard.
+  claim_ru: Урок называет политику аналогом ICD 203 для разведывательного анализа; соответствие стандарту не показано.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-icd-203
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:151
+    quote: It is the course's equivalent of ICD 203 for intelligence analysis
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-extrasensory-scaffold-link
+  claim_en: The lesson names the extrasensory course evidence ladder (blinding, pre-registration, chance baselines) as the
+    procedural scaffold and calls this lesson its engineering-grade sequel.
+  claim_ru: Урок называет лестницу доказательности курса extrasensory процедурным каркасом (слепота, предрегистрация, базовые
+    линии) и свой урок - её инженерным продолжением.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: uapl02-extrasensory-evidence-ladder
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:15
+    quote: this lesson is its engineering-grade sequel
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-test-answer-overclaim
+  claim_en: Checkpoint item 4 marks "because AARO found nothing, exotic tech is hidden" as the credulous overclaim; item 2
+    keys that a granted patent establishes what was claimed, legally, not that it works.
+  claim_ru: Пункт 4 теста отмечает «AARO ничего не нашёл, значит экзотика скрыта» как легковерное преувеличение; пункт 2 -
+    что выданный патент устанавливает заявленное юридически, а не работоспособность.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:163
+    quote: '**because AARO found nothing, exotic tech is hidden**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-no-health-effect-claims
+  claim_en: The lesson makes no claim about effects on health, abilities or results of its students; its only outcome statements
+    are the four skill goals. It names no price.
+  claim_ru: Урок не заявляет эффектов для здоровья, способностей или результатов студентов; единственные формулировки результата
+    - четыре учебные цели. Цен нет.
+  type: claim-check
+  polarity: negative
+  scope_en: Absence check over content.md and lesson.yaml of lesson 02
+  scope_ru: Проверка отсутствия по content.md и lesson.yaml урока 02
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:18
+    quote: Grade a document A–E and state what that grade may support (`→ Q1, Q2`).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Absence check, not a statement of the text: the quote (learning outcome 1) does not show that no health, ability
+      or result effect is claimed, nor that no price is named. A full read of content.md and lesson.yaml finds no such claim
+      and no price, but the document does not say so; it is the writer''s observation of absence. Kept open.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26
+- id: f-uap-l02-safety-boundary
+  claim_en: 'Safety rule: never publish witness personal data or sensitive coordinates, preserve originals before transformation,
+    be export-control aware (ITAR/EAR) for any hardware datum.'
+  claim_ru: 'Правило безопасности: не публиковать персональные данные свидетелей и чувствительные координаты, сохранять оригиналы
+    до преобразования, учитывать экспортный контроль (ITAR/EAR) для аппаратных данных.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md:178
+    quote: Never publish witness PII or sensitive coordinates.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b26
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b26

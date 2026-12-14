@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-micro-module-1-structure
+  path: courses/microelectronics/modules
+  title_en: 'Microelectronics course: module 1 ''Introduction and tools'' and the module navigator'
+  title_ru: 'Курс микроэлектроники: модуль 1 «Введение и инструменты» и навигатор модулей'
+  genre: course-fragment
+  topic: microelectronics-course
+  thesis_en: Module 1 is a draft two-lesson module that frames the course around a safe, measure-first working method; the
+    navigator shows a five-module line ending in a final mini-project, and the module promises oscilloscope and logic analyzer
+    work that its two lesson texts do not contain.
+  thesis_ru: Модуль 1 - черновой модуль из двух уроков, который задаёт курсу безопасный способ работы с измерением на первом
+    месте; навигатор показывает линию из пяти модулей с итоговым мини-проектом, а модуль обещает работу с осциллографом и
+    логическим анализатором, которой нет в текстах его двух уроков.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-mm1-status-draft
+    relation: supports
+  - finding: f-mm1-five-modules
+    relation: supports
+  - finding: f-mm1-flow
+    relation: supports
+  - finding: f-mm1-working-method
+    relation: supports
+  - finding: f-mm1-two-lessons
+    relation: supports
+  - finding: f-mm1-empty-ids
+    relation: qualifies
+  source_base_en: 'The course''s own structure files and short module text; no outside source is cited and no number appears.
+    The module says nothing about effects on health, abilities or results. Written versus planned: module 1 itself is written
+    as two lesson files with draft status; the navigator also lists modules 2 to 5 (not in this batch), so their state is
+    not recorded here.'
+  source_base_ru: 'Собственные структурные файлы курса и короткий текст модуля; внешние источники не названы, чисел нет. О
+    влиянии на здоровье, способности или результаты модуль ничего не говорит. Написано и запланировано: сам модуль 1 написан
+    как два файла уроков со статусом draft; навигатор перечисляет и модули 2-5 (вне этой партии), их состояние здесь не записано.'
+  links_internal:
+  - document: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika
+    relation: cites
+    note_en: The module README lists lesson 1 with a link.
+    note_ru: README модуля перечисляет урок 1 со ссылкой.
+    evidence: README.md:5
+  - document: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya
+    relation: cites
+    note_en: The module README lists lesson 2 with a link.
+    note_ru: README модуля перечисляет урок 2 со ссылкой.
+    evidence: README.md:6
+  - document: courses/microelectronics/knowledge/safety
+    relation: related
+    note_en: The module's working method (power off, current limit, measure) mirrors the safety file's rules.
+    note_ru: Способ работы модуля (питание выключено, ограничение тока, измерение) повторяет правила файла безопасности.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: microelectronics (draft course, 5 modules of 2 lessons)'
+    relation: part_of
+    note_en: Module 1 of 5; the module and lesson files carry status draft.
+    note_ru: Модуль 1 из 5; файлы модуля и уроков имеют статус draft.
+  open_questions_en:
+  - Is the oscilloscope and logic analyzer introduction planned for a later lesson, or is the module text ahead of the lessons?
+  - What does the empty remote_id mean for publication status? The file does not say.
+  open_questions_ru:
+  - Знакомство с осциллографом и логическим анализатором запланировано на другой урок или текст модуля опережает уроки?
+  - Что значит пустой remote_id для статуса публикации? Файл не говорит.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Grouping: one document for module 1: modules/README.md (the course navigator), the module README, content.md and
+      module.yaml; the two lessons are separate documents. [assemble] 1 rests_on entr(y/ies) dropped: finding failed verification
+      (open). [assemble-hub] path ''courses/microelectronics/modules/01-vvedenie-i-instrumenty'' -> ''courses/microelectronics/modules'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators.'
+  origin: agent:2026-12-13:run-courses-hub-b57

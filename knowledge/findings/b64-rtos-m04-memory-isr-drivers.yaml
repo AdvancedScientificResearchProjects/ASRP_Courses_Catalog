@@ -1,0 +1,1198 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b64-rtos-m04-memory-isr-drivers-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 4 (memory, ISR and drivers) and its two lessons
+    as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 4 (память, ISR и драйверы) и два его урока как черновик
+    (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-structure
+  claim_en: The module lists two lessons; the README repeats the same two-lesson list.
+  claim_ru: Модуль включает два урока; README повторяет тот же список из двух уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/module.yaml:15
+    quote: 'path: lessons/01-static-allocation-stacks-i-heap-policy/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/module.yaml:19
+    quote: 'path: lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/README.md:7
+    quote: '- 1. ['
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage) and names no topic-specific content; the same text stands in the other
+    modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-outcome-claim
+  claim_en: The module states, as a learning outcome, that after it the learner can explain the key limits of the topic, do
+    a minimal practice and record the result in an engineering/research journal. No assessment or evidence of the outcome
+    is given.
+  claim_ru: Модуль заявляет как цель обучения, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и записать результат в инженерный/исследовательский журнал. Оценки или свидетельств достижения результата
+    нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-source-guidance
+  claim_en: The module tells authors to use knowledge/source-materials/ for the authorial and media frame and knowledge/research/
+    for verifiable publications, standards and documentation; it names no source itself.
+  claim_ru: Модуль отсылает авторов к knowledge/source-materials/ для авторской и медийной рамки и к knowledge/research/ для
+    проверяемых публикаций, стандартов и документации; сам он источников не называет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-goal
+  claim_en: 'Lesson 1 says that in an RTOS memory is an architectural decision, not an implementation detail, and a failed
+    allocation mid-run is a potential system failure; it poses three questions: static or heap, stack budget, heap policy.'
+  claim_ru: 'Урок 1 говорит, что в RTOS память — архитектурное решение, а не деталь реализации, и отказ выделения в середине
+    работы — потенциальный сбой системы; ставит три вопроса: статика или куча, бюджет стеков, политика кучи.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:9
+    quote: Поэтому в RTOS память — это не деталь реализации, а архитектурное
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-static-guarantees
+  claim_en: The lesson says, citing FreeRTOS documentation (REF-001), that static creation of kernel objects (xTaskCreateStatic)
+    cannot fail for lack of memory at run time and makes the whole RAM footprint visible to the linker.
+  claim_ru: Урок со ссылкой на документацию FreeRTOS (REF-001) говорит, что статическое создание объектов ядра (xTaskCreateStatic)
+    не может сорваться из-за нехватки памяти в рантайме и делает весь объём ОЗУ видимым линкеру.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:23
+    quote: 'Статический путь даёт два жёстких гарантирующих свойства: создание'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-zephyr-cmsis-static
+  claim_en: The lesson says Zephyr (K_THREAD_STACK_DEFINE, statically declared objects, REF-002) and CMSIS-RTOS2 (preallocated
+    control-block memory in osThreadAttr_t, REF-003) express the same static idea.
+  claim_ru: Урок говорит, что Zephyr (K_THREAD_STACK_DEFINE, статически объявляемые объекты, REF-002) и CMSIS-RTOS2 (заранее
+    выделенная память control block в osThreadAttr_t, REF-003) выражают ту же идею статики.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:26
+    quote: и статически объявляемыми объектами синхронизации (REF-002); CMSIS-RTOS2 позволяет
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:26
+    quote: и статически объявляемыми объектами синхронизации (REF-002); CMSIS-RTOS2 позволяет
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-heap-three-problems
+  claim_en: 'The lesson lists three problems of dynamic allocation in an RTOS: fragmentation, time non-determinism and failure
+    handling. No source is named.'
+  claim_ru: 'Урок называет три проблемы динамического выделения в RTOS: фрагментацию, недетерминизм по времени и обработку
+    отказа. Источник не назван.'
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit-b64-rtos-m04-memory-isr
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:30
+    quote: У динамического выделения три проблемы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-heap-schemes
+  claim_en: The lesson describes five FreeRTOS heap schemes heap_1 to heap_5 (heap_2 called outdated, heap_4 merging neighbouring
+    free blocks), citing REF-001, and calls the choice the "heap policy".
+  claim_ru: Урок описывает пять схем кучи FreeRTOS heap_1–heap_5 (heap_2 назван устаревшим, heap_4 объединяет соседние свободные
+    блоки) со ссылкой на REF-001 и называет выбор «heap policy».
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:39
+    quote: '`heap_4` (объединяет соседние свободные блоки, снижая фрагментацию)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-stack-tools
+  claim_en: The lesson says FreeRTOS measures the stack high-water mark and detects overflow by two methods (REF-001) and
+    that an MPU can guard a task stack so overflow gives an immediate fault, also in Zephyr (REF-002).
+  claim_ru: Урок говорит, что FreeRTOS считает high-water mark стека и детектирует переполнение двумя методами (REF-001),
+    а MPU может защитить стек задачи, чтобы переполнение давало немедленный fault, в том числе в Zephyr (REF-002).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:47
+    quote: FreeRTOS считает «high-water mark»
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:47
+    quote: FreeRTOS считает «high-water mark»
+    relation: supports
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:50
+    quote: На MCU с MPU стек задачи можно закрыть защитной зоной
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-industry-practice
+  claim_en: The lesson states as industry practice that all dynamic memory is allocated at start and later only static storage
+    and fixed-block pools are used, and says industry guidelines for critical code directly recommend this. No guideline is
+    named.
+  claim_ru: Урок подаёт как практику индустрии выделение всей динамической памяти на старте и дальнейшую работу только на
+    статике и пулах фиксированных блоков и говорит, что отраслевые гайдлайны для критичного кода прямо это рекомендуют. Гайдлайны
+    не названы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit-b64-rtos-m04-memory-isr
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:55
+    quote: 'Практическое правило индустрии: выделять всю'
+    relation: supports
+  - source: b64-rtos-practice-implicit-b64-rtos-m04-memory-isr
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:59
+    quote: прямо рекомендуется отраслевыми гайдлайнами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-pool-constant-time
+  claim_en: The lesson says a pool of equal-size blocks does not fragment and allocates in constant time. No source is named.
+  claim_ru: Урок говорит, что пул блоков одного размера не фрагментируется и выделяет за константное время. Источник не назван.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-rtos-practice-implicit-b64-rtos-m04-memory-isr
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:58
+    quote: выделяет за константное время — это и быстро, и детерминированно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-practice
+  claim_en: The practice builds a stack and memory budget for a three-task system with static creation, stack-overflow checking
+    and high-water-mark readings in a table; no result is recorded.
+  claim_ru: Практика строит бюджет стеков и памяти для системы из трёх задач со статическим созданием, проверкой переполнения
+    стека и значениями high-water mark в таблице; результат не записан.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:64
+    quote: Составь **бюджет стеков и памяти** для маленькой системы из 3 задач.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-hook-not-guarantee
+  claim_en: The safety section says the stack overflow hook is diagnostics, not a guarantee of correctness, and tuning must
+    be done only on a training board or simulator with a rollback plan.
+  claim_ru: Раздел о безопасности говорит, что stack overflow hook — диагностика, а не гарантия корректности, и тюнинг делают
+    только на учебной плате или в симуляторе с планом отката.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:85
+    quote: Stack overflow hook — это диагностика, а не гарантия корректности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l1-outcome
+  claim_en: Lesson 1 states that the learner can, after it, choose between static and dynamic creation, explain heap risks,
+    check a stack budget by high-water mark and formulate a working heap policy. No assessment is given.
+  claim_ru: Урок 1 заявляет, что после него ученик выберет между статическим и динамическим созданием, объяснит риски кучи,
+    проверит бюджет стека по high-water mark и сформулирует рабочую heap policy. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/01-static-allocation-stacks-i-heap-policy/content.md:91
+    quote: После урока ученик умеет выбирать между статическим и динамическим созданием
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-isr-short
+  claim_en: Lesson 2 teaches that an ISR must be short and deterministic and must not block, call ordinary kernel API or,
+    as a rule, allocate heap memory.
+  claim_ru: Урок 2 учит, что ISR должен быть коротким и детерминированным и не должен блокироваться, вызывать обычные API
+    ядра и, как правило, выделять память из кучи.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:18
+    quote: Обработчик должен быть коротким и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-fromisr
+  claim_en: The lesson names the FreeRTOS ISR-safe functions with the FromISR suffix (REF-001) and says mixing ordinary and
+    FromISR variants is a typical source of kernel state corruption (no source for the latter).
+  claim_ru: Урок называет ISR-безопасные функции FreeRTOS с суффиксом FromISR (REF-001) и говорит, что смешивание обычных
+    и FromISR-вариантов — типовой источник повреждения состояния ядра (для последнего источника нет).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:24
+    quote: '`vTaskNotifyGiveFromISR`, `xSemaphoreGiveFromISR` (REF-001)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-nvic-priority
+  claim_en: The lesson states the FreeRTOS rule that kernel API may be called only from interrupts at or below configMAX_SYSCALL_INTERRUPT_PRIORITY,
+    while more urgent interrupts always run but must not touch the RTOS API (REF-001).
+  claim_ru: 'Урок формулирует правило FreeRTOS: API ядра можно вызывать только из прерываний с приоритетом не выше configMAX_SYSCALL_INTERRUPT_PRIORITY,
+    а более срочные прерывания работают всегда, но не должны трогать API RTOS (REF-001).'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:30
+    quote: 'Ключевое правило FreeRTOS: вызывать API ядра можно только из прерываний с'
+    relation: supports
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:31
+    quote: Более срочные прерывания ядро не маскирует
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-nvic-confusion
+  claim_en: The lesson says confusion about the numeric NVIC priority scale is a classic cause of random hangs. No data is
+    given.
+  claim_ru: Урок говорит, что путаница с числовой шкалой приоритетов NVIC — классическая причина «случайных» зависаний. Данных
+    нет.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:34
+    quote: — классическая причина «случайных» зависаний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-deferred-patterns
+  claim_en: 'The lesson presents deferred work (top half in the ISR, bottom half in a task) as a pattern common to all OS:
+    FreeRTOS via task notification, semaphore or xTimerPendFunctionCallFromISR (REF-001), Zephyr via workqueue (REF-002),
+    CMSIS-RTOS2 via flags and messages (REF-003).'
+  claim_ru: 'Урок подаёт отложенную обработку (top half в ISR, bottom half в задаче) как общий шаблон всех ОС: FreeRTOS через
+    task notification, семафор или xTimerPendFunctionCallFromISR (REF-001), Zephyr через workqueue (REF-002), CMSIS-RTOS2
+    через флаги и сообщения (REF-003).'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:39
+    quote: приоритетную задачу-обработчик через task notification или семафор
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:39
+    quote: приоритетную задачу-обработчик через task notification или семафор
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:39
+    quote: приоритетную задачу-обработчик через task notification или семафор
+    relation: supports
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:42
+    quote: тот же принцип через workqueue
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-isr-microseconds
+  claim_en: The lesson claims the benefit of deferred work is that the ISR stays within a few microseconds while the logic
+    runs under the scheduler. The figure is not measured or sourced in the lesson.
+  claim_ru: Урок утверждает, что выигрыш отложенной обработки в том, что ISR остаётся в единицы микросекунд, а логика идёт
+    под управлением планировщика. Цифра в уроке не измерена и не подкреплена источником.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:44
+    quote: ISR остаётся в единицы микросекунд
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-yield-from-isr
+  claim_en: The lesson says the pxHigherPriorityTaskWoken out-parameter and portYIELD_FROM_ISR let the scheduler switch right
+    at ISR exit, which gives low scheduling latency of the reaction.
+  claim_ru: Урок говорит, что out-параметр pxHigherPriorityTaskWoken и portYIELD_FROM_ISR позволяют планировщику переключиться
+    сразу на выходе из ISR, что даёт низкую scheduling latency реакции.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:49
+    quote: Тогда в конце ISR вызывают `portYIELD_FROM_ISR(woken)`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-driver-boundary
+  claim_en: The lesson says a thinner ISR and a clearer queue between the halves make delays easier to measure and bounded
+    reaction time easier to prove, e.g. with SEGGER SystemView (REF-008).
+  claim_ru: Урок говорит, что чем тоньше ISR и яснее очередь между половинами, тем проще измерять задержки и доказывать ограниченность
+    времени реакции, например SEGGER SystemView (REF-008).
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:56
+    quote: Чем тоньше ISR и чем явнее очередь между
+    relation: supports
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:58
+    quote: SEGGER SystemView, которая показывает на
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-practice
+  claim_en: The practice builds a UART receive driver with an ISR, a queue and a handler task, then measures ISR duration
+    and event-to-task latency over 100 events; no result is recorded.
+  claim_ru: Практика строит драйвер UART-приёма с ISR, очередью и задачей-обработчиком и измеряет длительность ISR и задержку
+    «событие — запуск задачи» по 100 событиям; результат не записан.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:63
+    quote: Собери драйвер UART-приёма по схеме top/bottom half
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-silent-corruption
+  claim_en: The safety section warns that an error in ISR priority or in a FromISR call can silently corrupt kernel state,
+    limits experiments to a training board or simulator and asks to present results as a measurement on a specific board,
+    not a guarantee for other hardware.
+  claim_ru: Раздел о безопасности предупреждает, что ошибка в приоритете ISR или в вызове FromISR способна тихо повредить
+    состояние ядра, ограничивает эксперименты учебной платой или симулятором и велит подавать результат как измерение на конкретной
+    плате, а не гарантию для другого железа.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:101
+    quote: способна тихо
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64
+- id: f-b64-rtos-m04-memory-isr-drivers-l2-outcome
+  claim_en: Lesson 2 states that the learner can, after it, explain why an ISR is short, apply FromISR API and the priority
+    rule, build deferred work, draw a driver boundary and measure ISR duration and latency by trace. No assessment is given.
+  claim_ru: Урок 2 заявляет, что после него ученик объяснит, почему ISR короткий, применит FromISR API и правило приоритетов,
+    построит отложенную обработку, проведёт границу драйвера и измерит длительность ISR и латентность по трассе. Оценки нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/04-memory-isr-drivers/lessons/02-interrupts-deferred-work-i-driver-boundaries/content.md:108
+    quote: 'После урока ученик умеет: объяснить, почему ISR должен быть коротким и что в нём'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b64
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b64

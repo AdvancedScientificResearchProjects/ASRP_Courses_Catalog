@@ -1,0 +1,350 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-school-context-status-draft
+  claim_en: 'The context file records the course as draft: type course, default language ru, status draft, active true (from
+    course.yaml).'
+  claim_ru: 'Файл контекста фиксирует курс как draft: type course, язык по умолчанию ru, status draft, active true (из course.yaml).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:15
+    quote: 'draft`, `active: true`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-structure
+  claim_en: 'The course is described as five modules and ten lessons (two per module): real-time model; scheduler and tasks;
+    synchronization and priority inversion; memory, ISR and drivers; RTOS ecosystems and verification.'
+  claim_ru: 'Курс описан как пять модулей и десять уроков (по два на модуль): модель real-time; планировщик и задачи; синхронизация
+    и priority inversion; память, ISR и драйверы; RTOS-экосистемы и проверка.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:29
+    quote: 'Курс состоит из 5 модулей и 10 уроков:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-scaffold
+  claim_en: The file says module-level content files use a common scaffold and lesson content is still a scaffold too (Outcome,
+    Core Notes, Practice).
+  claim_ru: Файл говорит, что module-level content используют общий scaffold, а контент уроков тоже пока scaffold (Outcome,
+    Core Notes, Practice).
+  type: observation
+  polarity: positive
+  scope_en: Statement of the context file as written; its date is not given in the file.
+  scope_ru: Утверждение файла контекста как написано; дата в файле не указана.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:49
+    quote: Lesson content тоже пока scaffold
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-scaffold-vs-lessons
+  claim_en: The context file says lesson bodies hold no deep technical content, but lessons 1 and 2 of module 1 in the same
+    course contain full explanations, practices and outcomes. The context file may predate those lessons; no date settles
+    it.
+  claim_ru: Файл контекста говорит, что тела уроков не содержат глубокого технического контента, но уроки 1 и 2 модуля 1 того
+    же курса содержат полные объяснения, практики и итоги. Файл контекста мог быть написан до этих уроков; даты это не решают.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:49
+    quote: Lesson content тоже пока scaffold
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:5
+    quote: Real-time система — это не «быстрая» система
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/content.md:9
+    quote: Задача (task).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The context file says lesson content is 'still scaffold' (Outcome, Core Notes, Practice); it does not say lessons
+      hold no deep technical content, and it carries no date. A snapshot that predates lessons 1-2 is staleness, not two contradicting
+      statements, so internal-inconsistency is not supported; the quoted facts are accurate. Kept open.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-labs-not-written
+  claim_en: The file says the practical labs in the research brief are a recommended track and not a description of existing
+    local classes; lab notebooks and board support materials are not present in the repository in detail.
+  claim_ru: Файл говорит, что практические labs в research-brief - рекомендуемый трек, а не описание существующих занятий;
+    lab notebooks и board support materials подробно в репозитории не представлены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:85
+    quote: recommended track, а не как описание уже существующих локальных занятий.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-needs-expansion
+  claim_en: The file judges the existing 8-reference seed list good but needing expansion (RTEMS, Zephyr testing and tracing,
+    memory and interrupt docs, WCET and timing analysis, safety standards).
+  claim_ru: Файл считает существующий список из 8 references хорошим, но требующим расширения (RTEMS, тестирование и трассировка
+    Zephyr, документация по памяти и прерываниям, WCET и timing-анализ, стандарты safety).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:77
+    quote: 'Existing research references хороши как seed list, но требуют расширения:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-safety-frame
+  claim_en: 'The file notes the safety layer already points the right way: labs on training boards or simulators and no production
+    timing changes without a rollback plan.'
+  claim_ru: 'Файл отмечает, что слой safety уже направлен верно: labs на учебных платах или симуляторах, без изменения production
+    timing без плана отката.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:80
+    quote: 'Safety layer уже соответствует нужному направлению:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-school-context-claim-labels
+  claim_en: 'Suggested editing flow: pick a source subset per lesson and mark each claim as textbook model, official API semantics,
+    observed lab result or engineering recommendation; never write universal timing guarantees.'
+  claim_ru: 'Предлагаемый процесс правки: выбрать для урока подмножество источников и помечать каждый claim как textbook model,
+    официальную семантику API, наблюдаемый результат lab или инженерную рекомендацию; не писать универсальные гарантии timing.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/deep-research/school-context.md:92
+    quote: В конце урока указывать, какие claims являются textbook model, official API
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

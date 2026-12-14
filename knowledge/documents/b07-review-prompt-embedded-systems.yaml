@@ -1,0 +1,63 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-review-prompt-embedded-systems
+  path: docs/review-prompts/embedded-systems.md
+  title_en: Deep review prompt for the embedded-systems course
+  title_ru: Промпт глубокого ревью курса по встроенным системам
+  genre: practice-guide
+  topic: courses-hub-docs
+  thesis_en: The hub keeps a prompt that asks an external reviewer for a full technical audit of the embedded-systems course
+    (every lesson, every code listing, gaps against named university benchmarks) and ready-made artefacts; it asserts some
+    gaps and errors it has not shown.
+  thesis_ru: Хаб хранит промпт, в котором внешнего рецензента просят о полном техническом аудите курса по встроенным системам
+    (каждый урок, каждый листинг, пробелы относительно названных университетских эталонов) и готовых артефактах; промпт утверждает
+    некоторые пробелы и ошибки, не показывая их.
+  rests_on:
+  - finding: f-rp-embedded-prompt-nature
+    relation: supports
+  - finding: f-rp-embedded-claimed-gaps
+    relation: supports
+  - finding: f-rp-embedded-reading-budget
+    relation: supports
+  - finding: f-rp-embedded-balance-strengths
+    relation: qualifies
+  - finding: f-rp-embedded-suspected-errors
+    relation: qualifies
+  source_base_en: 'The prompt''s own text only. It names university courses, standards and scheduling literature as yardsticks
+    without references, and asserts gaps and errors in the course without showing them. It is a request, so its statements
+    about the course are leads for a reviewer, not results. It also states a good practice: ask for strengths and an honest
+    overall assessment, not only faults.'
+  source_base_ru: 'Только собственный текст промпта. Он называет университетские курсы, стандарты и литературу по планированию
+    как мерки без ссылок и утверждает пробелы и ошибки курса, не показывая их. Это запрос, поэтому его утверждения о курсе
+    — зацепки для рецензента, а не результаты. В нём есть и хорошая практика: просить сильные стороны и честную общую оценку,
+    а не только недостатки.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: embedded-systems-programming-course'
+    relation: mentions
+    note_en: The course the prompt asks to audit (courses/embedded-systems).
+    note_ru: Курс, который промпт просит проверить (courses/embedded-systems).
+  - target: 'hub doc: docs/review-prompts/extrasensory.md and docs/review-prompts/uap-reverse-engineering.md'
+    relation: same_topic
+    note_en: Sibling review prompts with the same structure (reading budget, checks, artefacts, format).
+    note_ru: Соседние промпты ревью той же структуры (бюджет чтения, проверки, артефакты, формат).
+  open_questions_en:
+  - Whether a review was ever run with this prompt and where its report is; the prompt gives no date.
+  - Whether the course holds the gaps and errors the prompt asserts (not checked here).
+  - Why the prompt counts 52 lessons but 29 lesson.yaml files.
+  open_questions_ru:
+  - Запускалось ли ревью по этому промпту и где его отчёт; даты в промпте нет.
+  - Есть ли в курсе пробелы и ошибки, которые утверждает промпт (здесь не проверялось).
+  - Почему промпт считает 52 урока, но 29 файлов lesson.yaml.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

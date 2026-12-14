@@ -1,0 +1,735 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-fm5r-draft
+  claim_en: 'The lesson ''How to read Finsler geometry papers'' carries status draft; its description is: notation map, source
+    hierarchy and paper-reading protocol.'
+  claim_ru: 'Урок «Как читать статьи по геометрии Финслера» имеет статус draft; его описание: карта обозначений, иерархия
+    источников и протокол чтения статей.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/lesson.yaml:7
+    quote: Notation map, source hierarchy and paper-reading protocol.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-goal
+  claim_en: 'The lesson aims to turn reading from a linear left-to-right act into a checkable process in which every statement
+    of the lesson rests on a concrete source ID, using three tools: a notation map, a source hierarchy and a paper-reading
+    protocol.'
+  claim_ru: 'Цель урока - превратить чтение из линейного «слева направо» в проверяемый процесс, где каждое утверждение урока
+    опирается на конкретный id источника, с тремя инструментами: картой обозначений, иерархией источников и протоколом чтения.'
+  type: teaching
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:5
+    quote: Этот урок даёт три инструмента
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:5
+    quote: Цель — превратить чтение из линейного «слева направо» в проверяемый процесс, где каждое утверждение урока опирается
+      на конкретный source ID.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-notation-minefield
+  claim_en: 'The lesson says Finsler literature is a minefield of notation: the same object is written differently by different
+    authors, sign and normalisation conventions differ, and key regularity assumptions hide in one sentence of an introduction.'
+  claim_ru: 'Урок говорит, что литература по геометрии Финслера - минное поле обозначений: один объект записывается по-разному,
+    конвенции знаков и нормировок расходятся, а ключевые предположения регулярности прячутся в одной фразе введения.'
+  type: opinion
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:5
+    quote: Finsler-литература — это минное поле обозначений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-fundamental-tensor
+  claim_en: The lesson states that the Finsler fundamental tensor depends on direction as well as on the point and is defined
+    on TM minus the zero section (reference code FIN-BAO-CHERN-SHEN-2000), so almost every object has a vertical analogue
+    and depends on the choice of connection.
+  claim_ru: Урок утверждает, что фундаментальный тензор Финслера зависит ещё и от направления и определён на TM без нулевого
+    сечения (код ссылки FIN-BAO-CHERN-SHEN-2000), поэтому почти у каждого объекта есть вертикальный аналог и он зависит от
+    выбора связности.
+  type: review-statement
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:9
+    quote: зависит ещё и от направления `y` и определён на `TM \ 0` [FIN-BAO-CHERN-SHEN-2000]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-symbol-meaningless
+  claim_en: The lesson says a symbol such as a connection coefficient or 'curvature' without naming the connection and the
+    author is almost meaningless; the first thing to do with a new paper is to fix its local vocabulary, not its formulas.
+  claim_ru: Урок говорит, что символ вроде коэффициента связности или «кривизны» без указания связности и автора почти бессмыслен;
+    первое при чтении новой статьи - зафиксировать её локальный словарь, а не формулы.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:9
+    quote: почти бессмыслен
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:9
+    quote: первое, что вы делаете с новой статьёй, — фиксируете её локальный словарь, а не формулы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-flag-curvature-conventions
+  claim_en: The lesson says flag curvature has sign and normalisation conventions that vary between authors (reference code
+    FIN-BRYANT-2004-RICCI-FLAG).
+  claim_ru: Урок говорит, что у флаговой кривизны знаковая конвенция и нормировка различаются у разных авторов (код ссылки
+    FIN-BRYANT-2004-RICCI-FLAG).
+  type: review-statement
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bryant-2004
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:9
+    quote: знаковая конвенция и нормировка на `F²` варьируются [FIN-BRYANT-2004-RICCI-FLAG]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-hierarchy-principle
+  claim_en: 'The lesson sets a source hierarchy: sources are not equal and claims should be built in descending order of reliability,
+    from textbooks to reference articles.'
+  claim_ru: 'Урок задаёт иерархию источников: источники неравноценны, утверждения следует строить в порядке убывания надёжности
+    - от учебников до справочных статей.'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:11
+    quote: Источники неравноценны; стройте утверждения по убыванию надёжности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-hierarchy-textbooks
+  claim_en: 'Top of the hierarchy: textbooks as primary sources (Bao-Chern-Shen, Shen''s lectures, Chern-Shen); then peer-reviewed
+    primary papers, where the journal version is preferred to the preprint.'
+  claim_ru: 'Верх иерархии: учебники-первоисточники (Бао-Черн-Шен, лекции Шена, Черн-Шен); затем рецензируемые статьи-первоисточники,
+    где журнальная версия предпочтительнее препринта.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:13
+    quote: Bao–Chern–Shen [FIN-BAO-CHERN-SHEN-2000] и Shen [FIN-SHEN-2001-LECTURES]
+    relation: supports
+  - source: bao-robles-shen-2004-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:14
+    quote: журнальная версия предпочтительнее препринта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-hierarchy-reference-articles
+  claim_en: 'Lower in the hierarchy: surveys are ''good as a map of the field'' but their notation must be checked against
+    a textbook; encyclopedic reference articles (Scholarpedia, nLab, Encyclopedia of Mathematics) serve only for orientation
+    and terminology, not as sole proof.'
+  claim_ru: 'Ниже в иерархии: обзоры «хороши как карта области», но обозначения нужно сверять с учебником; энциклопедические
+    справочные статьи (Scholarpedia, nLab, Encyclopedia of Mathematics) годятся лишь для ориентировки и терминологии, не как
+    единственное доказательство.'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:15
+    quote: Хороши как карта области, но проверяйте обозначения по учебнику.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:16
+    quote: только для ориентировки и терминологии, не как единственное доказательство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-hierarchy-historical
+  claim_en: 'Lowest tier: historical and applications monographs (Antonelli-Ingarden-Matsumoto, Miron-Anastasiei) require
+    modern verification before their applied claims enter the lesson.'
+  claim_ru: 'Низший уровень: исторические и прикладные монографии (Антонелли-Ингарден-Мацумото, Мирон-Анастасиэ) требуют современной
+    проверки, прежде чем их прикладные утверждения попадут в урок.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: antonelli-1993-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:17
+    quote: требуют современной верификации, прежде чем их прикладные claims попадут в урок
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-definition-varies
+  claim_en: The lesson says (reference codes FIN-JAVALOYES-SANCHEZ-2012-DEFINITION, FIN-JAVALOYES-SANCHEZ-2014-PISA) that
+    'Finsler metric' means different things to different authors (positive definite, conic, pseudo-Finsler); the beginner
+    course starts from standard positive-definite metrics and marks the other variants as generalisations.
+  claim_ru: Урок говорит (коды ссылок FIN-JAVALOYES-SANCHEZ-2012-DEFINITION, FIN-JAVALOYES-SANCHEZ-2014-PISA), что «метрика
+    Финслера» у разных авторов означает разное (положительно определённая, коническая, псевдо-Финслера); начальный курс стартует
+    со стандартных положительно определённых метрик, остальные варианты помечаются как обобщения.
+  type: review-statement
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: javaloyes-sanchez-2012
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:19
+    quote: показывают, что «Finsler metric» у разных авторов означает разное (positive-definite vs conic vs pseudo-Finsler)
+    relation: supports
+  - source: javaloyes-sanchez-2012
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:19
+    quote: Beginner-курс стартует со стандартных положительно определённых метрик; conic/pseudo-варианты помечаются как обобщения.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-protocol-three-passes
+  claim_en: 'The paper-reading protocol has three passes: frame (abstract, introduction, conclusion; do not read proofs),
+    vocabulary and assumptions (all regularity conditions), and the core (one or two central theorems, noting what was understood
+    and what was taken on trust).'
+  claim_ru: 'Протокол чтения статьи состоит из трёх проходов: рамка (резюме, введение, заключение; доказательства не читать),
+    словарь и предположения (все условия регулярности) и ядро (одна-две центральные теоремы с пометкой, что понято, а что
+    принято на доверие).'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:22
+    quote: '*Проход 1 — рамка.*'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:23
+    quote: Выпишите определения и **все** условия регулярности
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:24
+    quote: 'фиксируйте границу: что вы поняли, а что взяли на доверие'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[verify] Pass 3 (content.md:24) asks to record what was understood and what taken on trust only ''for research-level''
+      papers (weighted Ricci, geometric analysis); the claim attaches it to the pass in general, which is wider than the text.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-dossier-task
+  claim_en: 'The practice task: build a reading dossier on one paper, the Zermelo-navigation paper (reference code FIN-BAO-ROBLES-SHEN-2004-ZERMELO),
+    with a notation map, assumptions checklist, three-pass summary and claim ledger, 1-2 pages.'
+  claim_ru: 'Практическое задание: собрать досье чтения на одну статью - статью о навигации Цермело (код ссылки FIN-BAO-ROBLES-SHEN-2004-ZERMELO)
+    - с картой обозначений, списком предположений, трёхпроходным конспектом и журналом утверждений, 1-2 страницы.'
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bao-robles-shen-2004-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:28
+    quote: Соберите **reading dossier** на одну статью — возьмите Zermelo-paper [FIN-BAO-ROBLES-SHEN-2004-ZERMELO].
+    relation: supports
+  - source: bao-robles-shen-2004-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:35
+    quote: Объём — 1–2 страницы.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-unverified-rule
+  claim_en: 'The claim-ledger rule: every formula carried into the course or a notebook must be justified by a source ID from
+    the course reference registry; with no support it is marked UNVERIFIED and not used.'
+  claim_ru: 'Правило журнала утверждений: каждая формула, переносимая в курс или блокнот, обосновывается id источника из реестра
+    ссылок курса; при отсутствии поддержки она помечается UNVERIFIED и не используется.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: finsler-references-tsv
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:33
+    quote: Если поддержки нет — пометьте `UNVERIFIED` и не используйте.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''finsler-references-tsv'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-safety-no-consensus
+  claim_en: The safety section tells the student not to present historical or applied physical/cosmological claims from old
+    monographs as modern consensus and to distinguish standard, pseudo-, conic- and Lorentz-Finsler metrics. The lesson makes
+    no claim about health.
+  claim_ru: Раздел безопасности велит не выдавать исторические или прикладные физические/космологические утверждения старых
+    монографий за современный консенсус и различать стандартные, псевдо-, конические и лоренц-финслеровы метрики. Урок не
+    делает заявлений о здоровье.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: finsler-safety-file-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:39
+    quote: не выдавайте исторические или прикладные физические/космологические claims из старых монографий за современный
+      консенсус
+    relation: supports
+  - source: finsler-safety-file-fm5r
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:39
+    quote: различайте стандартные, pseudo-, conic- и Lorentz-Finsler метрики
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''finsler-safety-file-fm5r'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5r-outcome
+  claim_en: 'The stated outcome: the student can keep a notation map, rank sources by reliability, apply the three-pass protocol
+    and build a claim ledger in which no formula enters the course without a verifiable reference. No assessment is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет вести карту обозначений, ранжировать источники по надёжности, применять трёхпроходный
+    протокол и собирать журнал утверждений, где ни одна формула не попадает в курс без проверяемой ссылки. Оценки не показано.'
+  type: teaching
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers/content.md:43
+    quote: 'После урока ученик умеет: вести notation map и сводить чужие обозначения к рабочей конвенции'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53

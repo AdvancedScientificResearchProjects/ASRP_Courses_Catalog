@@ -1,0 +1,83 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b66-ssh-m2-l2-bastion-audit
+  path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal
+  author_en: null
+  series:
+    id: security-ssh-debugging-lessons
+    part: 4
+    of: 10
+  title_en: 'Module 2, lesson 2: bastion, port forwarding, jump hosts and session audit (content)'
+  title_ru: 'Модуль 2, урок 2: bastion, port forwarding, jump hosts и аудит сессий (content)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: A lesson that teaches access through a bastion with ProxyJump, three kinds of SSH port forwarding and their server-side
+    controls, the risk of agent forwarding, and making sessions auditable with LogLevel VERBOSE and key-fingerprint matching,
+    all on the learner's own stand.
+  thesis_ru: Урок учит доступу через bastion с ProxyJump, трём видам port forwarding SSH и их серверным ограничениям, риску
+    agent forwarding и аудиту сессий через LogLevel VERBOSE и сверку отпечатков ключей — всё на своём стенде.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b66-m2l2-goal
+    relation: supports
+  - finding: f-b66-m2l2-proxyjump
+    relation: supports
+  - finding: f-b66-m2l2-server-side
+    relation: supports
+  - finding: f-b66-m2l2-audit
+    relation: supports
+  - finding: f-b66-m2l2-log-limit
+    relation: qualifies
+  - finding: f-b66-m2l2-outcome
+    relation: supports
+  source_base_en: The lesson's own teaching with the OpenSSH manual pages cited by REF-003 for each mechanism, without version
+    or page; the audit-subsystem and log-centralisation statements cite nothing. It names its own limit (commands inside a
+    session are not logged by SSH) and warns about sensitive logs. No health, ability or price claim.
+  source_base_ru: Собственное преподавание урока; man pages OpenSSH цитируются как REF-003 для каждого механизма без версии
+    и страницы; утверждения о подсистеме audit и централизации логов ничего не цитируют. Урок называет своё ограничение (команды
+    внутри сессии SSH не логирует) и предупреждает о чувствительных логах. Утверждений о здоровье, способностях и цене нет.
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+    relation: continues
+    note_en: Continues module 2; repeats the agent-forwarding risk and ProxyJump as the safer option.
+    note_ru: Продолжает модуль 2; повторяет риск agent forwarding и ProxyJump как более безопасный вариант.
+    evidence: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:26
+  - document: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml
+    relation: related
+    note_en: The source index lists a CISA remote-access guide and an ICS remote-access paper for bastion and jump-server
+      discussion (DR-019, DR-020); the lesson does not cite them.
+    note_ru: Индекс источников называет руководство CISA по удалённому доступу и документ по ICS для обсуждения bastion и
+      jump-server (DR-019, DR-020); урок их не цитирует.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/knowledge/safety/security-ssh-debugging-course-safety.md
+    relation: cites
+    note_en: Links to the safety notes.
+    note_ru: Ссылается на заметки по безопасности.
+    evidence: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:42
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Document belongs to the Security, SSH and debugging course repository.
+    note_ru: Документ относится к репозиторию курса «Безопасность, SSH и отладка».
+  open_questions_en:
+  - The lesson.yaml of this lesson is outside the batch; its draft status is to be read there.
+  - Are the sshd options and the journalctl unit name (ssh versus sshd) right for the lab distributions? No tested baseline
+    is fixed.
+  open_questions_ru:
+  - lesson.yaml этого урока вне батча; его статус следует читать там.
+  - Верны ли опции sshd и имя юнита journalctl (ssh или sshd) для дистрибутивов стенда? Tested baseline не зафиксирован.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md''
+      -> ''courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal'': one path per record, no duplicate paths
+      (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators). The files read are
+      those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md
+      -> courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening
+      (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b66

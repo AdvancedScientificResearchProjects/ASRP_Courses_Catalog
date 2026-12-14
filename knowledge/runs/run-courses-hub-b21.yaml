@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b21
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/uap-reverse-engineering/knowledge/engineering/classification-ladder.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/engineering/technology-matrix.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b21-uap-classification-ladder.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-deep-research-sources.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-patent-corpus-readme.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-patent-studio.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-technology-matrix.yaml
+  sha256: null
+counts:
+  findings: 66
+notes: Writer run; the model is not recorded in `origin`.

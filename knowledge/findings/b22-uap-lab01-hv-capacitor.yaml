@@ -1,0 +1,767 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uaplab1-goal
+  claim_en: 'Goal: test whether an asymmetric high-voltage capacitor produces a measurable force, then determine whether it
+    is explained by electrohydrodynamics, corona/ion wind, electrostatic coupling to the environment, thermal drift or an
+    unresolved residual.'
+  claim_ru: 'Цель: проверить, создаёт ли асимметричный высоковольтный конденсатор измеримую силу, затем определить, объясняется
+    ли она электрогидродинамикой, corona/ion wind, электростатической связью с окружением, тепловым дрейфом или остаётся необъяснённый
+    остаток.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:20
+    quote: Test whether an asymmetric high-voltage capacitor produces a measurable force,
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:23
+    quote: unresolved residual.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-ordinary-first
+  claim_en: 'Interpretation rules classify force by ordinary causes first: following current and airflow means EHD/ion wind;
+    following nearby grounded objects means electrostatic coupling; following temperature or a time constant means thermal
+    drift.'
+  claim_ru: 'Правила интерпретации сначала относят силу к обычным причинам: следует за током и потоком воздуха — EHD/ion wind;
+    за близостью заземлённых объектов — электростатическая связь; за температурой или постоянной времени — тепловой дрейф.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:146
+    quote: If force follows current and airflow, classify as EHD/ion-wind first.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:147
+    quote: If force follows nearby grounded objects, classify as electrostatic coupling.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:148
+    quote: If force follows temperature or time constant, classify as thermal drift.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-residual-needs-replication
+  claim_en: A signal that survives dummy, thermal, cable, pressure and polarity controls is marked residual and requires independent
+    replication.
+  claim_ru: Сигнал, переживший контроли dummy, thermal, cable, pressure и polarity, помечается residual и требует независимой
+    репликации.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:149
+    quote: If signal survives dummy, thermal, cable, pressure and polarity controls, mark
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-no-antigravity-single-run
+  claim_en: Do not call a result antigravity from a single bench run.
+  claim_ru: Не называть результат антигравитацией по одному bench run.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:151
+    quote: Do not call the result antigravity from a single bench run.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-required-controls
+  claim_en: 'Ten required controls: polarity reversal, air versus enclosure, powered dummy resistor with the same heat, unpowered
+    dummy geometry, same cable routing, grounded-shield distance sweep, distance from grounded objects, thermal drift logging,
+    voltage-off blind run and blind run labels where possible.'
+  claim_ru: 'Десять обязательных контролей: смена полярности, воздух против корпуса, питаемый dummy-резистор с тем же теплом,
+    непитаемая dummy-геометрия, одинаковая прокладка кабеля, sweep расстояния до заземлённого экрана, расстояние до заземлённых
+    объектов, журнал теплового дрейфа, слепой run при выключенном напряжении и слепые метки запусков.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:99
+    quote: '- polarity reversal / смена полярности;'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:107
+    quote: '- voltage-off blind run / слепой run при выключенном напряжении;'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:108
+    quote: '- blind run labels where possible / слепые метки запусков, где возможно.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-hardware-levels
+  claim_en: 'Four hardware levels limit what students may do: Home A (calculations, no high voltage), Home B (scale drift,
+    airflow, no HV supply), Supervised C (certified current-limited HV, enclosure, interlock; improvised HV and working alone
+    forbidden) and Research D (vacuum chamber; unreviewed vacuum-HV forbidden).'
+  claim_ru: 'Четыре уровня стенда ограничивают, что можно студентам: Дом A (расчёты, без высокого напряжения), Дом B (дрейф
+    весов, поток воздуха, без HV-источника), Supervised C (сертифицированный HV с ограничением тока, корпус, interlock; самодельный
+    HV и работа в одиночку запрещены) и Research D (вакуумная камера; непроверенный vacuum-HV запрещён).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:80
+    quote: '| Home A / Дом A |'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:82
+    quote: '| Supervised C / Supervised C |'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:83
+    quote: '| Research D / Research D |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-calc-before-hardware
+  claim_en: Students must compute field, power, thrust-to-power, mass-shift equivalent and scaling proxies before any hardware
+    run.
+  claim_ru: Студенты должны посчитать поле, мощность, отношение тяги к мощности, эквивалент сдвига массы и scaling proxy до
+    любого запуска железа.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:112
+    quote: Students must compute these before any hardware run.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:118
+    quote: '`E = V / d`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-required-outputs
+  claim_en: 'Required output: force table, voltage/current log, environmental notes, photo of the setup and a red-team paragraph
+    on the most likely ordinary artifact; a complete submission adds the graphs, source notes and a falsification statement.
+    The report has ten sections, ending with evidence grade and replication plan.'
+  claim_ru: 'Требуемый результат: таблица силы, журнал напряжения/тока, заметки среды, фото стенда и red-team абзац о наиболее
+    вероятном обычном артефакте; полная сдача добавляет графики, source notes и statement фальсификации. В отчёте десять разделов,
+    последние — уровень доказательности и план репликации.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:178
+    quote: Force table, voltage/current log, environmental notes, photo of setup and a
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:181
+    quote: statement.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:173
+    quote: 9. Evidence grade / Уровень доказательности.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-mechanism-map
+  claim_en: 'The mechanism map routes applied high voltage to three ordinary paths (corona ionisation to EHD thrust, electrostatic
+    coupling to the lab, dielectric stress and heating) and asks whether the force survives pressure reduction: if not, an
+    air/EHD explanation; if yes, a residual claim needing replication.'
+  claim_ru: 'Карта механизмов ведёт высокое напряжение по трём обычным путям (коронная ионизация и EHD-тяга, электростатическая
+    связь со стендом, напряжение и нагрев диэлектрика) и спрашивает, выживает ли сила при снижении давления: нет — air/EHD
+    объяснение, да — residual требует репликации.'
+  type: hypothesis
+  polarity: positive
+  scope_en: A diagram of the course's own reading; no measurement.
+  scope_ru: Диаграмма собственного прочтения курса; измерений нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:71
+    quote: VAC{"Survives pressure reduction? / Выживает при снижении давления?"}
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:72
+    quote: VAC -- "no / нет" --> AIR
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-brown-patents
+  claim_en: The lab uses T.T. Brown's patents US2949550A (historical electrokinetic force claim) and US3187206A (gradient-dielectric
+    variant); students extract geometry, polarity, dielectric and force direction and compare the two.
+  claim_ru: Лаборатория использует патенты T.T. Brown US2949550A (исторический claim электрокинетической силы) и US3187206A
+    (вариант с градиентным диэлектриком); студенты извлекают геометрию, полярность, диэлектрик и направление силы и сравнивают
+    патенты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us2949550a
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:34
+    quote: Historical patent claim for electrokinetic force
+    relation: supports
+  - source: uapre-us2949550a
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:35
+    quote: Gradient-dielectric Brown variant
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-campbell-comparator
+  claim_en: The Campbell/NASA patent US6317310B1 is the conventional EHD comparator; students identify which thrust path needs
+    no gravity coupling.
+  claim_ru: Патент Campbell/NASA US6317310B1 — обычный EHD-компаратор; студенты указывают путь тяги, не требующий связи с
+    гравитацией.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us6317310b1
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:36
+    quote: Conventional asymmetric-capacitor/EHD comparator
+    relation: supports
+  - source: uapre-us6317310b1
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:36
+    quote: Identify which thrust path does not require gravity coupling
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-tajmar-2004-critical
+  claim_en: Tajmar (AIAA Journal, 2004) is used as a critical corona-wind interpretation of the Biefeld-Brown effect; students
+    list the controls needed to exclude corona wind.
+  claim_ru: Tajmar (AIAA Journal, 2004) используется как критическая интерпретация эффекта Biefeld-Brown через corona wind;
+    студенты перечисляют контроли для исключения corona wind.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-tajmar-2004-corona-wind
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:39
+    quote: Critical corona-wind interpretation
+    relation: supports
+  - source: uapre-tajmar-2004-corona-wind
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:39
+    quote: List the controls needed to exclude corona wind
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-tajmar-2024-null
+  claim_en: Tajmar, Kößling and Neunzig (2024) are used as a modern null-search boundary for electromagnetism-gravity coupling;
+    students explain why a null result constrains the exotic interpretation.
+  claim_ru: Tajmar, Kößling и Neunzig (2024) используются как современная граница null-search связи электромагнетизма и гравитации;
+    студенты объясняют, как null result ограничивает экзотическую интерпретацию.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-tajmar-2024-null-search
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:44
+    quote: Modern null-search boundary for EM/gravity coupling
+    relation: supports
+  - source: uapre-tajmar-2024-null-search
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:44
+    quote: Summarize why a null result constrains exotic interpretation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-ehd-literature
+  claim_en: 'Further papers supply ordinary-physics anchors: Bahder and Fazi (order-of-magnitude force estimates), the NASA
+    Canning/Melcher/Winet report (atmosphere versus vacuum), Ianconescu et al. (ion-wind calculation and experiment), Martins
+    and Pinheiro (two EHD corona models) and an EHD review placing Biefeld-Brown among ordinary EHD applications.'
+  claim_ru: 'Другие работы дают опору в обычной физике: Bahder и Fazi (оценки силы по порядку величины), отчёт NASA Canning/Melcher/Winet
+    (атмосфера и вакуум), Ianconescu и др. (расчёт и эксперимент ion-wind), Martins и Pinheiro (две модели corona EHD) и обзор
+    EHD, помещающий Biefeld-Brown среди обычных EHD-приложений.'
+  type: teaching
+  polarity: positive
+  scope_en: What the lab table says each work is for; the works were not opened.
+  scope_ru: Что, по таблице лаборатории, даёт каждая работа; работы не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-bahder-fazi-asymmetric-capacitor
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:37
+    quote: Reproduce order-of-magnitude force estimates
+    relation: supports
+  - source: uapre-bahder-fazi-asymmetric-capacitor
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:38
+    quote: Compare atmospheric and vacuum expectations
+    relation: supports
+  - source: uapre-bahder-fazi-asymmetric-capacitor
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:40
+    quote: Compare predicted thrust with measured thrust
+    relation: supports
+  - source: uapre-bahder-fazi-asymmetric-capacitor
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:42
+    quote: Plot thrust efficiency vs collector diameter
+    relation: supports
+  - source: uapre-bahder-fazi-asymmetric-capacitor
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:43
+    quote: Place Biefeld-Brown inside ordinary EHD applications
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-skew-to-ordinary
+  claim_en: Of the eleven works in the reading table, the course frames the patents as claims to dissect and the papers mostly
+    as ordinary-physics or critical explanations of the effect; no source is given as demonstrating anti-gravity.
+  claim_ru: Из одиннадцати работ таблицы чтения курс подаёт патенты как claims для разбора, а статьи в основном как объяснения
+    обычной физикой или критические; ни один источник не подан как доказательство антигравитации.
+  type: observation
+  polarity: positive
+  scope_en: A reading of the table as a whole.
+  scope_ru: Прочтение таблицы в целом.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:32
+    quote: Why it is used / Зачем используется
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:34
+    quote: Historical patent claim for electrokinetic force
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uaplab1-no-effect-claims
+  claim_en: The lab makes no claim about health effects or learner results; its claims concern what the experiment is designed
+    to separate. No lab status (draft or final) is stated.
+  claim_ru: Лаборатория не делает утверждений о здоровье или результатах студентов; её утверждения касаются того, что эксперимент
+    призван разделить. Статус лаборатории (черновик или финал) не указан.
+  type: observation
+  polarity: positive
+  scope_en: Absence of a claim.
+  scope_ru: Отсутствие утверждения.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md:1
+    quote: '# LAB-01 High-Voltage Asymmetric Capacitor / LAB-01 Высоковольтный асимметричный конденсатор'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22

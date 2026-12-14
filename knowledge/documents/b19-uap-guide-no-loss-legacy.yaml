@@ -1,0 +1,58 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b19-uap-guide-no-loss-legacy
+  path: courses/uap-reverse-engineering/guide/NO_LOSS.md
+  title_en: 'UAP reverse-engineering course guide: no-loss rule and the preserved previous README'
+  title_ru: 'Руководство по курсу UAP Reverse Engineering: правило «без потерь» и сохранённый прежний README'
+  genre: reference
+  topic: courses-uap-reverse-engineering
+  thesis_en: 'The course passport was built under a no-loss rule: the old README is preserved byte for byte in an archive,
+    only files were added, and a verification script is provided; the pages report the method but give no run result.'
+  thesis_ru: 'Паспорт курса сделан по правилу «без потерь»: старый README сохранён побайтно в архиве, только добавлялись файлы,
+    есть скрипт проверки; страницы описывают метод, но результата запуска не приводят.'
+  rests_on:
+  - finding: f-uapnl-owner-rule
+    relation: supports
+  - finding: f-uapnl-tag-check
+    relation: supports
+  - finding: f-uapnl-kept-nothing-lost
+    relation: supports
+  - finding: f-uapnl-commands-no-results
+    relation: qualifies
+  source_base_en: The guide's own account of its build, naming a local git tag, an archive file and a script by path; the
+    tag is local, so a reader of the clone cannot confirm the 251-file count from the page alone. The legacy page deliberately
+    repeats none of the old text.
+  source_base_ru: Собственный рассказ руководства о своей сборке, с названием локального git-тега, архивного файла и скрипта;
+    тег локальный, поэтому читатель клона не может подтвердить число 251 только по странице. Страница старого README намеренно
+    не повторяет старый текст.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/uap-reverse-engineering/guide/README.md
+    relation: related
+    note_en: These pages explain how the structure pages relate to the old README.
+    note_ru: Эти страницы объясняют, как страницы структуры соотносятся со старым README.
+    evidence: 'thematic (evidence line outside both records: courses/uap-reverse-engineering/guide/LEGACY.md:25)'
+  links_research: []
+  links_other_hubs:
+  - target: 'course: UAP Reverse Engineering course (archive/README_2026-11-19_pre-showcase.md)'
+    relation: mentions
+    note_en: The preserved old README of the course.
+    note_ru: Сохранённый старый README курса.
+  open_questions_en:
+  - Whether the verification script was run and passed; the page gives commands, not results.
+  - The base tag is local; the 251-file claim cannot be checked from a fresh clone.
+  open_questions_ru:
+  - Запускался ли скрипт проверки и прошёл ли он; страница даёт команды, а не результаты.
+  - Базовый тег локальный; утверждение о 251 файле нельзя проверить на свежем клоне.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal evidence ''courses/uap-reverse-engineering/guide/LEGACY.md:25'' lies outside this
+      and the linked record; kept as text under thematic.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

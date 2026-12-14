@@ -1,0 +1,409 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robopen-distro
+  claim_en: The document lists the ROS 2 target distro (Lyrical, Jazzy or another) as an undecided question that governs commands,
+    package versions and OS support.
+  claim_ru: Документ перечисляет целевой дистрибутив ROS 2 (Lyrical, Jazzy или другой) как нерешённый вопрос, от которого
+    зависят команды, версии пакетов и поддержка ОС.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:7
+    quote: 'Which ROS 2 distro is the course target: Lyrical, Jazzy, or another?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-hardware
+  claim_en: 'Baseline robot hardware is not fixed: the document asks what hardware is assumed and whether physical hardware
+    is required, optional or out of scope.'
+  claim_ru: 'Базовое оборудование не определено: документ спрашивает, какой робот предполагается и обязательно ли физическое
+    оборудование, опционально или вне курса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:8
+    quote: What baseline robot hardware is assumed?
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:9
+    quote: Is physical hardware required, optional, or explicitly out of scope?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-env
+  claim_en: The operating system profile, GPU expectations and use of paid ISO standards are listed as open questions.
+  claim_ru: Профиль операционной системы, ожидания по GPU и использование платных стандартов ISO перечислены как открытые
+    вопросы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:10
+    quote: What operating system profile is supported?
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:11
+    quote: Are students expected to use a GPU?
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:12
+    quote: Can the course reference paid ISO standards
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-safety-q
+  claim_en: 'Seven safety and lab questions are open: who approves the robot charter, the E-stop mechanism, speed/payload/workspace
+    limits, batteries and chargers, observer role, incident report format, and rollback rule.'
+  claim_ru: 'Открыты семь вопросов по безопасности и лабам: кто утверждает хартию робота, механизм E-stop, лимиты скорости/нагрузки/зоны,
+    батареи и зарядные устройства, роль наблюдателя, формат отчёта об инциденте и правило отката.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:16
+    quote: Who approves the minimal robot charter before a powered lab?
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:17
+    quote: What is the required E-stop mechanism
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:20
+    quote: Is there a required observer role
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:22
+    quote: What is the rollback rule after a failed hardware test?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-depth
+  claim_en: 'Content depth is undecided: how much SLAM math, package usage versus algorithm internals, whether MoveIt and
+    micro-ROS are required, how datasets are used, and whether the final project is simulation, hardware or either.'
+  claim_ru: 'Глубина содержания не определена: сколько математики SLAM, использование пакетов или внутренности алгоритмов,
+    обязательны ли MoveIt и micro-ROS, как использовать датасеты и будет ли итоговый проект в симуляции, на железе или любым
+    из путей.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:26
+    quote: How much math is expected for SLAM
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:28
+    quote: Should MoveIt/manipulation be a required topic
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:29
+    quote: Should micro-ROS be included
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:31
+    quote: Should the final project be simulation-only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-repo
+  claim_en: 'Repository questions remain open: whether the short reference TSV is expanded from sources.yaml, whether lessons
+    cite source IDs such as ROB-014, where safety templates live, and whether source IDs are kept when a remote_id is assigned.'
+  claim_ru: 'Открыты вопросы о репозитории: расширять ли короткий TSV ссылок из sources.yaml, цитировать ли в уроках ID источников
+    (например ROB-014), где хранить шаблоны безопасности и сохранять ли ID источников при назначении remote_id.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:35
+    quote: Should `knowledge/research/robotics-course-references.tsv` be expanded
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:36
+    quote: Should lesson files cite source IDs directly
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:37
+    quote: Should safety templates live under
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:38
+    quote: When `remote_id` is assigned
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-gaps
+  claim_en: 'Five research gaps are stated: hardware manuals once a kit is chosen, package versions after the distro is chosen,
+    school policy for supervision/battery/incident reporting, redistributable datasets or bags, and rubrics for safety-case
+    quality.'
+  claim_ru: 'Названы пять пробелов исследования: руководства по оборудованию после выбора комплекта, версии пакетов после
+    выбора дистрибутива, политика школы по надзору/батареям/инцидентам, переиспользуемые датасеты или bag-файлы и рубрики
+    оценки качества safety case.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:42
+    quote: Need hardware-specific manuals
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:43
+    quote: Need package-version verification
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:44
+    quote: Need school-specific policy for lab supervision
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:45
+    quote: Need sample datasets or recorded bags
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:46
+    quote: Need rubrics for evaluating safety-case quality
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robopen-owners
+  claim_en: Each blocking decision carries a suggested owner (course technical owner, course owner and lab owner, technical
+    owner, safety/legal owner); no named decision is recorded as made.
+  claim_ru: У каждого блокирующего решения указан предлагаемый владелец (технический владелец курса, владелец курса и лабы,
+    технический владелец, владелец по безопасности/праву); ни одно решение не записано как принятое.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:7
+    quote: Course technical owner
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/open-questions.md:12
+    quote: Safety/legal owner
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

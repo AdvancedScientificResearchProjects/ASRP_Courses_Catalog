@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b67-ssh-m05-incident-response
+  path: courses/security-ssh-debugging/modules/05-incident-response
+  title_en: 'Security, SSH and debugging course, module 5: incidents and postmortem (triage, containment, artifacts, blameless
+    review, checklists)'
+  title_ru: 'Курс «Безопасность, SSH и отладка», модуль 5: инциденты и postmortem (triage, containment, артефакты, blameless-разбор,
+    checklists)'
+  genre: course-fragment
+  topic: security-ssh-debugging-course
+  thesis_en: 'Module 5 (draft) of the security-ssh-debugging course teaches defensive incident response by an asset owner:
+    fast triage, low-destruction containment, artifacts collected in volatility order and kept as sensitive data, then a blameless
+    postmortem and short imperative checklists, all on the learner''s own systems. Learning outcomes are stated as intentions
+    with no assessment.'
+  thesis_ru: 'Модуль 5 (черновик) курса по безопасности, SSH и отладке учит защитному реагированию на инциденты владельцем
+    актива: быстрый triage, containment с минимальным разрушением, сбор артефактов в порядке летучести и их хранение как чувствительных
+    данных, затем blameless postmortem и короткие checklists; всё на собственных системах. Результаты обучения заявлены как
+    намерения, без оценки.'
+  rests_on:
+  - finding: f-b67-incident-l1-first-minutes
+    relation: supports
+  - finding: f-b67-incident-l1-response-cycle
+    relation: supports
+  - finding: f-b67-incident-l1-triage-questions
+    relation: supports
+  - finding: f-b67-incident-l1-hard-poweroff-tradeoff
+    relation: supports
+  - finding: f-b67-incident-l1-order-of-volatility
+    relation: supports
+  - finding: f-b67-incident-l1-safety-limits
+    relation: supports
+  - finding: f-b67-incident-l2-goal
+    relation: supports
+  - finding: f-b67-incident-l2-blameless
+    relation: supports
+  - finding: f-b67-incident-l2-facts-vs-hypotheses
+    relation: supports
+  - finding: f-b67-incident-l2-external-frame
+    relation: supports
+  - finding: f-b67-incident-l2-safety-limits
+    relation: supports
+  - finding: f-b67-incident-module-outcome-claim
+    relation: supports
+  source_base_en: Own teaching text in Russian (two lessons plus generic module files). Five register codes are cited, in
+    lesson 1 as links to the course reference register and in lesson 2 as bare codes (REF-001 NIST SP 800-82, REF-003 OpenSSH,
+    REF-005 CISA, REF-007 strace, REF-008 coredumpctl). The register supplies bodies and URLs, but the works were not opened;
+    retellings of CISA and NIST are not checked against them. The order of volatility, blameless postmortem and 5-whys practices
+    are taught with no named source. No health claim, no price, no personal data; the only result claims are stated learning
+    outcomes.
+  source_base_ru: 'Собственный учебный текст на русском (два урока и общие файлы модуля). Указаны пять кодов реестра: в уроке
+    1 ссылками на реестр ссылок курса, в уроке 2 голыми кодами (REF-001 NIST SP 800-82, REF-003 OpenSSH, REF-005 CISA, REF-007
+    strace, REF-008 coredumpctl). Реестр даёт органы и URL, но работы не открывались; пересказы CISA и NIST не сверены с ними.
+    Порядок летучести, blameless postmortem и «5 почему» преподаются без названного источника. Утверждений о здоровье, цен
+    и персональных данных нет; единственные утверждения о результатах — заявленные цели обучения.'
+  author_en: null
+  series:
+    id: security-ssh-debugging-course-modules
+    part: 5
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded
+    relation: continues
+    note_en: Artifact collection uses the strace and coredumpctl tools taught in module 3, with the same sensitivity warnings.
+    note_ru: Сбор артефактов использует инструменты strace и coredumpctl из модуля 3 с теми же предупреждениями о чувствительности.
+    evidence: thematic
+  - document: courses/security-ssh-debugging/modules/04-firmware-secrets-updates
+    relation: related
+    note_en: Secrets leaking through traces and dumps (module 4 lesson 1) is the reason these artifacts are handled as sensitive
+      here.
+    note_ru: Утечка секретов через трассировки и дампы (урок 1 модуля 4) — причина, по которой здесь эти артефакты считаются
+      чувствительными.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging (asrp.security-ssh-debugging-course)'
+    relation: part_of
+    note_en: Module 5 of the security, SSH and debugging course.
+    note_ru: Модуль 5 курса по безопасности, SSH и отладке.
+  open_questions_en:
+  - 'Module and lessons are draft: when will they be reviewed or published?'
+  - Do the CISA and NIST retellings match those documents? The works were not opened.
+  - Which source carries the order-of-volatility and blameless-postmortem practices? None is named.
+  open_questions_ru:
+  - 'Модуль и уроки в статусе draft: когда их проверят или опубликуют?'
+  - Совпадают ли пересказы CISA и NIST с этими документами? Работы не открывались.
+  - Какой источник несёт практики порядка летучести и blameless postmortem? Источник не назван.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

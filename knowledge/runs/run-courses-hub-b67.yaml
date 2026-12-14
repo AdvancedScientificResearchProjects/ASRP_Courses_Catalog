@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b67
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/lesson.yaml
+  sha256: null
+- path: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded
+  sha256: null
+- path: courses/security-ssh-debugging/modules/04-firmware-secrets-updates
+  sha256: null
+- path: courses/security-ssh-debugging/modules/05-incident-response
+  sha256: null
+outputs:
+- path: knowledge/findings/b67-ssh-bastion-descriptor.yaml
+  sha256: null
+- path: knowledge/findings/b67-ssh-m03-debugging.yaml
+  sha256: null
+- path: knowledge/findings/b67-ssh-m04-firmware.yaml
+  sha256: null
+- path: knowledge/findings/b67-ssh-m05-incident.yaml
+  sha256: null
+counts:
+  findings: 100
+notes: Writer run; the model is not recorded in `origin`.

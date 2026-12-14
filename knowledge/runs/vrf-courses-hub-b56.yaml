@@ -1,0 +1,92 @@
+run_id: vrf-courses-hub-b56
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/microelectronics/README.md, course.yaml and arcanum.yaml
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  failed_ids:
+  - f-me56-pass-description
+  promoted_core: 0
+- path: courses/microelectronics/guide/COURSE_MAP.md and MODULES.md, FIGURES.md, guide README
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/guide/EVIDENCE.md and SOURCES.md
+  findings_checked: 41
+  passed: 40
+  failed: 1
+  failed_ids:
+  - f-me56-ev-brief-is-package
+  promoted_core: 0
+- path: courses/microelectronics/guide/SAFETY.md
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/guide/OPEN.md
+  findings_checked: 7
+  passed: 6
+  failed: 1
+  failed_ids:
+  - f-me56-open-next-pass
+  promoted_core: 0
+- path: courses/microelectronics/guide/NO_LOSS.md
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  promoted_core: 0
+notes: 'All 113 findings read against the files in context; every quote verbatim at its locator (quote_check: 0 quote errors;
+  the only messages are links_internal paths of the document records, which are repo paths not yet assembled). 110 pass, 3
+  fail. Passed own-text findings set to proven (the document says this; 34), study-text passes stay stated (76). Failures:
+  f-me56-pass-description (claims the lesson map is narrower and memory is only the RS flip-flop; no text says so), f-me56-open-next-pass
+  (''none of this is written yet'' is an inference, not in the page), f-me56-ev-brief-is-package (the clause ''not lesson
+  content that exists'' goes beyond ''not a lesson''). The document record document-b56-microelectronics-passport lists f-me56-pass-description
+  in rests_on (relation qualifies); the writer or coordinator should drop it; document records not edited. Weak-evidence notes
+  on passes: f-me56-pass-draft-status quotes only course.yaml:9-10 but the extra counts (15 of 15 module/lesson yaml files
+  status draft, README never says draft) were checked in the repository and are true; f-me56-pass-unpublished is true for
+  5 module + 10 lesson yaml plus course.yaml, while README.md:53 says ''all 15 course.yaml/module.yaml/lesson.yaml files'',
+  which is a miscount in the course page (16 files), not recorded as a finding; f-me56-ev-brief-digital-abstraction drops
+  the word ''only'' of the brief; f-me56-saf-lessons-unchecked and f-me56-map-practice-attached state what the page does not
+  show, which is accurate for the page; lesson line counts and reference ids per lesson (COURSE_MAP.md:45-54) and the 14 hard
+  checks (NO_LOSS.md table) agree with the findings; the source-map caution rows map correctly to titles. Several study-text
+  findings retell guide pages that quote repository files; the quotes are the guide''s words, files behind them were not opened.
+  Even-handed reading: the guide pages state their limits plainly (audience, level, prerequisites, evidence class not stated;
+  nothing published; research brief is a proposal), and the findings record these as faithfully as the rules and source lists.
+  The course claims no effect on health, abilities or results; it is a draft, unpublished electronics course with a low-voltage
+  boundary. No prices, student data, e-mail, phone or private names recorded (the README credits line names the founder; no
+  finding does; the platform course id is not recorded). Core candidates not promoted (K12 needs falsifiability fields): f-me56-pass-goal,
+  f-me56-pass-draft-status, f-me56-pass-unpublished, f-me56-pass-boundary-lowvoltage, f-me56-pass-source-policy, f-me56-pass-not-stated,
+  f-me56-ev-brief-digital-abstraction, f-me56-open-not-stated.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- &id001
+  path: knowledge/findings/b56-microelectronics-passport.yaml
+  sha256: n/a
+- &id002
+  path: knowledge/findings/b56-microelectronics-course-map-modules.yaml
+  sha256: n/a
+- &id003
+  path: knowledge/findings/b56-microelectronics-evidence-sources.yaml
+  sha256: n/a
+- &id004
+  path: knowledge/findings/b56-microelectronics-safety.yaml
+  sha256: n/a
+- &id005
+  path: knowledge/findings/b56-microelectronics-open.yaml
+  sha256: n/a
+- &id006
+  path: knowledge/findings/b56-microelectronics-no-loss.yaml
+  sha256: n/a
+outputs:
+- *id001
+- *id002
+- *id003
+- *id004
+- *id005
+- *id006

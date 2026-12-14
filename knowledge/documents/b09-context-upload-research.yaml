@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-context-upload-research
+  path: docs/reviews/2026-09-07-context-upload-research.md
+  title_en: 'Research review: can course context documents be uploaded to the platform?'
+  title_ru: 'Ресерч: можно ли загрузить документы контекста курса на платформу?'
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: The platform already has a document entity and a generic CLI registry for it, but no link from a document to
+    a lesson or module and no relative-link rewriting, so the three context blocks cannot be cut from lesson bodies yet; what
+    is missing is wiring, not capability. The review was stopped by budget and marks what it did not check.
+  thesis_ru: На платформе уже есть сущность документа и общий реестр в CLI, но нет связи документа с уроком или модулем и
+    нет переписывания относительных ссылок, поэтому три блока контекста пока нельзя вырезать из тел уроков; не хватает обвязки,
+    а не возможности. Обзор остановлен по бюджету и помечает непроверенное.
+  rests_on:
+  - finding: f-ctxup-no-lesson-module-link
+    relation: supports
+  - finding: f-ctxup-no-link-rewriting
+    relation: supports
+  - finding: f-ctxup-relative-links-404
+    relation: supports
+  - finding: f-ctxup-cannot-cut-blocks-now
+    relation: supports
+  - finding: f-ctxup-cli-registry-has-documents
+    relation: supports
+  - finding: f-ctxup-revised-conclusion
+    relation: qualifies
+  - finding: f-ctxup-stopped-by-budget
+    relation: qualifies
+  - finding: f-ctxup-not-closed
+    relation: qualifies
+  source_base_en: 'The author''s own reading of platform code, cited by file and line (about 60 locators), and of the hub''s
+    owner-notes file. It states one limit openly: it was stopped by budget with sections unfilled. It names no study and makes
+    no claim about health, abilities or results of any course; it contains no prices or student data. It does not state the
+    draft status of any course.'
+  source_base_ru: 'Собственное чтение кода платформы со ссылками на файлы и строки (около 60 ссылок) и файла замечаний владельца
+    в хабе. Одно ограничение названо прямо: остановлено по бюджету, разделы не заполнены. Исследований не называет, утверждений
+    о здоровье, способностях или результатах курсов не делает; цен и данных студентов нет. Статус черновика курсов не описывает.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/OWNER_NOTES_RECONCILIATION.md
+    relation: cites
+    note_en: The review answers owner notes N-4, N-7, N-8 and N-12 of this reconciliation.
+    note_ru: Обзор отвечает на замечания владельца N-4, N-7, N-8 и N-12 из этого документа.
+    evidence: docs/reviews/2026-09-07-context-upload-research.md:5
+  - document: docs/reviews/2026-09-07-copyright-audit.md
+    relation: related
+    note_en: Same date and same hub review series; the PDF size limit ties to the copyright finding on extrasensory.
+    note_ru: Та же дата и та же серия обзоров хаба; лимит на PDF связан с находкой аудита о копирайте extrasensory.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: extrasensory'
+    relation: mentions
+    note_en: Its 447 MB of PDFs are said not to fit the platform upload limit.
+    note_ru: Сказано, что его 447 МБ PDF не проходят в лимит загрузки платформы.
+  open_questions_en:
+  - Do the line references to the platform code (schema, controllers, markdown pipeline) still hold in the current platform
+    repository?
+  - Is there a "course context" concept on the platform distinct from documents, and what is the thread schema? The text marks
+    both as not checked.
+  - Were the three blocks (context table, provenance footer, required-sources table) later moved to lesson YAML as proposed?
+  open_questions_ru:
+  - Верны ли ещё ссылки на строки кода платформы (схема, контроллеры, конвейер markdown) в текущем репозитории платформы?
+  - Есть ли на платформе понятие «контекст курса», отличное от documents, и какова схема threads? Текст помечает оба вопроса
+    как непроверенные.
+  - Были ли три блока (таблица контекста, футер провенанса, таблица обязательных источников) позже перенесены в YAML урока,
+    как предложено?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09

@@ -1,0 +1,61 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cp-m2l2-can-rs485
+  path: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Lesson 2.2: CAN, CAN FD, RS-485 - arbitration, termination and faults'
+  title_ru: 'Урок 2.2: CAN, CAN FD, RS-485 — arbitration, termination и faults'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: A bus lesson that explains CAN's bitwise arbitration, 120 Ohm termination checked as 60 Ohm, and the error counters,
+    and has the learner provoke and observe a termination fault on a bench.
+  thesis_ru: 'Урок о шинах: побитовый арбитраж CAN, терминация 120 Ω с проверкой на 60 Ω и счётчики ошибок; ученик вызывает
+    и наблюдает отказ терминации на стенде.'
+  rests_on:
+  - finding: f-b45-cp-m2-l2-can-rs485-goal
+    relation: supports
+  - finding: f-b45-cp-m2-l2-can-rs485-termination-60
+    relation: supports
+  - finding: f-b45-cp-m2-l2-can-rs485-fault-counters
+    relation: supports
+  - finding: f-b45-cp-m2-l2-can-rs485-outcome-claim
+    relation: supports
+  - finding: f-b45-cp-m2-l2-can-rs485-status-draft
+    relation: supports
+  source_base_en: A lesson of the course, in Russian, written by the course authors as teaching text. It cites the course's
+    own reference list by ID (REF-0xx) for named standards and tools; most technical statements (numbers, rules of thumb,
+    diagnoses) carry no citation and rest on general engineering knowledge. No study, learner data or measured result appears;
+    the practice asks the learner to observe and record and gives no outcome.
+  source_base_ru: Урок курса на русском языке, написанный авторами курса как учебный текст. Для стандартов и инструментов
+    он ссылается на список источников курса по ID (REF-0xx); большая часть технических утверждений (числа, практические правила,
+    диагнозы) без ссылок и опирается на общие инженерные знания. Исследований, данных учеников и измеренных результатов нет;
+    практика просит наблюдать и записывать и результата не даёт.
+  links_internal:
+  - document: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug
+    relation: continues
+    note_en: The lesson contrasts CAN and RS-485 with UART/SPI 'from the previous lesson'.
+    note_ru: Урок противопоставляет CAN и RS-485 UART/SPI «из прошлого урока».
+    evidence: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:6
+  links_research: []
+  links_other_hubs:
+  - target: 'course: communication-protocols'
+    relation: part_of
+    note_en: Lesson of the course; status draft.
+    note_ru: Урок курса; статус draft.
+  open_questions_en:
+  - The 'CSMA/CD' label for CAN arbitration should be checked against the standard (CSMA/CR is the usual name).
+  - The practice gives no measured values; are example resistance and error counts recorded anywhere?
+  open_questions_ru:
+  - Название «CSMA/CD» для арбитража CAN нужно сверить со стандартом (обычно — CSMA/CR).
+  - Практика не приводит измеренных значений; записаны ли где-то примеры сопротивления и счётчиков ошибок?
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  origin: agent:2026-12-13:run-courses-hub-b45

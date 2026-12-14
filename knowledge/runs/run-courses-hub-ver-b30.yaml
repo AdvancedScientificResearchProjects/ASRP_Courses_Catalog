@@ -1,0 +1,53 @@
+run_id: run-courses-hub-ver-b30
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/02-subsystem-hypotheses-structure-propulsion-control-power-comms/content.md
+  findings_checked: 41
+  passed: 41
+  failed: 0
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/05-materials-signatures/lessons/01-nde-microscopy-spectroscopy-i-isotope-claims/content.md
+  findings_checked: 34
+  passed: 33
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-uapm5l1-aaro-chain-inconsistency
+- path: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md (module overview, README, module.yaml)
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b30 (UAP course, module 04 lesson 02, module 05 lesson 01 and overview). All 136 quotes stand at their locators
+  (quote_check: 0 quote errors; 9 links_internal targets are documents of other batches, not yet merged). Each quote read
+  in context. Own-text findings that pass are set to proven = the document says this; no outside check of the physics, chemistry
+  or patent facts. Study-text stay stated. Fidelity: draft status, learning goals, frame (no extraterrestrial origin claimed),
+  one-number spine, null results (EHD vacuum, EmDrive, Kozyrev, AARO alloy) and limits the lesson states about them are recorded
+  faithfully; unsupported items (secrecy-order figure without publisher, pre-registration, detection limits) are flagged by
+  the writer. Not recorded by the writer: the lesson 04-02 gives different Mc-290 half-lives in lines 34 and 124 (see note
+  on f-uapm4l2-e115-halflife). Patent URLs in sources were built from printed numbers and not opened (resolution probable).
+  No personal data, prices, student data or contract terms found; Lazar and patent inventors are public named subjects of
+  the lesson text. No health or ability effect claims in these files. Document records stay semantic pending for the assembler;
+  core candidates not promoted. Failed reasons — f-uapm5l1-aaro-chain-inconsistency: The two statements concern different
+  chains: line 111 calls the AARO sample well-chained, line 119 says the link from Lazar to that sample is unclear. The text
+  itself shows no contradiction, so type internal-inconsistency is not supported.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b30-uap-m04-l02-subsystem-hypotheses.yaml
+  sha256: n/a
+- path: knowledge/findings/b30-uap-m05-l01-nde-isotope-claims.yaml
+  sha256: n/a
+- path: knowledge/findings/b30-uap-m05-materials-signatures-module.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b30-uap-m04-l02-subsystem-hypotheses.yaml
+  sha256: n/a
+- path: knowledge/findings/b30-uap-m05-l01-nde-isotope-claims.yaml
+  sha256: n/a
+- path: knowledge/findings/b30-uap-m05-materials-signatures-module.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

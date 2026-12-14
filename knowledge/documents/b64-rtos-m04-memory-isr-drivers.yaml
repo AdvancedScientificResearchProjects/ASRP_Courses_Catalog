@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  author_en: null
+  series:
+    id: rtos-embedded-os-course-modules
+    part: 4
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b64
+  links_research: []
+  genre: course-fragment
+  topic: rtos-embedded-os-course
+  path: courses/rtos-embedded-os/modules/04-memory-isr-drivers
+  title_en: 'RTOS course, module 4: memory, ISR and drivers (static allocation, stacks, heap policy, deferred work)'
+  title_ru: 'Курс «RTOS», модуль 4: память, ISR и драйверы (статическое выделение, стеки, heap policy, отложенная обработка)'
+  thesis_en: 'Module 4 (draft) teaches that memory and interrupts are architectural decisions in an RTOS: prefer static allocation
+    and fixed pools, budget stacks by measurement, keep ISRs minimal and move work to tasks. Ability outcomes are stated as
+    intentions only.'
+  thesis_ru: 'Модуль 4 (черновик) учит, что память и прерывания в RTOS — архитектурные решения: предпочитать статику и пулы
+    фиксированных блоков, считать стеки по измерению, держать ISR минимальными и переносить работу в задачи. Результаты-умения
+    заявлены лишь как намерения.'
+  rests_on:
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l1-goal
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l1-static-guarantees
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l1-heap-three-problems
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l1-industry-practice
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l1-hook-not-guarantee
+    relation: qualifies
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l2-isr-short
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l2-nvic-priority
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l2-deferred-patterns
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l2-isr-microseconds
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-l2-silent-corruption
+    relation: qualifies
+  - finding: f-b64-rtos-m04-memory-isr-drivers-outcome-claim
+    relation: supports
+  - finding: f-b64-rtos-m04-memory-isr-drivers-draft
+    relation: qualifies
+  source_base_en: Own teaching text in Russian (two lessons plus generic module files). Explicit reference-register codes
+    REF-001 to REF-003 (kernel documentation) and REF-008 (SystemView) stand next to many statements; the works were not opened.
+    Industry practice and "industry guidelines" for critical code are invoked without naming any guideline, and several figures
+    (ISR in single microseconds) have no source. No health claim, no price, no personal data; result claims are only stated
+    learning outcomes.
+  source_base_ru: Собственный учебный текст на русском (два урока и общие файлы модуля). Явные коды реестра REF-001–REF-003
+    (документация ядер) и REF-008 (SystemView) стоят рядом со многими утверждениями; работы не открывались. Практика индустрии
+    и «отраслевые гайдлайны» для критичного кода упомянуты без названий, ряд цифр (ISR в единицы микросекунд) без источника.
+    Утверждений о здоровье, цен и персональных данных нет; утверждения о результатах — только заявленные цели обучения.
+  links_internal:
+  - document: courses/rtos-embedded-os/modules/03-sync-priority-inversion
+    relation: continues
+    note_en: Reuses the FromISR and queue patterns introduced in module 3.
+    note_ru: Использует паттерны FromISR и очередей, введённые в модуле 3.
+    evidence: thematic
+  - document: courses/rtos-embedded-os/modules/05-rtos-products-verification
+    relation: related
+    note_en: Module 5 continues with product comparison and verification of timing claims.
+    note_ru: Модуль 5 продолжает сравнением продуктов и проверкой тайминговых утверждений.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Module 4 of the RTOS and embedded OS course.
+    note_ru: Модуль 4 курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - 'The module and both lessons are still draft: when will they be reviewed or published?'
+  - Which industry guidelines does lesson 1 mean when it says dynamic memory after initialisation is forbidden for critical
+    code?
+  - Do the FreeRTOS and Zephyr documents say what the lessons attribute to them? The works were not opened.
+  open_questions_ru:
+  - 'Модуль и оба урока всё ещё черновики: когда они будут проверены или опубликованы?'
+  - Какие отраслевые гайдлайны имеет в виду урок 1, говоря о запрете динамической памяти после инициализации для критичного
+    кода?
+  - Говорят ли документации FreeRTOS и Zephyr то, что им приписывают уроки? Работы не открывались.
+  id: d-b64-rtos-m04-memory-isr-drivers

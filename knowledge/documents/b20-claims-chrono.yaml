@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b20-claims-chrono
+  title_en: 'Claims registry: time/chronology (Chernobrov vertical slice)'
+  title_ru: 'Реестр утверждений: время и хронология (срез Чернобров)'
+  genre: reference
+  topic: uap-reverse-engineering-course
+  thesis_en: 'A graded claim registry for the time-machine thread of the UAP course: the Kosmopoisk time-rate claim is graded
+    D testimony and untestable with current data, a null (no effect above apparatus drift) is graded B, and a patent application
+    counts only as a claim. Marked a seed, to be expanded.'
+  thesis_ru: 'Реестр утверждений с оценками по теме «машины времени» курса UAP: заявление Космопоиска о скорости времени оценено
+    как свидетельство D и непроверяемо текущими данными, ноль (эффекта выше дрейфа аппарата нет) оценён B, а заявка на патент
+    считается лишь утверждением. Помечен как зерно, подлежащее расширению.'
+  rests_on:
+  - finding: f-chrono-0001-grade-d
+    relation: supports
+  - finding: f-chrono-0001-untestable
+    relation: supports
+  - finding: f-chrono-0001-kill
+    relation: supports
+  - finding: f-chrono-0010-null
+    relation: supports
+  - finding: f-chrono-0010-bound-note
+    relation: qualifies
+  - finding: f-chrono-0010-inconsistency
+    relation: undermines
+  - finding: f-chrono-0030-claim-not-device
+    relation: supports
+  - finding: f-chrono-seed-status
+    relation: qualifies
+  source_base_en: An internal graded registry. The time-rate claim rests on the claimants' self-reports (grade D) and on archive
+    and publication sources that are named but not enumerated; the null claim rests on absence of reproduction, with no study
+    named; the general-relativity claim names two authors without titles. Grades are the registry's own. No effect on health
+    or abilities is claimed.
+  source_base_ru: Внутренний реестр с оценками. Заявление о скорости времени опирается на самоотчёты заявителей (D) и на источники
+    архива и публикаций, названные, но не перечисленные; ноль опирается на отсутствие воспроизведения, исследование не названо;
+    утверждение об ОТО называет двух авторов без заглавий. Оценки собственные реестра. Заявлений о здоровье и способностях
+    нет.
+  links_internal:
+  - document: courses/uap-reverse-engineering/knowledge/claims/gov.yaml
+    relation: related
+    note_en: Sibling claims registry with the same grading scheme.
+    note_ru: Соседний реестр утверждений с той же схемой оценок.
+    evidence: thematic
+  - document: courses/uap-reverse-engineering/knowledge/case-studies/chernobrov-kosmopoisk-chronal.md
+    relation: related
+    note_en: Case study on the same Kosmopoisk thread; not named in the file.
+    note_ru: Кейс по той же линии Космопоиска; в файле не назван.
+    evidence: thematic
+  links_research:
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    note_en: The study records the Chernobrov track as claims without validation; the registry likewise grades the claim D
+      and untestable.
+    note_ru: Исследование фиксирует трек Черноброва как утверждения без подтверждения; реестр так же оценивает заявление как
+      D и непроверяемое.
+  - target: qtdsa:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: Another ASRP study on measuring time deviation with clocks; no textual link.
+    note_ru: Другое исследование ASRP об измерении отклонения времени часами; текстовой связи нет.
+  links_other_hubs:
+  - target: 'patent: RU2003110067A'
+    relation: mentions
+    note_en: Cited as a patent application (claim, not device).
+    note_ru: Названа как заявка на патент (заявление, не устройство).
+  open_questions_en:
+  - Which Kosmopoisk publications are the primary sources (marked TODO)?
+  - Is the null (grade B) backed by any named controlled run, or only by absence of reports?
+  open_questions_ru:
+  - Какие публикации Космопоиска первичные источники (помечено TODO)?
+  - Подкреплён ли ноль (оценка B) названным контролируемым прогоном или лишь отсутствием отчётов?
+  path: courses/uap-reverse-engineering/knowledge/claims/chrono.yaml
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b20

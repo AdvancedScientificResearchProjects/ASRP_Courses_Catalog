@@ -1,0 +1,237 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robmod-structure
+  claim_en: 'The published structure lists five modules with two lessons each: system model, kinematics and control, sensing
+    and perception, ROS 2 and simulation, SLAM/planning/safety.'
+  claim_ru: 'Публикуемая структура содержит пять модулей по два урока: системная модель, кинематика и управление, сенсоры
+    и perception, ROS 2 и симуляция, SLAM/планирование/safety.'
+  type: observation
+  polarity: positive
+  scope_en: The folders of all five modules and their ten lesson folders exist in the repository.
+  scope_ru: Папки всех пяти модулей и десяти уроков существуют в репозитории.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/README.md:3
+    quote: Публикуемая структура курса `Робототехника`.
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/README.md:7
+    quote: '| 1 | [Системная модель робота](01-robot-system-model/) | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/README.md:11
+    quote: '| 5 | [SLAM, planning и safety](05-slam-planning-safety/) | 2 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robmod-m1-lessons
+  claim_en: 'Module 1 lists two lessons: mechanics, electronics, compute and the software stack; and safety envelope, modes
+    and a minimal robot charter.'
+  claim_ru: 'Модуль 1 содержит два урока: механика, электроника, compute и software stack; а также safety envelope, режимы
+    и минимальная хартия робота.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/README.md:3
+    quote: Модуль 1 курса `Робототехника`.
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/README.md:7
+    quote: Механика, электроника, compute и software stack
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/README.md:8
+    quote: Safety envelope, modes и минимальный robot charter
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robmod-m1-goal
+  claim_en: The module 1 goal is to give the learner a working map of the topic, basic terminology and verifiable practical
+    actions for the next stage.
+  claim_ru: Цель модуля 1 — дать ученику рабочую карту темы, базовую терминологию и проверяемые практические действия для
+    следующего этапа.
+  type: definition
+  polarity: positive
+  scope_en: The goal text does not mention robots, sensors or ROS; it is generic and appears template-like.
+  scope_ru: Текст цели не упоминает роботов, сенсоры или ROS; он общий и похож на шаблон.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robmod-m1-result
+  claim_en: 'The stated result: after the module the learner can explain the topic''s key limits, perform a minimal practice
+    and record the result in an engineering or research journal.'
+  claim_ru: 'Заявленный результат: после модуля ученик умеет объяснить ключевые ограничения темы, выполнить минимальную практику
+    и зафиксировать результат в инженерном/исследовательском журнале.'
+  type: definition
+  polarity: positive
+  scope_en: A learning-outcome statement; no measurement of outcomes is described.
+  scope_ru: Формулировка учебного результата; измерение результатов не описано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/content.md:11
+    quote: зафиксировать результат в инженерном/исследовательском журнале
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robmod-m1-sources
+  claim_en: 'Source guidance: use knowledge/source-materials for the authorial and media frame and knowledge/research for
+    verifiable publications, standards and documentation.'
+  claim_ru: 'Указание по источникам: использовать knowledge/source-materials для авторской и медийной рамки и knowledge/research
+    для проверяемых публикаций, стандартов и документации.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

@@ -1,0 +1,564 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-m1-lesson-1-status-draft
+  claim_en: The lesson metadata marks lesson 1 as draft and active, although its content file holds a full text (explanation,
+    practice, safety, outcome).
+  claim_ru: Метаданные урока 1 помечают его как draft и active, хотя файл содержания хранит полный текст (разбор, практика,
+    безопасность, итог).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-realtime-def
+  claim_en: A real-time system is defined not as a 'fast' one but as one whose correctness depends on when the result arrives;
+    a missed deadline is an error even if the computation is correct.
+  claim_ru: Real-time система определена не как «быстрая», а как система, корректность которой зависит от момента получения
+    результата; пропущенный дедлайн - ошибка, даже если вычисление верное.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:5
+    quote: Real-time система — это не «быстрая» система, а система, корректность которой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-hard-soft-firm
+  claim_en: Hard real-time treats a missed deadline as system failure (ABS brakes, engine control, current protection); soft
+    tolerates rare lateness (video, audio, telemetry); firm discards a late result without catastrophe. The boundary is the
+    cost of a miss, set by the engineer, not the hardness of the hardware.
+  claim_ru: Hard real-time считает пропуск дедлайна отказом системы (тормоза ABS, управление двигателем, токовая защита);
+    soft терпит редкие опоздания (видео, аудио, телеметрия); firm выбрасывает запоздавший результат без катастрофы. Граница
+    - цена пропуска, её задаёт инженер, а не «жёсткость железа».
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:16
+    quote: '**Hard vs soft real-time.** В hard real-time пропуск дедлайна считается отказом'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-liu-layland
+  claim_en: The lesson says classical scheduling theory, on which the course stands, was formulated for hard real-time environments
+    (Liu and Layland, rate-monotonic, REF-004) and assumes all deadlines are always met, not on average.
+  claim_ru: Урок говорит, что классическая теория планирования, на которой стоит курс, формулировалась для hard-real-time
+    окружения (Liu и Layland, rate-monotonic, REF-004) и предполагает, что все дедлайны выполняются всегда, а не в среднем.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:24
+    quote: формулировалась именно для hard-real-time окружения (Liu and Layland,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-latency-decomp
+  claim_en: Latency is the interval from an event to completion of the reaction; it is split into interrupt latency, ISR time,
+    scheduling latency and task execution time.
+  claim_ru: Latency - интервал от события до завершения реакции; раскладывается на interrupt latency, время ISR, scheduling
+    latency и время исполнения задачи.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:30
+    quote: 'составляющие: interrupt latency (время до входа в ISR), время самого ISR,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-bounded-overhead
+  claim_en: The lesson says kernels such as FreeRTOS and Zephyr and the CMSIS-RTOS2 abstraction are designed so that context-switch
+    and interrupt overhead is bounded from above, citing REF-001 to REF-003.
+  claim_ru: Урок говорит, что ядра вроде FreeRTOS, Zephyr и абстракция CMSIS-RTOS2 проектируются так, чтобы накладные расходы
+    переключения контекста и прерываний были ограничены сверху, со ссылкой на REF-001-REF-003.
+  type: review-statement
+  polarity: positive
+  scope_en: The lesson gives no version, board or configuration for this statement; the course's own cautions say behaviour
+    depends on kernel version.
+  scope_ru: Урок не указывает версию, плату или конфигурацию; собственные предостережения курса говорят, что поведение зависит
+    от версии ядра.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:35
+    quote: прерываний были ограничены сверху (REF-001, REF-002, REF-003).
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:35
+    quote: прерываний были ограничены сверху (REF-001, REF-002, REF-003).
+    relation: supports
+  - source: b64-ref003
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:35
+    quote: прерываний были ограничены сверху (REF-001, REF-002, REF-003).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-worst-case
+  claim_en: Jitter is the spread of latency from run to run; for real-time systems the worst-case latency and maximum jitter
+    matter, not the mean, because the mean hides the tails that break deadlines.
+  claim_ru: Jitter - разброс latency от запуска к запуску; для real-time важны worst-case latency и максимальный jitter, а
+    не среднее, потому что среднее скрывает хвосты, которые ломают дедлайны.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:40
+    quote: средняя, а **худшая** (worst-case) латентность и максимальный jitter. Среднее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-guarantee-principle
+  claim_en: 'Main principle: a real-time guarantee is a statement about an upper bound confirmed by measurement and/or analysis,
+    not by ''it usually makes it''; requirements must be numbers (the example gives ''<= 2 ms in 99.9% of cases and <= 5 ms
+    always'').'
+  claim_ru: 'Главный принцип: real-time гарантия - утверждение о верхней границе, подтверждённое измерением и/или анализом,
+    а не наблюдением «обычно успевает»; требования формулируются числами (пример: «реакция ≤ 2 мс в 99.9% случаев и ≤ 5 мс
+    всегда»).'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:43
+    quote: '**Главный принцип.** Real-time гарантия — это утверждение о верхней границе'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-practice
+  claim_en: 'Practice: measure latency and jitter on a training board or simulator with a 1 kHz timer source, a GPIO toggle
+    seen on a logic analyzer or oscilloscope, at least 1000 events, and a log of min, median, max, p99 and jitter = max -
+    min.'
+  claim_ru: 'Практика: измерить latency и jitter на учебной плате или симуляторе с таймером 1 кГц, переключением GPIO на логическом
+    анализаторе или осциллографе, не менее 1000 срабатываний и журналом min, median, max, p99 и jitter = max - min.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:56
+    quote: 3. Запишите минимум 1000 срабатываний. Для каждого измерьте задержку от события
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-trace-alt
+  claim_en: As an alternative without an oscilloscope the lesson suggests kernel tracing (SEGGER SystemView, REF-008) or the
+    Cortex-M cycle counter (DWT CYCCNT).
+  claim_ru: 'Альтернатива без осциллографа: трассировка ядра (SEGGER SystemView, REF-008) или счётчик циклов Cortex-M (DWT
+    CYCCNT).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref008
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:61
+    quote: 'SystemView, REF-008) либо счётчик циклов CPU (DWT CYCCNT на Cortex-M):'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-load-three-notes
+  claim_en: 'After adding a lower-priority load task the student writes three notes: an observation (how max and jitter changed),
+    a limitation of the measurement, and a next question.'
+  claim_ru: 'После добавления менее приоритетной нагрузочной задачи ученик записывает три вывода: наблюдение (как изменились
+    max и jitter), ограничение измерения и следующий вопрос.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:66
+    quote: '- **наблюдение**: как изменились `max` и `jitter` под нагрузкой;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-safety-boards
+  claim_en: 'Safety section: do all measurements on a training board or simulator and do not change timing, interrupt priorities
+    or task periods on a production device without a rollback plan and approval.'
+  claim_ru: 'Раздел безопасности: все замеры делать на учебной плате или симуляторе и не менять тайминги, приоритеты прерываний
+    и периоды задач на production-устройстве без плана отката и согласования.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:76
+    quote: Все замеры выполняйте на учебной плате или симуляторе. Не меняйте тайминги,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-m1-lesson-1-outcome
+  claim_en: 'Stated outcome: after the lesson the student can tell hard, soft and firm real-time apart, decompose latency,
+    distinguish latency from jitter, keep a measurement log on a training board and classify requirements by numbers.'
+  claim_ru: 'Заявленный итог: после урока ученик умеет различать hard, soft и firm real-time, раскладывать latency, отличать
+    latency от jitter, вести журнал измерений на учебной плате и классифицировать требования числами.'
+  type: teaching
+  polarity: positive
+  scope_en: Intended outcome; no data on learners or assessment.
+  scope_ru: Намеченный итог; данных об учениках и оценивании нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/modules/01-real-time-model/lessons/01-hard-soft-real-time-latency-i-jitter/content.md:83
+    quote: 'После урока ученик умеет: различать hard/soft (и firm) real-time по цене'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

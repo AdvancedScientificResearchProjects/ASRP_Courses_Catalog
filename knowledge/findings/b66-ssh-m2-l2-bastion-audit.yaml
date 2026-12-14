@@ -1,0 +1,510 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-m2l2-goal
+  claim_en: 'Stated goal: build an access chain through a bastion (jump host), use port forwarding without holes in the perimeter
+    and make sessions auditable, so that it can later be seen who entered where and when.'
+  claim_ru: 'Заявленная цель: построить цепочку доступа через bastion (jump host), пользоваться форвардингом без дыр в периметре
+    и сделать сессии аудируемыми, чтобы потом было видно, кто, когда и куда заходил.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:5
+    quote: стоит один входной хост — bastion (jump host), через который проходят все сессии.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:5
+    quote: чтобы потом было видно, кто, когда и куда заходил.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-draft-unknown
+  claim_en: 'The lesson.yaml of this lesson is not in this batch; the draft status of the lesson is known only from module.yaml
+    of module 2 (status: draft for the module), so a lesson-level status is not recorded here.'
+  claim_ru: 'lesson.yaml этого урока не входит в батч; статус draft известен лишь из module.yaml модуля 2 (status: draft для
+    модуля), поэтому статус на уровне урока здесь не записан.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Premise contradicted by the repository: lesson.yaml of this lesson exists and says status: draft, active: true
+      (line 9-10). The claim is about batch composition, not a statement of the document.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-proxyjump
+  claim_en: The lesson says ssh -J / ProxyJump gives end-to-end encryption to the target, the bastion sees only an encrypted
+    channel and has no access to the key unless agent forwarding is on, and this is safer than the older ProxyCommand with
+    nc (REF-003).
+  claim_ru: Урок говорит, что ssh -J / ProxyJump даёт сквозное шифрование до цели, bastion видит только зашифрованный канал
+    и не имеет доступа к ключу, если не включён agent forwarding, и это безопаснее старого ProxyCommand с nc (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:9
+    quote: трафик до целевой машины шифруется end-to-end
+    relation: supports
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:9
+    quote: Это безопаснее старого приёма `ProxyCommand ssh bastion nc target 22`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-forwarding-kinds
+  claim_en: 'Three kinds of forwarding are distinguished: local (-L), remote (-R, used rarely because it opens an entry into
+    the network) and dynamic (-D, a SOCKS proxy) (REF-003).'
+  claim_ru: 'Различаются три вида форвардинга: локальный (-L), удалённый (-R, используется редко, потому что открывает вход
+    внутрь сети) и динамический (-D, SOCKS-прокси) (REF-003).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:20
+    quote: Локальный (`-L lport:host:rport`)
+    relation: supports
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:21
+    quote: Удалённый (`-R rport:host:lport`)
+    relation: supports
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:22
+    quote: Динамический (`-D port`)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-server-side
+  claim_en: On the server side tunnelling is controlled by AllowTcpForwarding, AllowAgentForwarding, GatewayPorts and PermitOpen;
+    forwarded ports listen on localhost by default, GatewayPorts yes is "almost always undesirable" on a bastion, and PermitOpen
+    should be narrowed (REF-003).
+  claim_ru: На стороне сервера туннелирование управляется AllowTcpForwarding, AllowAgentForwarding, GatewayPorts и PermitOpen;
+    проброшенные порты по умолчанию слушают только localhost, GatewayPorts yes на bastion «почти всегда нежелательно», PermitOpen
+    стоит сузить (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:24
+    quote: По умолчанию проброшенные порты слушают только `localhost`;
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:24
+    quote: это почти всегда нежелательно на bastion.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-agent-risk
+  claim_en: Agent forwarding (-A / ForwardAgent) lets root on the remote host use the learner's agent anywhere while the session
+    lives; ProxyJump needs no agent on intermediate nodes (REF-003).
+  claim_ru: Agent forwarding (-A / ForwardAgent) позволяет root на удалённом хосте использовать агент учащегося где угодно,
+    пока жива сессия; ProxyJump не требует агента на промежуточных узлах (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:26
+    quote: Но root на этом хосте сможет использовать ваш агент для аутентификации куда угодно, пока сессия жива.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-audit
+  claim_en: 'Auditability starts with sshd: LogLevel VERBOSE writes the fingerprint of the key used to log in, linking an
+    event to a key and not just a login (REF-003); the audit subsystem covers executed commands and file access, and SSH logs
+    should be centralised on a separate node so they cannot be wiped locally.'
+  claim_ru: 'Аудируемость начинается с sshd: LogLevel VERBOSE пишет отпечаток ключа входа, связывая событие с ключом, а не
+    только с логином (REF-003); подсистема audit даёт список выполненных команд и доступ к файлам, SSH-логи централизуют на
+    отдельном узле, чтобы их нельзя было подчистить локально.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l2-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:28
+    quote: '`LogLevel VERBOSE` заставляет sshd писать в журнал отпечаток ключа'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:28
+    quote: а сами SSH-логи централизуют на отдельный узел, чтобы их нельзя было подчистить локально.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-log-limit
+  claim_en: 'The lesson admits a limit of the audit set-up: SSH logs do not record the specific commands typed inside a session,
+    and asks the learner to note this as the limitation in the journal.'
+  claim_ru: 'Урок признаёт ограничение настройки аудита: SSH-логи не фиксируют конкретные команды внутри сессии, и просит
+    записать это как ограничение в журнале.'
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:38
+    quote: ограничение (что НЕ логируется — например, конкретные команды внутри сессии)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-practice
+  claim_en: 'Practice on the lab stand: set LogLevel VERBOSE on bastion and target, forbid agent and TCP forwarding on the
+    bastion, define target through ProxyJump, test a local forward with curl, read journalctl -u ssh and match the logged
+    key fingerprint to ssh-keygen -lf.'
+  claim_ru: 'Практика на стенде: LogLevel VERBOSE на bastion и target, запрет agent- и TCP-форвардинга на bastion, описание
+    target через ProxyJump, проверка локального форвардинга с curl, чтение journalctl -u ssh и сверка отпечатка ключа с ssh-keygen
+    -lf.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:32
+    quote: Соберите на учебном стенде минимальную аудируемую цепочку «клиент → bastion → target».
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:37
+    quote: 'Найдите строки `Accepted publickey ... key: SHA256:...` и сверьте отпечаток'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Drops a caveat: the text sets AllowAgentForwarding no and AllowTcpForwarding no on the bastion only ''if forwarding
+      through it is not needed'' (line 34); the claim states it unconditionally.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-safety
+  claim_en: Port forwarding and jump hosts are said to be tools for administering one's own infrastructure, not for bypassing
+    someone else's perimeter; GatewayPorts and -R can open an entry by accident and are enabled deliberately; SSH logs hold
+    IPs, logins and fingerprints and are treated as sensitive.
+  claim_ru: Port forwarding и jump host названы инструментами администрирования своей инфраструктуры, а не обхода чужого периметра;
+    GatewayPorts и -R могут непреднамеренно открыть вход и включаются осознанно; SSH-логи содержат IP, логины и отпечатки
+    и считаются чувствительными.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:42
+    quote: а не обхода чужого периметра; `GatewayPorts` и `-R` способны непреднамеренно открыть вход
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:42
+    quote: Журналы SSH могут содержать IP, логины и отпечатки ключей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l2-outcome
+  claim_en: 'Stated outcome: the learner can build bastion access with ProxyJump, tell three kinds of forwarding and their
+    risks apart, restrict tunnelling on the sshd side and make sessions auditable; no assessment is described.'
+  claim_ru: 'Заявленный итог: ученик умеет строить доступ через bastion с ProxyJump, различать три вида форвардинга и их риски,
+    ограничивать туннелирование на стороне sshd и делать сессии аудируемыми; оценка не описана.'
+  type: prediction
+  polarity: positive
+  scope_en: Learning outcome only; no assessment criteria are given.
+  scope_ru: Только учебный итог; критерии оценки не даны.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/content.md:46
+    quote: После урока ученик умеет строить доступ через bastion с помощью `ProxyJump`,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

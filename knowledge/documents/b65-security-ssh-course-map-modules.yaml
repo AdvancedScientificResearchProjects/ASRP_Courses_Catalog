@@ -1,0 +1,75 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-sshc-course-map-modules
+  path: courses/security-ssh-debugging/guide
+  title_en: 'Security, SSH and Debugging course: course map and modules pages of the guide (COURSE_MAP.md and MODULES.md)'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: страницы руководства «Карта курса» и «Модули и уроки» (COURSE_MAP.md и MODULES.md)'
+  genre: reference
+  topic: course-security-ssh-debugging
+  thesis_en: 'The guide presents the course structure: five modules and ten lessons with reference ids per lesson, all with
+    empty remote_id, and lessons whose descriptions are placeholders; it says the counts show citations, not correct use.'
+  thesis_ru: 'Руководство показывает структуру курса: пять модулей и десять уроков с идентификаторами источников по урокам,
+    везде remote_id пуст, описания уроков — заглушки; счёт ссылок показывает цитирование, а не верное использование.'
+  rests_on:
+  - finding: f-sshc-map-structure
+    relation: supports
+  - finding: f-sshc-lesson-titles
+    relation: supports
+  - finding: f-sshc-modules-remote-id
+    relation: supports
+  - finding: f-sshc-modules-stub-desc
+    relation: qualifies
+  - finding: f-sshc-map-cites-limit
+    relation: qualifies
+  - finding: f-sshc-lesson-sections
+    relation: supports
+  source_base_en: 'Both pages are generated or copied from the module and lesson YAML files and from the lesson texts (reference
+    ids and heading counts); the lesson texts are outside this batch. No outside work is retold. The page limits itself clearly:
+    citations counted, correctness not judged. Grouping used: COURSE_MAP.md and MODULES.md are recorded as one document because
+    MODULES.md repeats the map in text form.'
+  source_base_ru: 'Обе страницы построены или скопированы из YAML модулей и уроков и из текстов уроков (идентификаторы источников
+    и счёт заголовков); тексты уроков вне партии. Чужие работы не пересказываются. Страницы чётко себя ограничивают: ссылки
+    сосчитаны, верность не оценивается. Группировка: COURSE_MAP.md и MODULES.md записаны как один документ, так как MODULES.md
+    повторяет карту в текстовой форме.'
+  author_en: null
+  series:
+    id: security-ssh-debugging-guide
+    part: 2
+    of: 8
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging
+    relation: expands
+    note_en: Expands the passport's structure tables.
+    note_ru: Развёртывает таблицы структуры паспорта.
+    evidence: 'thematic (evidence line outside both records: guide/COURSE_MAP.md:3)'
+  - document: courses/security-ssh-debugging/guide/EVIDENCE.md
+    relation: related
+    note_en: The reference ids on the map are the entries of the reference list shown on the evidence page.
+    note_ru: Идентификаторы источников на карте — записи списка литературы со страницы о доказательности.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Pages of that course repository.
+    note_ru: Страницы этого репозитория курса.
+  open_questions_en:
+  - Do the lessons that cite one reference only (2.1, 2.2) rest on enough sources?
+  - Are the lesson descriptions to be written before publication?
+  open_questions_ru:
+  - Достаточно ли источников у уроков, цитирующих лишь один источник (2.1, 2.2)?
+  - Будут ли описания уроков написаны до публикации?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    notes: '[assemble-hub] path ''courses/security-ssh-debugging/guide/COURSE_MAP.md'' -> ''courses/security-ssh-debugging/guide'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/security-ssh-debugging/README.md
+      -> courses/security-ssh-debugging (the document record that holds this file). [assemble-hub] links_internal evidence
+      ''guide/COURSE_MAP.md:3'' lies outside this and the linked record; kept as text under thematic.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

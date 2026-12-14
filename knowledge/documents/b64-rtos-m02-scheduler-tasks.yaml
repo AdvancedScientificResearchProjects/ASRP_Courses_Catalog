@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  author_en: null
+  series:
+    id: rtos-embedded-os-course-modules
+    part: 2
+    of: 5
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya
+      -> courses/rtos-embedded-os/modules (the document record that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b64
+  links_research: []
+  genre: course-fragment
+  topic: rtos-embedded-os-course
+  path: courses/rtos-embedded-os/modules/02-scheduler-tasks
+  title_en: 'RTOS course, module 2: scheduler and tasks (preemptive scheduling, timers, tickless, latency measurement)'
+  title_ru: 'Курс «RTOS», модуль 2: планировщик и задачи (вытеснение, таймеры, tickless, измерение latency)'
+  thesis_en: Module 2 (draft) teaches that preemption and fixed priorities turn priority into a timing guarantee at a non-zero
+    switching cost, and that tick, timer and latency behaviour must be measured on a board, not assumed. Ability outcomes
+    are stated as intentions only.
+  thesis_ru: Модуль 2 (черновик) учит, что вытеснение и фиксированные приоритеты превращают приоритет в гарантию времени ценой
+    ненулевого переключения, а поведение тика, таймеров и latency надо измерять на плате, а не предполагать. Результаты-умения
+    заявлены лишь как намерения.
+  rests_on:
+  - finding: f-b64-rtos-m02-scheduler-tasks-l1-preemption-guarantee
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l1-default-preemptive
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l1-rate-monotonic
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l1-rm-assumptions-caveat
+    relation: qualifies
+  - finding: f-b64-rtos-m02-scheduler-tasks-l1-switch-cost-number
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l2-tickless-saving
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l2-tickless-costs
+    relation: qualifies
+  - finding: f-b64-rtos-m02-scheduler-tasks-l2-liu-layland-numbers
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-l2-no-guarantee
+    relation: qualifies
+  - finding: f-b64-rtos-m02-scheduler-tasks-outcome-claim
+    relation: supports
+  - finding: f-b64-rtos-m02-scheduler-tasks-draft
+    relation: qualifies
+  source_base_en: 'Own teaching text in Russian (two lessons plus generic module files) citing the course reference register:
+    REF-001 to REF-004 and REF-008 appear in brackets next to individual statements; the works were not opened and the text
+    names no years or sections. Several technical statements (PendSV, switch cost range, DWT cycle counter, tickless errata)
+    carry no reference. Lessons are written as bench exercises on a training board; example numbers are illustrative. No health
+    claim, no price, no personal data; the only result claims are the stated learning outcomes, which nothing here tests.'
+  source_base_ru: 'Собственный учебный текст на русском (два урока и общие файлы модуля) со ссылками на реестр курса: REF-001–REF-004
+    и REF-008 стоят в скобках рядом с отдельными утверждениями; работы не открывались, годы и разделы в тексте не названы.
+    Ряд технических утверждений (PendSV, диапазон стоимости переключения, счётчик DWT, errata tickless) ссылок не имеет. Уроки
+    построены как упражнения на учебной плате; числа в примерах иллюстративны. Утверждений о здоровье, цен и персональных
+    данных нет; единственные утверждения о результатах — заявленные цели обучения, которые здесь ничем не проверяются.'
+  links_internal:
+  - document: courses/rtos-embedded-os/modules
+    relation: continues
+    note_en: Lesson 1 builds on module 1 latency guarantees ("гарантию latency из первого модуля").
+    note_ru: Урок 1 опирается на гарантии latency из модуля 1.
+    evidence: courses/rtos-embedded-os/modules/02-scheduler-tasks/lessons/01-preemptive-scheduling-priorities-i-context-switch/content.md:13
+  - document: courses/rtos-embedded-os/modules/03-sync-priority-inversion
+    relation: related
+    note_en: Module 3 continues with synchronisation and priority inversion, reusing the same measurement tools.
+    note_ru: Модуль 3 продолжает синхронизацией и инверсией приоритетов с теми же инструментами измерения.
+    evidence: thematic
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Module 2 of the RTOS and embedded OS course.
+    note_ru: Модуль 2 курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - 'The module and both lessons are still draft: when will they be reviewed or published?'
+  - Which statements rest on REF-001 to REF-004 and REF-008 as printed in those works? The register works were not opened.
+  - Lessons 1 and 2 ask for different sample sizes (1000 and 100); is that intended?
+  open_questions_ru:
+  - 'Модуль и оба урока всё ещё черновики: когда они будут проверены или опубликованы?'
+  - Какие утверждения держатся на REF-001–REF-004 и REF-008 в тексте самих работ? Работы реестра не открывались.
+  - Уроки 1 и 2 просят разные размеры выборки (1000 и 100); так задумано?
+  id: d-b64-rtos-m02-scheduler-tasks

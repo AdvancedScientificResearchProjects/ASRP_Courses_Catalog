@@ -1,0 +1,45 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-verify-b14
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/knowledge/author-voice
+  sha256: null
+outputs:
+- path: knowledge/findings/b14-extrasensory-author-voice.yaml
+  sha256: null
+counts:
+  findings_checked: 78
+  passed: 76
+  failed: 2
+  promoted_core: 10
+documents:
+- path: courses/extrasensory/knowledge/author-voice
+  findings_checked: 78
+  passed: 76
+  failed: 2
+  failed_ids:
+  - f-esxvoice-adapt-template
+  - f-esxvoice-corp-status
+  promoted_core: 10
+  notes_en: 'Quotes verified verbatim at locators (quote_check: 0 errors, 191 quotes). Corpus row count (55) and lexicon term
+    count (31) confirmed. Proven set on own-text findings that passed, meaning only that the guide says this. Failed: adapt-template
+    (evidence layer is not the end of the template) and corp-status (defer belongs only to raw_export_only rows). Core promoted:
+    the ten rests_on candidates of the document record (none empirical-type, so no falsifiability fields needed in a content
+    hub). Minor: one locator is the table header line one above the quote; one teaching finding sits at E1 (assembler normalises).
+    No personal data, prices or student data recorded; the guide names a private person in the source (author-voice.md:97,
+    adaptation-rules.md:5) and the writer correctly left the name out. The corpus slugs carry hypothesis author surnames;
+    none recorded.'
+  notes_ru: 'Цитаты дословно подтверждены по локаторам (quote_check: 0 ошибок, 191 цитата). Число строк корпуса (55) и терминов
+    лексикона (31) подтверждено. proven выставлен прошедшим own-text находкам и означает лишь «гид так говорит». Не прошли:
+    adapt-template (слой доказательности не завершает шаблон) и corp-status (defer относится только к raw_export_only). В
+    core повышены десять кандидатов из rests_on документа (эмпирических типов нет, полей фальсифицируемости в контент-хабе
+    не требуется). Мелочь: один локатор указывает на заголовок таблицы на строку выше цитаты; одна находка типа teaching на
+    E1 (ассемблер нормализует). Персональных данных, цен и данных студентов не записано; гид называет частное лицо (author-voice.md:97,
+    adaptation-rules.md:5), автор записей имя не включил; в слагах корпуса есть фамилии авторов гипотезы, в записи они не
+    попали.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,64 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cp-m3l1-mqtt
+  path: courses/communication-protocols/modules/03-iot-messaging/lessons/01-mqtt-topics-qos-retained-messages-i-sessions
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Lesson 3.1: MQTT - topics, QoS, retained messages and sessions'
+  title_ru: 'Урок 3.1: MQTT — темы, QoS, retained-сообщения и сессии'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: An explanatory lesson on four MQTT mechanisms (topics, QoS, retained messages, sessions) that points to the MQTT
+    5.0 specification (REF-001) and sets three bench experiments without giving results.
+  thesis_ru: Объясняющий урок о четырёх механизмах MQTT (темы, QoS, retained, сессии), ссылающийся на спецификацию MQTT 5.0
+    (REF-001) и ставящий три стендовых эксперимента без результатов.
+  rests_on:
+  - finding: f-b45-cp-m3-l1-mqtt-goal
+    relation: supports
+  - finding: f-b45-cp-m3-l1-mqtt-qos-levels
+    relation: supports
+  - finding: f-b45-cp-m3-l1-mqtt-retained
+    relation: supports
+  - finding: f-b45-cp-m3-l1-mqtt-sessions
+    relation: supports
+  - finding: f-b45-cp-m3-l1-mqtt-misconfig-most-often
+    relation: qualifies
+  - finding: f-b45-cp-m3-l1-mqtt-outcome-claim
+    relation: supports
+  - finding: f-b45-cp-m3-l1-mqtt-status-draft
+    relation: supports
+  source_base_en: A lesson of the course, in Russian, written by the course authors as teaching text. It cites the course's
+    own reference list by ID (REF-0xx) for named standards and tools; most technical statements (numbers, rules of thumb,
+    diagnoses) carry no citation and rest on general engineering knowledge. No study, learner data or measured result appears;
+    the practice asks the learner to observe and record and gives no outcome.
+  source_base_ru: Урок курса на русском языке, написанный авторами курса как учебный текст. Для стандартов и инструментов
+    он ссылается на список источников курса по ID (REF-0xx); большая часть технических утверждений (числа, практические правила,
+    диагнозы) без ссылок и опирается на общие инженерные знания. Исследований, данных учеников и измеренных результатов нет;
+    практика просит наблюдать и записывать и результата не даёт.
+  links_internal:
+  - document: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power
+    relation: related
+    note_en: Lesson 1.2 already mentions MQTT's three QoS levels as a delivery guarantee trade-off.
+    note_ru: Урок 1.2 уже упоминает три уровня QoS MQTT как компромисс гарантии доставки.
+    evidence: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:40
+  links_research: []
+  links_other_hubs:
+  - target: 'course: communication-protocols'
+    relation: part_of
+    note_en: Lesson of the course; status draft.
+    note_ru: Урок курса; статус draft.
+  open_questions_en:
+  - The three experiments have no recorded results; the lesson asks the learner to produce them.
+  - '''Most often'' for misconfiguration is unsupported.'
+  open_questions_ru:
+  - У трёх экспериментов нет записанных результатов; урок просит ученика получить их самому.
+  - «Чаще всего» для неверной настройки не подкреплено.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b45

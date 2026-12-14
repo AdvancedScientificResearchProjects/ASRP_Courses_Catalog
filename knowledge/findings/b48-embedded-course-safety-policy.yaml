@@ -1,0 +1,200 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48cs-boundary
+  claim_en: The policy states the course is educational and does not authorize unsafe electrical work, vehicle deployment,
+    aircraft control, medical use, weaponization, bypassing secure boot, defeating readout protection, licence circumvention
+    or flashing third-party devices.
+  claim_ru: Политика заявляет, что курс образовательный и не разрешает небезопасную электрику, применение в транспорте, управление
+    воздушным судном, медицинское применение, создание оружия, обход secure boot, снятие защиты чтения, обход лицензий и прошивку
+    чужих устройств.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:5
+    quote: This course is educational.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:5
+    quote: It does not authorize unsafe electrical work
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48cs-lab-categories
+  claim_en: 'The policy sorts labs into categories: simulator-only and low-voltage educational boards allowed; external sensors
+    limited; motors, relays, batteries and chargers only supervised with an instructor-approved setup; mains power, vehicles,
+    aircraft and medical devices not allowed (design analysis only); secure boot and readout-protection bypass not allowed
+    (defensive discussion only).'
+  claim_ru: 'Политика сортирует лабораторные по категориям: симулятор и низковольтные учебные платы разрешены; внешние датчики
+    ограниченно; моторы, реле, батареи и зарядные устройства только под надзором с установкой, утверждённой преподавателем;
+    сеть, транспорт, авиация и медицинские устройства запрещены (только проектный анализ); обход secure boot и защиты чтения
+    запрещён (только защитное обсуждение).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:19
+    quote: '| Simulator-only / Только симулятор | yes / да'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:22
+    quote: instructor-approved lab setup
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:23
+    quote: design analysis only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48cs-required-note
+  claim_en: Every hardware lab must state the board and power source, maximum voltage and current assumptions, connected peripherals
+    and protection, what will not be connected, stop conditions and a recovery plan after failed flashing or boot.
+  claim_ru: Каждая аппаратная лабораторная должна указать плату и источник питания, допущения о максимальных напряжении и
+    токе, подключённую периферию и защиту, что не подключается, условия остановки и план восстановления после неудачной прошивки
+    или загрузки.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:28
+    quote: 'Every hardware lab must state:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:35
+    quote: recovery plan after failed flashing or boot.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48cs-security-ethics
+  claim_en: Firmware security is taught defensively (secure boot design, OTA integrity, rollback prevention, debug locking,
+    supply-chain risk, threat modelling) and the course does not teach bypass of deployed protections on devices the student
+    does not own or administer.
+  claim_ru: Безопасность прошивок преподаётся защитно (проектирование secure boot, целостность OTA, защита от отката, блокировка
+    отладки, риск цепочки поставок, моделирование угроз), а курс не учит обходу действующей защиты на устройствах, которыми
+    студент не владеет и не администрирует.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:43
+    quote: Firmware security is taught defensively
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md:45
+    quote: does not teach bypass of deployed protections
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

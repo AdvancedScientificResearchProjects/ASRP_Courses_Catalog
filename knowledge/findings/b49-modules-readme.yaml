@@ -1,0 +1,187 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-mod-index
+  claim_en: 'The module index lists 15 modules with lesson counts (01-07: 2 each; 08: 8; 09: 5; 10-13: 2 each; 14: 10; 15:
+    7), 52 lessons in total.'
+  claim_ru: 'Указатель модулей перечисляет 15 модулей с числом уроков (01-07: по 2; 08: 8; 09: 5; 10-13: по 2; 14: 10; 15:
+    7), всего 52 урока.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:7
+    quote: '| 01 | MCU, память и toolchain | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:14
+    quote: '| 08 | Open RTOS Platforms'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:21
+    quote: '| 15 | Energia-Buran onboard computing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-mod-beyond-main-line
+  claim_en: Modules 14 (DRAKON visual algorithmic language, 10 lessons) and 15 (Energia-Buran onboard computing and control,
+    7 lessons) are listed in the index with the largest lesson counts, though they are absent from the lectures index.
+  claim_ru: Модули 14 (визуальный язык ДРАКОН, 10 уроков) и 15 (бортовые вычисления и управление «Энергия-Буран», 7 уроков)
+    указаны в указателе с наибольшим числом уроков, но в указателе лекций их нет.
+  type: observation
+  polarity: positive
+  scope_en: The index shows titles and counts only; the content of modules 14-15 is outside this batch.
+  scope_ru: Указатель показывает только названия и числа; содержимое модулей 14-15 вне этой партии.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:20
+    quote: '| 14 | DRAKON visual algorithmic language'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:21
+    quote: '| 15 | Energia-Buran onboard computing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-mod-no-status
+  claim_en: The module index gives no draft or final status, no learner outcome and no source; it is a table of titles, lesson
+    counts and links.
+  claim_ru: Указатель модулей не называет статус (draft или final), результат для учеников или источники; это таблица названий,
+    числа уроков и ссылок.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:5
+    quote: '| # | Модуль / Module | Уроков | ▶ |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-mod-mixed-language-titles
+  claim_en: 'Titles are mixed: modules 01-05 appear in Russian only, modules 06-15 as English/Russian pairs, so the index
+    has no single title language.'
+  claim_ru: 'Названия смешаны: модули 01-05 даны только по-русски, модули 06-15 — парами английский/русский, единого языка
+    названий в указателе нет.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:11
+    quote: '| 05 | Надежность, питание и эксплуатация | 2 |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/README.md:12
+    quote: '| 06 | QNX Deep Case / Глубокий кейс QNX'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

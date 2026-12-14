@@ -1,0 +1,874 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b62-rob-goal
+  claim_en: 'The lesson states its goal: to learn to list planner failure modes in advance, to tell a symptom from a cause,
+    and to run a field test by a protocol rather than by intuition.'
+  claim_ru: 'Урок заявляет цель: научиться заранее перечислять режимы отказа планировщика, отличать симптом от причины и проводить
+    полевой тест по протоколу, а не по наитию.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:9
+    quote: Цель урока — научиться заранее перечислять режимы отказа планировщика, отличать симптом от причины и проводить
+      полевой тест по протоколу, а не по наитию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-draft
+  claim_en: The lesson metadata marks the lesson as draft; its remote_id is empty, so nothing shows it as published.
+  claim_ru: Метаданные урока помечают его как draft; remote_id пуст, так что публикации в файлах не видно.
+  type: observation
+  polarity: positive
+  scope_en: Metadata only; the lesson text has no draft marker.
+  scope_ru: Только метаданные; в тексте урока пометки черновика нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-desc-boilerplate
+  claim_en: The lesson description in lesson.yaml only repeats the title (prefixed with 'Урок:'), so the metadata carries
+    no separate summary of the lesson.
+  claim_ru: Описание урока в lesson.yaml лишь повторяет название (с приставкой «Урок:»), отдельного резюме урока в метаданных
+    нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/lesson.yaml:7
+    quote: 'description: "Урок: Planning, failure modes и field test protocol"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-structure
+  claim_en: 'The lesson text has five sections: what and why, analysis, practice, safety, summary; the practice section is
+    a six-step field-test protocol.'
+  claim_ru: 'Текст урока состоит из пяти разделов: что и зачем, разбор, практика, безопасность, итог; практика — шестишаговый
+    протокол полевого теста.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:3
+    quote: '## Что это и зачем'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:14
+    quote: '## Разбор'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:54
+    quote: '## Практика'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:78
+    quote: '## Безопасность'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:86
+    quote: '## Итог'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-nav2-roles
+  claim_en: 'The lesson retells the Nav2 navigation stack as three roles: a global planner, a local controller and recovery
+    behaviours; it cites the Nav2 documentation as REF-004.'
+  claim_ru: 'Урок пересказывает навигационный стек Nav2 как три роли: глобальный планировщик, локальный контроллер и поведения
+    восстановления; ссылается на документацию Nav2 как REF-004.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nav2-documentation
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:16
+    quote: Навигационный стек ROS 2 (Nav2, REF-004) разделяет ответственность между
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-recovery-claim
+  claim_en: The lesson says most 'mysterious' robot stops are a switch into recovery, not a real failure; no count or data
+    is given.
+  claim_ru: Урок утверждает, что большинство «загадочных» остановок робота — переход в recovery, а не реальная авария; ни
+    счёта, ни данных не приведено.
+  type: observation
+  polarity: positive
+  scope_en: General statement, no data.
+  scope_ru: Общее утверждение, без данных.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:20
+    quote: Большинство «загадочных» остановок робота — это переход в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-failure-modes
+  claim_en: 'The lesson lists five recurring planner failure modes: no valid path, stale or dirty costmap, localisation drift,
+    oscillation in narrow passages, timeout and loop rate.'
+  claim_ru: 'Урок перечисляет пять повторяющихся режимов отказа планирования: нет валидного пути, устаревший costmap, расхождение
+    локализации, осцилляция в узких проходах, таймаут и частота цикла.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:25
+    quote: '**Нет валидного пути.**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:29
+    quote: '**Устаревший или загрязнённый costmap.**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:32
+    quote: '**Расхождение локализации.**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:36
+    quote: '**Осцилляция и узкие проходы.**'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:40
+    quote: '**Таймаут и частота цикла.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-localisation-root
+  claim_en: The lesson says the root of a path that leads into a wall is localisation, not the planner, citing REF-005 and
+    REF-006 (the SLAM survey pair), and that diagnosis therefore starts with checking the pose.
+  claim_ru: Урок говорит, что корень пути «в стену» — локализация, а не планировщик, со ссылкой на REF-005 и REF-006 (пара
+    обзоров по SLAM); поэтому диагностику начинают с проверки позы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: slam-survey-part-1-2
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:34
+    quote: Корень — не планировщик, а локализация
+    relation: supports
+  - source: slam-survey-part-1-2
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:35
+    quote: (REF-005, REF-006), поэтому диагностику всегда начинают с проверки позы.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-symptom-cause
+  claim_en: The lesson names separating symptom from cause as the key engineering skill and says the causes are hard to tell
+    apart without a log.
+  claim_ru: Урок называет ключевым навыком отделение симптома от причины и говорит, что без журнала причины почти не различить.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:44
+    quote: Ключевой инженерный навык — **отделять симптом от причины**.
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:46
+    quote: Различить их без журнала почти невозможно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-observable-signals
+  claim_en: 'The lesson builds the field test around four observable signals: planner status, recovery counter, localisation
+    covariance or quality, control-loop rate.'
+  claim_ru: 'Урок строит полевой тест вокруг четырёх наблюдаемых сигналов: статус планировщика, счётчик recovery, ковариация
+    или качество локализации, частота управляющего цикла.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:47
+    quote: 'строится вокруг наблюдаемых сигналов: статус планировщика, счётчик recovery,'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:48
+    quote: ковариация/качество локализации, частота управляющего цикла.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-iso-ref
+  claim_en: The lesson points to an overview of ISO standards (REF-008) as an orientation for robot safety levels and culture;
+    it does not quote any standard.
+  claim_ru: Урок указывает на обзор стандартов ISO (REF-008) как ориентир по уровням и культуре безопасности роботов; ни один
+    стандарт не цитируется.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: iso-robot-safety-overview
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:51
+    quote: Ориентир по уровням и культуре безопасности роботов — обзор
+    relation: supports
+  - source: iso-robot-safety-overview
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:52
+    quote: стандартов ISO (REF-008).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-protocol-prerequisites
+  claim_en: 'The protocol requires five preparations before any run: charged battery, speed limit in the config, marked physical
+    zone, working E-stop, a second person as observer.'
+  claim_ru: 'Протокол требует пять приготовлений перед прогоном: заряд батареи, ограничение скорости в конфиге, очерченную
+    зону, рабочий E-stop, второго человека-наблюдателя.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:58
+    quote: 1. **Подготовка (prerequisite).** Зарядка батареи, ограничение скорости в
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:60
+    quote: наблюдатель. Не начинать без всех пяти пунктов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-stop-criteria
+  claim_en: 'Stop criteria are fixed in advance: stop with the E-stop if the robot nears the zone border, enters recovery
+    more than twice in a row, or the pose visibly mismatches reality; the threshold of two is given without justification.'
+  claim_ru: 'Критерии остановки заданы заранее: E-stop, если робот подошёл к границе зоны, ушёл в recovery более 2 раз подряд
+    или поза визуально не совпала с реальной; порог «2» не обоснован.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:69
+    quote: '4. **Критерии остановки (заранее!).** Останавливать прогон E-stop, если: робот'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:70
+    quote: приблизился к границе зоны, ушёл в recovery более 2 раз подряд, или поза
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-test-log
+  claim_en: The learner fills a six-column log during the run (time, command or goal, planner status, recovery yes/no, pose
+    quality, observation); the table is left empty in the lesson.
+  claim_ru: Ученик заполняет журнал из шести колонок (время, команда или цель, статус планировщика, recovery да/нет, качество
+    позы, наблюдение); в уроке таблица пустая.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:65
+    quote: '| t, с | команда/цель | статус планировщика | recovery (да/нет) | качество позы | наблюдение |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-postmortem
+  claim_en: After the run each stop is written up as symptom, hypothesis of cause (no path, costmap phantom, localisation
+    drift, timeout) and how to test it next run; the entry ends with one observation, one limitation and one next question.
+  claim_ru: После прогона каждую остановку записывают как симптом, гипотезу причины (нет пути, фантом costmap, расхождение
+    локализации, таймаут) и способ проверки в следующем прогоне; запись завершают одним наблюдением, одним ограничением и
+    одним вопросом.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:72
+    quote: '5. **Разбор.** После прогона на каждую остановку/застревание выпишите: симптом →'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:75
+    quote: 6. **Итоговая запись.** Одно наблюдение, одно ограничение текущей настройки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-safety-frame
+  claim_en: The safety section calls the field test a controlled experiment, not a demonstration, and requires an E-stop in
+    the observer's hands, a speed limit, a marked zone and the right of any participant to stop the run without discussion.
+  claim_ru: Раздел безопасности называет полевой тест управляемым экспериментом, а не демонстрацией, и требует E-stop в руках
+    наблюдателя, ограничение скорости, очерченную зону и право любого участника прервать прогон без обсуждения.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:80
+    quote: Полевой тест мобильной платформы — это управляемый эксперимент, а не
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:81
+    quote: демонстрация. Обязательны E-stop в руках наблюдателя, ограничение скорости,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-no-success-guarantee
+  claim_en: 'The lesson limits the protocol: it does not guarantee ''success''.'
+  claim_ru: 'Урок ограничивает протокол: он не гарантирует «успех».'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:83
+    quote: Протокол не гарантирует «успех» — он гарантирует контролируемость и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-control-claim
+  claim_en: The lesson states that the protocol does guarantee controllability and reproducibility of observations; the lesson
+    shows no test of this.
+  claim_ru: Урок утверждает, что протокол гарантирует контролируемость и воспроизводимость наблюдений; проверки этого в уроке
+    нет.
+  type: opinion
+  polarity: positive
+  scope_en: Stated as a guarantee; no evidence shown.
+  scope_ru: Подано как гарантия; доказательств нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:83
+    quote: Протокол не гарантирует «успех» — он гарантирует контролируемость и
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:84
+    quote: воспроизводимость наблюдений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rob-learner-outcome
+  claim_en: The summary says that after the lesson the learner can list the failure modes, tell a stop from its cause and
+    run a field test by a written protocol; no assessment or result data is shown.
+  claim_ru: Итог говорит, что после урока ученик умеет перечислить режимы отказа, отличать остановку от причины и проводить
+    полевой тест по письменному протоколу; оценки или данных о результатах нет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:88
+    quote: 'После урока ученик умеет: перечислить основные режимы отказа планирования (нет'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol/content.md:91
+    quote: письменному протоколу — с журналом наблюдаемых сигналов, заранее заданными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62

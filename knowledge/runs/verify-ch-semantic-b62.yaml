@@ -1,0 +1,98 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b62
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol
+  sha256: null
+- path: courses/rtos-embedded-os/guide/EVIDENCE.md
+  sha256: 43f531601a3134089245a2f613281dcc70153333a1f0e5c3be5bb129265e80ec
+- path: courses/rtos-embedded-os/guide/COURSE_MAP.md
+  sha256: 71d10acc4bfdb438dc73d3cf8967cdf4e54d2ba215077b8be1ebc51dcfb36b55
+- path: courses/rtos-embedded-os/guide/SAFETY.md
+  sha256: e7cc087e6aa3d7b8eb2bac2c6ca36c226e920067ff59008bc1b53e1f28d8cc94
+- path: courses/rtos-embedded-os/README.md
+  sha256: c19e53c4f178dab9407cdfed9fda4b743ec8a1102f7d748cd6c7f16af842f928
+outputs:
+- path: knowledge/findings/b62-robotics-planning-failure-lesson.yaml
+  sha256: null
+- path: knowledge/findings/b62-rtos-guide-evidence-sources.yaml
+  sha256: null
+- path: knowledge/findings/b62-rtos-guide-map-modules.yaml
+  sha256: null
+- path: knowledge/findings/b62-rtos-guide-safety-open-noloss.yaml
+  sha256: null
+- path: knowledge/findings/b62-rtos-readme-passport.yaml
+  sha256: null
+counts:
+  findings_checked: 77
+  passed: 76
+  failed: 1
+  promoted_core: 34
+documents:
+- path: courses/robotics/modules/05-slam-planning-safety/lessons/02-planning-failure-modes-i-field-test-protocol
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Every quote opened at its locator and verbatim (quote_check 0 errors); claims match the text. own-text passes
+    set proven (the document says this); study-text stays stated. No personal data, prices or student data recorded.
+  notes_ru: Каждая цитата открыта по локатору и дословна (quote_check 0 ошибок); утверждения соответствуют тексту. Проходы
+    own-text получили proven (документ так говорит); study-text остаётся stated. Персональных данных, цен, данных учеников
+    нет.
+- path: courses/rtos-embedded-os/guide/EVIDENCE.md
+  findings_checked: 16
+  passed: 15
+  failed: 1
+  failed_ids:
+  - f-b62-rtosev-vendor-docs
+  promoted_core: 7
+  notes_en: 'Every quote opened at its locator and verbatim (quote_check 0 errors); claims match the text. own-text passes
+    set proven (the document says this); study-text stays stated. No personal data, prices or student data recorded. Failed:
+    Claim merges two lists: seL4 is in the 8-entry reference list, not in the 25 deep-research sources, and ''vendor or project
+    documentation'' is the claim''s own gloss of the file label official_docs (14 of 25 also include POSIX/academic/school
+    items outside the quote). The quoted line supports only the 14/4/4/3 type counts.'
+  notes_ru: 'Каждая цитата открыта по локатору и дословна (quote_check 0 ошибок); утверждения соответствуют тексту. Проходы
+    own-text получили proven (документ так говорит); study-text остаётся stated. Персональных данных, цен, данных учеников
+    нет. Не прошло: Утверждение смешивает два списка: seL4 есть в списке из 8 ссылок, но не среди 25 источников deep-research,
+    а «документация вендора или проекта» — собственная трактовка метки official_docs. Цитата подтверждает только счётчики
+    типов 14/4/4/3.'
+- path: courses/rtos-embedded-os/guide/COURSE_MAP.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: Every quote opened at its locator and verbatim (quote_check 0 errors); claims match the text. own-text passes
+    set proven (the document says this); study-text stays stated. No personal data, prices or student data recorded.
+  notes_ru: Каждая цитата открыта по локатору и дословна (quote_check 0 ошибок); утверждения соответствуют тексту. Проходы
+    own-text получили proven (документ так говорит); study-text остаётся stated. Персональных данных, цен, данных учеников
+    нет.
+- path: courses/rtos-embedded-os/guide/SAFETY.md
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Every quote opened at its locator and verbatim (quote_check 0 errors); claims match the text. own-text passes
+    set proven (the document says this); study-text stays stated. No personal data, prices or student data recorded.
+  notes_ru: Каждая цитата открыта по локатору и дословна (quote_check 0 ошибок); утверждения соответствуют тексту. Проходы
+    own-text получили proven (документ так говорит); study-text остаётся stated. Персональных данных, цен, данных учеников
+    нет.
+- path: courses/rtos-embedded-os/README.md
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Every quote opened at its locator and verbatim (quote_check 0 errors); claims match the text. own-text passes
+    set proven (the document says this); study-text stays stated. No personal data, prices or student data recorded.
+  notes_ru: Каждая цитата открыта по локатору и дословна (quote_check 0 ошибок); утверждения соответствуют тексту. Проходы
+    own-text получили proven (документ так говорит); study-text остаётся stated. Персональных данных, цен, данных учеников
+    нет.
+notes: Strict default-reject semantic verifier; not the writer of the records.

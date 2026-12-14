@@ -1,0 +1,554 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34l2-purpose
+  claim_en: The lesson ties three topics (planning, reasoning traces, limits of autonomy) and defines the last as the engineering
+    boundary where an autonomous agent cannot be trusted without checks, stops and a human in the loop.
+  claim_ru: Урок связывает три темы (планирование, трассы рассуждений, пределы автономии) и определяет последнюю как инженерную
+    границу, где автономному агенту нельзя доверять без проверок, остановки и человека в петле.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:5
+    quote: 'Limits of autonomy — это честная инженерная граница: где автономному агенту нельзя доверять без проверки, остановки
+      и человека в петле.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-react-planning
+  claim_en: It says ReAct explicit interleaving of reasoning and acting improves quality on tasks with external sources, cited
+    as REF-001. No numbers are given.
+  claim_ru: Говорит, что явное переплетение рассуждения и действия в ReAct повышает качество на задачах с внешними источниками,
+    ссылка REF-001. Чисел не приводится.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:11
+    quote: Это паттерн из работы ReAct (REF-001), где явное переплетение reasoning и acting повышает качество на задачах с
+      внешними источниками.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-plan-execute
+  claim_en: Plan-and-execute is said to be cheaper in model calls but worse at adapting when reality departs from the plan;
+    no source or measurement.
+  claim_ru: Plan-and-execute, по уроку, дешевле по числу вызовов модели, но хуже адаптируется, когда реальность расходится
+    с планом; источника и измерения нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:12
+    quote: Дешевле по числу вызовов модели, но хуже адаптируется, когда реальность расходится с планом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-langgraph
+  claim_en: Graph-based orchestration is illustrated by LangGraph (REF-008, documentation) and said to give controlled branching,
+    loops and stop points.
+  claim_ru: Оркестрация на графе проиллюстрирована LangGraph (REF-008, документация); по уроку она даёт управляемые ветвления,
+    циклы и точки остановки.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b34l2-langgraph
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:13
+    quote: Так работает, например, LangGraph (REF-008)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-pattern-choice
+  claim_en: 'Pattern choice is called an engineering decision, not dogma: short deterministic tasks fit a graph, exploratory
+    ones a ReAct loop. No evidence is given.'
+  claim_ru: 'Выбор паттерна назван инженерным решением, а не догмой: короткие детерминированные задачи ложатся на граф, исследовательские
+    на цикл ReAct. Свидетельств не дано.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:15
+    quote: 'Выбор паттерна — инженерное решение, а не догма: короткие детерминированные задачи лучше ложатся на граф, исследовательские
+      — на ReAct-цикл.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-trace-faithfulness
+  claim_en: It says the ReAct source directly notes that a trace is not a guaranteed faithful reflection of the real computation,
+    so a trace is a diagnostic tool, not proof of correctness. Whether the paper says this is not checked here.
+  claim_ru: 'Говорит, что источник ReAct прямо отмечает: трасса не гарантированно отражает реальное вычисление, поэтому это
+    инструмент диагностики, не доказательство правильности. Говорит ли так статья, здесь не проверено.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:17
+    quote: trace не является гарантированно достоверным отражением реального вычисления модели
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-reflexion
+  claim_en: Citing Reflexion (REF-006), it says that without external evaluation, reflection can reinforce a wrong assumption;
+    self-critique without an objective signal is an echo chamber of one.
+  claim_ru: Со ссылкой на Reflexion (REF-006) говорит, что без внешней оценки рефлексия может усиливать ошибочное допущение;
+    самокритика без объективного сигнала это эхо-камера на одного.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-006-reflexion
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:19
+    quote: без внешней оценки (eval, тест, факт из среды) рефлексия может *усиливать* ошибочное допущение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-error-accum
+  claim_en: It says small errors multiply over a long horizon and success probability falls with chain length; no figure or
+    source.
+  claim_ru: Говорит, что на длинном горизонте мелкие неточности перемножаются и вероятность успеха падает с длиной цепочки;
+    цифр и источника нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:23
+    quote: вероятность успеха падает с длиной цепочки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-limits-list
+  claim_en: 'The lesson lists four limits of autonomy: error accumulation, no guarantee of stopping, hallucinated steps, irreversible
+    actions (payments, infrastructure, sending), each paired with a countermeasure.'
+  claim_ru: 'Урок перечисляет четыре предела автономии: накопление ошибки, нет гарантии остановки, галлюцинированные шаги,
+    необратимые действия (платежи, инфраструктура, отправка), для каждого дана мера.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:24
+    quote: '*Нет гарантии остановки*: автономный цикл может зациклиться или «дорешивать» бесконечно.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-slider
+  claim_en: 'Autonomy is a slider, not a switch: give it on cheap reversible steps, take it back on costly irreversible ones.'
+  claim_ru: 'Автономия это ползунок, а не выключатель: давать её на дешёвых обратимых шагах и забирать на дорогих необратимых.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:28
+    quote: Автономия — это ползунок, а не выключатель.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-practice
+  claim_en: 'Practice: build a trace journal with a faithfulness check on a small multi-step task, marking each observation
+    as from the environment or invented by the model, finding at least one faithfulness gap and adding three stop conditions.'
+  claim_ru: 'Практика: собрать trace-журнал с проверкой достоверности на малой многошаговой задаче, помечая каждое наблюдение
+    как из среды или додуманное моделью, найти хотя бы один разрыв достоверности и дописать три условия остановки.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:32
+    quote: Соберите **trace-журнал с проверкой достоверности** на маленькой многошаговой задаче
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-safety
+  claim_en: 'Safety: a reasoning trace is not proof that an action is safe; check the real state of the environment, not the
+    agent words. Irreversible or external actions go through sandbox, logging and human approval.'
+  claim_ru: 'Безопасность: трасса рассуждений не доказательство безопасности действия; проверять нужно реальное состояние
+    среды, а не слова агента. Необратимые и внешние действия идут через песочницу, журнал и одобрение человека.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:44
+    quote: Reasoning trace не считается доказательством безопасности действия — проверяйте по реальному состоянию среды, а
+      не по словам агента.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l2-outcome
+  claim_en: 'Stated outcome: the learner can tell three planning patterns apart and choose by task, read a trace as a diagnostic
+    tool, see the self-correction trap and name limits of autonomy with countermeasures. An ability claim with no assessment
+    shown.'
+  claim_ru: 'Заявленный результат: ученик умеет различать три паттерна планирования и выбирать под задачу, читать трассу как
+    инструмент диагностики, видеть ловушку самокоррекции и называть пределы автономии с мерами. Заявление об умении, оценки
+    не показано.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/01-agent-foundations/lessons/02-planning-reasoning-traces-i-limits-of-autonomy/content.md:46
+    quote: 'После урока ученик умеет: различать три паттерна планирования (ReAct, plan-and-execute, graph) и выбирать под
+      задачу;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

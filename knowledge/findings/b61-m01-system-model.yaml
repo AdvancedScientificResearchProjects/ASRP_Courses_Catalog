@@ -1,0 +1,994 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b61-m01-system-model-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark the module and its lessons as draft.
+  claim_ru: Описание модуля и обоих уроков помечает модуль и уроки как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-module-structure
+  claim_en: 'Module 1 (robot system model) lists two lessons: the four-layer stack and the safety envelope, modes and robot
+    charter. This module folder has no content.md or README in the batch.'
+  claim_ru: 'Модуль 1 (системная модель робота) включает два урока: четырёхслойный стек и safety envelope, modes и robot charter.
+    В пакете у этой папки модуля нет content.md и README.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/module.yaml:16
+    quote: 'slug: 01-mehanika-elektronika-compute-i-software-stack'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/module.yaml:20
+    quote: 'slug: 02-safety-envelope-modes-i-minimalnyy-robot-charter'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the module folder has no content.md or README "in the batch"; the quotes (two slug lines of
+      module.yaml) do not show that, and the files exist in the module folder (modules/01-robot-system-model/content.md, README.md;
+      they belong to another batch). The two-lesson list itself is supported by module.yaml:16 and :20.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-goal
+  claim_en: 'Lesson 1 states its goal: to set the common vocabulary of the course and a system model that later modules return
+    to.'
+  claim_ru: 'Урок 1 заявляет цель: задать общий словарь курса и системную модель, к которой возвращаются следующие модули.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:5
+    quote: Этот урок задаёт общий словарь курса и системную модель
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-four-layers
+  claim_en: 'A robot is taught as four layers working as one system: mechanics, electronics, compute and software stack.'
+  claim_ru: 'Робот преподаётся как четыре слоя, работающие как единая система: механика, электроника, compute и software stack.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:5
+    quote: Любой робот — это не «программа» и не «железка», а четыре слоя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-failures-at-seams
+  claim_en: The lesson asserts that almost all real failures live at the seams between layers; no data or source is given
+    for this.
+  claim_ru: Урок утверждает, что почти все реальные отказы живут на стыках слоёв; данных и источника для этого не приведено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:5
+    quote: почти все реальные отказы живут на стыках слоёв
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-handbook-decomposition
+  claim_en: The lesson says the Springer Handbook of Robotics (REF-007) uses the same decomposition (mechanism, drive, sensor,
+    control) as a map of the discipline.
+  claim_ru: Урок говорит, что Springer Handbook of Robotics (REF-007) использует ту же декомпозицию (механизм, привод, сенсор,
+    управление) как карту дисциплины.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:9
+    quote: Springer Handbook of Robotics (REF-007) использует именно такую декомпозицию
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-hard-realtime
+  claim_en: Hard real-time motor stabilisation (hundreds of Hz to kHz) usually lives on a microcontroller near the hardware,
+    not on the general processor.
+  claim_ru: Жёсткий real-time (стабилизация мотора на сотнях Гц-кГц) обычно живёт на микроконтроллере рядом с железом, а не
+    на общем процессоре.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:11
+    quote: «жёсткий real-time» (стабилизация мотора на сотнях Гц–кГц) обычно живёт на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-ros2-stack
+  claim_en: ROS 2 is named the typical framework (REF-001), with MoveIt for manipulation planning (REF-003) and Nav2 for navigation
+    (REF-004) on top.
+  claim_ru: ROS 2 назван типовым каркасом (REF-001), поверх него MoveIt для планирования манипуляции (REF-003) и Nav2 для
+    навигации (REF-004).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:15
+    quote: 'типовой каркас — ROS 2: граф из узлов, обменивающихся сообщениями через топики, сервисы и actions (REF-001)'
+    relation: supports
+  - source: b61-rob-ref003
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:15
+    quote: MoveIt для планирования манипуляции (REF-003) и Nav2 для навигации мобильной платформы (REF-004)
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-sim-not-validation
+  claim_en: 'Self-limiting: simulation (Gazebo, REF-002) lets the stack be tested before hardware, but simulation fidelity
+    is not physical validation and this must always be stated.'
+  claim_ru: 'Самоограничение: симуляция (Gazebo, REF-002) позволяет проверить стек до железа, но достоверность симуляции не
+    равна физической валидации, и это всегда нужно оговаривать.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref002
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:15
+    quote: симуляционная достоверность не равна физической валидации
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-closed-loop
+  claim_en: 'Main idea: a closed loop sensor, bus, compute, software, driver, motor, mechanics, world, sensor; each layer
+    adds delay and noise, and robot quality is the coherence of the loop.'
+  claim_ru: 'Главная идея: замкнутый контур сенсор, шина, compute, ПО, драйвер, мотор, механика, мир, снова сенсор; каждый
+    слой добавляет задержку и шум, качество робота — согласованность контура.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:17
+    quote: Главная идея модели — **замкнутый контур**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-estop-hardware
+  claim_en: The E-stop must act at the electronics or power level, not only as a software flag, because a hardware break is
+    reliable when software hangs; REF-008 is named only as a standards pointer.
+  claim_ru: E-stop должен действовать на уровне электроники/питания, а не только как программный флаг, поскольку аппаратный
+    разрыв надёжен при зависании ПО; REF-008 назван лишь как ориентир по стандартам.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:17
+    quote: E-stop должен действовать на уровне электроники/питания, а не только как программный флаг
+    relation: supports
+  - source: b61-rob-ref008
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:17
+    quote: (ориентир по стандартам — REF-008)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-practice-safety
+  claim_en: 'Safety rule for hardware checks: only de-energised or speed-limited drives, a physical safety zone, an accessible
+    hardware E-stop, and never start motion alone.'
+  claim_ru: 'Правило безопасности при проверке на железе: только обесточенные или ограниченные по скорости приводы, физическая
+    зона безопасности, доступный аппаратный E-stop, не запускать движение в одиночку.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:39
+    quote: держи физическую зону безопасности и доступный аппаратный E-stop, и не запускай движение в одиночку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l1-outcome
+  claim_en: Lesson 1 states the outcome that the learner can describe a robot as a four-layer stack and a closed loop; no
+    check of this is in the lesson.
+  claim_ru: 'Урок 1 заявляет результат: ученик умеет описывать робота как четырёхслойный стек и замкнутый контур; проверки
+    этого в уроке нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/01-mehanika-elektronika-compute-i-software-stack/content.md:43
+    quote: После урока ученик умеет описывать робота как четырёхслойный стек
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-charter-contract
+  claim_en: The safety envelope, modes and charter are presented as an engineering contract that turns a vague 'the robot
+    must be safe' into checkable numbers and states.
+  claim_ru: Safety envelope, modes и charter представлены как инженерный контракт, превращающий расплывчатое «робот должен
+    быть безопасным» в проверяемые числа и состояния.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:9
+    quote: 'инженерный контракт: он превращает расплывчатое «робот должен быть безопасным» в'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-envelope-layers
+  claim_en: The envelope has software, supervisory and hardware layers; the more critical a limit, the lower in the stack
+    its protection should live, because software can hang.
+  claim_ru: Оболочка имеет программный, supervisory и аппаратный слои; чем критичнее предел, тем ниже по стеку должна жить
+    его защита, поскольку софт может зависнуть.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:26
+    quote: Чем критичнее предел, тем ниже по стеку должна жить его защита, потому что софт может зависнуть.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-modes-fsm
+  claim_en: Modes are a finite state machine (OFF, STANDBY, MANUAL, AUTONOMOUS, REDUCED, ESTOP/FAULT) with explicit and forbidden
+    transitions, e.g. no FAULT to AUTONOMOUS without a manual reset and self-test.
+  claim_ru: Режимы — конечный автомат (OFF, STANDBY, MANUAL, AUTONOMOUS, REDUCED, ESTOP/FAULT) с явными и запрещёнными переходами,
+    например нельзя из FAULT в AUTONOMOUS без ручного reset и самопроверки.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:34
+    quote: нельзя попасть из `FAULT` в `AUTONOMOUS` без ручного reset и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-ros-lifecycle-analogy
+  claim_en: ROS 2 lifecycle nodes (REF-001) and Nav2 emergency stop and data-loss behaviour (REF-004) are cited as analogies
+    of state-dependent allowed actions.
+  claim_ru: Lifecycle-узлы ROS 2 (REF-001) и аварийная остановка и поведение при потере данных в Nav2 (REF-004) приведены
+    как аналогии идеи «состояние определяет разрешённые действия».
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:35
+    quote: managed-узлы (lifecycle nodes) в ROS 2 имеют формализованные состояния
+    relation: supports
+  - source: b61-rob-ref004
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:39
+    quote: остановка и поведение при потере данных тоже завязаны на состояния и
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-standards-orientation
+  claim_en: 'Self-limiting: robot safety standards are said to be curated by ISO TC 299 (REF-008); the full texts are paid
+    and context-dependent, so the course uses them as terminology orientation, not as certification.'
+  claim_ru: 'Самоограничение: стандарты безопасности роботов названы подведомственными ISO TC 299 (REF-008); полные тексты
+    платные и контекстно-зависимые, поэтому курс использует их как ориентир терминологии, а не как сертификацию.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref008
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:49
+    quote: Профильные стандарты безопасности роботов курируются в ISO (TC 299) [REF-008];
+    relation: supports
+  - source: b61-rob-ref008
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:52
+    quote: Полные тексты платные и контекстно-зависимые, поэтому в курсе мы используем их
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-sim-not-replacement
+  claim_en: 'Self-limiting: simulation can run mode transitions and envelope violations safely but is not a replacement for
+    physical validation (REF-002).'
+  claim_ru: 'Самоограничение: симуляция безопасно прогоняет переходы режимов и нарушения оболочки, но не заменяет физическую
+    валидацию (REF-002).'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref002
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:54
+    quote: позволяет прогнать переходы режимов и нарушения оболочки безопасно, но это не замена физической валидации [REF-002]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-practice-check
+  claim_en: 'Practice: write a one-page charter (purpose and prohibitions, envelope table of at least five rows, mode transitions,
+    stop conditions); every envelope limit must map to at least one transition to REDUCED or ESTOP.'
+  claim_ru: 'Практика: составить одностраничный charter (назначение и запреты, таблица envelope минимум из пяти строк, переходы
+    режимов, стоп-условия); каждый предел должен иметь хотя бы один переход в REDUCED или ESTOP.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:75
+    quote: 'Проверка: каждый предел из envelope должен иметь хотя бы один соответствующий'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-charter-not-certificate
+  claim_en: 'Self-limiting: the charter is a teaching and engineering artefact, not a safety certificate, and does not guarantee
+    that the robot is safe.'
+  claim_ru: 'Самоограничение: charter — учебно-инженерный артефакт, а не сертификат безопасности, и не гарантирует безопасность
+    робота.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:80
+    quote: Charter — это учебно-инженерный артефакт, а не сертификат безопасности; он не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-hardware-not-software
+  claim_en: Practice with motors, manipulators and mobile platforms needs a physical E-stop, speed limiting, a safety zone
+    and an observer; hardware protection must not be replaced by a software check alone.
+  claim_ru: Практика с моторами, манипуляторами и мобильными платформами требует физического E-stop, ограничения скорости,
+    зоны безопасности и наблюдателя; аппаратную защиту нельзя заменять только программной проверкой.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:83
+    quote: выделенной зоной безопасности, с присутствием наблюдателя. Аппаратную защиту
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m01-system-model-l2-outcome
+  claim_en: Lesson 2 states the outcome that the learner can write a minimal charter and use protective-stop terms correctly
+    without passing a teaching document off as certification; no check is given.
+  claim_ru: 'Урок 2 заявляет результат: ученик составит минимальный charter и корректно использует термины защитной остановки,
+    не выдавая учебный документ за сертификацию; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/01-robot-system-model/lessons/02-safety-envelope-modes-i-minimalnyy-robot-charter/content.md:92
+    quote: ссылкой на ориентир стандартов, не выдавая учебный документ за сертификацию.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61

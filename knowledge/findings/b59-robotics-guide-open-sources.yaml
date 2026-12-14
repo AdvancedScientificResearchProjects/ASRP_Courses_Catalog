@@ -1,0 +1,932 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-rob-open-two-kinds
+  claim_en: The open-questions page separates facts the repository does not state from questions the course lists itself in
+    an English file.
+  claim_ru: Страница открытых вопросов разделяет факты, которых репозиторий не указывает, и вопросы, которые курс перечисляет
+    сам в английском файле.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/OPEN.md:11
+    quote: 'Two kinds of open item: facts the repository does not state, and the questions the course lists itself'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-not-stated
+  claim_en: Audience, level, prerequisites, individual lesson authors, evidence class and publication state are listed as
+    not stated by the repository.
+  claim_ru: Аудитория, уровень, пререквизиты, авторы отдельных уроков, класс доказательности и состояние публикации указаны
+    как не заданные репозиторием.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/OPEN.md:17
+    quote: '| Audience | not stated as a decision;'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/OPEN.md:20
+    quote: '| Individual lesson authors | not named |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/OPEN.md:21
+    quote: '| Evidence class | not named |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/OPEN.md:22
+    quote: '| Publication state | all `remote_id` empty |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw: record_status open (failed verification) cannot be core.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-blocking
+  claim_en: 'The course lists six blocking design decisions: target ROS 2 distro, baseline robot hardware, whether physical
+    hardware is required, operating-system profile, GPU expectation, and whether paid ISO standards may be referenced.'
+  claim_ru: 'Курс перечисляет шесть блокирующих проектных решений: целевой дистрибутив ROS 2, базовое оборудование робота,
+    обязательно ли физическое оборудование, профиль операционной системы, ожидание GPU и можно ли ссылаться на платные стандарты
+    ISO.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:28
+    quote: 'Which ROS 2 distro is the course target: Lyrical, Jazzy, or another?'
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:29
+    quote: What baseline robot hardware is assumed?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:30
+    quote: Is physical hardware required, optional, or explicitly out of scope?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:33
+    quote: Can the course reference paid ISO standards, or only public summaries?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw: record_status open (failed verification) cannot be core.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-hardware-matters
+  claim_en: The course says the hardware choice decides safety-case depth, materials list and assessments, and that different
+    robot types need different safety and control lessons.
+  claim_ru: Курс говорит, что выбор оборудования определяет глубину safety case, список материалов и оценивание, а разным
+    типам роботов нужны разные уроки по безопасности и управлению.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:30
+    quote: Determines safety-case depth, materials list, and assessments.
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:29
+    quote: Differential drive, manipulator, drones, and educational kits require different safety and control lessons.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    notes: The text ties safety-case depth, materials list and assessments to the question whether physical hardware is required,
+      optional or out of scope (OPEN.md:30); the claim generalises this to 'the hardware choice'. The robot-type sentence
+      (OPEN.md:29) is accurate but is about a different question (baseline robot hardware).
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-safety-undecided
+  claim_en: 'Safety questions the course leaves open: who approves the minimal robot charter before a powered lab, which E-stop
+    mechanism, which speed, payload and workspace limits, battery handling, observer role, incident-report format and rollback
+    rule.'
+  claim_ru: 'Вопросы безопасности, оставленные курсом открытыми: кто утверждает минимальную хартию робота перед лабораторной
+    с питанием, какой механизм аварийного останова, какие пределы скорости, нагрузки и рабочей зоны, обращение с батареями,
+    роль наблюдателя, формат отчёта об инцидентах и правило отката.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:39
+    quote: Who approves the minimal robot charter before a powered lab?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:40
+    quote: What is the required E-stop mechanism for the selected hardware?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:41
+    quote: What speed, payload, and workspace limits apply to beginner labs?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:45
+    quote: What incident-report format should students use?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw: record_status open (failed verification) cannot be core.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-safety-vs-rule
+  claim_en: The rule requires an E-stop, a speed limit and a safety zone, while the same course lists the E-stop mechanism
+    and the speed and workspace limits as undecided; the rule is stated, its concrete parameters are not yet.
+  claim_ru: Правило требует аварийный останов, ограничение скорости и зону безопасности, а тот же курс указывает механизм
+    останова и пределы скорости и рабочей зоны как нерешённые; правило сформулировано, его конкретные параметры пока нет.
+  type: observation
+  polarity: negative
+  scope_en: 'Not a contradiction of the rule: the rule sets the requirement, the open list says how it is to be met is undecided.
+    Recorded for readers who might take the rule as fully specified.'
+  scope_ru: 'Не противоречие правилу: правило задаёт требование, открытый список говорит, что способ его выполнения не решён.
+    Записано для читателей, которые могли бы счесть правило полностью определённым.'
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-safety-file-rob
+    locator: courses/robotics/guide/OPEN.md:40
+    quote: What is the required E-stop mechanism for the selected hardware?
+    relation: qualifies
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:41
+    quote: What speed, payload, and workspace limits apply to beginner labs?
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    notes: Evidence item 1 labels an open-questions line with source robotics-safety-file, and the rule it is set against
+      is not quoted in the evidence. The closing sentence is the writer's own synthesis, not a statement of the text. The
+      quoted questions are accurate.
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-depth
+  claim_en: 'Content-depth questions left open: how much mathematics SLAM needs, package usage versus algorithm internals,
+    whether MoveIt and micro-ROS are required or optional, whether datasets are only analysed or run as pipelines, and whether
+    the final project is simulation or hardware.'
+  claim_ru: 'Открытые вопросы глубины содержания: сколько математики нужно для SLAM, использование пакетов или внутренности
+    алгоритмов, обязательны ли MoveIt и micro-ROS, анализируются ли наборы данных или запускаются конвейеры, и будет ли финальный
+    проект симуляцией или на оборудовании.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:51
+    quote: 'How much math is expected for SLAM: conceptual, EKF-level, graph optimization, or implementation?'
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:56
+    quote: Should the final project be simulation-only, hardware-only, or either with different rubrics?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-repo
+  claim_en: 'Repository questions left open: whether the reference list is expanded from the registry, whether lessons cite
+    source ids directly (for example ROB-014), and where safety templates live.'
+  claim_ru: 'Открытые вопросы репозитория: расширять ли список литературы из реестра, цитировать ли в уроках идентификаторы
+    источников напрямую (например, ROB-014) и где хранить шаблоны безопасности.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:62
+    quote: Should `knowledge/research/robotics-course-references.tsv` be expanded from `sources.yaml`, or should deep research
+      remain separate?
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:63
+    quote: Should lesson files cite source IDs directly, for example `ROB-014`, or only link to `knowledge/deep-research/sources.yaml`?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-open-gaps
+  claim_en: 'Research gaps named by the course: hardware manuals once a robot kit is selected, package-version checks after
+    the distro is chosen, a school policy for supervision, batteries and incidents, redistributable sample datasets, and rubrics
+    for safety-case quality.'
+  claim_ru: 'Пробелы исследования, названные курсом: руководства по оборудованию после выбора комплекта робота, проверка версий
+    пакетов после выбора дистрибутива, школьная политика надзора, батарей и инцидентов, распространяемые наборы данных и рубрики
+    качества safety case.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:71
+    quote: Need hardware-specific manuals and safety instructions once a robot kit is selected.
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:72
+    quote: Need package-version verification after the target ROS 2 distro is chosen.
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:73
+    quote: Need school-specific policy for lab supervision, battery handling, and incident reporting.
+    relation: supports
+  - source: robotics-open-questions-rob
+    locator: courses/robotics/guide/OPEN.md:75
+    quote: Need rubrics for evaluating safety-case quality, not just successful robot motion.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw: record_status open (failed verification) cannot be core.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-layers
+  claim_en: 'Source layers of the course: course.yaml metadata, modules (published structure), knowledge (safety, source map,
+    research layer), a source-materials map, a research folder of publications and standards, and three submodules.'
+  claim_ru: 'Слои источников курса: метаданные course.yaml, модули (опубликованная структура), knowledge (безопасность, карта
+    источников, исследовательский слой), карта исходных материалов, папка исследований с публикациями и стандартами и три
+    субмодуля.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:17
+    quote: '| [`knowledge/`](../knowledge/) | Safety, source map, research/reference layer. |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:19
+    quote: '| [`knowledge/research/`](../knowledge/research/) | Scientific publications, standards and technical references.
+      |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-published-structure
+  claim_en: The modules folder is described as the 'published course structure', although all remote_id fields are empty and
+    nothing is shown as published.
+  claim_ru: Папка modules описана как «опубликованная структура курса», хотя все поля remote_id пусты и ничто не показано
+    опубликованным.
+  type: observation
+  polarity: negative
+  scope_en: The word 'published' may mean 'the structure meant for publishing'; the pages do not say. Recorded as an unclear
+    wording.
+  scope_ru: Слово «published» может означать «структура, предназначенная для публикации»; страницы этого не поясняют. Записано
+    как неясная формулировка.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:16
+    quote: 'Published course structure: modules and lessons.'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:63
+    quote: 'Nothing in this repository shows that the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-source-map
+  claim_en: 'The source map has 4 rows, two school and two media: robot lab scenarios, safety checklists, robotics demos and
+    postmortems, and open robotics documentation (ROS 2, Gazebo, MoveIt, Nav2) as living API sources.'
+  claim_ru: 'Карта источников содержит 4 строки, две школьные и две медиа: сценарии лабораторных с роботами, чек-листы безопасности,
+    демонстрации и разборы по робототехнике и открытая документация по робототехнике (ROS 2, Gazebo, MoveIt, Nav2) как живые
+    источники API.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-source-map
+    locator: courses/robotics/guide/SOURCES.md:40
+    quote: '4 rows; by layer: media 2, school 2.'
+    relation: supports
+  - source: robotics-source-map
+    locator: courses/robotics/guide/SOURCES.md:44
+    quote: SRC-001 | school | Robot lab scenarios
+    relation: supports
+  - source: robotics-source-map
+    locator: courses/robotics/guide/SOURCES.md:47
+    quote: SRC-004 | media | Open robotics docs
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-case-selection
+  claim_en: The source map says robotics demos should be chosen with a technical decomposition, not only a showcase, and lists
+    safety checklists covering E-stop, battery, speed limit, workspace and a test observer.
+  claim_ru: 'Карта источников говорит, что демонстрации по робототехнике следует отбирать с техническим разбором, а не только
+    как витрину, и перечисляет чек-листы безопасности: аварийный останов, батарея, ограничение скорости, рабочая зона и наблюдатель
+    испытаний.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-source-map
+    locator: courses/robotics/guide/SOURCES.md:46
+    quote: Select cases with a technical decomposition, not only a showcase.
+    relation: supports
+  - source: robotics-source-map
+    locator: courses/robotics/guide/SOURCES.md:45
+    quote: E-stop, battery, speed limit, workspace, test observer.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-submodules
+  claim_en: The submodules are declared in .gitmodules (three entries) and are fetched after cloning with a recursive submodule
+    update.
+  claim_ru: Субмодули объявлены в .gitmodules (три записи) и подтягиваются после клонирования рекурсивным обновлением субмодулей.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:36
+    quote: '(three entries: `knowledge/arcanum12th-documents`, `knowledge/asrp.media-documents`, `clis/arcanum12th-cli`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-src-workflow-not-run
+  claim_en: The publish workflow (status, plan, apply with a confirmation of the course id) is shown as commands; arcanum.yaml
+    sets non-destructive mode and nothing in the repository shows the workflow has been run.
+  claim_ru: Рабочий процесс публикации (статус, план, применение с подтверждением id курса) показан командами; arcanum.yaml
+    задаёт режим non-destructive, и ничто в репозитории не показывает, что процесс запускался.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:63
+    quote: '`arcanum.yaml` sets `mode: non-destructive` and `content_root: modules`.'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/SOURCES.md:60
+    quote: arcanum12th publish apply .arcanum/plans/latest.json --confirm
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-nl-rule
+  claim_en: 'The owner''s rule for the showcase, as quoted: nothing is deleted and nothing is modified; only the presentation
+    changes.'
+  claim_ru: 'Правило владельца для витрины в цитате: ничего не удаляется и не изменяется, меняется только подача.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:11
+    quote: 'The owner''s rule for this showcase: nothing is deleted and nothing is modified; only the presentation changes.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-nl-archive
+  claim_en: The previous README is kept byte-identical in an archive file; it was a short passport with a module flow, a module
+    table, source layers, an editing contract and a CLI workflow.
+  claim_ru: Прежний README хранится побайтно идентичным в архивном файле; это был короткий паспорт со схемой модулей, таблицей
+    модулей, слоями источников, редакторским контрактом и CLI-процессом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: robotics-archive-readme
+    locator: courses/robotics/guide/NO_LOSS.md:15
+    quote: The previous `README.md` is kept byte-identical in
+    relation: supports
+  - source: robotics-archive-readme
+    locator: courses/robotics/guide/NO_LOSS.md:15
+    quote: 'The old README was a short passport: a Mermaid flow, a module table, source layers, an editing contract and a
+      CLI workflow.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-nl-hard-checks
+  claim_en: 'A verification script runs hard checks: archive byte-identical to the tagged README, every URL, number, date
+    and code span of the old README on the new pages, no file deleted or changed against the tag, no forbidden wording and
+    no personal names from the platform snapshot on the pages.'
+  claim_ru: 'Проверочный скрипт выполняет жёсткие проверки: архив побайтно совпадает с README под тегом, каждый URL, число,
+    дата и фрагмент кода прежнего README есть на новых страницах, ни один файл не удалён и не изменён относительно тега, нет
+    запрещённых формулировок и личных имён из снимка платформы.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:32
+    quote: '| H1 | archive byte-identical to the tagged README |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:33
+    quote: '| H2-H4 | every URL, number, date and code span of the old README is on the new pages |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:38
+    quote: '| H11-H12 | no forbidden wording, no personal names from the platform snapshot on the pages |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59
+- id: f-rob-nl-soft-checks
+  claim_en: Four soft checks (proper names, sentence coverage, table rows, EN/RU parity) are listed for human review rather
+    than enforced, and the Mermaid syntax lines are waived because the block is redrawn.
+  claim_ru: Четыре мягкие проверки (имена собственные, покрытие предложений, строки таблиц, паритет EN/RU) отданы на проверку
+    человеку, а не принуждаются; строки синтаксиса Mermaid исключены, так как блок перерисован.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:42
+    quote: 'Soft checks (S1-S4: proper names, sentence coverage, table rows, EN/RU parity) are listed for human review.'
+    relation: supports
+  - source: self
+    locator: courses/robotics/guide/NO_LOSS.md:44
+    quote: The Mermaid syntax lines of the old README are waived in `tools/waivers.json`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b59
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

@@ -1,0 +1,53 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b36-artifacts-course-yaml
+  path: courses/artifacts
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Artifacts course: course.yaml and arcanum.yaml (metadata; two small files grouped)'
+  title_ru: 'Курс об артефактах: course.yaml и arcanum.yaml (метаданные; два малых файла сгруппированы)'
+  genre: reference
+  topic: artifacts-course
+  thesis_en: 'Platform metadata: title and one-sentence description of the course, Russian as default language, status draft,
+    active true, empty remote_id and a non-destructive sync mode.'
+  thesis_ru: 'Метаданные платформы: название и описание курса в одном предложении, русский как язык по умолчанию, статус draft,
+    active true, пустой remote_id и недеструктивный режим синхронизации.'
+  rests_on:
+  - finding: f-b36-course-yaml-status-draft
+    relation: supports
+  - finding: f-b36-course-yaml-description
+    relation: supports
+  - finding: f-b36-course-yaml-remote-empty
+    relation: supports
+  source_base_en: Two configuration files; they cite nothing and make no effect claim. The description is the only statement
+    of purpose in them.
+  source_base_ru: Два конфигурационных файла; ничего не цитируют и не делают утверждений об эффектах. Описание — единственное
+    заявление о цели в них.
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Artifacts course (courses/artifacts)'
+    relation: part_of
+    note_en: Document of the artifacts course repository.
+    note_ru: Документ репозитория курса об артефактах.
+  - target: 'hub doc (same batch): courses/artifacts/README.md'
+    relation: same_topic
+    note_en: The README restates the description and the language.
+    note_ru: README повторяет описание и язык.
+  open_questions_en:
+  - 'status: draft is set in course.yaml; no file in this batch says which lessons are unfinished or what would end the draft
+    state.'
+  open_questions_ru:
+  - 'В course.yaml стоит status: draft; ни один файл партии не говорит, какие уроки не завершены и что закончит статус draft.'
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    notes: '[assemble-hub] path ''courses/artifacts/course.yaml'' -> ''courses/artifacts'': one path per record, no duplicate
+      paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators). The files read
+      are those of the findings'' locators.'
+  origin: agent:2026-12-13:run-courses-hub-b36

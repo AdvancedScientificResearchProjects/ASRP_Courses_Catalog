@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b63-rtos-deep-research-brief
+  path: courses/rtos-embedded-os/knowledge/deep-research/research-brief.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'RTOS course: deep-research brief'
+  title_ru: 'Курс «RTOS»: исследовательская записка deep-research'
+  genre: research-report
+  topic: rtos-embedded-os-course
+  thesis_en: The brief argues that the RTOS course should teach how to state and verify timing claims with measured evidence,
+    not survey APIs; it gives guardrails against overclaiming (guarantees, certification, one RTOS being faster) and plans
+    ten labs.
+  thesis_ru: Записка доказывает, что курс RTOS должен учить формулировать и проверять временные claims с измеренным evidence,
+    а не обзору API; даёт guardrails против завышенных утверждений (гарантии, сертификация, «одна RTOS быстрее») и планирует
+    десять labs.
+  rests_on:
+  - finding: f-b63-rtos-research-brief-axis
+    relation: supports
+  - finding: f-b63-rtos-research-brief-rtos-not-automatic
+    relation: supports
+  - finding: f-b63-rtos-research-brief-fast-vs-realtime
+    relation: supports
+  - finding: f-b63-rtos-research-brief-guard-deadline
+    relation: supports
+  - finding: f-b63-rtos-research-brief-safety-no-cert
+    relation: supports
+  - finding: f-b63-rtos-research-brief-lab-track
+    relation: supports
+  - finding: f-b63-rtos-research-brief-scheduler-outcomes
+    relation: supports
+  source_base_en: 'Mostly the author''s own engineering teaching in Russian with English terms. It names Liu and Layland,
+    a WCET survey, IEC 61508, Zephyr Twister and SEGGER SystemView without references in the text (the course registry sources.yaml
+    lists them). It is notably self-limiting: it separates lab evidence from proof and bans certification and speed claims.
+    It makes no effect claims on health; the only result claims are student learning outcomes, stated as intentions.'
+  source_base_ru: 'В основном собственное инженерное учение автора на русском с английскими терминами. Называет Liu и Layland,
+    обзор WCET, IEC 61508, Zephyr Twister и SEGGER SystemView без ссылок в тексте (в реестре курса sources.yaml они перечислены).
+    Заметно самоограничивающий текст: отделяет evidence лабораторных от доказательства, запрещает claims о сертификации и
+    скорости. Утверждений о влиянии на здоровье нет; единственные claims о результате - цели обучения студентов, заявленные
+    как намерения.'
+  links_internal:
+  - document: courses/rtos-embedded-os/knowledge
+    relation: part_of_series
+    note_en: One of four files of the deep-research package.
+    note_ru: Один из четырёх файлов пакета deep-research.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: RTOS and embedded operating systems (RTOS и встраиваемые операционные системы)'
+    relation: part_of
+    note_en: Document of the RTOS and embedded OS course.
+    note_ru: Документ курса «RTOS и встраиваемые операционные системы».
+  open_questions_en:
+  - Which claims of the brief are checked against the named works? None is quoted from them here.
+  - Are the ten labs written anywhere? school-context.md says not yet.
+  open_questions_ru:
+  - Какие claims записки сверены с названными работами? Ни один не процитирован из них.
+  - Написаны ли десять labs где-либо? school-context.md говорит, что пока нет.
+  origin: agent:2026-12-13:run-courses-hub-b63
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/rtos-embedded-os/knowledge/deep-research -> courses/rtos-embedded-os/knowledge
+      (the document record that holds this file).'

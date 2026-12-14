@@ -1,0 +1,91 @@
+run_id: vrf-courses-hub-b19
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/documents/uap-case-chernobrov-chronal
+  findings_checked: 20
+  passed: 20
+  failed: 0
+  promoted_core: 6
+- path: courses/uap-reverse-engineering/documents/uap-case-egg-lineage-patents
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 6
+- path: courses/uap-reverse-engineering/documents/uap-case-lazar-s4-element115
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 7
+- path: courses/uap-reverse-engineering/documents/uap-guide-evidence-safety
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  promoted_core: 7
+- path: courses/uap-reverse-engineering/documents/uap-guide-no-loss-legacy
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 4
+- path: courses/uap-reverse-engineering/documents/uap-guide-sources-open
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 6
+- path: courses/uap-reverse-engineering/documents/uap-guide-structure
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 6
+- path: courses/uap-reverse-engineering/documents/uap-knowledge-readme
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 3
+notes: 'Every quote opened at its locator in the course files and confirmed verbatim; claims say no more than the text. No
+  personal data, prices, contract terms or student data recorded (author surnames spelled two ways, an exercise participant
+  and inventor names are not in the findings; the public claimants appear only as named in case-study quotes). own-text findings
+  are set to proven (the document says this); study-text stay stated. Promoted to core: the document rests_on findings of
+  non-empirical type; hypothesis-type candidates (f-uapch-organism-hypothesis, f-uapeg-closed-loop) stay raw because core
+  would need falsifiable_by/alternatives/assumptions. Minor remarks (kept passed): f-uaplz-claims-table-l1 lists antimatter
+  reactor but quotes only rows 13, 15, 16 (row 14 supports it); ''advanced aerospace transport'' for AIT comes from the course''s
+  own module text (guide/MODULES.md:36), not the case study; document-record links_internal paths (courses/...) are not corner
+  documents and are flagged only by quote_check.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b19-uap-case-chernobrov-chronal.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-case-egg-lineage-patents.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-case-lazar-s4-element115.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-no-loss-legacy.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-sources-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-knowledge-readme.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b19-uap-case-chernobrov-chronal.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-case-egg-lineage-patents.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-case-lazar-s4-element115.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-evidence-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-no-loss-legacy.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-sources-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b19-uap-knowledge-readme.yaml
+  sha256: n/a

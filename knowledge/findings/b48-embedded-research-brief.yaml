@@ -1,0 +1,1316 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48rb-doc-identity
+  claim_en: The file is a research brief for the course "Программирование встроенных систем" with a stated snapshot date of
+    2026-06-28.
+  claim_ru: Файл — исследовательская записка для курса «Программирование встроенных систем» с указанной датой среза 2026-06-28.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:1
+    quote: '# Research Brief'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:7
+    quote: 'Дата среза: 2026-06-28'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-loop-thesis
+  claim_en: The brief recommends building the course around an engineering loop from hardware facts through C/C++ constraints,
+    driver boundary, reproducible artifact and test/debug evidence to field diagnostics, and warns against teaching C/C++
+    apart from memory map, startup/linker artifacts, datasheet limits and field observability.
+  claim_ru: Записка рекомендует строить курс вокруг инженерной петли от фактов о железе через ограничения C/C++, границу драйвера,
+    воспроизводимый артефакт и test/debug evidence до полевой диагностики и предостерегает от преподавания C/C++ отдельно
+    от memory map, startup/linker-артефактов, ограничений datasheet и наблюдаемости в поле.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:11
+    quote: Курс стоит строить вокруг инженерной петли
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:11
+    quote: опасно преподавать C/C++ отдельно от memory map
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-defects-claim
+  claim_en: The brief asserts that most embedded defects arise at the boundaries of language, compiler, interrupts, peripherals
+    and power; no source, count or study is given for this.
+  claim_ru: Записка утверждает, что большая часть дефектов во встраиваемых системах возникает на границах языка, компилятора,
+    прерываний, периферии и питания; источник, подсчёт или исследование не приведены.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:11
+    quote: большая часть дефектов возникает на границах языка
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-misra-subset
+  claim_en: 'The brief says MISRA and SEI CERT are useful as sources of local quality rules but the course needs an explicit
+    "course subset": which rules are checked automatically, by review, with documented deviation, or left out.'
+  claim_ru: 'Записка говорит, что MISRA и SEI CERT полезны как источник локальных правил качества, но курсу нужен явный «course
+    subset»: какие правила проверяются автоматически, на review, с документированным отклонением или исключены.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s1
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:13
+    quote: MISRA и SEI CERT полезны как источник локальных правил качества
+    relation: supports
+  - source: b48rb-s1
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:13
+    quote: курсу нужен явный "course subset"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-misra-license
+  claim_en: The brief states that the full MISRA text must not be retold without a licence.
+  claim_ru: Записка указывает, что полный текст MISRA нельзя пересказывать без лицензии.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s1
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:13
+    quote: Полный MISRA-text не должен пересказываться без лицензии.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-core-vs-vendor
+  claim_en: The brief says Arm/CMSIS give the generic core map (exception model, NVIC, SysTick, startup entry points, device
+    headers) while vendor manuals give what the generic guide lacks (peripheral base addresses, reset values, clock tree,
+    pin mux, flash limits, electrical limits, errata).
+  claim_ru: Записка говорит, что Arm/CMSIS дают общую карту ядра (exception model, NVIC, SysTick, точки входа startup, device
+    headers), а руководства вендоров — то, чего нет в общем руководстве (базовые адреса периферии, reset values, clock tree,
+    pin mux, ограничения flash, электрические пределы, errata).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b48rb-s3
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:17
+    quote: Arm/CMSIS дают общую карту ядра
+    relation: supports
+  - source: b48rb-s3
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:17
+    quote: Vendor manuals дают то, чего нет в generic guide
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-first-module-gpio
+  claim_en: The brief recommends that the first module include a task tracing one GPIO toggle from datasheet pin to register
+    write, disassembly, map file and measurable behaviour on a board or simulator.
+  claim_ru: 'Записка рекомендует включить в первый модуль задание: проследить один GPIO toggle от вывода datasheet до записи
+    в регистр, дизассемблера, map-файла и измеримого поведения на плате или симуляторе.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:27
+    quote: первый модуль должен включать задание "найти путь одного GPIO toggle"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-c-risks
+  claim_en: The brief lists the main C/C++ risks for embedded work (undefined behaviour, integer conversions, aliasing, volatile
+    misuse, ISR-shared races and others) and says they are harder to catch because they may appear only at a given optimization
+    level, interrupt timing or silicon state.
+  claim_ru: Записка перечисляет главные риски C/C++ для embedded (неопределённое поведение, преобразования целых, aliasing,
+    неверное использование volatile, гонки в общем с ISR состоянии и др.) и говорит, что их трудно ловить, так как они могут
+    проявляться только при определённом уровне оптимизации, тайминге прерываний или состоянии кремния.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:31
+    quote: 'Главные риски: undefined behavior'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:31
+    quote: только при конкретном optimization level
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-volatile-teaching
+  claim_en: 'The brief says volatile should be taught narrowly: it tells the compiler that access has observable side effects,
+    but does not make an operation atomic, is not a lock, and does not replace barriers or critical sections.'
+  claim_ru: 'Записка говорит, что volatile нужно преподавать узко: оно сообщает компилятору о наблюдаемых побочных эффектах
+    доступа, но не делает операцию атомарной, не является lock и не заменяет barriers или critical sections.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:33
+    quote: '`volatile` нужно преподавать узко'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:33
+    quote: Оно не делает операцию атомарной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-local-rules
+  claim_en: 'The brief proposes a local rule subset: hardware registers only through named accessors or CMSIS/vendor headers,
+    no malloc/free in interrupt or boot-critical paths without justification, explicit-width integers near registers, a synchronization
+    story for ISR-shared state, and a documented reason, scope, reviewer and test for every deviation.'
+  claim_ru: 'Записка предлагает локальный набор правил: регистры только через именованные accessors или CMSIS/vendor headers,
+    без malloc/free в прерываниях и boot-критичном пути без обоснования, целые явной ширины у регистров, схема синхронизации
+    для общего с ISR состояния, у каждого отклонения — причина, область, reviewer и тест.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:37
+    quote: все hardware registers проходят через именованные accessors
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:38
+    quote: никакого `malloc/free` в interrupt path
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:42
+    quote: каждый rule deviation документируется
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-driver-contract
+  claim_en: The brief says a teaching driver should be a contract, not a set of register writes, with layers (register layer,
+    low-level driver, board support, application) and, for an RTOS variant, ISR-to-task handoff, priority policy and timeout
+    propagation.
+  claim_ru: Записка говорит, что учебный драйвер должен быть контрактом, а не набором записей в регистры, со слоями (регистровый,
+    низкоуровневый драйвер, board support, прикладной) и, для варианта с RTOS, передачей ISR-в-задачу, политикой приоритетов
+    и распространением таймаутов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:46
+    quote: Драйвер в учебном курсе должен быть контрактом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-zephyr-reference
+  claim_en: The brief calls Zephyr a useful reference architecture because its device model separates compile-time configuration,
+    read-only config data, runtime driver data and generic subsystem APIs.
+  claim_ru: Записка называет Zephyr полезной reference architecture, так как его device model разделяет compile-time конфигурацию,
+    read-only config data, runtime-данные драйвера и общие API подсистем.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b48rb-s4
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:48
+    quote: Zephyr полезен как reference architecture
+    relation: supports
+  - source: b48rb-s4
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:48
+    quote: device model разделяет compile-time configuration
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-freertos-optional
+  claim_en: 'The brief keeps FreeRTOS optional: useful for task-interrupt communication primitives but not a mandatory dependency
+    of all lessons; the bare-metal path is the base and the RTOS path an extension.'
+  claim_ru: 'Записка оставляет FreeRTOS необязательным: полезен для примитивов связи между задачами и прерываниями, но не
+    обязательная зависимость всех уроков; bare-metal путь базовый, RTOS — расширение.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s5
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:48
+    quote: не должен превращаться в обязательную зависимость
+    relation: supports
+  - source: b48rb-s5
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:48
+    quote: Bare-metal path нужен как базовый
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-driver-topics
+  claim_en: 'The brief lists critical driver topics: init order, non-blocking and timeout behaviour, buffer ownership and
+    DMA/cache issues, error model, and test seams that separate pure logic from register I/O.'
+  claim_ru: 'Записка перечисляет критичные темы драйверов: порядок инициализации, неблокирующее поведение и таймауты, владение
+    буферами и проблемы DMA/cache, модель ошибок и test seams, отделяющие чистую логику от register I/O.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:52
+    quote: 'init order: clocks, reset'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:56
+    quote: 'test seams: pure logic separately'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-reproducible-build
+  claim_en: The brief requires a reproducible build (fixed toolchain, CMake toolchain file or Make rules, pinned flags, linker
+    script, startup file, logs) and says "press Build in the IDE" is not enough, the IDE being allowed only as a shell over
+    explainable commands.
+  claim_ru: Записка требует воспроизводимой сборки (зафиксированный toolchain, CMake toolchain file или Make rules, закреплённые
+    флаги, linker script, startup file, логи) и говорит, что «нажми Build в IDE» недостаточно, IDE допустима лишь как оболочка
+    над объяснимыми командами.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:60
+    quote: Курс должен требовать воспроизводимости
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:60
+    quote: IDE допустима только как оболочка
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-flash-debug-method
+  claim_en: 'The brief lists the artifacts to teach: compiler flags, linker script, ELF/HEX/BIN/MAP outputs, a flash and debug
+    session through an OpenOCD or pyOCD server with GDB, and failure logs with exact command, probe serial, firmware hash
+    and reset reason.'
+  claim_ru: 'Записка перечисляет артефакты для обучения: флаги компилятора, linker script, выходы ELF/HEX/BIN/MAP, сессию
+    прошивки и отладки через сервер OpenOCD или pyOCD с GDB и логи сбоев с точной командой, серийным номером probe, хэшем
+    прошивки и причиной reset.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s8
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:66
+    quote: ELF for debug, HEX/BIN for flashing, MAP for review
+    relation: supports
+  - source: b48rb-s8
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:67
+    quote: OpenOCD or pyOCD server
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-debug-scope
+  claim_en: 'The brief says debugging should cover both local symptoms and root cause: hard faults, stack overflow, invalid
+    vector table, wrong clock setup, bad flash address, semihosting traps and optimized-out variables.'
+  claim_ru: 'Записка говорит, что отладка должна покрывать и локальные симптомы, и первопричину: hard faults, переполнение
+    стека, неверную таблицу векторов, неверную настройку clock, неверный адрес flash, ловушки semihosting и оптимизированные
+    переменные.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:70
+    quote: Debugging should cover both local symptoms and root cause
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-test-pyramid
+  claim_en: 'The brief frames embedded testing as a pyramid with explicit blind spots: host unit tests, static analysis, simulation,
+    and hardware-in-the-loop, with HIL required for real clocks, electrical behaviour, timing edges, ADC noise, power modes
+    and watchdog recovery.'
+  claim_ru: 'Записка рассматривает тестирование embedded как пирамиду с явными слепыми зонами: host unit-тесты, статический
+    анализ, симуляция и hardware-in-the-loop, причём HIL нужен для реальных clocks, электрического поведения, граней тайминга,
+    шума ADC, режимов питания и восстановления watchdog.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:74
+    quote: Embedded testing should be framed as a pyramid with explicit blind spots
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:79
+    quote: 'HIL: required for real clocks'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-static-analysis-limit
+  claim_en: The brief states that static analysis catches language-rule violations and code patterns but does not validate
+    hardware timing.
+  claim_ru: Записка заявляет, что статический анализ ловит нарушения языковых правил и шаблоны кода, но не проверяет тайминг
+    железа.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:77
+    quote: but does not validate hardware timing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-simulator-limit
+  claim_en: The brief says the course must mark simulator limitations clearly (model fidelity is not silicon fidelity) and
+    must not imply that a simulator pass equals a hardware pass.
+  claim_ru: Записка говорит, что курс должен ясно помечать ограничения симулятора (точность модели не равна точности кремния)
+    и не должен подразумевать, что прохождение в симуляторе равно прохождению на железе.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s7
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:81
+    quote: model fidelity is not silicon fidelity
+    relation: supports
+  - source: b48rb-s7
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:126
+    quote: Do not imply simulator pass equals hardware pass.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-unit-tools
+  claim_en: The brief names Ceedling/Unity/CMock as a low-friction C unit-testing path and Renode as support for simulator-backed
+    tests, tracing and peripheral access logging.
+  claim_ru: Записка называет Ceedling/Unity/CMock малозатратным путём модульного тестирования C, а Renode — поддержкой тестов
+    на симуляторе, трассировки и журнала доступа к периферии.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b48rb-s6
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:81
+    quote: Ceedling/Unity/CMock can provide a low-friction C unit testing path
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-reliability-in-labs
+  claim_en: 'The brief says reliability topics belong inside labs, not only at the end: every firmware exercise can log firmware
+    version, build hash, boot count, reset reason and one health counter.'
+  claim_ru: 'Записка говорит, что темы надёжности должны быть внутри лабораторных, а не только в конце: каждое упражнение
+    может логировать версию прошивки, build hash, число загрузок, причину reset и один счётчик здоровья.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:92
+    quote: Reliability topics should be embedded into labs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-watchdog-antipattern
+  claim_en: The brief calls "kick the watchdog in the main loop" an anti-pattern and says a defensible policy monitors progress
+    of critical tasks, logs context before reset when possible and treats resets as evidence to investigate.
+  claim_ru: Записка называет «пинать watchdog в главном цикле» антипаттерном и говорит, что защищаемая политика следит за
+    прогрессом критичных задач, по возможности логирует контекст перед reset и считает reset свидетельством для расследования.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:94
+    quote: anti-pattern "kick it in the main loop"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-observability-scope
+  claim_en: 'The brief scopes observability for the course: a minimal structured log over UART/RTT/SWO, Cortex-M reset and
+    fault register decoding, a persistent crash record where hardware allows, health counters and a field-debug bundle.'
+  claim_ru: 'Записка очерчивает наблюдаемость для курса: минимальный структурированный лог по UART/RTT/SWO, декодирование
+    reset и fault-регистров Cortex-M, постоянная запись о сбое где позволяет железо, счётчики здоровья и пакет для полевой
+    отладки.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:98
+    quote: minimal structured log format over UART/RTT/SWO
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:102
+    quote: field-debug bundle
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-module-spine
+  claim_en: 'The brief recommends a five-step module spine: MCU map with one visible peripheral action, C/C++ correctness
+    and local rules, driver boundary with fakes then a board smoke test, build/test/debug pipeline, and reliability (watchdog,
+    reset reason, power modes, field report).'
+  claim_ru: 'Записка рекомендует каркас из пяти шагов: карта MCU с одним видимым действием периферии, корректность C/C++ и
+    локальные правила, граница драйвера с fake-блоками и затем smoke-тест на плате, конвейер build/test/debug и надёжность
+    (watchdog, причина reset, режимы питания, полевой отчёт).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:106
+    quote: 'Recommended module spine:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:112
+    quote: 'Reliability: watchdog, brown-out/reset reason'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-assessment-evidence
+  claim_en: 'The brief says assessment should require evidence: a source patch, build command and version, map/size output,
+    test log, flash/debug log and a short engineering note on assumptions and failure modes.'
+  claim_ru: 'Записка говорит, что проверка должна требовать evidence: патч исходников, команду и версию сборки, вывод map/size,
+    тестовый лог, лог прошивки/отладки и короткую инженерную заметку о допущениях и режимах отказа.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:114
+    quote: 'Assessment should require evidence:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:121
+    quote: short engineering note explaining assumptions and failure modes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-nongoal-misra
+  claim_en: The brief lists as a caution that MISRA compliance must not be presented as achievable by reading a checklist,
+    since it needs process, tooling, deviations and review evidence.
+  claim_ru: 'Записка в числе предостережений указывает, что соответствие MISRA нельзя подавать как достижимое чтением чек-листа:
+    нужны процесс, инструменты, отклонения и доказательства review.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b48rb-s1
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:125
+    quote: Do not present MISRA compliance as achievable by reading a checklist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-nongoal-electrical
+  claim_en: The brief cautions against generic electrical instructions for motors, batteries, chargers or mains circuits (each
+    lab needs board-specific limits and protection) and against teaching direct register writes without showing reserved-bit
+    and read-modify-write hazards.
+  claim_ru: Записка предостерегает от общих электрических инструкций для моторов, батарей, зарядных устройств и сетевых цепей
+    (для каждой лабораторной нужны пределы и защита конкретной платы) и от обучения прямым записям в регистры без показа опасностей
+    reserved-битов и read-modify-write.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:127
+    quote: Do not give generic electrical instructions for motors, batteries
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:128
+    quote: Do not teach direct register writes without showing reserved-bit
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48rb-nongoal-blogs
+  claim_en: 'The brief says blog posts must not be used as normative authority: they serve for practical patterns and are
+    to be compared with official documentation.'
+  claim_ru: 'Записка говорит, что посты блогов нельзя использовать как нормативный авторитет: они служат для практических
+    шаблонов и сверяются с официальной документацией.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/research-brief.md:129
+    quote: Do not use blog posts as normative authority
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

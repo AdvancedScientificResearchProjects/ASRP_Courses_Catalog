@@ -1,0 +1,62 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-es-es-knowledge-layer
+  path: courses/embedded-systems/knowledge/README.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Embedded systems course knowledge layer: README, deep-research package and open questions (grouped: three files)'
+  title_ru: 'Слой знаний курса по встроенным системам: README, пакет глубокого исследования и открытые вопросы (группа из
+    трёх файлов)'
+  genre: reference
+  topic: embedded-systems-course
+  thesis_en: 'The knowledge layer commits the course to a source-first posture (no timing, safety or certification claim without
+    documentation, a standard, a paper or a measurement), maps 22 registered sources to course topics, and admits blockers:
+    no public MISRA text, family-specific vendor manuals, simulators that do not prove silicon, and no concrete board labs
+    yet.'
+  thesis_ru: 'Слой знаний обязывает курс к позиции source-first (никаких утверждений о timing, safety или certification без
+    документации, стандарта, статьи или измерения), сопоставляет 22 зарегистрированных источника с темами курса и признаёт
+    блокеры: нет публичного текста MISRA, руководства вендоров относятся к семействам, симуляторы не доказывают кремний, конкретных
+    лабораторных на платах пока нет.'
+  rests_on:
+  - finding: f-eskl-source-first
+    relation: supports
+  - finding: f-eskl-coverage-map-drs
+    relation: supports
+  - finding: f-eskl-source-count
+    relation: supports
+  - finding: f-eskl-simulator-limit
+    relation: qualifies
+  - finding: f-eskl-research-followups
+    relation: qualifies
+  source_base_en: The README files are the course's own text. The deep-research package cites registry ids (DRS-001 to DRS-022)
+    and named products and standards without titles or DOIs; the registry file was not opened. The Russian-language text is
+    a research brief cut off on 2026-06-28 and openly marks what is missing.
+  source_base_ru: README — собственный текст курса. Пакет глубокого исследования ссылается на идентификаторы реестра (DRS-001
+    … DRS-022) и называет продукты и стандарты без названий и DOI; файл реестра не открывался. Русский текст — исследовательская
+    сводка со срезом 2026-06-28, открыто отмечающая, чего не хватает.
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Embedded Systems Programming'
+    relation: part_of
+    note_en: Knowledge layer of courses/embedded-systems.
+    note_ru: Слой знаний курса courses/embedded-systems.
+  open_questions_en:
+  - Whether the DRS-001 to DRS-022 sources were opened and verified; titles are not in these files.
+  - Whether blockers (MCU choice, concrete labs) were closed after 2026-06-28.
+  open_questions_ru:
+  - Открывались ли и проверялись ли источники DRS-001 … DRS-022; названий в этих файлах нет.
+  - Закрыты ли блокеры (выбор MCU, конкретные лабораторные) после 2026-06-28.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/embedded-systems/knowledge/README.md (with deep-research/README.md, deep-research/open-questions.md)''
+      -> ''courses/embedded-systems/knowledge/README.md'': one path per record, no duplicate paths (K2), and every quoted
+      file of the record lies inside a document of the corner (K3 self locators). The files read are those of the findings''
+      locators.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

@@ -1,0 +1,1328 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapm3l1-status-draft
+  claim_en: The lesson's metadata marks it as draft; its description gives the purpose as estimating motion claims and uncertainty
+    before proposing propulsion.
+  claim_ru: 'Метаданные урока помечают его как черновик; описание называет цель: оценить заявления о движении и неопределённость
+    до выдвижения движительной гипотезы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/lesson.yaml:7
+    quote: 'Lesson: estimating motion claims and uncertainty before proposing propulsion.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-goal
+  claim_en: 'The lesson''s goal: turn a statement like ''it accelerated at hundreds of g'' into a computation with units and
+    an uncertainty, and see where the range assumption does all the work.'
+  claim_ru: 'Цель урока: превратить утверждение вроде «он ускорялся на сотни g» в расчёт с единицами и неопределённостью и
+    увидеть, где всю работу делает предположение о дальности.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:10
+    quote: Turn "it accelerated at hundreds of g" into an actual computation with units and an uncertainty
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-frame-no-origin
+  claim_en: The lesson states that UAP are unidentified observations and an engineering problem, and that no source in it
+    establishes extraterrestrial origin.
+  claim_ru: Урок заявляет, что UAP — неидентифицированные наблюдения и инженерная задача и что ни один источник в нём не устанавливает
+    внеземного происхождения.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:12
+    quote: No source here establishes extraterrestrial origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-linear-in-range
+  claim_en: From a single sensor an angular rate and an assumed range give a transverse velocity v = omega times R; inferred
+    speed and acceleration scale linearly with the assumed range, so kinematics are a function of range, not a number. This
+    is elementary geometry stated correctly.
+  claim_ru: Из угловой скорости одного сенсора и предполагаемой дальности получается поперечная скорость v = ω·R; выводимые
+    скорость и ускорение линейны по предполагаемой дальности, так что кинематика — функция дальности, а не число. Это элементарная
+    геометрия, изложенная верно.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:24
+    quote: '**Everything scales linearly with R.** Double the assumed range, double the inferred speed and acceleration.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:35
+    quote: so the kinematics are a *function of R*, not a number.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-range-40pct
+  claim_en: The lesson says range is usually the dominant uncertainty and that a plus-or-minus 40 percent range error is typical.
+    No source or dataset is given for the 40 percent; later worked examples use it as an assumed band.
+  claim_ru: Урок говорит, что дальность обычно главная неопределённость и что типична ошибка дальности ±40 %. Источник или
+    набор данных для 40 % не указаны; в дальнейших примерах эта полоса принята как допущение.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:35
+    quote: the range is usually the dominant uncertainty (±40 % typical)
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:112
+    quote: '**Error budget:** range ±40 % (dominant), clock sync, own-ship attitude.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-hundred-g
+  claim_en: The lesson argues that 'hundreds of g' for a large craft is un-established rather than unexplained, because the
+    g is a function of the unmeasured range, and adds that no known crewed airframe tolerates 100 g.
+  claim_ru: Урок доказывает, что «сотни g» для большого аппарата — не «необъяснено», а «не установлено», потому что g — функция
+    неизмеренной дальности, и добавляет, что ни один известный пилотируемый планер не выдерживает 100 g.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:38
+    quote: '**"Hundreds of g" for a large craft is not "unexplained" — it is "un-established", because the g itself is a function
+      of the unmeasured R.**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:38
+    quote: no known crewed airframe tolerates this
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-energy-budget
+  claim_en: 'An energy bound is given: a 1000 kg object changing velocity by 1 km/s in 1 s needs about 5e8 W. The arithmetic
+    is half of mass times velocity squared per second (taken from rest); the lesson gives no source for the framing as a ''small
+    power station''.'
+  claim_ru: 'Дана оценка энергии: объект массой 1000 кг, меняющий скорость на 1 км/с за 1 с, требует около 5·10⁸ Вт. Расчёт
+    — половина массы на квадрат скорости в секунду (с нуля); источника для сравнения с «небольшой электростанцией» урок не
+    даёт.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:39
+    quote: A 1000 kg object doing Δv = 1 km/s in 1 s needs P ~ 5×10⁸ W — a small power station.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:72
+    quote: '- ΔKE = ½·m·Δv² = ½·1000·(1000)² = 5×10⁸ J → P = ΔKE/Δt = 5×10⁸ W.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-radiator
+  claim_en: The senior-track block estimates that rejecting 5e8 W as heat at 300 K needs about one square kilometre of radiator
+    and calls its absence a kill condition. The estimate assumes all the energy is dissipated as heat within one second at
+    the assumed mass; the lesson itself names mass and time as the dominant uncertainty.
+  claim_ru: Блок углублённого трека оценивает, что сброс 5·10⁸ Вт тепла при 300 К требует около квадратного километра радиатора,
+    и называет его отсутствие условием опровержения. Оценка предполагает, что вся энергия рассеивается теплом за секунду при
+    принятой массе; сам урок называет массу и время главной неопределённостью.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:73
+    quote: '**~10⁶ m² ≈ 1 km² of radiator**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:75
+    quote: '- Uncertainty: dominant term is the assumed mass m (here 1000 kg) and Δt;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-contested-heat
+  claim_en: In the contested box on the missing heat the lesson lists two positions (exotic waste-free propulsion, grade D;
+    the missing heat as falsifier, grade A reasoning), names the infrared band of the encounter as what would settle it, and
+    forbids concluding exotic from a high-power inference with no thermal signature.
+  claim_ru: В спорном блоке о «тепле, которого не было» урок приводит две позиции (экзотический безотходный движитель, оценка
+    D; отсутствие тепла как опровергатель, рассуждение оценки A), называет ИК-диапазон события тем, что решит вопрос, и запрещает
+    делать вывод об экзотике из вывода о высокой мощности без тепловой сигнатуры.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:68
+    quote: '**You may NOT conclude** "exotic" from a high-power inference with no thermal signature; the signature''s absence
+      is the kill condition.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-asweep-ordinary-subband
+  claim_en: The lesson asserts that for any single-sensor clip there is always a large sub-band of range where the case is
+    perfectly ordinary. This is shown with one GOFAST-like example (omega 5 mrad/s, ordinary below 10 g) and is not demonstrated
+    for 'any' clip; with a larger angular rate or a narrower plausible range the ordinary band could shrink.
+  claim_ru: Урок утверждает, что для любого клипа с одного сенсора всегда есть большая полоса дальностей, где случай вполне
+    обычен. Это показано на одном примере вида GOFAST (ω 5 мрад/с, обычное — ниже 10 g) и не доказано для «любого» клипа;
+    при большей угловой скорости или более узком правдоподобном диапазоне дальностей обычная полоса может сузиться.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:65
+    quote: for any single-sensor clip there is **always a large sub-band of R where the case is perfectly ordinary**.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:56
+    quote: ordinary_g = 10
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-worked-numbers
+  claim_en: A worked example gives transverse speeds of 5, 25 and 100 m/s for ranges of 1, 5 and 20 km at 5 mrad/s, and a
+    closed-form case reports 2.55 plus or minus 1.02 g (about 40 percent, dominated by range). The arithmetic is internally
+    consistent.
+  claim_ru: Разобранный пример даёт поперечные скорости 5, 25 и 100 м/с для дальностей 1, 5 и 20 км при 5 мрад/с, а замкнутый
+    случай даёт 2,55 ± 1,02 g (около 40 %, доминирует дальность). Арифметика внутренне согласована.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:83
+    quote: '- **Worked example.** ω = 5 mrad/s, R = 5 km → v⊥ = 25 m/s. At R = 1 km → v⊥ = 5 m/s; at R = 20 km → 100 m/s.
+      Same pixels; ×20 difference.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:136
+    quote: 'Report: a = 2.55 +/- 1.02 g (a 40% relative uncertainty, dominated by range).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed. Arithmetic rechecked: 5/25/100 m/s, 2.55 g, 1.02 g, 40 percent.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-ait-definition
+  claim_en: The lesson defines its own term AIT, 'Aerospace Identity Threshold', as the kinematic envelope beyond which ordinary
+    aerospace cannot explain the object. The module README and content call the same label 'advanced' or 'advanced-transport'
+    candidate, so the expansion of the acronym differs between files.
+  claim_ru: Урок определяет собственный термин AIT, «Aerospace Identity Threshold», как кинематический конверт, за которым
+    обычная аэрокосмика не объясняет объект. README и content.md модуля называют ту же метку кандидатом в «перспективный»
+    транспорт, так что расшифровка аббревиатуры в файлах различается.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:88
+    quote: '"Aerospace Identity Threshold" (course term): the kinematic envelope beyond which ordinary aerospace cannot explain
+      the object'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:21
+    quote: 4. State the AIT (advanced) threshold and what it would take to establish it (`→ Q2`).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 88 defines AIT as 'Aerospace Identity Threshold' and line 21 writes 'AIT (advanced) threshold', so the lesson's
+      own two expansions do differ. But the claim says the module README also calls the label 'advanced' or 'advanced-transport'
+      candidate; the module README only says 'AIT Candidate Threshold' and 'AIT threshold' and never expands the acronym (the
+      module content.md and module.yaml do use 'advanced-transport' wording). Claim misattributes to the README.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-ait-requirements
+  claim_en: To establish AIT the lesson requires an independent range, multi-sensor time alignment and a ruled-out ordinary
+    explanation, and says that promoting a case to AIT without independent range is the single error the course exists to
+    prevent. The diagram adds a mandatory heat or efflux signature as a final gate.
+  claim_ru: Чтобы установить AIT, урок требует независимую дальность, мультисенсорную временную привязку и исключённое обычное
+    объяснение и говорит, что повышение случая до AIT без независимой дальности — единственная ошибка, для предотвращения
+    которой существует курс. Диаграмма добавляет последним шлюзом обязательную тепловую сигнатуру или выхлоп.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:88
+    quote: 'To **establish** AIT you need: independent range (not inferred from the same pixels) + multi-sensor time alignment
+      + a ruled-out ordinary explanation.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:102
+    quote: SIG{"Mandatory signature present? (heat/efflux)"}
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-contested-100g
+  claim_en: On '100 g implies exotic' the lesson lists two positions (impossible for human tech, grade D with no range; the
+    g is computed at an assumed range, grade A reasoning), names independent range as what would settle it, and forbids concluding
+    exotic from a range-dependent number.
+  claim_ru: О тезисе «100 g ⇒ экзотика» урок приводит две позиции (невозможно для человеческих технологий, оценка D без дальности;
+    g рассчитано при предполагаемой дальности, рассуждение оценки A), называет независимую дальность тем, что решит вопрос,
+    и запрещает делать вывод об экзотике из числа, зависящего от дальности.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:109
+    quote: '**You may NOT conclude** exotic from a range-dependent number.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-capstone-lab
+  claim_en: The capstone lab (paper or Python, level H0) has the student recompute acceleration across a range band, show
+    where it is ordinary, state an error budget and a kill condition (an independent range placing it in the ordinary band),
+    and say that even a genuinely high-g object would be unidentified, not origin-established.
+  claim_ru: Лаборатория-капстон (бумага или Python, уровень H0) просит пересчитать ускорение по полосе дальностей, показать,
+    где оно обычное, составить бюджет ошибок и условие опровержения (независимая дальность, переводящая случай в обычную полосу)
+    и сказать, что даже реально высокое g оставило бы объект неидентифицированным, а не «происхождение установлено».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:112
+    quote: '**What a positive would NOT prove:** even a genuinely high-g object is "unidentified-high-g", not "origin-established".'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:112
+    quote: '**Kill condition:** an independent range putting a inside the ordinary band.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-g-tolerances
+  claim_en: A reference table of approximate g tolerances (trained human about 9 g briefly, fighter airframe about 15 g, drone
+    airframe 30-40 g, artillery-shell electronics 1e4-1e5 g, rated solid-state electronics about 1e4 g) is given 'for context'
+    with no source; the lesson concludes that hundreds of g for a macroscopic object exceeds every relevant limit and is unsupported
+    without independent range and a signature.
+  claim_ru: Справочная таблица приблизительных пределов перегрузки (обученный человек около 9 g кратко, планер истребителя
+    около 15 g, планер дрона 30–40 g, электроника артиллерийского снаряда 10⁴–10⁵ g, номинальная твердотельная электроника
+    около 10⁴ g) дана «для контекста» без источника; урок заключает, что сотни g для макрообъекта превышают все релевантные
+    пределы и не подкреплены без независимой дальности и сигнатуры.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:121
+    quote: 'Material g-tolerances (approximate, for context): human-trained ~9g brief; fighter airframe ~15g limit; drone
+      airframe ~30-40g; artillery-shell electronics ~10^4-10^5 g; solid-state electronics (rated) ~10^4 g.'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:121
+    quote: The inference is not 'impossible' (b is logically possible) but 'unsupported without independent range + a signature
+      consistent with that g-load'.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-g-limit-inconsistency
+  claim_en: 'The lesson gives two different g limits for solid payloads: one section says even solid payloads face limits
+    of about 100-1000 g, while the reference table lists artillery-shell and rated solid-state electronics at about 10,000
+    g and more. The scope (payload structure versus electronics) may explain the gap, but the text does not say so.'
+  claim_ru: 'Урок даёт два разных предела g для твёрдых нагрузок: один раздел говорит, что даже твёрдые нагрузки ограничены
+    примерно 100–1000 g, а таблица называет для электроники артиллерийских снарядов и номинальной твердотельной электроники
+    около 10 000 g и выше. Разницу могут объяснять разные объекты (конструкция нагрузки и электроника), но текст этого не
+    говорит.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:38
+    quote: even solid payloads face ~10²–10³ g limits.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:121
+    quote: artillery-shell electronics ~10^4-10^5 g; solid-state electronics (rated) ~10^4 g.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-ait-class-inconsistency
+  claim_en: The gate diagram labels the node reached after passing all gates, which it names AIT, as class 'C3+ anomalous
+    candidate', while the classification ladder in the same lesson defines C3 as an anomalous candidate and C4 as the AIT
+    candidate. The labels for AIT therefore differ between the diagram and the ladder.
+  claim_ru: Диаграмма шлюзов называет узел, достигаемый после прохождения всех шлюзов и обозначенный AIT, классом «C3+ anomalous
+    candidate», тогда как лестница классификации в том же уроке определяет C3 как аномального кандидата, а C4 как кандидата
+    AIT. Метки для AIT в диаграмме и в лестнице различаются.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:101
+    quote: AIT["C3+ anomalous candidate"]:::ok
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:124
+    quote: C4 AIT candidate (kinematics beyond ordinary aerospace, independent range)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passed. 'C3+' at line 101 is open-ended and could be read to include C4; the wording differs from the ladder at
+      line 124 (C4 AIT candidate), which is what the finding records.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-ladder
+  claim_en: The lesson presents a classification ladder from C0 (noise, resolved misidentification) to C5 (engineering test
+    programme), says a case cannot skip a class, and states that AARO's published record contains no case above C2 and most
+    public cases sit at C0-C2. The AARO statement is attributed without a citation in this paragraph.
+  claim_ru: Урок приводит лестницу классификации от C0 (шум, разрешённое ошибочное опознание) до C5 (инженерная программа
+    испытаний), говорит, что класс нельзя перепрыгнуть, и утверждает, что опубликованный материал AARO не содержит случаев
+    выше C2, а большинство публичных случаев — C0–C2. Утверждение об AARO дано без ссылки в этом абзаце.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:124
+    quote: 'A case under study moves up a classification ladder: C0 noise'
+    relation: supports
+  - source: ref-aaro-2024-uapm3l1
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:124
+    quote: AARO's published record contains no case above C2 (no confirmed anomalous technology)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''ref-aaro-2024-uapm3l1''] (Addendum C rule
+      3). [assemble] record_status proven → stated: a retelling (study-text) does not show what the retold source says (K13).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-ownship
+  claim_en: 'The own-ship confound: a sensor on a moving platform records relative motion, so without the platform''s attitude
+    and velocity telemetry the object''s acceleration cannot be separated; the lesson adds that military ATFLIR data is more
+    interpretable than civilian phone clips because it records own-ship state.'
+  claim_ru: 'Конфаундер собственного движения: сенсор на движущейся платформе записывает относительное движение, поэтому без
+    телеметрии положения и скорости платформы ускорение объекта выделить нельзя; урок добавляет, что военные данные ATFLIR
+    интерпретировать проще, чем клипы с телефона, потому что они записывают состояние носителя.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:127
+    quote: Without the platform's full attitude + velocity telemetry (INS/GPS), you cannot subtract the platform's contribution
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-insufficient-data
+  claim_en: The lesson says ODNI called 143 of 144 cases insufficient for attribution, and reads 'insufficient' as 'we cannot
+    tell', not as a negative result, concluding that an open case with the missing data named is a better dossier than one
+    closed with a guess. The ODNI report is cited in the sources list with a URL and was not opened here.
+  claim_ru: Урок сообщает, что ODNI назвало 143 из 144 случаев недостаточными для атрибуции, и читает «недостаточно» как «мы
+    не можем сказать», а не как отрицательный результат, заключая, что открытый случай с названным пробелом лучше закрытого
+    догадкой. Отчёт ODNI указан в списке источников с URL и здесь не открывался.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: odni-assessment-2021-uapm3l1
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:130
+    quote: ODNI called 143 of 144 cases 'insufficient for attribution'.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:130
+    quote: 'The course''s rule: ''insufficient'' is a legitimate dossier outcome'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-reaction-mass
+  claim_en: 'The lesson states that every known propulsion method changes velocity by expelling reaction mass and shows the
+    rocket equation: delta-v 1 km/s needs a mass ratio of about 1.40 (29 percent propellant) at 3 km/s exhaust velocity and
+    about 1.03 (3 percent) at 30 km/s. The numbers are consistent with the equation; the ''every known method'' claim is a
+    textbook generalisation that the lesson itself later complicates with solar sails and beamed propulsion.'
+  claim_ru: 'Урок утверждает, что каждый известный движитель меняет скорость выбросом реактивной массы, и приводит уравнение
+    ракеты: Δv 1 км/с требует отношения масс около 1,40 (29 % топлива) при скорости истечения 3 км/с и около 1,03 (3 %) при
+    30 км/с. Числа согласуются с уравнением; «каждый известный метод» — учебное обобщение, которое сам урок позже усложняет
+    солнечными парусами и лучевыми движителями.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:133
+    quote: Every known propulsion method that changes velocity does so by expelling reaction mass
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:139
+    quote: solar sails pay with area + time; beam-riders pay with a beaming infrastructure.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed. Arithmetic checked: e^(1/3)=1.40 (28.4 percent propellant, text rounds to 29), e^(1/30)=1.034 (3 percent);
+      within rounding.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-no-free-lunch
+  claim_en: 'The ''no free lunch'' rule: every propulsion method pays for delta-v with something (propellant, power, area,
+    time, infrastructure); a claimed method that pays nothing is dead on conservation of energy and momentum. The rule is
+    stated categorically and as the course''s own teaching, with no source.'
+  claim_ru: 'Правило «нет бесплатного обеда»: каждый движитель платит за Δv чем-то (топливом, мощностью, площадью, временем,
+    инфраструктурой); заявленный метод, который ничем не платит, снимается законами сохранения энергии и импульса. Правило
+    сформулировано категорично как собственное преподавание курса, без источника.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:139
+    quote: if the answer is 'nothing', the claim is dead on conservation.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:139
+    quote: There is no 'free' Delta-v — conservation of energy and momentum are the price of admission.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-monte-carlo
+  claim_en: For an unknown but bounded range (for example 2-12 km) the lesson teaches reporting the inferred acceleration
+    as a distribution (median and 95th percentile) instead of a single point.
+  claim_ru: При неизвестной, но ограниченной дальности (например, 2–12 км) урок учит сообщать выведенное ускорение как распределение
+    (медиана и 95-й перцентиль), а не точку.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:118
+    quote: That is an honest, decision-useful result; a single point 'a = 40 g' is not.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-sources
+  claim_en: The source list names the ODNI Preliminary Assessment on UAP (2021-06-25), the NASA UAP Independent Study (2023)
+    and the AARO Historical Record Vol. I (2024), all graded A by the lesson with URLs printed (two noted as 403 to a fetcher),
+    plus the course's own classification-ladder and evidence-policy files and an ASRP cross-reference to Finsler geometry
+    and Arcanum12th. The NASA entry is summarised as establishing a data quality and calibration deficit.
+  claim_ru: Список источников называет предварительную оценку ODNI по UAP (2021-06-25), независимое исследование NASA по UAP
+    (2023) и AARO Historical Record Vol. I (2024), все с оценкой A от урока и с напечатанными URL (два помечены как 403 для
+    загрузчика), а также собственные файлы курса о лестнице классификации и политике доказательств и отсылку ASRP к финслеровой
+    геометрии и Arcanum12th. Запись NASA резюмирована как устанавливающая дефицит качества и калибровки данных.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:172
+    quote: '`REF-ODNI` — ODNI, *Preliminary Assessment: UAP*, 2021-06-25. **Grade A.**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:173
+    quote: '`REF-NASA` — NASA UAP Independent Study (2023). **Grade A.**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:174
+    quote: '`REF-AARO` — AARO Historical Record Vol. I (2024). **Grade A.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says all three URLs are printed with 'two noted as 403 to a fetcher'. In this lesson only the ODNI entry
+      (line 172) carries '403-to-fetcher'; NASA is 'verified 200' (line 173) and AARO is 'primary official' (line 174). The
+      '200/403-to-bots' note belongs to the M02-L02 lesson, not this one. Count is wrong.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-nasa-deficit
+  claim_en: The lesson credits the NASA UAP Independent Study (2023) with establishing a data quality and calibration deficit.
+    The study was not opened here.
+  claim_ru: Урок приписывает независимому исследованию NASA по UAP (2023) установление дефицита качества и калибровки данных.
+    Исследование здесь не открывалось.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: nasa-uap-study-2023
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:173
+    quote: 'Establishes: data quality + calibration deficit.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-safety
+  claim_en: The lesson's safety note restricts work to paper and Python, with no hardware and no personal data.
+  claim_ru: Примечание о безопасности ограничивает работу бумагой и Python, без оборудования и без персональных данных.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:163
+    quote: H0 paper/Python. No hardware. No PII.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28
+- id: f-uapm3l1-boundary
+  claim_en: 'The lesson''s closing boundary: a kinematic claim is a function of range, range is almost never independently
+    measured, and an AIT conclusion without independent range is a category jump the course forbids. The lesson states no
+    effect on health, abilities or results, no price, and no student data.'
+  claim_ru: 'Заключительная граница урока: кинематическое утверждение — функция дальности, дальность почти никогда не измеряется
+    независимо, а вывод об AIT без независимой дальности — скачок через категорию, который курс запрещает. Урок не заявляет
+    влияния на здоровье, способности или результаты, не называет цен и не содержит данных студентов.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:179
+    quote: '**An AIT conclusion without independent range is a category jump the course forbids.**'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:179
+    quote: A kinematic claim is a function of the range; range is almost never independently measured.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b28
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b28

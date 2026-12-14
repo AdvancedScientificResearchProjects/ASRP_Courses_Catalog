@@ -1,0 +1,55 @@
+run_id: run-courses-hub-vf12-verify
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/knowledge/README.md
+  findings_checked: 17
+  passed: 15
+  failed: 2
+  failed_ids:
+  - f-esxreadme-backlog
+  - f-esxreadme-roadmap-derived
+  promoted_core: 4
+- path: courses/extrasensory/knowledge/BILINGUAL_COVERAGE_AUDIT.md
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - f-esxaudit-pairing-gap
+  promoted_core: 4
+- path: courses/extrasensory/knowledge/COURSE_STRUCTURE.md
+  findings_checked: 38
+  passed: 38
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+notes: 'All 119 quotes verbatim at locators (quote_check: only links_internal document-path errors, same K18 pattern as other
+  batches). Own-text passes with source self set proven (document says this); study-text passes stay stated. Counts re-derived
+  from the audit table (364/108/0/39/1 = 512 rows; module 8 has 12 lessons each with content/en/ru/homework rows; module 2
+  has two folders numbered 03; module 4 has five lesson folders). COURSE_STRUCTURE module counts (20 itemised lessons in M2-M7,
+  8 working documents) re-derived. Backlog line 6 confirms the brain-structure source gap quoted in a scope. Even-handed:
+  the proposal flags its own esoteric/unverifiable content and thin research bridge; outcome claims are aims with no data.
+  No personal data (names appear in source only, none copied), prices or student data recorded. The findings and document
+  parts carry research links as same_topic/thematic only; reasonable. K-checker now reports writer-limit errors on proven
+  records by design (verifier-set). Failed reasons — f-esxreadme-backlog: Text only says open gaps are tracked in backlog.md;
+  "admits the base is unfinished" is inference. f-esxreadme-roadmap-derived: Claim true; scope gloss "derived means working
+  material, so structure not yet canonical" is not in the README. f-esxaudit-pairing-gap: 147 of 512 is 28.7 percent (about
+  3 in 10), not "about one in five".'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b12-extrasensory-kb-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b12-extrasensory-bilingual-audit.yaml
+  sha256: n/a
+- path: knowledge/findings/b12-extrasensory-course-structure.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b12-extrasensory-kb-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b12-extrasensory-bilingual-audit.yaml
+  sha256: n/a
+- path: knowledge/findings/b12-extrasensory-course-structure.yaml
+  sha256: n/a

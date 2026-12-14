@@ -1,0 +1,85 @@
+run_id: run-courses-hub-ver-b64
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: rtos-m02-scheduler-tasks
+  findings_checked: 34
+  passed: 32
+  failed: 2
+  failed_ids:
+  - f-b64-rtos-m02-scheduler-tasks-l1-goal
+  - f-b64-rtos-m02-scheduler-tasks-l2-goal
+  promoted_core: 0
+- path: rtos-m03-sync-priority-inversion
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: rtos-m04-memory-isr-drivers
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: rtos-m05-products-verification
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: rtos-m1-l2-descriptor
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+notes: 'Batch b64 (RTOS and embedded OS course: module 1 lesson 2 descriptor, modules 2 to 5 module files and lessons). 118
+  findings; quote_check.py 0 errors on 164 quotes; every quote opened in context against the claim. 116 pass, 2 fail (above).
+  Own-text findings that pass are set to proven = the document says this; nothing re-measured and no engineering content (RTOS
+  behaviour, FreeRTOS/Zephyr/CMSIS facts, Liu-Layland, Coffman) checked outside the course; study-text findings stay stated.
+  Fidelity: draft status, generic module goal repeated in all five modules (confirmed by grep), unquantified outcome sentences
+  (no assessment described), illustrative example numbers (median 3 us / max 12 us), unsourced statements (PendSV, switch
+  cost range, industry guideline, pool constant time, GPIO most honest) flagged E0 with the implicit source, and the lessons
+  own limits (training board only, rollback plan, measurement not guarantee, observed max is not WCET, hook is diagnostics)
+  recorded faithfully. No health, ability-effect, price, student-data or personal-data content found in findings or parts;
+  no secrets. Small gaps, not failing: the five module-draft findings say "draft and active" but quote module active:true
+  and lesson status:draft only (lesson active:true stands at line 10 of each lesson.yaml, confirmed); m1-l2 position finding
+  says content.md pointer but quotes index and slug (source_path: content.md at line 8, confirmed); evidence-source mapping
+  is loose in m04 l1-stack-tools (MPU sentence is REF-002 at line 53, evidence lists ref001/ref002 at lines 47 and 50) and
+  m05 l2-trace-hooks (hooks sentence cites REF-001/002, evidence adds ref008); m02 l1-systemview and m03 l2-design-review
+  name REF-008 yet carry E0 (E1 would fit); m02 l1-rm-assumptions-caveat scope_en is awkwardly worded. Core candidates not
+  promoted (K12 falsifiability fields): see document rests_on. Document and sources parts untouched; document records stay
+  semantic pending for the assembler. FAILED: f-b64-rtos-m02-scheduler-tasks-l1-goal: The quote (line 5, "Планировщик — это
+  сердце RTOS") is the opening words of the lesson and shows none of the claimed aim; the three ideas (preemption, priorities,
+  context switch) and "without them no latency guarantee of module 1 can be explained" stand at lines 10-13, outside the quote.
+  Claim true of the text, evidence wrong; re-quote lines 10-13. | f-b64-rtos-m02-scheduler-tasks-l2-goal: The quote (line
+  11, "Latency - ... real-time система отвечает") does not show the claimed aim (tick, software timers, tickless, measuring
+  latency by number); that stands at lines 8-12. Re-quote lines 8-12.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b64-rtos-m02-scheduler-tasks.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m03-sync-priority-inversion.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m04-memory-isr-drivers.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m05-products-verification.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m1-l2-descriptor.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b64-rtos-m02-scheduler-tasks.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m03-sync-priority-inversion.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m04-memory-isr-drivers.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m05-products-verification.yaml
+  sha256: n/a
+- path: knowledge/findings/b64-rtos-m1-l2-descriptor.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

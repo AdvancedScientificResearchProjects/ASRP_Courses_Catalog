@@ -1,0 +1,734 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-fm5n-draft
+  claim_en: 'The final-project lesson carries status draft; its description is: build and document a metric, geodesics, curvature
+    vocabulary and source-backed claims.'
+  claim_ru: 'Урок финального проекта имеет статус draft; его описание: построить и задокументировать метрику, геодезические,
+    словарь кривизны и утверждения с опорой на источники.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/lesson.yaml:7
+    quote: Build and document a metric, geodesics, curvature vocabulary and source-backed claims.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-project-defined
+  claim_en: 'The final project of the course is a reproducible computational notebook in which the student builds the basic
+    vocabulary of Finsler geometry: a metric F, the fundamental tensor, a strong-convexity check, spray coefficients and numerically
+    integrated geodesics.'
+  claim_ru: 'Финальный проект курса - воспроизводимый вычислительный блокнот, где студент строит базовый словарь геометрии
+    Финслера: метрику F, фундаментальный тензор, проверку сильной выпуклости, коэффициенты спрея и численно интегрируемые
+    геодезические.'
+  type: definition
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:5
+    quote: Финальный проект курса — это воспроизводимый вычислительный notebook
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-aim-computed-vs-cited
+  claim_en: The stated aim is not a 'beautiful picture' but that every statement in the notebook is either computed explicitly
+    or backed by a source ID from the course reference registry.
+  claim_ru: Заявленная цель - не «красивая картинка», а чтобы каждое утверждение блокнота было либо явно вычислено, либо подкреплено
+    id источника из реестра ссылок курса.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: finsler-references-tsv-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:8
+    quote: Цель не в том, чтобы получить «красивую картинку», а в том, чтобы каждое утверждение в notebook было либо вычислено
+      явно, либо подкреплено source ID из `knowledge/research/finsler-geometry-references.tsv`.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). [assemble] independence.asrp_affiliated
+      → yes: rests on asrp-affiliated source(s) [''finsler-references-tsv-fm5n''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-skill-claim
+  claim_en: The lesson says the project trains 'the main skill of a researcher', telling what you computed from what you cited.
+    This is a claim about an effect on the student's ability; the lesson shows no assessment or data for it.
+  claim_ru: Урок говорит, что проект тренирует «главный навык исследователя» - отличать вычисленное от процитированного. Это
+    заявление об эффекте на способности студента; урок не показывает ни оценки, ни данных.
+  type: opinion
+  polarity: positive
+  scope_en: An effect-on-ability claim of a lesson; no evidence given.
+  scope_ru: Заявление об эффекте урока на способности; доказательств не приведено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:10
+    quote: 'Это тренирует главный навык исследователя: отличать то, что вы посчитали, от того,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-textbook-base
+  claim_en: Basic objects and definitions are taken from the standard textbook (Bao-Chern-Shen) and Shen's lectures; the lesson
+    warns that authors' conventions differ.
+  claim_ru: Опорные объекты и определения берутся из базового учебника (Бао-Черн-Шен) и лекций Шена; урок предупреждает, что
+    конвенции авторов расходятся.
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bao-chern-shen-2000-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:16
+    quote: Опорные объекты и их определения берутся из базового учебника
+    relation: supports
+  - source: shen-2001
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:17
+    quote: (FIN-BAO-CHERN-SHEN-2000) и лекций Shen (FIN-SHEN-2001-LECTURES); следите за тем,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-metric-chern
+  claim_en: The lesson defines a Finsler metric as a function F on TM, smooth off the zero section and positively homogeneous
+    of degree 1, and identifies this with Chern's 'Riemannian geometry without the quadratic restriction' (reference code
+    FIN-CHERN-1996-NOTICES).
+  claim_ru: Урок определяет метрику Финслера как функцию F на TM, гладкую вне нулевого сечения и положительно однородную степени
+    1, и отождествляет это с «римановой геометрией без квадратичного ограничения» Черна (код ссылки FIN-CHERN-1996-NOTICES).
+  type: definition
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chern-1996-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:22
+    quote: самая «Riemannian geometry без quadratic restriction» из мотивационного очерка Chern
+    relation: supports
+  - source: chern-1996-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:23
+    quote: '(FIN-CHERN-1996-NOTICES): квадратичность по `y` больше не требуется.'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:21
+    quote: положительно однородная степени 1
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[verify] evidence added: lines 20-21 (the definition half of the claim was not quoted; text is there).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-strong-convexity
+  claim_en: Strong convexity is the positive definiteness of the fundamental tensor at every nonzero direction; the lesson
+    says this is the condition that makes geodesics well defined and must be fixed explicitly.
+  claim_ru: Сильная выпуклость - положительная определённость фундаментального тензора на каждом ненулевом направлении; урок
+    говорит, что именно это условие обеспечивает корректность геодезических и должно фиксироваться явно.
+  type: definition
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:28
+    quote: Strong convexity — это требование положительной определённости
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:29
+    quote: '`g_ij` на каждом ненулевом `y`; именно это условие обеспечивает корректность'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-cartan-detector
+  claim_en: The lesson states that the Cartan tensor vanishes if and only if the metric is Riemannian, and uses it as a numerical
+    detector of how genuinely Finslerian a metric is.
+  claim_ru: Урок утверждает, что тензор Картана обращается в нуль тогда и только тогда, когда метрика риманова, и использует
+    его как численный детектор «настоящей финслеровости» метрики.
+  type: definition
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:34
+    quote: 'Это «не-римановская» величина: `A ≡ 0` тогда и только тогда, когда метрика'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:35
+    quote: 'риманова. В notebook она служит численным детектором: насколько ваша метрика'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-randers-convexity
+  claim_en: For a Randers metric F = alpha + beta the lesson says strong convexity is equivalent to the norm of beta with
+    respect to alpha being below 1 (reference code FIN-BAO-CHERN-SHEN-2000), and names Randers 1941 and Bao-Robles-Shen 2004
+    as the origin of the model and its tie to Zermelo navigation.
+  claim_ru: Для метрики Рандерса F = alpha + beta урок говорит, что сильная выпуклость эквивалентна норме beta относительно
+    alpha меньше 1 (код ссылки FIN-BAO-CHERN-SHEN-2000), и называет Рандерса 1941 и Бао-Роблес-Шен 2004 источниками модели
+    и её связи с навигацией Цермело.
+  type: review-statement
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bao-chern-shen-2000-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:44
+    quote: Strong convexity эквивалентна `‖β‖_α = √(a^{ij} b_i b_j) < 1` (FIN-BAO-CHERN-SHEN-2000)
+    relation: supports
+  - source: randers-1941-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:45
+    quote: Источник самой модели —
+    relation: supports
+  - source: bao-robles-shen-2004-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:46
+    quote: FIN-RANDERS-1941, а её связь с Zermelo navigation — FIN-BAO-ROBLES-SHEN-2004-ZERMELO.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-flag-curvature-ref
+  claim_en: The lesson points to Bryant (reference code FIN-BRYANT-2004-RICCI-FLAG) for flag curvature as the final section.
+  claim_ru: Урок отсылает к Брайанту (код ссылки FIN-BRYANT-2004-RICCI-FLAG) для флаговой кривизны как заключительного раздела.
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bryant-2004-fm5n
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:47
+    quote: Для flag curvature как финального раздела опирайтесь на FIN-BRYANT-2004-RICCI-FLAG.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-six-cells
+  claim_en: 'The practice asks for a six-cell notebook (Jupyter, SymPy plus NumPy): symbolic metric, strong-convexity check,
+    Cartan tensor, geodesic spray in the trivial case, a nontrivial case integrated numerically, and a source log.'
+  claim_ru: 'Практика требует блокнот из шести ячеек (Jupyter, SymPy плюс NumPy): символьная метрика, проверка сильной выпуклости,
+    тензор Картана, спрей в тривиальном случае, нетривиальный случай с численным интегрированием и журнал источников.'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:51
+    quote: Соберите notebook (Jupyter, SymPy + NumPy) из шести ячеек.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-trivial-case
+  claim_en: In the trivial case (constant a_ij) the lesson says all x-derivatives of g vanish, so the spray coefficients are
+    zero and geodesics are straight lines at constant speed; this is the notebook's sanity check.
+  claim_ru: В тривиальном случае (постоянная a_ij) урок говорит, что все x-производные g равны нулю, поэтому коэффициенты
+    спрея нулевые и геодезические - прямые с постоянной скоростью; это проверка здравого смысла блокнота.
+  type: definition
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:76
+    quote: Поскольку `a_ij` постоянна, все `∂g/∂x` равны нулю,
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:77
+    quote: значит `G^i = 0`, и геодезические — прямые с постоянной скоростью.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-source-log
+  claim_en: 'The last cell is a source log: every external statement must point to a concrete ID from the reference registry,
+    and everything computed is marked ''computed''.'
+  claim_ru: 'Последняя ячейка - журнал источников: каждое внешнее утверждение должно ссылаться на конкретный id из реестра,
+    всё вычисленное помечается «computed».'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:86
+    quote: '`утверждение → source ID → допущения`. Каждое внешнее утверждение должно ссылаться'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:87
+    quote: на конкретный ID из TSV; всё вычисленное — помечайте `computed`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-acceptance
+  claim_en: 'Acceptance criterion: the notebook runs top to bottom without errors, the trivial case gives straight lines,
+    A is nonzero, and every non-numeric phrase has a source ID.'
+  claim_ru: 'Критерий сдачи: блокнот запускается сверху вниз без ошибок, тривиальный случай даёт прямые, A не равна нулю,
+    а каждая нечисловая фраза имеет id источника.'
+  type: method
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:89
+    quote: 'Критерий сдачи: notebook запускается сверху вниз без ошибок, тривиальный случай даёт'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:90
+    quote: прямые, `A ≠ 0` подтверждена, а каждая нечисловая фраза имеет source ID.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-safety-not-theorem
+  claim_en: 'The safety section says the main risk is mistaken claims, not physical harm: do not present a numerical example
+    as a general theorem, do not hide assumptions, do not carry the formalism into physical, cosmological or metaphysical
+    conclusions without an explicit source level, and treat Randers''s physics frame as historical, not current consensus.'
+  claim_ru: 'Раздел безопасности говорит, что главный риск - ошибочные утверждения, а не физический вред: не выдавать численный
+    пример за общую теорему, не прятать допущения, не переносить формализм на физические, космологические или метафизические
+    выводы без явного уровня источника, а физическую рамку Рандерса считать исторической, не нынешним консенсусом.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:95
+    quote: Не выдавайте численный пример за общий theorem; не прячьте допущения (гладкость на
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:98
+    quote: рамка Randers (FIN-RANDERS-1941) — историческая, не текущий консенсус.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53
+- id: f-fm5n-outcome
+  claim_en: 'The stated outcome: the student can build a reproducible notebook from scratch, construct g_ij symbolically,
+    check strong convexity, tell Finsler from Riemannian via the Cartan tensor, integrate geodesics numerically and keep a
+    source log. No assessment data is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет с нуля собрать воспроизводимый блокнот, символьно построить g_ij, проверить
+    сильную выпуклость, отличить финслерову метрику от римановой через тензор Картана, численно проинтегрировать геодезические
+    и вести журнал источников. Данных оценки не показано.'
+  type: teaching
+  polarity: positive
+  scope_en: A teaching statement of the lesson text; no empirical claim.
+  scope_ru: Утверждение учебного текста; эмпирического заявления нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook/content.md:103
+    quote: 'После урока ученик умеет: с нуля собрать воспроизводимый notebook, символьно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b53
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b53

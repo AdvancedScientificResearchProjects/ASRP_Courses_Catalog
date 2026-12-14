@@ -1,0 +1,58 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-es-es-guide-evidence-safety
+  path: courses/embedded-systems/guide/EVIDENCE.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Embedded systems course guide: evidence, safety boundary and source registries (grouped: three files)'
+  title_ru: 'Руководство по курсу встроенных систем: evidence, граница безопасности и реестры источников (группа из трёх файлов)'
+  genre: reference
+  topic: embedded-systems-course
+  thesis_en: The course sets itself a source-first evidence posture and a safety boundary (no hardware beyond low-voltage
+    boards, no secure-boot bypass), reports 22 registered sources, and leaves open whether it is published and who it is for;
+    it claims no effects.
+  thesis_ru: Курс задаёт себе позицию source-first и границу безопасности (никакого железа сверх низковольтных плат, никакого
+    обхода secure boot), сообщает о 22 зарегистрированных источниках и оставляет открытым, опубликован ли он и для кого; эффектов
+    не заявляет.
+  rests_on:
+  - finding: f-esgv-evidence-posture
+    relation: supports
+  - finding: f-esgv-boundary-educational
+    relation: supports
+  - finding: f-esgv-lab-categories
+    relation: supports
+  - finding: f-esgv-source-count
+    relation: supports
+  - finding: f-esgv-publication-state-unclear
+    relation: qualifies
+  source_base_en: The pages quote the course's own safety, security and research files by path and line, and compute registry
+    counts; no external standard is read. The claims are the course's declarations about itself, not tested properties.
+  source_base_ru: Страницы цитируют собственные файлы курса по безопасности и исследованиям с путями и строками и считают
+    реестры; внешние стандарты не читаются. Это заявления курса о себе, а не проверенные свойства.
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Embedded Systems Programming'
+    relation: part_of
+    note_en: Guide of courses/embedded-systems.
+    note_ru: Руководство курса courses/embedded-systems.
+  open_questions_en:
+  - Whether the course is published (remote_id mismatch).
+  - Whether the safety file and SECURITY.md say what the guide quotes (not opened here).
+  - Why the three registries count 22, 8 and 30.
+  open_questions_ru:
+  - Опубликован ли курс (расхождение remote_id).
+  - Говорят ли файл безопасности и SECURITY.md то, что цитирует руководство (здесь не открывались).
+  - Почему три реестра насчитывают 22, 8 и 30.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/embedded-systems/guide/EVIDENCE.md (with SAFETY.md, SOURCES.md of guide/)'' -> ''courses/embedded-systems/guide/EVIDENCE.md'':
+      one path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner
+      (K3 self locators). The files read are those of the findings'' locators.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

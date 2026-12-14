@@ -1,0 +1,64 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cp-m4l1-dds-ros2
+  path: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Lesson 4.1: DDS/RTPS, the ROS 2 graph and discovery'
+  title_ru: 'Урок 4.1: DDS/RTPS, ROS 2 graph и discovery'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: A lesson on brokerless DDS/RTPS and its two-phase discovery, where QoS mismatch and blocked multicast explain
+    an 'empty graph'; it marks implementation differences as the author's interpretation to be measured.
+  thesis_ru: Урок о DDS/RTPS без брокера и двухфазном discovery, где несовпадение QoS и заблокированный multicast объясняют
+    «пустой graph»; различия реализаций помечены как авторская интерпретация, требующая измерения.
+  rests_on:
+  - finding: f-b45-cp-m4-l1-dds-ros2-goal
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-dds-rtps-def
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-pdp-edp
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-qos-mismatch
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-vendor-differences-author-view
+    relation: qualifies
+  - finding: f-b45-cp-m4-l1-dds-ros2-multicast-blocked
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-outcome-claim
+    relation: supports
+  - finding: f-b45-cp-m4-l1-dds-ros2-status-draft
+    relation: supports
+  source_base_en: A lesson of the course, in Russian, written by the course authors as teaching text. It cites the course's
+    own reference list by ID (REF-0xx) for named standards and tools; most technical statements (numbers, rules of thumb,
+    diagnoses) carry no citation and rest on general engineering knowledge. No study, learner data or measured result appears;
+    the practice asks the learner to observe and record and gives no outcome.
+  source_base_ru: Урок курса на русском языке, написанный авторами курса как учебный текст. Для стандартов и инструментов
+    он ссылается на список источников курса по ID (REF-0xx); большая часть технических утверждений (числа, практические правила,
+    диагнозы) без ссылок и опирается на общие инженерные знания. Исследований, данных учеников и измеренных результатов нет;
+    практика просит наблюдать и записывать и результата не даёт.
+  links_internal:
+  - document: courses/communication-protocols/modules/03-iot-messaging/lessons/01-mqtt-topics-qos-retained-messages-i-sessions
+    relation: related
+    note_en: The lesson contrasts brokerless DDS with MQTT, where all traffic goes through a broker.
+    note_ru: Урок противопоставляет DDS без брокера и MQTT, где всё идёт через брокер.
+    evidence: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:7
+  links_research: []
+  links_other_hubs:
+  - target: 'course: communication-protocols'
+    relation: part_of
+    note_en: Lesson of the course; status draft.
+    note_ru: Урок курса; статус draft.
+  open_questions_en:
+  - Defaults of Fast DDS and Cyclone DDS are said to differ; no comparison is shown.
+  open_questions_ru:
+  - Настройки по умолчанию Fast DDS и Cyclone DDS названы различающимися; сравнения нет.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b45

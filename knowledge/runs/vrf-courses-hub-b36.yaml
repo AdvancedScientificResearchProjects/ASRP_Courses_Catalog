@@ -1,0 +1,109 @@
+run_id: vrf-courses-hub-b36
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/artifacts/course.yaml
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/guide/EVIDENCE.md
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/guide/SAFETY.md and OPEN.md
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/guide/SOURCES.md and NO_LOSS.md
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/guide/COURSE_MAP.md, MODULES.md, README.md, FIGURES.md
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/knowledge/README.md and knowledge/deep-research/README.md
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/knowledge/deep-research/open-questions.md
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: courses/artifacts/README.md
+  findings_checked: 17
+  passed: 16
+  failed: 1
+  failed_ids:
+  - f-b36-readme-descriptions-templated
+  promoted_core: 0
+- path: courses/artifacts/knowledge/deep-research/research-brief.md
+  findings_checked: 13
+  passed: 12
+  failed: 1
+  failed_ids:
+  - f-b36-research-brief-red-flags
+  promoted_core: 0
+notes: 'All 88 findings read against the quoted files in context; quote_check reports no quote errors (only the writer-rule
+  flags that appear once proven is set by a verifier). Own-text passes set to proven = the document says this; study-text
+  passes stay stated (they name a source, nothing opened). Failures: f-b36-readme-descriptions-templated (claims that no module
+  or lesson summary exists beyond the title, but the YAML descriptions are only one place and README.md:111 says every lesson
+  has a Summary section); f-b36-research-brief-red-flags (drops the qualifier ''as a way to shed responsibility'' on the belief-required
+  flag). Source fix: b36-benedetti-placebo-effects was recorded resolved, but the DOI printed in the course (10.1038/nrn3976)
+  belongs to Wager and Atlas 2015 per Crossref, not to a Benedetti work; downgraded to probable with a note (course author
+  label and DOI disagree). Evidence source ids of f-b36-guide-evidence-cautions corrected to the four registers (Material
+  Religion, TEI, ISO, Adafruit). Passes with weak points noted in verification.notes: readme-language (''only''), guide-structure-lesson-lengths
+  (''short''), several lists where the claim covers lines not quoted. Course status shown fairly: course.yaml says draft and
+  active, README names an own boundary (no supernatural effects, treatment or physical protection), no evidence class, lists
+  its own open gaps; no effect on health or abilities is claimed anywhere in these files; README.md:57 prints a public author
+  credit and a platform course id, neither recorded as a finding. No prices, student data, e-mails or private persons recorded.
+  Core candidates not promoted (K12 needs falsifiability fields): the rests_on findings of each document.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b36-artifacts-course-yaml.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-evidence.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-safety-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-sources-noloss.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-knowledge-readmes.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-research-brief.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b36-artifacts-course-yaml.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-evidence.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-safety-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-sources-noloss.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-guide-structure.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-knowledge-readmes.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b36-artifacts-research-brief.yaml
+  sha256: n/a

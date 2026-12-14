@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-sshc-deep-research-brief
+  path: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md
+  title_en: 'Security, SSH and Debugging course: deep-research README and research brief'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: README глубокого исследования и исследовательский бриф'
+  genre: reference
+  topic: course-security-ssh-debugging
+  thesis_en: The research brief recommends a practical, not exploit-first course built on a permitted lab, observable actions
+    and version-aware tools, with five modules, ten planned labs and a named list of risks; it is a recommendation document
+    dated 2026-06-28, not finished lessons.
+  thesis_ru: 'Исследовательский бриф рекомендует практический, но не «эксплойт прежде всего» курс на основе разрешённого стенда,
+    наблюдаемых действий и учёта версий инструментов: пять модулей, десять планируемых лабораторных и перечень рисков; это
+    рекомендательный документ от 2026-06-28, а не готовые уроки.'
+  rests_on:
+  - finding: f-sshc-dr-frame
+    relation: supports
+  - finding: f-sshc-dr-three-principles
+    relation: supports
+  - finding: f-sshc-dr-modules-plan
+    relation: supports
+  - finding: f-sshc-dr-labs-planned
+    relation: hypothesis_source
+  - finding: f-sshc-dr-risks
+    relation: supports
+  source_base_en: 'The brief is an internal synthesis written in Russian with English technical terms. It names standards
+    bodies and tools (NIST, CISA, OpenSSH, GDB, OpenOCD, systemd, Linux Audit) and two incidents (regreSSHion, XZ Utils) but
+    prints no reference, version or date for any of them in the brief itself; the registry sources.yaml, which would hold
+    them, is outside this batch. ''Deep research confirms'' is unsupported at that place. Strengths: it states risks, stop
+    rules and no-exploit framing before lab ideas, and it is dated. Limits: it is a plan; no result or effect on learners
+    is claimed. Grouping used: the deep-research README and the brief are recorded as one document.'
+  source_base_ru: 'Бриф — внутренний синтез на русском с английскими техническими терминами. Он называет организации по стандартизации
+    и инструменты (NIST, CISA, OpenSSH, GDB, OpenOCD, systemd, Linux Audit) и два инцидента (regreSSHion, XZ Utils), но не
+    печатает ссылок, версий и дат ни для одного из них; реестр sources.yaml, где всё это должно быть, вне партии. «Глубокое
+    исследование подтверждает» в этом месте ничем не подкреплено. Сильные стороны: риски, правила остановки и рамка «без эксплойтов»
+    стоят раньше идей лабораторных, документ датирован. Пределы: это план; результатов или эффекта для учащихся не заявляется.
+    Группировка: README глубокого исследования и бриф записаны как один документ.'
+  author_en: null
+  series:
+    id: security-ssh-debugging-guide
+    part: 7
+    of: 8
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging/guide/SAFETY.md
+    relation: expands
+    note_en: The safety page quotes the brief's stop rules and risks.
+    note_ru: Страница о безопасности цитирует правила остановки и риски брифа.
+    evidence: 'thematic (evidence line outside both records: guide/SAFETY.md:11)'
+  - document: courses/security-ssh-debugging/guide/OPEN.md
+    relation: related
+    note_en: Open questions are the companion file of the brief.
+    note_ru: Открытые вопросы — парный файл брифа.
+    evidence: 'thematic (evidence line outside both records: knowledge/deep-research/README.md:14)'
+  - document: courses/security-ssh-debugging/guide
+    relation: related
+    note_en: The brief's modules and lesson sections are compared with the guide's module list.
+    note_ru: Модули и разделы уроков из брифа сопоставлены со списком модулей руководства.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Files of that course repository.
+    note_ru: Файлы этого репозитория курса.
+  open_questions_en:
+  - Which works does the phrase 'deep research confirms' stand on? The registry sources.yaml is outside this batch.
+  - Have the ten lab directions been turned into lessons?
+  - Do the lessons add the sections the brief recommends (Boundary, Prerequisites, Evidence, Sanitization)?
+  open_questions_ru:
+  - На какие работы опирается фраза «глубокое исследование подтверждает»? Реестр sources.yaml вне партии.
+  - Превращены ли десять направлений лабораторных в уроки?
+  - Добавили ли уроки разделы, рекомендованные брифом (Boundary, Prerequisites, Evidence, Sanitization)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] links_internal evidence
+      ''guide/SAFETY.md:11'' lies outside this and the linked record; kept as text under thematic. [assemble-hub] links_internal
+      evidence ''knowledge/deep-research/README.md:14'' lies outside this and the linked record; kept as text under thematic.
+      [assemble-hub] links_internal courses/security-ssh-debugging/guide/MODULES.md -> courses/security-ssh-debugging/guide
+      (the document record that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

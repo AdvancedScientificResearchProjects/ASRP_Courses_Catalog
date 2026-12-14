@@ -1,0 +1,340 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b48lb-lab-policy
+  claim_en: The policy says labs must be reproducible, low-voltage by default and evidence-oriented, and every submission
+    includes code, build log, measurement method, failure modes and a bilingual engineering note.
+  claim_ru: Политика говорит, что лабораторные должны быть воспроизводимыми, по умолчанию низковольтными и ориентированными
+    на evidence, а каждая сдача включает код, build log, метод измерения, failure modes и двуязычную инженерную заметку.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:5
+    quote: Labs must be reproducible, low-voltage by default and evidence-oriented.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:7
+    quote: bilingual engineering note
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-track-28
+  claim_en: The lab track lists 28 numbered labs, from toolchain, board inventory and first flash (01) to a Tesla public-evidence
+    boundary exercise (28).
+  claim_ru: Лабораторный трек перечисляет 28 пронумерованных лабораторных — от toolchain, инвентаризации платы и первой прошивки
+    (01) до упражнения о границе публичных свидетельств по Tesla (28).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:17
+    quote: '| 01 | Toolchain, board inventory and first flash'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:44
+    quote: '| 28 | Tesla public evidence boundary'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-deliverables
+  claim_en: Every lab names a deliverable of evidence type, for example a bring-up log, memory map dossier, latency plot,
+    jitter report, threat model, fault matrix and a final evidence pack.
+  claim_ru: У каждой лабораторной указана сдача типа evidence, например bring-up log, досье memory map, график задержек, отчёт
+    о jitter, модель угроз, матрица отказов и итоговый evidence pack.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:17
+    quote: bring-up log
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:39
+    quote: fault matrix
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:40
+    quote: final evidence pack
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''of evidence type'' is the writer''s reading: the table names deliverables, some of them memos, reviews or notebooks
+      (rows 04, 11, 12, 13), and the README does not classify them as evidence; the claim also does not say ''every lab''
+      is evidence. Plain claim ''every lab row names a deliverable'' would hold.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-simulator-options
+  claim_en: Many labs allow a simulator or a model instead of hardware (for example "MCU board or simulator", "model only"),
+    and hardware aids such as a logic analyzer are optional.
+  claim_ru: Многие лабораторные допускают симулятор или модель вместо железа (например «MCU-плата или симулятор», «model only»),
+    а аппаратные средства вроде логического анализатора необязательны.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:17
+    quote: MCU board or simulator
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:19
+    quote: MCU + logic analyzer optional
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:35
+    quote: model only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-rtos-labs
+  claim_en: Labs 07 to 13 and 27 to 28 cover FreeRTOS, Zephyr, QNX, TRON/T-Kernel, VxWorks/ThreadX/NuttX/RTEMS, a Chinese
+    RTOS ecosystem comparison and the Tesla evidence boundary, matching the platform matrix.
+  claim_ru: Лабораторные 07-13 и 27-28 охватывают FreeRTOS, Zephyr, QNX, TRON/T-Kernel, VxWorks/ThreadX/NuttX/RTEMS, сравнение
+    китайских экосистем RTOS и границу evidence по Tesla, что совпадает с матрицей платформ.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:23
+    quote: FreeRTOS tasks, queues, timers and mutexes
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:43
+    quote: Chinese RTOS ecosystem comparison
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''matching the platform matrix'' is a cross-document statement that no quoted line supports; the lab list itself
+      (rows 07-13, 27-28) is as described.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-safety-security-labs
+  claim_en: Labs 20 to 23 cover safety hazard analysis with a safety case draft, a secure boot and OTA threat model, a HIL/SIL
+    harness and a fault injection campaign.
+  claim_ru: Лабораторные 20-23 охватывают анализ опасностей с черновиком safety case, модель угроз secure boot и OTA, стенд
+    HIL/SIL и кампанию fault injection.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:36
+    quote: Safety hazard analysis and requirements trace
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:37
+    quote: Secure boot and OTA threat model
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:39
+    quote: Fault injection campaign
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48
+- id: f-b48lb-no-module-mapping
+  claim_en: The table has columns for number, lab, platform and deliverable only; no module column links a lab to one of the
+    five course modules.
+  claim_ru: В таблице только колонки номера, лабораторной, платформы и сдачи; колонки модуля, связывающей лабораторную с одним
+    из пяти модулей курса, нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/labs/README.md:15
+    quote: '| # | Lab / Лабораторная | Platform / Платформа | Deliverable / Сдача |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b48
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''five course modules'' is wrong: the course README.md (line 5, 31-32) states 15 modules; the labs README names
+      no module count. The absence of a module column is true (line 15).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

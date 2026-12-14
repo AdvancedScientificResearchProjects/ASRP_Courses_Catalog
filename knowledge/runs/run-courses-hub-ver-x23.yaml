@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-ver-x23
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/02-chakry-cveta-noty-chastoty
+  sha256: null
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/02-chakry-cveta-noty-chastoty/homework
+  sha256: null
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/03-kanaly-ida-pingala-sushumna
+  sha256: null
+outputs:
+- path: knowledge/findings/x23-es-m09-l02-chakras.yaml
+  sha256: null
+- path: knowledge/findings/x23-es-m09-l02-homework.yaml
+  sha256: null
+- path: knowledge/findings/x23-es-m09-l03-channels.yaml
+  sha256: null
+counts:
+  findings_checked: 44
+  passed: 43
+  failed: 1
+  promoted_core: 10
+documents:
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/02-chakry-cveta-noty-chastoty
+  findings_checked: 32
+  passed: 31
+  failed: 1
+  failed_ids:
+  - f-x23l2-sound-shifts-state
+  promoted_core: 6
+  notes_en: 'All 59 quotes verbatim at their locators (script, window line-1..line+3) and read in context against en.md, ru.md
+    and lesson.yaml. Own-text passes set to proven = the lesson says this; study-text passes stay stated. One finding fails
+    (sound-shifts-state: says more than the text). Weak-quote and inference notes are in verification.notes. The lesson is
+    even-handed: it separates the tantric core from the modern colour-note overlay and states no proven hertz values, no diagnosis,
+    no guarantees, and promises no health, ability or result effect. Sources and document part untouched; no personal data,
+    prices or student data; no links_research (the catalog holds no sound or chakra claim). Six findings promoted to core
+    (non-empirical, strict pass); document rests_on lists the failed finding, which the assembler drops.'
+  notes_ru: 'Все 59 цитат дословны (скрипт, окно строка-1..строка+3), сверены в контексте с en.md, ru.md и lesson.yaml. Own-text,
+    прошедшие проверку, получили proven = урок это говорит; study-text остаются stated. Одно утверждение не прошло (sound-shifts-state:
+    говорит больше текста). Примечания о слабых цитатах и выводах — в verification.notes. Урок взвешен: отделяет тантрическое
+    ядро от современной надстройки цвет-нота, заявляет отсутствие доказанных герц, диагностики и гарантий и не обещает эффектов
+    на здоровье, способности или результат. Источники и документ не менялись; персональных данных, цен и данных студентов
+    нет.'
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/02-chakry-cveta-noty-chastoty/homework
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 4
+  notes_en: All 20 quotes verbatim (script) and read against en.md, ru.md and homework.yaml. Own-text passes proven = the
+    homework says this; the one study-text finding stays stated. Weak-quote and inference notes in verification.notes. The
+    homework refuses to prove chakras or endorse sound therapy and promises no effect. No personal data, prices or student
+    data; the score 100 is a maximum mark, not a price.
+  notes_ru: Все 20 цитат дословны (скрипт), сверены с en.md, ru.md и homework.yaml. Own-text proven = задание это говорит;
+    единственный study-text остаётся stated. Примечания — в verification.notes. Задание отказывается доказывать чакры и одобрять
+    звукотерапию, эффектов не обещает. Персональных данных, цен, данных студентов нет; 100 — максимальный балл, не цена.
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/03-kanaly-ida-pingala-sushumna
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Both quotes verbatim in lesson.yaml and read in context. Proven = the file says this. Draft or planned status
+    cannot be told from lesson.yaml; the repository also holds contents/ and homework/ folders for this lesson that this batch
+    did not cover. No personal data, prices or student data.
+  notes_ru: Обе цитаты дословны в lesson.yaml и сверены в контексте. Proven = файл это говорит. Статус черновика или плана
+    по lesson.yaml не определить; в репозитории есть папки contents/ и homework/ этого урока, которые пакет не охватывал.
+    Персональных данных, цен, данных студентов нет.
+notes: Strict default-reject semantic verifier; not the writer of the records.

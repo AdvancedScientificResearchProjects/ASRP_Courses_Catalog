@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b35
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/lesson.yaml
+  sha256: a835b1ebe5128c41846b96bf9a7cc838fc9eab837dde923308be7c346ac2fa1a
+- path: courses/ai-agents/modules/03-multi-agent-coordination
+  sha256: null
+- path: courses/ai-agents/modules/04-evaluation-safety
+  sha256: null
+- path: courses/ai-agents/modules/05-production-living-systems
+  sha256: null
+outputs:
+- path: knowledge/findings/b35-ai-agents-m02-l02-memory-stub.yaml
+  sha256: null
+- path: knowledge/findings/b35-ai-agents-m03-multi-agent.yaml
+  sha256: null
+- path: knowledge/findings/b35-ai-agents-m04-evaluation-safety.yaml
+  sha256: null
+- path: knowledge/findings/b35-ai-agents-m05-production.yaml
+  sha256: null
+counts:
+  findings_checked: 113
+  passed: 112
+  failed: 1
+  promoted_core: 0
+documents:
+- path: courses/ai-agents/modules/02-tools-memory-rag/lessons/02-memory-types-retrieval-and-grounding/lesson.yaml
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes verbatim. lesson.yaml carries title, generic description, source_path, status draft and active true; content.md
+    exists (91 lines). No personal data or prices.
+  notes_ru: Цитаты дословны. lesson.yaml содержит название, общее описание, source_path, status draft и active true; content.md
+    существует (91 строка). Персональных данных и цен нет.
+- path: courses/ai-agents/modules/03-multi-agent-coordination
+  findings_checked: 36
+  passed: 36
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors). Every claim matches the lesson text, including the reference cautions
+    (REF-001, 003, 004, 006, 008) which agree with the course reference table; the REF-004 caution omitted in lesson 2 is
+    correctly noted. 24 own-text findings set proven (the document says this); study-text stay stated, since the retold works
+    were not opened. Two-lessons finding quotes only the first lesson path (line 15); the second is at line 19, same file.
+    Fairly recorded: the lessons name caveats and cost of multi-agent design; unsupported efficacy claims (narrow roles, supervisor
+    reliability, debate) carry no data and stay E0. No personal data, prices or student data. Core candidates not promoted
+    (precedent b02): module-draft, l1-four-patterns, l1-reflexion-limit, l1-supervisor-reliable, l2-degrades-claim, result-claim.'
+  notes_ru: Цитаты дословны. Утверждения соответствуют тексту уроков, включая оговорки к REF-001, 003, 004, 006, 008 (совпадают
+    со справочной таблицей курса). 24 findings own-text получили proven (документ так говорит); study-text остаются stated.
+    Персональных данных, цен, данных студентов нет.
+- path: courses/ai-agents/modules/04-evaluation-safety
+  findings_checked: 37
+  passed: 37
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors). Claims match the lesson text; source cautions (REF-001, 006, 007, 008)
+    agree with the reference table. Own-text findings set proven (the document says this); study-text stay stated. Fairly
+    recorded: the module states its own limits (a sandbox is not safety by itself; no full protection; defensive frame). Unsupported
+    assertions (allowlist beats denylist, perimeter needed) are E0 with no data. No personal data, prices or student data.
+    Core candidates not promoted (precedent b02): module-draft, l1-demo-is-impression, l1-engineering-claim, l1-outcome-primary,
+    l2-four-mechanisms, l2-no-full-protection.'
+  notes_ru: Цитаты дословны. Утверждения соответствуют тексту уроков; оговорки к REF-001, 006, 007, 008 совпадают со справочной
+    таблицей. Findings own-text получили proven (документ так говорит); study-text остаются stated. Модуль сам называет свои
+    пределы (песочница не делает агента безопасным; полной защиты нет). Персональных данных, цен, данных студентов нет.
+- path: courses/ai-agents/modules/05-production-living-systems
+  findings_checked: 35
+  passed: 34
+  failed: 1
+  failed_ids:
+  - f-b35-m5-l1-practice
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors). Failed: l1-practice claims REF-007, trace_id, budget_exceeded and 10-task
+    metrics but quotes only the retry line (75), and is E0 although it names REF-007; stays open. Other claims match the text;
+    cost-formula states no price figure (a price concept only). Own-text findings set proven (the document says this); study-text
+    stay stated. Fairly recorded: lesson 2 frames the improvement loop as practice, not guarantee, and keeps the human as
+    owner of risky decisions; the sample JSONL line is invented and holds no personal data. No prices, personal data or student
+    data. Core candidates not promoted (precedent b02): l1-four-pillars, l1-cost-formula, l2-three-modes, l2-improvement-loop,
+    l2-no-guarantee.'
+  notes_ru: 'Цитаты дословны. Не прошло: l1-practice заявляет REF-007, trace_id, budget_exceeded и метрики по 10 задачам,
+    а цитирует только строку про повторы (75) и имеет E0 при названном REF-007; остаётся open. Остальное соответствует тексту;
+    модель стоимости без конкретных цен. Findings own-text получили proven (документ так говорит); study-text остаются stated.
+    Пример строки журнала придуман, персональных данных нет. Цен, персональных данных, данных студентов нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

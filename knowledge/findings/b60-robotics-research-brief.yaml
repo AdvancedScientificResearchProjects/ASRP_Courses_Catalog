@@ -1,0 +1,1151 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-robbrief-systems-loop
+  claim_en: 'The brief recommends organising the course around a systems loop: model the robot, sense the world, estimate
+    state, plan, control, simulate, test, and maintain a safety case.'
+  claim_ru: 'Записка рекомендует строить курс вокруг системного цикла: модель робота, восприятие, оценка состояния, планирование,
+    управление, симуляция, тестирование и поддержка safety case.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:5
+    quote: The course should be organized around a systems loop
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-ros2-contracts
+  claim_en: ROS 2 should be taught as middleware plus engineering contracts (nodes, topics, services, actions, parameters,
+    launch, QoS, lifecycle, logging, hardware interfaces).
+  claim_ru: ROS 2 нужно преподавать как middleware плюс инженерные контракты (узлы, топики, сервисы, действия, параметры,
+    launch, QoS, lifecycle, логирование, аппаратные интерфейсы).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:6
+    quote: ROS 2 should be taught as middleware plus engineering contracts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-no-magic-map
+  claim_en: SLAM and perception lessons should avoid "magic map" framing; the core idea is probabilistic state estimation
+    under drift, latency, calibration error, sensor limits and changing environments.
+  claim_ru: Уроки по SLAM и восприятию должны избегать подачи «магической карты»; суть — вероятностная оценка состояния при
+    дрейфе, задержках, ошибках калибровки, ограничениях сенсоров и меняющейся среде.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:7
+    quote: should avoid "magic map" framing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-layers-separate
+  claim_en: 'Planning and control should be taught as separate layers: global route, local obstacle response, trajectory generation,
+    feedback control, actuator saturation and failure modes.'
+  claim_ru: 'Планирование и управление нужно преподавать как разные слои: глобальный маршрут, локальная реакция на препятствия,
+    генерация траектории, обратная связь, насыщение приводов и режимы отказа.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:8
+    quote: Planning and control need to be separated
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-sim-limit
+  claim_en: The brief says simulation helps debug interfaces and scenarios but cannot by itself validate real battery, actuator,
+    friction, lighting, radio and human-interaction risks.
+  claim_ru: Записка говорит, что симуляция помогает отлаживать интерфейсы и сценарии, но сама по себе не проверяет реальные
+    риски батареи, приводов, трения, освещения, радиосвязи и взаимодействия с людьми.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:9
+    quote: it cannot validate real battery, actuator, friction, lighting, radio, and human-interaction risks by itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-safety-artifact
+  claim_en: 'Safety should be a first-class course artifact: each lab produces a small safety case with operating limits,
+    hazards, mitigations, evidence and stop criteria.'
+  claim_ru: 'Безопасность должна быть полноценным артефактом курса: каждая лаба даёт небольшой safety case с пределами работы,
+    опасностями, мерами, доказательствами и критериями остановки.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:10
+    quote: Safety should be a first-class course artifact.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-spine-table
+  claim_en: A course-spine table maps five layers (system model, kinematics and control, sensing and perception, ROS 2 and
+    simulation, SLAM/planning/safety) to an evidence base and a lesson implication.
+  claim_ru: Таблица «позвоночника» курса сопоставляет пять слоёв (системная модель, кинематика и управление, сенсоры и perception,
+    ROS 2 и симуляция, SLAM/планирование/safety) с базой доказательств и следствием для урока.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:16
+    quote: '| Robot system model |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:17
+    quote: '| Kinematics and control |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:18
+    quote: '| Sensing and perception |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:19
+    quote: '| ROS 2 and simulation |'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:20
+    quote: '| SLAM, planning, safety |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-ros2-paper
+  claim_en: The brief says the ROS 2 paper and design docs explain why DDS, QoS, multi-process graphs and lifecycle management
+    matter for robotics, and that official tutorials stay the source of truth for exact commands.
+  claim_ru: Записка говорит, что статья о ROS 2 и дизайн-документы объясняют, почему для робототехники важны DDS, QoS, многопроцессные
+    графы и lifecycle, а официальные туториалы остаются источником истины по командам.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-003
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:24
+    quote: The ROS 2 paper and design docs explain why DDS, QoS
+    relation: supports
+  - source: rob-002
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:24
+    quote: Official tutorials should remain the source of truth for exact commands.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-actions-services
+  claim_en: Actions should be taught separately from services because they expose progress and cancellation, which suits navigation
+    and manipulation goals.
+  claim_ru: Действия (actions) нужно преподавать отдельно от сервисов, поскольку они показывают прогресс и позволяют отмену,
+    что подходит для навигации и манипуляции.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:29
+    quote: Actions are a better fit for navigation and manipulation goals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-ros2control
+  claim_en: The brief recommends ros2_control as the bridge between software commands and hardware interfaces, distinguishing
+    command interfaces, state interfaces, controllers and hardware plugins.
+  claim_ru: Записка рекомендует ros2_control как мост между программными командами и аппаратными интерфейсами, различая командные
+    и состояния интерфейсы, контроллеры и аппаратные плагины.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-007
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:31
+    quote: Use `ros2_control` as the bridge
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-microros-optional
+  claim_en: micro-ROS is to be an orientation point, not a required baseline unless the hardware is fixed.
+  claim_ru: micro-ROS — ориентир, а не обязательная база, пока оборудование не определено.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-008
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:32
+    quote: use micro-ROS as an orientation point
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-distro-open
+  claim_en: 'The brief flags an open decision on the ROS 2 target distro: in mid-2026 Lyrical is described as the new LTS
+    line, while Jazzy "may still" have broader ecosystem coverage; commands must not be mixed without a version note.'
+  claim_ru: 'Записка отмечает открытое решение о целевом дистрибутиве ROS 2: в середине 2026 Lyrical описан как новая LTS-линия,
+    а у Jazzy «возможно» шире покрытие экосистемы; команды нельзя смешивать без пометки версии.'
+  type: observation
+  polarity: positive
+  scope_en: Time-sensitive statement with its own hedge ("may"); the course sources.yaml entry ROB-001 names the Lyrical release
+    page.
+  scope_ru: Утверждение зависит от даты и само содержит оговорку («may»); в sources.yaml записан ROB-001 — страница релиза
+    Lyrical.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:34
+    quote: 'Open decision: choose a ROS 2 target distro.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-slam-papers
+  claim_en: The brief says the SLAM papers by Durrant-Whyte, Bailey, Grisetti and the ORB-SLAM2 paper support a progression
+    from "what is being estimated" to "why real data fails".
+  claim_ru: Записка говорит, что работы по SLAM Дюррант-Уайта, Бейли, Гриземи и статья ORB-SLAM2 поддерживают переход от «что
+    оценивается» к «почему реальные данные ломают оценку».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-014
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:38
+    quote: The SLAM papers by Durrant-Whyte, Bailey, Grisetti, and ORB-SLAM2
+    relation: supports
+  - source: rob-016
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:38
+    quote: The SLAM papers by Durrant-Whyte, Bailey, Grisetti, and ORB-SLAM2
+    relation: supports
+  - source: rob-017
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:38
+    quote: The SLAM papers by Durrant-Whyte, Bailey, Grisetti, and ORB-SLAM2
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes; the claim names Bailey, whose paper is rob-015, not cited in evidence rows (the quoted line does not separate
+      Bailey from Durrant-Whyte).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-coupled-estimates
+  claim_en: Students should learn that localization and mapping are coupled estimates, not a guaranteed reconstruction.
+  claim_ru: Студенты должны усвоить, что локализация и картографирование — связанные оценки, а не гарантированная реконструкция.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-014
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:38
+    quote: localization and mapping are coupled estimates, not a guaranteed reconstruction
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-calibration-visible
+  claim_en: Calibration (camera, IMU/camera timing, LiDAR extrinsics, frames) should be treated as a first-order assumption,
+    and every perception output should carry confidence, constraints and a domain-shift note.
+  claim_ru: Калибровка (камера, тайминг IMU/камеры, экстринсики LiDAR, системы координат) должна считаться предположением
+    первого порядка, а каждый результат perception — нести уверенность, ограничения и заметку о domain shift.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:44
+    quote: Make calibration visible.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:46
+    quote: Require every perception output to carry confidence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-datasets
+  claim_en: 'The brief names four datasets: KITTI odometry (outdoor driving), TUM RGB-D (indoor RGB-D), EuRoC MAV (visual-inertial,
+    aggressive motion) and Open X-Embodiment (robot-learning context, not for beginner labs).'
+  claim_ru: 'Записка называет четыре датасета: KITTI odometry (вождение вне помещений), TUM RGB-D (RGB-D в помещении), EuRoC
+    MAV (визуально-инерциальные данные, резкое движение) и Open X-Embodiment (контекст робот-обучения, не для начальных лаб).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-025
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:50
+    quote: 'KITTI odometry: outdoor driving'
+    relation: supports
+  - source: rob-026
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:51
+    quote: 'TUM RGB-D: indoor RGB-D'
+    relation: supports
+  - source: rob-027
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:52
+    quote: 'EuRoC MAV: visual-inertial'
+    relation: supports
+  - source: rob-028
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:53
+    quote: 'Open X-Embodiment: modern robot-learning'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-planning-methods
+  claim_en: DWA and RRT* are presented as different planning ideas (local velocity-space collision avoidance versus sampling-based
+    planning with optimality properties); pure pursuit is a practical entry point to path tracking.
+  claim_ru: DWA и RRT* представлены как разные идеи планирования (локальное уклонение в пространстве скоростей против выборочного
+    планирования со свойствами оптимальности); pure pursuit — практический вход в отслеживание пути.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rob-022
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:57
+    quote: DWA and RRT* represent different planning ideas
+    relation: supports
+  - source: rob-023
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:57
+    quote: DWA and RRT* represent different planning ideas
+    relation: supports
+  - source: rob-024
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:57
+    quote: Pure pursuit gives a practical entry point
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-sim-validates-integration
+  claim_en: The brief states that simulation validates integration hypotheses, not physical safety, and lists what it can
+    reveal (missing transforms, wrong frames, controller instability) versus what it cannot represent (battery sag, actuator
+    heating, compliance, lighting, network delay, floor friction, human behaviour).
+  claim_ru: Записка утверждает, что симуляция проверяет гипотезы интеграции, а не физическую безопасность, и перечисляет,
+    что она может выявить (пропущенные transforms, неверные frames, неустойчивость контроллера) и чего не представляет (просадка
+    батареи, нагрев приводов, податливость, освещение, сетевая задержка, трение пола, поведение людей).
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:68
+    quote: simulation validates integration hypotheses, not physical safety
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:68
+    quote: It cannot fully represent battery sag
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-checklists
+  claim_en: The brief proposes a simulation acceptance checklist and a hardware-transfer checklist (dry run without payload,
+    speed limits, observer, E-stop, log capture), with Gazebo and MoveIt versions pinned to the chosen ROS distro.
+  claim_ru: Записка предлагает чек-лист приёмки симуляции и чек-лист переноса на железо (сухой прогон без нагрузки, лимиты
+    скорости, наблюдатель, E-stop, сбор логов), с версиями Gazebo и MoveIt, привязанными к выбранному дистрибутиву ROS.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:72
+    quote: Add a sim acceptance checklist
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:73
+    quote: Add a hardware-transfer checklist
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:74
+    quote: Keep Gazebo and MoveIt versions pinned
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-safety-case-shape
+  claim_en: The brief says robotics safety guidance points to structured risk thinking, that full ISO standards may be paid
+    and context-specific, and that a safety case should cover boundary, operating domain, hazards, mitigations, evidence and
+    stop rules.
+  claim_ru: Записка говорит, что руководства по безопасности роботов ведут к структурированному мышлению о рисках, что полные
+    стандарты ISO могут быть платными и зависимыми от контекста, а safety case должен охватывать границу системы, область
+    применения, опасности, меры, доказательства и stop rules.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rob-029
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:78
+    quote: Robotics safety guidance points toward structured risk thinking
+    relation: supports
+  - source: rob-029
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:78
+    quote: Full ISO standards may be paid
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:85
+    quote: 'Stop rules: exact conditions'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-no-legal-claims
+  claim_en: The brief says legal and compliance claims stay out of the course unless reviewed by a qualified safety owner.
+  claim_ru: Записка говорит, что юридические утверждения и утверждения о соответствии остаются вне курса, пока их не проверит
+    квалифицированный владелец безопасности.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:91
+    quote: Keep legal/compliance claims out of the course unless reviewed by a qualified safety owner.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-charter-update
+  claim_en: A "minimal robot charter" template is to be added in module 1, and the safety case must be updated after any lab
+    that changes hardware, speed, payload, software version or environment.
+  claim_ru: Шаблон «минимальной хартии робота» нужно добавить в модуль 1, а safety case обновлять после любой лабы, меняющей
+    оборудование, скорость, нагрузку, версию ПО или среду.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:89
+    quote: Add a "minimal robot charter" template in module 1.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:90
+    quote: Require a safety case update after any lab
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-assessments
+  claim_en: 'Five assessments are proposed: architecture review, calibration report, control trace, navigation postmortem
+    and safety case before any hardware movement.'
+  claim_ru: 'Предложены пять форм оценки: архитектурный обзор, отчёт о калибровке, трасса управления, разбор навигации и safety
+    case до любого движения оборудования.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:95
+    quote: 'Architecture review: students submit'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:96
+    quote: 'Calibration report:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:97
+    quote: 'Control trace:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:98
+    quote: 'Navigation postmortem:'
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:99
+    quote: 'Safety case: students complete a minimal safety case before any hardware movement.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-modest-claims
+  claim_en: Editorial guidance asks lessons to prefer small observable practices over broad promises, and to distinguish "works
+    in this lab setup" from "is generally safe or reliable".
+  claim_ru: Редакционное указание просит уроки предпочитать небольшие наблюдаемые практики широким обещаниям и различать «работает
+    в этой лабе» и «в целом безопасно или надёжно».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:103
+    quote: Prefer small, observable practices over broad promises.
+    relation: supports
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:104
+    quote: Distinguish "works in this lab setup"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60
+- id: f-robbrief-draft-notes
+  claim_en: Lesson drafting notes should link to sources.yaml IDs so future maintainers can verify claims.
+  claim_ru: В черновых заметках к урокам следует ссылаться на ID из sources.yaml, чтобы будущие сопровождающие могли проверить
+    утверждения.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/robotics/knowledge/deep-research/research-brief.md:107
+    quote: Link to `sources.yaml` IDs in lesson drafting notes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b60
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b60

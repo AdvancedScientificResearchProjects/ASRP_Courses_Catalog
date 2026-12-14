@@ -1,0 +1,949 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Format: 16 weeks, 2 lectures plus 1 lab or seminar per week, 24 graded labs, 4 problem sets, 2 design reviews,
+    a midterm, a final oral exam and a capstone embedded product.'
+  claim_ru: 'Формат: 16 недель, 2 лекции и 1 лаборатория или семинар в неделю, 24 оцениваемые лабораторные, 4 problem sets,
+    2 design review, midterm, финальный устный экзамен и выпускной embedded-продукт.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:10
+    quote: 16 weeks, 2 lectures + 1 lab/seminar per week, 24 graded labs, 4 problem sets,
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-format
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The calendar lays out a 16-week route with one lab or studio session and one main output per week, ending in capstone
+    demos and an oral defence.
+  claim_ru: Календарь выстраивает 16-недельный маршрут с одной лабораторией или студией и одним главным результатом в неделю,
+    заканчивающийся демо выпускных проектов и устной защитой.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:3
+    quote: 16-Week Route / 16-недельный маршрут
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:22
+    quote: Capstone demos and oral defense
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-calendar-16-weeks
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The syllabus counts 24 graded labs, while the calendar names LAB-01 to LAB-15 for weeks 1-15 and a final defence
+    in week 16; the two documents do not reconcile the numbers (nine more labs or a different counting is possible).
+  claim_ru: Силлабус называет 24 оцениваемые лабораторные, а календарь называет LAB-01 — LAB-15 для недель 1-15 и финальную
+    защиту в неделе 16; документы не согласуют числа (возможны ещё девять лабораторных или иной счёт).
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:10
+    quote: 24 graded labs
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:21
+    quote: LAB-15 HIL/fault campaign
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-labs-count-mismatch
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: negative
+  record_status: open
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: internal-inconsistency
+  verification:
+    mechanical: pass
+    notes: The syllabus gives 24 graded labs (line 10); the calendar lists one lab or studio session per weekly route row
+      (LAB-01..LAB-15) and never states a total. Two different totals are not stated, so type internal-inconsistency is not
+      supported; the difference is an open question, not a contradiction in the text.
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: Each week expects 6-8 hours outside class (reading, source notes, lab notebook, code review, project work); weeks
+    13-16 add capstone integration time.
+  claim_ru: Каждая неделя требует 6-8 часов вне занятий (чтение, source notes, журнал, code review, проект); недели 13-16
+    добавляют время на интеграцию выпускного проекта.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:26
+    quote: Each week expects 6-8 hours outside class
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-weekly-load
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The calendar lists weekly topics (QNX, TRON/T-Kernel, industrial and safety RTOS and others) and does not name
+    the DRAKON or Energia-Buran modules that the README lists as modules 14 and 15 (checked by search of the calendar); the
+    mapping of weeks to the 15 modules is not stated.
+  claim_ru: Календарь перечисляет темы по неделям (QNX, TRON/T-Kernel, промышленные и safety RTOS и др.) и не называет модули
+    DRAKON и «Энергия-Буран», которые README называет модулями 14 и 15 (проверено поиском по календарю); соответствие недель
+    15 модулям не указано.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:13
+    quote: 'QNX architecture: microkernel, message passing, tracing'
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/README.md:93
+    quote: DRAKON visual algorithmic language
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/README.md:94
+    quote: Energia-Buran onboard computing & control
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-calendar-modules-gap
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Prerequisites: C programming, data structures and basic computer architecture; basic electronics (voltage, current,
+    pull-ups, timers, ADC/DAC, UART/SPI/I2C); Linux command line, Git and build systems; recommended one prior systems or
+    operating systems course.'
+  claim_ru: 'Предварительные требования: язык C, структуры данных и базовая архитектура компьютера; базовая электроника; Linux,
+    Git и системы сборки; желательно один курс по системам или ОС.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:19
+    quote: C programming, data structures and basic computer architecture.
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:22
+    quote: 'Recommended: one prior systems course or operating systems course.'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-prerequisites
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The syllabus lists twelve learning outcomes as abilities students "should be able to" show by the end of the course;
+    it states no assessment of whether they are reached beyond the grading table.
+  claim_ru: Силлабус перечисляет двенадцать результатов обучения как умения, которые студенты «должны уметь» к концу курса;
+    кроме таблицы оценивания, проверки достижения он не описывает.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:31
+    quote: 'By the end of the course, students should be able to:'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcomes-intro
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: write interrupt-safe embedded C/C++ with deterministic memory behaviour.'
+  claim_ru: 'Результат: писать interrupt-safe embedded C/C++ с детерминированным поведением памяти.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:33
+    quote: write interrupt-safe embedded C/C++ with deterministic memory behavior;
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-interrupt-safe
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: implement and measure cooperative, preemptive and priority-based scheduling and reason about latency,
+    jitter, WCET, priority inversion and deadline misses.'
+  claim_ru: 'Результат: реализовывать и измерять cooperative, preemptive и priority-based планирование, анализировать latency,
+    jitter, WCET, priority inversion и пропуски дедлайнов.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:35
+    quote: implement and measure cooperative, preemptive and priority-based scheduling;
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:36
+    quote: reason about latency, jitter, WCET, priority inversion and deadline misses;
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-scheduling
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: compare QNX, TRON/T-Kernel, FreeRTOS, Zephyr, VxWorks, ThreadX, NuttX, RTEMS, INTEGRITY, PikeOS, AUTOSAR,
+    seL4 and embedded Linux PREEMPT_RT.'
+  claim_ru: 'Результат: сравнивать QNX, TRON/T-Kernel, FreeRTOS, Zephyr, VxWorks, ThreadX, NuttX, RTEMS, INTEGRITY, PikeOS,
+    AUTOSAR, seL4 и embedded Linux PREEMPT_RT.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:38
+    quote: compare QNX, TRON/T-Kernel, FreeRTOS, Zephyr, VxWorks, ThreadX, NuttX, RTEMS,
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-compare-rtos
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: evaluate Chinese RTOS ecosystems and public evidence for closed automotive software stacks such as Tesla
+    "without overclaiming".'
+  claim_ru: 'Результат: оценивать китайские экосистемы RTOS и публичные свидетельства о закрытых автомобильных программных
+    стеках вроде Tesla «без overclaiming».'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:42
+    quote: evaluate Chinese RTOS ecosystems and public evidence for closed automotive
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:43
+    quote: software stacks such as Tesla without overclaiming;
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-no-overclaiming
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: create a safety-security case with traceability from hazard to test evidence; calendar weeks 13 and
+    14 give a safety case draft and a security case draft as outputs.'
+  claim_ru: 'Результат: создавать safety-security case с трассировкой от hazard до test evidence; в календаре недели 13 и
+    14 дают черновик safety case и черновик security case как результаты.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:46
+    quote: create a safety-security case with traceability from hazard to test evidence;
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:19
+    quote: safety case draft / черновик safety case
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/COURSE_CALENDAR.md:20
+    quote: security case draft / черновик security case
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-safety-security-case
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Outcome: defend a bilingual engineering dossier for a capstone product; the calendar ends in a product dossier
+    and oral defence and the grade gives 20% to the capstone and 10% to the final oral defence.'
+  claim_ru: 'Результат: защитить двуязычное инженерное досье выпускного продукта; календарь заканчивается досье продукта и
+    устной защитой, оценка даёт 20% выпускному продукту и 10% финальной устной защите.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:49
+    quote: defend a bilingual engineering dossier for a capstone product.
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:79
+    quote: Capstone product, demo and code review / Выпускной продукт, демо и code review | 20%
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:80
+    quote: Final oral defense / Финальная устная защита | 10%
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-outcome-capstone
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Assessment weights: labs and notebooks 30%, problem sets 15%, RTOS comparative dossier 15%, midterm 10%, capstone
+    20%, final oral defence 10%; the six weights add up to 100%.'
+  claim_ru: 'Веса оценивания: лабораторные и журналы 30%, problem sets 15%, сравнительное досье RTOS 15%, midterm 10%, выпускной
+    продукт 20%, финальная защита 10%; шесть весов в сумме дают 100%.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:75
+    quote: Labs and lab notebooks / Лабораторные и журналы | 30%
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:76
+    quote: Problem sets / Problem sets | 15%
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:77
+    quote: RTOS comparative dossier / Сравнительное досье RTOS | 15%
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:78
+    quote: Midterm design and timing exam / Midterm по проектированию и времени | 10%
+    relation: supports
+    source: self
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-assessment-weights
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Required integrity rule: claims about timing, safety certification, security, product suitability, kernel behaviour
+    or fault tolerance need source labels and test evidence; vendor marketing text is never proof without documentation, standards
+    context or reproducible measurements.'
+  claim_ru: 'Обязательное правило: утверждения о timing, сертификации safety, security, пригодности продукта, поведении ядра
+    или fault tolerance требуют меток источника и test evidence; маркетинг вендора не доказательство без документации, контекста
+    стандартов или воспроизводимых измерений.'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:84
+    quote: Claims about timing, safety certification, security, product suitability,
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SYLLABUS.md:85
+    quote: Vendor marketing text is never treated as proof without documentation, standards
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-integrity-rule
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: epistemic-stance
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: The standards spine names ISO 26262 for the automotive safety case and ASIL decomposition, IEC 61508 for a generic
+    functional-safety lifecycle and IEC 62304 for a medical software lifecycle comparison.
+  claim_ru: Ось стандартов называет ISO 26262 (automotive safety case и ASIL decomposition), IEC 61508 (общий lifecycle функциональной
+    безопасности) и IEC 62304 (сравнение lifecycle медицинского ПО).
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:98
+    quote: ISO 26262 | automotive safety case, ASIL decomposition
+    relation: supports
+    source: b46-iso-26262
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-standards-automotive-medical
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: IEC 61508 is named for the generic functional safety lifecycle.
+  claim_ru: IEC 61508 назван для общего lifecycle функциональной безопасности.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:99
+    quote: IEC 61508 | generic functional safety lifecycle
+    relation: supports
+    source: b46-iec-61508
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-standards-iec61508
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: IEC 62304 is named for a medical software lifecycle comparison; the README boundary still excludes medical use.
+  claim_ru: IEC 62304 назван для сравнения lifecycle медицинского ПО; граница в README при этом исключает медицинское применение.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:100
+    quote: IEC 62304 | medical software lifecycle comparison
+    relation: supports
+    source: b46-iec-62304
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-standards-iec62304
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: DO-178C and DO-330 are named for airborne software assurance and tool qualification.
+  claim_ru: DO-178C и DO-330 названы для обеспечения доверия к бортовому ПО и квалификации инструментов.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:101
+    quote: DO-178C / DO-330 | airborne software assurance and tool qualification
+    relation: supports
+    source: b46-do-178c-do-330
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-standards-do178c
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: MISRA C and CERT C are named for defensive embedded C rules, AUTOSAR for automotive software architecture, POSIX
+    and ARINC 653 for portability, partitioning and real-time APIs.
+  claim_ru: MISRA C и CERT C названы для правил defensive embedded C, AUTOSAR — для архитектуры автомобильного ПО, POSIX и
+    ARINC 653 — для переносимости, partitioning и real-time API.
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SYLLABUS.md:102
+    quote: MISRA C / CERT C | defensive embedded C rules
+    relation: supports
+    source: b46-misra-cert-c
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-standards-misra-autosar-posix
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'The summary file is the book table of contents: 15 module sections matching the module table, with 52 lesson
+    entries (counted mechanically).'
+  claim_ru: 'Файл SUMMARY — оглавление книги: 15 разделов-модулей, как в таблице модулей, с 52 записями уроков (посчитано
+    механически).'
+  design: n/a
+  evidence:
+  - locator: courses/embedded-systems/SUMMARY.md:5
+    quote: '# MCU, память и toolchain'
+    relation: supports
+    source: self
+  - locator: courses/embedded-systems/SUMMARY.md:92
+    quote: '# Energia-Buran onboard computing & control'
+    relation: supports
+    source: self
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46es-summary-structure
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author

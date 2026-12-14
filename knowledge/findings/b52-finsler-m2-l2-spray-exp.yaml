@@ -1,0 +1,546 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b52-m2l2-goal
+  claim_en: The lesson rewrites the geodesic equation through the geodesic spray, a single vector field on the tangent bundle
+    that encodes all geodesic dynamics, and builds the exponential map from it.
+  claim_ru: Урок переписывает уравнение геодезической через geodesic spray — единое векторное поле на касательном расслоении,
+    кодирующее всю геодезическую динамику, и строит из него экспоненциальное отображение.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:5
+    quote: Здесь мы переписываем это уравнение в более структурную форму — через **geodesic spray**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-spray-coefficients
+  claim_en: The geodesic equation has the form second derivative plus 2G^i = 0 with spray coefficients G^i that are positively
+    homogeneous of degree 2 in y.
+  claim_ru: Уравнение геодезической имеет вид вторая производная плюс 2G^i = 0 с коэффициентами spray G^i, положительно однородными
+    степени 2 по y.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:11
+    quote: Уравнение геодезической (постоянная скорость) приводится к виду
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:15
+    quote: Функции `Gⁱ(x,y)` положительно однородны степени 2 по `y` [FIN-SHEN-2001-LECTURES].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-spray-field
+  claim_en: The spray is the vector field S = y^i d/dx^i - 2G^i d/dy^i on TM minus zero; its integral curves projected to
+    M are the geodesics, so one field describes the whole geodesic flow.
+  claim_ru: Spray — векторное поле S = y^i d/dx^i - 2G^i d/dy^i на TM без нуля; его интегральные кривые, спроецированные на
+    M, и есть геодезические, так что одно поле описывает весь геодезический поток.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:17
+    quote: '**Spray** — это векторное поле на `TM \ 0`:'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:19
+    quote: Его интегральные кривые, спроецированные на `M`, и есть геодезические.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-not-quadratic
+  claim_en: In the general Finsler case G^i are homogeneous of degree 2 but not quadratic, which the lesson calls a concrete
+    realisation of Chern's thesis; spaces where G^i are quadratic (the spray gives an affine connection) are a separate class,
+    the Berwald spaces.
+  claim_ru: В общем финслеровом случае G^i однородны степени 2, но не квадратичны, что урок называет конкретной реализацией
+    тезиса Черна; пространства, где G^i квадратичны (spray задаёт аффинную связность), — отдельный класс, пространства Бервальда.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-chern-1996
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:21
+    quote: Это конкретная реализация тезиса Черна о «геометрии без квадратичного ограничения»
+    relation: supports
+  - source: fin-antonelli-1993
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:21
+    quote: выделяют в отдельный класс — **пространства Бервальда** [FIN-ANTONELLI-INGARDEN-MATSUMOTO-1993].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-local-existence
+  claim_en: Because G^i are smooth on TM minus zero, the Picard-Lindelof theorem gives through every point with every nonzero
+    velocity a unique geodesic on some interval around 0.
+  claim_ru: Поскольку G^i гладки на TM без нуля, теорема Пикара–Линделёфа даёт через каждую точку с каждым ненулевым вектором
+    скорости единственную геодезическую на некотором интервале вокруг 0.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:23
+    quote: через каждую точку `x` с каждым ненулевым вектором скорости `v` проходит единственная геодезическая
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-exp-map
+  claim_en: The exponential map exp_x(v) = gamma_v(1) is smooth away from zero and a diffeomorphism of a small neighbourhood
+    of zero, but in general only C^1 at zero, not C^2; its smoothness at zero is said to be equivalent to the Berwald condition.
+  claim_ru: Экспоненциальное отображение exp_x(v) = gamma_v(1) гладко вне нуля и является диффеоморфизмом малой окрестности
+    нуля, но в общем случае лишь C^1 в нуле, не C^2; его гладкость в нуле, как сказано, эквивалентна условию Бервальда.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:27
+    quote: Оно гладко на `TM \ 0` и является **диффеоморфизмом** малой окрестности нуля
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:27
+    quote: в общем случае `exp_x` лишь `C¹`, но не обязательно `C²` в самом нуле
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-minkowski-example
+  claim_en: For a locally Minkowski space F(x,y) = F(y) one has G^i = 0, geodesics are straight lines and exp_x(v) = x + v;
+    the lesson calls this the basic zero example.
+  claim_ru: Для локально минковского пространства F(x,y) = F(y) имеем G^i = 0, геодезические — прямые и exp_x(v) = x + v;
+    урок называет это базовым «нулевым» примером.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-chern-shen-2005
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:30
+    quote: не зависит от `x`, поэтому `Gⁱ = 0`, геодезические — прямые линии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-randers-geodesics
+  claim_en: For a Randers metric the spray differs from the Riemannian one by a term depending on d-beta; for closed beta
+    the geodesics coincide with the Riemannian ones as unparametrised curves. The statement is cited to Randers 1941, a physics
+    paper; the lesson does not say where the geodesic result itself is proved.
+  claim_ru: Для метрики Рандерса spray отличается от риманова добавкой, зависящей от d-beta; при замкнутой beta геодезические
+    совпадают с римановыми как непараметризованные кривые. Утверждение отнесено к Рандерсу 1941, физической статье; урок не
+    говорит, где доказан сам результат о геодезических.
+  type: observation
+  polarity: positive
+  scope_en: The citation is the lesson's; whether Randers 1941 contains the closed-beta result is not checked here.
+  scope_ru: Ссылка — урока; содержит ли Рандерс 1941 результат о замкнутой beta, здесь не проверено.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-randers-1941
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:31
+    quote: при замкнутой `β` геодезические совпадают с римановыми как непараметризованные кривые
+    relation: supports
+  - source: fin-randers-1941
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:31
+    quote: Это рабочая модель для модуля 4 [FIN-RANDERS-1941].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-practice
+  claim_en: 'Practice: derive G^i for a Riemannian metric, check homogeneity of degree 2, show G^i = 0 and exp_x(v) = x +
+    v for a locally Minkowski metric, and fill a table of statement, assumptions and source ID for spray, local existence
+    and C^1 smoothness of exp.'
+  claim_ru: 'Практика: выписать G^i для римановой метрики, проверить однородность степени 2, показать G^i = 0 и exp_x(v) =
+    x + v для локально минковской метрики и заполнить таблицу утверждение/предположения/ID источника для spray, локального
+    существования и C^1-гладкости exp.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:35
+    quote: Выпишите `Gⁱ` для римановой метрики и убедитесь, что `2Gⁱ = Γⁱ_jk yʲyᵏ`
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:38
+    quote: Заполните строки для spray, локального существования и `C¹`-гладкости `exp`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-safety
+  claim_en: 'Safety: the lesson is strict differential geometry; every theorem-like statement carries assumptions and a source
+    ID; spray and exp are not carried to speculative physics without a stated source level, and Randers''s physical framing
+    is historical, not current consensus.'
+  claim_ru: 'Безопасность: урок — строгая дифференциальная геометрия; каждое теоремоподобное утверждение несёт предположения
+    и ID источника; spray и exp не переносятся на спекулятивную физику без явного уровня источника, а физическая рамка Рандерса
+    историческая, не текущий консенсус.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:42
+    quote: не переносите spray/exp на спекулятивную физику без явного уровня источника.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:42
+    quote: Историческая физическая рамка Рандерса [FIN-RANDERS-1941] — именно историческая, не текущий консенсус.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-outcome
+  claim_en: 'Stated outcome: the learner can derive the spray coefficients and write the field S, explain why G^i are homogeneous
+    of degree 2 but generally not quadratic, define exp_x and its C^1 subtlety at zero, and work the Minkowski and Randers
+    examples with assumptions and source IDs. No assessment is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет вывести коэффициенты spray и записать поле S, объяснить, почему G^i однородны
+    степени 2, но в общем случае не квадратичны, определить exp_x и его C^1-тонкость в нуле, разобрать примеры Минковского
+    и Рандерса с предположениями и ID источников. Оценки не показано.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:46
+    quote: 'После урока ученик умеет: вывести spray-коэффициенты `Gⁱ` из уравнения геодезической'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/content.md:46
+    quote: определить `exp_x` через геодезические
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m2l2-draft
+  claim_en: The lesson descriptor has status draft.
+  claim_ru: Дескриптор урока имеет статус draft.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/02-geodesics-spray-variational-view/lessons/02-spray-exponential-map-and-examples/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52

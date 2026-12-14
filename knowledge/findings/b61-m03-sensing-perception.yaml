@@ -1,0 +1,1045 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b61-m03-sensing-perception-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark the module and its lessons as draft.
+  claim_ru: Описание модуля и обоих уроков помечает модуль и уроки как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-module-structure
+  claim_en: 'Module 3 (sensors and perception) lists two lessons: encoders, IMU, cameras, LiDAR and calibration; filtering,
+    feature extraction and uncertainty.'
+  claim_ru: 'Модуль 3 (сенсоры и perception) включает два урока: encoders, IMU, cameras, LiDAR и calibration; filtering, feature
+    extraction и uncertainty.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/README.md:7
+    quote: '- 1. [Encoders, IMU, cameras, LiDAR и calibration](lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/README.md:8
+    quote: '- 2. [Filtering, feature extraction и uncertainty](lessons/02-filtering-feature-extraction-i-uncertainty/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-module-goal-template
+  claim_en: The module goal is a generic template (a working map of the topic, basic terms, checkable practice steps); the
+    same text stands unchanged in the content.md of modules 2 to 5 (compared by the writer), so it says nothing specific to
+    this topic.
+  claim_ru: Цель модуля — общий шаблон (рабочая карта темы, базовая терминология, проверяемые практические действия); тот
+    же текст без изменений стоит в content.md модулей 2-5 (сравнено писателем), поэтому о самой теме он ничего специфичного
+    не говорит.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-module-result-claim
+  claim_en: The module states a learner outcome (explain the key limits of the topic, do a minimal practice, record the result
+    in a log); no assessment, test or data on whether learners reach it is in these files.
+  claim_ru: Модуль заявляет результат для ученика (объяснить ключевые ограничения темы, выполнить минимальную практику, записать
+    результат в журнал); оценки, теста или данных о достижении результата в этих файлах нет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-module-source-guidance
+  claim_en: 'Source guidance is generic: author and media framing from knowledge/source-materials/, checkable publications,
+    standards and documentation from knowledge/research/; no specific work is named in the module file.'
+  claim_ru: 'Указание об источниках общее: авторская и медийная рамка из knowledge/source-materials/, проверяемые публикации,
+    стандарты и документация из knowledge/research/; конкретная работа в файле модуля не названа.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-goal
+  claim_en: 'Lesson 1 aims to teach reading sensors like an engineer: what is measured, in which frame, with which noise and
+    bias, and why without calibration even a good sensor gives systematically wrong numbers.'
+  claim_ru: 'Урок 1 учит читать сенсоры как инженер: что измеряется, в какой системе координат, с каким шумом и смещением
+    и почему без калибровки даже хороший датчик даёт систематически неверные числа.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:8
+    quote: 'сенсоры как инженер: понимать, что именно измеряется, в какой системе координат,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-odometry-drift
+  claim_en: Wheel odometry from incremental encoders accumulates error (slip, wrong radius and base), so it suits short-term
+    estimates but not as the only source of pose.
+  claim_ru: Колёсная одометрия по инкрементальным энкодерам накапливает ошибку (проскальзывание, неточные радиус и база),
+    поэтому годится для краткосрочной оценки, но не как единственный источник позы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:20
+    quote: пригодна для краткосрочной оценки, но не как единственный источник позы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-imu
+  claim_en: 'An IMU combines accelerometer and gyroscope: the gyro has bias and drifts when integrated, the accelerometer
+    is noisy but at rest observes gravity and anchors roll and pitch; so IMU complements encoders.'
+  claim_ru: 'IMU объединяет акселерометр и гироскоп: гироскоп имеет bias и дрейфует при интегрировании, акселерометр шумен,
+    но в покое видит гравитацию и задаёт roll/pitch; поэтому IMU дополняет энкодеры.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:24
+    quote: гироскоп (угловые скорости), часто с магнитометром. Гироскоп имеет bias и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-camera-lidar
+  claim_en: A camera is a projective sensor (pinhole model, intrinsics, distortion) rich in semantics but lighting-sensitive
+    and scale-less; LiDAR is geometrically precise but sparse and weak on glass, mirrors, dust and smoke; they complement
+    each other.
+  claim_ru: Камера — проективный датчик (pinhole, intrinsics, дисторсия), богатый семантикой, но чувствительный к освещению
+    и без масштаба; LiDAR геометрически точен, но разрежен и слаб на стекле, зеркалах, в пыли и дыме; они дополняют друг друга.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:39
+    quote: разреженную картину без цвета/семантики и страдает на стекле, зеркалах и в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-calibration-tf
+  claim_en: Calibration is split into intrinsics and extrinsics; in ROS 2 the extrinsics are fixed in the TF tree, with each
+    sensor having a known transform to base_link, otherwise data cannot be fused (REF-001).
+  claim_ru: Калибровка делится на intrinsics и extrinsics; в ROS 2 extrinsics закрепляются деревом TF, у каждого сенсора известна
+    трансформация к base_link, иначе данные нельзя сливать (REF-001).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:44
+    quote: положение датчиков и их трансформации к базе робота). В ROS 2 это закрепляется
+    relation: supports
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:46
+    quote: данные нельзя корректно сливать (REF-001).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-refs-handbook-nav2
+  claim_en: The lesson points to the robotics reference (REF-007) for a systematic survey of sensors and models, and says
+    driver parameters and frames must always be checked against the actual hardware (REF-004).
+  claim_ru: Урок отсылает к справочнику по робототехнике (REF-007) за систематическим обзором датчиков и моделей и говорит,
+    что параметры драйверов и систем координат всегда нужно уточнять под своё железо (REF-004).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:47
+    quote: и пиксели камеры не совпадут, а слияние даст ложную геометрию. Системный обзор
+    relation: supports
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:48
+    quote: датчиков и их моделей даёт справочник по робототехнике (REF-007); конкретные
+    relation: supports
+  - source: b61-rob-ref004-b61-m03-sensing-percepti
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:49
+    quote: параметры драйверов и систем координат всегда уточняйте под своё железо
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-bias-vs-noise
+  claim_en: 'Key principle: each measurement has a systematic part (bias, wrong scale, uncalibrated pose) and a random part
+    (noise); calibration removes the systematic part, noise is left to filters.'
+  claim_ru: 'Ключевой принцип: у измерения есть систематическая часть (bias, неверный масштаб, неоткалиброванная поза) и случайная
+    (шум); калибровка убирает систематику, шум остаётся фильтрам.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:52
+    quote: 'Ключевой принцип: у каждого измерения есть систематическая часть (bias, неверный'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-practice-calibration
+  claim_en: 'Practice without a moving robot: a calibration log for one sensor (camera: 15 to 20 chessboard frames; IMU: 60
+    seconds at rest to estimate gyro bias) with a table raw value, calibrated value, residual spread.'
+  claim_ru: 'Практика без движущегося робота: журнал калибровки одного сенсора (камера: 15-20 кадров шахматной доски; IMU:
+    60 секунд покоя для оценки bias гироскопа) с таблицей сырое значение, после калибровки, остаточный разброс.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:62
+    quote: '2. Для камеры: снимите 15–20 кадров шахматной доски с разных ракурсов, прогоните'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-safety-standards
+  claim_en: The practice is static and needs no platform motion; if moved to a moving robot it needs an active E-stop, speed
+    limit, safety zone and an observer; robot safety standards (REF-008) are a pointer, not a replacement for procedure.
+  claim_ru: Практика статическая и не требует движения платформы; при переходе к движущемуся роботу нужны активный E-stop,
+    ограничение скорости, зона безопасности и наблюдатель; стандарты безопасности роботов (REF-008) — ориентир, а не замена
+    процедуры.
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref008
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:80
+    quote: наблюдателем. Стандарты по безопасности роботов — ориентир, а не замена
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:77
+    quote: Эта практика статическая и не требует движения платформы.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l1-outcome
+  claim_en: Lesson 1 states the outcome that the learner distinguishes four sensor classes, bias from noise, intrinsics from
+    extrinsics, and can run and document a basic camera or IMU calibration with a numeric result; no check is given.
+  claim_ru: 'Урок 1 заявляет результат: ученик различает четыре класса сенсоров, bias и шум, intrinsic и extrinsic, и может
+    провести и задокументировать базовую калибровку камеры или IMU с числовым результатом; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/01-encoders-imu-cameras-lidar-i-calibration/content.md:88
+    quote: датчик к системе координат робота через TF и самостоятельно провести и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-purpose
+  claim_en: Lesson 2 frames filtering, feature extraction and uncertainty as three steps bridging a raw signal to a world
+    state; skipping one lets sensor errors leak into control and accumulate.
+  claim_ru: Урок 2 представляет filtering, feature extraction и uncertainty как три шага от сырого сигнала к состоянию мира;
+    пропуск любого позволяет ошибкам сенсора просочиться в управление и накопиться.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:5
+    quote: Прежде чем робот построит карту или примет решение, поток измерений нужно очистить (filtering)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-filters
+  claim_en: 'Filters taught in rising complexity: moving average or median, low-pass (smaller alpha smooths more but lags
+    more), complementary filter for IMU, and Kalman filter (KF/EKF); a filter is a model of the quantity plus a model of how
+    the sensor lies.'
+  claim_ru: 'Фильтры по возрастанию сложности: скользящее среднее или медиана, low-pass (меньше α — сильнее сглаживание, но
+    больше задержка), комплементарный фильтр для IMU и фильтр Калмана (KF/EKF); фильтр — модель величины плюс модель того,
+    как врёт сенсор.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:12
+    quote: Меньше α — сильнее сглаживание, но больше задержка (lag). Это компромисс, а не «настройка качества».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-kalman-refs
+  claim_en: The Kalman filter is called a basic state-estimation tool in robotics and SLAM, citing the Springer Handbook (REF-007)
+    and Durrant-Whyte and Bailey (REF-005, REF-006).
+  claim_ru: Фильтр Калмана назван базовым инструментом оценки состояния в робототехнике и SLAM со ссылкой на Springer Handbook
+    (REF-007) и Durrant-Whyte и Bailey (REF-005, REF-006).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:14
+    quote: Это базовый инструмент оценки состояния в робототехнике и SLAM (см. Springer Handbook of Robotics, REF-007; роль
+      оценки состояния в SLAM — Durrant‑Whyte & Bailey, REF-005, REF-006).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-data-association
+  claim_en: Data association between frames is called a critical and fragile step in SLAM (REF-006); bad feature matching
+    breaks the map more than measurement noise.
+  claim_ru: Сопоставление наблюдений между кадрами (data association) названо критическим и хрупким шагом в SLAM (REF-006);
+    плохая привязка признаков ломает карту сильнее, чем шум измерений.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: rob-015
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:24
+    quote: сопоставлять наблюдения (data association) — критический и хрупкий шаг в SLAM (REF-006).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-uncertainty
+  claim_en: An estimate without a measure of uncertainty is called useless for data fusion; covariances tell the filter which
+    sensor to trust, and many ROS 2 messages carry a covariance field (REF-001, check distro and version).
+  claim_ru: Оценка без меры неопределённости названа бесполезной для слияния данных; ковариации говорят фильтру, какому сенсору
+    верить, и многие сообщения ROS 2 несут поле covariance (REF-001, проверять distro и версию).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:26
+    quote: 'Принцип: оценка без неопределённости бесполезна для слияния данных.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-assumption-limit
+  claim_en: 'Self-limiting: the learner is told to separate checkable facts, engineering assumptions (Gaussian noise, the
+    choice of alpha) and interpretations; EKF assumes Gaussian noise and small nonlinearity, an assumption and not a law of
+    nature.'
+  claim_ru: 'Самоограничение: ученика учат разделять проверяемые факты, инженерные допущения (гауссов шум, выбор α) и интерпретации;
+    EKF предполагает гауссов шум и малую нелинейность — это допущение, а не закон природы.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:28
+    quote: EKF предполагает гауссов шум и малую нелинейность — это допущение, а не закон природы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-practice
+  claim_en: 'Practice: a log raw, filter, feature, uncertainty on one sensor: 200 to 500 samples at rest for mean and sigma,
+    low-pass with alpha 0.1, 0.3, 0.7, an artificial outlier compared between mean and median, and one feature with its spread.'
+  claim_ru: 'Практика: журнал сырое, фильтр, признак, неопределённость на одном сенсоре: 200-500 отсчётов покоя для среднего
+    и σ, low-pass с α = 0.1, 0.3, 0.7, искусственный выброс для сравнения среднего и медианы, один признак и его разброс.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:34
+    quote: 1. Запишите 200–500 отсчётов покоящегося сенсора. Посчитайте среднее и σ — это ваша baseline‑неопределённость шума.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-safety
+  claim_en: If data come from a real robot rather than a log or simulation, the practice needs an E-stop, a speed limit and
+    a safety zone; filters are tuned at rest or low speed before being closed on control.
+  claim_ru: Если данные снимают с реального робота, а не из лога или симуляции, нужны E-stop, ограничение скорости и зона
+    безопасности; фильтры настраивают на статике или малой скорости, прежде чем замыкать на управление.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:52
+    quote: настройку фильтров делайте на статике или малой скорости, прежде чем замыкать их на управление
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m03-sensing-perception-l2-outcome
+  claim_en: Lesson 2 states the outcome that the learner applies basic filters, extracts a simple feature, describes uncertainty
+    by sigma and covariance, and separates checkable facts from engineering assumptions; no check is given.
+  claim_ru: 'Урок 2 заявляет результат: ученик применяет базовые фильтры, выделяет простой признак, описывает неопределённость
+    через σ и ковариацию и отделяет проверяемые факты от инженерных допущений; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/03-sensing-perception/lessons/02-filtering-feature-extraction-i-uncertainty/content.md:56
+    quote: отделить проверяемые факты от инженерных допущений и сослаться на REF‑источники.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61

@@ -1,0 +1,323 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-m15-structure-seven-lessons
+  claim_en: 'Structure: seven lessons, from the Biser-4 flight computer and its architecture through redundancy and majority
+    voting, the development toolchain, descent as energy management, optimal control of the return manoeuvre, navigation through
+    plasma, to the 1988 landing and the pilot myth.'
+  claim_ru: 'Структура: семь уроков — от лётной ЦВМ «Бисер-4» и её архитектуры через резервирование и мажорирование, инструментарий
+    разработки, спуск как управление энергией, оптимальное управление манёвром возврата, навигацию сквозь плазму к посадке
+    1988 и мифу о пилоте.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:9
+    quote: '| 01 | The Biser-4 Flight Computer & Its Architecture /'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:15
+    quote: '| 07 | The 1988 landing, the ЦВК choice & the pilot myth /'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/module.yaml:41
+    quote: 'slug: 07-posadka-1988-cvk-i-mif-o-pilote'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-draft-status
+  claim_en: 'module.yaml marks the module status: draft with active: true: written and in use, not marked final.'
+  claim_ru: 'module.yaml помечает модуль status: draft при active: true: написан и используется, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/module.yaml:10
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/module.yaml:11
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-buran-vs-shuttle
+  claim_en: Lesson 2 compares Buran's onboard computer complex with the Space Shuttle on redundancy and majority voting; the
+    title implies a comparison whose sources and findings are not in this file.
+  claim_ru: Урок 2 сравнивает БЦВК «Бурана» с Space Shuttle по резервированию и мажорированию; заголовок подразумевает сравнение,
+    источники и выводы которого в этом файле отсутствуют.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m15-buran-case-study-background-implicit
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:10
+    quote: '| 02 | Redundancy & Majority Voting: Buran''s БЦВК vs the Space Shuttle /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-pilot-myth
+  claim_en: 'Lesson 7 is titled as correcting a pilot myth around the 1988 landing: the file asserts that such a myth exists
+    and is to be dispelled, without saying what the myth is or what the correction rests on.'
+  claim_ru: 'Урок 7 назван как исправление мифа о пилоте вокруг посадки 1988: файл утверждает, что такой миф есть и будет
+    развеян, не говоря, в чём миф и на чём основано исправление.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m15-buran-case-study-background-implicit
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:15
+    quote: '| 07 | The 1988 landing, the ЦВК choice & the pilot myth /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-control-methods
+  claim_en: Lessons 4 to 6 present descent as energy management with Buran as a controlled glider, optimal control of the
+    return manoeuvre by Pontryagin's method with homotopy, and navigation through plasma with a handoff to Vympel and verification;
+    these are method names in titles, not stated results.
+  claim_ru: Уроки 4–6 представляют спуск как управление энергией («Буран» как управляемый глайдер), оптимальное управление
+    манёвром возврата методом Понтрягина с гомотопией и навигацию сквозь плазму с передачей на «Вымпел» и верификацией; это
+    названия методов в заголовках, а не заявленные результаты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m15-buran-case-study-background-implicit
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:12
+    quote: '| 04 | Descent as Energy Management: Buran the Controlled Glider /'
+    relation: supports
+  - source: b50-es-m15-buran-case-study-background-implicit
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:13
+    quote: '| 05 | Optimal control of the return maneuver: Pontryagin + homotopy /'
+    relation: supports
+  - source: b50-es-m15-buran-case-study-background-implicit
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:14
+    quote: '| 06 | Navigation through plasma, the Vympel handoff & verification /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-last-module
+  claim_en: 'The README ends the course navigation with a link back to module 14 and to the course home and no link forward:
+    module 15 is the last module of the course in this navigation.'
+  claim_ru: 'README завершает навигацию курса ссылкой на модуль 14 и на главную курса без ссылки вперёд: модуль 15 — последний
+    модуль курса в этой навигации.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/README.md:32
+    quote: ⟵ [DRAKON visual algorithmic language](../14-drakon-visual-language/README.md) · 📖 [Курс / Course](../../README.md)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m15-schedule-fields
+  claim_en: module.yaml sets availability_date 2026-10-29, the last in a weekly series starting 2026-09-10 across modules
+    08 to 15, and holds no weeks or outputs fields.
+  claim_ru: module.yaml задаёт availability_date 2026-10-29, последнюю в недельной серии, начинающейся 2026-09-10, для модулей
+    08–15, и не содержит полей weeks и outputs.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/15-buran-onboard-case-study/module.yaml:43
+    quote: 'availability_date: ''2026-10-29'''
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/08-open-rtos-platforms/module.yaml:11
+    quote: 'availability_date: ''2026-09-10'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

@@ -1,0 +1,283 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-rr-eight-refs
+  claim_en: 'The reference index holds 8 base references (REF-001 to REF-008): two NIST standards, OpenSSH and GDB manuals,
+    CISA ICS resources, OWASP IoT Top 10, strace(1) and coredumpctl.'
+  claim_ru: 'Индекс ссылок содержит 8 базовых ссылок (REF-001 … REF-008): два стандарта NIST, руководства OpenSSH и GDB, ресурсы
+    CISA по ICS, OWASP IoT Top 10, strace(1) и coredumpctl.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:2
+    quote: REF-001
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:9
+    quote: REF-008
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-rr-use-rule
+  claim_en: 'The README sets a usage rule: do not carry a claim into a lesson without checking the source context, the level
+    of evidence and the limits given in the caution field.'
+  claim_ru: 'README задаёт правило использования: не переносить claim в урок без проверки контекста источника, уровня доказательности
+    и ограничений из поля caution.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/README.md:7
+    quote: не переносить claim в урок без проверки контекста источника,
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/README.md:8
+    quote: уровня доказательности и ограничений, указанных в поле `caution`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-rr-industrial-caution
+  claim_en: 'Cautions on the standards: industrial-control practices must not be carried over without regard to the facility
+    (REF-001), and the firmware guideline is a high-level baseline needing adaptation to MCU/Linux (REF-002).'
+  claim_ru: 'Предостережения к стандартам: практики промышленного контроля нельзя переносить без учёта объекта (REF-001),
+    а руководство по прошивкам — высокоуровневый baseline, требующий адаптации к MCU/Linux (REF-002).'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:2
+    quote: Не переносить industrial controls практики без учета объекта.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:3
+    quote: Высокоуровневый baseline, требует адаптации к MCU/Linux.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-rr-tool-cautions
+  claim_en: 'Cautions on tools: check the OpenSSH version on the target; debugging production processes can change timing;
+    trace output can expose secrets; core dumps may contain private data.'
+  claim_ru: 'Предостережения к инструментам: проверять версию OpenSSH на цели; отладка production-процессов может менять timing;
+    вывод trace может раскрыть секреты; core dump могут содержать приватные данные.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:4
+    quote: Проверять версию OpenSSH на целевой системе.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:5
+    quote: Отладка production-процессов может менять timing.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:8
+    quote: Trace output can expose secrets.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:9
+    quote: Core dumps may contain private data.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-rr-checklist-caution
+  claim_en: CISA material is not a substitute for local policy and the OWASP IoT Top 10 is to be used as a checklist, not
+    as a full standard.
+  claim_ru: Материалы CISA не заменяют локальную политику, а OWASP IoT Top 10 нужно использовать как чек-лист, а не как полный
+    стандарт.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:6
+    quote: Не использовать как substitute for local policy.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/security-ssh-debugging-course-references.tsv:7
+    quote: Использовать как checklist, не как полный стандарт.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-rr-three-files
+  claim_en: The same eight references appear in three files (README pointing to the TSV as main index, a Markdown table, and
+    the TSV); the Markdown and TSV rows agree on the ids and titles.
+  claim_ru: Те же восемь ссылок есть в трёх файлах (README указывает TSV как главный индекс, таблица Markdown и TSV); id и
+    названия в Markdown и TSV совпадают.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/research/README.md:5
+    quote: 'Главный индекс: `security-ssh-debugging-course-references.tsv`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

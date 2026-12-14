@@ -1,0 +1,485 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-ds-count
+  claim_en: The index lists 42 sources (DR-001 to DR-042) with an access date of 2026-06-28; DR-037 to DR-042 are the course
+    repository's own files, the other 36 are external standards, manuals, papers and articles.
+  claim_ru: Индекс перечисляет 42 источника (DR-001 … DR-042) с датой доступа 2026-06-28; DR-037 … DR-042 — собственные файлы
+    репозитория курса, остальные 36 — внешние стандарты, руководства, работы и статьи.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:1
+    quote: 'access_date: ''2026-06-28'''
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:5
+    quote: '- id: DR-001'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:743
+    quote: '- id: DR-042'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-reliability
+  claim_en: 'Every source is self-rated reliability: high except one media item (DR-035, Ars Technica) rated medium-high;
+    the ratings are the course''s own and no rating method is stated.'
+  claim_ru: 'Все источники самооценены как reliability: high, кроме одного медийного (DR-035, Ars Technica) — medium-high;
+    оценки принадлежат самому курсу, метод оценки не указан.'
+  type: observation
+  polarity: positive
+  scope_en: Ratings were not checked against the works.
+  scope_ru: Оценки не сверялись с самими работами.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:11
+    quote: 'reliability: high'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:623
+    quote: 'reliability: medium-high'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-all-modules
+  claim_en: Every source is mapped to all five modules (M1 to M5), so the module field does not say which source belongs to
+    which module.
+  claim_ru: Каждый источник отнесён ко всем пяти модулям (M1–M5), поэтому поле modules не показывает, какой источник к какому
+    модулю относится.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:15
+    quote: 'modules:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:20
+    quote: '- M5'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-version-caution
+  claim_en: The index warns that OpenSSH behaviour depends on version and distribution and asks the course to tell learners
+    to check local man pages; it also asks for a tested baseline and notes that sshd_config settings must not be copied without
+    checking support in the target version.
+  claim_ru: Индекс предупреждает, что поведение OpenSSH зависит от версии и дистрибутива, и просит курс предлагать сверять
+    локальные man pages; также нужен tested baseline, а настройки sshd_config нельзя переносить без проверки поддержки в целевой
+    версии.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:84
+    quote: OpenSSH behavior is version- and distro-sensitive
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:102
+    quote: не переносить настройки без проверки support в целевой версии
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:138
+    quote: tested-baseline notes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-secrets-caution
+  claim_en: The index flags that strace output and core dumps can contain secrets and personal data and asks for sanitised
+    artifacts or toy programs in labs.
+  claim_ru: Индекс отмечает, что вывод strace и core dump могут содержать секреты и персональные данные, и требует очищенные
+    артефакты или учебные программы в лабораториях.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:228
+    quote: Trace output can expose secrets and personal data; include sanitization requirements.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:264
+    quote: Core dumps can contain secrets; lab must use toy programs or sanitized artifacts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-remote-risk
+  claim_en: The index says the course should warn that an exposed gdbserver is a serious security risk, teach ForwardAgent
+    as a risky convenience mode, and require a recovery plan before flash/write operations on embedded targets.
+  claim_ru: 'Индекс говорит, что курс должен предупреждать: открытый gdbserver — серьёзный риск; ForwardAgent преподавать
+    как рискованный режим удобства; перед flash/write на embedded-целях требовать план восстановления.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:192
+    quote: Course should warn that exposed gdbserver is a serious security risk.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:120
+    quote: '`ForwardAgent` стоит преподавать как рискованный convenience mode.'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:210
+    quote: require recovery plan before flash/write operations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-scope-limits
+  claim_en: 'The index sets limits on use: no exploit reproduction for vulnerability write-ups, no implication of authorisation
+    for industrial systems, no legal advice from forensic material, and media narratives to be checked against primary records.'
+  claim_ru: 'Индекс ограничивает использование: не воспроизводить эксплойты, не подразумевать разрешение на промышленные системы,
+    не давать юридических советов на основе судебно-технических материалов, медийные рассказы сверять с первичными записями.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:534
+    quote: avoid exploit reproduction
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:318
+    quote: do not imply industrial system authorization
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:408
+    quote: not present legal advice
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:624
+    quote: verify technical specifics against Openwall, CISA and NVD
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-incident-cases
+  claim_en: 'Two real 2024 incidents are planned as case studies: the OpenSSH regreSSHion vulnerability (CVE-2024-6387) and
+    the XZ Utils backdoor (CVE-2024-3094), each backed by a primary or official record plus media or vendor accounts.'
+  claim_ru: 'В качестве кейсов запланированы два реальных инцидента 2024 года: уязвимость OpenSSH regreSSHion (CVE-2024-6387)
+    и бэкдор XZ Utils (CVE-2024-3094), каждый с первичной или официальной записью и медийными или вендорскими рассказами.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:532
+    quote: Incident-style vulnerability writeup for OpenSSH CVE-2024-6387.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:568
+    quote: Primary public disclosure thread for XZ Utils backdoor discovery.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:604
+    quote: Structured vulnerability record for XZ Utils backdoor.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-peer-review-claim
+  claim_en: The index describes DR-029 (Survivable Key Compromise in Software Update Systems, 2010) as a peer-reviewed foundation
+    for TUF; the claim is the index's own and was not checked here.
+  claim_ru: Индекс описывает DR-029 (Survivable Key Compromise in Software Update Systems, 2010) как рецензируемую основу
+    TUF; это утверждение самого индекса, здесь не проверялось.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:514
+    quote: Peer-reviewed foundation for TUF and compromise-resilient update design.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-ds-module-structure-nist
+  claim_en: The index proposes NIST SP 800-61 Rev. 3 (preparation, detection, response, recovery, improvement) as the structure
+    for Module 5 and NIST SP 800-92 as an older but still useful log-management basis.
+  claim_ru: Индекс предлагает NIST SP 800-61 Rev. 3 (подготовка, обнаружение, реагирование, восстановление, улучшение) как
+    структуру модуля 5 и NIST SP 800-92 как старую, но полезную основу по управлению журналами.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:426
+    quote: 'Use for Module 5 structure: preparation, detection, response, recovery and improvement.'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/deep-research/sources.yaml:390
+    quote: Older but still useful for fundamentals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

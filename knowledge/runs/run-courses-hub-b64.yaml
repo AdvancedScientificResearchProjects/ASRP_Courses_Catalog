@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b64
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/rtos-embedded-os/modules/02-scheduler-tasks
+  sha256: null
+- path: courses/rtos-embedded-os/modules/03-sync-priority-inversion
+  sha256: null
+- path: courses/rtos-embedded-os/modules/04-memory-isr-drivers
+  sha256: null
+- path: courses/rtos-embedded-os/modules/05-rtos-products-verification
+  sha256: null
+- path: courses/rtos-embedded-os/modules/01-real-time-model/lessons/02-zadachi-deadline-period-i-izmerimye-trebovaniya/lesson.yaml
+  sha256: null
+outputs:
+- path: knowledge/findings/b64-rtos-m02-scheduler-tasks.yaml
+  sha256: null
+- path: knowledge/findings/b64-rtos-m03-sync-priority-inversion.yaml
+  sha256: null
+- path: knowledge/findings/b64-rtos-m04-memory-isr-drivers.yaml
+  sha256: null
+- path: knowledge/findings/b64-rtos-m05-products-verification.yaml
+  sha256: null
+- path: knowledge/findings/b64-rtos-m1-l2-descriptor.yaml
+  sha256: null
+counts:
+  findings: 118
+notes: Writer run; the model is not recorded in `origin`.

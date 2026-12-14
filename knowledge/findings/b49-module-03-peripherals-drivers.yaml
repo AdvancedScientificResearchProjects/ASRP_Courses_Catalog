@@ -1,0 +1,315 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b49-m03-goal
+  claim_en: 'Stated purpose: to turn peripheral programming into a disciplined architecture problem; students move from a
+    datasheet register table to a driver contract that can be reviewed, tested on a host, exercised on a board and integrated
+    with a main loop or RTOS task.'
+  claim_ru: 'Заявленная цель: превратить программирование периферии в дисциплинированную архитектурную задачу; студент идёт
+    от таблицы регистров datasheet к контракту драйвера, который можно ревьюить, тестировать на хосте, проверять на плате
+    и встраивать в главный цикл или задачу RTOS.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:5
+    quote: The module turns peripheral programming into a disciplined architecture problem.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-four-layers
+  claim_en: 'Core model: peripheral code has four layers (register definitions, low-level driver, board support policy, application/service
+    API); mixing them is said to make code hard to port and nearly impossible to test.'
+  claim_ru: 'Базовая модель: код периферии состоит из четырёх слоёв (определения регистров, низкоуровневый драйвер, политика
+    поддержки платы, прикладной/сервисный API); их смешение, по тексту, затрудняет перенос и почти исключает тестирование.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:12
+    quote: 'Peripheral code has four layers: register definitions, low-level driver, board'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:14
+    quote: to port and nearly impossible to test.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-required-output
+  claim_en: 'Required output: seven artefacts (register map, initialisation sequence, API contract with timeout/errors/ownership,
+    ISR handoff and race analysis, fake-register unit tests, board or simulator smoke test, failure-mode table).'
+  claim_ru: 'Обязательный результат: семь артефактов (карта регистров, последовательность инициализации, контракт API с тайм-аутом/ошибками/владением,
+    схема передачи из ISR и анализ гонок, юнит-тесты на фиктивных регистрах, smoke-тест на плате или симуляторе, таблица отказов).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:20
+    quote: '- register map for GPIO/timer/UART/SPI/I2C/ADC block;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:26
+    quote: '- failure-mode table for common peripheral faults.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-completion
+  claim_en: 'Completion standard: a reviewer can trace one operation from application call through driver API, register write,
+    hardware event, status flag, result and log; the operation has at least one host test and one board/simulator evidence
+    artefact.'
+  claim_ru: 'Критерий завершения: рецензент может проследить одну операцию от вызова приложения через API драйвера, запись
+    в регистр, событие железа, флаг статуса, результат и журнал; у операции есть минимум один хост-тест и один артефакт с
+    платы или симулятора.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:30
+    quote: A reviewer can trace one operation from application call to driver API, register
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/contents/en.md:33
+    quote: evidence artifact.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-status-draft
+  claim_en: 'module.yaml marks the module status: draft (active: true) with availability date 2026-08-06.'
+  claim_ru: 'module.yaml помечает модуль status: draft (active: true) с датой доступности 2026-08-06.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-structure
+  claim_en: The module has two lessons, listed in README.md and module.yaml; the English contents file lists them as numbered
+    links.
+  claim_ru: В модуле два урока, перечисленные в README.md и module.yaml; английский файл contents даёт их как нумерованные
+    ссылки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/README.md:10
+    quote: '| 02 |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/module.yaml:18
+    quote: '  index: 2'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49
+- id: f-b49-m03-bilingual-content
+  claim_en: content.md repeats each English paragraph with a Russian paragraph beneath it; contents/en.md and contents/ru.md
+    hold the same text split by language.
+  claim_ru: content.md повторяет каждый английский абзац русским абзацем под ним; contents/en.md и contents/ru.md содержат
+    тот же текст, разделённый по языкам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/03-peripherals-drivers/content.md:3
+    quote: '## Purpose'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: run-courses-hub-ver-b49
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b49

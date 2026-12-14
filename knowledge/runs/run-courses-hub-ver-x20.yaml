@@ -1,0 +1,63 @@
+run_id: run-courses-hub-ver-x20
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/10-trojki-i-chetverki-svyazi-parametry/homework
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/10-trojki-i-chetverki-svyazi-parametry (lesson text)
+  findings_checked: 33
+  passed: 32
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-x20l10-selftest-prereg
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/11-starshaya-karta-pyaterki-tuzy-teoriya (lesson text
+    and yaml)
+  findings_checked: 35
+  passed: 33
+  failed: 2
+  promoted_core: 0
+  failed_ids:
+  - f-x20l11-rung-table-5-7
+  - f-x20l11-draft-gaps
+notes: 'Batch x20 (extrasensory course, module 8: lesson 10 homework, lecture 10, lecture 11 with lesson.yaml). 80 findings,
+  all quotes verbatim at their locators (checked with the quote_check window rule on the parts files; the three failed findings
+  have verbatim quotes and fail on claim wording). Own-text findings that pass are set to proven = the document says this;
+  no outside check of the esoteric claims. Study-text findings stay stated. Fidelity: the author-model frame (map kept, operation
+  dropped), the "not entities we assert exist" and "nothing medical, diagnostic or predictive" statements, the no-certification
+  and forbidden-claims language of the homework, the people/health/death boundary, the stop-and-see-a-doctor warnings, the
+  reversibility check, the null results cited from the research map (SRC codes checked against course-research-map.md lines
+  27-53, 72-77: author/year identifications are probable and stay so) are recorded faithfully; unsupported items (qigong tuning
+  lowers reactivity, destabilization after deep state shifts, hand-set quadrant coordinates) are flagged by the writer as
+  no-source. Minor: a few claims list components (homework statement (a), the Knight/Queen/King rows, two of six SRC items
+  in the lecture 11 source list) that the quoted lines do not repeat but adjacent text supports; accepted. Document records
+  read: rests_on ids exist, the three hub claim ids exist in the research catalog, the Cardeña link is a qualifies/direct
+  link with an honest note that the hub reading was not checked. No personal data, prices, student data or contract terms
+  recorded; the homework file holds a 100-point maximum score and no rubric (not a price). Open points for the coordinator:
+  lesson.yaml of the homework describes classifying one lesson claim while the text asks for three; the Russian lecture 10
+  text has empty exam and sources bullets. Failed reasons — f-x20l10-selftest-prereg: The answer key never mentions a person''s
+  illness or whereabouts; that is stated at en.md:115, not at the quoted lines. Stays open. f-x20l11-rung-table-5-7: The reason
+  ''state control becomes the whole problem'' is given only for rung 6, not for rungs 5 and 7. Stays open. f-x20l11-draft-gaps:
+  The exam sequence diagram does show the first of the three steps the abstract describes; only two are missing. Stays open.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/_parts/findings-x20-es-m08-l10-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x20-es-m08-l10-threes-fours.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x20-es-m08-l11-senior-map.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/_parts/findings-x20-es-m08-l10-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x20-es-m08-l10-threes-fours.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x20-es-m08-l11-senior-map.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

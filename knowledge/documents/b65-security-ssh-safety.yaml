@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-sshc-safety-page
+  path: courses/security-ssh-debugging/guide/SAFETY.md
+  title_en: 'Security, SSH and Debugging course: safety and editing rules page of the guide'
+  title_ru: 'Курс «Безопасность, SSH и отладка»: страница руководства о безопасности и редакторских правилах'
+  genre: reference
+  topic: course-security-ssh-debugging
+  thesis_en: The course sets a hard permission boundary, six stop rules and six named risks (dual use, production impact,
+    secrets in artifacts, version drift, false confidence, firmware bricking), and forbids promising results, treatment or
+    diagnosis; it includes limits on its own checklists.
+  thesis_ru: Курс задаёт жёсткую границу разрешённого, шесть правил остановки и шесть названных рисков (двойное назначение,
+    влияние на рабочие системы, секреты в артефактах, дрейф версий, ложная уверенность, окирпичивание прошивки) и запрещает
+    обещать результаты, лечение или диагностику; он ограничивает и собственные чек-листы.
+  rests_on:
+  - finding: f-sshc-sf-boundary
+    relation: supports
+  - finding: f-sshc-sf-stop-rules
+    relation: supports
+  - finding: f-sshc-sf-dual-use
+    relation: supports
+  - finding: f-sshc-sf-secrets
+    relation: supports
+  - finding: f-sshc-sf-no-result
+    relation: supports
+  - finding: f-sshc-sf-false-confidence
+    relation: qualifies
+  - finding: f-sshc-sf-lesson-safety
+    relation: qualifies
+  source_base_en: 'The page quotes two course files, the safety file and the research brief, and the editing contract of the
+    old README, each with path and line; the English is a translation marked as such. It cites no external work. A strength:
+    the course states its limits and risks specifically and warns against over-trusting its own checklists. A limit: the page
+    counts that lessons have a Safety heading but does not show their content, so whether the lessons obey the rules is unverified.'
+  source_base_ru: 'Страница цитирует два файла курса — файл безопасности и исследовательский бриф — и редакторский контракт
+    прежнего README, каждый с путём и строкой; английский текст — помеченный перевод. Внешних работ не цитируется. Сильная
+    сторона: курс конкретно называет свои ограничения и риски и предостерегает от чрезмерного доверия собственным чек-листам.
+    Предел: страница считает наличие заголовка «Безопасность» в уроках, но не показывает их содержание, поэтому соблюдение
+    правил уроками не проверено.'
+  author_en: null
+  series:
+    id: security-ssh-debugging-guide
+    part: 4
+    of: 8
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/security-ssh-debugging
+    relation: repeats_idea
+    note_en: Repeats the boundary, editorial rules and stop rules of the passport.
+    note_ru: Повторяет границу, редакторские правила и правила остановки из паспорта.
+    evidence: 'thematic (evidence line outside both records: guide/SAFETY.md:15)'
+  - document: courses/security-ssh-debugging/knowledge/deep-research/research-brief.md
+    relation: cites
+    note_en: Quotes the stop rules and the risks section of the brief.
+    note_ru: Цитирует правила остановки и раздел о рисках брифа.
+    evidence: 'thematic (evidence line outside both records: guide/SAFETY.md:11)'
+  links_research: []
+  links_other_hubs:
+  - target: 'course: security-ssh-debugging-course'
+    relation: part_of
+    note_en: Page of that course repository.
+    note_ru: Страница этого репозитория курса.
+  open_questions_en:
+  - Do the ten lesson Safety sections repeat the boundary and stop rules as the editorial rules require?
+  - How is authorisation to be confirmed before labs (the course lists it as open)?
+  open_questions_ru:
+  - Повторяют ли разделы «Безопасность» десяти уроков границу и правила остановки, как требуют редакторские правила?
+  - Как подтверждать разрешение перед лабораторными (курс сам называет это открытым)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    notes: '[assemble-hub] links_internal courses/security-ssh-debugging/README.md -> courses/security-ssh-debugging (the
+      document record that holds this file). [assemble-hub] links_internal evidence ''guide/SAFETY.md:15'' lies outside this
+      and the linked record; kept as text under thematic. [assemble-hub] links_internal evidence ''guide/SAFETY.md:11'' lies
+      outside this and the linked record; kept as text under thematic.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

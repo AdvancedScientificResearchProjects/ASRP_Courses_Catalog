@@ -1,0 +1,429 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-extopen-purpose
+  claim_en: 'The open-questions page states it records what the repository does not state and where it disagrees with itself,
+    and that nothing was fixed: the files are shown as they are.'
+  claim_ru: 'Страница открытых вопросов заявляет, что фиксирует то, чего репозиторий не говорит, и места, где он себе противоречит,
+    и что ничего не исправлено: файлы показаны как есть.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:11
+    quote: 'What the repository does not state and where it disagrees with itself. Nothing here was fixed: the files are shown
+      as they are.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-lesson-count-mismatch
+  claim_en: The archived README's structure table gives 1, 3, 4, 4, 3, 3, 3, 12, 4 lessons per module (37 in total) while
+    the lesson.yaml files give 2, 4, 4, 5, 3, 3, 3, 12, 4 (40).
+  claim_ru: Таблица структуры в архивном README даёт 1, 3, 4, 4, 3, 3, 3, 12, 4 урока по модулям (всего 37), а файлы lesson.yaml
+    — 2, 4, 4, 5, 3, 3, 3, 12, 4 (40).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:15
+    quote: gives 1, 3, 4, 4, 3, 3, 3, 12, 4 lessons per module, summing to <!--n:old_sum-->37<!--/n-->
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:15
+    quote: the `lesson.yaml` files give 2, 4, 4, 5, 3, 3, 3, 12, 4, summing to <!--n:n_lessons-->40<!--/n-->
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-title-wording
+  claim_en: Three module titles are worded differently in the archived README and in module.yaml (castes, the Minor Arcana
+    practicum, the multidimensional world).
+  claim_ru: Три названия модулей сформулированы по-разному в архивном README и в module.yaml (касты, практикум по Малым арканам,
+    многомерный мир).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:16
+    quote: '`Castes and Consciousness Evolution` (archived README) vs `Castes and Evolution of Consciousness` (`module.yaml`)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-not-stated
+  claim_en: The repository does not state the course audience, level, prerequisites, authors in course.yaml, or an English
+    description in course.yaml and each module.yaml.
+  claim_ru: Репозиторий не указывает аудиторию, уровень, предварительные требования, авторов в course.yaml и английское описание
+    в course.yaml и каждом module.yaml.
+  type: observation
+  polarity: negative
+  scope_en: A stated gap in goals and structure metadata, found by the guide's authors.
+  scope_ru: Названный пробел в метаданных целей и структуры, найденный авторами руководства.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:17
+    quote: '**Not stated by the repository:** audience, level, prerequisites, authors in `course.yaml`, an English `description`
+      in `course.yaml` and in each `module.yaml`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-bare-title
+  claim_en: One lesson (module 08, lesson 8) has the bare English title 'Lecture 8'.
+  claim_ru: У одного урока (модуль 08, урок 8) голый английский заголовок «Lecture 8».
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:18
+    quote: has `title.en` "Lecture 8".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-missing-files
+  claim_en: Files the archived README points to (SUMMARY.md, SUMMARY.ru.md, modules/README.md, modules/README.ru.md, arcanum.yaml)
+    are not tracked in this tree.
+  claim_ru: Файлы, на которые указывает архивный README (SUMMARY.md, SUMMARY.ru.md, modules/README.md, modules/README.ru.md,
+    arcanum.yaml), в этом дереве не отслеживаются.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:19
+    quote: '`SUMMARY.md`, `SUMMARY.ru.md`, `modules/README.md`, `modules/README.ru.md`, `arcanum.yaml`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-mermaid-nodes
+  claim_en: Fifteen Mermaid blocks in module 08 and module 09 lesson contents name a node in a link without giving it a label
+    in the block.
+  claim_ru: Пятнадцать блоков Mermaid в материалах уроков модулей 08 и 09 называют узел в связи, но не дают ему подписи в
+    блоке.
+  type: observation
+  polarity: negative
+  scope_en: The count of fifteen blocks is the guide's list; this run counted the entries, not the blocks themselves.
+  scope_ru: Число пятнадцать — по списку руководства; этот прогон считал пункты списка, а не сами блоки.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:20
+    quote: '**Mermaid blocks in which a node is named in a link but has no label in the block**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-older-numbers
+  claim_en: A scheme in knowledge/COURSE_STRUCTURE.md shows 15 source videos, 7 publish modules and 21 lessons, while the
+    files now count 16 videos, 9 modules and 40 lessons; the scheme was redrawn as written.
+  claim_ru: Схема в knowledge/COURSE_STRUCTURE.md показывает 15 исходных видео, 7 модулей публикации и 21 урок, тогда как
+    файлы сейчас дают 16 видео, 9 модулей и 40 уроков; схема перерисована как есть.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:21
+    quote: shows "15 source videos", "7 publish modules" and "21 lessons"
+    relation: supports
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:21
+    quote: the files now count <!--n:n_videos-->16<!--/n--> videos
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-not-verified
+  claim_en: The guide did not verify the language branches lang/ru and lang/en, the submodule clis/arcanum12th-cli, or the
+    lesson texts, which were only scanned for Mermaid blocks.
+  claim_ru: Руководство не проверяло языковые ветки lang/ru и lang/en, субмодуль clis/arcanum12th-cli и тексты уроков, которые
+    лишь просматривались на блоки Mermaid.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:22
+    quote: '**Not verified here:** the content of the branches `lang/ru`, `lang/en`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11
+- id: f-extopen-defects-owner
+  claim_en: 'The page leaves course-content defects unfixed: corrections to a lesson or scheme are the owner''s decision.'
+  claim_ru: 'Страница не исправляет дефекты содержания курса: правки урока или схемы — решение владельца.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/extrasensory/guide/OPEN.md:23
+    quote: if a lesson or a scheme needs a correction, that is the owner's decision.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b11
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b11

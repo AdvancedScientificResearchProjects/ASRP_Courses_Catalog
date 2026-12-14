@@ -1,0 +1,1021 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b61-m02-kinematics-control-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark the module and its lessons as draft.
+  claim_ru: Описание модуля и обоих уроков помечает модуль и уроки как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-module-structure
+  claim_en: 'Module 2 (kinematics and control) lists two lessons: frames, transforms and forward/inverse kinematics; PID,
+    trajectory tracking and actuator limits.'
+  claim_ru: 'Модуль 2 (кинематика и управление) включает два урока: frames, transforms и прямая/обратная кинематика; PID,
+    trajectory tracking и actuator limits.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/README.md:7
+    quote: '- 1. [Frames, transforms, forward/inverse kinematics](lessons/01-frames-transforms-forward-inverse-kinematics/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/README.md:8
+    quote: '- 2. [PID, trajectory tracking и actuator limits](lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-module-goal-template
+  claim_en: The module goal is a generic template (a working map of the topic, basic terms, checkable practice steps); the
+    same text stands unchanged in the content.md of modules 2 to 5 (compared by the writer), so it says nothing specific to
+    this topic.
+  claim_ru: Цель модуля — общий шаблон (рабочая карта темы, базовая терминология, проверяемые практические действия); тот
+    же текст без изменений стоит в content.md модулей 2-5 (сравнено писателем), поэтому о самой теме он ничего специфичного
+    не говорит.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-module-result-claim
+  claim_en: The module states a learner outcome (explain the key limits of the topic, do a minimal practice, record the result
+    in a log); no assessment, test or data on whether learners reach it is in these files.
+  claim_ru: Модуль заявляет результат для ученика (объяснить ключевые ограничения темы, выполнить минимальную практику, записать
+    результат в журнал); оценки, теста или данных о достижении результата в этих файлах нет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-module-source-guidance
+  claim_en: 'Source guidance is generic: author and media framing from knowledge/source-materials/, checkable publications,
+    standards and documentation from knowledge/research/; no specific work is named in the module file.'
+  claim_ru: 'Указание об источниках общее: авторская и медийная рамка из knowledge/source-materials/, проверяемые публикации,
+    стандарты и документация из knowledge/research/; конкретная работа в файле модуля не названа.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-goal
+  claim_en: Lesson 1 presents frames, transforms and FK/IK as the foundation of the module and of later perception, planning
+    and SLAM.
+  claim_ru: Урок 1 представляет frames, transforms и FK/IK как фундамент модуля и последующих perception, planning и SLAM.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:5
+    quote: Это фундамент всего модуля «Кинематика и управление»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-homogeneous-transform
+  claim_en: A pose is a 3x3 rotation matrix plus a translation vector, combined in a 4x4 homogeneous matrix; transforms compose
+    by multiplication along the chain, which is the scheme of forward kinematics.
+  claim_ru: Поза — матрица поворота 3x3 и вектор сдвига, объединённые в однородную матрицу 4x4; преобразования композируются
+    перемножением вдоль цепи, это и есть схема прямой кинематики.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:16
+    quote: Такая матрица одновременно поворачивает и сдвигает, а главное — преобразования **композируются перемножением**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-dh-handbook
+  claim_en: Denavit-Hartenberg parameters (four numbers per joint) are called a standard, historically central formalism described
+    in robotics reference literature (REF-007).
+  claim_ru: Параметры Денавита-Хартенберга (четыре числа на сустав) названы стандартным, исторически опорным формализмом из
+    справочной литературы по робототехнике (REF-007).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:18
+    quote: Это стандартный, исторически опорный формализм, изложенный в справочной литературе по робототехнике (REF-007).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-quaternion-claim
+  claim_en: Quaternions are said to be numerically preferable because they avoid gimbal lock and normalise easily; no source
+    is named.
+  claim_ru: Кватернионы названы численно предпочтительными, так как не страдают от gimbal lock и легко нормируются; источник
+    не назван.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:18
+    quote: кватернионы предпочтительны численно, так как не страдают от gimbal lock и легко нормируются.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-fk-ik-solutions
+  claim_en: FK always has a unique solution; IK may have several, none (target outside the workspace) or infinitely many for
+    redundant manipulators, and near singularities the Jacobian loses rank.
+  claim_ru: FK всегда имеет единственное решение; у IK решений может быть несколько, ни одного (цель вне рабочей зоны) или
+    бесконечно много для избыточных манипуляторов, а вблизи сингулярностей якобиан теряет ранг.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:20
+    quote: 'FK всегда имеет единственное решение: подставили углы — получили позу. IK сложнее: решений может быть **несколько**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-tf2-moveit
+  claim_en: In ROS 2 the frame tree is managed by tf2 (REF-001) and IK and motion planning by MoveIt (REF-003).
+  claim_ru: В ROS 2 деревом систем координат управляет tf2 (REF-001), а IK и планирование движений берёт на себя MoveIt (REF-003).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:22
+    quote: управляет библиотека **tf2** (REF-001)
+    relation: supports
+  - source: b61-rob-ref003
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:22
+    quote: берёт на себя **MoveIt** (REF-003)
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-moveit-caution
+  claim_en: 'Self-limiting: the MoveIt API changes between ROS distributions, so the version must be fixed.'
+  claim_ru: 'Самоограничение: API MoveIt меняется между дистрибутивами ROS, поэтому версию нужно фиксировать.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref003
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:22
+    quote: 'Помните о caution из источников: API MoveIt меняется между ROS-дистрибутивами — фиксируйте версию.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-practice-2link
+  claim_en: 'Practice on a 2-link planar arm: compute FK for three angle sets, solve IK for (1.0, 1.0) to get two elbow configurations,
+    and show that the target (2.5, 0) is out of the workspace.'
+  claim_ru: 'Практика на 2-звенном плоском манипуляторе: посчитать FK для трёх наборов углов, решить IK для (1.0, 1.0) и получить
+    две конфигурации локтя, показать, что цель (2.5, 0) вне рабочей зоны.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:34
+    quote: Попробуйте цель (2.5, 0) при L1=L2=1. Покажите, что `cos(θ2)` выходит за [−1, 1] → решения нет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-safety
+  claim_en: Calculations and simulation of FK/IK are called safe; on a real manipulator IK can produce an abrupt motion through
+    a singularity or a collision configuration, so E-stop, speed limit, safety zone and an observer are required.
+  claim_ru: Расчёты и симуляция FK/IK названы безопасными; на реальном манипуляторе IK может дать резкое движение через сингулярность
+    или столкновение, поэтому нужны E-stop, ограничение скорости, зона безопасности и наблюдатель.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:41
+    quote: Расчёты и симуляция FK/IK безопасны. Но как только эти углы пойдут на реальный манипулятор, IK может выдать резкое
+      движение через сингулярность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l1-outcome
+  claim_en: Lesson 1 states the outcome that the learner computes FK and IK for a 2-link arm, finds both elbow configurations
+    and recognises an out-of-workspace target; no check is given.
+  claim_ru: 'Урок 1 заявляет результат: ученик считает FK и IK для 2-звенного манипулятора, находит обе конфигурации локтя
+    и распознаёт цель вне рабочей зоны; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/01-frames-transforms-forward-inverse-kinematics/content.md:45
+    quote: Практически он считает FK и IK для 2-звенного манипулятора, находит обе конфигурации локтя и распознаёт цель вне
+      рабочей зоны.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-pid-law
+  claim_en: 'PID forms the command from error: proportional (immediate response, leaves static error), integral (removes it)
+    and derivative (damps oscillation, amplifies noise so D is usually filtered); raising Kp speeds response but nears instability.'
+  claim_ru: 'PID формирует команду по ошибке: пропорциональный член (быстрый отклик, оставляет статическую ошибку), интегральный
+    (убирает её), дифференциальный (демпфирует колебания, усиливает шум, поэтому D обычно фильтруют); рост Kp ускоряет отклик,
+    но приближает неустойчивость.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:17
+    quote: формирует команду `u = Kp·e + Ki·∫e dt + Kd·de/dt`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-pid-classical-theory
+  claim_en: PID is described as a particular but ubiquitous case of classical feedback control, with REF-007 cited.
+  claim_ru: PID описан как частный, но повсеместный случай управления с обратной связью из классической теории, приведён REF-007.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref007
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:23
+    quote: PID — это частный, но повсеместный случай управления с обратной связью из классической теории (REF-007)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-feedforward
+  claim_en: Trajectory tracking differs from holding a point; pure feedback always lags, so feedforward from the model or
+    plan is combined with PID correcting the residual error.
+  claim_ru: Отслеживание траектории отличается от удержания точки; чистая обратная связь всегда отстаёт, поэтому feedforward
+    из модели или плана сочетают с PID, корректирующим остаточную ошибку.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:30
+    quote: 'Поэтому используют **feedforward + feedback**: feedforward подаёт заранее'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-nav2-controller
+  claim_en: The same feedforward plus feedback principle is said to be visible in path-following controllers of Nav2 (REF-004).
+  claim_ru: Тот же принцип feedforward + feedback назван видимым в контроллерах следования пути в Nav2 (REF-004).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref004-b61-m02-kinematics-contr
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:32
+    quote: контроллерах следования пути в Nav2 (REF-004)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-windup
+  claim_en: Actuator limits (torque, speed, slew rate) cause saturation; the common pathology is integral windup, treated
+    with anti-windup (clamping, freezing the integral, back-calculation), kept in the same place as the PID.
+  claim_ru: Пределы привода (момент, скорость, slew rate) вызывают насыщение; частая патология — integral windup, лечится
+    anti-windup (ограничение, заморозка интеграла, back-calculation), в том же месте, где живёт PID.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:40
+    quote: '**integral windup**: пока система не доезжает, интегральный член продолжает'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-loop-rate-ros2
+  claim_en: PID runs in discrete steps; a stable loop rate matters because a ragged dt distorts the I and D terms; in ROS
+    2 this is usually a periodic node or timer (REF-001), checked in simulation first (REF-002).
+  claim_ru: PID работает дискретными шагами; стабильная частота контура важна, поскольку рваный dt искажает члены I и D; в
+    ROS 2 это обычно периодическая нода или таймер (REF-001), поведение проверяют сначала в симуляции (REF-002).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:50
+    quote: рваный `dt` искажает I и D члены. В ROS 2 это обычно периодическая нода/таймер с
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-practice-tuning
+  claim_en: 'Practice: a PID tuning log on a safe object (Gazebo simulation or one wheel or link on a speed-limited stand),
+    step response, deliberate saturation to show windup, then clamping and feedforward and a comparison.'
+  claim_ru: 'Практика: журнал настройки PID на безопасном объекте (симуляция Gazebo или одно колесо или звено на стенде с
+    ограниченной скоростью), ступенчатый отклик, намеренное насыщение для windup, затем clamp и feedforward и сравнение.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:56
+    quote: Соберите **журнал настройки PID** на безопасном объекте — симуляция в Gazebo
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-safety
+  claim_en: Any tuning where a drive moves needs an E-stop at hand, a hard speed limit and a safety zone; aggressive Kp is
+    first tuned in simulation, and the software command limit stays on.
+  claim_ru: Любая настройка с движущимся приводом требует E-stop под рукой, жёсткого ограничения скорости и зоны безопасности;
+    агрессивные Kp сначала настраивают в симуляции, программный лимит команды остаётся включённым.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:77
+    quote: Любую настройку, где двигается привод, выполняйте с E-stop под рукой, жёстким
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m02-kinematics-control-l2-outcome
+  claim_en: Lesson 2 states the outcome that the learner understands P, I, D trade-offs, recognises windup, applies anti-windup
+    and can document a basic PID tuning in simulation or on a safe stand; no check is given.
+  claim_ru: 'Урок 2 заявляет результат: ученик понимает компромиссы P, I, D, распознаёт windup, применяет anti-windup и может
+    задокументировать базовую настройку PID в симуляции или на безопасном стенде; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/02-kinematics-control/lessons/02-pid-trajectory-tracking-i-actuator-limits/content.md:88
+    quote: задокументировать базовую настройку PID на симуляции или безопасном стенде.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61

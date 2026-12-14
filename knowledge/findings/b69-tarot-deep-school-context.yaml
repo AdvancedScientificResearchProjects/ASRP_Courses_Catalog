@@ -1,0 +1,505 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-tsc-what-it-is
+  claim_en: 'The file is an internal context note for the tarot research phase: it points to a platform snapshot, to school
+    and media document mirrors, and to the local module structure; it is read-only context, not lesson text.'
+  claim_ru: 'Файл - внутренняя контекстная заметка для исследовательской фазы курса по Таро: она указывает на снимок платформы,
+    зеркала школьных и медийных документов и локальную структуру модулей; это контекст только для чтения, а не текст урока.'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:1
+    quote: '# School Context'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:5
+    quote: 'Read-only context lives at:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-snapshot-counts
+  claim_en: 'The note gives counts for the platform snapshot of the course: 13 course modules, 52 lessons (50 with content),
+    188 homeworks, 2 course-linked documents, 4 research links and 0 course videos.'
+  claim_ru: 'Заметка приводит счётчики снимка платформы курса: 13 модулей, 52 урока (50 с содержимым), 188 домашних заданий,
+    2 связанных документа, 4 исследовательские ссылки и 0 видео.'
+  type: observation
+  polarity: positive
+  scope_en: Counts only, no student data; not recounted against the snapshot.
+  scope_ru: Только счётчики, без данных учеников; по снимку не пересчитывались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:15
+    quote: 'Course modules: 13'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:18
+    quote: 'Lessons: 52'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:19
+    quote: 'Lessons with content: 50'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:23
+    quote: 'Homeworks: 188'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:24
+    quote: 'Course videos: 0'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Quotes cover modules, lessons, lessons with content, homeworks and videos; ''Course-linked documents: 2'' and
+      ''Research links: 4'' stand at lines 21-22 of the same list (verified, not quoted). Counts are not recounted against
+      the snapshot.'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-snapshot-provenance
+  claim_en: 'The snapshot comes from a backup of the school education platform: the note names the backup repository of the
+    organisation, a dated export path and a commit.'
+  claim_ru: 'Снимок получен из резервной копии образовательной платформы школы: заметка называет репозиторий резервной копии
+    организации, путь экспорта с датой и коммит.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b69-tsc-platform-snapshot
+    locator: courses/tarot/knowledge/deep-research/school-context.md:14
+    quote: 'Backup source: `AdvancedScientificResearchProjects/arcanum12th.education-backup`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-thread-title-tarot-science
+  claim_en: The platform thread that repeats many lessons has a folder name that reads, in translation, "Thread I. Tarot as
+    science. A short course of divination with Tarot cards for beginners"; the note treats the thread only as a wording and
+    ordering comparison, not as a second source.
+  claim_ru: Папка потока платформы, повторяющего многие уроки, в переводе называется «Поток I. Таро как наука. Краткий курс
+    по гаданию на картах Таро для начинающих»; заметка использует поток только для сравнения формулировок и порядка, а не
+    как второй источник.
+  type: observation
+  polarity: positive
+  scope_en: Folder name only; the lessons themselves were not read in this batch.
+  scope_ru: Только имя папки; сами уроки в этой партии не читались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:50
+    quote: таро-как-наука-краткий-курс-по-гаданию-на-картах-таро
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Folder name is truncated in the file at 'для-начина'; 'for beginners' is the reasonable reading of the truncated
+      word.
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-thread-not-independent
+  claim_en: The note says the thread copy is to be used to compare lesson wording and ordering, not as a second independent
+    source.
+  claim_ru: Заметка велит использовать копию потока для сравнения формулировок и порядка уроков, а не как второй независимый
+    источник.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:52
+    quote: Use the thread copy to compare lesson wording and ordering, not as a second independent source.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-key-lessons
+  claim_en: The note lists 13 platform lessons as high priority for the research phase, among them a lesson titled "Why Tarot
+    works" and one on the Tree of Sephiroth and Tarot; their content is not shown in the note.
+  claim_ru: Заметка перечисляет 13 уроков платформы как приоритетные для исследовательской фазы, среди них урок «Почему Таро
+    работают» и урок о Древе сефирот и Таро; содержание уроков в заметке не показано.
+  type: observation
+  polarity: positive
+  scope_en: Titles only; the claims those lessons make are not recorded here.
+  scope_ru: Только названия; утверждения этих уроков здесь не записаны.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:35
+    quote: 095-почему-таро-работают--9cd433dc
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:45
+    quote: 073-древо-сефирот-и-таро--f2bdc7ec
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-school-language-context
+  claim_en: School documents are to be used as school-language context (Tarot glyphs, systemic channels, point of assemblage,
+    caste/arcana mappings, and the author's boundary between unusual experience and proof), not as evidence.
+  claim_ru: Школьные документы предлагается использовать как контекст языка школы (знаки Таро, системные каналы, точка сборки,
+    соответствия каст и арканов и граница автора между необычным опытом и доказательством), а не как доказательство.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b69-tsc-school-docs
+    locator: courses/tarot/knowledge/deep-research/school-context.md:69
+    quote: 'Use these as school-language context: Tarot glyphs, systemic channels, point of assemblage, caste/arcana mappings,
+      and the author''s boundary between unusual experience and proof.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-media-not-proof
+  claim_en: The note states that adjacent ASRP media texts help with symbolic interpretation, diary culture, altered-state
+    research discourse and media framing, and that they should not be used as proof of Tarot prediction.
+  claim_ru: Заметка утверждает, что смежные медийные тексты ASRP помогают с символической интерпретацией, дневниковой культурой,
+    дискурсом об изменённых состояниях и медийной рамкой, но не должны использоваться как доказательство предсказания Таро.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b69-tsc-media-docs
+    locator: courses/tarot/knowledge/deep-research/school-context.md:84
+    quote: They should not be used as proof of Tarot prediction.
+    relation: supports
+  - source: b69-tsc-media-docs
+    locator: courses/tarot/knowledge/deep-research/school-context.md:84
+    quote: These sources help with symbolic interpretation, diary culture, altered-state research discourse, and media framing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-five-modules
+  claim_en: 'The note lists five local course modules: history and evidence ladder, sign theory and card composition, archetype
+    model with projection and reflective inquiry, spread protocol and interpretation method, and coding, repeatability and
+    ethics.'
+  claim_ru: 'Заметка перечисляет пять локальных модулей курса: история и лестница доказательности, теория знака и композиция
+    карты, модель архетипа, проекция и reflective inquiry, протокол расклада и метод интерпретации, кодирование, повторяемость
+    и этика.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:90
+    quote: '`modules/01-history-evidence-boundaries/` - history and evidence ladder.'
+    relation: supports
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:94
+    quote: '`modules/05-meta-analysis-journal/` - coding, repeatability, ethics.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-research-feeds-modules
+  claim_en: The research layer is meant to feed the modules without editing lesson files in this task.
+  claim_ru: Исследовательский слой должен питать модули, не правя файлы уроков в этой задаче.
+  type: method
+  polarity: positive
+  scope_en: Statement of the document, recorded as the document says it; not checked against the world.
+  scope_ru: Утверждение документа, записанное так, как оно сказано в документе; с внешним миром не сверено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:96
+    quote: The research layer should feed these modules without editing lesson files in this task.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69
+- id: f-tsc-no-effect-claims
+  claim_en: The note makes no claim about effects of Tarot on health, abilities or results and states no price; its only evaluative
+    statements limit what the media and school materials can prove.
+  claim_ru: Заметка не делает утверждений о действии Таро на здоровье, способности или результаты и не называет цен; её единственные
+    оценочные утверждения ограничивают то, что могут доказать медийные и школьные материалы.
+  type: claim-check
+  polarity: negative
+  scope_en: Absence statement over a 96-line file, read in full.
+  scope_ru: Утверждение об отсутствии по файлу в 96 строк, прочитанному целиком.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/tarot/knowledge/deep-research/school-context.md:84
+    quote: They should not be used as proof of Tarot prediction.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b69
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-courses-hub-b69

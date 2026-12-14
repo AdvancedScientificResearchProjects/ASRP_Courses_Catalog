@@ -1,0 +1,94 @@
+run_id: vrf-courses-hub-b41
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/breathing-practices/course.yaml and arcanum.yaml
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/README.md
+  findings_checked: 22
+  passed: 22
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/guide/EVIDENCE.md
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/guide/FIGURES.md and NO_LOSS.md
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/guide/COURSE_MAP.md, MODULES.md and guide README
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  failed_ids:
+  - f-b41-map-refs-cited
+  promoted_core: 0
+- path: courses/breathing-practices/guide/OPEN.md
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/guide/SAFETY.md
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/guide/SOURCES.md
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+- path: courses/breathing-practices/knowledge/asrp-extrasens-4.1_dyhanie.md and knowledge/README.md
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+notes: 'All 181 quotes verbatim at their locators (quote_check 0 errors), each read in the source file in context. 109 findings: 108 pass, 1 fail. Passed own-text findings set to proven (the document says this; 48), study-text passes stay stated (54), open questions stay open (6). Failure: f-b41-map-refs-cited says REF-001 and REF-006 are cited in nearly all lessons, but the table shows both in all ten, and the quoted rows do not show the 3-7 range. Weak-evidence notes on passes: the "gaps" findings (f-b41-readme-gaps, f-b41-evid-gaps, f-b41-open-evidence-gaps), f-b41-readme-layers and f-b41-sources-layers list more items than the quotes show, but the cited lists and tables contain them all; f-b41-meta-no-images is true of the repository at the tag pre-showcase-2026-11 (the showcase later added generated SVG files); f-b41-safe-no-cure-claims and f-b41-safe-no-false-claims call the research-brief red flags "forbidden", the source lists them as red flags for lesson production (phrases to avoid); f-b41-readme-evidence-position attributes the sentence to the research brief, which the README itself does not name (the guide EVIDENCE.md page does); f-b41-evid-mayo and f-b41-evid-harvard identify the publisher from the catalogue id; f-b41-pran-oxygen-claim and f-b41-pran-survival are own-text while the neighbouring findings of the same fragment are study-text against the teacher-course source (a mild inconsistency in the writer choice). Course claims are about method and boundaries: no effect on health or abilities is asserted by the course (it disclaims medical promises); the energy-intake and long-exhale statements in the 4.1 fragment are recorded as the fragment claims, E0, no measure given. The 8-entry and 20-entry register counts and the cited reference lists are the README/guide retelling, not re-counted against the TSV or sources.yaml. No prices, enrolment terms, student data, e-mail, phone or private names recorded (the fragment names a teacher and a commenter; the findings omit both; the README names the founder in a credits line, the findings say only the founder). Platform course id is not recorded. Core candidates, not promoted (K12 needs falsifiability fields): f-b41-cyaml-draft, f-b41-cyaml-description, f-b41-readme-no-evidence-class, f-b41-readme-boundary, f-b41-readme-no-treatment, f-b41-evid-promising, f-b41-readme-not-stated, f-b41-open-not-stated, f-b41-pran-energy-channel, f-b41-pran-long-exhale. Source parts and document records not edited; the checker flags them only because the records are not yet assembled into the corner (source ids, K3 on self).'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b41-breathing-course-yaml.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-evidence.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-figures-no-loss.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-map-modules.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-knowledge-pranayama.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b41-breathing-course-yaml.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-evidence.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-figures-no-loss.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-map-modules.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-guide-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b41-breathing-knowledge-pranayama.yaml
+  sha256: n/a

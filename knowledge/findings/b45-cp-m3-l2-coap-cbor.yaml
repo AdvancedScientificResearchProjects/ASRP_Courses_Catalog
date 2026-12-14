@@ -1,0 +1,653 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-m3-l2-coap-cbor-status-draft
+  claim_en: 'The lesson file is marked status: draft (active: true): it is written but not marked final.'
+  claim_ru: 'Файл урока помечен status: draft (active: true): урок написан, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-goal
+  claim_en: 'Stated goal: to explain CoAP (REST-like exchange over UDP) and CBOR (compact binary payload) as a light IETF
+    stack for constrained nodes, and the engineering patterns for sending telemetry reliably without burning memory or battery.'
+  claim_ru: 'Заявленная цель: объяснить CoAP (REST-подобный обмен поверх UDP) и CBOR (компактный бинарный формат) как лёгкий
+    стек IETF для constrained-узлов и инженерные паттерны надёжной отправки телеметрии без расхода памяти и батареи.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:9
+    quote: (компактный бинарный формат) для полезной нагрузки. Этот урок про то, как они
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-outcome-claim
+  claim_en: After the lesson the learner is said to explain why constrained devices need a light stack, parse the CoAP header
+    and message types, apply Observe and block-wise deliberately, read CBOR by major types, estimate the gain over JSON, read
+    a CoAP trace in Wireshark and plan DTLS/OSCORE protection.
+  claim_ru: По заявлению урока, после него ученик объясняет, зачем constrained-устройствам лёгкий стек, разбирает заголовок
+    и типы CoAP, осознанно применяет Observe и block-wise, читает CBOR по major types, оценивает выигрыш над JSON, разбирает
+    трейс CoAP в Wireshark и планирует защиту DTLS/OSCORE.
+  type: teaching
+  polarity: positive
+  scope_en: Intended learning outcome only; no assessment, learner data or result is shown in the lesson.
+  scope_ru: Только намеченный результат обучения; оценок, данных учеников и результатов в уроке нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:91
+    quote: 'После урока ученик умеет: объяснить, зачем constrained-устройствам нужен'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-safety-rule
+  claim_en: 'Safety rule: test only own devices and network; do not attach an experimental CoAP node to an industrial or public
+    segment without segmentation, permission and rollback; do not leave telemetry on bare UDP in an untrusted network; Wireshark
+    captures may hold keys and data.'
+  claim_ru: 'Правило безопасности: тестировать только свои устройства и сеть; не подключать экспериментальный CoAP-узел к
+    промышленному или публичному сегменту без сегментации, разрешения и отката; не оставлять телеметрию на голом UDP в недоверенной
+    сети; захваты Wireshark могут содержать ключи и данные.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:82
+    quote: Тестируйте только свои устройства и свою сеть. Не подключайте экспериментальный
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-practice-journal
+  claim_en: 'The practice is an emulated trace on a PC: an aiocoap server returning CBOR with Content-Format 60, a CON and
+    a NON request, a Wireshark capture decoded by hand, and a size comparison of CBOR and JSON for one measurement, logged
+    as observation, limitation and next question.'
+  claim_ru: 'Практика — учебный трейс на ПК: сервер aiocoap с ответом в CBOR и Content-Format 60, запросы CON и NON, захват
+    в Wireshark с ручной расшифровкой, сравнение размера CBOR и JSON одного измерения; журнал: наблюдение, ограничение, следующий
+    вопрос.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:65
+    quote: 'Соберите учебный trace и журнал наблюдений (на ПК, эмулируя устройство):'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-constrained-nodes
+  claim_en: Constrained nodes are described as sensors with units to tens of kilobytes of RAM, modest flash, battery power
+    and often lossy radio; the lesson says IETF designed a light stack for them. No figures are sourced.
+  claim_ru: Constrained-узлы описаны как датчики с единицами–десятками килобайт RAM, скромной flash, батарейным питанием и
+    часто потерянной радиосвязью; урок говорит, что для них в IETF спроектировали лёгкий стек. Цифры без источника.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m3-l2-coap-cbor-engineering-background-implicit
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:5
+    quote: Не каждое IoT-устройство тянет TCP, TLS и JSON. Класс «constrained nodes» — это
+    relation: supports
+  - source: b45-cp-m3-l2-coap-cbor-engineering-background-implicit
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:6
+    quote: датчики с единицами-десятками килобайт RAM, скромной flash-памятью, батарейным
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-coap-basics
+  claim_en: 'CoAP (RFC 7252, REF-002) is called ''HTTP for microcontrollers'': GET, POST, PUT, DELETE, URI resources and response
+    codes over UDP, with a fixed 4-byte header, default port 5683 and 5684 for DTLS (coaps).'
+  claim_ru: 'CoAP (RFC 7252, REF-002) назван «HTTP для микроконтроллеров»: GET, POST, PUT, DELETE, ресурсы по URI, коды ответов
+    поверх UDP, фиксированный 4-байтовый заголовок, порт 5683 и 5684 для DTLS (coaps).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:15
+    quote: '**CoAP** (RFC 7252) — это «HTTP для микроконтроллеров»: те же методы `GET`,'
+    relation: supports
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:17
+    quote: Заголовок фиксированный — 4
+    relation: supports
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:20
+    quote: Порт по умолчанию — 5683, защищённый вариант поверх DTLS — 5684 (`coaps`).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-con-retransmit
+  claim_en: 'Reliability over UDP is built into message types: CON needs an ACK and is retransmitted with exponential backoff
+    (default start about 2 s, up to 4 repeats) per REF-002; NON is fire-and-forget; ACK and RST confirm and refuse.'
+  claim_ru: 'Надёжность поверх UDP встроена в типы сообщений: CON требует ACK и ретранслируется с экспоненциальным backoff
+    (по умолчанию старт ~2 с, до 4 повторов) по REF-002; NON — «выстрелил и забыл»; ACK и RST — подтверждение и отказ.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:25
+    quote: '- `CON` (Confirmable) — требует подтверждения `ACK`; при потере отправитель'
+    relation: supports
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:26
+    quote: ретранслирует с экспоненциальным backoff (по умолчанию старт ~2 c, до 4
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-observe-block
+  claim_en: 'Two extensions make CoAP usable for telemetry: Observe (RFC 7641), a subscription on top of GET that gives updates
+    without a broker, and block-wise transfer (RFC 7959), which cuts a large payload into blocks.'
+  claim_ru: 'Два расширения делают CoAP пригодным для телеметрии: Observe (RFC 7641) — подписка поверх GET, обновления без
+    брокера, и block-wise transfer (RFC 7959), режущий крупный payload на блоки.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m3-l2-coap-cbor-rfc7641
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:33
+    quote: '(RFC 7641) добавляет publish/subscribe поверх `GET`: клиент один раз'
+    relation: supports
+  - source: b45-cp-m3-l2-coap-cbor-rfc7641
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:36
+    quote: (RFC 7959) режет крупный payload на блоки, чтобы прошивка с маленьким буфером не
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-cbor-format
+  claim_en: CBOR (RFC 8949, REF-003) is a binary self-describing format whose first byte holds the major type in the high
+    3 bits; it imposes no schema, so naming, units and types are the engineer's discipline (optionally CDDL). CoAP Content-Format
+    is 60 for CBOR and 50 for JSON.
+  claim_ru: 'CBOR (RFC 8949, REF-003) — бинарный self-describing формат, первый байт содержит major type в старших 3 битах;
+    схему он не навязывает, поэтому дисциплину имён, единиц и типов держит инженер (опционально через CDDL). Content-Format
+    CoAP: 60 для CBOR, 50 для JSON.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:40
+    quote: '**CBOR** (RFC 8949) решает вторую проблему — формат данных. JSON удобен людям, но'
+    relation: supports
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:43
+    quote: бита — major type (0 — unsigned int, 1 — negative int, 2 — byte string, 3 — text,
+    relation: supports
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:45
+    quote: малое число. Маленькие целые помещаются в один байт. CBOR не навязывает схему,
+    relation: supports
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:47
+    quote: CDDL). Content-Format в CoAP для CBOR — числовой код `60`, для JSON — `50`.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-size-example
+  claim_en: 'Worked example: the measurement {"t":215,"h":60} is 16 bytes as JSON text and 9 bytes as CBOR (A2 61 74 18 D7
+    61 68 18 3C). The byte counts are consistent with the encodings.'
+  claim_ru: 'Пример: измерение {"t":215,"h":60} занимает 16 байт как JSON-текст и 9 байт как CBOR (A2 61 74 18 D7 61 68 18
+    3C). Подсчёт байт согласуется с кодировками.'
+  type: observation
+  polarity: positive
+  scope_en: Single worked example computed from the encoding rules; not a benchmark.
+  scope_ru: Один разобранный пример по правилам кодирования; не бенчмарк.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:52
+    quote: '- JSON-текст: 16 байт.'
+    relation: supports
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:53
+    quote: '- CBOR: `A2 61 74 18 D7 61 68 18 3C` — 9 байт.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-savings-to-battery
+  claim_en: 'Claim: on thousands of packets a day and with per-frame radio cost, the byte saving converts directly into battery
+    life and traffic cost. It is stated without measurement.'
+  claim_ru: 'Утверждение: при тысячах пакетов в сутки и оплате за радиокадр экономия байт прямо превращается в срок жизни
+    батареи и стоимость трафика. Измерения не приведено.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m3-l2-coap-cbor-engineering-background-implicit
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:55
+    quote: На тысячах пакетов в сутки и при оплате за каждый радиокадр такая экономия прямо
+    relation: supports
+  - source: b45-cp-m3-l2-coap-cbor-engineering-background-implicit
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:56
+    quote: конвертируется в срок жизни батареи и стоимость трафика.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A measured deployment in which the 7-byte saving per message gives no visible change in battery life
+    or traffic cost.
+  falsifiable_by_ru: Измеренное развёртывание, где экономия 7 байт на сообщение не даёт заметной разницы в сроке жизни батареи
+    или стоимости трафика.
+  alternatives_en:
+  - Radio wake-up and protocol overhead can dominate the cost, so payload size matters little.
+  alternatives_ru:
+  - Пробуждение радио и накладные расходы протокола могут доминировать, и размер полезной нагрузки почти не влияет.
+  assumptions_en:
+  - Cost is charged per radio frame and thousands of packets are sent per day; the lesson gives no measurement.
+  assumptions_ru:
+  - Оплата идёт за радиокадр, в сутки уходят тысячи пакетов; измерения урок не приводит.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-security-not-default
+  claim_en: 'The lesson''s main engineering warning: security is not default in this stack; bare CoAP over UDP neither encrypts
+    nor authenticates, so DTLS (coaps) or OSCORE, which protects the CoAP payload and options through proxies, must be planned
+    (REF-002).'
+  claim_ru: 'Главное инженерное предупреждение урока: безопасность в этом стеке не по умолчанию; голый CoAP по UDP не шифрует
+    и не аутентифицирует, поэтому нужно планировать DTLS (coaps) или OSCORE, защищающий payload и опции CoAP через прокси
+    (REF-002).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:58
+    quote: 'Главное инженерное предупреждение: безопасность в этом стеке не «по умолчанию».'
+    relation: supports
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:59
+    quote: Голый CoAP по UDP не шифрует и не аутентифицирует ничего. Для защиты применяют
+    relation: supports
+  - source: cp-ref-002
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:61
+    quote: шифрует сам CoAP-payload и опции, переживая прокси [REF-002].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m3-l2-coap-cbor-wireshark-coap
+  claim_en: The practice asks the learner to open a capture in Wireshark with the filter 'coap', find the 4-byte header, the
+    Content-Format option and the payload, and decode the CBOR bytes by hand (REF-008).
+  claim_ru: Практика просит открыть захват в Wireshark с фильтром coap, найти 4-байтовый заголовок, опцию Content-Format и
+    payload и вручную декодировать байты CBOR (REF-008).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:72
+    quote: 3. Откройте захват в Wireshark с фильтром `coap` [REF-008]. Найдите 4-байтовый
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

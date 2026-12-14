@@ -1,0 +1,947 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uappat-patent-is-claim
+  claim_en: 'The corpus states its evidence rule: a patent is a public engineering claim; in the course it shows a mechanism
+    was formally claimed, not that it works.'
+  claim_ru: 'Корпус формулирует правило доказательности: патент — публичное инженерное утверждение; в курсе он показывает,
+    что механизм был формально заявлен, но не что он работает.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:7
+    quote: A patent is a public engineering claim.
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:8
+    quote: mechanism was formally claimed, not evidence that the mechanism works.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-card-structure
+  claim_en: Each patent card separates claim language, engineering interpretation, test design and failure modes.
+  claim_ru: Каждая карточка патента разделяет язык claims, инженерную интерпретацию, дизайн теста и режимы ошибки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:9
+    quote: card therefore separates claim language, engineering interpretation, test
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-fourteen-cards
+  claim_en: The corpus holds fourteen numbered cards, PAT-001 to PAT-014, from a 1920s Tesla patent to a 2003 Russian application,
+    plus a table of negative and pending searches.
+  claim_ru: Корпус содержит четырнадцать карточек PAT-001…PAT-014 — от патента Теслы 1920-х до российской заявки 2003 года
+    — и таблицу отрицательных и отложенных поисков.
+  type: observation
+  polarity: positive
+  scope_en: Structure only; the cards are read as course case material, not as endorsements.
+  scope_ru: Только структура; карточки читаются как учебный материал, а не как одобрение.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:17
+    quote: '## PAT-001: Nikola Tesla US1655114A'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:397
+    quote: '## PAT-014: Frolov/Chernobrov RU2003110067A'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:427
+    quote: '## Negative and Pending Searches'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-tesla-not-proof
+  claim_en: The Tesla card says the patent is not a proof of modern UAP technology; it is a historical source of technical
+    vocabulary.
+  claim_ru: Карточка Теслы говорит, что патент не доказывает современную UAP-технологию, а служит историческим источником
+    технического словаря.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-us1655114a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:33
+    quote: This patent is not a modern UAP technology proof
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-momentum-balance
+  claim_en: 'The Tesla card teaches that any claimed lift or translation must be re-expressed as a momentum balance: what
+    carries the equal and opposite momentum.'
+  claim_ru: 'Карточка Теслы учит, что любой заявленный подъём или перемещение нужно переформулировать как баланс импульса:
+    что уносит равный и противоположный импульс.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:40
+    quote: 'momentum balance: what mass or field carries equal and opposite momentum?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-brown-core-case
+  claim_en: The Brown US2949550A card is called the core electrogravitics case and the main training case for separating device
+    geometry from interpretation.
+  claim_ru: Карточка Брауна US2949550A названа центральным кейсом электрогравитики и главным учебным кейсом разделения геометрии
+    устройства и интерпретации.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us2949550a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:71
+    quote: Core electrogravitics case / Центральный кейс электрогравитики
+    relation: supports
+  - source: uapre-us2949550a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:76
+    quote: The Brown patent is the main training case
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-brown-conventional-explanation
+  claim_en: 'The Brown card names a likely conventional explanation: electrohydrodynamic ion wind in air and electrostatic
+    interaction with the environment.'
+  claim_ru: 'Карточка Брауна называет вероятное обычное объяснение: электрогидродинамический ионный ветер в воздухе и электростатическое
+    взаимодействие с окружением.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Course framing of how to read the patent, not a measurement.
+  scope_ru: Учебная рамка чтения патента, не измерение.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us2949550a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:74
+    quote: electrohydrodynamic ion wind in air, electrostatic interaction with environment
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-brown-null-matrix
+  claim_en: 'The Brown card proposes a null-test matrix: same voltage in air and vacuum, reversed polarity, a dummy load with
+    the same cable forces, and a torsion balance isolated from airflow.'
+  claim_ru: 'Карточка Брауна предлагает матрицу нулевого теста: то же напряжение в воздухе и вакууме, смена полярности, dummy
+    load с теми же кабельными силами и торсионные весы, изолированные от потока воздуха.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:80
+    quote: same voltage in air and vacuum, same body with reversed polarity, dummy load
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-campbell-keeps-honest
+  claim_en: 'The Campbell/NASA card is used as a conventional EHD comparator: a device may look like electrogravitics while
+    being an ion accelerator.'
+  claim_ru: 'Карточка Campbell/NASA используется как обычный EHD-компаратор: устройство может выглядеть как электрогравитика,
+    оставаясь ионным ускорителем.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us6317310b1
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:133
+    quote: Conventional EHD comparison against Brown
+    relation: supports
+  - source: uapre-us6317310b1
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:140
+    quote: being an ion accelerator.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-ehd-before-gravity
+  claim_en: Students must identify which variables EHD explains before any gravity-coupling hypothesis is allowed.
+  claim_ru: Студенты должны отметить, какие переменные объясняются EHD, прежде чем допускается гипотеза связи с гравитацией.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:141
+    quote: Brown records and identify which variables can be explained by EHD before any
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-shawyer-metrology
+  claim_en: 'The Shawyer card reads resonant-cavity (EMDrive-style) thrust claims first as metrology problems: thermal expansion,
+    cable forces, Lorentz forces, air currents and balance drift.'
+  claim_ru: 'Карточка Shawyer сначала читает заявления о тяге резонаторной полости (типа EMDrive) как метрологические задачи:
+    тепловое расширение, силы кабеля, силы Лоренца, воздушные потоки, дрейф весов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-gb2399601a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:389
+    quote: EMDrive-style records are read as metrology
+    relation: supports
+  - source: uapre-gb2399601a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:385
+    quote: thermal expansion, cable forces, Lorentz forces, air currents, balance drift
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-shawyer-conservation
+  claim_en: 'The Shawyer card notes a conservation issue: a closed cavity must explain the external momentum carrier.'
+  claim_ru: 'Карточка Shawyer отмечает проблему сохранения: закрытая полость должна объяснить внешний носитель импульса.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-gb2399601a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:386
+    quote: closed cavity must explain external momentum carrier
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-pais-plausibility
+  claim_en: The Pais US10144532B2 card (claim of inertial-mass reduction by high-frequency fields) is held to a quantitative
+    plausibility gate; if the required values exceed known materials or power by many orders of magnitude, the patent stays
+    a claim, not a build plan.
+  claim_ru: Карточка Pais US10144532B2 (claim снижения инерционной массы высокочастотными полями) проходит количественный
+    порог правдоподобия; если требуемые значения на много порядков превышают известные материалы и мощности, патент остаётся
+    claim, а не планом сборки.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-us10144532b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:240
+    quote: Inertial mass reduction claim / Claim снижения инерционной массы
+    relation: supports
+  - source: uapre-us10144532b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:254
+    quote: known materials or power systems by many orders of magnitude
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-pais-family-roles
+  claim_en: 'Other Pais cards are given roles in the course: a field-generator prerequisite, an extreme claim and detector-threshold
+    lesson, a high-energy plasma comparison and a materials plausibility gate.'
+  claim_ru: 'Другим карточкам Pais даны роли в курсе: предпосылка генератора поля, урок экстремального claim и порога детектора,
+    сравнение с высокоэнергетической плазмой и порог правдоподобия материалов.'
+  type: observation
+  polarity: positive
+  scope_en: The cards are course roles; the patents were not opened.
+  scope_ru: Роли карточек в курсе; патенты не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-us10135366b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:276
+    quote: Field-generator prerequisite for Pais family
+    relation: supports
+  - source: uapre-us10135366b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:302
+    quote: Extreme claim and detector threshold lesson
+    relation: supports
+  - source: uapre-us10135366b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:329
+    quote: High-energy plasma engineering comparison
+    relation: supports
+  - source: uapre-us10135366b2
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:357
+    quote: Materials plausibility gate
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-frolov-not-accepted
+  claim_en: The Frolov/Chernobrov card says the application belongs in the course as a document-analysis and protocol-design
+    case, not as an accepted time-control technology.
+  claim_ru: Карточка Фролова/Черноброва говорит, что заявка включена как кейс анализа документов и проектирования протокола,
+    а не как признанная технология управления временем.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-ru2003110067a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:418
+    quote: accepted time-control technology
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-frolov-mechanism-surface
+  claim_en: 'The Frolov/Chernobrov card names the mechanism wording as changing energy density of space and quasi-monopole
+    language, and lists controls: blinded timing references, thermal control, EM-exposure dosimetry, biological-confound control.'
+  claim_ru: 'Карточка называет формулировку механизма как изменение плотности энергии пространства и язык квазимонополя и
+    перечисляет контроли: слепые эталоны времени, тепловой контроль, дозиметрию EM, контроль биологических факторов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-ru2003110067a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:412
+    quote: changing energy density of space / quasi-monopole language
+    relation: supports
+  - source: uapre-ru2003110067a
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:413
+    quote: blinded timing references, thermal control, EM exposure dosimetry
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-frolov-asrp-archive
+  claim_en: The card says an ASRP archive identifies application RU 2003110067, filed 2003-04-09, by Frolov and Chernobrov,
+    and asks students to separate the patent paper, media claims, reported observations and formal application status.
+  claim_ru: Карточка говорит, что архив ASRP фиксирует заявку RU 2003110067 от 2003-04-09 (Фролов и Чернобров) и просит студентов
+    разделять патентную статью, медийные claims, наблюдения и формальный статус заявки.
+  type: observation
+  polarity: positive
+  scope_en: Names of applicants are as printed in a public patent record; the archive file itself was not opened.
+  scope_ru: Имена заявителей — как в публичной патентной записи; сам файл архива не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-asrp-chernobrov-archive
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:411
+    quote: ASRP archive identifies application RU 2003110067, filing date 2003-04-09
+    relation: supports
+  - source: uapre-asrp-chernobrov-archive
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:419
+    quote: claims, reported observations and formal application status.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-holochron-none
+  claim_en: The pending-searches table records that no verified public patent number was added for HoloChron Engineering or
+    Institute for Exotic Science in that pass; they are kept as source-search tasks, not patent cards.
+  claim_ru: Таблица отложенных поисков фиксирует, что для HoloChron Engineering и Institute for Exotic Science в этом проходе
+    не добавлен подтверждённый публичный номер; они остаются задачами поиска источников, а не карточками патентов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:431
+    quote: HoloChron Engineering / HoloChron Engineering
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:432
+    quote: use HAL5 and archive records, not patent claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-egg-inventory
+  claim_en: The table says a local ASRP file lists EG&G inventors and topics but defers concrete patent numbers; the course
+    uses it as an OSINT method until a later USPTO/Justia pass.
+  claim_ru: Таблица говорит, что локальный файл ASRP перечисляет изобретателей и темы EG&G, но откладывает номера патентов;
+    курс использует его как метод OSINT до прохода по USPTO/Justia.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-asrp-patents-inventory-eg-g
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:433
+    quote: local ASRP file lists inventors/topics
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-frolov2002-unverified
+  claim_en: The table says a Frolov application RU2002128658 is reported by a local archive but no direct public patent page
+    was verified; it is deferred to a future addendum.
+  claim_ru: Таблица говорит, что заявка Фролова RU2002128658 сообщена локальным архивом, но прямая публичная страница патента
+    не подтверждена; она отложена до будущего дополнения.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:434
+    quote: Frolov RU2002128658 / Фролов RU2002128658
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:434
+    quote: direct public patent page not verified here
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uappat-no-effect-claims
+  claim_en: No card in the corpus states that any claimed effect (thrust, lift, inertia change, time control) has been demonstrated;
+    every card pairs the claim with controls, a conventional explanation or a plausibility gate. No health or learner-outcome
+    claim appears.
+  claim_ru: Ни одна карточка корпуса не утверждает, что заявленный эффект (тяга, подъём, изменение инерции, управление временем)
+    продемонстрирован; каждая пара claim связана с контролями, обычным объяснением или порогом правдоподобия. Утверждений
+    о здоровье или результатах студентов нет.
+  type: observation
+  polarity: positive
+  scope_en: A reading of the file as a whole; see the cited passages.
+  scope_ru: Прочтение файла в целом; см. процитированные места.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:8
+    quote: not evidence that the mechanism works
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:418
+    quote: accepted time-control technology
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md:255
+    quote: a claim but not a build plan
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22

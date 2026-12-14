@@ -1,0 +1,1453 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b67-incident-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 5 (incidents and postmortem) and its two lessons
+    as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 5 (инциденты и postmortem) и два его урока как черновик
+    (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-module-structure
+  claim_en: 'The module lists two lessons: triage, containment and artifact collection; engineering postmortem and checklists
+    for a team. The README repeats the same two-lesson list.'
+  claim_ru: 'Модуль включает два урока: triage, containment и сбор артефактов; инженерный postmortem и checklists для команды.
+    README повторяет тот же список из двух уроков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/module.yaml:15
+    quote: 'path: lessons/01-triage-containment-artifacts/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/module.yaml:19
+    quote: 'path: lessons/02-postmortem-checklists/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/README.md:7
+    quote: '- 1. [Triage, containment и сбор артефактов](lessons/01-triage-containment-artifacts/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/README.md:8
+    quote: '- 2. [Инженерный postmortem и checklists для команды](lessons/02-postmortem-checklists/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-module-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage of the course) and names no topic-specific content; the same text sits
+    in the other modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа курса) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-module-outcome-claim
+  claim_en: The module states, without any assessment or data, that after it the learner can explain the key limits of the
+    topic, carry out a minimal practice and record the result in an engineering or research journal.
+  claim_ru: Модуль заявляет, без оценки и данных, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и зафиксировать результат в инженерном или исследовательском журнале.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/content.md:11
+    quote: минимальную практику и зафиксировать результат в инженерном/исследовательском журнале.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-module-source-guidance
+  claim_en: The module's source guidance points to two folders of the course (knowledge/source-materials for the authorial
+    and media frame, knowledge/research for verifiable publications, standards and documentation) and names no work.
+  claim_ru: Указание по источникам модуля отсылает к двум папкам курса (knowledge/source-materials для авторской и медийной
+    рамки, knowledge/research для проверяемых публикаций, стандартов и документации) и не называет ни одной работы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-first-minutes
+  claim_en: Lesson 1 holds that the first minutes of an incident decide whether the picture of what happened can be restored
+    later.
+  claim_ru: Урок 1 считает, что первые минуты инцидента определяют, удастся ли потом восстановить картину произошедшего.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:5
+    quote: Первые минуты инцидента определяют, сможете ли вы потом восстановить картину
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-goal
+  claim_en: Lesson 1 teaches the learner to act on their own systems so that the response is fast, reversible and does not
+    erase data needed for the later postmortem.
+  claim_ru: Урок 1 учит действовать на своих системах так, чтобы реакция была быстрой, обратимой и не стирала данные, нужные
+    для последующего postmortem.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:9
+    quote: сетевые соединения, образы), пока они ещё доступны. Этот урок учит действовать на
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:10
+    quote: '*своих* учебных и рабочих системах так, чтобы реакция была быстрой, обратимой и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-response-cycle
+  claim_en: The lesson states that CISA and NIST describe the response cycle (detection, triage, containment, artifact collection,
+    recovery, analysis) as an obligation of the system owner, citing REF-005 and REF-001; the register names CISA ICS resources
+    and NIST SP 800-82 Rev. 3; fidelity not checked.
+  claim_ru: Урок утверждает, что CISA и NIST описывают цикл реагирования (обнаружение, triage, containment, сбор артефактов,
+    восстановление, анализ) как обязанность владельца системы, ссылаясь на REF-005 и REF-001; реестр называет ресурсы CISA
+    по ICS и NIST SP 800-82 Rev. 3; точность не проверялась.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref005
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:16
+    quote: containment → сбор артефактов → восстановление → анализ». CISA и NIST описывают
+    relation: supports
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:17
+    quote: этот цикл как обязанность владельца системы, а не как набор атакующих действий
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-triage-questions
+  claim_en: 'The lesson teaches triage as answering three questions within minutes: whether confidentiality, integrity or
+    availability is hit, whether the incident is expanding now, and whether volatile data is at risk; it adds a time-zero
+    mark and a timestamped action log.'
+  claim_ru: 'Урок учит triage как ответ за минуты на три вопроса: затронуты ли конфиденциальность, целостность или доступность,
+    расширяется ли инцидент сейчас и есть ли риск потери летучих данных; добавляет «время ноль» и журнал действий с метками
+    времени.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:21
+    quote: '**Triage.** Цель — за минуты ответить на три вопроса: затронута ли'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:23
+    quote: и есть ли риск потери летучих данных. Полезно зафиксировать «время ноль» и вести
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-fact-vs-hypothesis
+  claim_en: The lesson teaches to distinguish fact (what is observed) from hypothesis (what is assumed), saying that confusing
+    them in incidents is dangerous.
+  claim_ru: Урок учит различать факт (что наблюдается) и гипотезу (что предполагается), говоря, что путать их в инцидентах
+    опасно.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:24
+    quote: журнал действий с метками времени. Здесь важно различать факт (что вы наблюдаете)
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:25
+    quote: и гипотезу (что вы предполагаете) — путать их в инцидентах опасно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-hard-poweroff-tradeoff
+  claim_en: The lesson states that a hard power-off kills RAM and active network connections, which is sometimes justified
+    but often loses artifacts; it prefers soft measures. No reference is given for the first part.
+  claim_ru: Урок утверждает, что жёсткое выключение питания убивает оперативную память и активные сетевые соединения — иногда
+    это оправдано, но часто это потеря артефактов; предпочитает мягкие меры. Для первой части ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:28
+    quote: Жёсткое выключение питания убивает всю оперативную память и активные
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:29
+    quote: сетевые соединения — иногда это оправдано, но часто это потеря артефактов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-soft-containment-ssh
+  claim_en: The lesson recommends soft containment measures (network isolation of the node, revoking compromised SSH keys,
+    blocking specific accounts through sshd) instead of shutting the whole service, citing the OpenSSH manual (REF-003).
+  claim_ru: Урок рекомендует мягкие меры containment (сетевая изоляция узла, отзыв скомпрометированных SSH-ключей, блокировка
+    конкретных аккаунтов через sshd) вместо полного отключения сервиса, ссылаясь на руководство OpenSSH (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:30
+    quote: 'Мягкие меры: изоляция узла на сетевом уровне, отзыв скомпрометированных SSH-ключей'
+    relation: supports
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:31
+    quote: и блокировка конкретных аккаунтов через `sshd` вместо полного отключения сервиса
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-ot-containment-caveat
+  claim_en: 'The lesson cautions that for embedded or OT nodes containment must take the physical process into account: a
+    controller must not be isolated without understanding what it controls (REF-001).'
+  claim_ru: 'Урок предостерегает, что для embedded и OT-узлов containment должен учитывать физический процесс: нельзя изолировать
+    контроллер, не понимая, что он управляет (REF-001).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:33
+    quote: 'Для embedded/OT-узлов containment должен учитывать физический процесс: нельзя'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-order-of-volatility
+  claim_en: 'The lesson teaches collecting artifacts by the order of volatility, shortest-lived first: processes and network
+    connections, process memory, open files, then logs and disk images; the principle is named without a source.'
+  claim_ru: 'Урок учит собирать артефакты по порядку летучести, сначала самое короткоживущее: процессы и сетевые соединения,
+    память процесса, открытые файлы, затем логи и образы дисков; принцип назван без источника.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:37
+    quote: '**Сбор артефактов.** Действует «порядок летучести» (order of volatility): сначала'
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:38
+    quote: самое короткоживущее. Примерная очередь — активные процессы и сетевые соединения,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-strace-caveat
+  claim_en: The lesson warns that strace output on a live process may contain secrets and that tracing changes the process
+    timing (REF-007).
+  claim_ru: Урок предупреждает, что вывод strace на живом процессе может содержать секреты, а трассировка меняет тайминг процесса
+    (REF-007).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:43
+    quote: 'что он делает прямо сейчас. Учтите: вывод может содержать секреты, и трассировка'
+    relation: supports
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:44
+    quote: меняет тайминг процесса
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-coredump-sensitive
+  claim_en: The lesson says a core dump extracted with coredumpctl may hold private data and must be kept as a sensitive artifact
+    (REF-008).
+  claim_ru: Урок говорит, что core dump, извлечённый через coredumpctl, может содержать приватные данные и должен храниться
+    как чувствительный артефакт (REF-008).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:47
+    quote: целевого процесса для офлайн-анализа. Core dump может содержать приватные данные,
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:48
+    quote: поэтому хранить его нужно как чувствительный артефакт
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-artifact-context
+  claim_en: The lesson teaches to record each artifact with context (command, time, host, who collected it) and says an artifact
+    without this loses evidentiary value.
+  claim_ru: Урок учит фиксировать каждый артефакт с контекстом (команда, время, хост, кто собирал) и говорит, что без этого
+    артефакт теряет доказательную ценность.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:51
+    quote: 'Каждый артефакт фиксируйте с контекстом: команда, время, хост, кто собирал. Без'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:52
+    quote: этого артефакт теряет доказательную ценность.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-practice-limitation-strace
+  claim_en: 'The practice builds a triage journal for a controlled test process and asks for one observation, one limitation
+    (example given: strace does not see the past) and one next question.'
+  claim_ru: 'Практика строит triage-журнал для управляемого тестового процесса и требует одно наблюдение, одно ограничение
+    (пример: strace не видит прошлое) и один следующий вопрос.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:56
+    quote: Соберите на учебном стенде минимальный triage-журнал инцидента. Запустите
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:80
+    quote: '**ограничение** (чего эти артефакты не показывают — например, strace не видит'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-safety-limits
+  claim_en: The lesson limits collection to the learner's own systems (collection from other people's nodes without written
+    permission is unacceptable), treats strace output and dumps as sensitive, and warns that isolation or shutdown can affect
+    a physical process on embedded/OT nodes, advising to involve a responsible engineer when in doubt.
+  claim_ru: Урок ограничивает сбор собственными системами (сбор с чужих узлов без письменного разрешения недопустим), считает
+    вывод strace и дампы чувствительными и предупреждает, что изоляция или выключение могут влиять на физический процесс на
+    embedded/OT-узлах; при сомнении советует привлечь ответственного инженера.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:86
+    quote: Все шаги выполняются только на **своих** учебных или рабочих системах, на которые
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:90
+    quote: процесс на embedded/OT-узлах — оценивайте последствия и при сомнении привлекайте
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l1-outcome
+  claim_en: The lesson states that afterwards the learner can run triage within minutes, pick a low-destruction containment
+    measure, collect artifacts in volatility order with ss, ps, strace, journalctl and coredumpctl, and keep an incident journal,
+    all within a defensive asset-owner frame; no assessment is described.
+  claim_ru: Урок заявляет, что после него ученик умеет за минуты провести triage, выбрать containment с минимальным разрушением,
+    собрать артефакты в порядке летучести с помощью ss, ps, strace, journalctl и coredumpctl и вести журнал инцидента, в защитной
+    asset-owner рамке; оценка не описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/01-triage-containment-artifacts/content.md:97
+    quote: После урока ученик умеет за минуты провести triage инцидента, выбрать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-goal
+  claim_en: Lesson 2 defines a postmortem as a structured review after recovery whose aim is not to punish the guilty but
+    to turn a one-off failure into repeatable team knowledge, and teaches turning collected artifacts into an honest document
+    and reusable checklists.
+  claim_ru: Урок 2 определяет postmortem как структурированный разбор после восстановления, цель которого не наказать виноватого,
+    а превратить разовый сбой в воспроизводимое знание команды; учит собирать из артефактов честный документ и переиспользуемые
+    checklists.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:5
+    quote: Postmortem — это структурированный разбор инцидента уже после того, как сервис
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:6
+    quote: или устройство восстановлены. Его цель не наказать виноватого, а превратить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-written-loop-opinion
+  claim_en: The lesson holds that without a permanent written loop every failure is solved anew and lessons are lost with
+    the memory of the person on duty.
+  claim_ru: Урок считает, что без постоянного письменного контура каждый сбой решается заново, а уроки теряются вместе с памятью
+    дежурного.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:12
+    quote: пользоваться при следующем инциденте. Без постоянного письменного контура каждый
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:13
+    quote: сбой решается заново, а уроки теряются вместе с памятью дежурного.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-blameless
+  claim_en: The lesson teaches blameless postmortem (focus on systems and conditions, not personal fault) and claims this
+    encourages full disclosure of facts because an engineer does not risk punishment for honesty; no reference or data is
+    given.
+  claim_ru: Урок учит blameless postmortem (фокус на системах и условиях, а не на личной вине) и утверждает, что это поощряет
+    полное раскрытие фактов, потому что инженер не рискует быть наказанным за честность; ссылки и данных нет.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:17
+    quote: 'Ключевой принцип зрелого процесса — blameless postmortem: разбор фокусируется на'
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-incident
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:20
+    quote: Такой подход поощряет полное раскрытие фактов, потому что инженер не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-document-skeleton
+  claim_en: 'The lesson gives a minimal postmortem skeleton: summary, impact, UTC timeline built from artifacts not memory,
+    root causes (5 whys or contributing factors, usually several), what worked or not, and action items with owner and deadline.'
+  claim_ru: 'Урок даёт минимальный каркас postmortem: сводка, воздействие, таймлайн в UTC по артефактам, а не по памяти, корневые
+    причины (5 почему или contributing factors, обычно несколько), что сработало или нет, action items с владельцем и сроком.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:23
+    quote: 'Минимальный каркас postmortem-документа:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:29
+    quote: митигация, восстановление. Время берётся из артефактов (логи, тикеты), а не из
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-facts-vs-hypotheses
+  claim_en: 'The lesson teaches to separate verifiable facts from logs, coredumpctl, strace and command history from hypotheses
+    and interpretations, with an example pair (fact: SIGSEGV at 02:14 UTC; hypothesis: probably a reconnect race), visibly
+    separated in the document.'
+  claim_ru: 'Урок учит отделять проверяемые факты из логов, coredumpctl, strace и истории команд от гипотез и интерпретаций,
+    с примером пары (факт: SIGSEGV в 02:14 UTC; гипотеза: вероятно, гонка при переподключении), визуально разделённых в документе.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:37
+    quote: Важно отделять проверяемые факты (из логов, `coredumpctl`, `strace`, истории
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:38
+    quote: 'команд) от гипотез и инженерных интерпретаций. Факт: «процесс получил SIGSEGV в'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-external-frame
+  claim_en: The lesson says the incident-process frame for asset-owner systems is described by CISA (REF-005) and NIST SP
+    800-82 for OT/ICS (REF-001), and takes from them the idea that a postmortem is part of the lifecycle, its conclusions
+    returning to defence, monitoring and training; fidelity not checked.
+  claim_ru: Урок говорит, что рамка процесса инцидентов для asset-owner систем описана у CISA (REF-005) и в NIST SP 800-82
+    для OT/ICS (REF-001), и берёт оттуда идею, что postmortem — часть жизненного цикла, а его выводы возвращаются в защиту,
+    мониторинг и обучение; точность не проверялась.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref005
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:42
+    quote: Внешняя рамка инцидент-процесса для asset-owner систем описана у CISA (REF-005) и
+    relation: supports
+  - source: b67-ssh-ref001
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:43
+    quote: в NIST SP 800-82 для OT/ICS-контекста (REF-001) — оттуда берётся идея, что
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-artifact-tools-sensitive
+  claim_en: The lesson names coredumpctl (REF-008) and strace (REF-007) as technical artifact sources for a postmortem and
+    warns both may hold private data.
+  claim_ru: Урок называет coredumpctl (REF-008) и strace (REF-007) техническими источниками артефактов для разбора и предупреждает,
+    что оба могут содержать приватные данные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:46
+    quote: дают `coredumpctl` (REF-008) и `strace` (REF-007), но оба могут содержать
+    relation: supports
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:46
+    quote: дают `coredumpctl` (REF-008) и `strace` (REF-007), но оба могут содержать
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-checklist-vs-postmortem
+  claim_en: The lesson distinguishes a postmortem (looks back at one case) from a checklist (reusable list for the future)
+    and holds that a good incident checklist is short, imperative and free of reasoning, since long explanations kill a checklist
+    under stress.
+  claim_ru: Урок различает postmortem (взгляд назад на конкретный случай) и checklist (переиспользуемый список на будущее)
+    и считает, что хороший incident-checklist короткий, в повелительном наклонении и без рассуждений, ведь длинные объяснения
+    убивают checklist в стрессе.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:49
+    quote: 'Checklist отличается от postmortem: postmortem смотрит назад на конкретный'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:53
+    quote: сети», «Сохранить core dump до перезапуска». Длинные объяснения убивают checklist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-practice-dry-run
+  claim_en: The practice fills a postmortem template for a real or training failure, then builds a 6 to 10 point imperative
+    incident checklist and tests it in a dry run, recording one observation, one template limitation and one next question.
+  claim_ru: Практика заполняет шаблон postmortem для реального или учебного сбоя, затем составляет incident-checklist на 6–10
+    пунктов в повелительном наклонении и проверяет в «сухом прогоне», записывая одно наблюдение, одно ограничение шаблона
+    и один следующий вопрос.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:91
+    quote: Затем отдельно соберите **incident-checklist** на 6–10 пунктов в повелительном
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:93
+    quote: инцидент идёт прямо сейчас. Запишите одно наблюдение, одно ограничение шаблона и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-safety-limits
+  claim_en: The lesson warns that postmortems and attached artifacts often hold sensitive data (strace may show tokens, REF-007;
+    core dumps hold process memory, REF-008), so secrets, keys and personal data are removed before sharing, dumps kept restricted,
+    and all analysis stays on own or training systems; work on other people's infrastructure without written permission is
+    unacceptable.
+  claim_ru: Урок предупреждает, что postmortem и приложенные артефакты часто содержат чувствительные данные (strace может
+    раскрыть токены, REF-007; core dumps — память процесса, REF-008), поэтому секреты, ключи и персональные данные удаляют
+    перед обменом, дампы хранят с ограниченным доступом, а анализ ведут только на своих или учебных системах; работа на чужой
+    инфраструктуре без письменного разрешения недопустима.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:99
+    quote: '`strace` может раскрыть токены и пароли (REF-007), а core dumps — память процесса'
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:100
+    quote: 'с приватными данными (REF-008). Перед тем как делиться документом внутри команды:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:103
+    quote: только на ваших или учебных системах; диагностика и сбор данных на чужой
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-incident-l2-outcome
+  claim_en: The lesson states that afterwards the learner can write a blameless postmortem from a template, separate facts
+    from hypotheses, make a short imperative incident checklist and handle sensitive data so secrets do not leak; no assessment
+    is described.
+  claim_ru: Урок заявляет, что после него ученик умеет написать blameless postmortem по шаблону, отделять факты от гипотез,
+    составлять короткий incident-checklist в повелительном наклонении и обращаться с чувствительными данными так, чтобы секреты
+    не утекли; оценка не описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/05-incident-response/lessons/02-postmortem-checklists/content.md:109
+    quote: 'После урока ученик умеет: написать blameless postmortem по шаблону (summary,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

@@ -1,0 +1,179 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-me56-nl-rule
+  claim_en: 'The no-loss rule of the showcase: nothing is deleted and nothing is modified, only the presentation changes.'
+  claim_ru: 'Правило без потерь для витрины: ничего не удаляется и не изменяется, меняется только подача.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/NO_LOSS.md:11
+    quote: nothing is deleted and nothing is modified; only the presentation changes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-nl-archive
+  claim_en: The previous README is kept byte-identical in archive/; the old README was a short passport (introduction, Mermaid
+    flow, module table, source layers, editing contract, CLI workflow), all of which is said to be present on the new pages.
+  claim_ru: Прежний README сохранён побайтно в archive/; старый README был коротким паспортом (введение, схема Mermaid, таблица
+    модулей, слои источников, редакторский контракт, процесс CLI), всё это, как сказано, есть на новых страницах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-archive-readme-me56-nl
+    locator: courses/microelectronics/guide/NO_LOSS.md:15
+    quote: The previous `README.md` is kept byte-identical in
+    relation: supports
+  - source: microelectronics-archive-readme-me56-nl
+    locator: courses/microelectronics/guide/NO_LOSS.md:15
+    quote: an introduction, a Mermaid flow, a module table, source layers, an editing contract and a CLI workflow
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-nl-added
+  claim_en: 'Rewritten files: README.md and the new README.ru.md; added: guide/, tools/showcase/, archive/, tools/verify_no_loss.py,
+    tests/; every file that existed at the tag is said to be unchanged (sha256).'
+  claim_ru: Переписаны README.md и новый README.ru.md; добавлены guide/, tools/showcase/, archive/, tools/verify_no_loss.py,
+    tests/; каждый файл, существовавший на момент тега, как сказано, не изменён (sha256).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/NO_LOSS.md:19
+    quote: Every file that existed at the tag is unchanged (sha256).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-nl-checks
+  claim_en: A verifier script runs 14 hard checks (archive identity, numbers and URLs of the old README present, links resolve,
+    no file changed against the tag, no forbidden wording or personal names from the platform snapshot, EN pages without Cyrillic)
+    and soft checks left for human review.
+  claim_ru: Скрипт-верификатор выполняет 14 жёстких проверок (тождественность архива, наличие чисел и URL старого README,
+    разрешение ссылок, отсутствие изменений относительно тега, отсутствие запрещённых формулировок и личных имён из снимка
+    платформы, отсутствие кириллицы на EN-страницах) и мягкие проверки для просмотра человеком.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/guide/NO_LOSS.md:38
+    quote: '| H11-H12 | no forbidden wording, no personal names from the platform snapshot on the pages |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/guide/NO_LOSS.md:42
+    quote: 'Soft checks (S1-S4: proper names, sentence coverage, table rows, EN/RU parity) are listed for human review.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

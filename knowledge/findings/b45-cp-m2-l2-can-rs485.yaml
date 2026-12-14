@@ -1,0 +1,654 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-m2-l2-can-rs485-status-draft
+  claim_en: 'The lesson file is marked status: draft (active: true): it is written but not marked final.'
+  claim_ru: 'Файл урока помечен status: draft (active: true): урок написан, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-goal
+  claim_en: 'Stated goal: to understand three things on multi-drop differential buses (CAN, CAN FD, RS-485): how nodes share
+    the line (arbitration), why end resistors are needed (termination), and how the bus behaves on errors (faults).'
+  claim_ru: 'Заявленная цель: понять три вещи на многоузловых дифференциальных шинах (CAN, CAN FD, RS-485): как узлы делят
+    линию (arbitration), зачем нужны согласующие резисторы (termination) и как шина ведёт себя при ошибках (faults).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:9
+    quote: 'работала надёжно, нужно понимать три вещи: как узлы делят общую линию без коллизий'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-outcome-claim
+  claim_en: After the lesson the learner is said to tell CAN, CAN FD and RS-485 apart by medium access, explain CAN arbitration,
+    terminate a bus and check it by measuring about 60 Ohm, and diagnose faults through error frames and TEC/REC counters
+    on their own bench.
+  claim_ru: По заявлению урока, после него ученик различает CAN, CAN FD и RS-485 по доступу к среде, объясняет арбитраж CAN,
+    правильно терминирует шину и проверяет это измерением ~60 Ω, диагностирует отказы по error frames и счётчикам TEC/REC
+    на своём стенде.
+  type: teaching
+  polarity: positive
+  scope_en: Intended learning outcome only; no assessment, learner data or result is shown in the lesson.
+  scope_ru: Только намеченный результат обучения; оценок, данных учеников и результатов в уроке нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:93
+    quote: После урока ученик умеет различать CAN/CAN FD/RS-485 по способу доступа к среде,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-safety-rule
+  claim_en: 'Safety rule: own or explicitly permitted bench only; do not connect to a live vehicle, industrial or public bus
+    without segmentation, permission and rollback, because even harmless traffic on a car CAN can affect node behaviour; start
+    read-only; the frame is diagnosis and protection of one''s own systems, not access to others''.'
+  claim_ru: 'Правило безопасности: только свой или явно разрешённый стенд; не подключаться к живой автомобильной, промышленной
+    или публичной шине без сегментации, разрешения и отката, так как даже безобидный трафик на CAN автомобиля может влиять
+    на узлы; начинать в режиме чтения; рамка — диагностика и защита своих систем, а не доступ к чужим.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:84
+    quote: Работайте только на собственном или явно разрешённом стенде. Не подключайтесь к
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-practice-journal
+  claim_en: 'The practice is a bench of two CAN nodes: measure resistance between CAN_H and CAN_L, capture traffic with candump,
+    deliberately remove one terminator to provoke faults, restore it, and log observation, limitation and next question. No
+    result is given.'
+  claim_ru: 'Практика — стенд из двух CAN-узлов: измерить сопротивление между CAN_H и CAN_L, снять трафик candump, намеренно
+    убрать терминатор, вызвав fault, вернуть его и записать наблюдение, ограничение, следующий вопрос. Результат не приводится.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:72
+    quote: '3. Намеренно создайте fault: отключите один терминатор. Снова запустите `candump -e`,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-three-themes-frequent
+  claim_en: 'Claim: these three themes (arbitration, termination, faults) are the most frequent causes of ''works, then doesn''t''
+    in real projects; no source or count.'
+  claim_ru: 'Утверждение: эти три темы (arbitration, termination, faults) — самые частые причины «то работает, то нет» в реальных
+    проектах; источник и подсчёт не приводятся.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:11
+    quote: ведёт себя при ошибках (faults). Эти три темы — самые частые причины «то работает,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-iso11898-named
+  claim_en: The lesson names ISO 11898-1 (data link) and ISO 11898-2 (high-speed physical layer) for CAN, without a citation
+    beyond the name.
+  claim_ru: Урок называет ISO 11898-1 (канальный уровень) и ISO 11898-2 (высокоскоростной физический уровень) для CAN без
+    ссылки, кроме названия.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:16
+    quote: CAN (ISO 11898-1 — канальный уровень, ISO 11898-2 — высокоскоростной физический)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-arbitration
+  claim_en: 'Arbitration as taught: nodes start with the identifier field and listen; a node that sends recessive and reads
+    dominant loses silently and becomes a receiver without damaging the winner; a lower identifier means higher priority.
+    The lesson calls this ''CSMA/CD with non-destructive bitwise arbitration''; the usual term for CAN is CSMA/CR (collision
+    resolution), so the label is questionable.'
+  claim_ru: 'Арбитраж по уроку: узлы начинают с поля идентификатора и слушают шину; узел, выдавший рецессивный бит и прочитавший
+    доминантный, молча уходит в приём, не повредив победителя; меньший идентификатор — выше приоритет. Урок называет это «CSMA/CD
+    с неразрушающим побитовым арбитражем»; для CAN обычно говорят CSMA/CR (разрешение коллизий), так что название спорно.'
+  type: mechanism
+  polarity: positive
+  scope_en: 'Verification failed: The claim adds a remark from outside the document (that CSMA/CR is the usual term and the
+    label is questionable). The retelling of the quoted lines is accurate, but the remark is not in the text; split it into
+    its own finding if wanted.'
+  scope_ru: 'Проверка не пройдена: Утверждение добавляет замечание не из документа (что обычный термин CSMA/CR и подпись сомнительна).
+    Пересказ процитированных строк точен, но замечания в тексте нет; при желании вынести в отдельную находку.'
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:21
+    quote: '**Arbitration.** CAN — это CSMA/CD с неразрушающим побитовым арбитражем. Все узлы'
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:25
+    quote: приоритетным сообщением активен, и узел молча уходит в приём, не теряя свой кадр и не
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:26
+    quote: повреждая чужой. Меньший идентификатор = выше приоритет.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-can-fd
+  claim_en: CAN FD keeps the same arbitration but switches to a higher speed in the data phase and extends the payload to
+    64 bytes; classic CAN has 11- or 29-bit identifiers, up to 8 data bytes and speeds up to 1 Mbit/s.
+  claim_ru: 'CAN FD сохраняет тот же арбитраж, но в фазе данных переключается на повышенную скорость и расширяет полезную
+    нагрузку до 64 байт; классический CAN: 11- или 29-битные идентификаторы, до 8 байт данных, до 1 Мбит/с.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:27
+    quote: до 1 Мбит/с. CAN FD (Flexible Data Rate) сохраняет тот же арбитраж, но в фазе данных
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-iso11898
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:28
+    quote: переключается на повышенную скорость и расширяет полезную нагрузку до 64 байт —
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-rs485-physical-only
+  claim_en: RS-485 (TIA/EIA-485) is a physical layer only, multi-drop, up to about 1200 m at low speeds and classically 32
+    unit loads; it has no built-in arbitration, so a higher protocol (Modbus RTU, token) supplies access discipline.
+  claim_ru: RS-485 (TIA/EIA-485) — только физический уровень, multi-drop, до ~1200 м на низких скоростях, классически до 32
+    unit loads; встроенного арбитража нет, дисциплину доступа задаёт протокол выше (Modbus RTU, токен).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-tia485
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:31
+    quote: 'RS-485 (TIA/EIA-485) — это только физический уровень: дифференциальная пара A/B,'
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-tia485
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:33
+    quote: 'дробной нагрузкой трансиверов). Здесь нет встроенного арбитража: коллизии разрушительны,'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-termination-60
+  claim_en: 'Termination as taught: both buses are transmission lines of about 120 Ohm; a 120 Ohm resistor sits at each of
+    the two physical ends; the two in parallel read about 60 Ohm between CAN_H and CAN_L on an unpowered bus; one terminator
+    (about 120 Ohm) or none is a typical cause of faults.'
+  claim_ru: 'Терминация по уроку: обе шины — линии с волновым сопротивлением около 120 Ω; по резистору 120 Ω ставят на двух
+    физических концах; два параллельно дают ~60 Ω между CAN_H и CAN_L на обесточенной шине; один терминатор (~120 Ω) или его
+    отсутствие — типичная причина сбоев.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:40
+    quote: выборки бита. Поэтому на двух физических концах магистрали ставят по резистору 120 Ω.
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:41
+    quote: Два терминатора параллельно дают 60 Ω — это можно проверить мультиметром на
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:43
+    quote: терминатор (~120 Ω) или его отсутствие (сотни Ом — открытая линия) — типичная
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Measuring CAN_H to CAN_L on an unpowered, correctly terminated bus (two 120 Ohm resistors) and reading
+    a value far from about 60 Ohm.
+  falsifiable_by_ru: Измерение между CAN_H и CAN_L на обесточенной шине с двумя резисторами по 120 Ом, показывающее значение,
+    далёкое от ~60 Ом.
+  alternatives_en:
+  - The reading is also affected by transceiver input resistance or by extra terminators elsewhere on the bus.
+  alternatives_ru:
+  - Показание зависит и от входного сопротивления трансиверов или от лишних терминаторов на шине.
+  assumptions_en:
+  - The bus is unpowered and the measurement is taken at the ends of the trunk.
+  - Both terminators are 120 Ohm.
+  assumptions_ru:
+  - Шина обесточена, измерение на концах магистрали.
+  - Оба терминатора по 120 Ом.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-fault-counters
+  claim_en: 'Faults as taught: bit stuffing after 5 equal bits, CRC and an ACK slot protect data; a node sends an error frame;
+    counters TEC/REC move a node to error-passive above 127 and to bus-off at TEC above 255; sample point is usually 75-87.5%
+    of the bit time.'
+  claim_ru: 'Отказы по уроку: бит-стаффинг после 5 одинаковых бит, CRC и ACK-слот защищают данные; при ошибке узел шлёт error
+    frame; счётчики TEC/REC переводят узел в error-passive при превышении 127 и в bus-off при TEC > 255; точка выборки обычно
+    75–87,5% битового времени.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:47
+    quote: (sync, prop, phase1/phase2) с точкой выборки обычно на 75–87.5%. CAN защищает данные
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:49
+    quote: 'При ошибке узел шлёт error frame. Узлы ведут счётчики TEC/REC: при превышении 127'
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:50
+    quote: узел переходит в error-passive, при TEC > 255 — в bus-off и отключается от шины до
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A CAN controller that keeps sending after TEC passes 255, or does not go error-passive above 127, under
+    the standard behaviour.
+  falsifiable_by_ru: Контроллер CAN, который продолжает передачу после TEC > 255 или не переходит в error-passive выше 127
+    при штатном поведении.
+  alternatives_en:
+  - Thresholds and behaviour on recovery differ between controller implementations.
+  alternatives_ru:
+  - Пороги и поведение при восстановлении различаются в реализациях контроллеров.
+  assumptions_en:
+  - The lesson describes standard CAN fault confinement; no source for the figures is named.
+  assumptions_ru:
+  - Урок описывает стандартное ограничение сбоев CAN; источник цифр не назван.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-fault-causes
+  claim_en: 'Frequent causes of faults named: missing termination, ground offset between nodes, wrong sample point or bitrate,
+    stubs that are too long, noise on a long line. Listed without source or ranking evidence.'
+  claim_ru: 'Названы частые причины отказов: пропущенная терминация, смещение земли между узлами, неверная точка выборки или
+    битрейт, слишком длинные stubs, шум на длинной линии. Перечень без источника и без подтверждения частоты.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:51
+    quote: 'восстановления. Частые причины faults: пропущенная терминация, смещение «земли» между'
+    relation: supports
+  - source: b45-cp-m2-l2-can-rs485-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:52
+    quote: узлами, неверная точка выборки/битрейт, слишком длинные stubs, шум на длинной линии.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l2-can-rs485-wireshark-workflow
+  claim_en: The lesson says the packet-analysis workflow is described in REF-008 (Wireshark User Guide); for CAN on Linux
+    it names SocketCAN tools (candump, cansend).
+  claim_ru: Урок говорит, что рабочий процесс разбора пакетов описан в REF-008 (Wireshark User Guide); для CAN на Linux называет
+    инструменты SocketCAN (candump, cansend).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/02-can-can-fd-rs-485-arbitration-termination-i-faults/content.md:55
+    quote: разбора пакетов описан в [REF-008]. Для CAN на Linux это SocketCAN (`candump`,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

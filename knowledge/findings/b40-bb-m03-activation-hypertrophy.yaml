@@ -1,0 +1,1386 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-bb3-status-draft
+  claim_en: The module and both lessons are marked draft and active (module.yaml, both lesson.yaml, and the Status line of
+    each lesson).
+  claim_ru: Модуль и оба урока помечены draft и active (module.yaml, оба lesson.yaml и строка Status каждого урока).
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-structure
+  claim_en: 'Module 3 is Muscle activation and hypertrophy with two lessons: Muscle feel and activation (target muscle, control,
+    isolation) and Volume, intensity, progression (sets, reps, RIR/RPE, overload).'
+  claim_ru: 'Модуль 3 — «Мышечная активация и гипертрофия» из двух уроков: «Мышечное чувство и активация» (target muscle,
+    контроль, изоляция) и «Объем, интенсивность, прогрессия» (sets, reps, RIR/RPE, overload).'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/README.md:5
+    quote: Target muscle, контроль, изоляция
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/README.md:6
+    quote: Sets, reps, RIR/RPE, overload
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-module-goal
+  claim_en: 'The module''s stated goal is to connect muscle feel with programme parameters: volume, intensity, closeness to
+    failure, recovery and progression.'
+  claim_ru: 'Заявленная цель модуля — соединить мышечное чувство с программными параметрами: объёмом, интенсивностью, близостью
+    к отказу, восстановлением и прогрессией.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/content.md:3
+    quote: 'Модуль соединяет мышечное чувство с программными параметрами: объемом,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-remote-id-empty
+  claim_en: The remote_id field is empty in module.yaml and both lesson.yaml files; no platform identifier is recorded.
+  claim_ru: Поле remote_id пусто в module.yaml и в обоих lesson.yaml; идентификатор на платформе не записан.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-feel-definition
+  claim_en: 'Lesson 1 defines muscle feel as a basic working skill: understanding which muscle leads the movement, when it
+    switches on and where load leaks when another muscle takes over.'
+  claim_ru: 'Урок 1 определяет мышечное чувство как базовый рабочий навык: понимание, какая мышца ведёт движение, когда включается
+    и куда нагрузка утекает, когда работу берут другие мышцы.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:8
+    quote: Мышечное чувство — это не «магия продвинутых», а базовый рабочий навык. Это
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-load-reaches-muscle
+  claim_en: Lesson 1 claims that for a muscle to grow, load must reach it; if the lower back or arms take over, the target
+    muscle gets less stimulus and the risk of overloading the wrong link is higher, so good muscle feel makes each set more
+    targeted and safer.
+  claim_ru: Урок 1 утверждает, что для роста мышцы нагрузка должна доходить именно до неё; если работу забирают поясница или
+    руки, целевая мышца получает меньше стимула, а риск перегрузить не то звено выше, поэтому хорошее мышечное чувство делает
+    подход адреснее и безопаснее.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:12
+    quote: Навык важен не ради ощущений сам по себе. Чтобы мышца росла и крепла, нагрузка
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:15
+    quote: звено — выше. Хорошее мышечное чувство делает каждый подход адреснее и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-years-claim
+  claim_en: Lesson 1 says controlled strength work does not make a woman massive because voluminous hypertrophy takes years
+    of targeted training, and that the realistic result at this stage is tone, shape and confident technique.
+  claim_ru: Урок 1 говорит, что контролируемая силовая работа не делает женщину массивной, так как объёмная гипертрофия требует
+    лет целенаправленного тренинга, а реальный результат на этом этапе — тонус, форма и уверенная техника.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:16
+    quote: 'безопаснее. И сразу развенчаем частый страх: контролируемая силовая работа с'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:17
+    quote: весами не превращает женщину в «массивную». Объёмная гипертрофия требует лет
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:18
+    quote: целенаправленного тренинга; ваш реальный результат на этом этапе — тонус,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-three-drivers
+  claim_en: Citing Schoenfeld, REF-008, the lesson says a review of hypertrophy mechanisms names three main drivers (mechanical
+    tension, metabolic stress, muscle fibre micro-damage), with mechanical tension in the target muscle considered the leading
+    one.
+  claim_ru: Со ссылкой на Schoenfeld, REF-008, урок говорит, что обзор механизмов гипертрофии выделяет три основных драйвера
+    (механическое напряжение, метаболический стресс, микроповреждение волокон), причём ведущим считается механическое напряжение
+    в целевой мышце.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-schoenfeld-2010
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:24
+    quote: 'механизмов гипертрофии выделяют три основных драйвера:'
+    relation: supports
+  - source: bbd-schoenfeld-2010
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:25
+    quote: механическое напряжение, метаболический стресс и микроповреждение мышечных
+    relation: supports
+  - source: bbd-schoenfeld-2010
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:26
+    quote: волокон, причём ведущим считается именно механическое напряжение в целевой мышце
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-target-stimulus
+  claim_en: 'From that review the lesson draws its own inference: tension is a stimulus only for the muscle that actually
+    contracts under load, so a weakly engaged target muscle gets less stimulus whatever the weight on the bar, and muscle
+    feel is a way to direct tension, not aesthetics.'
+  claim_ru: 'Из этого обзора урок делает собственный вывод: напряжение является стимулом только для мышцы, которая реально
+    сокращается под нагрузкой, поэтому слабо включённая целевая мышца получает меньше стимула независимо от веса на штанге,
+    а мышечное чувство — способ направить напряжение, а не эстетика.'
+  type: mechanism
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:29
+    quote: Ключевое слово здесь — «целевой». Механическое напряжение работает как стимул
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:31
+    quote: этого стимула — независимо от того, какой вес на штанге.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-mechanisms-caution
+  claim_en: 'The lesson limits the citation itself: mechanisms explain why a muscle grows but are not a ready programme, and
+    the importance of tension does not mean taking maximum weight at any cost (REF-008, caution).'
+  claim_ru: 'Урок сам ограничивает ссылку: механизмы объясняют, почему мышца растёт, но не являются готовой программой, а
+    важность напряжения не означает брать максимальный вес любой ценой (REF-008, caution).'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bbd-schoenfeld-2010
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:36
+    quote: 'Важная оговорка: механизмы — это объяснение, почему мышца растёт, а не готовая'
+    relation: supports
+  - source: bbd-schoenfeld-2010
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:37
+    quote: программа (REF-008, caution). Из того, что напряжение важно, не следует «бери
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-practice-steps
+  claim_en: 'The lesson teaches a six-step practice: pick one muscle group, compare a basic and an isolation movement, use
+    light weight and slow tempo (2-3 counts down), look for compensation, change one parameter at a time, and keep a log.'
+  claim_ru: 'Урок учит практике из шести шагов: выбрать одну мышечную группу, сравнить базовое и изолирующее движение, работать
+    с лёгким весом и медленным темпом (2–3 счёта вниз), искать компенсацию, менять один параметр за раз и вести журнал.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:46
+    quote: 1. **Выберите одну мышечную группу** на занятие (например, ягодичные, спина или
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:53
+    quote: 3. **Работайте с лёгким весом и медленным темпом.** Опускание на 2–3 счёта даёт
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:64
+    quote: 6. **Запишите наблюдения.** Что включалось, где уходило в компенсацию, какой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-activation-not-replacement
+  claim_en: The lesson says progression starts with a stable feel of the target muscle on light weight, and that activation
+    is an entry to work with volume and load, not a replacement for them.
+  claim_ru: Урок говорит, что прогрессия начинается со стабильного ощущения целевой мышцы на лёгком весе, а активация — вход
+    в работу с объёмом и весом, а не их замена.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:68
+    quote: '**Прогрессия:** сначала стабильное ощущение целевой мышцы на лёгком весе и'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:70
+    quote: имеет смысл осторожно добавлять нагрузку. Активация — это вход в работу с
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-pain-vs-burn
+  claim_en: 'The lesson separates feeling the muscle from pain: burning from fatigue and sharp pain are different things,
+    and one must not work through sharp pain.'
+  claim_ru: 'Урок отделяет ощущение мышцы от боли: жжение от утомления и острая боль — разные вещи, и на острую боль работать
+    нельзя.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:84
+    quote: «Чувствовать мышцу» — это про адресную работу, а не про боль. Жжение от
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:85
+    quote: утомления и острая боль — разные вещи; на острую боль работать нельзя.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-safety
+  claim_en: The lesson states the course is not medicine, physiotherapy or rehabilitation, lists stop conditions (sharp pain,
+    numbness, chest pain, breathlessness, dizziness, pain growing from set to set), and sends readers with injuries, chronic
+    pain, pregnancy or clinical conditions to a specialist and to SAFETY.
+  claim_ru: Урок заявляет, что курс не медицина, не физиотерапия и не реабилитация, перечисляет условия остановки (резкая
+    боль, онемение, боль в груди, одышка, головокружение, боль, нарастающая от подхода к подходу) и отправляет читательниц
+    с травмами, хронической болью, беременностью или клиническими состояниями к специалисту и в SAFETY.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:75
+    quote: Этот курс — обучение технике и построению тренировки, а не медицина,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:81
+    quote: '- боль в груди, сильная одышка, головокружение, предобморочное состояние;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:86
+    quote: травмах, хронической боли, беременности, сердечно-сосудистых или иных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l1-outcome
+  claim_en: The lesson's summary says the learner can now observe her movement, see where load goes to compensation and return
+    it to the target muscle through trunk position and range, which it calls the basis of activation (REF-008).
+  claim_ru: 'Итог урока: читательница научилась наблюдать своё движение, видеть, где нагрузка уходит в компенсацию, и возвращать
+    её в целевую мышцу положением корпуса и амплитудой; это названо основой активации (REF-008).'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:93
+    quote: 'Вы научились наблюдать своё движение: понимать, какая мышца ведёт работу, где'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/01-myshechnoe-chuvstvo-i-aktivatsiya/content.md:96
+    quote: напряжение туда, где оно даёт результат (REF-008). На нём строятся следующие
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-three-parameters
+  claim_en: 'Lesson 2 states that three parameters decide whether a muscle grows: volume, intensity and progression, and that
+    most mistakes are an imbalance in one of the three, not too little effort.'
+  claim_ru: 'Урок 2 утверждает, что рост мышцы определяют три параметра: объём, интенсивность и прогрессия, и что большинство
+    ошибок — перекос в одном из трёх, а не нехватка старания.'
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:8
+    quote: 'Три параметра определяют, будет ли мышца расти: сколько вы делаете (объём),'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:10
+    quote: 'Большинство ошибок — это не «мало старалась», а перекос в одном из трёх:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-heavy-myth
+  claim_en: Lesson 2 calls 'lift heavy and become massive' a myth, saying the female hormonal profile and the real dynamics
+    of progression make that scenario extremely unlikely and that strength work forms tone, density and shape; no source is
+    given.
+  claim_ru: Урок 2 называет «возьмёшь тяжёлое — станешь массивной» мифом, говоря, что женский гормональный профиль и реальная
+    динамика прогрессии делают такой сценарий крайне маловероятным, а силовая работа формирует тонус, плотность и форму; источник
+    не указан.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:15
+    quote: 'Сразу развенчаем миф: «возьмёшь тяжёлое — станешь массивной». Женский'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:16
+    quote: гормональный профиль и реальная динамика прогрессии делают такой сценарий
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:17
+    quote: крайне маловероятным. Силовая работа формирует тонус, плотность и форму, а не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-volume-dose
+  claim_en: Citing Schoenfeld, REF-002, the lesson says a dose-response meta-analysis shows that greater weekly volume is
+    in general associated with greater muscle mass gain.
+  claim_ru: 'Со ссылкой на Schoenfeld, REF-002, урок говорит, что мета-анализ зависимости «доза–ответ» показывает: больший
+    недельный объём в целом связан с большим приростом мышечной массы.'
+  type: correlation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:24
+    quote: 'Мета-анализ дозозависимости показывает: больший недельный объём в целом'
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:25
+    quote: связан с большим приростом мышечной массы (Schoenfeld, REF-002).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A meta-analysis finding no association between weekly set volume and muscle gain would count against
+    it.
+  falsifiable_by_ru: Мета-анализ без связи между недельным числом подходов и приростом массы говорил бы против.
+  alternatives_en:
+  - Trained status, effort and diet could confound the association.
+  alternatives_ru:
+  - Связь могли бы смешивать тренированность, усилие и питание.
+  assumptions_en:
+  - The lesson reports the paper correctly; not opened.
+  assumptions_ru:
+  - Урок верно передаёт работу; она не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-volume-caveat
+  claim_en: 'The lesson limits the volume claim itself: it is an association, not an order to do the maximum; too many sets
+    overload recovery and the gain is eaten by fatigue, so volume is a range raised gradually, not a universal norm.'
+  claim_ru: 'Урок сам ограничивает утверждение об объёме: это зависимость, а не команда делать максимум; слишком много подходов
+    перегружает восстановление, и прирост съедается усталостью, поэтому объём — диапазон, который наращивают постепенно, а
+    не универсальная норма.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:25
+    quote: связан с большим приростом мышечной массы (Schoenfeld, REF-002). Но это
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:26
+    quote: зависимость, а не команда «делай максимум». Слишком много подходов перегружает
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:28
+    quote: который вы наращиваете постепенно, а не universal норма подходов.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-light-heavy
+  claim_en: Citing REF-003, the lesson says a meta-analysis comparing low and high loads shows both give comparable hypertrophy
+    provided sets are done close to muscular failure with controlled technique.
+  claim_ru: Со ссылкой на REF-003, урок говорит, что мета-анализ сравнения низких и высоких нагрузок показывает сопоставимую
+    гипертрофию и от лёгких, и от тяжёлых весов при условии выполнения подхода близко к мышечному отказу с контролем техники.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: low-vs-high-load-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:31
+    quote: что мышца растёт только от «тяжёлого». Мета-анализ сравнения низких и высоких
+    relation: supports
+  - source: low-vs-high-load-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:32
+    quote: 'нагрузок показывает: и лёгкие, и тяжёлые веса дают сопоставимую гипертрофию —'
+    relation: supports
+  - source: low-vs-high-load-meta
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:33
+    quote: при условии, что подход выполняется близко к мышечному отказу с контролем
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-rep-range-women
+  claim_en: From REF-003 the lesson infers that 8-15 repetitions is a working and comfortable zone for a female audience where
+    form is easier to hold; the audience-specific range is the lesson's own practical conclusion, not a stated finding of
+    the cited work.
+  claim_ru: Из REF-003 урок выводит, что диапазон 8–15 повторений — рабочая и комфортная зона для женской аудитории, где легче
+    держать форму; диапазон для этой аудитории — практический вывод самого урока, а не заявленный результат цитируемой работы.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:34
+    quote: 'техники (REF-003). Практический вывод: диапазон 8–15 повторений — рабочая'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:35
+    quote: и комфортная зона для женской аудитории, где легче держать форму движения,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-rir
+  claim_en: The lesson sets a guide of stopping 1-3 repetitions before technique breaks (RIR 1-3), saying this keeps movement
+    quality and spares recovery without sacrificing stimulus; no source is given for the 1-3 figure.
+  claim_ru: Урок задаёт ориентир останавливаться за 1–3 повторения до срыва техники (RIR 1–3), говоря, что это сохраняет качество
+    движения и бережёт восстановление без потери стимула; источник цифры 1–3 не указан.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:40
+    quote: не нужно. Ориентир — остановка за 1–3 повторения до того, как техника начнёт
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:41
+    quote: ломаться (запас сил «RIR 1–3»). Это сохраняет качество движения и бережёт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-acsm
+  claim_en: Citing the ACSM position stand REF-001, the lesson says it describes gradual, managed increase of load for healthy
+    adults, not jerks and not working at maximum every session.
+  claim_ru: Со ссылкой на position stand ACSM, REF-001, урок говорит, что он описывает постепенное, управляемое повышение
+    нагрузки для здоровых взрослых, а не рывки и не работу на максимум в каждой тренировке.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:45
+    quote: нагрузке, поэтому стимул нужно плавно увеличивать. Position stand по моделям
+    relation: supports
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:46
+    quote: прогрессии (ACSM, REF-001) описывает постепенное, управляемое повышение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-starting-prescription
+  claim_en: The lesson's practice starts with 2-3 working sets of 8-15 repetitions per movement, then double progression (add
+    reps within the range, then a minimal weight step), and adds about one working set per group no more often than every
+    1-2 weeks if recovery allows; the numbers are the lesson's own (REF-002 is cited only for gradual volume growth).
+  claim_ru: Практика урока начинается с 2–3 рабочих подходов по 8–15 повторений на движение, затем двойная прогрессия (сначала
+    повторения в диапазоне, потом минимальный шаг веса), и примерно по одному рабочему подходу на группу не чаще раза в 1–2
+    недели, если позволяет восстановление; числа принадлежат самому уроку (REF-002 цитируется только для постепенного роста
+    объёма).
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:52
+    quote: 1. **Зафиксируйте старт.** На каждое движение — 2–3 рабочих подхода,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:56
+    quote: 3. **Прогрессируйте малыми шагами (двойная прогрессия):**
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:60
+    quote: 4. **Наращивайте объём осторожно.** Прибавляйте примерно по одному рабочему
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:62
+    quote: позволяет. Объём растят постепенно, а не сразу до потолка (REF-002).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-four-week-example
+  claim_en: The lesson gives a four-week example for one movement (3x8 with 3 in reserve, 3x10, 3x12 clean, then a minimal
+    weight increase and 3x8) and calls it managed progression from REF-001 in action.
+  claim_ru: Урок даёт четырёхнедельный пример для одного движения (3×8 с запасом 3, 3×10, 3×12 чисто, затем минимальная прибавка
+    веса и снова 3×8) и называет это управляемой прогрессией из REF-001 в действии.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:66
+    quote: 'Пример на 4 недели для одного движения: Нед.1 — 3×8 (запас 3); Нед.2 — 3×10;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:67
+    quote: Нед.3 — 3×12 чисто; Нед.4 — +минимальный вес, снова 3×8. Это и есть управляемая
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-safety
+  claim_en: The lesson states the course is not a medical or rehabilitation service, lists stop conditions, says to start
+    with technique and progress only on healthy movement, and sends readers with pregnancy, injuries, chronic pain or cardiovascular
+    or endocrine conditions to a specialist and to SAFETY.
+  claim_ru: Урок заявляет, что курс не медицинская и не реабилитационная услуга, перечисляет условия остановки, велит начинать
+    с техники и прогрессировать только на здоровом движении и отправляет читательниц с беременностью, травмами, хронической
+    болью, сердечно-сосудистыми или эндокринными состояниями к специалисту и в SAFETY.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:72
+    quote: Курс — не медицинская и не реабилитационная услуга. Немедленно прекратите
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:79
+    quote: Всегда начинайте с техники, а не с веса. Прогрессию повышают плавно и только
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:80
+    quote: на здоровом движении. При беременности, травмах, хронической боли,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-outcome-claim
+  claim_en: The lesson's summary says that with double progression and a diary the learner moves training from just getting
+    tired to stable, safe results.
+  claim_ru: 'Итог урока: освоив двойную прогрессию и дневник, читательница переводит тренировки из режима «просто устать»
+    в режим стабильного, безопасного результата.'
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:90
+    quote: времени (ACSM, REF-001), а не рывки. Освоив двойную прогрессию и дневник,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:91
+    quote: вы переводите тренировки из режима «просто устать» в режим стабильного,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb3-l2-sources-line
+  claim_en: The lesson ends with a Sources line that lists only the codes REF-001, REF-002 and REF-003, with no titles; these
+    are the three codes the lesson text cites.
+  claim_ru: Урок заканчивается строкой «Источники» только с кодами REF-001, REF-002 и REF-003, без названий; текст урока ссылается
+    только на REF-001, 002 и 003.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:94
+    quote: '## Sources / Источники'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya/lessons/02-obem-intensivnost-progressiya/content.md:96
+    quote: '- `REF-001`, `REF-002`, `REF-003`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40

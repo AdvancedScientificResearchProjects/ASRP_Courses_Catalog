@@ -1,0 +1,613 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-m1-l2-requirements-budget-status-draft
+  claim_en: 'The lesson file is marked status: draft (active: true): it is written but not marked final.'
+  claim_ru: 'Файл урока помечен status: draft (active: true): урок написан, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-goal
+  claim_en: 'Stated goal: to learn to turn a device''s needs into numeric requirements on latency, bandwidth, reliability
+    and power, from which a technology is chosen later.'
+  claim_ru: 'Заявленная цель: научиться переводить нужды устройства в численные требования по задержке, пропускной способности,
+    надёжности и энергии, по которым позже выбирается технология.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:13
+    quote: здесь мы учимся переводить нужды устройства в численные
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-outcome-claim
+  claim_en: After the lesson the learner is said to translate device needs into four numeric requirements, understand how
+    they conflict and draw up a requirements budget.
+  claim_ru: По заявлению урока, после него ученик переводит нужды устройства в четыре численных требования, понимает их конфликты
+    и составляет бюджет требований.
+  type: teaching
+  polarity: positive
+  scope_en: Intended learning outcome only; no assessment, learner data or result is shown in the lesson.
+  scope_ru: Только намеченный результат обучения; оценок, данных учеников и результатов в уроке нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:93
+    quote: После урока ученик умеет переводить нужды устройства в четыре численных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-safety-rule
+  claim_en: 'Safety rule: measure and capture only on own equipment and network; no connection to industrial or public networks
+    without segmentation, permission and rollback; captured packets may hold secrets.'
+  claim_ru: 'Правило безопасности: измерять и снимать трафик только на своём оборудовании и в своей сети; не подключать к
+    промышленным или публичным сетям без сегментации, разрешения и отката; захваченные пакеты могут содержать секреты.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:85
+    quote: Измерения и захваты выполняйте только на собственном оборудовании и сети. Не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-practice-journal
+  claim_en: The practice is to fill a requirements-budget table (latency, throughput, reliability, power) for one real device,
+    and to note one observation, one limitation and one next question.
+  claim_ru: Практика — заполнить таблицу бюджета требований (задержка, пропускная способность, надёжность, энергия) для одного
+    реального устройства и записать наблюдение, ограничение и следующий вопрос.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:61
+    quote: Соберите **бюджет требований** для одного реального устройства (возьмите свой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-four-axes-conflict
+  claim_en: 'Teaching: the four axes conflict with each other (reliability by repeats raises latency; more throughput usually
+    raises power; a strict power budget limits speed and rate of sending).'
+  claim_ru: 'Учебное положение: четыре оси конфликтуют (надёжность повторами повышает задержку; рост пропускной способности
+    обычно повышает потребление; строгий энергобюджет ограничивает скорость и частоту).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:9
+    quote: 'Они конфликтуют между собой: усиление надёжности повторами повышает задержку,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-latency-distribution
+  claim_en: 'Teaching: state latency as a distribution, a target median plus a tail (for example p99 <= 50 ms), because tails
+    break control and watchdog timers. The 50 ms figure is an example, not a requirement.'
+  claim_ru: 'Учебное положение: задержку задают как распределение — медиана плюс хвост (например, p99 ≤ 50 мс), потому что
+    хвосты ломают управление и watchdog-таймеры. Цифра 50 мс — пример, а не требование.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:22
+    quote: Формулируйте задержку как распределение, а не одно
+    relation: supports
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:23
+    quote: 'число: целевая медиана плюс хвост (например, p99 ≤ 50 мс), потому что именно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-payload-example
+  claim_en: 'Worked example: 20 channels of 4 bytes at 10 Hz give about 6.4 kbit/s of payload without frame overhead. The
+    arithmetic is consistent (20 x 4 x 10 = 800 B/s = 6.4 kbit/s).'
+  claim_ru: 'Пример расчёта: 20 каналов по 4 байта при 10 Гц дают около 6,4 кбит/с полезных данных без накладных расходов
+    кадра. Арифметика согласуется (20 × 4 × 10 = 800 Б/с = 6,4 кбит/с).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:29
+    quote: размер каждого × частота. Например, 20 каналов по 4 байта при 10 Гц дают
+    relation: supports
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:30
+    quote: ≈ 6.4 кбит/с полезных данных без учёта накладных расходов кадра.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-cbor-saves
+  claim_en: The lesson says compact binary CBOR saves both channel and energy compared with text JSON, citing REF-003. No
+    measurement is given here (a size example is in lesson 3.2).
+  claim_ru: Урок говорит, что компактный двоичный CBOR экономит и канал, и энергию по сравнению с текстовым JSON, ссылаясь
+    на REF-003. Измерения здесь нет (пример размера — в уроке 3.2).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-003
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:32
+    quote: двоичный CBOR, REF-003) экономят и канал, и энергию по сравнению с текстовым
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-lorawan-limits
+  claim_en: The lesson says LoRaWAN limits payload size and airtime by regional rules and the Data Rate parameter, citing
+    REF-006.
+  claim_ru: Урок говорит, что LoRaWAN ограничивает размер полезной нагрузки и время в эфире региональными правилами и параметром
+    Data Rate, ссылаясь на REF-006.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-006
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:33
+    quote: LoRaWAN ограничивает размер
+    relation: supports
+  - source: cp-ref-006
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:34
+    quote: полезной нагрузки и время в эфире региональными правилами и параметром Data
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-mqtt-qos-levels
+  claim_en: The lesson says MQTT encodes delivery guarantees in three QoS levels (0, 1, 2), each a trade-off between guarantee
+    and cost, citing REF-001.
+  claim_ru: Урок говорит, что MQTT кодирует гарантии доставки тремя уровнями QoS (0, 1, 2), каждый — компромисс между гарантией
+    и стоимостью, ссылаясь на REF-001.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-001
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:40
+    quote: exactly-once. MQTT прямо кодирует это в трёх уровнях QoS — 0, 1 и 2 (REF-001),
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-low-power-design
+  claim_en: The lesson says low-power protocols (LoRaWAN, CoAP for constrained devices) are designed around rare compact messages,
+    citing REF-006 and REF-002.
+  claim_ru: Урок говорит, что low-power протоколы (LoRaWAN, CoAP для constrained-устройств) проектируются вокруг редких компактных
+    сообщений, ссылаясь на REF-006 и REF-002.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-006
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:48
+    quote: Поэтому low-power протоколы (LoRaWAN — REF-006; CoAP для constrained-устройств —
+    relation: supports
+  - source: cp-ref-006
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:49
+    quote: REF-002) спроектированы вокруг редких компактных сообщений, а не постоянного
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-wireshark-measure
+  claim_en: The lesson says actual latency and loss can be measured with a packet analyser following the Wireshark workflow
+    (REF-008), while captured payloads may hold secrets.
+  claim_ru: Урок говорит, что фактическую задержку и потери можно измерить анализатором пакетов по рабочему процессу Wireshark
+    (REF-008), а захваченные payload могут содержать секреты.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:78
+    quote: Если есть доступ к рабочему каналу, измерьте фактическую задержку и потери
+    relation: supports
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:79
+    quote: анализатором пакетов по рабочему процессу Wireshark (REF-008) — но помните, что
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m1-l2-requirements-budget-same-sensor-different-choice
+  claim_en: 'Claim: the same sensor in a drone and in a field LPWAN node leads to a different protocol choice, hence requirements
+    are fixed before technology. Stated as reasoning, without a case study.'
+  claim_ru: 'Утверждение: один и тот же датчик в дроне и в полевом LPWAN-узле ведёт к разному выбору протокола, поэтому требования
+    фиксируют до выбора технологии. Дано как рассуждение, без разбора случая.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:53
+    quote: '**Связь осей.** Эти требования образуют систему компромиссов. Один и тот же'
+    relation: supports
+  - source: b45-cp-m1-l2-requirements-budget-engineering-background-implicit
+    locator: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:56
+    quote: совершенно разному выбору протокола. Поэтому требования фиксируют до выбора
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

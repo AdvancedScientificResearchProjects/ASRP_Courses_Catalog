@@ -1,0 +1,747 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-fin-pass-goal
+  claim_en: The course states its goal as a mathematics course on Finsler geometry for the Arcanum12th platform, running from
+    Minkowski norms through geodesics and curvature to Randers/Zermelo models and applications.
+  claim_ru: 'Курс заявляет цель как математический курс по финслеровой геометрии для платформы Arcanum12th: от норм Минковского
+    через геодезические и кривизну к моделям Рандерса/Зермело и приложениям.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:9
+    quote: 'A mathematics course on Finsler geometry for the Arcanum12th platform: from Minkowski norms to geodesics, curvature,
+      Randers/Zermelo models and applications'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/course.yaml:6
+    quote: 'Курс по Finsler geometry: от норм Минковского и Finsler metric до геодезических, Chern connection, flag curvature,
+      Randers/Zermelo моделей и современных приложений.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-structure
+  claim_en: The course is laid out as five modules and ten lessons (two lessons per module) with a reference list of 18 entries,
+    in the CourseKit layout.
+  claim_ru: Курс устроен как пять модулей и десять уроков (по два урока в модуле) со списком литературы из 18 позиций, в раскладке
+    CourseKit.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:29
+    quote: 'A mathematics course in Finsler geometry in the CourseKit layout: <!--n:n_modules-->5<!--/n--> modules, <!--n:n_lessons-->10<!--/n-->
+      lessons, a reference list of <!--n:n_refs-->18<!--/n--> entries'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-draft-status
+  claim_en: The course metadata marks the course as a draft.
+  claim_ru: Метаданные курса помечают курс как черновик.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-not-synced
+  claim_en: The platform id field remote_id is empty in the course file; by the passport's own editing contract it stays empty
+    until sync or publication through the CLI, so the file shows no sign that the course has been published from this repository.
+  claim_ru: Поле remote_id платформы в файле курса пусто; по редакторскому контракту паспорта оно остаётся пустым до синхронизации
+    или публикации через CLI, поэтому файл не показывает признаков публикации курса из этого репозитория.
+  type: observation
+  polarity: negative
+  scope_en: Says nothing about whether the platform page itself has content; only that this repository holds no remote id.
+  scope_ru: Ничего не говорит о наполнении страницы платформы; лишь о том, что в репозитории нет remote id.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/course.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/README.md:162
+    quote: '`remote_id` is left empty until sync or publication through the CLI.'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/COURSE.md:24
+    quote: empty in `course.yaml`, in all
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-modules
+  claim_en: 'Five modules are described in turn: foundations (Minkowski norms, Finsler structure), geodesics and spray, connections
+    and curvature, Randers metrics with Zermelo navigation and applications, and a research workflow with computation.'
+  claim_ru: 'Описаны пять модулей: основы (нормы Минковского, структура Финслера), геодезические и спрей, связности и кривизна,
+    метрики Рандерса с навигацией Зермело и приложения, исследовательский процесс с вычислениями.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:21
+    quote: Tangent bundle, Minkowski norm, Finsler structure, regularity, reversibility and relation to Riemannian geometry.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:31
+    quote: Energy/length functionals, geodesic equation, spray coefficients, exponential map and first computations.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:41
+    quote: Chern/Rund connection, Cartan tensor, Berwald/Landsberg quantities, flag curvature and Ricci curvature.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:51
+    quote: Randers metrics, navigation data, anisotropic media, optimal paths, optical geometry and physics boundaries.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:61
+    quote: Reading papers, reproducing examples, symbolic/numeric workflows and final research map.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-lesson-sections
+  claim_en: Every lesson text has the same five sections (what it is and why, walkthrough, practice, safety, summary); the
+    passport says it checked all ten files.
+  claim_ru: У каждого урока одинаковые пять разделов (что это и зачем, разбор, практика, безопасность, итог); паспорт сообщает,
+    что проверил все десять файлов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:106
+    quote: Every lesson `content.md` has the same five sections
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-final-project
+  claim_en: The last lesson asks learners to build and document a computational notebook with a metric, geodesics, curvature
+    vocabulary and source-backed claims.
+  claim_ru: Последний урок просит учащихся построить и задокументировать вычислительный блокнот с метрикой, геодезическими,
+    словарём кривизны и подкреплёнными источниками утверждениями.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:67
+    quote: Build and document a metric, geodesics, curvature vocabulary and source-backed claims.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-limits-of-claims
+  claim_en: 'Lesson 4.2 is titled and described as teaching the limits of claims: physics, optics and relativity-inspired
+    models and how not to overclaim them.'
+  claim_ru: 'Урок 4.2 назван и описан как урок о границах утверждений: физика, оптика и модели, вдохновлённые теорией относительности,
+    и как не преувеличивать их.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/MODULES.md:57
+    quote: Physics, optics, relativity-inspired models and how not to overclaim them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-audience-unstated
+  claim_en: Audience, level and prerequisites are not stated, and no individual lesson authors are named; the repository lists
+    audience and prerequisites as open questions.
+  claim_ru: Аудитория, уровень и предварительные знания не указаны, отдельные авторы уроков не названы; репозиторий называет
+    аудиторию и пререквизиты открытыми вопросами.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:31
+    quote: 'Audience, level and prerequisites: the repository does not state them and lists two of them as open questions.'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/guide/COURSE.md:39
+    quote: the repository names no individual lesson authors
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-claim-boundary
+  claim_en: 'The course sets its own claim boundary: the main risk is inaccurate claims, not physical safety.'
+  claim_ru: 'Курс сам задаёт границу утверждений: главный риск это неточные утверждения, а не физическая безопасность.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:30
+    quote: This is a mathematics course. The main risk is not physical safety but inaccurate claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-no-effect-claims
+  claim_en: The course states a mathematics-only claim boundary that explicitly rules out implying unsupported physics, cosmology,
+    consciousness or metaphysics; no effect on health, abilities or results is claimed anywhere in these files.
+  claim_ru: Курс задаёт границу только математики, прямо исключающую намёки на неподтверждённую физику, космологию, сознание
+    или метафизику; ни в одном из этих файлов не заявлено влияния на здоровье, способности или результаты.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The statement about absence covers only the files of this batch.
+  scope_ru: Утверждение об отсутствии относится только к файлам этой партии.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:112
+    quote: using Finsler geometry to imply unsupported physics, cosmology, consciousness or metaphysical claims.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-authorship-line
+  claim_en: The repository names no individual lesson authors; a single metadata line credits the course as created and architected
+    for ASRP by the company founder (name not reproduced here).
+  claim_ru: Репозиторий не называет отдельных авторов уроков; одна строка метаданных указывает, что курс создан и спроектирован
+    для ASRP основателем компании (имя здесь не приводится).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/guide/COURSE.md:43
+    quote: Created and architected for ASRP by
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-language
+  claim_en: The default language is Russian; lesson text is Russian with English terms, and the passport gives titles in English
+    translation.
+  claim_ru: Язык по умолчанию русский; тексты уроков русские с английскими терминами, а паспорт даёт названия в английском
+    переводе.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:33
+    quote: '`default_language: ru`; lesson text is Russian with English terms.'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/arcanum.yaml:3
+    quote: 'default_language: ru'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-visibility
+  claim_en: The passport records the course repository as private on GitHub, checked on 2026-11-20.
+  claim_ru: Паспорт фиксирует репозиторий курса как приватный на GitHub, проверено 2026-11-20.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:32
+    quote: on GitHub (checked 2026-11-20)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-platform-sync-mode
+  claim_en: The platform configuration declares a non-destructive sync mode.
+  claim_ru: Конфигурация платформы объявляет неразрушающий режим синхронизации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/arcanum.yaml:7
+    quote: 'mode: non-destructive'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-no-showcase-claim
+  claim_en: The passport says everything in it is taken from repository files and that it makes no claim of its own.
+  claim_ru: Паспорт сообщает, что всё в нём взято из файлов репозитория и что он не делает собственных утверждений.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:25
+    quote: Nothing here is a claim of the showcase itself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51
+- id: f-fin-pass-reference-types
+  claim_en: 'The passport counts the reference list by the repository''s own type labels: textbooks, papers, reference articles,
+    monographs, preprints, survey chapters and others.'
+  claim_ru: 'Паспорт считает список литературы по собственным меткам типов репозитория: учебники, статьи, справочные статьи,
+    монографии, препринты, обзорные главы и другое.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/README.md:118
+    quote: 'types as the file labels them: 3 textbook, 3 peer_reviewed_paper, 3 reference_article, 2 monograph, 2 preprint,
+      2 survey_chapter, 1 survey, 1 survey_preprint, 1 edited_volume'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b51v
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b51

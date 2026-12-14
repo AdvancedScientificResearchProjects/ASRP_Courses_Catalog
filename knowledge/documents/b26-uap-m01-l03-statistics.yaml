@@ -1,0 +1,125 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-uap-m01-l03-statistics-of-not-knowing
+  path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/03-statistics-of-not-knowing/content.md
+  author_en: null
+  series:
+    id: uap-reverse-engineering-m01
+    part: 3
+    of: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP course, module 01, lesson 03: Statistics of not-knowing (with lesson.yaml)'
+  title_ru: 'Курс UAP, модуль 01, урок 03: статистика незнания (вместе с lesson.yaml)'
+  genre: course-fragment
+  topic: uap-reverse-engineering-course
+  thesis_en: A chance baseline is a distribution, a null result is reported as a bound together with a power statement, an
+    underpowered null is inconclusive not negative, and base rates and multiple comparisons must be stated before any UAP
+    anomaly is called surprising.
+  thesis_ru: Базовая линия случайности - распределение, нулевой результат сообщается как граница вместе с мощностью, маломощный
+    нуль неубедителен, а не отрицателен, а базовые частоты и множественные сравнения нужно назвать до того, как аномалия UAP
+    будет признана неожиданной.
+  rests_on:
+  - finding: f-uap-l03-baseline-binomial
+    relation: supports
+  - finding: f-uap-l03-null-as-bound
+    relation: supports
+  - finding: f-uap-l03-underpowered-null-inconclusive
+    relation: supports
+  - finding: f-uap-l03-nine-of-25-worked-example
+    relation: supports
+  - finding: f-uap-l03-base-rates-posterior
+    relation: supports
+  - finding: f-uap-l03-forking-paths
+    relation: supports
+  - finding: f-uap-l03-prereg-rule
+    relation: supports
+  - finding: f-uap-l03-contested-10-hits
+    relation: supports
+  - finding: f-uap-l03-upper-bound-k7-inconsistent
+    relation: qualifies
+  source_base_en: 'A course-written statistics lesson. The methods (binomial baseline, Clopper-Pearson bound, MDE, Bonferroni,
+    Bayes, regression to the mean) are standard and named without references. Named sources are short: REF-NASA 2023, the
+    ASRP extrasensory Zener protocol, an ICAO/Flightradar24 aircraft figure, and the course evidence-policy section 4.8. The
+    worked UAP examples are hypothetical setups, not shown data, and the lesson says so by its own conclusion that "9 of 25"
+    is not evidence. Its arithmetic is largely right on re-computation (0.047, 0.017, 0.46, 0.54, 43 percent), but it gives
+    conflicting values in places (0.46 versus 0.41, 0.54 versus 0.50, 9/25 versus 10/25). It claims no health or ability effects.
+    Metadata marks it draft with the critic pending.'
+  source_base_ru: 'Статистический урок, написанный самим курсом. Методы (биномиальная базовая линия, граница Клоппера-Пирсона,
+    MDE, Бонферрони, Байес, регрессия к среднему) стандартны и названы без ссылок. Названы коротко: REF-NASA 2023, протокол
+    Zener курса extrasensory, цифра ICAO/Flightradar24 о самолётах и раздел 4.8 политики доказательности курса. Разобранные
+    примеры UAP - гипотетические постановки, а не показанные данные; сам урок заключает, что «9 из 25» ничего не доказывает.
+    Арифметика при пересчёте в основном верна (0,047; 0,017; 0,46; 0,54; 43 %), но местами значения расходятся (0,46 и 0,41;
+    0,54 и 0,50; 9/25 и 10/25). Эффектов для здоровья и способностей не заявляет. В метаданных draft, критик не отработал.'
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules
+    relation: continues
+    note_en: Lesson 03 builds on the grades, kill conditions and independence rule of lesson 02 (the text says L01-L02 are
+      prior knowledge).
+    note_ru: Урок 03 опирается на градации, критерии опровержения и независимость урока 02 (в тексте L01-L02 названы предварительными
+      знаниями).
+    evidence: 'thematic (evidence line outside both records: content.md:15)'
+  links_research:
+  - target: research-hub:c-percipient-sessions-lack-blinding-and-baseline
+    relation: same_topic
+    strength: thematic
+    note_en: The lesson teaches that a chance baseline and a distribution must be computed before reading a hit count; the
+      hub claim records that the ECP percipient sessions have no chance baseline. The lesson retells no study and does not
+      mention ECP.
+    note_ru: Урок учит считать базовую линию и распределение до чтения числа попаданий; заявление хаба фиксирует, что у сессий
+      ECP нет базовой линии. Урок исследований не пересказывает и ECP не упоминает.
+    finding: f-uap-l03-baseline-binomial
+  - target: research-hub:c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects
+    relation: same_topic
+    strength: thematic
+    note_en: The lesson rule that an underpowered null is inconclusive is the principle behind the hub claim that ASRP pilot
+      samples are too small to detect hypothesised effects.
+    note_ru: Правило урока о неубедительности маломощного нуля - принцип заявления хаба о слишком малых выборках пилотов ASRP.
+    finding: f-uap-l03-underpowered-null-inconclusive
+  - target: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    relation: same_topic
+    strength: thematic
+    note_en: The lesson teaches multiple-comparison correction and says p of about 0.05 from many tries is expected noise;
+      the hub claim says nominal p-values in ASRP pilots are uncorrected or descriptive.
+    note_ru: 'Урок учит поправке на множественные сравнения и говорит, что p ≈ 0,05 при многих попытках - ожидаемый шум; заявление
+      хаба: номинальные p в пилотах ASRP не скорректированы или описательны.'
+    finding: f-uap-l03-forking-paths
+  - target: research-hub:c-no-preregistration-or-ethics
+    relation: same_topic
+    strength: thematic
+    note_en: The lesson sets a pre-registration rule and an ethics rule for human subjects; the hub claim records that the
+      programme experiments lack both.
+    note_ru: Урок задаёт правило предрегистрации и этики; заявление хаба фиксирует их отсутствие в экспериментах программы.
+    finding: f-uap-l03-prereg-rule
+  links_other_hubs:
+  - target: 'course: uap-reverse-engineering (module 01, lessons 02 and 04)'
+    relation: part_of
+    note_en: Navigation to L02 (previous) and L04 safety, legal and export control (next); L04 is not part of this batch.
+    note_ru: Навигация на L02 и L04 (безопасность, право, экспорт); L04 вне этой партии.
+  - target: 'course: extrasensory (Zener protocol)'
+    relation: mentions
+    note_en: The lesson upgrades the Zener protocol of the extrasensory course with the arithmetic.
+    note_ru: Урок усиливает протокол Zener курса extrasensory арифметикой.
+  open_questions_en:
+  - Which value is right for 7 hits of 25 (0.46 or 0.41), for 9 hits (0.54 or 0.50) and for the MDE at n = 25? A human or
+    later run should fix or annotate.
+  - What does the REF-NASA 2023 citation refer to exactly, and does it say data quality is the deficit?
+  - Is the Flightradar24 figure a grade-A statistic as labelled?
+  - Lesson 03 states no price and no student data; the metadata status is draft.
+  open_questions_ru:
+  - Какое значение верно для 7 попаданий из 25 (0,46 или 0,41), для 9 (0,54 или 0,50) и для MDE при n = 25? Нужны человек
+    или следующий прогон.
+  - На что именно ссылается REF-NASA 2023 и говорит ли он, что дефицит - качество данных?
+  - Является ли цифра Flightradar24 статистикой класса A, как помечено?
+  - Урок 03 цен и данных студентов не содержит; статус в метаданных draft.
+  origin: agent:2026-12-13:run-courses-hub-b26
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie
+      -> courses/uap-reverse-engineering/modules (the document record that holds this file). [assemble-hub] links_internal
+      evidence ''content.md:15'' lies outside this and the linked record; kept as text under thematic. [assemble-hub] links_other_hubs
+      relation ''continues'' -> ''mentions'' (closed list) for ''course: extrasensory (Zener protocol)''.'

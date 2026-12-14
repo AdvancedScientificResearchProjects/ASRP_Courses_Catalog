@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-copyright-audit
+  path: docs/reviews/2026-09-07-copyright-audit.md
+  title_en: Copyright audit of the 15 course repositories
+  title_ru: Копирайт-аудит 15 репозиториев курсов
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: 'A mechanical audit of 15 course repositories finds that the hub cannot be published whole: three repositories
+    hold about 103 copyrighted files (about 470.8 MB), twelve are clean and all are private today. The audit gives remediation
+    levels and says no tool currently prevents a leak, and it says its own scale remarks are not a legal opinion.'
+  thesis_ru: 'Механический аудит 15 репозиториев курсов находит, что хаб нельзя публиковать целиком: в трёх репозиториях около
+    103 копирайтных файлов (около 470.8 МБ), двенадцать чисты, сегодня все приватные. Аудит даёт уровни очистки и говорит,
+    что ни один инструмент сейчас не предотвращает утечку; свои оценки масштаба он не выдаёт за юридическое заключение.'
+  rests_on:
+  - finding: f-cpaudit-verdict
+    relation: supports
+  - finding: f-cpaudit-three-blockers
+    relation: supports
+  - finding: f-cpaudit-totals
+    relation: supports
+  - finding: f-cpaudit-private-visibility
+    relation: qualifies
+  - finding: f-cpaudit-scale-caveat
+    relation: qualifies
+  - finding: f-cpaudit-not-legal-opinion
+    relation: qualifies
+  - finding: f-cpaudit-thirteen-vs-twelve
+    relation: undermines
+  source_base_en: The author's own mechanical inspection of the repositories (git, LFS, gitignore, folder and history search,
+    gh visibility) at the date 2026-09-07; counts reproduce with the repositories but no script output is stored. It leans
+    on repository READMEs, a source catalogue and one statute by name, and states that PDF contents were never opened. It
+    names the lucid-dreams papers only by file and venue and retells no result, so there is no research link. No claim about
+    health, abilities or results, no prices, no personal data of private persons.
+  source_base_ru: Собственная механическая проверка репозиториев (git, LFS, gitignore, поиск папок и истории, видимость через
+    gh) на дату 2026-09-07; числа воспроизводимы при наличии репозиториев, но вывода скриптов нет. Опирается на README репозиториев,
+    каталог источников и один закон по названию, прямо говорит, что содержимое PDF не открывалось. Статьи lucid-dreams названы
+    только файлом и журналом, результаты не пересказаны, поэтому связи с исследованиями нет. Утверждений о здоровье, способностях
+    или результатах нет, цен и персональных данных частных лиц нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/reviews/2026-09-07-context-upload-research.md
+    relation: related
+    note_en: Same date and review series; its PDF-size finding points to this audit's copyright conclusion.
+    note_ru: Та же дата и серия обзоров; его вывод о размере PDF отсылает к копирайтному выводу этого аудита.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: extrasensory'
+    relation: mentions
+    note_en: 'Blocks publication: 78 copyrighted PDFs, six private-only folders, history exposure.'
+    note_ru: 'Блокирует публикацию: 78 копирайтных PDF, шесть каталогов private-only, следы в истории.'
+  - target: 'course: lucid-dreams'
+    relation: mentions
+    note_en: 'Blocks publication: 24 journal PDFs without any protection.'
+    note_ru: 'Блокирует публикацию: 24 журнальных PDF без защиты.'
+  - target: 'course: uap-reverse-engineering'
+    relation: mentions
+    note_en: One third-party talk PDF without a reprint licence.
+    note_ru: Один PDF стороннего доклада без лицензии на переиздание.
+  open_questions_en:
+  - Are the repositories still PRIVATE, and were any remediation levels carried out since 2026-09-07?
+  - Which of the 63 open-paper PDFs in extrasensory are lawful to publish? A lawyer is needed, as the audit itself says.
+  - The text says "thirteen of fifteen" clean in one place and "twelve" in another; the table gives twelve.
+  open_questions_ru:
+  - Остаются ли репозитории PRIVATE и выполнялись ли уровни очистки после 2026-09-07?
+  - Какие из 63 PDF открытых papers в extrasensory можно публиковать законно? Нужен юрист, как говорит сам аудит.
+  - В одном месте текста «тринадцать из пятнадцати» чистых, в другом «двенадцать»; таблица даёт двенадцать.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09

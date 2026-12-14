@@ -1,0 +1,118 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b11
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/guide/MODULES.md
+  sha256: 222fc7b21f38f4297746cd35016c2a1c49cd5fb52dd0e18317133a87f538c2f3
+- path: courses/extrasensory/guide/OPEN.md
+  sha256: 7821f74b3e50e7d365ee1e673cc35dd1f4a089565b7119696f3e06bf4360b7b2
+- path: courses/extrasensory/guide/SAFETY.md
+  sha256: a78326b9adeb16e4b2e6151c411a91cbcc573e9311e119b538b4f6405fdc02ab
+- path: courses/extrasensory/guide/README.md
+  sha256: c5b9da06eb7339d427b157123495e2dec5a7bc2f7fa95b98f01b0758bdf3400f
+- path: courses/extrasensory/guide/SOURCES.md
+  sha256: d2ea44bed0a23fb761a95dc7043533a251fd62396ae49fa7147e34dd29535f90
+- path: courses/extrasensory/knowledge/ANALYSIS.md
+  sha256: 88e155649792107b087d516ef0009be67d06d2e73b0a56183efa3fdcee64a4b4
+outputs:
+- path: knowledge/findings/b11-extrasensory-guide-modules.yaml
+  sha256: null
+- path: knowledge/findings/b11-extrasensory-guide-open.yaml
+  sha256: null
+- path: knowledge/findings/b11-extrasensory-guide-safety.yaml
+  sha256: null
+- path: knowledge/findings/b11-extrasensory-guide-showcase.yaml
+  sha256: null
+- path: knowledge/findings/b11-extrasensory-guide-sources.yaml
+  sha256: null
+- path: knowledge/findings/b11-extrasensory-knowledge-analysis.yaml
+  sha256: null
+counts:
+  findings_checked: 75
+  passed: 72
+  failed: 3
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/guide/MODULES.md
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'All 17 pass. Lesson counts (2,4,4,5,3,3,3,12,4 = 40) and 9 modules recomputed from the table. Module 08 bare
+    title ''Lecture 8'' confirmed (line 64). Absence of any draft/ready marker confirmed by reading the page. Strength recorded:
+    the page labels its translations and says titles come from yaml. Quotes verbatim (quote_check mechanical 0 errors). Own-text
+    passes set proven (the document says this); study-text passes stay stated. No personal data, prices or student data recorded.'
+  notes_ru: Цитаты дословны; проверено 17 findings, прошли 17, не прошли 0. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+- path: courses/extrasensory/guide/OPEN.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'All 10 pass. Mermaid count recomputed from line 20: 15 locations. Document lists its own inconsistencies without
+    fixing them and names what it did not verify (lines 11, 22, 23). Quotes verbatim (quote_check mechanical 0 errors). Own-text
+    passes set proven (the document says this); study-text passes stay stated. No personal data, prices or student data recorded.'
+  notes_ru: Цитаты дословны; проверено 10 findings, прошли 10, не прошли 0. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+- path: courses/extrasensory/guide/SAFETY.md
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: All 9 pass. Memo text quoted on the page matches the first lines of knowledge/practices/SAFETY-altered-states.md.
+    The page states the course does not promise safety and gives no medical promises (lines 25, 48); this is a careful statement,
+    recorded as such. Quotes verbatim (quote_check mechanical 0 errors). Own-text passes set proven (the document says this);
+    study-text passes stay stated. No personal data, prices or student data recorded.
+  notes_ru: Цитаты дословны; проверено 9 findings, прошли 9, не прошли 0. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+- path: courses/extrasensory/guide/README.md
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: All 6 pass. Eight pages counted in the index table; no-loss claims are the page's own statements, not re-run here
+    (tools/verify_no_loss.py not executed). Quotes verbatim (quote_check mechanical 0 errors). Own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded.
+  notes_ru: Цитаты дословны; проверено 6 findings, прошли 6, не прошли 0. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+- path: courses/extrasensory/guide/SOURCES.md
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  failed_ids:
+  - f-extsrc-biofield-area
+  promoted_core: 0
+  notes_en: 'Failed: f-extsrc-biofield-area adds ''closest to health claims'', not in the text. The 160-row registry (161
+    lines incl. header) was spot-confirmed; status and tier counts are quoted as printed, not recounted. The page says it
+    does not evaluate sources (line 11). Quotes verbatim (quote_check mechanical 0 errors). Own-text passes set proven (the
+    document says this); study-text passes stay stated. No personal data, prices or student data recorded.'
+  notes_ru: Цитаты дословны; проверено 8 findings, прошли 7, не прошли 1. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+- path: courses/extrasensory/knowledge/ANALYSIS.md
+  findings_checked: 25
+  passed: 23
+  failed: 2
+  failed_ids:
+  - f-extana-mass-influence
+  - f-extana-scanning-practice
+  promoted_core: 0
+  notes_en: 'Failed: f-extana-mass-influence adds an era (''1980s-90s'') absent from the text; f-extana-scanning-practice
+    says ''drain energy'', which the line does not state. Note: f-extana-death-thoughts means the lecture titled ''Касты IV''
+    (the summary there is about the third caste), wording in the claim is ambiguous but literally right. Writer sources with
+    attribution named/probable were not opened (lecture videos, transcripts, Savelyev/Chizhevsky works). Names of the course
+    author and a co-lecturer appear in ANALYSIS.md but were not recorded in findings; two public figures named in line 96
+    are quoted as public persons. The analysis states its own limits well (author_model labels, no-proof rule, lines 25 and
+    169-171). Quotes verbatim (quote_check mechanical 0 errors). Own-text passes set proven (the document says this); study-text
+    passes stay stated. No personal data, prices or student data recorded.'
+  notes_ru: Цитаты дословны; проверено 25 findings, прошли 23, не прошли 2. Findings с basis own-text получили proven (документ
+    так говорит), study-text остаются stated. Персональных данных, цен и данных студентов нет. Детали на английском.
+notes: Strict default-reject semantic verifier; not the writer of the records.

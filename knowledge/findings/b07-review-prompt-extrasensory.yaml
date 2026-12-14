@@ -1,0 +1,797 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-rp-extra-prompt-nature
+  claim_en: 'The file is a prompt for an external auditor of the extrasensory course: it asks for a deep review with verifiable
+    findings and ready-to-use artefacts, and tells the auditor not to create or change files.'
+  claim_ru: 'Файл — промпт для внешнего аудитора курса по экстрасенсорике: просит глубокий разбор с проверяемыми находками
+    и готовыми к применению артефактами и велит не создавать и не менять файлы.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:3
+    quote: 'Роль: внешний рецензент-аудитор учебного курса. Задача — не поверхностная критика,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:89
+    quote: Файлы не создавай и не меняй, верни отчёт текстом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-course-size
+  claim_en: 'The prompt states the scale of the course: 24 lessons, 7 modules, 8 research areas and a transcripts folder.'
+  claim_ru: 'Промпт называет масштаб курса: 24 урока, 7 модулей, 8 областей исследований и папка транскриптов.'
+  type: observation
+  polarity: positive
+  scope_en: As counted by the prompt; a later checkout holds more lesson.yaml files than 24 (writer's spot check), so the
+    state may have moved.
+  scope_ru: Как посчитано в промпте; в более поздней копии файлов lesson.yaml больше 24 (выборочная проверка автора записи),
+    так что состояние могло измениться.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:12
+    quote: 1. Все 24 `modules/**/lessons/**/content.md` — каждый от начала до конца.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:13
+    quote: 2. `course.yaml`, `arcanum.yaml`, все 7 `module.yaml`, все 24 `lesson.yaml`.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:21
+    quote: 5. `knowledge/research/catalog/sources.tsv` целиком + `notes/consolidation.md`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-evidence-frame-named
+  claim_en: 'The prompt shows that the course carries an evidence frame: an evidence ladder, a claims table with CLAIM-NNN
+    identifiers and a rule that a level-4 claim needs a paired critical source, a glossary of forbidden confusions, and a
+    safety note on altered states.'
+  claim_ru: 'Промпт показывает, что у курса есть рамка доказательности: лестница доказательств, таблица утверждений с идентификаторами
+    CLAIM-NNN и правило, что утверждение уровня 4 требует парного критического источника, глоссарий запрещённых смешений и
+    заметка о безопасности изменённых состояний.'
+  type: observation
+  polarity: positive
+  scope_en: The prompt names these files; their content was not read in this batch.
+  scope_ru: Промпт называет эти файлы; их содержимое в этом батче не читалось.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:14
+    quote: 3. `knowledge/evidence-ladder.md`, `knowledge/claims/claims.tsv`,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:15
+    quote: '`knowledge/glossary/forbidden-confusions.md`, `knowledge/glossary/concepts.tsv`,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:17
+    quote: '`knowledge/practices/SAFETY-altered-states.md`, `knowledge/COURSE_STRUCTURE.md`,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:46
+    quote: уроке, (б) в разрешённой формулировке, (в) для уровня 4 имеет парный критический
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-verify-system-voice-claims
+  claim_en: The prompt asks the auditor to list every empirical claim about the body, brain, physics or history that the lessons
+    make in the voice of the system rather than as 'tradition holds', and to rate each as correct, imprecise, wrong or unverifiable.
+  claim_ru: Промпт просит аудитора выписать каждое эмпирическое утверждение о теле, мозге, физике или истории, поданное в
+    голосе системы, а не как «в традиции считается», и оценить его как верное, неточное, неверное или непроверяемое.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:32
+    quote: физике или истории, поданное в «голосе системы» (не как «в традиции считается»).
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:33
+    quote: 'Для каждого — таблица: `урок | цитата | слой по claims.tsv | вердикт (верно /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-areas-of-concern
+  claim_en: 'The prompt names areas where it expects empirical claims to need special attention: neuro-claims, stress physiology,
+    heat transfer, DNA and genetics, tetrachromacy and the ''10 percent of the brain'' idea; it does not state that the course
+    makes false claims there.'
+  claim_ru: 'Промпт называет области, где, по его ожиданию, эмпирические утверждения требуют особого внимания: нейроутверждения,
+    физиология стресса, теплопередача, ДНК и генетика, тетрахроматия и идея «10 % мозга»; что курс делает там ложные утверждения,
+    он не заявляет.'
+  type: hypothesis
+  polarity: positive
+  scope_en: A request to check, not a result; the lessons were not opened.
+  scope_ru: Просьба проверить, а не результат; уроки не открывались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:36
+    quote: неточно / неверно / непроверяемо) | что известно в литературе | предлагаемая
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:37
+    quote: 'переформулировка`. Особое внимание: нейроутверждения, физиология стресса,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:38
+    quote: теплопередача, ДНК/генетика, тетрахроматия, «10 % мозга».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-lesson-vs-transcript
+  claim_en: The prompt asks the auditor to compare five lessons with the transcripts they cite, to find what was added beyond
+    the author's words, what was cut, and where an interpretation is passed off as a quotation, with timestamps.
+  claim_ru: 'Промпт просит аудитора сверить пять уроков с цитируемыми ими транскриптами: что добавлено сверх слов автора,
+    что вырезано и где интерпретация выдана за цитату, с таймингами.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:39
+    quote: '### B. Сверка урок ↔ источник'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:41
+    quote: что добавлено сверх сказанного автором, что вырезано, где интерпретация выдана
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-claim-id-audit
+  claim_en: The prompt asks the auditor to check that every CLAIM-NNN is used in a lesson, in the permitted wording, and for
+    level 4 has a paired critical source, and to find lesson statements that should have received a claim identifier but did
+    not.
+  claim_ru: Промпт просит аудитора проверить, что каждый CLAIM-NNN используется в уроке, в разрешённой формулировке, а для
+    уровня 4 имеет парный критический источник, и найти утверждения уроков, которым следовало присвоить идентификатор, но
+    не присвоено.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:44
+    quote: '### C. Аудит evidence-рамки на самосогласованность'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:48
+    quote: источник. Найди утверждения в уроках, которые **должны** были получить CLAIM-ID,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-chance-level-normal
+  claim_en: The prompt asks for a full blind-testing protocol for module 5 (number of objects, randomisation, what is fixed
+    before unblinding, chance expectation, number of sessions) and says a result at chance level must be treated as a normal
+    outcome, not a failure.
+  claim_ru: Промпт просит полный протокол слепой проверки для модуля 5 (число объектов, рандомизация, что фиксируется до вскрытия,
+    ожидание по случайности, число сессий) и говорит, что результат на уровне случайности должен быть нормальным исходом,
+    а не провалом.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A requirement placed on the deliverable; whether the course itself says this is not shown here.
+  scope_ru: Требование к результату; говорит ли это сам курс, здесь не показано.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:60
+    quote: '3. **Полный протокол слепой проверки** для M5: число объектов, рандомизация,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:65
+    quote: что делать с результатом «на уровне случайности» (это должен быть нормальный,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:66
+    quote: а не провальный исход).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-missing-lesson-mechanisms
+  claim_en: 'The prompt names a missing lesson, ''Why you will feel something in any case'', and lists the mechanisms it should
+    cover: the ideomotor effect, expectation effect, interoception, sensory leakage, the Barnum effect and confirmation bias,
+    with 6 to 10 sources.'
+  claim_ru: 'Промпт называет недостающий урок «Почему вы что-то почувствуете в любом случае» и перечисляет механизмы, которые
+    он должен охватить: идеомоторика, эффект ожидания, интероцепция, сенсорная утечка, эффект Барнума, подтверждающее смещение,
+    с 6-10 источниками.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: extrasensory-prompt-literature-implicit
+    locator: docs/review-prompts/extrasensory.md:67
+    quote: '4. **Черновик недостающего урока** «Почему вы что-то почувствуете в любом случае»:'
+    relation: supports
+  - source: extrasensory-prompt-literature-implicit
+    locator: docs/review-prompts/extrasensory.md:68
+    quote: структура, ключевые механизмы (идеомоторика, эффект ожидания, интероцепция,
+    relation: supports
+  - source: extrasensory-prompt-literature-implicit
+    locator: docs/review-prompts/extrasensory.md:69
+    quote: сенсорная утечка, эффект Барнума, подтверждающее смещение), упражнения на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-benchmark-calling-bs
+  claim_en: 'The prompt names academically respectable courses on perception and attention, history of science and pseudoscience,
+    and critical thinking (for example the format of ''Calling Bullshit'': claim, why it persuades, how to check) as a benchmark
+    for the course.'
+  claim_ru: 'Промпт называет академически респектабельные курсы по восприятию и вниманию, истории науки и псевдонауки и критическому
+    мышлению (например, формат «Calling Bullshit»: утверждение, почему убеждает, как проверить) как эталон для курса.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: calling-bullshit-course-named
+    locator: docs/review-prompts/extrasensory.md:50
+    quote: '### D. Внешний бенчмарк'
+    relation: supports
+  - source: calling-bullshit-course-named
+    locator: docs/review-prompts/extrasensory.md:52
+    quote: психология восприятия и внимания, история науки и псевдонауки, курсы по
+    relation: supports
+  - source: calling-bullshit-course-named
+    locator: docs/review-prompts/extrasensory.md:53
+    quote: критическому мышлению (например, формат «Calling Bullshit» — структура «claim →
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-epistemic-positioning
+  claim_en: The prompt asks the auditor for a separate section on the epistemic status of the course and three positioning
+    scenarios with conditions of honesty for each, which treats the course's positioning as an open question.
+  claim_ru: Промпт просит аудитора об отдельном разделе об эпистемическом статусе курса и трёх сценариях позиционирования
+    с условиями честности для каждого, то есть считает позиционирование курса открытым вопросом.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:85
+    quote: severity (критично / важно / стоит поправить), почему это проблема, конкретная
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:86
+    quote: рекомендация. Отдельный раздел — сильные стороны, которые нельзя потерять при
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:87
+    quote: исправлениях. Отдельный раздел — эпистемический статус и три сценария
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-assessment-and-checklist
+  claim_en: The prompt asks for a ready assessment file for one module (3 to 5 observable pass criteria with a rubric), a
+    one-page checklist for lesson authors before setting status review, and three rewritten fragments that keep the authorial
+    voice and teaching purpose.
+  claim_ru: Промпт просит готовый файл оценивания для одного модуля (3-5 наблюдаемых критериев зачёта с рубрикой), одностраничный
+    чек-лист автора урока перед статусом review и три переписанных фрагмента с сохранением авторского голоса и педагогической
+    цели.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:59
+    quote: '2. **Готовый `assessment.md`** для одного модуля на выбор: 3–5 наблюдаемых'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:71
+    quote: '5. **Три переписанных фрагмента**: покажи «было → стало» для трёх худших мест из'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:73
+    quote: 6. **Чек-лист автора урока** (одна страница) — что проверить перед тем, как
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-repo-weight
+  claim_en: The prompt states that the repository carries heavy material (a private-only folder, copyrighted PDFs) and asks
+    for a plan to shrink it with LFS, external storage and the risks of rewriting history, since the repository is a submodule.
+  claim_ru: Промпт утверждает, что репозиторий содержит тяжёлые материалы (папка private-only, PDF под копирайтом), и просит
+    план сокращения через LFS, внешнее хранилище и риски переписывания истории, так как репозиторий — субмодуль.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:73
+    quote: 6. **Чек-лист автора урока** (одна страница) — что проверить перед тем, как
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:75
+    quote: что удалить, что в LFS, что во внешнее хранилище, что делать с `private-only/`
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:76
+    quote: и копирайтными PDF, какие риски при переписывании истории (репо — submodule).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-linter-blind-spot
+  claim_en: The prompt states that the course's kb_lint.py linter does not see the modules/ folder, and asks the auditor to
+    read and run it and to propose new checks covering lessons.
+  claim_ru: Промпт утверждает, что линтер курса kb_lint.py не видит папку modules/, и просит аудитора прочитать и запустить
+    его и предложить новые проверки, охватывающие уроки.
+  type: claim-check
+  polarity: positive
+  scope_en: 'Not verified: the linter was not run.'
+  scope_ru: 'Не проверено: линтер не запускался.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:24
+    quote: 7. `knowledge/tools/kb_lint.py` — прочитать код и **запустить**.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:78
+    quote: '8. **Расширение `kb_lint.py`**: список конкретных новых проверок с псевдокодом'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:79
+    quote: или кодом, покрывающих `modules/` (сейчас линтер их не видит).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-coverage-manifest
+  claim_en: The prompt requires a coverage manifest at the start of the report, and reading in full, not skimming; a report
+    without the manifest is not accepted.
+  claim_ru: Промпт требует манифест покрытия в начале отчёта и чтение целиком, а не пролистывание; отчёт без манифеста не
+    принимается.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:10
+    quote: 'Ты обязан **прочитать целиком**, а не пролистать:'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:26
+    quote: 'В начале отчёта дай **манифест покрытия**: таблица «файл → прочитан полностью /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-extra-no-effect-claims-in-prompt
+  claim_en: The prompt itself does not claim that the course produces extrasensory abilities or health effects; it asks for
+    a critical audit of the lessons' factual claims and of the evidence frame. What the lessons claim is not recorded in this
+    document.
+  claim_ru: Сам промпт не утверждает, что курс даёт экстрасенсорные способности или оздоровительные эффекты; он просит критического
+    аудита фактических утверждений уроков и рамки доказательности. Что утверждают уроки, в этом документе не записано.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:3
+    quote: 'Роль: внешний рецензент-аудитор учебного курса. Задача — не поверхностная критика,'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/extrasensory.md:4
+    quote: а глубокий разбор с проверяемыми находками и готовыми к применению артефактами.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

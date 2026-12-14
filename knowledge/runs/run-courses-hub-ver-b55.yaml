@@ -1,0 +1,72 @@
+run_id: run-courses-hub-ver-b55
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/lucid-dreams/modules/01-vvedenie-i-bezopasnost
+  findings_checked: 30
+  passed: 29
+  failed: 1
+  promoted_core: 10
+  failed_ids:
+  - b55m1-practice-lesson1
+- path: courses/lucid-dreams/modules/02-bazovye-navyki-osoznaniya
+  findings_checked: 28
+  passed: 27
+  failed: 1
+  promoted_core: 10
+  failed_ids:
+  - b55m2-hold-the-dream
+- path: courses/lucid-dreams/modules/03-vhod-v-osoznannyy-son
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  promoted_core: 10
+  failed_ids:
+  - b55m3-gaze-cycle
+- path: courses/lucid-dreams/modules/04-integratsiya-i-praktika
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  promoted_core: 10
+notes: 'Batch b55 (lucid-dreams course modules 1-4: module and lessons grouped per module). 99 findings, 212 quotes; quote_check
+  0 errors and each claim compared with the full text of the module files. 96 passed, 3 failed (one lesson-text count mismatch:
+  ''two soft actions'' listing three; two attributions to ''the course author'' where the text names only a first name). Passing
+  own-text findings that were stated are set to proven = the document says this; study-text findings stay stated, and three
+  writer comparisons or inferences (b55m3-alarm-tension, b55m4-check-frequency-differs, b55m2-habit-trains-metacognition)
+  stay stated because the claim adds a reading the text does not itself state. Core promoted for passing rests_on findings;
+  failed b55m3-gaze-cycle is open and must drop out of rests_on (assembler does this). Fidelity: draft status of all four
+  modules and their lessons; repeated safety limits (no treatment of insomnia, anxiety, nightmares; no guarantee; specialist
+  for clinical conditions); modest induction effectiveness stated with citations by author and year only; unsourced effect
+  claims (tired brain breaks, intention raises recall, uncomfortable checks embed, 30 days sharply raise chances) recorded
+  as the lesson''s own words; the nightmare-frequency claim recorded beside the no-treatment stance; the alarm and check-frequency
+  tensions across modules recorded as noted but unreconciled. Source records for the course author (b55m1/m2/m3-course-author)
+  should not equate the first-named person in modules 2 and 3 with the author unless a document says so. No personal data
+  beyond one first name in the lesson text (not copied into the records), no prices, no student data, no contract terms found.
+  Cited works were not opened; resolution stays probable/unresolved. Failed reasons — b55m1-practice-lesson1: The claim says
+  three soft actions, but its first quote (content.md:73) says ''only two soft actions'' before a list of three; the claim
+  does not record this count mismatch in the lesson text. b55m2-hold-the-dream: The text says ''[first name] в курсе подчёркивает''
+  (a first name only); nothing at the locator says this person is the course author, so ''the course author'' is an identification
+  the text does not support. b55m3-gaze-cycle: The text says ''У [first name] это формулируется через две опоры'' (a first name
+  only); nothing at the locator says this person is the course author, so ''credited to the course author'' is not supported.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b55-lucid-m1.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m2.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m3.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m4.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b55-lucid-m1.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m2.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m3.yaml
+  sha256: n/a
+- path: knowledge/findings/b55-lucid-m4.yaml
+  sha256: n/a

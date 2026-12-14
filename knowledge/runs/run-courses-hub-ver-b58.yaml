@@ -1,0 +1,71 @@
+run_id: run-courses-hub-ver-b58
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya/lesson.yaml
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/modules/02-komponenty-i-signaly (module files, lessons 01 and 02)
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/modules/03-tsifrovaya-logika (module files, lessons 01 and 02)
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/modules/04-taymery-i-interfeysy (module files, lessons 01 and 02)
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  promoted_core: 0
+- path: courses/microelectronics/modules/05-otladka-i-proekt (module files, lessons 01 and 02)
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b58 (microelectronics course, module 1 lesson 2 record and modules 2-5). All 187 quotes stand at their locators
+  (quote_check: no quote errors; its remaining messages are only the writer-stage rule that proven is not allowed, expected
+  after verification). Each quote read in context. 78 own-text findings with a positive reading are set to proven = the document
+  says this; no outside check of the electronics figures. Three absence findings (no closing source list in module 2 lesson
+  2, module 3 lesson 1, module 4 lesson 1) were confirmed by reading the files but stay stated, because absence is not a
+  statement of the document. Study-text findings stay stated. Two repairs: f-me58-m04-l1-worked claimed D about 0.53 but quoted
+  only lines 87-88, so an evidence item for line 97 was added; f-me58-m05-l2-scenario names SCHOOL-001 and is raised from E0
+  to E1. Fidelity: draft status of every module and lesson, no remote id on the lesson record, learning goals, low-voltage
+  safety limits, caveats (duty cycle cannot be 50 percent in the classic NE555 circuit, datasheet levels are for light load)
+  and the lack of tests, data, grading criteria and per-lesson source lists are recorded faithfully; figures taught without
+  a named source are flagged by the writer. Outcome claims concern skills only; no claim about health or abilities beyond
+  the learning outcomes. No personal data, prices, student data or contract terms found; source URLs are vendor datasheets.
+  Document records stay semantic pending for the assembler; core candidates not promoted. Lesson 1 of module 1 content is
+  not covered by this batch. check_knowledge.py could not run clean on the whole corner (other batches mid-edit, K3 for
+  self locators before assembly).'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b58-micro-m01l02-breadboard.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m02-components-signals.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m03-digital-logic.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m04-timers-interfaces.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m05-debug-project.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b58-micro-m01l02-breadboard.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m02-components-signals.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m03-digital-logic.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m04-timers-interfaces.yaml
+  sha256: n/a
+- path: knowledge/findings/b58-micro-m05-debug-project.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

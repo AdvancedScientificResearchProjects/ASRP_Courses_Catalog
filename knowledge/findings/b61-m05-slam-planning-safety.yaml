@@ -1,0 +1,608 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b61-m05-slam-planning-safety-module-draft
+  claim_en: The module descriptor and the lesson descriptor mark the module and the lesson as draft. Lesson 2 of the module
+    (planning, failure modes, field test protocol) is listed but is outside this batch.
+  claim_ru: Описание модуля и урока помечает модуль и урок как черновик (draft). Урок 2 модуля (planning, failure modes, field
+    test protocol) в списке есть, но вне этого пакета.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-module-structure
+  claim_en: 'Module 5 (SLAM, planning and safety) lists two lessons: localization, mapping and navigation stack; planning,
+    failure modes and field test protocol.'
+  claim_ru: 'Модуль 5 (SLAM, planning и safety) включает два урока: localization, mapping и navigation stack; planning, failure
+    modes и field test protocol.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/README.md:7
+    quote: '- 1. [Localization, mapping и navigation stack](lessons/01-localization-mapping-i-navigation-stack/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/README.md:8
+    quote: '- 2. [Planning, failure modes и field test protocol](lessons/02-planning-failure-modes-i-field-test-protocol/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-module-goal-template
+  claim_en: The module goal is a generic template (a working map of the topic, basic terms, checkable practice steps); the
+    same text stands unchanged in the content.md of modules 2 to 5 (compared by the writer), so it says nothing specific to
+    this topic.
+  claim_ru: Цель модуля — общий шаблон (рабочая карта темы, базовая терминология, проверяемые практические действия); тот
+    же текст без изменений стоит в content.md модулей 2-5 (сравнено писателем), поэтому о самой теме он ничего специфичного
+    не говорит.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-module-result-claim
+  claim_en: The module states a learner outcome (explain the key limits of the topic, do a minimal practice, record the result
+    in a log); no assessment, test or data on whether learners reach it is in these files.
+  claim_ru: Модуль заявляет результат для ученика (объяснить ключевые ограничения темы, выполнить минимальную практику, записать
+    результат в журнал); оценки, теста или данных о достижении результата в этих файлах нет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-module-source-guidance
+  claim_en: 'Source guidance is generic: author and media framing from knowledge/source-materials/, checkable publications,
+    standards and documentation from knowledge/research/; no specific work is named in the module file.'
+  claim_ru: 'Указание об источниках общее: авторская и медийная рамка из knowledge/source-materials/, проверяемые публикации,
+    стандарты и документация из knowledge/research/; конкретная работа в файле модуля не названа.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-goal
+  claim_en: Lesson 1 frames localization, mapping and navigation as three coupled answers (where am I, what is around me,
+    how do I reach the goal) solved jointly.
+  claim_ru: Урок 1 представляет localization, mapping и navigation как три связанных ответа (где я, что вокруг, как добраться
+    до цели), решаемых совместно.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:5
+    quote: 'Чтобы мобильный робот ехал не вслепую, ему нужны три связанных ответа:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-frames
+  claim_en: 'Frames map (global, fixed), odom (smooth but drifting) and base_link: odom to base_link is continuous but error-accumulating,
+    map to odom is corrected by localization (REF-001, REF-004); a robot jumping on the map usually has a map to odom correction
+    problem.'
+  claim_ru: 'Фреймы map (глобальный), odom (гладкий, но дрейфующий) и base_link: odom to base_link непрерывно, но накапливает
+    ошибку, map to odom корректируется локализацией (REF-001, REF-004); если робот прыгает по карте, чаще всего проблема в
+    коррекции map to odom.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref004-b61-m05-slam-planning-sa
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:9
+    quote: корректируется локализацией и убирает накопленный дрейф (REF-001, REF-004).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-amcl
+  claim_en: With a ready map, a particle filter (Monte Carlo Localization, AMCL in Nav2) weighs pose hypotheses against the
+    scan and resamples them (REF-004).
+  claim_ru: При готовой карте частицевый фильтр (Monte Carlo Localization, AMCL в Nav2) взвешивает гипотезы позы по скану
+    и ресэмплирует их (REF-004).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref004-b61-m05-slam-planning-sa
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:12
+    quote: ресэмплируются (REF-004).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-slam
+  claim_en: SLAM is described as joint estimation because pose errors distort the map and map errors distort the pose (REF-005,
+    REF-006); modern 2D implementations (slam_toolbox) build a pose graph with loop closure; the result for the planner is
+    an occupancy grid.
+  claim_ru: SLAM описан как совместная оценка, поскольку ошибки позы искажают карту, а ошибки карты — позу (REF-005, REF-006);
+    современные 2D-реализации (slam_toolbox) строят граф поз с замыканием петли; результат для планировщика — occupancy grid.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: rob-014
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:14
+    quote: искажают позу, поэтому задача решается совместно как оценка с коррелированными
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-nav2-layers
+  claim_en: Nav2 separates a global planner and a local planner or controller, with costmap layers adding inflation around
+    obstacles as a safety margin, and a behavior tree coordinating following, recovery and replanning (REF-004).
+  claim_ru: Nav2 разделяет global planner и local planner или controller; слои costmap добавляют inflation вокруг препятствий
+    как запас безопасности, а behavior tree координирует следование, восстановление и повторное планирование (REF-004).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref004-b61-m05-slam-planning-sa
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:16
+    quote: «раздувание» (inflation) вокруг препятствий как запас безопасности (REF-004).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-fact-vs-assumption
+  claim_en: 'Self-limiting: the learner is told to separate checkable facts (frame structure, AMCL and costmap in Nav2) from
+    engineering assumptions of a specific build and from author interpretations; simulation helps debug logic but does not
+    replace physical checking.'
+  claim_ru: 'Самоограничение: ученика учат отделять проверяемые факты (структура фреймов, AMCL и costmap в Nav2) от инженерных
+    допущений конкретной сборки и авторских интерпретаций; симуляция помогает отладить логику, но не заменяет физическую проверку.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:17
+    quote: Важно отделять проверяемые факты (структура фреймов, наличие AMCL/costmap в Nav2 — REF-004) от инженерных допущений
+      конкретной сборки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-practice
+  claim_en: 'Practice: observe localization quality without full autonomous driving, comparing the map to base_link estimate
+    with a tape measurement at three points, or on paper as an odometry trace over a four-segment rectangle, repeated three
+    times to record drift spread.'
+  claim_ru: 'Практика: наблюдать качество локализации без полной автономной езды: сравнить оценку map to base_link с замером
+    рулеткой в трёх точках или на бумаге как odometry trace по четырёхсегментному прямоугольнику, трижды, чтобы зафиксировать
+    разброс дрейфа.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:25
+    quote: Без железа/ROS — сделай это на бумаге как «odometry trace»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-safety
+  claim_en: Any real run is at minimum speed with a safety zone, an accessible E-stop and an observer holding the stop; a
+    simulation run is not confirmation of physical safety (REF-002).
+  claim_ru: Любой реальный прогон выполняется на минимальной скорости с зоной безопасности, доступным E-stop и наблюдателем,
+    держащим остановку; симуляционный прогон не подтверждает физическую безопасность (REF-002).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:32
+    quote: Любой реальный прогон выполняй на минимальной скорости, с физической зоной безопасности и доступным E-stop
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m05-slam-planning-safety-l1-outcome
+  claim_en: Lesson 1 states the outcome that the learner tells map, odom and base_link apart, explains odometry, AMCL, SLAM
+    and occupancy grid, names the Nav2 layers and estimates localization drift measurably; no check is given.
+  claim_ru: 'Урок 1 заявляет результат: ученик различает map, odom и base_link, объясняет одометрию, AMCL, SLAM и occupancy
+    grid, называет слои Nav2 и измеримо оценивает дрейф локализации; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/05-slam-planning-safety/lessons/01-localization-mapping-i-navigation-stack/content.md:36
+    quote: отделяя факт от инженерного допущения.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61

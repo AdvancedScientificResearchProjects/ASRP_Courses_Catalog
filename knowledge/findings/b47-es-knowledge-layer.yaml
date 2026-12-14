@@ -1,0 +1,684 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-eskl-layer-role
+  claim_en: 'The knowledge layer README says the layer supports the published modules with source maps, research notes, safety
+    rules, RTOS comparisons and platform context, and lists five areas: research, deep research, RTOS, safety and source materials.'
+  claim_ru: 'README слоя знаний говорит, что слой поддерживает публикуемые модули картами источников, заметками исследований,
+    правилами безопасности, сравнениями RTOS и контекстом платформы, и перечисляет пять разделов: research, deep research,
+    RTOS, safety и source materials.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:3
+    quote: The knowledge layer supports the published modules with source maps, research
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:13
+    quote: '| Research / Исследования | [research/](research/)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-source-first
+  claim_en: 'The course is source-first: no timing, safety, certification, API or platform claim should stand without documentation,
+    a standard, a paper or a measurement.'
+  claim_ru: 'Курс source-first: ни одно утверждение о timing, safety, certification, API или платформе не должно существовать
+    без документации, стандарта, статьи или измерения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:21
+    quote: 'The course is source-first: no timing, safety, certification, API or platform'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:22
+    quote: claim should stand without documentation, a standard, a paper or a measurement.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-arcanum-separate
+  claim_en: A maintenance rule says to keep course-specific Arcanum12th materials separate from technical proof.
+  claim_ru: Правило сопровождения требует держать материалы курса Arcanum12th отдельно от технического доказательства.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:30
+    quote: '- Keep course-specific Arcanum12th materials separate from technical proof.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-maintenance-rules
+  claim_en: 'Maintenance rules: add sources to the research layer before citing them; for paywalled standards cite the role
+    without copying text; record product, version and scope when a vendor page changes; link measurement artifacts from the
+    relevant module.'
+  claim_ru: 'Правила сопровождения: добавлять источники в слой research до цитирования; для платных стандартов указывать роль
+    без копирования текста; фиксировать продукт, версию и область при изменении страницы вендора; ссылаться на артефакты измерений
+    из модуля.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:29
+    quote: '- Add new sources to the research layer before citing them in modules.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:31
+    quote: '- When a standard is paywalled or licensed, cite its role without copying text.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:33
+    quote: '- When a lab produces measurements, link the measurement artifact from the'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-review-questions
+  claim_en: Review questions ask whether a source proves a claim or only gives context, whether a more primary source exists,
+    and what limitation must be stated so students do not overclaim.
+  claim_ru: Вопросы review спрашивают, доказывает ли источник утверждение или лишь даёт контекст, есть ли более первичный
+    источник и какое ограничение нужно указать, чтобы студенты не завышали выводы.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:38
+    quote: '- Does this source prove the claim or only provide context?'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:40
+    quote: '- Is there a more primary source available?'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:41
+    quote: '- What limitation must be stated so students do not overclaim?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-deep-research-scope
+  claim_en: The deep-research package (cut-off 2026-06-28) fixes reference sources and editorial conclusions for the embedded-systems
+    course, with focus on C/C++ embedded, MISRA/CERT, memory-mapped I/O, drivers, build/flash/debug, unit/HIL testing, firmware
+    architecture, observability and reliability.
+  claim_ru: Пакет глубокого исследования (срез 2026-06-28) фиксирует опорные источники и редакторские выводы для курса по
+    встроенным системам, с фокусом на C/C++ embedded, MISRA/CERT, memory-mapped I/O, драйверы, build/flash/debug, unit/HIL-тесты,
+    архитектуру прошивок, наблюдаемость и надёжность.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:5
+    quote: 'Дата среза: 2026-06-28'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:7
+    quote: Этот пакет фиксирует опорные источники и редакторские выводы для курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-coverage-map-drs
+  claim_en: A coverage map ties seven topics to registry source ids (DRS-001 to DRS-022) with a lesson conclusion for each,
+    for example teaching volatile as a means for hardware side effects, not as general synchronisation or a memory barrier.
+  claim_ru: Карта покрытия связывает семь тем с идентификаторами источников реестра (DRS-001 … DRS-022) и выводом для курса;
+    например, учить volatile как средство для побочных эффектов оборудования, а не как универсальную синхронизацию или memory
+    barrier.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: es-deep-research-registry
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:23
+    quote: '| Тема | Ключевые источники | Вывод для курса |'
+    relation: supports
+  - source: es-deep-research-registry
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:26
+    quote: Учить `volatile` как средство для hardware side effects, а не как универсальную синхронизацию или memory barrier.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-source-count
+  claim_en: 'The deep-research README gives the source count: 22 sources in sources.yaml, 20 official, academic, standards
+    or project-maintained, and 2 engineering-practice sources used as context rather than normative authority.'
+  claim_ru: 'README глубокого исследования приводит счёт источников: 22 в sources.yaml, 20 официальных, академических, стандартов
+    или проектных и 2 источника инженерной практики как контекст, а не нормативный авторитет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:35
+    quote: '- Total sources in `sources.yaml`: 22.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:36
+    quote: '- Official, academic, standards, or project-maintained sources: 20.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-copyright-note
+  claim_en: The package does not copy large fragments of standards, manuals or articles; paid or restricted documents including
+    the full MISRA text are used only through public metadata and addenda and need separate access for final course development.
+  claim_ru: Пакет не копирует большие фрагменты стандартов, руководств или статей; платные или ограниченные документы, включая
+    полный текст MISRA, используются только через публичные метаданные и дополнения и требуют отдельного доступа при финальной
+    разработке курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/README.md:41
+    quote: Материалы не копируют большие фрагменты стандартов, manuals или статей.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-misra-text-not-public
+  claim_en: 'Source blocker: the full MISRA C guideline text is not public, so detailed rule teaching needs licensed access
+    or non-copyrighted summaries.'
+  claim_ru: 'Блокер по источникам: полный текст руководства MISRA C не публичен, поэтому детальное обучение правилам требует
+    лицензированного доступа или резюме без нарушения авторских прав.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-mcu-vendor-and-misra-named
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:41
+    quote: '- Full MISRA C guideline text is not public.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-vendor-manuals-family-specific
+  claim_en: 'Source blocker: vendor reference manuals are family-specific; STM32F4 and nRF52840 are good examples but must
+    not be treated as universal MCU truth.'
+  claim_ru: 'Блокер по источникам: руководства вендоров относятся к семействам; STM32F4 и nRF52840 — хорошие примеры, но не
+    универсальная истина об MCU.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-mcu-vendor-and-misra-named
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:42
+    quote: '- Vendor reference manuals are family-specific. STM32F4 and nRF52840 are good examples, but they should not be
+      treated as universal MCU truth.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-simulator-limit
+  claim_en: 'Source blocker: simulator documents do not prove silicon behaviour; Renode supports testing and tracing lessons
+    but HIL is still needed for clocks, power, ADC noise, watchdog and electrical behaviour.'
+  claim_ru: 'Блокер по источникам: документы симуляторов не доказывают поведение кремния; Renode поддерживает уроки по тестированию
+    и трассировке, но для часов, питания, шума ADC, watchdog и электрики нужен HIL.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: es-mcu-vendor-and-misra-named
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:43
+    quote: '- Simulator docs do not prove silicon behavior.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-internal-materials-thin
+  claim_en: 'Source blocker: internal school materials are mapped only at a high level; no concrete board labs, incident write-ups
+    or review rubrics were available in the inspected local files.'
+  claim_ru: 'Блокер по источникам: внутренние материалы школы отображены только на высоком уровне; в просмотренных локальных
+    файлах не было конкретных лабораторных на платах, разборов инцидентов и рубрик ревью.'
+  type: observation
+  polarity: negative
+  scope_en: 'A draft-status admission: lab content was not yet written when the file was cut (2026-06-28).'
+  scope_ru: 'Признание статуса черновика: содержание лабораторных не было написано на момент среза (2026-06-28).'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:44
+    quote: '- Internal school materials are currently only mapped at a high level. No concrete board labs, incident writeups
+      or review rubrics were available in the inspected local files.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: the blocker line is quoted correctly, but the scope ''lab content was not yet written''
+      goes beyond the text, which says only that no concrete labs, write-ups or rubrics were available in the inspected local
+      files.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-research-followups
+  claim_en: 'Follow-ups still to add: exact errata after selecting an MCU family, vendor application notes, static-analysis
+    tool documentation once tooling is chosen, one or two HIL references, and a capstone evidence template.'
+  claim_ru: 'Предстоит добавить: точные errata после выбора семейства MCU, application notes вендоров, документацию по статическому
+    анализу после выбора инструментов, одну-две ссылки по HIL и шаблон evidence для capstone.'
+  type: observation
+  polarity: negative
+  scope_en: Planned work, not yet done as of 2026-06-28.
+  scope_ru: Запланированная работа, не выполненная на 2026-06-28.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:48
+    quote: '- Add exact errata documents after selecting MCU family.'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/knowledge/deep-research/open-questions.md:52
+    quote: '- Add a capstone evidence template'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47
+- id: f-eskl-no-effect-claims
+  claim_en: These files make no claim about effects on health, abilities or results; the course targets technical reasoning,
+    and Arcanum12th material is explicitly kept apart from technical proof.
+  claim_ru: Эти файлы не заявляют эффектов на здоровье, способности или результаты; курс нацелен на техническое рассуждение,
+    а материалы Arcanum12th прямо отделены от технического доказательства.
+  type: observation
+  polarity: positive
+  scope_en: Absence statement about the files read.
+  scope_ru: Утверждение об отсутствии в прочитанных файлах.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/knowledge/README.md:30
+    quote: '- Keep course-specific Arcanum12th materials separate from technical proof.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b47
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b47

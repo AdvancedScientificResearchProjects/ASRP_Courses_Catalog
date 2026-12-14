@@ -1,0 +1,104 @@
+standard: asrp-knowledge/1.2
+run_id: vrf-courses-hub-b33
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/ai-agents/guide/EVIDENCE.md
+  sha256: 45ca9bad3b77712491693301ac6c41486c977b3b707283b0653db93bebd766e7
+- path: courses/ai-agents/guide/SAFETY.md
+  sha256: b2e417030d11c8b10cb0a80d3633627466428f8932f3136f40c788f1bb61fca0
+- path: courses/ai-agents/guide/COURSE_MAP.md
+  sha256: c51ed03c2ab3588b093e4faa332a9d4c9f1f2395eb0a98f01dc9bb7f3279cbf2
+- path: courses/ai-agents/README.md
+  sha256: 7b9ea12e91f90aa7d93adb0af8efd5f702a01dd797c74e2c130fd8584d4624d2
+outputs:
+- path: knowledge/findings/b33-ai-agents-guide-evidence.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-guide-safety-open.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-passport.yaml
+  sha256: null
+counts:
+  findings_checked: 97
+  passed: 93
+  failed: 4
+  promoted_core: 0
+documents:
+- path: courses/ai-agents/guide/EVIDENCE.md
+  findings_checked: 33
+  passed: 32
+  failed: 1
+  failed_ids:
+  - f-aiev-best-sources
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 32 of 33 pass. Failed: f-aiev-best-sources (type grouping of ids is the writer''s inference;
+    the page only lists ids). The eight reference cautions are recorded as the register states them (the course names its
+    own limits: simulation, research setting, software tasks only); no study was opened and none is judged. f-aiev-source-gaps
+    and f-aidr-next-pass: record_status open -> stated (they state what the document lists; the gaps stay open). Source types
+    and counts (8, 42) were taken from the guide page, not recounted in the tsv/yaml. No prices, student data or personal
+    data. Core candidates not promoted: f-aiev-no-evidence-class, f-aisrc-media-not-evidence, f-aidr-benchmarks, f-aiev-usage-rule.'
+  notes_ru: 'Цитаты дословны. 32 из 33 прошли. Не прошёл f-aiev-best-sources (группировка идентификаторов по типам — вывод
+    автора записи; страница лишь перечисляет id). Восемь оговорок реестра записаны как в реестре (курс сам называет пределы:
+    симуляция, исследовательская постановка, только программные задачи); исследования не открывались и не оценивались. f-aiev-source-gaps
+    и f-aidr-next-pass: open -> stated. Типы и числа (8, 42) взяты со страницы, не пересчитаны. Цен, данных студентов и персональных
+    данных нет.'
+- path: courses/ai-agents/guide/SAFETY.md
+  findings_checked: 21
+  passed: 19
+  failed: 2
+  failed_ids:
+  - f-aisaf-no-treatment
+  - f-aiopen-all-lines
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 19 of 21 pass. Failed: f-aisaf-no-treatment (added clause that the course has no body or mind
+    practice is not in the text) and f-aiopen-all-lines (nothing says the file is the course''s complete list). f-aisaf-no-treatment
+    removed from document rests_on. The module open-questions findings (f-aiopen-design, m1-m5, source-work): record_status
+    open -> stated (the record states what the document lists; the questions stay open). The page matches knowledge/deep-research/open-questions.md
+    line for line. The course makes no health or ability claim; the body/mind rule is a generic editorial rule. No prices,
+    student data or personal data (the attribution line at OPEN.md:15 is not recorded). Core candidates not promoted: f-aisaf-frame,
+    f-aisaf-repeated-motif, f-aiopen-not-stated.'
+  notes_ru: 'Цитаты дословны. 19 из 21 прошли. Не прошли: f-aisaf-no-treatment (добавка, что в курсе нет телесных или психических
+    практик, в тексте отсутствует) и f-aiopen-all-lines (нигде не сказано, что файл — полный список курса). f-aisaf-no-treatment
+    удалён из rests_on документа. Находки об открытых вопросах: open -> stated (запись фиксирует перечень документа; вопросы
+    остаются открытыми). Страница совпадает с open-questions.md построчно. Заявлений о здоровье или способностях курс не делает;
+    правило про телесные/психические практики — общая редакторская норма. Цен, данных студентов и персональных данных нет.'
+- path: courses/ai-agents/guide/COURSE_MAP.md
+  findings_checked: 21
+  passed: 20
+  failed: 1
+  failed_ids:
+  - f-aigs-lesson-titles
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 20 of 21 pass. Failed: f-aigs-lesson-titles (titles abbreviated; only 4 of 10 quoted). Observed,
+    not recorded: NO_LOSS.md:19 says every file at the tag is unchanged while README.md was rewritten (same page, line 19
+    and 37 say so with an exception); module goal and result text is identical for all five modules (recorded). Lesson line
+    counts and reference ids were taken from the guide page, not re-measured against modules/. No prices, student data or
+    personal data. Core candidates not promoted: f-aigs-module-result, f-aigs-module-goal, f-aigs-no-data-figures.'
+  notes_ru: 'Цитаты дословны. 20 из 21 прошли. Не прошёл f-aigs-lesson-titles (названия сокращены; процитированы 4 из 10).
+    Замечено, не записано: NO_LOSS.md:19 говорит, что каждый файл метки не изменён, хотя README переписан (оговорка есть в
+    строках 19 и 37). Число строк уроков и REF-идентификаторы взяты со страницы руководства, не пересчитаны по modules/. Цен,
+    данных студентов и персональных данных нет.'
+- path: courses/ai-agents/README.md
+  findings_checked: 22
+  passed: 22
+  failed: 0
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors) and read in context against README.md, course.yaml and arcanum.yaml. Own-text
+    passes set proven = the document says this; study-text passes stay stated. Strengths recorded fairly: the passport states
+    what the repository does not state (audience, level, prerequisites, evidence class), says it makes no claim of its own,
+    and makes no health or ability claim. No price, student data or personal data recorded (the creator attribution line at
+    README.md:56 is correctly left out; the platform course id is a repository identifier, not personal data). Core candidates
+    not promoted (K12 needs falsifiability fields): f-aipass-not-stated, f-aipass-no-evidence-class, f-aipass-draft-status,
+    f-aipass-safety-boundary.'
+  notes_ru: 'Цитаты дословны (quote_check без ошибок), прочитаны в контексте README.md, course.yaml и arcanum.yaml. Проходы
+    own-text получили proven = документ так говорит; study-text остаются stated. Сильные стороны учтены: паспорт прямо указывает,
+    чего репозиторий не называет (аудитория, уровень, требования, класс доказательности), не делает собственных заявлений
+    и не заявляет эффектов для здоровья или способностей. Цен, данных студентов и персональных данных нет (строка об авторстве
+    README.md:56 верно не записана; id курса — идентификатор репозитория). Кандидаты в core не повышены (нужны поля фальсифицируемости).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

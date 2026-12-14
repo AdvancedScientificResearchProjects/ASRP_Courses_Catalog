@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b48-es-labs-readme
+  path: courses/embedded-systems/labs/README.md
+  title_en: Labs README of the Embedded Systems Programming course
+  title_ru: README лабораторных курса «Программирование встроенных систем»
+  genre: course-fragment
+  topic: embedded-systems-course
+  thesis_en: A lab policy and a planned track of 28 labs (toolchain bring-up to capstone, RTOS cases, safety, security and
+    evidence boundaries), each with a platform and a deliverable; the policy requires reproducible, low-voltage, evidence-oriented
+    work, and the file does not say which labs are written.
+  thesis_ru: Политика лабораторных и план из 28 лабораторных (от запуска toolchain до итогового проекта, кейсы RTOS, безопасность,
+    security и границы evidence), у каждой указаны платформа и сдача; политика требует воспроизводимой, низковольтной работы
+    с упором на evidence, а какие лабораторные написаны, файл не говорит.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b48lb-lab-policy
+    relation: supports
+  - finding: f-b48lb-track-28
+    relation: supports
+  - finding: f-b48lb-simulator-options
+    relation: supports
+  source_base_en: 'A planning table by the course authors; it cites no source and no data and makes no claim about health,
+    abilities or learning results. Status (written versus planned) is not stated in the file: the table reads as a plan, and
+    the folder itself holds only this README. The platforms named (FreeRTOS, Zephyr, QNX, TRON, VxWorks, AUTOSAR, CAN) are
+    course topics, not cited works.'
+  source_base_ru: 'Плановая таблица авторов курса; не цитирует источников и данных и не заявляет ничего о здоровье, способностях
+    или результатах обучения. Статус (написано или запланировано) в файле не указан: таблица читается как план, а в самой
+    папке лежит только этот README. Названные платформы (FreeRTOS, Zephyr, QNX, TRON, VxWorks, AUTOSAR, CAN) — темы курса,
+    а не цитируемые работы.'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md (extracted in batch b48/b44-style
+      corner; same course)'
+    relation: same_topic
+    note_en: Labs 07-13 and 27-28 follow the matrix platforms and its Chinese-RTOS and Tesla evidence layers (thematic). [thematic]
+    note_ru: Лабораторные 07-13 и 27-28 следуют платформам матрицы и её слоям китайских RTOS и evidence по Tesla (тематически).
+      [thematic]
+  - target: 'hub doc: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md (extracted in
+      batch b48/b44-style corner; same course)'
+    relation: same_topic
+    note_en: The low-voltage default matches the lab categories of the safety policy (thematic). [thematic]
+    note_ru: Низковольтность по умолчанию согласуется с категориями лабораторных в политике безопасности (тематически). [thematic]
+  - target: 'hub doc: courses/embedded-systems/knowledge/safety/safety-security-case.md (extracted in batch b48/b44-style
+      corner; same course)'
+    relation: same_topic
+    note_en: Lab 20 (safety case draft) applies that template (thematic). [thematic]
+    note_ru: Лабораторная 20 (черновик safety case) применяет тот шаблон (тематически). [thematic]
+  - target: 'course: Embedded Systems Programming (Программирование встроенных систем), courses/embedded-systems'
+    relation: part_of
+    note_en: Part of the embedded systems course repository.
+    note_ru: Часть репозитория курса по встроенным системам.
+  open_questions_en:
+  - Whether any of the 28 labs exists as text or as a repository folder is not stated; the labs folder holds only this README.
+  - The table has no module column, so it is not stated which of the five modules each lab belongs to.
+  open_questions_ru:
+  - Существует ли хоть одна из 28 лабораторных как текст или папка репозитория, не сказано; в папке labs только этот README.
+  - В таблице нет колонки модуля, поэтому не сказано, к какому из пяти модулей относится каждая лабораторная.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 2 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] links_other_hubs
+      relation ''related'' -> ''same_topic'' (closed list) for ''hub doc: courses/embedded-systems/knowledge/rtos/rtos-comparative-matrix.md
+      (extracted in batch b48/b44-style corner; same course)''. [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic''
+      (closed list) for ''hub doc: courses/embedded-systems/knowledge/safety/embedded-systems-programming-course-safety.md
+      (extracted in batch b48/b44-style corner; same course)''. [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic''
+      (closed list) for ''hub doc: courses/embedded-systems/knowledge/safety/safety-security-case.md (extracted in batch b48/b44-style
+      corner; same course)''.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

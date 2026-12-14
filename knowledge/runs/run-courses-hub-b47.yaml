@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b47
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/embedded-systems/assignments/README.md (with courses/embedded-systems/exams/README.md)
+  sha256: null
+- path: courses/embedded-systems/guide/EVIDENCE.md (with SAFETY.md, SOURCES.md of guide/)
+  sha256: null
+- path: courses/embedded-systems/guide/OPEN.md (with NO_LOSS.md, LEGACY.md of guide/)
+  sha256: null
+- path: courses/embedded-systems/guide/MODULES.md (with COURSE_MAP.md, FIGURES.md, README.md of guide/)
+  sha256: null
+- path: courses/embedded-systems/knowledge/README.md (with deep-research/README.md, deep-research/open-questions.md)
+  sha256: null
+outputs:
+- path: knowledge/findings/b47-es-assignments-exams.yaml
+  sha256: null
+- path: knowledge/findings/b47-es-guide-evidence-safety.yaml
+  sha256: null
+- path: knowledge/findings/b47-es-guide-open-noloss.yaml
+  sha256: null
+- path: knowledge/findings/b47-es-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b47-es-knowledge-layer.yaml
+  sha256: null
+counts:
+  findings: 69
+notes: Writer run; the model is not recorded in `origin`.

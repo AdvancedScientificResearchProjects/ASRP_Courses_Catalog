@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b68
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/tarot/course.yaml
+  sha256: null
+- path: courses/tarot/guide/EVIDENCE.md
+  sha256: null
+- path: courses/tarot/guide/SOURCES.md
+  sha256: null
+- path: courses/tarot/guide/MODULES.md
+  sha256: null
+- path: courses/tarot/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b68-tarot-course-yaml.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-evidence-safety.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-sources-open.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b68-tarot-readme.yaml
+  sha256: null
+counts:
+  findings: 74
+notes: Writer run; the model is not recorded in `origin`.

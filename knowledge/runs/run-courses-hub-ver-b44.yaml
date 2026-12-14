@@ -1,0 +1,158 @@
+run_id: run-courses-hub-ver-b44
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: knowledge/findings/b44-deep-research-open-questions.yaml
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-deep-research-readme.yaml
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-deep-research-research-brief.yaml
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-deep-research-school-context.yaml
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-deep-research-sources.yaml
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-figures.yaml
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-modules.yaml
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-no-loss.yaml
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-open.yaml
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-readme.yaml
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 0
+- path: knowledge/findings/b44-guide-safety.yaml
+  findings_checked: 10
+  passed: 9
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b44gs-no-medical-promise
+- path: knowledge/findings/b44-guide-sources.yaml
+  findings_checked: 6
+  passed: 5
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b44gso-map-use
+- path: knowledge/findings/b44-knowledge-readme.yaml
+  findings_checked: 4
+  passed: 3
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b44kr-safety
+notes: 'All 186 quotes stand at their locators (quote_check.py: 13 files, 128 findings, 0 errors) and each claim was read
+  against the full course file, not only the quoted lines. Registry counts recomputed from sources.yaml: 38 sources, all 38
+  list M1-M5, all year 2026, use equals notes in 38, caution in 38, five case-study types (S034-S038), no paper entries. Lesson
+  lengths, REF-008 in 10 of 10 lessons, heading counts (10 each), 8 guide pages, 4 figure rows, 3 submodules checked against
+  guide pages. 125 passed; own-text and own-data set to proven (the document says or reports this; no external check, no lesson
+  text read); study-text stay stated. 3 failed and stay open (interpretation beyond the text); they were removed from rests_on
+  of their documents. Weak-quote notes on passed findings (claim true, quote shows part): f-b44oq-hardware and other open-question
+  items (quote is the first line of a multi-line question), f-b44sy-all-modules/year-uniform/use-equals-notes/every-caution/case-studies
+  (quote shows one or two entries, the all-entries count was recomputed and is correct), f-b44gi-seven-pages (finding id says
+  seven, text and claim say eight pages), f-b44dr-draft-modules (''only draft-status statement'' holds for the deep-research
+  and guide files grepped), f-b44nl-no-run-output (absence of run output in the page; interpretive tail ''backed by a reproducible
+  script''). Open-question items on capture boundary and OPC UA read the questions as undecided, which is what a question
+  list shows. No personal data, prices, contract terms or student data recorded; the confirm token in the CLI command is a
+  course id and is not quoted; deliverable names are recommendations, no student records. Core candidates not promoted (K12/A3
+  needs falsifiable_by ''none - normative'' fields for teaching and opinion core); document records stay semantic pending
+  for the assembler. The check_knowledge.py K3 errors on b44 ids are only unassembled sources and documents (parts not merged
+  yet). Failed reasons — f-b44kr-safety: The folder list says the safety folder holds practice boundaries, stop rules and
+  wordings to avoid. The claim adds that it is ''the carrier of the course''s result-promise restraint'', which the README
+  does not say; that is the writer''s interpretation. f-b44gs-no-medical-promise: The quoted line (SAFETY.md:26) only says:
+  for body/consciousness practices, do not promise treatment, diagnosis or a replacement for a doctor. The claim adds that
+  ''the rule is shared across the school''s courses''; nothing in the guide says that, and no other course file was read for
+  this finding. f-b44gso-map-use: The rows only list a ''use'' per theme. The claim adds that the rows describe intended use
+  and ''not materials already shown in lessons''; that is an inference about lessons that were not read, not a statement of
+  the source map.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b44-deep-research-open-questions.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-deep-research-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-deep-research-research-brief.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-deep-research-school-context.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-deep-research-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-figures.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-modules.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-no-loss.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-open.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-safety.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-guide-sources.yaml
+  sha256: n/a
+- path: knowledge/findings/b44-knowledge-readme.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2
+outputs:
+- path: knowledge/findings/b44-deep-research-open-questions.yaml
+  sha256: null
+- path: knowledge/findings/b44-deep-research-readme.yaml
+  sha256: null
+- path: knowledge/findings/b44-deep-research-research-brief.yaml
+  sha256: null
+- path: knowledge/findings/b44-deep-research-school-context.yaml
+  sha256: null
+- path: knowledge/findings/b44-deep-research-sources.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-figures.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-modules.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-no-loss.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-open.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-readme.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-safety.yaml
+  sha256: null
+- path: knowledge/findings/b44-guide-sources.yaml
+  sha256: null
+- path: knowledge/findings/b44-knowledge-readme.yaml
+  sha256: null

@@ -1,0 +1,624 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-m4-l1-dds-ros2-status-draft
+  claim_en: 'The lesson file is marked status: draft (active: true): it is written but not marked final.'
+  claim_ru: 'Файл урока помечен status: draft (active: true): урок написан, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-goal
+  claim_en: 'Stated goal: to explain DDS publish/subscribe without a central broker and RTPS discovery, because understanding
+    discovery and the graph is the key to diagnosing why two ROS 2 nodes do not see each other.'
+  claim_ru: 'Заявленная цель: объяснить publish/subscribe DDS без центрального брокера и discovery RTPS, потому что понимание
+    discovery и graph — ключ к диагностике того, почему два узла ROS 2 не видят друг друга.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:10
+    quote: ROS 2 по умолчанию использует DDS как транспортный слой, поэтому
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-outcome-claim
+  claim_en: After the lesson the learner is said to explain the DDS roles and the two discovery phases, read the ROS 2 graph,
+    tell which QoS policies affect endpoint matching, diagnose QoS mismatch and blocked multicast, and capture RTPS in Wireshark
+    to test hypotheses by measurement.
+  claim_ru: По заявлению урока, после него ученик объясняет роли DDS и две фазы discovery, читает ROS 2 graph, определяет,
+    какие политики QoS влияют на совпадение endpoints, диагностирует несовпадение QoS и блокировку multicast и снимает RTPS
+    в Wireshark для проверки гипотез измерением.
+  type: teaching
+  polarity: positive
+  scope_en: Intended learning outcome only; no assessment, learner data or result is shown in the lesson.
+  scope_ru: Только намеченный результат обучения; оценок, данных учеников и результатов в уроке нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:89
+    quote: 'После урока ученик умеет: объяснить роли DomainParticipant/Topic/DataWriter/DataReader'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-safety-rule
+  claim_en: 'Safety rule: RTPS captures and discovery logs can expose system structure, node names and payload, so dumps are
+    treated as sensitive; do not connect a ROS 2 graph to an industrial or public network without segmentation, permission
+    and rollback; multicast discovery is visible to everyone in the segment; exercises on an isolated bench only.'
+  claim_ru: 'Правило безопасности: захваты RTPS и логи discovery могут раскрывать структуру системы, имена узлов и payload,
+    поэтому дампы считаются чувствительными; не подключать ROS 2 graph к промышленной или публичной сети без сегментации,
+    разрешения и отката; multicast-discovery виден всем в сегменте; упражнения только на изолированном стенде.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:80
+    quote: RTPS-захваты и логи discovery могут раскрывать структуру системы, имена узлов и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-practice-journal
+  claim_en: The practice runs the demo talker and listener on a local machine, reads the graph with ros2 commands, provokes
+    a BEST_EFFORT versus RELIABLE mismatch, and looks at RTPS discovery packets in Wireshark; it ends with observation, limitation
+    and next question. No result is given.
+  claim_ru: Практика запускает демо talker и listener на локальной машине, читает graph командами ros2, вызывает несовпадение
+    BEST_EFFORT и RELIABLE и смотрит пакеты discovery RTPS в Wireshark; итог — наблюдение, ограничение, следующий вопрос.
+    Результата нет.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:75
+    quote: '5. Зафиксируй наблюдение, ограничение и следующий вопрос (например: что произойдёт с'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-dds-rtps-def
+  claim_en: DDS is described as an OMG data-exchange standard on publish/subscribe without a central broker, and RTPS as its
+    wire protocol over UDP that describes how nodes find each other and carry messages (REF-004). ROS 2 uses DDS as its default
+    transport layer.
+  claim_ru: DDS описан как стандарт OMG для обмена данными по publish/subscribe без центрального брокера, а RTPS — как его
+    wire-протокол поверх UDP, описывающий, как узлы находят друг друга и переносят сообщения (REF-004). ROS 2 по умолчанию
+    использует DDS как транспортный слой.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:5
+    quote: DDS (Data Distribution Service) — это стандарт OMG для обмена данными по модели
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:7
+    quote: переносят сообщения поверх UDP [REF-004]. В отличие от MQTT, где всё идёт через
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-entities
+  claim_en: 'DDS entities as taught: DomainParticipant (a node in a domain; default Domain ID 0 in ROS 2), Topic with a data
+    type, DataWriter, DataReader; a writer and reader match by topic, type and QoS profile (REF-004).'
+  claim_ru: 'Сущности DDS по уроку: DomainParticipant (узел в домене; Domain ID по умолчанию 0 в ROS 2), Topic с типом данных,
+    DataWriter, DataReader; writer и reader сопоставляются по теме, типу и профилю QoS (REF-004).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:17
+    quote: В терминах DDS обмен организован вокруг нескольких сущностей. **DomainParticipant** —
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:18
+    quote: процесс/узел внутри домена (числовой `Domain ID`, по умолчанию 0 в ROS 2).
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:20
+    quote: '**DataReader** читает; их соответствие проверяется по совпадению Topic, типа и'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-pdp-edp
+  claim_en: 'Discovery as taught (REF-004): first PDP, where participants announce themselves, by default by multicast on
+    standard RTPS ports; then EDP, where they exchange lists of their DataWriters and DataReaders; the resulting map is the
+    ROS 2 graph.'
+  claim_ru: 'Discovery по уроку (REF-004): сначала PDP — участники анонсируют себя, по умолчанию multicast на стандартных
+    портах RTPS; затем EDP — обмен списками DataWriter и DataReader; полученная карта и есть ROS 2 graph.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:23
+    quote: Discovery в RTPS делится на две фазы. Сначала работает **PDP** (Participant Discovery
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:26
+    quote: 'Protocol): обнаруженные участники обмениваются списками своих DataWriter/DataReader,'
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:27
+    quote: чтобы построить полную карту — кто что публикует и слушает [REF-004]. Именно эта карта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A capture of a ROS 2 start-up on a bench in which endpoint lists are exchanged without a prior participant
+    announcement, or discovery does not use these two phases.
+  falsifiable_by_ru: Захват запуска ROS 2 на стенде, где списки endpoints обмениваются без предварительного объявления участников,
+    либо discovery не идёт в эти две фазы.
+  alternatives_en:
+  - Discovery can be configured differently (unicast peers, a discovery server).
+  alternatives_ru:
+  - Discovery можно настроить иначе (unicast, discovery server).
+  assumptions_en:
+  - Default multicast discovery on standard RTPS ports.
+  - The cited specification (REF-004) is read as the lesson describes it.
+  assumptions_ru:
+  - Discovery по умолчанию по multicast на стандартных портах RTPS.
+  - Цитируемая спецификация (REF-004) понимается так, как её излагает урок.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-qos-mismatch
+  claim_en: A reader with RELIABLE does not match a BEST_EFFORT writer; QoS must be compatible by the 'request vs offered'
+    rule (the reader's requested guarantees may not be stricter than the writer's offered ones), and this should be checked,
+    not assumed (REF-004). Mismatch is called a frequent cause of 'silence' despite correct names.
+  claim_ru: Reader с RELIABLE не совпадёт с writer BEST_EFFORT; QoS должны быть совместимы по правилу «request vs offered»
+    (запрошенные reader гарантии не строже предлагаемых writer), и это надо проверять, а не предполагать (REF-004). Несовпадение
+    названо частой причиной «тишины» при верных именах.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:32
+    quote: Совпадение endpoints зависит от **QoS-политик**, и несовпадение профилей — частая
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:36
+    quote: без гарантий). Reader с `RELIABLE` не совпадёт с writer-ом `BEST_EFFORT`.
+    relation: supports
+  - source: cp-ref-004
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:43
+    quote: правилу «request vs offered» — запрашиваемые reader-ом гарантии не должны быть строже
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A bench run in which a RELIABLE reader does match a BEST_EFFORT writer, or a mismatch is not the cause
+    of silence in a given case.
+  falsifiable_by_ru: Прогон на стенде, где reader с RELIABLE совпадает с writer-ом BEST_EFFORT, либо несовпадение не причина
+    тишины в данном случае.
+  alternatives_en:
+  - Silence has other causes (blocked multicast, wrong domain ID, different topic type).
+  alternatives_ru:
+  - У тишины бывают другие причины (заблокирован multicast, другой domain ID, другой тип темы).
+  assumptions_en:
+  - The 'request vs offered' rule of the cited specification is stated correctly.
+  assumptions_ru:
+  - Правило «request vs offered» цитируемой спецификации изложено верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-vendor-differences-author-view
+  claim_en: 'Self-limiting statement: DDS implementations (Fast DDS, Cyclone DDS and others) interoperate via RTPS, but their
+    default settings and multicast behaviour may differ; the lesson calls this the author''s practical interpretation, to
+    be checked by measurement and not taken on trust.'
+  claim_ru: 'Самоограничивающее утверждение: реализации DDS (Fast DDS, Cyclone DDS и др.) взаимодействуют через RTPS, но их
+    настройки по умолчанию и поведение multicast могут отличаться; урок называет это авторской практической интерпретацией,
+    которую нужно проверять измерением, а не принимать на веру.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:45
+    quote: предлагаемых writer-ом, иначе связь не устанавливается, и это надо проверять, а не
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:47
+    quote: отличаться — это уже авторская практическая интерпретация, которую стоит проверять
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:48
+    quote: измерением, а не принимать на веру.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-multicast-blocked
+  claim_en: 'Teaching: discovery relies on multicast by default; where multicast is blocked (some Wi-Fi, VPNs, firewalls)
+    nodes do not find each other and the graph is empty; unicast or a discovery server is then a configuration change, not
+    a default. No source is given.'
+  claim_ru: 'Учебное положение: discovery по умолчанию опирается на multicast; там, где multicast заблокирован (часть Wi-Fi,
+    VPN, межсетевые экраны), узлы не находят друг друга и graph пуст; тогда применяют unicast или discovery server — это изменение
+    конфигурации, а не дефолт. Источник не указан.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m4-l1-dds-ros2-engineering-background-implicit
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:50
+    quote: 'Отдельно про сеть: discovery по умолчанию опирается на multicast. В сегментах, где'
+    relation: supports
+  - source: b45-cp-m4-l1-dds-ros2-engineering-background-implicit
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:51
+    quote: multicast заблокирован (часть Wi-Fi, VPN, межсетевые экраны), узлы не находят друг
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-ros2-tools
+  claim_en: The lesson names ros2 node list, ros2 topic list, ros2 topic info -v and ros2 doctor as reading the result of
+    discovery.
+  claim_ru: Урок называет ros2 node list, ros2 topic list, ros2 topic info -v и ros2 doctor командами, читающими результат
+    discovery.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m4-l1-dds-ros2-engineering-background-implicit
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:28
+    quote: 'в ROS 2 называется **graph**: узлы (nodes), темы (topics), сервисы и их связи. Команды'
+    relation: supports
+  - source: b45-cp-m4-l1-dds-ros2-engineering-background-implicit
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:29
+    quote: '`ros2 node list`, `ros2 topic list`, `ros2 topic info -v` и `ros2 doctor` читают'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m4-l1-dds-ros2-wireshark-rtps
+  claim_en: The practice asks the learner to filter 'rtps' in Wireshark and find discovery packets DATA(p) for participants
+    and DATA(w)/DATA(r) for endpoints (REF-008).
+  claim_ru: 'Практика просит поставить в Wireshark фильтр rtps и найти пакеты discovery: DATA(p) для участников, DATA(w)/DATA(r)
+    для endpoints (REF-008).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:73
+    quote: '4. Посмотри сам RTPS-трафик: запусти Wireshark, поставь фильтр `rtps` и найди пакеты'
+    relation: supports
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/04-robotics-industrial-data/lessons/01-dds-rtps-ros-2-graph-i-discovery/content.md:74
+    quote: фаз discovery (DATA(p) для участников, DATA(w)/DATA(r) для endpoints) [REF-008].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

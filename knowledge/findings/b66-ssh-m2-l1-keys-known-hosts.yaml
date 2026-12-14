@@ -1,0 +1,557 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b66-m2l1-draft
+  claim_en: 'lesson.yaml marks the lesson status: draft with active: true; the content file is written in full.'
+  claim_ru: 'lesson.yaml помечает урок status: draft при active: true; файл content написан полностью.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/lesson.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-goal
+  claim_en: 'Stated goal: SSH security rests on three supports (keys and agent, known_hosts, server hardening); the lesson
+    moves from the M1 threat model to building trustworthy authentication on the learner''s own stand.'
+  claim_ru: 'Заявленная цель: безопасность SSH держится на трёх опорах (ключи и агент, known_hosts, hardening сервера); урок
+    переходит от модели угроз M1 к построению надёжной аутентификации на своём стенде.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:5
+    quote: SSH — основной инженерный канал к Linux- и embedded-системам, и его безопасность
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:10
+    quote: 'переход от модели угроз M1 к практике: вы строите аутентификацию, которой можно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-ed25519
+  claim_en: The lesson recommends ed25519 keys (short, fast, no weak parameters) over older RSA-1024 or DSA, and says public-key
+    authentication keeps the private key on the client with only the public key on the server (REF-003).
+  claim_ru: Урок рекомендует ключи ed25519 (короткие, быстрые, без слабых параметров) вместо старых RSA-1024 или DSA и говорит,
+    что при аутентификации по ключу приватный ключ остаётся на клиенте, а на сервере лежит только публичный (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:17
+    quote: на сервер кладётся только публичная часть в `~/.ssh/authorized_keys`
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:18
+    quote: 'Современный рекомендуемый тип — `ed25519` (`ssh-keygen -t ed25519`):'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-passphrase
+  claim_en: The lesson says a passphrase makes a stolen private-key file "useless by itself" and that key permissions must
+    be 600; no qualification on passphrase strength is given.
+  claim_ru: Урок говорит, что парольная фраза делает украденный файл приватного ключа «бесполезным сам по себе» и что права
+    на ключ должны быть 600; оговорок о стойкости фразы нет.
+  type: teaching
+  polarity: positive
+  scope_en: Stated as an absolute; no qualifier on passphrase strength or key derivation.
+  scope_ru: Сказано как абсолют; оговорки о стойкости фразы и выводе ключа нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:21
+    quote: ключа сам по себе бесполезен.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:21
+    quote: Права на приватный ключ должны быть `600`, иначе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-agent
+  claim_en: The lesson explains ssh-agent as holding the decrypted key in memory and warns that anyone with access to the
+    agent socket can use it while the key is loaded; mitigations are a lifetime (ssh-add -t 3600) and per-signature confirmation
+    (ssh-add -c) (REF-003).
+  claim_ru: Урок объясняет ssh-agent как процесс, хранящий расшифрованный ключ в памяти, и предупреждает, что любой с доступом
+    к сокету агента может им пользоваться, пока ключ загружен; меры — время жизни (ssh-add -t 3600) и подтверждение каждой
+    подписи (ssh-add -c) (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:28
+    quote: любой, кто получил доступ к сокету агента (`$SSH_AUTH_SOCK`), может им
+    relation: supports
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:29
+    quote: Поэтому ограничивайте время жизни (`ssh-add -t
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-forwardagent
+  claim_en: 'Agent forwarding (ForwardAgent yes) is called convenient but dangerous: root on a compromised intermediate server
+    can use the learner''s agent; ProxyJump/-J is named as safer because it does not expose the agent to the intermediate
+    host.'
+  claim_ru: 'Agent forwarding (ForwardAgent yes) назван удобным, но опасным: root на скомпрометированном промежуточном сервере
+    может использовать агент; безопаснее ProxyJump/-J, который не раскрывает агент промежуточному узлу.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:32
+    quote: 'но опасно: на скомпрометированном промежуточном сервере чужой root может'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:33
+    quote: Безопаснее `ProxyJump`/`-J`, который не раскрывает агент
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-known-hosts
+  claim_en: known_hosts protects against man-in-the-middle by comparing the server key on every connection; the lesson names
+    the trust-on-first-use risk (blind "yes"), HashKnownHosts, StrictHostKeyChecking and says the REMOTE HOST IDENTIFICATION
+    HAS CHANGED warning must not be silenced blindly (REF-003).
+  claim_ru: known_hosts защищает от man-in-the-middle, сверяя ключ сервера при каждом соединении; урок называет риск trust
+    on first use (бездумное «yes»), HashKnownHosts, StrictHostKeyChecking и говорит, что предупреждение REMOTE HOST IDENTIFICATION
+    HAS CHANGED нельзя гасить вслепую (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:39
+    quote: '[REF-003]. Это защита от man-in-the-middle: подменённый сервер не пройдёт'
+    relation: supports
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:40
+    quote: проверку. Практический риск — бездумное `yes` при первом подключении (TOFU,
+    relation: supports
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:44
+    quote: Предупреждение `REMOTE HOST IDENTIFICATION HAS CHANGED` нельзя гасить вслепую —
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-hardening
+  claim_en: 'Minimal sshd hardening per OpenSSH documentation (REF-003): PasswordAuthentication no, PermitRootLogin no, PubkeyAuthentication
+    yes, AllowUsers/AllowGroups, check with sshd -t before restart.'
+  claim_ru: 'Минимальный hardening sshd по документации OpenSSH (REF-003): PasswordAuthentication no, PermitRootLogin no,
+    PubkeyAuthentication yes, AllowUsers/AllowGroups, проверка sshd -t перед перезапуском.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:48
+    quote: 'набор по документации OpenSSH [REF-003]: `PasswordAuthentication no` (только'
+    relation: supports
+  - source: b66-m2l1-ref003
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:52
+    quote: '`sshd -t`, и только затем сервис перезапускается.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-port-limit
+  claim_en: The lesson says changing the SSH port reduces log noise but is not real protection (security through obscurity)
+    and must not be relied on.
+  claim_ru: Урок говорит, что смена порта SSH снижает шум в логах, но не является настоящей защитой (security through obscurity),
+    и полагаться на неё нельзя.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:53
+    quote: в логах, но не настоящая защита (security through obscurity), поэтому полагаться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-practice
+  claim_en: 'Practice on the learner''s own stand: generate an ed25519 key with passphrase, install the public key, load it
+    with a one-hour lifetime and confirmation, compare the server fingerprint locally on the first connection, set PasswordAuthentication
+    no and PermitRootLogin no, and keep a short journal.'
+  claim_ru: 'Практика на своём стенде: создать ключ ed25519 с парольной фразой, установить публичный ключ, загрузить его на
+    час с подтверждением, сверить отпечаток сервера локально при первом подключении, выставить PasswordAuthentication no и
+    PermitRootLogin no, вести краткий журнал.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:58
+    quote: Выполните на своём учебном стенде (виртуалка/контейнер из M1), к которому у вас
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:67
+    quote: подключитесь и при первом разе сверьте отпечаток сервера с тем, что вы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-safety
+  claim_en: 'Out of scope: key guessing, bypassing host verification and authenticating to other people''s systems; private
+    keys, agent contents and known_hosts are sensitive data that must not be published, and the agent must not be forwarded
+    to untrusted hosts.'
+  claim_ru: 'Вне рамок курса: подбор ключей, обход проверки хоста и аутентификация на чужих системах; приватные ключи, содержимое
+    агента и known_hosts — чувствительные данные, их нельзя публиковать, а агент нельзя пробрасывать на недоверенные узлы.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:78
+    quote: Подбор ключей, обход проверки хоста и
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:81
+    quote: агент на узлы, которым не доверяете.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66
+- id: f-b66-m2l1-outcome
+  claim_en: 'Stated outcome: the learner can create a passphrase-protected ed25519 key, use ssh-agent safely, trust hosts
+    by fingerprint, and apply a minimal checked sshd_config; no assessment is described.'
+  claim_ru: 'Заявленный итог: ученик умеет создать ключ ed25519 с парольной фразой, безопасно работать с ssh-agent, доверять
+    хостам по отпечаткам и применить минимальный проверяемый sshd_config; оценка не описана.'
+  type: prediction
+  polarity: positive
+  scope_en: Learning outcome only; no assessment criteria are given.
+  scope_ru: Только учебный итог; критерии оценки не даны.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/01-klyuchi-agenty-known-hosts-hardening/content.md:85
+    quote: После урока вы умеете создать защищённый парольной фразой `ed25519`-ключ,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-courses-hub-ver-b66
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b66

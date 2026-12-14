@@ -1,0 +1,339 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapsrc-six-layers
+  claim_en: 'The file sets out six source layers for the course: school, media, study repository, official, technical and
+    primary.'
+  claim_ru: 'Файл задаёт шесть слоёв источников курса: школа, медиа, исследовательский репозиторий, официальное, техническое
+    и первичное.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:17
+    quote: '| school / школа |'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:22
+    quote: '| primary / первичное |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-separation-rule
+  claim_en: A separation rule sits between all source layers and their use in the course; the diagram routes every layer through
+    it.
+  claim_ru: Правило разделения стоит между всеми слоями источников и их использованием в курсе; диаграмма пропускает каждый
+    слой через него.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:7
+    quote: SEP["Separation rule / Правило разделения"]
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:12
+    quote: SEP --> COURSE
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-school-cultural
+  claim_en: The school layer (Arcanum12th UAP narrative corpus) is an author and cultural layer, to be separated from engineering
+    claims.
+  claim_ru: Слой школы (нарративный корпус Arcanum12th по UAP) — авторский и культурный слой, который нужно отделять от инженерных
+    утверждений.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-arcanum-uap-corpus-uapsrc
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:17
+    quote: Author/cultural layer; separate from engineering claims
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-media-leads
+  claim_en: The media layer is used as source leads for interviews, Area S4, Element 115 and context, not as evidence.
+  claim_ru: Слой медиа используется как наводки по интервью, Area S4, элементу 115 и контексту, не как доказательство.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-media-uap-topics-uapsrc
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:18
+    quote: Source leads for interviews, Area S4, Element 115 and context
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-study-main-base
+  claim_en: 'The ASRP UAP study repository is named the main research base: protocols, publications, archives, patents, people
+    analysis.'
+  claim_ru: 'Репозиторий исследования ASRP по UAP назван главной исследовательской базой: протоколы, публикации, архивы, патенты,
+    people analysis.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-asrp-uap-study-uapsrc
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:19
+    quote: 'Main research base: protocols, publications, archives, patents, people analysis'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-official-baseline
+  claim_en: Official releases (NASA, AARO, ODNI, NARA) serve as the evidence baseline, terminology and public-data limits.
+  claim_ru: Официальные релизы (NASA, AARO, ODNI, NARA) служат базой доказательности, терминологии и границ публичных данных.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-official-releases
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:20
+    quote: Evidence baseline, terminology and public-data limits
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the quote is not at the cited line or does not say this.
+  falsifiable_by_ru: Запись неверна, если цитата не стоит по указанному адресу или не говорит этого.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-technical-methods
+  claim_en: Technical references are used for measurement, reverse-engineering and laboratory methods.
+  claim_ru: Технические источники используются для измерений, реверс-инжиниринга и лабораторных методов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uapre-technical-references
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:21
+    quote: Measurement, reverse-engineering and laboratory methods
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22
+- id: f-uapsrc-hal5-historical
+  claim_en: The HAL5 2018 Amy Eskridge package is a historical anti-gravity lecture and a lead to Institute for Exotic Science.
+  claim_ru: Пакет HAL5 2018 Amy Eskridge — историческая лекция об антигравитации и наводка на Institute for Exotic Science.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uapre-hal5-eskridge-2018-uapsrc
+    locator: courses/uap-reverse-engineering/knowledge/source-materials/README.md:22
+    quote: Historical anti-gravity lecture and Institute for Exotic Science lead
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b22
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b22

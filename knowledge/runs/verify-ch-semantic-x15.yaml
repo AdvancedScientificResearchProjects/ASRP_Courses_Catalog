@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-x15
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/03-safety-vhod-uderzhanie-vyhod/homework
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/04-dvojka-mechej-ogon-energiya/homework
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/04-dvojka-mechej-ogon-energiya
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/05-dvojka-dinariev-zemlya-struktura
+  sha256: null
+outputs:
+- path: knowledge/findings/x15-es-m08-l03-safety-homework.yaml
+  sha256: null
+- path: knowledge/findings/x15-es-m08-l04-two-swords-homework.yaml
+  sha256: null
+- path: knowledge/findings/x15-es-m08-l04-two-swords.yaml
+  sha256: null
+- path: knowledge/findings/x15-es-m08-l05-two-pentacles-meta.yaml
+  sha256: null
+counts:
+  findings_checked: 67
+  passed: 66
+  failed: 1
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/03-safety-vhod-uderzhanie-vyhod/homework
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields: []
+  notes_en: 'Quotes verbatim (every locator opened; exact lines). 8 own-text findings set proven (the document says this);
+    gate and calque kept stated because part of the claim is the writer''s reading. No personal data, prices or student data
+    recorded. Strengths recorded fairly: the homework trains stopping, not going deeper, states four hard boundaries and says
+    it neither confirms ability nor diagnoses nor is safe for everyone. Unrecorded: the six outputs ask to read knowledge/practices
+    and evidence-ladder files that are not in this batch. Core candidates not promoted (precedent b02, b03).'
+  notes_ru: 'Цитаты дословны (все локаторы открыты). 8 findings с basis own-text получили proven (документ так говорит); gate
+    и calque остаются stated, поскольку часть утверждения — прочтение писателя. Персональных данных, цен и данных студентов
+    нет. Сильные стороны отражены: задание учит останавливаться, а не углубляться, называет четыре жёсткие границы и прямо
+    говорит, что не подтверждает способностей, не диагностирует и не безопасно для всех. Кандидаты в core не повышены (прецедент
+    b02, b03).'
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/04-dvojka-mechej-ogon-energiya/homework
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields: []
+  notes_en: 'Quotes verbatim (every locator opened). 8 own-text findings proven; study-text findings stay stated. No personal
+    data, prices or student data recorded. Unrecorded inconsistency: homework.yaml description (lines 10-11) says classify
+    ''a lesson claim'' (one) while the body asks for four statements (line 18); the lesson text asks 10 trials (en.md:204)
+    while the homework asks 25 (line 15). Strengths: logging before feedback, correct 20% baseline, an explicit negative control
+    (Rosa 1998) and a forbidden-claims list. Core candidates not promoted.'
+  notes_ru: 'Цитаты дословны. 8 findings own-text — proven; study-text остаются stated. Персональных данных, цен и данных
+    студентов нет. Не отражено: описание в homework.yaml (строки 10-11) говорит об одном утверждении урока, а текст просит
+    четыре (строка 18); урок просит 10 попыток (en.md:204), задание — 25 (строка 15). Сильные стороны: запись до обратной
+    связи, верная база 20 %, отрицательный контроль (Rosa 1998), список запрещённых формулировок. Кандидаты в core не повышены.'
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/04-dvojka-mechej-ogon-energiya
+  findings_checked: 38
+  passed: 37
+  failed: 1
+  failed_ids:
+  - f-x15l4-zener-method-empty
+  promoted_core: 0
+  normalised_fields:
+  - 'f-x15l4-diagram-lost: evidence locator ru.md:37 corrected to :36; same quote'
+  notes_en: 'Quotes verbatim after one locator correction (diagram-lost ru.md:37 -> :36, same quote). 16 own-text findings
+    proven, 4 own-text kept stated where the claim carries the writer''s reading (quadrant-no-data, worked-example, joke-century-chance,
+    ru-esp-artefact) ; study-text stay stated. Failed: zener-method-empty overstates (the diagram has two message lines, en.md:174-177).
+    No personal data, prices or student data recorded (the named example student is not recorded). Source names for SRC-122/124
+    come from the Russian twin only; none of the cited works was opened, so every study-text finding means ''the lesson says
+    a source says this''. Strengths: the lesson states author model versus science, calls the biofield test a null, the remote-viewing
+    verdict null and a single Zener run noise, gives a safety stop and no guarantee. Weak points recorded: no data behind
+    the quadrant numbers, the ''century'' of replication is loose, the English text is incomplete (empty method, truncated
+    diagram and footer), no draft marker. Core candidates not promoted.'
+  notes_ru: 'Цитаты дословны после одной правки локатора (diagram-lost ru.md:37 -> :36, цитата та же). Own-text findings:
+    proven, кроме тех, где утверждение содержит прочтение писателя (quadrant-no-data, worked-example, joke-century-chance,
+    ru-esp-artefact) — они stated; study-text остаются stated. Не прошёл: zener-method-empty преувеличивает (в диаграмме есть
+    две строки сообщений, en.md:174-177). Персональных данных, цен и данных студентов нет. Названия SRC-122/124 берутся только
+    из русского двойника; ни одна из цитируемых работ не открывалась, поэтому study-text означает «урок говорит, что источник
+    говорит так». Сильные стороны: урок разделяет авторскую модель и науку, называет тест биополя нулевым, вердикт по дистанционному
+    видению нулевым, а один прогон Зенера — шумом, даёт стоп-сигнал безопасности и не обещает результата. Слабые места: нет
+    данных за числами квадранта, «век» репликации неточен, английский текст неполон, метки черновика нет. Кандидаты в core
+    не повышены.'
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/05-dvojka-dinariev-zemlya-struktura
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields:
+  - 'f-x15l5-index: evidence locator lesson.yaml:4 corrected to :3; same quote'
+  notes_en: 'Quotes verbatim; locator of f-x15l5-index corrected :4 -> :3 (same quote). f-x15l5-title proven (the metadata
+    say this); f-x15l5-index kept stated because the remark on the pattern of titles is the writer''s inference, which the
+    claim itself labels. Metadata only: no goal, structure, status marker, claims or sources exist in this batch, and none
+    was invented. No personal data, prices or student data.'
+  notes_ru: 'Цитаты дословны; локатор f-x15l5-index исправлен :4 -> :3 (цитата та же). f-x15l5-title — proven (метаданные
+    так говорят); f-x15l5-index остаётся stated, так как замечание о порядке названий — вывод писателя, что отмечено в самом
+    утверждении. Только метаданные: цели, структуры, метки статуса, утверждений и источников в этой партии нет, и ничего не
+    выдумано. Персональных данных, цен и данных студентов нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-me-course-map-modules
+  path: courses/microelectronics/guide
+  title_en: 'Microelectronics course: course map, modules and lessons, figures, guide index (4 guide pages grouped)'
+  title_ru: 'Курс по микроэлектронике: карта курса, модули и уроки, рисунки, индекс руководства (сгруппированы 4 страницы)'
+  genre: reference
+  topic: microelectronics-course
+  thesis_en: 'The structure of a five-module, ten-lesson draft course: each module has two lessons, each lesson cites reference
+    ids, none is synced to the platform, and the guide pages only restate the module.yaml and lesson.yaml files.'
+  thesis_ru: 'Структура черновика курса из пяти модулей и десяти уроков: в каждом модуле два урока, каждый урок цитирует id
+    литературы, ни один не синхронизирован с платформой, а страницы руководства только пересказывают файлы module.yaml и lesson.yaml.'
+  rests_on:
+  - finding: f-me56-map-counts
+    relation: supports
+  - finding: f-me56-map-module-descriptions
+    relation: supports
+  - finding: f-me56-map-lesson-refs
+    relation: supports
+  - finding: f-me56-mod-all-draft-unpublished
+    relation: supports
+  - finding: f-me56-map-refs-caveat
+    relation: qualifies
+  - finding: f-me56-map-advanced-ref
+    relation: qualifies
+  source_base_en: 'Grouping used: COURSE_MAP.md, MODULES.md, FIGURES.md and guide/README.md are recorded as one document because
+    they are generated views of the same 15 yaml files. They rest on the course''s own module and lesson yaml files, the old
+    README and the reference list; they retell no outside study. The pages translate Russian titles and say so. Strength:
+    they say what the reference-id counts do not prove. Limit: lesson texts are not summarised, so what the lessons teach
+    and whether they match their cited sources is unchecked here.'
+  source_base_ru: 'Использована группировка: COURSE_MAP.md, MODULES.md, FIGURES.md и guide/README.md записаны одним документом,
+    так как это сгенерированные представления одних и тех же 15 yaml-файлов. Они опираются на собственные yaml-файлы модулей
+    и уроков, старый README и список литературы; чужих исследований не пересказывают. Страницы переводят русские названия
+    и говорят об этом. Сильная сторона: они оговаривают, что подсчёты id литературы ничего не доказывают. Предел: тексты уроков
+    не пересказаны, поэтому что уроки преподают и совпадает ли это с цитируемыми источниками, здесь не проверено.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/microelectronics
+    relation: repeats_idea
+    note_en: The passport carries the same module and lesson table.
+    note_ru: Паспорт содержит ту же таблицу модулей и уроков.
+    evidence: courses/microelectronics/guide/COURSE_MAP.md:33
+  - document: courses/microelectronics/guide/EVIDENCE.md
+    relation: related
+    note_en: The reference list that the lesson reference ids point to.
+    note_ru: Список литературы, на который указывают id в уроках.
+    evidence: courses/microelectronics/guide/COURSE_MAP.md:56
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Embedded Systems Programming'
+    relation: same_topic
+    note_en: Module 5 is about debugging and a final mini-project; the hub's embedded-systems course is a sibling, no link
+      is stated in these pages.
+    note_ru: Модуль 5 посвящён отладке и мини-проекту; курс хаба по встраиваемым системам — соседний, на этих страницах связь
+      не заявлена.
+  open_questions_en:
+  - What do the ten content.md files teach, and do they match the reference ids they cite (not checked)?
+  - Why does only half of the lessons have a Sources heading although every lesson cites reference ids?
+  - Does lesson 2.2 use REF-002 beyond background, given its advanced caution?
+  open_questions_ru:
+  - Чему учат десять файлов content.md и совпадают ли они с цитируемыми id литературы (не проверено)?
+  - Почему заголовок «Источники» есть лишь у половины уроков, хотя все уроки цитируют id литературы?
+  - Использует ли урок 2.2 REF-002 глубже фонового уровня, учитывая оговорку о продвинутом уровне?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/microelectronics/guide/COURSE_MAP.md'' -> ''courses/microelectronics/guide'': one
+      path per record, no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3
+      self locators). The files read are those of the findings'' locators. [assemble-hub] links_internal courses/microelectronics/README.md
+      -> courses/microelectronics (the document record that holds this file). [assemble-hub] links_other_hubs relation ''related''
+      -> ''same_topic'' (closed list) for ''course: Embedded Systems Programming''.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

@@ -1,0 +1,67 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b21-uap-patent-corpus-readme
+  path: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP course: patent corpus index (patents/README.md)'
+  title_ru: 'Курс UAP: индекс патентного корпуса (patents/README.md)'
+  genre: reference
+  topic: uap-course
+  thesis_en: The README indexes a working corpus of 14 patent records (PAT-001 to PAT-014) and frames each as a public technical
+    claim useful for extracting mechanisms and test requirements, not as proof that a propulsion device works.
+  thesis_ru: README индексирует рабочий корпус из 14 патентных записей (PAT-001…PAT-014) и рассматривает каждую как публичное
+    техническое утверждение, полезное для извлечения механизмов и требований к проверке, а не как доказательство работы движителя.
+  rests_on:
+  - finding: f-b21-uap-patent-corpus-readme-record-is-claim-not-proof
+    relation: supports
+  - finding: f-b21-uap-patent-corpus-readme-purpose-working-corpus
+    relation: supports
+  - finding: f-b21-uap-patent-corpus-readme-pat014-local-asrp
+    relation: qualifies
+  - finding: f-b21-uap-patent-corpus-readme-grouping-differs-from-studio
+    relation: qualifies
+  source_base_en: An index page; it lists patents by number and track, with no study retold and no data. Patent numbers were
+    not opened here; PAT-014 additionally rests on an unnamed local ASRP file.
+  source_base_ru: Страница-индекс; перечисляет патенты по номерам и трекам, без пересказа исследований и данных. Номера патентов
+    здесь не открывались; PAT-014 дополнительно опирается на неназванный локальный файл ASRP.
+  links_internal:
+  - document: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+    relation: part_of_series
+    note_en: The README is the index of the corpus that the studio introduces.
+    note_ru: README — индекс корпуса, который вводит студия.
+    evidence: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md:3
+  - document: courses/uap-reverse-engineering/knowledge/engineering/technology-matrix.md
+    relation: related
+    note_en: Linked at the top; the matrix cites this corpus as its primary patent dataset.
+    note_ru: Ссылка вверху; матрица называет этот корпус основным патентным набором.
+    evidence: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md:3
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The README marks PAT-011 and PAT-012 as applications and says no record is proof a device works; the hub claim
+      says an application is not validation. The README retells no study.
+    note_ru: 'README помечает PAT-011 и PAT-012 как заявки и говорит, что ни одна запись не доказывает работу устройства;
+      заявление хаба: заявка не есть подтверждение. Исследований README не пересказывает.'
+    finding: f-b21-uap-patent-corpus-readme-two-are-applications
+  links_other_hubs:
+  - target: 'course: UAP Reverse Engineering'
+    relation: part_of
+    note_en: Patent corpus index of the engineering track.
+    note_ru: Индекс патентного корпуса инженерного трека.
+  open_questions_en:
+  - Which local ASRP file stands behind PAT-014?
+  - Does patent-corpus.md give grant or application status for each record, and when was it checked?
+  open_questions_ru:
+  - Какой локальный файл ASRP стоит за PAT-014?
+  - Указывает ли patent-corpus.md статус (патент или заявка) для каждой записи и когда он проверен?
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  origin: agent:2026-12-13:run-courses-hub-b21

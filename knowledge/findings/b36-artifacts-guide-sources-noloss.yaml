@@ -1,0 +1,317 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b36-guide-sources-noloss-layers
+  claim_en: 'Source layers: course.yaml, modules, knowledge (safety, source map, research), and three submodules (school documents,
+    ASRP.media documents, the publishing CLI).'
+  claim_ru: 'Слои источников: course.yaml, modules, knowledge (безопасность, карта источников, исследования) и три сабмодуля
+    (документы школы, документы ASRP.media, CLI публикации).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/SOURCES.md:17
+    quote: Safety, source map, research/reference layer.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/SOURCES.md:30
+    quote: 'three entries: `knowledge/arcanum12th-documents`, `knowledge/asrp.media-documents`, `clis/arcanum12th-cli`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-source-map-school
+  claim_en: 'Source-map rows SRC-001 and SRC-002 (school): collect terminology, typology and practical scenarios of use from
+    school materials on artifacts; turn oral practices of manufacturing into a bill of materials, steps, checks and a journal.'
+  claim_ru: 'Строки карты SRC-001 и SRC-002 (школа): собрать терминологию, типологию и практические сценарии из материалов
+    школы об артефактах; превратить устные практики изготовления в перечень материалов, шаги, проверки и журнал.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b36-arcanum-school-materials
+    locator: courses/artifacts/guide/SOURCES.md:38
+    quote: '| SRC-001 | school | School materials on artifacts | Collect terminology, typology and practical scenarios of
+      use. |'
+    relation: supports
+  - source: b36-arcanum-school-materials
+    locator: courses/artifacts/guide/SOURCES.md:39
+    quote: '| SRC-002 | school | Manufacturing protocols | Turn oral practices into a bill of materials, steps, checks, a
+      journal. |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''b36-arcanum-school-materials'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-source-map-media
+  claim_en: 'Source-map row SRC-003 (media): use ASRP/media texts about devices and artifacts to separate research hypotheses
+    from verifiable engineering claims.'
+  claim_ru: 'Строка SRC-003 (медиа): использовать тексты ASRP/media об устройствах и артефактах, чтобы отделять исследовательские
+    гипотезы от проверяемых инженерных утверждений.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b36-asrp-media-texts
+    locator: courses/artifacts/guide/SOURCES.md:40
+    quote: '| SRC-003 | media | ASRP/media texts about devices and artifacts | Separate research hypotheses from verifiable
+      engineering claims. |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''b36-asrp-media-texts''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-source-map-museum
+  claim_en: 'Source-map row SRC-004: museum and historical materials are to be used as an evidence layer for the cultural
+    functions of amulets.'
+  claim_ru: 'Строка SRC-004: музейные и исторические материалы использовать как слой доказательств культурных функций амулетов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: b36-museum-and-historical-material
+    locator: courses/artifacts/guide/SOURCES.md:41
+    quote: '| SRC-004 | media | Museum/historical materials | Use as an evidence layer for the cultural functions of amulets.
+      |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-not-run
+  claim_en: 'Nothing in the repository shows that the CLI publishing workflow has been run: all remote_id fields are empty.'
+  claim_ru: 'Ничто в репозитории не показывает запуска процесса публикации через CLI: все поля remote_id пусты.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/SOURCES.md:57
+    quote: 'Nothing in this repository shows that the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-no-loss
+  claim_en: 'Owner rule for the showcase: nothing is deleted and nothing is modified, only the presentation changes; the previous
+    README is kept byte-identical in the archive.'
+  claim_ru: 'Правило владельца для витрины: ничего не удаляется и не изменяется, меняется только подача; прежний README хранится
+    в архиве побайтно.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/NO_LOSS.md:11
+    quote: nothing is deleted and nothing is modified; only the presentation changes.
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/NO_LOSS.md:15
+    quote: is kept byte-identical in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36
+- id: f-b36-guide-sources-noloss-checks
+  claim_en: A verifier runs hard checks H1-H14 (archive identity, numbers and links present, no file deleted or changed against
+    the tag, no personal names, English pages without Cyrillic) and soft checks S1-S4 for human review.
+  claim_ru: Верификатор выполняет жёсткие проверки H1–H14 (идентичность архива, наличие чисел и ссылок, ни один файл не удалён
+    и не изменён относительно тега, нет личных имён, английские страницы без кириллицы) и мягкие S1–S4 для просмотра человеком.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/artifacts/guide/NO_LOSS.md:28
+    quote: '`tools/verify_no_loss.py` runs these hard checks'
+    relation: supports
+  - source: self
+    locator: courses/artifacts/guide/NO_LOSS.md:42
+    quote: 'Soft checks (S1-S4: proper names, sentence coverage, table rows, EN/RU parity) are listed for human review.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b36
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b36

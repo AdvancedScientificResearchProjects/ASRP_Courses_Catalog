@@ -1,0 +1,37 @@
+run_id: vrf-courses-hub-b09
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: docs/reviews/2026-09-07-context-upload-research.md
+  findings_checked: 31
+  passed: 31
+  failed: 0
+  promoted_core: 0
+- path: docs/reviews/2026-09-07-copyright-audit.md
+  findings_checked: 26
+  passed: 24
+  failed: 2
+  failed_ids:
+  - f-cpaudit-clean-twelve
+  - f-cpaudit-tooling-gap
+  promoted_core: 0
+notes: 'No personal data, prices, contract terms or student data recorded (the audit''s truncated analytics key and git remotes
+  are not in the findings). own-text and own-data findings that pass are set to proven (the document says this); study-text
+  stay stated. Not promoted to core (K12 needs falsifiability fields), candidates: f-ctxup-no-lesson-module-link, f-ctxup-no-link-rewriting,
+  f-ctxup-cannot-cut-blocks-now, f-ctxup-revised-conclusion, f-ctxup-stopped-by-budget, f-cpaudit-verdict, f-cpaudit-three-blockers,
+  f-cpaudit-totals, f-cpaudit-not-legal-opinion, f-cpaudit-private-visibility. Document-record links_internal paths (docs/...)
+  are not corner documents; the checker flags them in quote_check only.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b09-context-upload-research.yaml
+  sha256: n/a
+- path: knowledge/findings/b09-copyright-audit.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b09-context-upload-research.yaml
+  sha256: n/a
+- path: knowledge/findings/b09-copyright-audit.yaml
+  sha256: n/a

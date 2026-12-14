@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-me-no-loss
+  path: courses/microelectronics/guide/NO_LOSS.md
+  title_en: 'Microelectronics course: no-loss and archive page'
+  title_ru: 'Курс по микроэлектронике: страница о сохранности и архиве'
+  genre: reference
+  topic: microelectronics-course
+  thesis_en: 'The showcase layer around the course changed only presentation: the old README is archived byte-identical and
+    a verifier script is said to prove that no original file was lost or changed; the page says nothing about the course''s
+    teaching content.'
+  thesis_ru: 'Слой витрины вокруг курса изменил только подачу: старый README архивирован побайтно, а скрипт-верификатор, как
+    сказано, доказывает, что ни один исходный файл не потерян и не изменён; о содержании обучения страница ничего не говорит.'
+  rests_on:
+  - finding: f-me56-nl-rule
+    relation: supports
+  - finding: f-me56-nl-archive
+    relation: supports
+  - finding: f-me56-nl-added
+    relation: supports
+  - finding: f-me56-nl-checks
+    relation: qualifies
+  source_base_en: 'The page rests on the course repository''s own files (the archived README, a verifier script and a git
+    tag) and states checks it does not run itself. No outside source is used. Strength: the checks are concrete and a soft-check
+    list is left for human review. Limit: the writer did not run tools/verify_no_loss.py, so the no-loss claim is recorded
+    only as what the page says. No health, ability or price claim.'
+  source_base_ru: 'Страница опирается на собственные файлы репозитория курса (архивный README, скрипт-верификатор и git-тег)
+    и описывает проверки, которые сама не запускает. Внешних источников нет. Сильная сторона: проверки конкретны, а список
+    мягких проверок оставлен для человека. Предел: писатель не запускал tools/verify_no_loss.py, поэтому утверждение о без
+    потерь записано лишь как слова страницы. Утверждений о здоровье, способностях и цен нет.'
+  author_en: null
+  series:
+    id: microelectronics-guide
+    part: 6
+    of: 6
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/microelectronics
+    relation: repeats_idea
+    note_en: The passport has a short No-loss section with the same two commands.
+    note_ru: В паспорте есть краткий раздел No-loss с теми же двумя командами.
+    evidence: courses/microelectronics/guide/NO_LOSS.md:24
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Does tools/verify_no_loss.py pass today (not run by this record)?
+  - The page promises that no personal names from a platform snapshot appear; a human may check.
+  open_questions_ru:
+  - Проходит ли tools/verify_no_loss.py сегодня (эта запись его не запускала)?
+  - Страница обещает, что личных имён из снимка платформы нет; человек может проверить.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_internal courses/microelectronics/README.md -> courses/microelectronics (the document record
+      that holds this file).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

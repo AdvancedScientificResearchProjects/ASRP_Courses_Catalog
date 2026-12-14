@@ -1,0 +1,227 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b53
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/finsler-geometry/modules/04-randers-zermelo-applications/lessons
+  sha256: null
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers
+  sha256: null
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook
+  sha256: null
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation
+  sha256: null
+- path: courses/lucid-dreams/course.yaml
+  sha256: 9629f5562aefaa9cb4ae75e0cd9bb63e5f4684f1ad537cb258dca23b78b94593
+- path: courses/lucid-dreams/guide/EVIDENCE.md
+  sha256: a022edfde788f6fc46725bc81b7494968d05b37dfb231dc7348e01aa9cf6ef07
+- path: courses/lucid-dreams/guide/MAP.md
+  sha256: 59ee9e9eea5cb7fd42392bd3224dc10d4aa7787d4931e62daa71572badeec644
+- path: courses/lucid-dreams/guide/NOLOSS.md
+  sha256: 76cdad7a985e8f749877e409a89b65218c10520c683b238acb001d6204a562dc
+- path: courses/lucid-dreams/guide/OPEN.md
+  sha256: 5757f23bf972570ebdf322d93222516ae11b9ebd0b550917b66660c9fda81441
+- path: courses/lucid-dreams/README.md
+  sha256: b9b9a508b16a072ab6f6b1f836fd1c959d1a24fd36faebe7bac537329191a434
+outputs:
+- path: knowledge/findings/b53-finsler-m04-applications-lessons.yaml
+  sha256: null
+- path: knowledge/findings/b53-finsler-m05-l01-reading-papers.yaml
+  sha256: null
+- path: knowledge/findings/b53-finsler-m05-l02-final-notebook.yaml
+  sha256: null
+- path: knowledge/findings/b53-finsler-m05-module-files.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-course-yaml.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-guide-evidence.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-guide-map-modules-figures.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-guide-noloss.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-guide-open.yaml
+  sha256: null
+- path: knowledge/findings/b53-lucid-readme.yaml
+  sha256: null
+counts:
+  findings_checked: 136
+  passed: 135
+  failed: 1
+  promoted_core: 0
+documents:
+- path: courses/finsler-geometry/modules/04-randers-zermelo-applications/lessons
+  findings_checked: 22
+  passed: 22
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. Strengths: the lesson separates a theorem (with stated conditions) from analogy
+    and history and says Randers 1941 is a historical bridge, not consensus. Cited works are named by course reference codes
+    only and were not opened (resolution probable). Scope text of several findings is the generic ''teaching statement'' boilerplate;
+    harmless.'
+  notes_ru: 'Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Сильная сторона: урок отделяет теорему (с условиями) от аналогии и истории и говорит,
+    что Рандерс 1941 — исторический мост, а не консенсус. Работы названы только кодами ссылок курса и не открывались (resolution
+    probable).'
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/01-reading-finsler-papers
+  findings_checked: 16
+  passed: 15
+  failed: 1
+  failed_ids:
+  - f-fm5r-protocol-three-passes
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. Failed: f-fm5r-protocol-three-passes (the ''what was understood / taken on
+    trust'' boundary is stated for research-level papers only, not for pass 3 in general); it is also in the document''s rests_on,
+    so assemble drops it there. Strengths recorded fairly: the lesson ranks sources by reliability and marks unsupported formulas
+    UNVERIFIED; it makes no effect claims.'
+  notes_ru: 'Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Не прошёл: f-fm5r-protocol-three-passes (граница «что понято / что взято на доверие»
+    задана только для research-уровня, а не для прохода 3 вообще); он есть и в rests_on документа, assemble уберёт его оттуда.
+    Сильные стороны: урок ранжирует источники по надёжности и помечает неподкреплённые формулы UNVERIFIED; эффектов не заявляет.'
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation/lessons/02-final-project-computational-notebook
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields:
+  - 'f-fm5n-metric-chern: one evidence item added (see verification.notes); record unchanged otherwise'
+  notes_en: Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. One evidence item added to f-fm5n-metric-chern (definition lines 20-21). The
+    lesson's 'main skill of a researcher' sentence is recorded as an unsupported effect-on-ability opinion (E0); the lesson
+    also states an acceptance criterion and says physics framing is historical.
+  notes_ru: Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. К f-fm5n-metric-chern добавлена одна цитата (определение, строки 20-21). Фраза про
+    «главный навык исследователя» записана как неподкреплённое мнение об эффекте на способности (E0); урок также задаёт критерий
+    сдачи и называет физическую рамку исторической.
+- path: courses/finsler-geometry/modules/05-research-workflow-and-computation
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. Module outcome sentence is a generic learning-outcome statement with no assessment;
+    recorded as E0 teaching. The document's source_base remark that it 'looks like a template' is the writer's inference,
+    not text (document record only, left as an open question).
+  notes_ru: Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Фраза о результате модуля — общая формулировка без оценки; записана как teaching E0.
+    Замечание в source_base документа, что она «похожа на шаблон», — вывод писателя, не текст (только запись документа, оставлено
+    как открытый вопрос).
+- path: courses/lucid-dreams/course.yaml
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. The long title (transcendental states, VR training of orientation, Body Food
+    System from genetics and microbiome) is recorded as a title-only claim; grep of modules/ confirms 0 mentions of virtual
+    reality or the Body Food System, consistent with the guide's OPEN.md. The course UUID appears only in a quote (an identifier,
+    not personal data).
+  notes_ru: Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Длинное название (трансцендентные состояния, тренировка ориентации в ВР, Body Food
+    System на основе генетики и микробиома) записано как заявление только в названии; поиск по modules/ подтверждает 0 упоминаний
+    ВР и Body Food System. UUID курса есть только в цитате (идентификатор, не персональные данные).
+- path: courses/lucid-dreams/guide/EVIDENCE.md
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. The page quotes the course''s own presentation rules (strengths: modest induction
+    efficacy, pilot-level applications, mandatory risks, no guarantees) and the research brief; named works (LaBerge, Stumbrys,
+    Tan, Soffer-Dudek, Vallat and Ruby) are cited by author/year only and were not opened. ''Proven phenomenon'' is the course''s
+    own wording.'
+  notes_ru: 'Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Страница цитирует собственные правила подачи курса (сильные стороны: скромная эффективность
+    индукции, пилотные применения, обязательные риски, запрет гарантий) и краткую справку; названные работы указаны только
+    автором и годом и не открывались. «Доказанное явление» — формулировка самого курса.'
+- path: courses/lucid-dreams/guide/MAP.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. One document record groups MAP.md, MODULES.md and FIGURES.md; findings cite
+    all three while document.path names MAP.md only (a grouping note, not a defect of the findings). f-ldst-modules-files
+    quotes module 1 only; the same pattern holds at MODULES.md:28, :39, :50 and the repository folders match.
+  notes_ru: Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Одна запись документа объединяет MAP.md, MODULES.md и FIGURES.md; findings ссылаются
+    на все три, а document.path называет только MAP.md (заметка о группировке). f-ldst-modules-files цитирует только модуль
+    1; тот же шаблон есть в MODULES.md:28, :39, :50, папки репозитория совпадают.
+- path: courses/lucid-dreams/guide/NOLOSS.md
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. The page documents a no-loss method (archive, verifier, tests, 16 checks);
+    scripts were not run here. It says 'nothing was deleted or rewritten' and in the same sentence that README.md was rewritten
+    (README rewritten, everything else added); recorded as the page words it.
+  notes_ru: Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Страница описывает метод без потерь (архив, верификатор, тесты, 16 проверок); скрипты
+    здесь не запускались. Она говорит «ничего не удалено и не переписано» и в том же предложении, что README.md переписан;
+    записано как сказано на странице.
+- path: courses/lucid-dreams/guide/OPEN.md
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. Strengths: the page itself lists inconsistencies (title vs lessons, snapshot
+    9 modules vs 4) and what was not verified (lesson texts, submodules, PDFs). The repository''s open-questions file is retold
+    from the page''s verbatim quote; the file itself was not opened.'
+  notes_ru: 'Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Сильные стороны: страница сама перечисляет несоответствия (название и уроки, 9 модулей
+    снимка против 4) и что не проверялось (тексты уроков, подмодули, PDF). Файл открытых вопросов репозитория пересказан по
+    дословной цитате страницы; сам файл не открывался.'
+- path: courses/lucid-dreams/README.md
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  normalised_fields:
+  - 'f-ldrm-remote-id-pending: one evidence item added (see verification.notes); record unchanged otherwise'
+  notes_en: 'Quotes verbatim (every locator opened, window line..line+3; 0 misses before and after). own-text passes set proven
+    (the document says this); study-text passes stay stated. No personal data, prices or student data recorded. Core candidates
+    (rests_on) not promoted, precedent b02/b03. Claims about effects: the README makes none and quotes the course''s ban on
+    medical promises and guaranteed results. The README text names the repository''s creator (a company role, public); the
+    findings do not reproduce the name. f-ldrm-remote-id-pending got one evidence item (README.md:59). No prices, student
+    data or snapshot names recorded.'
+  notes_ru: 'Цитаты дословны (каждый локатор открыт; 0 расхождений до и после). Проходы own-text получили proven (документ
+    так говорит); study-text остаются stated. Персональных данных, цен и данных студентов нет. Кандидаты в core (rests_on)
+    не повышены, по прецеденту b02/b03. Эффекты: README их не заявляет и цитирует запрет курса на медицинские обещания и гарантии.
+    В тексте README назван создатель репозитория (роль в компании, публично); findings имя не воспроизводят. К f-ldrm-remote-id-pending
+    добавлена цитата README.md:59. Цен, данных студентов и имён из снимка нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

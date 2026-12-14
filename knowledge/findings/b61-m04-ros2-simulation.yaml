@@ -1,0 +1,821 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b61-m04-ros2-simulation-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark the module and its lessons as draft.
+  claim_ru: Описание модуля и обоих уроков помечает модуль и уроки как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-module-structure
+  claim_en: 'Module 4 (ROS 2 and simulation) lists two lessons: nodes, topics, services, actions and launch; Gazebo/MoveIt
+    workflow and the simulation-to-hardware gap.'
+  claim_ru: 'Модуль 4 (ROS 2 и симуляция) включает два урока: nodes, topics, services, actions и launch; Gazebo/MoveIt workflow
+    и simulation-to-hardware gap.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/README.md:7
+    quote: '- 1. [Nodes, topics, services, actions и launch](lessons/01-nodes-topics-services-actions-i-launch/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/README.md:8
+    quote: '- 2. [Gazebo/MoveIt workflow и simulation-to-hardware gap](lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-module-goal-template
+  claim_en: The module goal is a generic template (a working map of the topic, basic terms, checkable practice steps); the
+    same text stands unchanged in the content.md of modules 2 to 5 (compared by the writer), so it says nothing specific to
+    this topic.
+  claim_ru: Цель модуля — общий шаблон (рабочая карта темы, базовая терминология, проверяемые практические действия); тот
+    же текст без изменений стоит в content.md модулей 2-5 (сравнено писателем), поэтому о самой теме он ничего специфичного
+    не говорит.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-module-result-claim
+  claim_en: The module states a learner outcome (explain the key limits of the topic, do a minimal practice, record the result
+    in a log); no assessment, test or data on whether learners reach it is in these files.
+  claim_ru: Модуль заявляет результат для ученика (объяснить ключевые ограничения темы, выполнить минимальную практику, записать
+    результат в журнал); оценки, теста или данных о достижении результата в этих файлах нет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-module-source-guidance
+  claim_en: 'Source guidance is generic: author and media framing from knowledge/source-materials/, checkable publications,
+    standards and documentation from knowledge/research/; no specific work is named in the module file.'
+  claim_ru: 'Указание об источниках общее: авторская и медийная рамка из knowledge/source-materials/, проверяемые публикации,
+    стандарты и документация из knowledge/research/; конкретная работа в файле модуля не названа.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-ros2-graph
+  claim_en: ROS 2 is taught as a graph of interacting processes, not an engine; nodes find each other by names of topics and
+    services, giving loose coupling so a node can be restarted, replaced or duplicated (REF-001).
+  claim_ru: 'ROS 2 преподаётся как граф взаимодействующих процессов, а не «движок»; узлы находят друг друга по именам тем
+    и сервисов, что даёт слабую связанность: узел можно перезапустить, заменить или продублировать (REF-001).'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:20
+    quote: заменить или продублировать, не трогая остальных (REF-001).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-topics-qos
+  claim_en: Topics are anonymous many-to-many streams; delivery is set by a QoS profile (reliability, durability, history),
+    typically best-effort for sensors and reliable for commands (REF-001).
+  claim_ru: Темы — анонимные потоки «многие-ко-многим»; доставку задаёт QoS-профиль (reliability, durability, history), обычно
+    best-effort для сенсоров и reliable для команд (REF-001).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:28
+    quote: best-effort, для команд — reliable (REF-001).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-mechanism-choice
+  claim_en: 'Choice rule: a continuous stream is a topic, an instant answer a service, a long controllable task an action
+    (goal, feedback, result, cancel); launch files start many nodes with parameters and remapping in one reproducible command.'
+  claim_ru: 'Правило выбора: непрерывный поток — topic, мгновенный ответ — service, длительная управляемая задача — action
+    (goal, feedback, result, отмена); launch-файл поднимает много узлов с параметрами и ремаппингом одной воспроизводимой
+    командой.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:42
+    quote: topic; мгновенный ответ → service; длительная управляемая задача → action.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-practice
+  claim_en: 'Practice: record a graph map of a small system (talker/listener demo) with introspection commands, a channel
+    table, a minimal launch.py, and a three-line log.'
+  claim_ru: 'Практика: зафиксировать карту графа небольшой системы (демо talker/listener) командами интроспекции, таблицей
+    каналов, минимальным launch.py и журналом из трёх строк.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:52
+    quote: 'Соберите и зафиксируйте «карту графа» небольшой системы. Шаги:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-version-pin
+  claim_en: 'Self-limiting: the ROS 2 distribution and version must be recorded, because commands and message types change
+    between distributions (REF-001).'
+  claim_ru: 'Самоограничение: дистрибутив и версию ROS 2 нужно фиксировать, поскольку команды и типы сообщений меняются между
+    дистрибутивами (REF-001).'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:81
+    quote: 'Зафиксируйте distro/версию ROS 2, на которой выполняли (REF-001): команды и'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-safety
+  claim_en: The lesson involves no hardware motion; once a real drive enters the graph, E-stop, speed limit and safety zone
+    apply, and training is first in simulation.
+  claim_ru: Урок не связан с движением железа; как только в граф попадает реальный привод, действуют E-stop, ограничение скорости
+    и зона безопасности, а тренироваться нужно сначала в симуляции.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:86
+    quote: Этот урок — про коммуникацию и интроспекцию графа, без движения железа. Но как
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l1-outcome
+  claim_en: Lesson 1 states the outcome that the learner distinguishes node, topic, service and action, reads the graph with
+    introspection tools, writes a simple launch file and records the version; no check is given.
+  claim_ru: 'Урок 1 заявляет результат: ученик различает node, topic, service и action, читает граф инструментами интроспекции,
+    пишет простой launch-файл и фиксирует версию; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/01-nodes-topics-services-actions-i-launch/content.md:98
+    quote: любого ROS 2-эксперимента.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-workflow-goal
+  claim_en: 'Lesson 2 describes Gazebo plus MoveIt as the typical ROS 2 cycle: plan and check in simulation first, then move
+    to hardware; the aim is to understand why a plan that works in simulation behaves differently on a bench.'
+  claim_ru: 'Урок 2 описывает связку Gazebo + MoveIt как типовой цикл ROS 2: сначала планировать и проверять в симуляции,
+    потом переносить на железо; цель — понять, почему план, идеальный в симуляции, на стенде ведёт себя иначе.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:10
+    quote: польза урока — не «как нажать кнопку», а понимание, почему план, который
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-urdf-ros2control
+  claim_en: The robot is described in URDF/SRDF; Gazebo simulates dynamics and sensors (REF-002), MoveIt plans and checks
+    collisions (REF-003), and ros2_control gives one controller interface for simulated and real drives so ideally only the
+    hardware plugin changes (REF-001).
+  claim_ru: Робот описан в URDF/SRDF; Gazebo симулирует динамику и сенсоры (REF-002), MoveIt планирует и проверяет коллизии
+    (REF-003), ros2_control даёт единый интерфейс контроллеров для симулированного и реального привода, поэтому в идеале меняется
+    лишь аппаратный плагин (REF-001).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref001
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:23
+    quote: привода, поэтому в идеале меняется только «нижний» аппаратный плагин, а узлы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-gap-sources
+  claim_en: The sim-to-hardware gap is attributed to dynamics and friction, timing and latency, sensors (cleaner in simulation),
+    scene geometry and trajectory execution error; no measured values are given.
+  claim_ru: Разрыв sim-to-hardware объясняется динамикой и трением, таймингами и латентностью, сенсорами (в симуляции чище),
+    геометрией сцены и ошибкой исполнения траектории; измеренных значений нет.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:28
+    quote: Sim-to-hardware gap возникает потому, что симулятор — это модель, а не физика.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-sim-not-validation
+  claim_en: 'Self-limiting: the documentation (REF-002) is said to warn that simulation fidelity is not physical validation,
+    so Gazebo is a tool for filtering gross errors and fast iteration and final checks are done on hardware in stages.'
+  claim_ru: 'Самоограничение: документация (REF-002), как сказано в уроке, прямо предупреждает, что достоверность симуляции
+    — не физическая валидация, поэтому Gazebo — инструмент отсева грубых ошибок и быстрых итераций, а финальную проверку делают
+    на железе поэтапно.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b61-rob-ref002
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:43
+    quote: 'Документация прямо предупреждает: достоверность симуляции — это не физическая'
+    relation: supports
+  - source: b61-rob-ref002
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:44
+    quote: валидация (REF-002).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-protective-measures
+  claim_en: 'Before hardware: velocity and acceleration scaling (example 0.2 to 0.3 of the limit), collision padding and a
+    tracking-error stop threshold; the exercise is for documenting the gap, not for perfect agreement.'
+  claim_ru: 'Перед запуском на железе: масштабирование скорости и ускорения (пример 0.2-0.3 от предела), collision padding
+    и порог остановки по ошибке слежения; упражнение нужно, чтобы зафиксировать разрыв, а не добиться идеального совпадения.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:69
+    quote: '3. Перед запуском на железе примените три защитных меры: velocity/acceleration'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-safety
+  claim_en: Any move onto a real manipulator is done at minimum speed with an active E-stop in the operator's hand, a safety
+    zone and a second observer; REF-008 is named for the limits of safety standards.
+  claim_ru: Любой перенос на реальный манипулятор делается на минимальной скорости с активным E-stop в руке оператора, зоной
+    безопасности и вторым наблюдателем; для границ стандартов безопасности назван REF-008.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:81
+    quote: Любой перенос движения на реальный манипулятор делается на минимальной скорости,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61
+- id: f-b61-m04-ros2-simulation-l2-outcome
+  claim_en: Lesson 2 states the outcome that the learner can describe the Gazebo, MoveIt, hardware cycle, name the sources
+    of the gap, tell simulation from physical validation and apply protective measures; no check is given.
+  claim_ru: 'Урок 2 заявляет результат: ученик описывает цикл Gazebo, MoveIt, железо, называет источники разрыва, отличает
+    симуляцию от физической валидации и применяет защитные меры; проверки нет.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/robotics/modules/04-ros2-simulation/lessons/02-gazebo-moveit-workflow-i-simulation-to-hardware-gap/content.md:95
+    quote: скоростей, collision padding, контроль ошибки слежения и E-stop. Ученик может
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b61
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b61

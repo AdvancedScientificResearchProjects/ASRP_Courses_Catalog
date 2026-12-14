@@ -1,0 +1,235 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-read-evidence-layers
+  claim_en: 'Readings are organised as evidence layers: students do not read everything at once; each week selects primary
+    documentation, one standards or research item and one implementation-oriented reference.'
+  claim_ru: 'Чтение организовано как слои свидетельств: студенты не читают всё сразу; каждую неделю выбираются первичная документация,
+    один стандарт или исследование и один справочник по реализации.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:3
+    quote: Readings are organized as evidence layers. Students do not read everything at
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:4
+    quote: once; each week selects primary documentation, one standards/research item and
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-read-seven-clusters
+  claim_en: 'Seven reading clusters: architecture manuals, vendor reference manuals, toolchain docs, coding standards, RTOS
+    docs, safety/security standards and research papers; the file names types of documents, not individual titles.'
+  claim_ru: 'Семь кластеров чтения: архитектурные руководства, справочники производителей, документация toolchain, стандарты
+    кода, документация RTOS, стандарты safety/security и научные публикации; файл называет типы документов, а не отдельные
+    работы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-readings-readme-background-implicit
+    locator: courses/embedded-systems/readings/README.md:13
+    quote: '| Cluster / Кластер | Primary Use / Главное использование |'
+    relation: supports
+  - source: b50-es-readings-readme-background-implicit
+    locator: courses/embedded-systems/readings/README.md:21
+    quote: '| Research papers / Научные публикации | methods, limitations, empirical evidence /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-read-source-note
+  claim_en: 'For each reading the student writes a source note: the claim or mechanism studied, the source type (manual, standard,
+    paper, tutorial, marketing, measurement), the exact section, what the source proves, what it does not prove, and how it
+    affects a lab or project decision.'
+  claim_ru: 'По каждому чтению студент пишет заметку об источнике: изучаемое утверждение или механизм, тип источника (руководство,
+    стандарт, статья, учебник, маркетинг, измерение), точный раздел, что источник доказывает, чего не доказывает и как влияет
+    на решение в лабораторной или проекте.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:25
+    quote: 'For each reading, students produce a short source note:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:28
+    quote: '- source type: manual, standard, paper, tutorial, marketing, measurement;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-read-proves-not-proves
+  claim_en: The source note asks both what the source proves and what it does not prove, so every reading records a limit.
+  claim_ru: Заметка об источнике спрашивает и о том, что источник доказывает, и о том, чего не доказывает, поэтому каждое
+    чтение фиксирует предел.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:30
+    quote: '- what the source proves;'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:31
+    quote: '- what the source does not prove;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-read-official-over-tutorial
+  claim_en: 'Non-negotiable rule: do not cite a tutorial for a safety, certification or API contract claim when official documentation
+    or a standard exists.'
+  claim_ru: 'Обязательное правило: не ссылаться на учебник или туториал для утверждения о safety, сертификации или API-контракте,
+    если существует официальная документация или стандарт.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:36
+    quote: Do not cite a tutorial for a safety, certification or API contract claim when
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/readings/README.md:37
+    quote: official documentation or a standard exists.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

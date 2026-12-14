@@ -1,0 +1,603 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b42-reg-scope-and-size
+  claim_en: 'The machine-readable registry (dated 2026-06-28) catalogues sources for the breathing course: 17 external works
+    or guidance pages and 3 school-local context files, each with type, year, URL or path, modules it serves, intended use
+    and a caution.'
+  claim_ru: 'Машиночитаемый реестр (от 2026-06-28) каталогизирует источники курса: 17 внешних работ и страниц рекомендаций
+    и 3 школьных локальных файла контекста, у каждого тип, год, URL или путь, модули, назначение и оговорка.'
+  type: observation
+  polarity: positive
+  scope_en: Count made by this record from the list of ids; registry entries were not opened as works.
+  scope_ru: Подсчёт сделан по списку id; сами работы по записям реестра не открывались.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:4
+    quote: 'scope: "breathing-practices-course deep research"'
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:3
+    quote: 'generated_at: "2026-06-28"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-every-source-has-caution
+  claim_en: 'Every registry entry carries a caution field, and the cautions are consistently limiting: Russo is a ''healthy-human
+    review; not a clinical treatment protocol'', Zaccaro warns ''breathing practices are heterogeneous; avoid universal claims'',
+    and the 2023 structured-breathing trial is ''a short intervention in a specific study design; do not generalize to all
+    breathwork''.'
+  claim_ru: 'У каждой записи реестра есть поле caution, и оговорки последовательно ограничивающие: Russo — «обзор на здоровых
+    людях, не клинический протокол лечения», Zaccaro предупреждает «практики дыхания гетерогенны, избегать универсальных утверждений»,
+    а исследование structured breathing 2023 — «короткое вмешательство в конкретном дизайне; не обобщать на весь breathwork».'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: The cautions are the registry's reading of the works, which were not opened.
+  scope_ru: Оговорки — прочтение работ автором реестра; сами работы не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-russo
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:13
+    quote: Healthy-human review; not a clinical treatment protocol.
+    relation: supports
+  - source: b42-br-zaccaro
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:22
+    quote: Breathing practices are heterogeneous; avoid universal claims.
+    relation: supports
+  - source: b42-br-balban
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:49
+    quote: Short intervention in a specific study design; do not generalize to all breathwork.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-medical-source-cautions
+  claim_en: 'For asthma the registry sets a clinical boundary: the Cochrane review is the ''medical boundary for breathing
+    exercises in asthma'' with ''do not modify treatment plans'', the NICE guideline warns ''do not provide asthma management
+    instructions in a general course'', and the Cleveland Clinic page is for red flags ''do not use for diagnosis by students''.'
+  claim_ru: 'Для астмы реестр ставит клиническую границу: обзор Cochrane — «медицинская граница для дыхательных упражнений
+    при астме» с «не менять планы лечения», руководство NICE предупреждает «не давать инструкций по лечению астмы в общем
+    курсе», а страница Cleveland Clinic — для red flags, «не использовать студентам для диагностики».'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-cochrane
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:67
+    quote: Asthma requires clinician-guided management; do not modify treatment plans.
+    relation: supports
+  - source: b42-br-nice
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:157
+    quote: Do not provide asthma management instructions in a general course.
+    relation: supports
+  - source: br-ref-006
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:85
+    quote: Medical reference; do not use for diagnosis by students.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-hrv-wearable-caution
+  claim_en: For HRV the registry says Shaffer and Ginsberg support metric literacy but 'consumer HRV readings are noisy and
+    context-dependent'; the 1996 Task Force standard is 'older, pair with modern device and data-quality caveats'; and the
+    2024 wearables source requires 'verify device-specific claims before making product recommendations'.
+  claim_ru: Для HRV реестр говорит, что Shaffer и Ginsberg помогают с грамотностью по метрикам, но «потребительские показания
+    HRV шумные и зависят от контекста»; стандарт Task Force 1996 — «старый, сочетать с современными оговорками об устройствах
+    и качестве данных»; источник 2024 о wearables требует «проверять утверждения об устройствах прежде чем рекомендовать продукты».
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: br-ref-007
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:40
+    quote: Consumer HRV readings are noisy and context-dependent.
+    relation: supports
+  - source: b42-br-hrvtf
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:103
+    quote: Older standard; pair with modern device/data-quality caveats.
+    relation: supports
+  - source: b42-br-courage
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:130
+    quote: Verify device-specific claims before making product recommendations.
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-model-level-mechanism-sources
+  claim_en: The registry labels the vagal-stimulation model (Gerritsen and Band 2018) as 'model-level source; do not overstate
+    mechanisms as settled causality', and the HRV and emotion-regulation review (Mather and Thayer 2018) as 'mechanistic neuroscience
+    review; not practice prescription'.
+  claim_ru: Реестр называет модель вагусной стимуляции (Gerritsen и Band 2018) «источником уровня модели; не преувеличивать
+    механизмы как установленную причинность», а обзор HRV и сетей эмоциональной регуляции (Mather и Thayer 2018) — «механистическим
+    нейронаучным обзором; не предписанием практики».
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-gerritsen
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:112
+    quote: Model-level source; do not overstate mechanisms as settled causality.
+    relation: supports
+  - source: b42-br-mather
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:121
+    quote: Mechanistic neuroscience review; not practice prescription.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-public-media-secondary
+  claim_en: 'The registry marks the Mayo Clinic and Harvard Health pages as public education sources: ''verify claims against
+    reviews'' and ''use as media language, not primary evidence''; the NHS page is ''simple guidance only; not advanced breathwork''
+    and the WHO guideline is ''not a breathing-practice protocol''.'
+  claim_ru: 'Реестр помечает страницы Mayo Clinic и Harvard Health как публичные образовательные источники: «проверять утверждения
+    по обзорам» и «использовать как язык медиа, не как первичное доказательство»; NHS — «только простое руководство, не продвинутый
+    breathwork», а руководство WHO — «не протокол дыхательной практики».'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-mayo
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:139
+    quote: Public education source; verify claims against reviews.
+    relation: supports
+  - source: b42-br-harvard
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:148
+    quote: Use as media language, not primary evidence.
+    relation: supports
+  - source: b42-br-nhs
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:76
+    quote: Simple guidance only; not advanced breathwork.
+    relation: supports
+  - source: bbd-who-2020
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:94
+    quote: Not a breathing-practice protocol.
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-trial-and-meta-types
+  claim_en: The registry classes the 2023 Cell Reports Medicine paper as a randomized controlled trial on mood and arousal
+    and the 2023 Scientific Reports paper as a meta-analysis of randomised trials on stress and mental health, with the caution
+    'heterogeneous protocols and outcomes; not a replacement for care'.
+  claim_ru: Реестр относит статью Cell Reports Medicine 2023 к рандомизированным контролируемым исследованиям настроения и
+    возбуждения, а статью Scientific Reports 2023 — к метаанализу рандомизированных исследований стресса и психического здоровья
+    с оговоркой «гетерогенные протоколы и исходы; не замена помощи».
+  type: review-statement
+  polarity: positive
+  scope_en: Study types as labelled by the registry; the papers were not opened and no effect sizes are stated.
+  scope_ru: Типы исследований по реестру; статьи не открывались, размеры эффектов не указаны.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-balban
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:43
+    quote: 'type: "randomized_controlled_trial"'
+    relation: supports
+  - source: b42-br-fincham
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:58
+    quote: Heterogeneous protocols and outcomes; not a replacement for care.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-asrp-local-sources-limits
+  claim_en: 'The three school-local entries are self-limited: the source map is ''not an evidence source'', the safety notes
+    ''need review against final practice protocol'', and the ASRP media article on stress is ''context only; physiological
+    claims require external evidence''.'
+  claim_ru: 'Три школьных локальных записи самоограничены: карта материалов — «не источник доказательств», заметки safety
+    «требуют сверки с окончательным протоколом практик», а медиа-статья ASRP о стрессе — «только контекст; физиологические
+    утверждения требуют внешних доказательств».'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-asrp-source-map-b42-reg
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:166
+    quote: 'caution: "Not an evidence source."'
+    relation: supports
+  - source: b42-br-asrp-safety-b42-reg
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:175
+    quote: 'caution: "Needs review against final practice protocol."'
+    relation: supports
+  - source: b42-br-asrp-media-stress-b42-reg
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:184
+    quote: Use as context only; physiological claims require external evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-refs-use-rule
+  claim_en: 'The research README sets a rule: do not carry a claim into a lesson without checking the source''s context, level
+    of evidence and the limits in its caution field.'
+  claim_ru: 'README исследований задаёт правило: не переносить claim в урок без проверки контекста источника, уровня доказательности
+    и ограничений, указанных в поле caution.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/research/README.md:7
+    quote: 'Правило использования: не переносить claim в урок без проверки контекста источника,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-refs-eight-initial
+  claim_en: 'The initial reference table has eight entries (REF-001 to REF-008): Russo, Zaccaro, Lehrer and Gevirtz, the Cochrane
+    asthma review, NHS, Cleveland Clinic, Shaffer and Ginsberg, WHO; the lesson texts cite these IDs.'
+  claim_ru: 'Начальная таблица ссылок содержит восемь записей (REF-001 – REF-008): Russo, Zaccaro, Lehrer и Gevirtz, обзор
+    Cochrane по астме, NHS, Cleveland Clinic, Shaffer и Ginsberg, WHO; тексты уроков ссылаются на эти ID.'
+  type: observation
+  polarity: positive
+  scope_en: Whether REF-IDs used in lessons match these rows is checked in the lesson records.
+  scope_ru: Соответствие REF-ID в уроках этим строкам проверяется в записях уроков.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:2
+    quote: "REF-001\tRusso et al."
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:9
+    quote: "REF-008\tWHO"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-cochrane-version-mismatch
+  claim_en: 'The two source lists give different versions of the Cochrane asthma review: the reference table links CD001277.pub3
+    under the title ''Breathing exercises for asthma'', the registry links CD001277.pub4 under ''Breathing exercises for adults
+    with asthma''.'
+  claim_ru: 'Два списка источников дают разные версии обзора Cochrane по астме: таблица ссылок ведёт на CD001277.pub3 под
+    названием «Breathing exercises for asthma», реестр — на CD001277.pub4 под названием «Breathing exercises for adults with
+    asthma».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Probably an update of the same review (the registry is the later layer); lesson texts cite REF-004 only.
+  scope_ru: Вероятно, обновление того же обзора (реестр — более поздний слой); уроки ссылаются только на REF-004.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:5
+    quote: CD001277.pub3
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/knowledge/deep-research/sources.yaml:64
+    quote: CD001277.pub4
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42
+- id: f-b42-reg-refs-cautions
+  claim_en: 'The reference table gives each source a ''Use'' and a ''Caution'': Russo ''healthy humans; not treatment protocol'',
+    Lehrer and Gevirtz ''needs trained supervision for clinical use'', Cochrane ''asthma treatment requires clinician guidance'',
+    Cleveland Clinic ''use for caution, not diagnosis''.'
+  claim_ru: 'Таблица ссылок даёт каждому источнику «Use» и «Caution»: Russo «здоровые люди, не протокол лечения», Lehrer и
+    Gevirtz «для клинического применения нужен обученный supervision», Cochrane «лечение астмы требует руководства клинициста»,
+    Cleveland Clinic «для осторожности, не для диагностики».'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b42-br-russo
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:2
+    quote: Healthy humans; not treatment protocol.
+    relation: supports
+  - source: br-ref-003
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:4
+    quote: Needs trained supervision for clinical use.
+    relation: supports
+  - source: b42-br-cochrane
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:5
+    quote: Asthma treatment requires clinician guidance.
+    relation: supports
+  - source: br-ref-006
+    locator: courses/breathing-practices/knowledge/research/breathing-practices-course-references.tsv:7
+    quote: Use for caution, not diagnosis.
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b42
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b42

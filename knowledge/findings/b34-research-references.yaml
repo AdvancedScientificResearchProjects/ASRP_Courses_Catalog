@@ -1,0 +1,448 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34rr-purpose
+  claim_en: The README calls the folder a primary list of external sources for the AI agents course.
+  claim_ru: README называет папку первичным списком внешних источников для курса «ИИ-агенты».
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/research/README.md:3
+    quote: Первичный список внешних источников для курса `ИИ-агенты`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-rule
+  claim_en: 'Usage rule: do not carry a claim into a lesson without checking the source context, the evidence level and the
+    limits in the caution field.'
+  claim_ru: 'Правило: не переносить утверждение в урок без проверки контекста источника, уровня доказательности и ограничений
+    из поля caution.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/research/README.md:7
+    quote: 'Правило использования: не переносить claim в урок без проверки контекста источника,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-eight
+  claim_en: 'The reference list holds eight entries (REF-001 to REF-008): seven arXiv papers and the LangGraph documentation,
+    each with a use and a caution.'
+  claim_ru: 'Список содержит восемь записей (REF-001 - REF-008): семь работ arXiv и документацию LangGraph, у каждой применение
+    и предостережение.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:2
+    quote: "REF-001\tYao et al.\tReAct: Synergizing Reasoning and Acting in Language Models"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-react-caution
+  claim_en: 'The caution for ReAct: prompt traces are not guaranteed faithful reasoning.'
+  claim_ru: 'Предостережение к ReAct: трассы подсказок не гарантируют достоверного рассуждения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:2
+    quote: Prompt traces are not guaranteed faithful reasoning.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-toolformer-caution
+  claim_en: 'The caution for Toolformer: a research setting, not a production architecture.'
+  claim_ru: 'Предостережение к Toolformer: исследовательская постановка, не промышленная архитектура.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-toolformer
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:3
+    quote: Research setting, not production architecture.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-gen-agents-caution
+  claim_en: 'The caution for Generative Agents: a simulation, not proof for enterprise agents.'
+  claim_ru: 'Предостережение к Generative Agents: симуляция, не доказательство для корпоративных агентов.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-generative-agents
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:5
+    quote: Simulation, not enterprise agent proof.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-voyager-caution
+  claim_en: 'The caution for Voyager: Minecraft domain, generalise carefully.'
+  claim_ru: 'Предостережение к Voyager: область Minecraft, обобщать осторожно.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-voyager
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:6
+    quote: Minecraft domain; generalize carefully.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-reflexion-caution
+  claim_en: 'The caution for Reflexion: it can reinforce wrong assumptions without an evaluation.'
+  claim_ru: 'Предостережение к Reflexion: может закрепить неверные допущения без оценки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-006-reflexion
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:7
+    quote: Can reinforce wrong assumptions without eval.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-swe-caution
+  claim_en: 'The caution for SWE-agent: software tasks only.'
+  claim_ru: 'Предостережение к SWE-agent: только программные задачи.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-007-swe-agent
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:8
+    quote: Software tasks only.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-docs-moving
+  claim_en: 'The caution for the LangGraph documentation: the docs are versioned and moving.'
+  claim_ru: 'Предостережение к документации LangGraph: документы версионируются и меняются.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b34rr-langgraph
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.tsv:9
+    quote: Docs are versioned/moving.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34rr-md-copy
+  claim_en: The Markdown file repeats the eight TSV rows as a table, with links and author names; it adds nothing beyond the
+    TSV.
+  claim_ru: Markdown-файл повторяет восемь строк TSV в виде таблицы со ссылками и авторами; сверх TSV ничего не добавляет.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/knowledge/research/ai-agents-course-references.md:1
+    quote: '# References: ИИ-агенты'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

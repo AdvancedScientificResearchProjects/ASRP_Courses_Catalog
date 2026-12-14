@@ -1,0 +1,116 @@
+standard: asrp-knowledge/1.2
+run_id: verify-courses-hub-b21
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/uap-reverse-engineering/knowledge/engineering/classification-ladder.md
+  sha256: c1319f53bfdcd4e4a890587e2578588d894c0a48184b6c7249e9850568af8fcf
+- path: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml
+  sha256: 5982c97e14d62e5e49332a6d31f79daa3cf4292277d497d4ca0feab29dfd495f
+- path: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md
+  sha256: 4be39e9177daae795cc429f0bc0e6ae6d223d8555b214e83fb4db9668e56f675
+- path: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+  sha256: 06a7eae84ccc31ddca9f5cacf61523d6d1e930403118c11ad8c5b6a42a37cad4
+- path: courses/uap-reverse-engineering/knowledge/engineering/technology-matrix.md
+  sha256: e353e400f473c1aeb1b3e26879dd115c523de842bfcf17ddf7fde7249aa22003
+outputs:
+- path: knowledge/findings/b21-uap-classification-ladder.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-deep-research-sources.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-patent-corpus-readme.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-patent-studio.yaml
+  sha256: null
+- path: knowledge/findings/b21-uap-technology-matrix.yaml
+  sha256: null
+counts:
+  findings_checked: 66
+  passed: 57
+  failed: 9
+  promoted_core: 0
+documents:
+- path: courses/uap-reverse-engineering/knowledge/engineering/classification-ladder.md
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-b21-uap-classification-ladder-no-data-no-sources
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check clean for findings). All findings read against the 19-line file. 8 own-text findings
+    set to proven (the document says this). Failed: the absence finding. Level-4 finding passes: its clause that AIT is not
+    expanded is true of the file. No personal data, prices or student data.'
+  notes_ru: Цитаты дословно подтверждены по локаторам; находки сверены с текстом файла. Находки own-text без замечаний переведены
+    в proven (документ так говорит); находки о статусе патентов и пересказы остаются stated. Не прошли проверку находки об
+    отсутствии (нет данных, нет цен) и счётные ошибки; подробности в notes_en. Персональных данных, цен и данных студентов
+    не записано.
+- path: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml
+  findings_checked: 25
+  passed: 23
+  failed: 2
+  failed_ids:
+  - f-b21-uap-deep-research-sources-grade-letters-no-legend
+  - f-b21-uap-deep-research-sources-no-effect-claims
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. Recounted against sources.yaml: 38 seed entries (all with use and caution) plus 84 REF entries;
+    grades 56 A, 20 B, 6 C, 2 D; 7 transport-error, 21 robots-disallow, 3 403-to-bots; all 84 REF entries have does_not_establish;
+    REF-0050-56 repeat as REF-0057-63 by title; all REF fetched 2026-08-05 versus generated 2026-06-28. 18 own-text findings
+    proven. 2 patent-status findings (asrp-filings-status, pais-filings-dead) kept stated: legal item, no register checked.
+    3 study-text stay stated (the registry''s one-line summaries of AARO, ODNI/NASA/DoD, GEIPAN reports; reports not opened).
+    Failed: grade-letters-no-legend (absence claim, counts correct), no-effect-claims (absence). Registry file contains a
+    stray invalid control character (position ~43203) that makes strict YAML parsers fail; it is course-file data, not the
+    corner''s. No personal data, prices or student data recorded; the HTML scrape fragments in REF summaries were not copied.'
+  notes_ru: Цитаты дословно подтверждены по локаторам; находки сверены с текстом файла. Находки own-text без замечаний переведены
+    в proven (документ так говорит); находки о статусе патентов и пересказы остаются stated. Не прошли проверку находки об
+    отсутствии (нет данных, нет цен) и счётные ошибки; подробности в notes_en. Персональных данных, цен и данных студентов
+    не записано.
+- path: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md
+  findings_checked: 9
+  passed: 5
+  failed: 4
+  failed_ids:
+  - f-b21-uap-patent-corpus-readme-index-14-records
+  - f-b21-uap-patent-corpus-readme-two-are-applications
+  - f-b21-uap-patent-corpus-readme-claims-types-listed
+  - f-b21-uap-patent-corpus-readme-no-effect-claims
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 5 own-text findings proven. Failed 4: index-14-records (12+1 is not 14; thirteen public records),
+    two-are-applications (''the others'' ignores PAT-014), claims-types-listed (overreaches the index rows), no-effect-claims
+    (absence). Failed ids removed from rests_on in the document part. The grouping-differs finding was checked against patent-studio.md:56
+    and README lines 31-32 and passes. Patent inventors named are public patent authors; no personal data, prices or student
+    data.'
+  notes_ru: Цитаты дословно подтверждены по локаторам; находки сверены с текстом файла. Находки own-text без замечаний переведены
+    в proven (документ так говорит); находки о статусе патентов и пересказы остаются stated. Не прошли проверку находки об
+    отсутствии (нет данных, нет цен) и счётные ошибки; подробности в notes_en. Персональных данных, цен и данных студентов
+    не записано.
+- path: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - f-b21-uap-patent-studio-no-effect-claims
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 11 own-text findings proven; the six-track count (3+1+3+5+1+1=14) and four pending items were
+    recounted. Failed: no-effect-claims (absence). No personal data, prices or student data.'
+  notes_ru: Цитаты дословно подтверждены по локаторам; находки сверены с текстом файла. Находки own-text без замечаний переведены
+    в proven (документ так говорит); находки о статусе патентов и пересказы остаются stated. Не прошли проверку находки об
+    отсутствии (нет данных, нет цен) и счётные ошибки; подробности в notes_en. Персональных данных, цен и данных студентов
+    не записано.
+- path: courses/uap-reverse-engineering/knowledge/engineering/technology-matrix.md
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  failed_ids:
+  - f-b21-uap-technology-matrix-no-effect-claims
+  promoted_core: 0
+  notes_en: 'Quotes verbatim. 10 own-text findings proven; seven families recounted. Failed: no-effect-claims (absence). No
+    personal data, prices or student data.'
+  notes_ru: Цитаты дословно подтверждены по локаторам; находки сверены с текстом файла. Находки own-text без замечаний переведены
+    в proven (документ так говорит); находки о статусе патентов и пересказы остаются stated. Не прошли проверку находки об
+    отсутствии (нет данных, нет цен) и счётные ошибки; подробности в notes_en. Персональных данных, цен и данных студентов
+    не записано.
+notes: Strict default-reject semantic verifier; not the writer of the records.

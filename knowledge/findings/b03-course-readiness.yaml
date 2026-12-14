@@ -1,0 +1,2392 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ready-purpose
+  claim_en: The document answers owner note N-6, which asks whether the course drafts can be rated by how ready each course
+    is, and it computes readiness from the repository facts, not from the YAML status field.
+  claim_ru: Документ отвечает на пункт N-6 замечаний владельца (можно ли оценить, какой курс насколько готов) и считает готовность
+    по фактам репозитория, а не по полю status в YAML.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:3
+    quote: Ответ на пункт N-6 `docs/OWNER_NOTES_RECONCILIATION.md`
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:4
+    quote: Метрика вычисляется по факту
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:6
+    quote: '`status` в YAML — оно везде равно `draft`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-method-scripts-lost
+  claim_en: The three scripts that produced the numbers live in /tmp/readiness/, outside the repository and are not saved,
+    so the method can be re-run only from the text, not from the scripts.
+  claim_ru: Три скрипта, давшие числа, лежали в /tmp/readiness/ вне репозитория и не сохранены, поэтому метод воспроизводим
+    только по тексту, а не по скриптам.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:8
+    quote: в `/tmp/readiness/` (не в репозитории
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:403
+    quote: Оба файла вне репозитория и не сохранены
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:404
+    quote: сами скрипты — нет.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 8 says three scripts; lines 394 and 401 name two (compute.py, score.py) and say 'both files'. The claim follows
+      line 8; the document is inconsistent with itself on the count.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-numbers-exact-claim
+  claim_en: The document says its numbers are exact counts at commit 85039e8 (7 September 2026), not estimates, and that unreliable
+    parts of the script are named openly in section 5.
+  claim_ru: Документ заявляет, что числа - точные подсчёты на коммите 85039e8 (07.09.2026), а не оценки, и что ненадёжные
+    места скрипта названы прямо в разделе 5.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:10
+    quote: Числа — точные подсчёты по состоянию репозитория на коммит `85039e8` (07.09.2026), не оценки.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:11
+    quote: Где скрипт ненадёжен — сказано прямо в §5
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The document refers to a section 5 for unreliable parts (lines 9, 11, 69, 84); the document has no section 5 (sections
+      0-4; the limits are in section 4). Claim is faithful to line 11.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-two-scales
+  claim_en: 'Readiness is split into two separate scores per course at the owner''s request: learning readiness (can people
+    be taught from the course now) and export readiness (can it go through `arcanum12th-cli publish apply` without manual
+    cleanup).'
+  claim_ru: 'Готовность разделена на два балла на курс по просьбе владельца: учебная (можно ли учить по курсу сейчас) и готовность
+    к выгрузке (можно ли пройти `arcanum12th-cli publish apply` без ручной зачистки).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:53
+    quote: Два раздельных балла на курс
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:56
+    quote: '**Учебная готовность** (0–100)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:57
+    quote: '**Готовность к автоматической выгрузке** (0–100)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-learning-formula
+  claim_en: 'Learning readiness is a weighted sum: 30% share of non-template lessons, 10% non-template module texts, 20% homework
+    coverage, 15% module.yaml matches the disk, 15% share of working internal links, 10% language coverage (of 7).'
+  claim_ru: 'Учебная готовность — взвешенная сумма: 30% доля нешаблонных уроков, 10% нешаблонные тексты модулей, 20% охват
+    домашних заданий, 15% соответствие module.yaml диску, 15% доля рабочих внутренних ссылок, 10% охват языков (из 7).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:64
+    quote: 0.30 × доля_нешаблонных_уроков
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:66
+    quote: 0.20 × охват_домашних_заданий
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:67
+    quote: 0.15 × соответствие_module.yaml_факту
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:69
+    quote: 0.10 × охват_языков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quotes cover four of the six weights; the other two (lines 65, 68) are also in the text.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-export-formula
+  claim_en: 'Export readiness is a weighted sum: 35% absence of service junk in the body, 25% content_mode/type filled, 20%
+    working internal links, 20% remote_id / strip_navigation filled.'
+  claim_ru: 'Готовность к выгрузке — взвешенная сумма: 35% отсутствие служебного мусора в теле, 25% заполненность content_mode/type,
+    20% рабочие внутренние ссылки, 20% заполненность remote_id / strip_navigation.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:77
+    quote: 0.35 × отсутствие_служебного_мусора_в_теле
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:78
+    quote: 0.25 × заполненность_поля content_mode/type
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:80
+    quote: 0.20 × заполненность remote_id / arcanum.yaml.strip_navigation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-weights-fixed
+  claim_en: The weights are fixed for reproducibility, so that rewritten scripts a month later should give a comparable delta
+    on the same weights; the document does not say how the weights were chosen.
+  claim_ru: Веса зафиксированы для воспроизводимости, чтобы переписанные через месяц скрипты дали сравнимую дельту; документ
+    не объясняет, как веса выбирались.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:84
+    quote: Веса зафиксированы для воспроизводимости
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:85
+    quote: на тех же весах должны дать сравнимую дельту
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-thresholds
+  claim_en: 'Levels are set by the mean of the two scores: 0-20 scaffold, 20-45 draft, 45-70 in work, 70-90 almost ready,
+    90-100 ready.'
+  claim_ru: 'Уровни задаются средним двух баллов: 0-20 заготовка, 20-45 черновик, 45-70 в работе, 70-90 почти готово, 90-100
+    готово.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:88
+    quote: 0–20 — «заготовка» (каркас без контента)
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:90
+    quote: 45–70 — «в работе»
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:91
+    quote: 70–90 — «почти готово»
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:92
+    quote: 90–100 — «готово»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-summary-table
+  claim_en: The summary table lists 15 courses (10 scaffold, 5 content) with module and lesson counts and the two scores;
+    extrasensory is highest at 81.9 / 67.9, and uap-reverse-engineering and lucid-dreams have the lowest export scores (21.2,
+    20.0).
+  claim_ru: Сводная таблица даёт 15 курсов (10 заготовок, 5 контентных) с числом модулей и уроков и двумя баллами; extrasensory
+    выше всех (81.9 / 67.9), а у uap-reverse-engineering и lucid-dreams самые низкие баллы выгрузки (21.2 и 20.0).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:17
+    quote: 15 курсов, отсортированы по учебной готовности.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:23
+    quote: '| extrasensory | контентный | 9 | 40 | **81.9** | **67.9** | почти готово |'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:29
+    quote: '| uap-reverse-engineering | контентный | 6 | 14 | 64.5 | 21.2 | черновик |'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:27
+    quote: '| lucid-dreams | контентный | 4 | 7 | 71.4 | 20.0 | в работе |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-none-ready
+  claim_en: 'No course reaches the level ''ready'': the document states that no course reached 90, or even 85, on either scale
+    as of 7 September 2026, and calls this the main result.'
+  claim_ru: 'Ни один курс не достиг уровня «готово»: документ утверждает, что ни один курс не дошёл до 90 и даже 85 ни по
+    одной шкале на 07.09.2026, и называет это главным результатом.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:94
+    quote: Ни один курс порогов 90 или даже 85 не достиг ни по одной шкале
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:95
+    quote: что и является главным результатом подсчёта
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-level-inconsistency
+  claim_en: The document says no course is above the level 'in work' on either scale, but its own table gives extrasensory
+    the level 'almost ready' (mean of 81.9 and 67.9 is 74.9, inside the 70-90 band).
+  claim_ru: Документ говорит, что ни один курс не выше уровня «в работе» ни по одной шкале, но его же таблица ставит extrasensory
+    уровень «почти готово» (среднее 81.9 и 67.9 равно 74.9, то есть в полосе 70-90).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: 'Reading: the sentence may mean that the max of the scores stays below 85/90 (the later sentence on thresholds),
+    but as written it contradicts the table.'
+  scope_ru: 'Прочтение: фраза может значить, что максимум оценок остаётся ниже 85/90 (более поздняя фраза о порогах), но в
+    написанном виде она противоречит таблице.'
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:41
+    quote: '**Главный вывод сводки**: ни один из 15 курсов не выше уровня «в работе»'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:23
+    quote: '| extrasensory | контентный | 9 | 40 | **81.9** | **67.9** | почти готово |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-scaffold-split
+  claim_en: Ten courses started as identical empty scaffolds (5 modules x 2 lessons) per docs/census/scaffold-courses.md;
+    five 'content' courses grew their own structure. The three scaffolds body-building, finsler-geometry and microelectronics
+    get +10 points because their module-level text is authored, not the shared template.
+  claim_ru: Десять курсов начинались как одинаковые пустые заготовки (5 модулей по 2 урока) по docs/census/scaffold-courses.md;
+    пять «контентных» курсов выросли в собственную структуру. Три заготовки (body-building, finsler-geometry, microelectronics)
+    получают +10 баллов за авторский, а не шаблонный текст модулей.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: census-scaffold-courses
+    locator: docs/COURSE_READINESS.md:18
+    quote: 10 курсов с идентичным пустым каркасом на старте
+    relation: supports
+  - source: census-scaffold-courses
+    locator: docs/COURSE_READINESS.md:43
+    quote: три курса (body-building, finsler-geometry, microelectronics) получили +10 баллов ровно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Second sentence (+10 points) is the document's own computation, not the census; source label is the census for
+      the whole finding. Claim is faithful to lines 18, 19, 43.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-template-method
+  claim_en: '''Template'' is measured by exact match of the body text (minus the H1) against the modules and lessons of courses/ai-agents,
+    which the census confirmed as identical across the 10 scaffolds.'
+  claim_ru: «Шаблонность» мерится точным совпадением тела текста (без H1) с уроками и модулями courses/ai-agents, которые
+    перепись подтвердила как идентичные у 10 заготовок.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: census-scaffold-courses
+    locator: docs/COURSE_READINESS.md:99
+    quote: «Шаблонность» урока/модуля меряется точным совпадением тела текста
+    relation: supports
+  - source: census-scaffold-courses
+    locator: docs/COURSE_READINESS.md:101
+    quote: подтверждённый переписью `docs/census/scaffold-courses.md` как идентичный по всем 10
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-ai-agents-manual
+  claim_en: The ai-agents course cannot be compared with itself, so its share of non-template lessons was set by hand to 1.0
+    after a diff check that its 10 lessons are real topic text, not copies.
+  claim_ru: Курс ai-agents нельзя сверить с самим собой, поэтому доля его нешаблонных уроков выставлена вручную как 1.0 после
+    проверки диффом, что его 10 уроков — реальный текст по теме, а не копии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:105
+    quote: Для `ai-agents` доля нешаблонных уроков вручную зафиксирована как 1.0
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:106
+    quote: что его 10 уроков — не копии друг друга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-structure
+  claim_en: 'Extrasensory: 9 modules and 40 lessons, matching module.yaml lessons[] (40/40) and the updated README; stale
+    numbers (''21 lessons'', 7 modules) remain in knowledge/COURSE_STRUCTURE.md.'
+  claim_ru: 'Extrasensory: 9 модулей и 40 уроков, совпадает с module.yaml lessons[] (40/40) и обновлённым README; устаревшие
+    числа («21 lessons», 7 модулей) остаются в knowledge/COURSE_STRUCTURE.md.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:117
+    quote: 'Структура: 9 модулей, 40 уроков — совпадает с'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:118
+    quote: Устаревшие числа остаются
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:119
+    quote: «21 lessons», «7 модулей»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-written
+  claim_en: 'Extrasensory: 0 of 40 lessons and 0 of 9 modules match the template; the document calls the content fully authored
+    in volume and text.'
+  claim_ru: 'Extrasensory: 0 из 40 уроков и 0 из 9 модулей совпадают с шаблоном; документ называет контент полностью авторским
+    по объёму и тексту.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:121
+    quote: 'Написанность: 0 из 40 уроков и 0 из 9 модулей совпадают с шаблоном ai-agents'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:122
+    quote: полностью авторский по объёму и тексту
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-homework
+  claim_en: 'Extrasensory: 36 of 40 lessons have homework (module 09 has none, 4 lessons), and 0 of 9 modules have module
+    homework, so the canonical ''lesson plus homework'' set is half met.'
+  claim_ru: 'Extrasensory: у 36 из 40 уроков есть домашнее задание (в модуле 09 нет ни одного, 4 урока), модульных домашних
+    заданий 0 из 9, поэтому канонический состав выполнен наполовину.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:123
+    quote: 36 из 40 уроков имеют `homework/`
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:124
+    quote: 0 из 9 модулей имеют модульную домашку
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:125
+    quote: выполнен только наполовину
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-links-discrepancy
+  claim_en: 'Extrasensory: the count finds 0 broken internal links of 809 checked, against an earlier owner-note record of
+    1044 broken links in 105 of 234 contents files; the document leaves the discrepancy unresolved and says neither number
+    should be relied on without a manual check.'
+  claim_ru: 'Extrasensory: подсчёт находит 0 битых внутренних ссылок из 809 проверенных, а ранее в замечаниях владельца записано
+    1044 битых в 105 из 234 файлов contents; документ оставляет расхождение неразрешённым и просит не полагаться на любое
+    число без ручной проверки.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:126
+    quote: '**на момент этого подсчёта — 0 из 809**'
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:128
+    quote: «1044 битые ссылки
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:355
+    quote: ни одно не выдано за
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:356
+    quote: полагаться на «0» без ручной перепроверки нельзя.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Statement faithful: the document leaves the discrepancy open and says neither number can be relied on without
+      a manual check (lines 132-133, 355-356). The finding records that the document says so, which is settled, so record_status
+      is stated, not open.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-languages-legacy
+  claim_en: 'Extrasensory: ru and en content files exist for all 40 lessons (2 of 7 platform languages, 28.6%), but the legacy
+    content.md was not removed, so each lesson still has three copies of the text.'
+  claim_ru: 'Extrasensory: файлы ru и en есть у всех 40 уроков (2 из 7 языков платформы, 28.6%), но легаси content.md не удалён,
+    поэтому у каждого урока по-прежнему три копии текста.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:134
+    quote: '`contents/ru.md` + `contents/en.md` у всех 40 уроков'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:135
+    quote: легаси `content.md` не удалён ни у одного урока
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-extra-junk-export
+  claim_en: 'Extrasensory: navigation or provenance markers fire 17 times on 49 checked units (about 35%); it is the only
+    course of the 15 with strip_navigation: true and content_mode/content_type declared (49 declarations), which gives it
+    the top export score; remote_id is empty.'
+  claim_ru: 'Extrasensory: маркеры навигации или происхождения срабатывают 17 раз на 49 проверенных юнитах (около 35%); это
+    единственный из 15 курсов с strip_navigation: true и объявленными content_mode/content_type (49 деклараций), что даёт
+    ему максимум по выгрузке; remote_id пуст.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:137
+    quote: 17 срабатываний маркеров навигации/провенанса на 49 проверенных юнитов
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:140
+    quote: 'единственный курс из 15 с `arcanum.yaml.strip_navigation: true`'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:143
+    quote: '`course.yaml.remote_id` при этом пусто'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Embedded-systems also declares content_mode/content_type, partly (65-67 declarations, line 229); the claim keeps
+      the document's wording that extrasensory is the only one with them declared in all checked files (line 140).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-bodybuilding-no-courseyaml
+  claim_en: Body-building is the only course without course.yaml; its metadata is informally duplicated in README prose, status
+    and remote_id show as None, and the document says it would fail schema validation on this one missing file. It also has
+    no homework (0/10 lessons, 0/5 modules).
+  claim_ru: Body-building — единственный курс без course.yaml; его метаданные неформально продублированы прозой в README,
+    status и remote_id показаны как None, и документ говорит, что по одному отсутствующему файлу он не пройдёт валидацию схемы.
+    Домашних заданий тоже нет (0/10 уроков, 0/5 модулей).
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:148
+    quote: Единственный курс без `course.yaml`
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:158
+    quote: К выгрузке не готов структурно
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:155
+    quote: homework отсутствует полностью (0/10 уроков, 0/5 модулей)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-finsler-micro
+  claim_en: Finsler-geometry and microelectronics each have 5 modules and 10 lessons, authored module text, no homework and
+    no broken links; microelectronics has 8 junk hits, the only scaffold with any, lowering its export score to 36.3 against
+    55.0.
+  claim_ru: У finsler-geometry и microelectronics по 5 модулей и 10 уроков, авторский текст модулей, нет домашних заданий
+    и битых ссылок; у microelectronics 8 срабатываний мусора, единственная заготовка с ними, что снижает балл выгрузки до
+    36.3 против 55.0.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:166
+    quote: Homework — 0/10 уроков, 0/5 модулей. Битых ссылок — 0 из 11.
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:177
+    quote: 'Служебный мусор: 8 срабатываний'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:178
+    quote: (36.3 против 55.0)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-lucid-profile
+  claim_en: 'Lucid-dreams: 4 modules, 7 lessons matching module.yaml; no module template text; no homework (0/7, 0/4); 14
+    junk hits on 11 units, with a navigation heading and table in all 7 lessons, giving the lowest export score of the ''in
+    work'' group (20.0); monolingual Russian.'
+  claim_ru: 'Lucid-dreams: 4 модуля, 7 уроков, совпадает с module.yaml; шаблонного текста модулей нет; домашних заданий нет
+    (0/7, 0/4); 14 срабатываний мусора на 11 юнитах (заголовок навигации и таблица во всех 7 уроках), самый низкий балл выгрузки
+    среди группы «в работе» (20.0); только русский язык.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:184
+    quote: 4 модуля / 7 уроков, совпадает с
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:190
+    quote: Homework — 0/7 уроков, 0/4 модулей
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:191
+    quote: 14 срабатываний на 11 проверенных юнитов
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:194
+    quote: (20.0)
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:196
+    quote: Языков сверх ru — 0 из 7
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Locator corrected from line 156 (body-building) to line 196 (lucid-dreams) for the quote 'Языков сверх ru — 0 из
+      7'.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-lessons-undeclared
+  claim_en: 'Embedded-systems: 15 modules and 52 lessons on disk, but module.yaml lessons[] lists only 27 of 52 (52%); modules
+    06-13 (8 modules, 25 lessons) have lessons[] empty. This is called the course''s main structural defect.'
+  claim_ru: 'Embedded-systems: на диске 15 модулей и 52 урока, но module.yaml lessons[] перечисляет только 27 из 52 (52%);
+    у модулей 06-13 (8 модулей, 25 уроков) lessons[] пуст. Это названо главным структурным дефектом курса.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:202
+    quote: '`module.yaml.lessons[]` перечисляет только 27 из 52 (52%)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:204
+    quote: '**модули 06–13 (8 модулей, 25 уроков на диске) имеют'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:205
+    quote: '`lessons[] = []`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 206 says 'a quarter of the course'; 25 of 52 lessons is nearly half. Claim states the numbers, not the fraction.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-numbers-conflict
+  claim_en: 'Embedded-systems: other course documents give three different lab counts (''24 labs'' against LAB-15 as the maximum
+    and ''labs 27-28'') and ''26 lessons / 13 modules''; the document says the owner had warned of this.'
+  claim_ru: 'Embedded-systems: другие документы курса дают три разных числа лаб («24 лабы» при максимуме LAB-15 и «лаб 27–28»)
+    и «26 lessons / 13 modules»; документ говорит, что владелец об этом предупреждал.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:207
+    quote: «26 lessons / 13 modules», «24 лабы»
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:208
+    quote: три разных числа лаб в трёх
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:209
+    quote: документах, как и предупреждал владелец
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-written
+  claim_en: 'Embedded-systems: 0 of 52 lessons and 0 of 13 checked module texts match the template, but the 07.09 review is
+    cited as saying that 75% of the 108 thousand added lines are mechanical duplication from the ru/en move, not new text;
+    module.yaml description is a template in 13 of 15 modules.'
+  claim_ru: 'Embedded-systems: 0 из 52 уроков и 0 из 13 проверенных текстов модулей совпадают с шаблоном, но ревью 07.09 отмечает,
+    что 75% прироста в 108 тыс. строк — механическое дублирование при переходе на ru/en, а не новый текст; module.yaml description
+    шаблонное в 13 из 15 модулей.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:210
+    quote: 0 из 52 уроков и 0 из 13 проверенных module-level текстов — шаблон
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:211
+    quote: прирост на 108 тыс.
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:212
+    quote: на 75% — механическое дублирование
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:214
+    quote: 'шаблонное («Модуль курса: …») в 13 из 15 модулей'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The 0-of-52 and 13-of-15 counts are the document's own; only the 75 percent duplication comes from the review.
+      Claim is faithful to lines 210-214.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-links
+  claim_en: 'Embedded-systems: 854 of 1698 checked internal links are broken (50.3%); the review''s separate count is 1044
+    broken in 105 of 234 contents files; the document concludes at least half of the language files carry a dead link and
+    calls it the most serious export debt of the portfolio.'
+  claim_ru: 'Embedded-systems: 854 из 1698 проверенных внутренних ссылок битые (50.3%); отдельный счёт ревью — 1044 битых
+    в 105 из 234 файлов contents; документ делает вывод, что не менее половины языковых файлов содержат нерабочую ссылку,
+    и называет это самым серьёзным техническим долгом на выгрузку.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:218
+    quote: 'Битые ссылки: 854 из 1698 проверенных (50.3%)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:220
+    quote: 1044 битых в 105 из 234 файлов
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:221
+    quote: не менее половины
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:222
+    quote: это самый серьёзный
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 221 says both numbers agree on 'at least half'; 105 of 234 is about 45 percent. The same figures 1044 / 105
+      / 234 are given at line 128 for extrasensory as an owner-note record and here for embedded-systems as the review's count;
+      the document does not reconcile this (not recorded as a finding). Claim is faithful to lines 218-222.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-homework-junk
+  claim_en: 'Embedded-systems: 52 of 52 lessons have homework (208 new files since the 06.09 review) and no module homework
+    (0/15); NAV-TOP appears in 52 of 52 units (100%), the worst in the portfolio, so export score is 29.9.'
+  claim_ru: 'Embedded-systems: у 52 из 52 уроков есть домашнее задание (208 новых файлов после ревью 06.09), модульных нет
+    (0/15); NAV-TOP в 52 из 52 юнитов (100%), худший результат портфеля, поэтому балл выгрузки 29.9.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:216
+    quote: '**52 из 52 уроков имеют `homework/`**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:227
+    quote: '`<!--NAV-TOP-->` в 52 из 52 проверенных'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:228
+    quote: худший результат по этому измерению в портфеле
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim's 'so export score is 29.9' omits that the document says the score is mid-range because partial content_mode
+      declarations compensate (lines 229-230); wording is loose but not contradicted.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-embedded-cancelled-dirs
+  claim_en: 'Embedded-systems: the entities cancelled by the owner (labs, exams, assignments, projects, lectures, readings)
+    exist as near-empty folders with one README stub each, and the review found no .c/.h/.ld/CMakeLists.txt files in the whole
+    tree, so there is no practical layer.'
+  claim_ru: 'Embedded-systems: отменённые владельцем сущности (labs, exams, assignments, projects, lectures, readings) есть
+    как почти пустые папки по одной README-заглушке, и в дереве курса по данным ревью нет файлов .c/.h/.ld/CMakeLists.txt,
+    то есть практического слоя нет.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:231
+    quote: Отменённые владельцем сущности (N-9) присутствуют как пустые/почти пустые директории
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:233
+    quote: 0 файлов `.c/.h/.ld/CMakeLists.txt`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-structure
+  claim_en: 'UAP-reverse-engineering: 6 modules and 14 lessons (grown from 12 after 07.09); a phantom module 07 is mentioned
+    in modules/README.md but its directory does not exist; the course has three diverging names across course.yaml, SYLLABUS.md
+    and .asrp/context.md.'
+  claim_ru: 'UAP-reverse-engineering: 6 модулей и 14 уроков (выросло с 12 после 07.09); фантомный модуль 07 упомянут в modules/README.md,
+    но директории нет; у курса три расходящихся названия в course.yaml, SYLLABUS.md и .asrp/context.md.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:238
+    quote: 'Структура: 6 модулей, 14 уроков (выросло с 12 после 07.09)'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:239
+    quote: фантомный модуль 07
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:240
+    quote: три расходящихся названия
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-homework-labs
+  claim_en: 'UAP-reverse-engineering: 0 of 14 lessons and 0 of 6 modules have homework; instead 16 labs files, of which an
+    independent line check found only 2 with a full bibliography with DOI and 8 with generic phrases and no checkable source;
+    EXAM_GATES.md (48 lines) is not connected to SYLLABUS or assignments.'
+  claim_ru: 'UAP-reverse-engineering: домашних заданий 0 из 14 уроков и 0 из 6 модулей; вместо них 16 файлов labs, из которых
+    независимая построчная проверка нашла полноценную библиографию с DOI лишь у 2, а у 8 общие фразы без проверяемого источника;
+    EXAM_GATES.md (48 строк) не подключён ни к SYLLABUS, ни к assignments.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:246
+    quote: '**0 из 14 уроков, 0 из 6 модулей**'
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:248
+    quote: лишь 2 из 16 имеют полноценную
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:249
+    quote: 8 из 16 — общие фразы без единого проверяемого источника
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:250
+    quote: '`exams/EXAM_GATES.md` появился (48 строк)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 247 gives 16 labs files; line 265 gives 18 files in labs/; the document does not reconcile the two (not recorded
+      as a finding).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-links-citations
+  claim_en: 'UAP-reverse-engineering: 39 of 84 internal links are broken (46.4%), but the review''s separate check of REF-AARO/NASA/ODNI/DOD
+    citations shows 0 of 48 dangling mentions, so the citation layer is cleaner than the navigation layer.'
+  claim_ru: 'UAP-reverse-engineering: 39 из 84 внутренних ссылок битые (46.4%), но отдельная проверка ревью цитат REF-AARO/NASA/ODNI/DOD
+    показывает 0 из 48 висящих упоминаний, то есть слой цитат чище навигационного.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:253
+    quote: 39 из 84 проверенных (46.4%)
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:255
+    quote: (0 из 48 «висящих» упоминаний)
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:256
+    quote: цитатный слой курса чище
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-language-blind-spot
+  claim_en: UAP-reverse-engineering scores 0 of 7 languages because the metric wants a file per language, although the body
+    interleaves EN and RU inside one content.md; the review says EN dominates about 10:1 by lines while course.yaml says default_language
+    ru.
+  claim_ru: UAP-reverse-engineering получает 0 из 7 языков, потому что метрика требует отдельный файл на язык, хотя тело интерливное
+    EN/RU в одном content.md; ревью говорит, что EN доминирует примерно 10:1 по строкам при default_language ru в course.yaml.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:257
+    quote: 0 из 7 по критерию «отдельный файл на язык»
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:258
+    quote: метрика это не видит
+    relation: supports
+  - source: review-2026-09-07
+    locator: docs/COURSE_READINESS.md:260
+    quote: ~10:1
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-cancelled-ecp
+  claim_en: UAP-reverse-engineering carries the largest conversion debt of the portfolio from owner-cancelled entities (18
+    files in labs, 9 in lectures, with lectures called 'the best part of the repository' in the review, and an open owner
+    question whether to convert them into lessons); ECP (extrasensory perception) remains built into the course shell in 5
+    places.
+  claim_ru: UAP-reverse-engineering несёт крупнейший долг на конверсию из отменённых владельцем сущностей (18 файлов в labs,
+    9 в lectures; lectures названы в ревью «лучшей частью репозитория», открытый вопрос владельца — конвертировать ли их в
+    уроки); ECP (экстрасенсорное восприятие) остаётся зашитым в оболочку курса в 5 местах.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:264
+    quote: крупнейший долг на конверсию в портфеле
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:265
+    quote: как «лучшую часть
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:267
+    quote: ECP (экстрасенсорное восприятие) остаётся зашитым в
+    relation: supports
+  - source: owner-notes-reconciliation-ready
+    locator: docs/COURSE_READINESS.md:268
+    quote: оболочку курса в 5 местах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Statement faithful. The open owner question (convert lectures into lessons or not) is the document's; the record
+      itself is settled, so record_status is stated, not open. Labs count 18 here vs 16 at line 247.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-uap-junk
+  claim_en: 'UAP-reverse-engineering: 14 junk hits on 20 units, all on lesson level (NAV-TOP in 14 of 14 lessons); the module
+    level is clean.'
+  claim_ru: 'UAP-reverse-engineering: 14 срабатываний мусора на 20 юнитах, все на уровне уроков (NAV-TOP в 14 из 14 уроков);
+    уровень модулей чист.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:262
+    quote: 'Служебный мусор: 14 срабатываний на 20 проверенных юнитов'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:263
+    quote: '`<!--NAV-TOP-->` в 14 из 14 уроков'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-seven-scaffolds-template
+  claim_en: 'Seven scaffold courses (ai-agents, artifacts, breathing-practices, communication-protocols, robotics, rtos-embedded-os,
+    security-ssh-debugging) score the same 61.4 / 55.0: 5 of 5 module texts are the shared template (''Goal: form the learner''s
+    working map of the topic...''), module.yaml description is a template, no homework, no broken links, no junk; their lessons
+    are authored (32-56 lines each).'
+  claim_ru: 'Семь заготовок (ai-agents, artifacts, breathing-practices, communication-protocols, robotics, rtos-embedded-os,
+    security-ssh-debugging) получают одинаково 61.4 / 55.0: 5 из 5 текстов модулей — общий шаблон («Цель: Сформировать у ученика
+    рабочую карту темы…»), module.yaml description шаблонное, домашних заданий нет, битых ссылок и мусора нет; уроки авторские
+    (32-56 строк).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:279
+    quote: '**5 из 5 module-level `content.md` — дословный общий шаблон**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:45
+    quote: Сформировать
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:289
+    quote: Homework — 0/10 уроков, 0/5 модулей у всех семи
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:277
+    quote: объём 32–56 строк на урок
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Drops a caveat: for artifacts the document says the module.yaml description was ''not checked separately from
+      the general slice'' (lines 287-288) and infers the pattern for it; the claim states the template description for all
+      seven as checked. Rest of the claim (5/5 module texts, 61.4/55.0, no homework, no broken links, 32-56 lines per lesson)
+      is supported.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-scaffold-export-artifact
+  claim_en: 'The document says the scaffolds'' higher export score than the learning leaders is an artifact of small volume
+    (little to cut, nothing to contradict), not real maturity: none declares content_mode/content_type and remote_id is empty.'
+  claim_ru: 'Документ говорит, что более высокий балл выгрузки заготовок, чем у лидеров по учебному баллу, — артефакт малого
+    объёма (нечего вырезать и нечему противоречить), а не зрелость: ни у одной не объявлены content_mode/content_type и remote_id
+    пуст.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:293
+    quote: это артефакт малого объёма, а не реальной зрелости схемы
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:294
+    quote: не декларируется ни у одного из них, `remote_id` пуст
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-tarot
+  claim_en: 'Tarot: 5 modules and 10 lessons; 5 of 5 module texts exactly match the ai-agents template apart from the H1,
+    although knowledge/ has 131 files against 12 in the reference; lessons are real text (decks, semiotics, evidence ladder);
+    0 junk, 0 of 18 broken links, no homework; the metric gives no bonus for volume, which costs it 10 points against the
+    three authored-module scaffolds.'
+  claim_ru: 'Tarot: 5 модулей и 10 уроков; 5 из 5 текстов модулей точно совпадают с шаблоном ai-agents кроме H1, хотя в knowledge/
+    131 файл против 12 у эталона; уроки — реальный текст (колоды, семиотика, evidence ladder); мусора 0, битых ссылок 0 из
+    18, домашних заданий нет; метрика не даёт бонуса за объём, из-за чего курс на 10 баллов ниже трёх заготовок с авторскими
+    модулями.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:300
+    quote: module-level `content.md` — точное совпадение с шаблоном ai-agents
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:302
+    quote: '`knowledge/` — 131 файл против 12 у эталона'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:307
+    quote: Битых ссылок — 0 из 18
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:315
+    quote: метрика ловит module-level шаблон и не даёт бонусных баллов за объём
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-publish-first
+  claim_en: 'The document names extrasensory as the only content-based candidate to publish first and lists four blockers
+    in order: remove legacy content.md, resolve the broken-link discrepancy, write homework for module 09 and module homework,
+    and settle copyrighted PDFs in private-only/ (15 files, Nature and Elsevier), called a direct blocker for publishing the
+    hub.'
+  claim_ru: 'Документ называет extrasensory единственным содержательным кандидатом для первой публикации и перечисляет четыре
+    препятствия по порядку: удалить легаси content.md, разобрать расхождение по битым ссылкам, дописать домашку модуля 09
+    и модульную домашку, решить вопрос копирайтных PDF в private-only/ (15 файлов, Nature и Elsevier), названный прямым блокером
+    публикации хаба.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:323
+    quote: '**extrasensory** — единственный кандидат с содержательным основанием'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:327
+    quote: Удалить легаси `content.md`
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:332
+    quote: Дописать homework для модуля 09
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:334
+    quote: 15 файлов, Nature/Elsevier
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:335
+    quote: прямым блокером публикации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-do-not-publish
+  claim_en: The document advises against publishing embedded-systems (854/1698 broken links) and uap-reverse-engineering (no
+    homework, three course names, a phantom module) without manual work, and against publishing the ten scaffold courses at
+    all yet because the volume is incomplete and no content_mode is declared.
+  claim_ru: Документ советует не публиковать без ручной доработки embedded-systems (854/1698 битых ссылок) и uap-reverse-engineering
+    (нет домашних заданий, три названия курса, фантомный модуль) и считает публикацию десяти заготовок преждевременной, потому
+    что объём неполный и content_mode не объявлен.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:338
+    quote: '**Не публиковать вообще без ручной доработки**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:342
+    quote: '**Заготовки (10 курсов) публиковать рано в принципе**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:344
+    quote: ни у одной из них не декларирован `content_mode`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-status-all-draft
+  claim_en: Every course.yaml status is draft without exception (body-building has no field), so the field is unused and uninformative;
+    the metric deliberately ignores it as a source of truth.
+  claim_ru: Во всех course.yaml status равен draft без исключения (у body-building поля нет), поэтому поле не используется
+    и неинформативно; метрика сознательно игнорирует его как источник истины.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:385
+    quote: '`course.yaml.status: draft` без единого исключения'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:387
+    quote: полностью неинформативным
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-remote-id-empty
+  claim_en: remote_id is empty in all 15 course.yaml files, so the portfolio has never been exported as a whole; the 20% weight
+    on this component is the same for all courses.
+  claim_ru: remote_id пуст во всех 15 course.yaml, поэтому портфель ни разу не выгружался целиком; 20% веса на этот компонент
+    одинаковы для всех курсов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:389
+    quote: '`remote_id` пуст у всех 15 `course.yaml` без исключения'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:391
+    quote: портфель ещё никогда и никуда не
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Document says 'all 15 course.yaml' (line 389) while line 148 says body-building has no course.yaml; the claim follows
+      the document's wording.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-limit-template-metric
+  claim_en: 'Limit of the template metric: exact match catches untouched copies but a lightly paraphrased template counts
+    as ''non-template'', and no direct check of this middle case was done for any course.'
+  claim_ru: 'Ограничение метрики шаблонности: точное совпадение ловит нетронутые копии, но слегка перефразированный шаблон
+    засчитывается как «нешаблонный», и прямой проверки этого промежуточного случая не делалось ни по одному курсу.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:357
+    quote: Это надёжно
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:360
+    quote: метрика засчитает как «нешаблонный»
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:360
+    quote: Прямой
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:361
+    quote: проверки на этот промежуточный случай не делалось
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-limit-links-languages
+  claim_en: 'Limits of link and language checks: only internal relative markdown links were checked (external URLs such as
+    asrp.science, arcanum12th.education, dni.gov were not checked at all); language coverage counts contents/<lang>.md files
+    and cannot see interleaved text or translation quality (for one extrasensory lesson the EN version is 45% of the RU volume).'
+  claim_ru: 'Ограничения проверки ссылок и языков: проверялись только внутренние относительные markdown-ссылки (внешние URL,
+    такие как asrp.science, arcanum12th.education, dni.gov, не проверялись вовсе); охват языков считает файлы contents/<lang>.md
+    и не видит интерлив и качество перевода (у одного урока extrasensory EN-версия — 45% объёма RU).'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:368
+    quote: '**Проверка ссылок — только внутренние относительные markdown-ссылки**'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:370
+    quote: не проверялись вообще
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:377
+    quote: EN-версия — 45% от объёма RU, метрика этого не видит вовсе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-limit-junk-declared
+  claim_en: 'Limits of the junk metric and declared counts: it greps three known markers only, misses new junk forms and inline
+    REF-xxx citations (uap, tarot); the declared lesson/module count comes only from module.yaml lessons[], while README/SYLLABUS/COURSE_CALENDAR
+    of three courses disagree with each other in 3-4 numbers, which the formula does not capture.'
+  claim_ru: 'Ограничения метрики мусора и заявленных чисел: она грепает только три известных маркера, не ловит новые формы
+    мусора и внутритекстовые ссылки REF-xxx (uap, tarot); заявленное число уроков и модулей берётся только из module.yaml
+    lessons[], а README/SYLLABUS/COURSE_CALENDAR трёх курсов расходятся между собой в 3–4 числах, чего формула не видит.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:378
+    quote: '**Оценка «служебного мусора»** — по грепу трёх известных маркеров'
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:380
+    quote: Не пойман провенанс-слой uap
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:365
+    quote: расходятся друг с другом в 3–4 разных числах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03
+- id: f-ready-no-effect-claims
+  claim_en: The document makes no claim about health, abilities or learning results; its 'learning readiness' measures structure,
+    text volume and file fields, and it states that it does not judge quality of the written lessons beyond template matching.
+  claim_ru: Документ не делает утверждений о здоровье, способностях или результатах обучения; его «учебная готовность» измеряет
+    структуру, объём текста и поля файлов, и он сам говорит, что не оценивает качество написанных уроков сверх совпадения
+    с шаблоном.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/COURSE_READINESS.md:4
+    quote: Метрика вычисляется по факту
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:5
+    quote: (структура каталогов, байты текста, наличие полей YAML, ссылки)
+    relation: supports
+  - source: self
+    locator: docs/COURSE_READINESS.md:342
+    quote: не из-за качества написанного
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b03
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Second half of the claim is not in the text: the document nowhere says it does not judge the quality of the written
+      lessons beyond template matching (line 342 ''not because of the quality of what is written'' only explains why scaffolds
+      should not be published yet, and line 342 context calls lessons authored everywhere). The first half (no claim about
+      health, abilities or learning results) holds on a full read; reword to that and the finding passes.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b03

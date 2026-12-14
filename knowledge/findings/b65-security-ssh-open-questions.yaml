@@ -1,0 +1,511 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-sshc-oq-not-stated
+  claim_en: 'The guide lists as not stated by the repository: audience, level, prerequisites, individual lesson authors, evidence
+    class; and publication state (all remote_id empty).'
+  claim_ru: 'Руководство перечисляет как не указанное в репозитории: аудиторию, уровень, предпосылки, авторов отдельных уроков,
+    класс доказательности и состояние публикации (все remote_id пусты).'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:17
+    quote: '| Audience | not stated; listed as an open question'
+    relation: qualifies
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:21
+    quote: '| Evidence class | not named |'
+    relation: qualifies
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:22
+    quote: '| Publication state | all `remote_id` empty |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-design
+  claim_en: The course leaves open its audience, expected Linux baseline, whether assessment or certification is needed, and
+    whether labs must be fully offline.
+  claim_ru: Курс оставляет открытыми аудиторию, ожидаемый уровень Linux, нужна ли оценка или сертификация и должны ли лабораторные
+    быть полностью офлайн.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:7
+    quote: Какая целевая аудитория
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:9
+    quote: Нужна ли оценка/сертификация
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:10
+    quote: полностью offline/reproducible
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-lab
+  claim_en: The course leaves open the reference lab (VMs, containers, QEMU or a physical board), the tested version baseline,
+    a fallback console for SSH hardening labs and a no-real-network mode.
+  claim_ru: Курс оставляет открытыми эталонный стенд (виртуальные машины, контейнеры, QEMU или физическая плата), проверенный
+    набор версий, резервную консоль для лабораторных по усилению SSH и режим без реальной сети.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:14
+    quote: Какой будет эталонный стенд
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:15
+    quote: Какие версии ОС и инструментов фиксировать
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:16
+    quote: безопасный fallback console
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:17
+    quote: no real network
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-safety
+  claim_en: The course leaves open how authorisation is to be confirmed before labs, which commands are forbidden even in
+    explanations, where case study ends and exploit instruction begins for regreSSHion and XZ Utils, and the sanitisation
+    format for logs and dumps.
+  claim_ru: Курс оставляет открытыми способ подтверждения разрешения перед лабораторными, какие команды запрещены даже в объяснениях,
+    где проходит граница между разбором случая и инструкцией по эксплойту для regreSSHion и XZ Utils, и формат очистки журналов
+    и дампов.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:22
+    quote: Как явно подтверждать authorization перед labs
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:23
+    quote: Какие команды и сценарии считать запрещенными
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:24
+    quote: Где проходит граница между incident case study и exploit instruction для regreSSHion/XZ Utils
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:25
+    quote: Какой формат sanitization required
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-xz-regresshion
+  claim_en: The open questions name two incidents, regreSSHion (OpenSSH) and XZ Utils, as cases the course may teach, without
+    giving any reference or advisory.
+  claim_ru: Открытые вопросы называют два инцидента, regreSSHion (OpenSSH) и XZ Utils, как случаи для возможного разбора в
+    курсе, без ссылки или уведомления.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-xz-utils-case-sshc-oq
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:24
+    quote: regreSSHion/XZ Utils
+    relation: supports
+  - source: sshc-xz-utils-case-sshc-oq
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:32
+    quote: после XZ Utils case
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-content
+  claim_en: The course leaves open a map of sensitive artifacts, FIDO2 or security-key SSH keys, SELinux, AppArmor, firewall
+    and fail2ban coverage, and lessons on package provenance and SBOM.
+  claim_ru: Курс оставляет открытыми карту чувствительных артефактов, ключи SSH на FIDO2 или аппаратных ключах, охват SELinux,
+    AppArmor, межсетевых экранов и fail2ban, а также уроки о происхождении пакетов и SBOM.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:29
+    quote: отдельная карта чувствительных артефактов
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:30
+    quote: FIDO2/security-key backed SSH keys
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:31
+    quote: SELinux/AppArmor
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:32
+    quote: package provenance, SBOM
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-assessment
+  claim_en: The course leaves open what artifacts a learner hands in per lab, how to check the learner did not use a real
+    system or real secrets, whether automated check scripts are needed, and how a postmortem is assessed.
+  claim_ru: Курс оставляет открытыми, какие артефакты ученик сдаёт по каждой лабораторной, как проверить, что не использовалась
+    чужая система или реальные секреты, нужны ли автоматические проверки и как оценивать постмортем.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:36
+    quote: Какие observable artifacts ученик должен сдавать
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:37
+    quote: Как проверять, что ученик не использовал чужую систему или реальные секреты
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:38
+    quote: automated tests/check scripts
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:39
+    quote: Как оценивать postmortem
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-maintenance
+  claim_en: The course leaves open who updates version-sensitive notes after tool releases, how often incident write-ups and
+    CVE references are reviewed, and whether a source review log is introduced.
+  claim_ru: Курс оставляет открытыми, кто обновляет заметки, зависящие от версий, после выхода новых версий инструментов,
+    как часто пересматривать разборы инцидентов и ссылки на CVE и вводить ли журнал пересмотра источников.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:43
+    quote: Кто будет обновлять version-sensitive notes
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:44
+    quote: Как часто пересматривать incident writeups and CVE references
+    relation: qualifies
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:45
+    quote: source-review-log.md
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-access-date
+  claim_en: The open questions carry an access date of 2026-06-28; the guide notes this date.
+  claim_ru: У открытых вопросов дата доступа 2026-06-28; руководство эту дату отмечает.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-open-questions-file
+    locator: courses/security-ssh-debugging/knowledge/deep-research/open-questions.md:3
+    quote: 'Дата доступа: 2026-06-28.'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:11
+    quote: access date 2026-06-28 in the file
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-oq-count
+  claim_en: The guide reproduces 24 questions across six sections (course design 4, lab environment 5, safety and legal boundaries
+    4, content gaps 4, assessment 4, maintenance 3).
+  claim_ru: Руководство воспроизводит 24 вопроса в шести разделах (дизайн курса 4, стенд 5, безопасность и правовые границы
+    4, пробелы содержания 4, оценка 4, сопровождение 3).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:24
+    quote: '## Course design'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:31
+    quote: '## Lab environment'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/OPEN.md:60
+    quote: '## Maintenance'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

@@ -1,0 +1,707 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-rp-embedded-prompt-nature
+  claim_en: 'The file is a prompt for an external reviewer of the embedded-systems course: it asks for a deep technical audit
+    with ready-made artefacts, not a list of remarks, and tells the reviewer not to create or change files.'
+  claim_ru: 'Файл — промпт для внешнего рецензента курса по встроенным системам: просит глубокий технический аудит с готовыми
+    артефактами, а не список замечаний, и велит не создавать и не менять файлы.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:3
+    quote: 'Роль: внешний рецензент курса уровня advanced undergraduate / graduate по'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:95
+    quote: Файлы не создавай и не меняй, верни отчёт текстом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-claimed-level
+  claim_en: The prompt frames the course as advanced undergraduate or graduate level in embedded systems, and asks the reviewer
+    for an honest assessment of whether the course can carry its stated level and what it would need.
+  claim_ru: Промпт описывает курс как уровень advanced undergraduate или graduate по встроенным системам и просит рецензента
+    честно оценить, потянет ли курс заявленный уровень и что для этого нужно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:3
+    quote: 'Роль: внешний рецензент курса уровня advanced undergraduate / graduate по'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:92
+    quote: оценка, потянет ли курс заявленный уровень и что для этого нужно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-course-size
+  claim_en: 'The prompt states the size of the course: 52 lesson content files of 50-156 KB, 15 module.yaml, 29 lesson.yaml,
+    plus labs, assignments, exams, projects, readings, lectures, sources and templates folders.'
+  claim_ru: 'Промпт называет размер курса: 52 файла content.md уроков по 50-156 КБ, 15 module.yaml, 29 lesson.yaml, а также
+    папки labs, assignments, exams, projects, readings, lectures, sources, templates.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:13
+    quote: 1. Все 52 `modules/**/lessons/**/content.md`. Файлы большие (50–156 КБ) — читай
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:16
+    quote: '`COURSE_CALENDAR.md`, `README.md`, все 15 `module.yaml`, все 29 `lesson.yaml`.'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:17
+    quote: 3. Все README в `labs/ assignments/ exams/ projects/ readings/ lectures/ sources/ templates/`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-lesson-yaml-count
+  claim_en: The prompt gives 52 lessons but only 29 lesson.yaml files, although every lesson normally has its own lesson.yaml;
+    the two counts may describe different states of the course.
+  claim_ru: Промпт называет 52 урока, но только 29 файлов lesson.yaml, хотя у каждого урока обычно есть свой lesson.yaml;
+    эти два числа могут описывать разные состояния курса.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The prompt does not explain the difference; a later checkout of the course holds 52 lesson.yaml (writer's spot
+    check).
+  scope_ru: Промпт не объясняет разницу; в более поздней копии курса 52 lesson.yaml (выборочная проверка автора записи).
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:13
+    quote: 1. Все 52 `modules/**/lessons/**/content.md`. Файлы большие (50–156 КБ) — читай
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:16
+    quote: '`COURSE_CALENDAR.md`, `README.md`, все 15 `module.yaml`, все 29 `lesson.yaml`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed: the prompt gives 52 content.md files (line 13) and 29 lesson.yaml files (line 16) but never says every
+      lesson has a lesson.yaml; that premise, and the ''different states'' reading, come from outside the text. Two different
+      counts of two different file kinds are not a contradiction inside the document.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-claimed-gaps
+  claim_en: The prompt states that the course explicitly lacks real-time scheduling theory (RMS, DMS, EDF, response-time analysis,
+    blocking, PIP, PCP, jitter), embedded Linux PREEMPT_RT, MCUboot and OTA, on-hardware debugging and energy measurement,
+    and asks for a missing module on real-time scheduling.
+  claim_ru: Промпт утверждает, что в курсе явно отсутствуют теория планирования реального времени (RMS, DMS, EDF, response-time
+    analysis, blocking, PIP, PCP, jitter), embedded Linux PREEMPT_RT, MCUboot и OTA, отладка на железе и измерение энергопотребления,
+    и просит недостающий модуль по планированию реального времени.
+  type: claim-check
+  polarity: positive
+  scope_en: A statement about the course made by the prompt author; not checked against the course text in this batch.
+  scope_ru: Утверждение о курсе, сделанное автором промпта; в этом батче с текстом курса не сверялось.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:49
+    quote: 'отсутствующее: теория RT-планирования'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:72
+    quote: '5. **Конспект недостающего модуля** «Real-time scheduling theory & analysis»:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-suspected-errors
+  claim_en: The prompt states that two errors about FreeRTOS exist, one with an internal contradiction in the same lesson,
+    and asks for patches in a before-and-after form; the prompt does not say where they are.
+  claim_ru: Промпт утверждает, что существуют две ошибки о FreeRTOS, одна из них с внутренним противоречием в том же уроке,
+    и просит патчи в формате «было, стало»; где они находятся, не говорится.
+  type: claim-check
+  polarity: positive
+  scope_en: 'Not verified: the lesson text was not opened.'
+  scope_ru: 'Не проверено: текст урока не открывался.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:79
+    quote: 7. **Патчи для двух ошибок FreeRTOS** — точный текст «было → стало» с
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:80
+    quote: объяснением, включая устранение внутреннего противоречия в том же уроке.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-bibliography-categories
+  claim_en: The prompt states that the bibliography holds 40 REF categories instead of concrete documents (title, publisher,
+    revision, date, URL or DOI, relevant section) and calls replacing them the most mechanical but most valuable artefact.
+  claim_ru: Промпт утверждает, что библиография содержит 40 REF-«категорий» вместо конкретных документов (название, издатель,
+    ревизия, дата, URL или DOI, раздел) и называет их замену самым механическим, но самым ценным артефактом.
+  type: claim-check
+  polarity: positive
+  scope_en: Not verified against the course references file.
+  scope_ru: Не сверено с файлом ссылок курса.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:76
+    quote: '6. **Исправленная библиография**: замени 40 REF-«категорий» на конкретные'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:78
+    quote: релевантный раздел. Это самый механический, но самый ценный артефакт.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-prod-practices
+  claim_en: The prompt says the course claims production practices in places and asks to check conformance with MISRA-C and
+    CERT where it does.
+  claim_ru: Промпт говорит, что курс местами претендует на production-практики, и просит проверить соответствие MISRA-C и
+    CERT там, где он претендует.
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:41
+    quote: проблемы с оптимизацией (`memcpy` в `Reset_Handler`, strict aliasing, доступ к
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:42
+    quote: регистрам). Отдельно — соответствие MISRA-C/CERT там, где курс претендует на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-shell-contradictions
+  claim_en: The prompt asks to find places where SYLLABUS, COURSE_CALENDAR, labs and assignments READMEs contradict each other
+    and the real content of modules/, which suggests the author suspects such contradictions; it does not state that they
+    exist.
+  claim_ru: Промпт просит найти места, где SYLLABUS, COURSE_CALENDAR, README лабораторных и заданий противоречат друг другу
+    и реальному содержимому modules/, что говорит о подозрении автора на такие противоречия; что они есть, он не утверждает.
+  type: hypothesis
+  polarity: positive
+  scope_en: A request to check, not a finding.
+  scope_ru: Просьба проверить, а не находка.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:55
+    quote: '### D. Полнота и связность оболочки'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:57
+    quote: оценке» из SYLLABUS, COURSE_CALENDAR, labs/README и assignments/README — и покажи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-reading-budget
+  claim_en: The prompt requires the reviewer to read all lessons in full and to open the report with a coverage manifest (file,
+    read fully / skimmed / skipped and why); a report without the manifest is not accepted.
+  claim_ru: Промпт требует от рецензента прочитать все уроки целиком и начать отчёт с манифеста покрытия (файл, прочитан полностью,
+    просмотрен или пропущен и почему); отчёт без манифеста не принимается.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:9
+    quote: '## Бюджет чтения (обязательный минимум)'
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:23
+    quote: 'В начале отчёта — **манифест покрытия**: таблица «файл → прочитан полностью /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-balance-strengths
+  claim_en: The prompt asks the report to list separately the strengths that must not be lost and to give an honest assessment,
+    so it asks for a balanced review, not only faults.
+  claim_ru: Промпт просит отдельно перечислить сильные стороны, которые нельзя потерять, и дать честную оценку, то есть просит
+    сбалансированную рецензию, а не только недостатки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:90
+    quote: ссылка на первоисточник. Отдельно — сильные стороны, которые нельзя потерять.
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:91
+    quote: Отдельно — честная
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-numeric-recheck
+  claim_en: The prompt asks the reviewer to recompute all numeric examples in the lessons (CAN timing, dividers, IWDG, clocks,
+    cache-line sizes, latencies) and to show the calculation, and to check about 70 code listings for undefined behaviour,
+    races and volatile, atomics and barrier errors.
+  claim_ru: Промпт просит рецензента пересчитать все числовые примеры в уроках (тайминги CAN, делители, IWDG, частоты, размеры
+    кэш-линий, латентности) с показом вычислений и проверить около 70 листингов кода на неопределённое поведение, гонки и
+    ошибки volatile, atomics и барьеров.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:33
+    quote: (Arm ARM, CMSIS, документация FreeRTOS/Zephyr, стандарт, даташит) с указанием
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:34
+    quote: раздела. Обязательно перепроверь все числовые расчёты в уроках (тайминги CAN,
+    relation: supports
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:38
+    quote: 'Собери все листинги C/asm/CMake/linker из уроков (~70 блоков). Для каждого:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-benchmarks-named
+  claim_en: 'The prompt names university courses and industry standards as benchmarks for the course programme: Berkeley EECS
+    149/249A (Lee and Seshia), CMU 18-349 and 18-642, ETH 227-0124, MIT 6.115 and 6.08, Zephyr and FreeRTOS trainings, DO-178C
+    and ISO 26262.'
+  claim_ru: 'Промпт называет университетские курсы и отраслевые стандарты как эталоны для программы: Berkeley EECS 149/249A
+    (Lee и Seshia), CMU 18-349 и 18-642, ETH 227-0124, MIT 6.115 и 6.08, тренинги Zephyr и FreeRTOS, DO-178C и ISO 26262.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: embedded-benchmark-courses-named
+    locator: docs/review-prompts/embedded-systems.md:45
+    quote: Сверь программу с тем, что покрывают Berkeley EECS 149/249A (Lee & Seshia),
+    relation: supports
+  - source: embedded-benchmark-courses-named
+    locator: docs/review-prompts/embedded-systems.md:47
+    quote: Zephyr/FreeRTOS trainings и требованиями DO-178C / ISO 26262 к процессу.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-rt-literature-named
+  claim_en: 'The prompt names the real-time scheduling literature the missing module should cite: Liu and Layland 1973, Buttazzo,
+    Burns and Wellings, and Sha et al. on PIP and PCP.'
+  claim_ru: 'Промпт называет литературу по планированию реального времени, на которую должен опираться недостающий модуль:
+    Liu и Layland 1973, Buttazzo, Burns и Wellings, Sha и др. по PIP и PCP.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: embedded-rt-literature-named
+    locator: docs/review-prompts/embedded-systems.md:74
+    quote: контрольные вопросы, литература (Liu & Layland 1973, Buttazzo, Burns & Wellings,
+    relation: supports
+  - source: embedded-rt-literature-named
+    locator: docs/review-prompts/embedded-systems.md:75
+    quote: Sha et al. по PIP/PCP).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07
+- id: f-rp-embedded-no-effect-claims
+  claim_en: The prompt makes no claim about health, abilities or results; it is a technical audit request for a programming
+    course.
+  claim_ru: Промпт не делает утверждений о здоровье, способностях или результатах; это запрос технического аудита курса по
+    программированию.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/review-prompts/embedded-systems.md:4
+    quote: встроенным системам. Нужен глубокий технический аудит и готовые артефакты,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-07
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b07

@@ -1,0 +1,57 @@
+standard: asrp-knowledge/1.2
+run_id: vrf-courses-hub-b29
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/02-conventional-aerospace-explanations-balloons-drones-aircraft-satellites/content.md
+  sha256: 691709131272ec7c78b3b72450ed7a2f6b4076c90b569578fd8432c77dd9067d
+- path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md
+  sha256: 6fb51e00de1bdcbb3b8ce12b62fb4b459a5c0f095f2bcee555804d748d9d7646
+- path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method
+  sha256: null
+outputs:
+- path: knowledge/findings/b29-uap-m03-l02-ordinary-explanations.yaml
+  sha256: null
+- path: knowledge/findings/b29-uap-m04-l01-functional-decomposition-mbse.yaml
+  sha256: null
+- path: knowledge/findings/b29-uap-m04-module-reverse-engineering-method.yaml
+  sha256: null
+counts:
+  findings_checked: 67
+  passed: 66
+  failed: 1
+  promoted_core: 0
+documents:
+- path: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/02-conventional-aerospace-explanations-balloons-drones-aircraft-satellites/content.md
+  findings_checked: 32
+  passed: 31
+  failed: 1
+  failed_ids:
+  - f-b29m3l2-drone-prior-vs-test
+  promoted_core: 0
+  notes_en: Quotes opened and confirmed verbatim; own-text set to proven (the document says this); study-text stays stated.
+    No personal data, prices or student data recorded. Core promotion not done (K12 fields); candidates are the document rests_on
+    entries.
+- path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method/lessons/01-functional-decomposition-requirements-inference-i-mbse/content.md
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes opened and confirmed verbatim; own-text set to proven (the document says this); study-text stays stated.
+    No personal data, prices or student data recorded. Core promotion not done (K12 fields); candidates are the document rests_on
+    entries.
+- path: courses/uap-reverse-engineering/modules/04-reverse-engineering-method
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: Quotes opened and confirmed verbatim; own-text set to proven (the document says this); study-text stays stated.
+    No personal data, prices or student data recorded. Core promotion not done (K12 fields); candidates are the document rests_on
+    entries.
+notes: Strict default-reject semantic verifier; not the writer of the records.

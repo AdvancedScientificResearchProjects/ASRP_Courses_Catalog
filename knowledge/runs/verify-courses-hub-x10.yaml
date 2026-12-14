@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+run_id: verify-courses-hub-x10
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/02-praktika-skanirovaniya/homework
+  sha256: null
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/03-energetika-tela
+  sha256: null
+- path: courses/extrasensory/modules/06-taro-i-stikhii/lessons/01-malye-arkany-kod-navykov
+  sha256: null
+outputs:
+- path: knowledge/findings/x10-es-m05-l02-scan-homework.yaml
+  sha256: null
+- path: knowledge/findings/x10-es-m05-l03-body-energy.yaml
+  sha256: null
+- path: knowledge/findings/x10-es-m06-l01-minor-arcana.yaml
+  sha256: null
+counts:
+  findings_checked: 70
+  passed: 70
+  failed: 0
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/02-praktika-skanirovaniya/homework
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: '15 of 15 pass. All quotes verbatim (quote_check finds no missing or altered quote); 8 own-text findings set proven
+    (the document says this). The homework states no effect, promises nothing and bars diagnosis; its repeat-or-noise check
+    lets noise count as an outcome. Its limit (no object guesses logged, so no hit rate) is recorded in scope. Ganzfeld statement
+    stays study-text E0: unreferenced retelling, the homework itself does not say which ladder level is right. Absence of
+    a status marker in homework.yaml confirmed (13 lines). No personal data, prices or student data.'
+  notes_ru: '15 из 15 прошли. Цитаты дословны; 8 находок own-text получили proven (документ так говорит). Задание не заявляет
+    эффектов, ничего не обещает и запрещает диагностику; проверка «повтор или шум» допускает шум как исход. Ограничение (догадки
+    об объекте не пишутся, доли попаданий нет) отражено в scope. Утверждение о ганцфельде остаётся study-text E0: пересказ
+    без ссылок, задание не говорит, какой уровень верен. Отсутствие метки статуса в homework.yaml подтверждено. Персональных
+    данных, цен и данных студентов нет.'
+- path: courses/extrasensory/modules/05-mekhanika-vospriyatiya/lessons/03-energetika-tela
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: '26 of 26 pass. Quotes verbatim; 17 own-text findings set proven. One normalisation: f-x10body-source-video claimed
+    ''a lecture, tail end'', which only the Russian file (ru.md:100) says; that evidence item was added (the en.md quote shows
+    only the VIDEO-014 label). The sugar-like-a-drug, withdrawal and dopamine-cortisol statements stay study-text E0: they
+    cite no work (the lesson calls them mainstream neuroscience) and are recorded only as what the lesson says. Fair strengths
+    confirmed: the lesson separates mainstream physiology from the author model, sends health questions to a doctor, labels
+    ''where attention goes, energy flows'' a metaphor and not physics, and denies that a crystal heals. EN/RU difference (science
+    note only in RU) confirmed. No personal data, prices (a purchase is mentioned, no price) or student data. Author names
+    in the related-sources list are authors of named public documents.'
+  notes_ru: '26 из 26 прошли. Цитаты дословны; 17 находок own-text получили proven. Одна правка: f-x10body-source-video утверждала
+    «лекция, хвост», что сказано только в русском файле (ru.md:100); добавлено это свидетельство. Утверждения про сахар как
+    наркотик, ломку и дофамин-кортизол остаются study-text E0: работ не называют (урок зовёт их основной нейронаукой), записаны
+    только как слова урока. Сильные стороны подтверждены: урок отделяет физиологию от модели автора, отправляет к врачу, называет
+    формулу о внимании метафорой, отрицает, что кристалл лечит. Различие EN/RU подтверждено. Персональных данных, цен (покупка
+    упомянута, цены нет) и данных студентов нет.'
+- path: courses/extrasensory/modules/06-taro-i-stikhii/lessons/01-malye-arkany-kod-navykov
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: '29 of 29 pass. Quotes verbatim; 19 own-text findings set proven (the lesson says this; ability claims such as
+    Water-past, Air-future, true name stay the lesson''s words, with no data in the document). The lesson frames itself fairly:
+    author model, not established science, not a prediction tool, no medical promises, recapitulation not proof of rejuvenation.
+    The English file lacks the footnote definition [^1] (checked: file ends at line 145 without it); the Russian file has
+    it and cites CLAIM-010 (not opened). The two-axes inconsistency (element and time at line 77, element and depth at line
+    138) is real. Companion table titles are cut by unclosed brackets, as recorded. Castaneda is a public author named without
+    a work. No personal data, prices or student data.'
+  notes_ru: '29 из 29 прошли. Цитаты дословны; 19 находок own-text получили proven (урок так говорит; заявления о способностях
+    — прошлое Воды, будущее Воздуха, истинное имя — остаются словами урока без данных). Урок честно обрамляет себя: модель
+    автора, не установленная наука, не инструмент предсказаний, без медицинских обещаний, перепросмотр не доказывает омоложение.
+    В английском файле нет определения сноски [^1] (файл заканчивается строкой 145); в русском есть, с CLAIM-010 (не открывался).
+    Расхождение осей (элемент и время, строка 77; элемент и глубина, строка 138) реально. Названия в таблице обрезаны незакрытыми
+    скобками, как записано. Кастанеда — публичный автор без названного труда. Персональных данных, цен и данных студентов
+    нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,48 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b36
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/artifacts/course.yaml
+  sha256: null
+- path: courses/artifacts/guide/EVIDENCE.md
+  sha256: null
+- path: courses/artifacts/guide/SAFETY.md
+  sha256: null
+- path: courses/artifacts/guide/SOURCES.md
+  sha256: null
+- path: courses/artifacts/guide/COURSE_MAP.md
+  sha256: null
+- path: courses/artifacts/knowledge/README.md
+  sha256: null
+- path: courses/artifacts/knowledge/deep-research/open-questions.md
+  sha256: null
+- path: courses/artifacts/README.md
+  sha256: null
+- path: courses/artifacts/knowledge/deep-research/research-brief.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b36-artifacts-course-yaml.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-guide-evidence.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-guide-safety-open.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-guide-sources-noloss.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-knowledge-readmes.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-open-questions.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-readme.yaml
+  sha256: null
+- path: knowledge/findings/b36-artifacts-research-brief.yaml
+  sha256: null
+counts:
+  findings: 88
+notes: Writer run; the model is not recorded in `origin`.

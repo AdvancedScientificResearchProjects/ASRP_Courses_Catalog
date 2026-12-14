@@ -1,0 +1,97 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b24-uap-lab-matrix
+  path: courses/uap-reverse-engineering/labs/article-patent-lab-matrix.md
+  title_en: 'UAP Reverse Engineering course: article and patent lab matrix'
+  title_ru: 'Курс UAP Reverse Engineering: матрица лабораторий по статьям и патентам'
+  genre: reference
+  topic: uap-reverse-engineering-course
+  thesis_en: The matrix gives every patent, paper and research line in the course corpus a lab route and a status (active,
+    extension, roadmap, calculation, literature-only, source-audit, reference-needed, pending verification). It states that
+    the course asks students to extract mechanisms and test them, not to believe a technology, and it shows that several routes
+    are still plans or lack a source.
+  thesis_ru: Матрица даёт каждому патенту, статье и исследовательской линии корпуса курса лабораторный маршрут и статус (active,
+    extension, roadmap, calculation, literature-only, source-audit, reference-needed, pending verification). Она говорит,
+    что курс просит студентов извлекать механизмы и проверять их, а не верить в технологию, и показывает, что часть маршрутов
+    ещё планы или без источника.
+  rests_on:
+  - finding: f-labmx-not-belief
+    relation: supports
+  - finding: f-labmx-anchor-rule
+    relation: supports
+  - finding: f-labmx-coverage-rule
+    relation: supports
+  - finding: f-labmx-dean-roadmap
+    relation: supports
+  - finding: f-labmx-tajmar-needs-ref
+    relation: qualifies
+  - finding: f-labmx-bahder-needs-ref
+    relation: qualifies
+  - finding: f-labmx-holochron-pending
+    relation: qualifies
+  - finding: f-labmx-podkletnov
+    relation: supports
+  source_base_en: The matrix names fourteen patents and applications by number, one paper (Musha 2008 JBIS) and a Honda report
+    cited through it, a Tajmar critique and a Bahder/Fazi analysis (both flagged 'reference-needed'), Kozyrev's line, an ASRP/Dubna
+    interview, JINR records, three gravity-theory articles, the Podkletnov/Ning Li line, UAP debris claims, an EG&G inventory
+    and two company search targets. Nothing was opened. The matrix honestly marks which routes are active, which are roadmap
+    and which still need a source. It reports two numbers (18 kV DC, 8 kV 50 Hz pulse) as the content of a cited report, not
+    as findings of its own. No effect on health or abilities, no result and no price.
+  source_base_ru: Матрица называет четырнадцать патентов и заявок по номерам, одну статью (Musha 2008 JBIS) и отчёт Honda,
+    цитируемый через неё, критику Tajmar и анализ Bahder/Fazi (оба помечены «нужен источник»), линию Козырева, интервью ASRP/Dubna,
+    записи ОИЯИ, три статьи по теориям гравитации, линию Podkletnov/Ning Li, claims UAP debris, инвентарь EG&G и две компании-цели
+    поиска. Ничего не открывалось. Матрица честно помечает, какие маршруты активны, какие в плане и каким ещё нужен источник.
+    Два числа (18 кВ DC, 8 кВ 50 Гц pulse) она даёт как содержание цитируемого отчёта, не как собственные находки. Нет влияния
+    на здоровье или способности, результатов и цены.
+  links_internal:
+  - document: courses/uap-reverse-engineering/labs/README.md
+    relation: related
+    note_en: The README indexes the same sixteen labs by track and safety gate.
+    note_ru: README индексирует те же шестнадцать лабораторных по трекам и воротам безопасности.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The matrix lists patents and applications as claims to be routed to tests, and marks Pais items as applications;
+      the hub makes the same point for ASRP's own applications.
+    note_ru: Матрица ведёт патенты и заявки как claims для маршрутизации в проверки и помечает позиции Pais как заявки; хаб
+      делает тот же вывод для собственных заявок ASRP.
+    finding: f-labmx-pais-literature-only
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    note_en: The Element 115, Chernobrov and EG&G rows are routed to source audits and claim separation, as the study's archive
+      tracks record claims without validating them.
+    note_ru: Строки Element 115, Чернобров и EG&G направлены в аудиты источников и разделение claims, как архивные треки исследования
+      фиксируют claims без валидации.
+    finding: f-labmx-element115-interview
+  - target: uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    relation: same_topic
+    strength: thematic
+    note_en: The matrix keeps the Area S4/Lazar boundary apart from moscovium synthesis; the study classes the S-4 and stable-isotope
+      claims as unfalsifiable with public evidence.
+    note_ru: Матрица держит границу Area S4/Lazar отдельно от синтеза московия; исследование относит S-4 и стабильный изотоп
+      к неопровергаемому публичными данными.
+    finding: f-labmx-element115-interview
+  links_other_hubs:
+  - target: 'course: UAP Reverse Engineering (patent corpus, source registry, LAB-01..LAB-16)'
+    relation: part_of
+    note_en: The matrix points to the patent corpus, the source registry and individual lab pages.
+    note_ru: Матрица ссылается на корпус патентов, реестр источников и страницы лабораторных.
+  open_questions_en:
+  - Two sources (Tajmar, Bahder/Fazi) are 'reference-needed'; who attaches them?
+  - The Honda numbers come through Musha and were not checked against either source.
+  - The EG&G and HoloChron/IES rows depend on public-record searches that are 'roadmap' or 'pending verification'; no result
+    exists yet.
+  open_questions_ru:
+  - Два источника (Tajmar, Bahder/Fazi) помечены «нужен источник»; кто их приложит?
+  - Числа Honda идут через Musha и не сверялись ни с тем, ни с другим.
+  - Строки EG&G и HoloChron/IES зависят от поиска по публичным записям со статусом «маршрут» или «ожидает проверки»; результата
+    пока нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-13:run-courses-hub-b24

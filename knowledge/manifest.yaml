@@ -2,120 +2,823 @@ standard: asrp-knowledge/1.2
 corner: courses-hub
 type: content-hub
 counts:
-  documents: 5
-  findings: 80
-  sources: 18
-  sources_before_dedup: 18
+  documents: 463
+  findings: 7799
+  sources: 2015
+  sources_before_dedup: 2496
   sources_identified: 0
-  core: 0
-  runs: 4
-  record_status_proven: 62
-  record_status_stated: 12
-  record_status_open: 6
+  core: 606
+  runs: 180
+  record_status_proven: 4949
+  record_status_stated: 2593
+  record_status_open: 257
   record_status_refuted: 0
 assembled:
   at: '2026-12-13'
   by: agent:2026-12-13:assemble
   tool: run/assemble.py
 not_extracted:
-- path: docs/COURSE_READINESS.md
-  reason: 'hub document, batch b03: inventoried, not extracted in this run (text exists)'
-- path: docs/MIGRATION_COST.md
-  reason: 'hub document, batch b04: inventoried, not extracted in this run (text exists)'
-- path: docs/OWNER_NOTES_RECONCILIATION.md
-  reason: 'hub document, batch b05: inventoried, not extracted in this run (text exists)'
-- path: docs/census/content-courses.md
-  reason: 'hub document, batch b06: inventoried, not extracted in this run (text exists)'
-- path: docs/census/scaffold-courses.md
-  reason: 'hub document, batch b07: inventoried, not extracted in this run (text exists)'
-- path: docs/ci/validate.yml
-  reason: 'hub document, batch b07: inventoried, not extracted in this run (text exists)'
-- path: docs/review-prompts/embedded-systems.md
-  reason: 'hub document, batch b07: inventoried, not extracted in this run (text exists)'
-- path: docs/review-prompts/extrasensory.md
-  reason: 'hub document, batch b07: inventoried, not extracted in this run (text exists)'
-- path: docs/review-prompts/uap-reverse-engineering.md
-  reason: 'hub document, batch b07: inventoried, not extracted in this run (text exists)'
-- path: docs/reviews/2026-09-07-cli-review.md
-  reason: 'hub document, batch b08: inventoried, not extracted in this run (text exists)'
-- path: docs/reviews/2026-09-07-context-upload-research.md
-  reason: 'hub document, batch b09: inventoried, not extracted in this run (text exists)'
-- path: docs/reviews/2026-09-07-copyright-audit.md
-  reason: 'hub document, batch b09: inventoried, not extracted in this run (text exists)'
 - path: archive/README_2026-11-20_pre-pins.md
   reason: archived pre-pin copy of hub files (2026-11-20); not a document of record
 - path: archive/gitmodules_2026-11-20_pre-pins.txt
   reason: archived pre-pin copy of hub files (2026-11-20); not a document of record
 - path: archive/submodule-pins_2026-11-20_pre-bump.txt
   reason: archived pre-pin copy of hub files (2026-11-20); not a document of record
-- path: courses/ai-agents
-  reason: 'course repository ai-agents-course (submodule, update = none; read from a separate read-only clone): 60 files in
-    batches b33-b35; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims and
-    sources are not yet recorded here.'
-- path: courses/artifacts
-  reason: 'course repository artifacts-course (submodule, update = none; read from a separate read-only clone): 60 files in
-    batches b36-b38; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims and
-    sources are not yet recorded here.'
-- path: courses/body-building
-  reason: 'course repository body-building-course (submodule, update = none; read from a separate read-only clone): 60 files
-    in batches b38-b40; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims
-    and sources are not yet recorded here.'
-- path: courses/breathing-practices
-  reason: 'course repository breathing-practices-course (submodule, update = none; read from a separate read-only clone):
-    61 files in batches b41-b43; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect
-    claims and sources are not yet recorded here.'
-- path: courses/communication-protocols
-  reason: 'course repository communication-protocols-telemetry-course (submodule, update = none; read from a separate read-only
-    clone): 60 files in batches b43-b46; not extracted in this run. Its stated goal, structure, written-versus-planned state,
-    effect claims and sources are not yet recorded here.'
-- path: courses/embedded-systems
-  reason: 'course repository embedded-systems-programming-course (submodule, update = none; read from a separate read-only
-    clone): 109 files in batches b46-b50; not extracted in this run. Its stated goal, structure, written-versus-planned state,
-    effect claims and sources are not yet recorded here.'
-- path: courses/extrasensory
-  reason: 'course repository ASRP_Arcanum12th_Extrasensory_Course (submodule, update = none; read from a separate read-only
-    clone): 339 files in batches b10-b18 plus optional x01-x25; not extracted in this run. Its stated goal, structure, written-versus-planned
-    state, effect claims and sources are not yet recorded here.'
-- path: courses/finsler-geometry
-  reason: 'course repository finsler-geometry-course (submodule, update = none; read from a separate read-only clone): 62
-    files in batches b51-b53; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect
-    claims and sources are not yet recorded here.'
-- path: courses/lucid-dreams
-  reason: 'course repository lucid-dreams-course (submodule, update = none; read from a separate read-only clone): 50 files
-    in batches b53-b55; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims
-    and sources are not yet recorded here.'
-- path: courses/microelectronics
-  reason: 'course repository microelectronics-course (submodule, update = none; read from a separate read-only clone): 60
-    files in batches b56-b59; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect
-    claims and sources are not yet recorded here.'
-- path: courses/robotics
-  reason: 'course repository robotics-course (submodule, update = none; read from a separate read-only clone): 60 files in
-    batches b59-b62; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims and
-    sources are not yet recorded here.'
-- path: courses/rtos-embedded-os
-  reason: 'course repository rtos-embedded-os-course (submodule, update = none; read from a separate read-only clone): 60
-    files in batches b62-b64; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect
-    claims and sources are not yet recorded here.'
-- path: courses/security-ssh-debugging
-  reason: 'course repository security-ssh-debugging-course (submodule, update = none; read from a separate read-only clone):
-    60 files in batches b65-b67; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect
-    claims and sources are not yet recorded here.'
-- path: courses/tarot
-  reason: 'course repository tarot-course (submodule, update = none; read from a separate read-only clone): 57 files in batches
-    b68-b70; not extracted in this run. Its stated goal, structure, written-versus-planned state, effect claims and sources
-    are not yet recorded here.'
-- path: courses/uap-reverse-engineering
-  reason: 'course repository ASRP_UAP_Reverse_Engineering_Course (submodule, update = none; read from a separate read-only
-    clone): 123 files in batches b18-b32; not extracted in this run. Its stated goal, structure, written-versus-planned state,
-    effect claims and sources are not yet recorded here.'
+- path: courses/tarot/modules/04-hermeneutics-spreads/lessons/01-rasklad-kak-protokol-voprosa-i-konteksta/lesson.yaml
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/04-hermeneutics-spreads/lessons/02-metod-interpretatsii-tezis-kontrtezis-proverka/content.md
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/04-hermeneutics-spreads/lessons/02-metod-interpretatsii-tezis-kontrtezis-proverka/lesson.yaml
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/README.md
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/content.md
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/module.yaml
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/lessons/01-kodirovanie-nablyudeniy-i-povtoryaemost-interpretatsiy/content.md
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/lessons/01-kodirovanie-nablyudeniy-i-povtoryaemost-interpretatsiy/lesson.yaml
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/lessons/02-eticheskie-pravila-chteniya-dlya-sebya-i-drugih/content.md
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/modules/05-meta-analysis-journal/lessons/02-eticheskie-pravila-chteniya-dlya-sebya-i-drugih/lesson.yaml
+  reason: 'course file, batch b70: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/01-chto-takoe-ekstrasens/homework/homework.yaml
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/01-chto-takoe-ekstrasens/homework/contents/en.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/01-chto-takoe-ekstrasens/homework/contents/ru.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/lesson.yaml
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/contents/en.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/contents/ru.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/homework/homework.yaml
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/homework/contents/en.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/02-vospitanie-i-kartina-mira/homework/contents/ru.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/03-tochka-sborki-i-tipy-ekstrasensov/lesson.yaml
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/03-tochka-sborki-i-tipy-ekstrasensov/contents/en.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/03-fundament-ekstrasensoriki/lessons/03-tochka-sborki-i-tipy-ekstrasensov/contents/ru.md
+  reason: 'course file, batch x04: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/contents/ru.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/homework/homework.yaml
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/homework/contents/en.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/01-perehod-v-chetvertuyu-kastu/homework/contents/ru.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/lesson.yaml
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/contents/en.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/contents/ru.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/homework/homework.yaml
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/homework/contents/en.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/02-pitanie-voda-vozduh/homework/contents/ru.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/lesson.yaml
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/contents/en.md
+  reason: 'course file, batch x06: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/contents/ru.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/homework/homework.yaml
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/homework/contents/en.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/03-urovni-chetvertoy-kasty/homework/contents/ru.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/lesson.yaml
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/contents/en.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/contents/ru.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/homework/homework.yaml
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/homework/contents/en.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/04-demiurgi-i-mutatsiya/homework/contents/ru.md
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/extrasensory/modules/04-probuzhdenie-sensitivnosti/lessons/05-energetika-fiksatsii-4-1/lesson.yaml
+  reason: 'course file, batch x07: inventoried, no extract parts were delivered for this batch (batch not done)'
+- path: courses/tarot/guide/FIGURES.md
+  reason: 'course file, batch b68: in the batch, but no finding quotes it and it has no record of its own (the folder record
+    courses/tarot/guide was built from EVIDENCE.md and SAFETY.md)'
+- path: courses/tarot/guide/NO-LOSS.md
+  reason: 'course file, batch b68: in the batch, but no finding quotes it and it has no record of its own (the folder record
+    courses/tarot/guide was built from EVIDENCE.md and SAFETY.md)'
+- path: courses/tarot/guide/README.md
+  reason: 'course file, batch b68: in the batch, but no finding quotes it and it has no record of its own (the folder record
+    courses/tarot/guide was built from EVIDENCE.md and SAFETY.md)'
 source_aliases:
   b01-readme:
     coursekit-engine: coursekit-engine-hubreadme
-notes_en: 'Partial corner: 5 of the hub''s 17 inventoried text files are extracted and verified (batches b01-b02 of 70 core
-  batches plus 25 optional). The 15 course repositories and the other hub documents are listed in not_extracted. not_extracted
-  is curated by hand (documents here are files, so run/assemble.py does not scan for them): keep it when re-assembling. One
-  links_internal to docs/OWNER_NOTES_RECONCILIATION.md was moved to links_other_hubs because that file has no record yet.'
-notes_ru: 'Частичный уголок: из 17 инвентаризованных текстовых файлов хаба извлечены и проверены 5 (батчи b01-b02 из 70 основных
-  и 25 дополнительных). 15 репозиториев курсов и остальные документы хаба перечислены в not_extracted. not_extracted составлен
-  вручную (документы здесь — файлы, поэтому run/assemble.py их не ищет): сохраняйте его при повторной сборке. Одна links_internal
-  на docs/OWNER_NOTES_RECONCILIATION.md перенесена в links_other_hubs: у этого файла ещё нет записи.'
+  b03-course-readiness:
+    owner-notes-reconciliation: owner-notes-reconciliation-ready
+  b04-migration-cost:
+    course-format-spec: course-format-spec-migcost
+    owner-notes-reconciliation: owner-notes-reconciliation-migcost
+  b05-owner-notes-reconciliation:
+    course-format-spec: course-format-spec-ownernotes
+  b06-content-courses:
+    hal5-antigravity-talk: hal5-antigravity-talk-censusc
+    inventory-doc: inventory-doc-censusc
+  b08-cli-review:
+    arcanum-cli-code: arcanum-cli-code-clireview
+    course-format-spec: course-format-spec-clireview
+  b09-context-upload-research:
+    owner-notes-reconciliation: owner-notes-reconciliation-ctxup
+  b09-copyright-audit:
+    cli-review: cli-review-cpaudit
+  b10-extrasensory-readme:
+    extrasensory-course-archive-readme: extrasensory-course-archive-readme-esreadme
+  b11-extrasensory-guide-open:
+    ext-course-yaml-files: ext-course-yaml-files-extopen
+  b15-context-packs:
+    course-src-register: course-src-register-ctxpacks
+  b15-external-benchmark:
+    cia-ask-molly: esx-dr-cia-ask-molly-psychic-powers
+    cia-stargate-reading-room: esx-dr-cia-stargate-collection
+    plos-one-bem-replication: esx-dr-ritchie-2012-bem-replication
+  b17-extrasensory-deep-research:
+    esx-dr-wager-2015-placebo-neuroscience: art-benedetti-placebo
+  b19-uap-case-lazar-s4-element115:
+    uap-lazar-testimony: uap-lazar-testimony-uaplz
+  b19-uap-guide-evidence-safety:
+    uap-archived-readme: uap-archived-readme-uapes
+    uap-evidence-policy: uap-evidence-policy-uapes
+  b19-uap-guide-no-loss-legacy:
+    uap-archived-readme: uap-archived-readme-uapnl
+  b19-uap-guide-sources-open:
+    uap-archived-readme: uap-archived-readme-uapso
+  b19-uap-guide-structure:
+    uap-archived-readme: uap-archived-readme-uapst
+  b21-uap-deep-research-sources:
+    b21-uap-ref-0020: b21-uap-gov-dni-2021-prelim
+    b21-uap-ref-0063: b21-uap-ref-0056
+  b21-uap-patent-studio:
+    b21-uap-patent-corpus-detailed: b21-uap-patent-corpus-detailed-b21-uap-patent-studio
+  b22-uap-source-materials-readme:
+    uapre-arcanum-uap-corpus: uapre-arcanum-uap-corpus-uapsrc
+    uapre-asrp-uap-study: uapre-asrp-uap-study-uapsrc
+    uapre-hal5-eskridge-2018: uapre-hal5-eskridge-2018-uapsrc
+    uapre-media-uap-topics: uapre-media-uap-topics-uapsrc
+  b23-uap-labs-03-16:
+    musha-2008-jbis: musha-2008-jbis-uaplab
+  b24-uap-lab-matrix:
+    asrp-dubna-interview: asrp-dubna-interview-labmx
+    dean-us2886976a: dean-us2886976a-labmx
+    pais-us10135366b2: pais-us10135366b2-labmx
+    pais-us10144532b2: pais-us10144532b2-labmx
+    pais-us10322827b2: pais-us10322827b2-labmx
+    pais-us20190295733a1: pais-us20190295733a1-labmx
+    pais-us20190348597a1: pais-us20190348597a1-labmx
+    podkletnov-ning-li: podkletnov-ning-li-labmx
+    shawyer-gb2399601a: shawyer-gb2399601a-labmx
+    two-gravity-article: two-gravity-article-labmx
+    uap-debris-claims: uap-debris-claims-labmx
+    wallace-us3626605a: wallace-us3626605a-labmx
+    wallace-us3626606a: wallace-us3626606a-labmx
+  b24-uap-labs-readme:
+    asrp-dubna-interview: asrp-dubna-interview-labrm
+    brown-us2949550a: brown-us2949550a-labrm
+    eg-g-patent-inventory: eg-g-patent-inventory-labrm
+    frolov-chernobrov-ru2003110067a: frolov-chernobrov-ru2003110067a-labrm
+    kozyrev-causal-mechanics: kozyrev-causal-mechanics-labrm
+    pais-us10144532b2: pais-us10144532b2-labrm
+    pais-us20190295733a1: pais-us20190295733a1-labrm
+    podkletnov-ning-li: podkletnov-ning-li-labrm
+    shawyer-gb2399601a: shawyer-gb2399601a-labrm
+    two-gravity-article: two-gravity-article-labrm
+    uap-debris-claims: uap-debris-claims-labrm
+  b24-uap-lectures:
+    frolov-chernobrov-ru2003110067a: frolov-chernobrov-ru2003110067a-b24-uap
+  b27-uap-m01-l04-safety:
+    uap-safety-notes: uap-safety-notes-uapsafe
+  b27-uap-m02-l01-sensors:
+    aaro-historical-record-vol1: aaro-historical-record-vol1-uapsens
+    dod-2020-navy-videos: dod-2020-navy-videos-uapsens
+    nasa-2023-uap-study-team: nasa-2023-uap-study-team-uapsens
+    odni-2021-uap-assessment: odni-2021-uap-assessment-uapsens
+  b28-uap-m03-l01-kinematics:
+    odni-assessment-2021: odni-assessment-2021-uapm3l1
+    ref-aaro-2024: ref-aaro-2024-uapm3l1
+  b30-uap-m05-l01-nde-isotope-claims:
+    uapre-dubna-jinr-llnl-synthesis-2003: uapre-dubna-jinr-llnl-synthesis-2003-uapm5l1
+    uapre-lazar-testimony: uapre-lazar-testimony-uapm5l1
+  b32-uap-sources-registry:
+    b32-reg-nasa-ntrs: uapre-canning-melcher-winet-2004
+  b33-ai-agents-guide-evidence:
+    ai-agents-ref-autogen: ai-agents-ref-003-autogen
+    ai-agents-ref-langgraph-docs: ai-agents-ref-008-langgraph-docs
+    ai-agents-ref-react: ai-agents-ref-001-react
+    ai-agents-ref-reflexion: ai-agents-ref-006-reflexion
+    ai-agents-ref-swe-agent: ai-agents-ref-007-swe-agent
+  b33-ai-agents-guide-safety-open:
+    ai-agents-open-questions: ai-agents-open-questions-b33-ai
+    ai-agents-research-brief: ai-agents-research-brief-b33-ai
+    ai-agents-safety-file: ai-agents-safety-file-b33-ai
+    ai-agents-school-context: ai-agents-school-context-b33-ai
+  b33-ai-agents-guide-structure:
+    ai-agents-research-brief: ai-agents-research-brief-aigs
+  b33-ai-agents-passport:
+    ai-agents-reference-register: ai-agents-reference-register-aipass
+    ai-agents-research-brief: ai-agents-research-brief-aipass
+    ai-agents-safety-file: ai-agents-safety-file-aipass
+    ai-agents-sources-registry: ai-agents-sources-registry-aipass
+  b34-deep-research-sources:
+    b34src-autogen-2023: ai-agents-ref-003-autogen
+    b34src-generative-agents-2023: ai-agents-ref-generative-agents
+    b34src-react-2022: ai-agents-ref-001-react
+    b34src-reflexion-2023: ai-agents-ref-006-reflexion
+    b34src-swe-agent-2024: ai-agents-ref-007-swe-agent
+    b34src-toolformer-2023: ai-agents-ref-toolformer
+    b34src-voyager-2023: ai-agents-ref-voyager
+  b34-m1-l1-agent-loop:
+    b34l1-react: ai-agents-ref-001-react
+  b34-m1-l2-planning:
+    b34l2-react: ai-agents-ref-001-react
+    b34l2-reflexion: ai-agents-ref-006-reflexion
+  b34-m2-l1-tool-calling:
+    b34l3-react: ai-agents-ref-001-react
+    b34l3-sweagent: ai-agents-ref-007-swe-agent
+    b34l3-toolformer: ai-agents-ref-toolformer
+  b34-m2-l2-memory-rag:
+    b34l4-genagents: ai-agents-ref-generative-agents
+    b34l4-reflexion: ai-agents-ref-006-reflexion
+  b34-research-references:
+    b34rr-autogen: ai-agents-ref-003-autogen
+    b34rr-genagents: ai-agents-ref-generative-agents
+    b34rr-react: ai-agents-ref-001-react
+    b34rr-reflexion: ai-agents-ref-006-reflexion
+    b34rr-sweagent: ai-agents-ref-007-swe-agent
+    b34rr-toolformer: ai-agents-ref-toolformer
+    b34rr-voyager: ai-agents-ref-voyager
+  b35-ai-agents-m03-multi-agent:
+    ai-agents-ref-004-generative-agents: ai-agents-ref-generative-agents
+  b35-ai-agents-m04-evaluation-safety:
+    ai-agents-course-safety-doc: ai-agents-course-safety-doc-b35-m4
+  b35-ai-agents-m05-production:
+    ai-agents-course-safety-doc: ai-agents-course-safety-doc-b35-m5
+    ai-agents-engineering-practice-implicit: ai-agents-engineering-practice-implicit-b35-m5
+  b36-artifacts-guide-evidence:
+    b36-adafruit-wearables-guides: art-adafruit-wearables
+    b36-benedetti-placebo-effects: art-benedetti-placebo
+    b36-british-museum-amulet-search: art-british-museum-amulet
+    b36-clark-chalmers-extended-mind: art-clark-chalmers-1998
+    b36-iso-wearable-standards-overview: art-iso-wearable-search
+    b36-material-religion-journal: art-material-religion-journal
+    b36-met-egyptian-amulets: art-met-egyptian-amulets
+  b36-artifacts-guide-safety-open:
+    b36-course-safety-file: b36-course-safety-file-b36-guide-safety-open
+  b36-artifacts-knowledge-readmes:
+    b36-museum-and-historical-material: b36-museum-and-historical-material-b36-knowledge-readmes
+  b36-artifacts-readme:
+    b36-course-safety-file: b36-course-safety-file-b36-readme
+    b36-courseyaml-deep-research-catalogue: b36-courseyaml-deep-research-catalogue-b36-readme
+  b36-artifacts-research-brief:
+    b36-arcanum-school-materials: b36-arcanum-school-materials-b36-research-brief
+    b36-asrp-media-texts: b36-asrp-media-texts-b36-research-brief
+    b36-british-museum-amulet-search: art-british-museum-amulet
+    b36-clark-chalmers-extended-mind: art-clark-chalmers-1998
+    b36-met-egyptian-amulets: art-met-egyptian-amulets
+    b36-placebo-nocebo-literature-implicit: b36-placebo-nocebo-literature-implicit-b36-research-brief
+  b37-artifacts-deep-research:
+    art-ada-fruit-wearables: art-adafruit-wearables
+    art-benedetti-2015-placebo: art-benedetti-placebo
+    art-british-museum-amulets: art-british-museum-amulet
+    art-clark-chalmers-1998-extended-mind: art-clark-chalmers-1998
+  b37-artifacts-knowledge-layer:
+    art-acm-tei: art-acm-tei-artkn
+  b37-artifacts-m1-lessons:
+    art-acm-tei: art-acm-tei-b37-artifacts
+  b37-artifacts-m2-lessons:
+    art-acm-tei: art-acm-tei-b37-artifacts-2
+  b37-artifacts-m3-lessons:
+    art-acm-tei: art-acm-tei-b37-artifacts-3
+    art-school-tradition: art-school-tradition-b37-artifacts
+  b37-artifacts-m4-lessons:
+    art-acm-tei: art-acm-tei-b37-artifacts-4
+  b38-artifacts-m04-wearables:
+    art-ref-001-met-egyptian-amulets: art-met-egyptian-amulets
+    art-ref-002-british-museum-amulet: art-british-museum-amulet
+    art-ref-003-material-religion: art-material-religion-journal
+    art-ref-004-clark-chalmers-extended-mind: art-clark-chalmers-1998
+    art-ref-005-benedetti-placebo-effects: art-benedetti-placebo
+    art-ref-007-iso-wearable-standards: art-iso-wearable-search
+    art-ref-008-adafruit-wearables: art-adafruit-wearables
+  b38-artifacts-m05-evaluation-ethics:
+    art-course-safety-file: art-course-safety-file-b38m5
+    art-ref-001-met-egyptian-amulets: art-met-egyptian-amulets
+    art-ref-002-british-museum-amulet: art-british-museum-amulet
+    art-ref-003-material-religion: art-material-religion-journal
+    art-ref-004-clark-chalmers-extended-mind: art-clark-chalmers-1998
+    art-ref-005-benedetti-placebo-effects: art-benedetti-placebo
+    art-ref-006-acm-tei: art-ref-006-acm-tei-b38m5
+    art-ref-007-iso-wearable-standards: art-iso-wearable-search
+    art-ref-008-adafruit-wearables: art-adafruit-wearables
+  b38-bodybuilding-evidence:
+    bb-ref-001: acsm-progression-models
+    bb-ref-002: weekly-volume-muscle-mass-meta
+    bb-ref-003: low-vs-high-load-meta
+    bb-ref-004: bbd-morton-2018
+    bb-ref-005: training-frequency-strength-meta
+    bb-ref-006: bbd-ralston-2017
+    bb-ref-007: bbd-helms-2014
+    bb-ref-008: bbd-schoenfeld-2010
+    bb-ref-009: stretching-acute-effects-review
+    bb-ref-010: bbd-who-2020
+  b38-bodybuilding-passport:
+    bb-literature-implicit: bb-literature-implicit-b38bbp
+    bb-research-brief: bb-research-brief-b38bbp
+    bb-safety-file: bb-safety-file-b38bbp
+  b39-bb-deep-research:
+    bbd-acsm-2009: acsm-progression-models
+    bbd-behm-2016: stretching-acute-effects-review
+    bbd-grgic-2018: training-frequency-strength-meta
+    bbd-schoenfeld-2017-load: low-vs-high-load-meta
+    bbd-schoenfeld-2017-volume: weekly-volume-muscle-mass-meta
+  b39-bb-references-safety-sources:
+    bbr-acsm-2009: acsm-progression-models
+    bbr-behm-stretching: stretching-acute-effects-review
+    bbr-grgic-2018: training-frequency-strength-meta
+    bbr-helms-2014: bbd-helms-2014
+    bbr-morton-2018: bbd-morton-2018
+    bbr-ralston-2017: bbd-ralston-2017
+    bbr-schoenfeld-2010: bbd-schoenfeld-2010
+    bbr-schoenfeld-load: low-vs-high-load-meta
+    bbr-schoenfeld-volume: weekly-volume-muscle-mass-meta
+    bbr-who-2020: bbd-who-2020
+  b40-bb-m03-activation-hypertrophy:
+    body-building-training-safety: body-building-training-safety-bb3
+    hypertrophy-mechanisms-review: bbd-schoenfeld-2010
+  b40-bb-m04-programming-nutrition:
+    body-building-training-safety: body-building-training-safety-bb4
+    natural-bodybuilding-prep-recs: bbd-helms-2014
+    protein-resistance-training-meta: bbd-morton-2018
+    weekly-volume-strength-meta: bbd-ralston-2017
+    who-physical-activity-guidelines: bbd-who-2020
+  b40-bb-m05-individualisation-plan:
+    body-building-training-safety: body-building-training-safety-bb5
+  b41-breathing-guide-evidence:
+    b41-ref-balban: b42-br-balban
+    b41-ref-cleveland: br-ref-006
+    b41-ref-cochrane: br-ref-004
+    b41-ref-fincham: b42-br-fincham
+    b41-ref-gerritsen: b42-br-gerritsen
+    b41-ref-lehrer: br-ref-003
+    b41-ref-mather: b42-br-mather
+    b41-ref-nhs: b42-br-nhs
+    b41-ref-russo: b42-br-russo
+    b41-ref-shaffer: br-ref-007
+    b41-ref-who: bbd-who-2020
+    b41-ref-zaccaro: b42-br-zaccaro
+  b41-breathing-guide-map-modules:
+    b41-local-references-tsv: b41-local-references-tsv-b41-map
+  b41-breathing-guide-open:
+    b41-local-open-questions: b41-local-open-questions-b41-open
+  b41-breathing-guide-safety:
+    b41-local-research-brief: b41-local-research-brief-b41-safe
+    b41-local-safety-notes: b41-local-safety-notes-b41-safe
+  b41-breathing-readme:
+    b41-local-open-questions: b41-local-open-questions-b41-readme
+    b41-local-references-tsv: b41-local-references-tsv-b41-readme
+    b41-local-research-brief: b41-local-research-brief-b41-readme
+    b41-local-safety-notes: b41-local-safety-notes-b41-readme
+  b42-breathing-deep-research-brief:
+    b42-br-cleveland: br-ref-006
+    b42-br-lehrer: br-ref-003
+    b42-br-shaffer: br-ref-007
+  b42-breathing-m1-lessons:
+    b42-br-cleveland: br-ref-006
+  b42-breathing-m2-lessons:
+    b42-br-cleveland: br-ref-006
+  b42-breathing-m3-lesson1-nasal-diaphragmatic:
+    b42-br-cleveland: br-ref-006
+  b42-breathing-sources-registry:
+    b42-br-asrp-media-stress: b42-br-asrp-media-stress-b42-reg
+    b42-br-asrp-safety: b42-br-asrp-safety-b42-reg
+    b42-br-asrp-source-map: b42-br-asrp-source-map-b42-reg
+    b42-br-cleveland: br-ref-006
+    b42-br-lehrer: br-ref-003
+    b42-br-shaffer: br-ref-007
+    b42-br-who: bbd-who-2020
+  b43-breathing-m03-l02-paced-breathing:
+    br-ref-001: b42-br-russo
+    br-ref-002: b42-br-zaccaro
+    br-ref-005: b42-br-nhs
+  b43-breathing-m04-l01-hrv-resonance:
+    br-ref-001: b42-br-russo
+    br-ref-002: b42-br-zaccaro
+  b43-breathing-m04-l02-biofeedback-protocol:
+    br-ref-001: b42-br-russo
+    br-ref-002: b42-br-zaccaro
+  b43-breathing-m05-l01-study-sport-stress:
+    br-ref-001: b42-br-russo
+    br-ref-002: b42-br-zaccaro
+    br-ref-005: b42-br-nhs
+    br-ref-008: bbd-who-2020
+  b43-breathing-m05-l02-plan-and-journal:
+    br-ref-001: b42-br-russo
+    br-ref-002: b42-br-zaccaro
+    br-ref-005: b42-br-nhs
+  b43-breathing-m05-module-integration:
+    breathing-course-knowledge-folders: breathing-course-knowledge-folders-b43-m5mod
+  b43-comm-protocols-course-passport:
+    cp-course-files: cp-course-files-b43-cpr
+  b43-comm-protocols-evidence:
+    cp-deep-research-register: cp-deep-research-register-b43-cpe
+    cp-open-questions: cp-open-questions-b43-cpe
+    cp-ref-008: b46-ref-008
+    cp-reference-register: cp-reference-register-b43-cpe
+    cp-safety-file: cp-safety-file-b43-cpe
+  b44-deep-research-research-brief:
+    b44s-registry: b44s-registry-b44rb
+  b44-deep-research-sources:
+    b44s-s001: cp-ref-001
+    b44s-s009: micro-ref-005
+    b44s-s028: b46-ref-008
+  b44-guide-no-loss:
+    b44s-archive-readme: b44s-archive-readme-b44nl
+  b44-guide-safety:
+    b44s-open-questions: b44s-open-questions-b44gs
+    b44s-safety-note: b44s-safety-note-b44gs
+  b44-guide-sources:
+    b44s-source-map: b44s-source-map-b44gso
+  b45-cp-m1-l1-layers-frames-states:
+    b45-cp-m1-l1-layers-frames-states-ref003: cp-ref-003
+    b45-cp-m1-l1-layers-frames-states-ref008: b46-ref-008
+  b45-cp-m1-l2-requirements-budget:
+    b45-cp-m1-l2-requirements-budget-ref001: cp-ref-001
+    b45-cp-m1-l2-requirements-budget-ref003: cp-ref-003
+    b45-cp-m1-l2-requirements-budget-ref006: cp-ref-006
+    b45-cp-m1-l2-requirements-budget-ref008: b46-ref-008
+  b45-cp-m2-l1-uart-i2c-spi:
+    b45-cp-m2-l1-uart-i2c-spi-ref008: b46-ref-008
+  b45-cp-m2-l2-can-rs485:
+    b45-cp-m2-l2-can-rs485-ref008: b46-ref-008
+  b45-cp-m3-l1-mqtt:
+    b45-cp-m3-l1-mqtt-ref001: cp-ref-001
+  b45-cp-m3-l2-coap-cbor:
+    b45-cp-m3-l2-coap-cbor-ref002: cp-ref-002
+    b45-cp-m3-l2-coap-cbor-ref003: cp-ref-003
+    b45-cp-m3-l2-coap-cbor-ref008: b46-ref-008
+  b45-cp-m4-l1-dds-ros2:
+    b45-cp-m4-l1-dds-ros2-ref004: cp-ref-004
+    b45-cp-m4-l1-dds-ros2-ref008: b46-ref-008
+  b45-cp-references:
+    b45-cp-references-ref001: cp-ref-001
+    b45-cp-references-ref002: cp-ref-002
+    b45-cp-references-ref003: cp-ref-003
+    b45-cp-references-ref004: cp-ref-004
+    b45-cp-references-ref005: b45-cp-m4-l2-opc-ua-ref005
+    b45-cp-references-ref006: cp-ref-006
+    b45-cp-references-ref008: b46-ref-008
+  b46-comm-m05-l01-schema-timestamps-quality:
+    b46-ref-003: cp-ref-003
+  b46-comm-m05-l02-signals-secure-ingestion:
+    b46-ref-001: cp-ref-001
+    b46-ref-002: cp-ref-002
+    b46-ref-007: b46-ref-007-b46l2
+  b51-finsler-sources:
+    fin-alvarez-paiva-thompson-2004-volumes: fin-alvarez-thompson-2004
+    fin-antonelli-ingarden-matsumoto-1993: fin-antonelli-1993
+    fin-arxiv-zermelo-0311233: fin-arxiv-zermelo
+    fin-bao-robles-shen-2004-zermelo: fin-brs-2004
+    fin-bryant-2004-ricci-flag: fin-bryant-2004
+    fin-chern-1996-notices: fin-chern-1996
+    fin-chern-shen-2005-riemann-finsler: fin-chern-shen-2005
+    fin-encyclopedia-math: fin-eom
+    fin-javaloyes-sanchez-2012-definition: fin-js-2012
+    fin-javaloyes-sanchez-2014-pisa: fin-js-2014
+    fin-miron-anastasiei-1994: fin-miron-1994
+    fin-ohta-2022-nonlinear-geometric-analysis: fin-ohta-2022
+    fin-shen-2001-lectures: fin-shen-2001
+    fin-sl-math-sampler: fin-sl-sampler
+  b52-finsler-m1-l2-minkowski:
+    fin-deicke-theorem: fin-deicke-theorem-b52-m1l2
+  b52-finsler-m3-l1-chern-cartan:
+    fin-deicke-theorem: fin-deicke-theorem-b52-m3l1
+  b53-finsler-m05-l01-reading-papers:
+    antonelli-1993: antonelli-1993-fm5r
+    bao-robles-shen-2004: bao-robles-shen-2004-fm5r
+    finsler-safety-file: finsler-safety-file-fm5r
+  b53-finsler-m05-l02-final-notebook:
+    bao-chern-shen-2000: bao-chern-shen-2000-fm5n
+    bao-robles-shen-2004: bao-robles-shen-2004-fm5n
+    bryant-2004: bryant-2004-fm5n
+    chern-1996: chern-1996-fm5n
+    finsler-references-tsv: finsler-references-tsv-fm5n
+    randers-1941: randers-1941-fm5n
+  b53-lucid-readme:
+    laberge-1981: laberge-1981-ldrm
+    lucid-catalog-tsv: lucid-catalog-tsv-ldrm
+    lucid-literature-implicit: lucid-literature-implicit-ldrm
+    lucid-research-brief: lucid-research-brief-ldrm
+    soffer-dudek: soffer-dudek-ldrm
+    stumbrys-2012: stumbrys-2012-ldrm
+    tan-2023: tan-2023-ldrm
+    vallat-ruby: vallat-ruby-ldrm
+  b54-ld-guide-sources:
+    b54-ld-archive-readme-pre-showcase: b54-ld-archive-readme-pre-showcase-ld-gsr
+  b54-ld-source-materials:
+    b54-ld-media-011: b54-ld-media-011-ld-sm
+    b54-ld-media-012: b54-ld-media-012-ld-sm
+    b54-ld-safety-practices-file: b54-ld-safety-practices-file-ld-sm
+    b54-ld-school-003: b54-ld-school-003-ld-sm
+    b54-ld-school-004: b54-ld-school-004-ld-sm
+    b54-ld-school-007: b54-ld-school-007-ld-sm
+    b54-ld-sub-arcanum12th-documents: b54-ld-sub-arcanum12th-documents-ld-sm
+    b54-ld-sub-asrp-media-documents: b54-ld-sub-asrp-media-documents-ld-sm
+  b55-lucid-m3:
+    b55m3-stumbrys-2012: b55m2-stumbrys-2012
+  b55-lucid-m4:
+    b55m4-stumbrys-2012: b55m2-stumbrys-2012
+  b56-microelectronics-evidence-sources:
+    microelectronics-asrp-architecture: microelectronics-asrp-architecture-me56
+    microelectronics-ref-001-cramming-components: moore-1965-cramming
+    microelectronics-ref-002-ion-implanted-mosfet: dennard-1974-mosfet
+    microelectronics-ref-003-intro-vlsi-systems: mead-conway-1980-vlsi
+    microelectronics-ref-004-ne555-datasheet: micro-ref-004
+    microelectronics-ref-005-um10204-i2c: micro-ref-005
+    microelectronics-ref-006-sn74hc00-datasheet: ti-sn74hc00-datasheet
+    microelectronics-ref-008-mt101-decoupling: micro-ref-008
+    microelectronics-ref-009-jesd625-esd: jedec-jesd625
+    microelectronics-references-tsv: microelectronics-references-tsv-me56
+  b56-microelectronics-no-loss:
+    microelectronics-archive-readme: microelectronics-archive-readme-me56-nl
+  b56-microelectronics-open:
+    microelectronics-open-questions: microelectronics-open-questions-me56-open
+  b56-microelectronics-passport:
+    microelectronics-archive-readme: microelectronics-archive-readme-me56-pass
+    microelectronics-deep-research-readme: microelectronics-deep-research-readme-me56-pass
+    microelectronics-deep-research-sources-yaml: microelectronics-deep-research-sources-yaml-me56-pass
+    microelectronics-lab-safety-file: microelectronics-lab-safety-file-me56-pass
+    microelectronics-open-questions: microelectronics-open-questions-me56-pass
+    microelectronics-references-tsv: microelectronics-references-tsv-me56-pass
+  b56-microelectronics-safety:
+    microelectronics-archive-readme: microelectronics-archive-readme-me56-saf
+    microelectronics-deep-research-brief: microelectronics-deep-research-brief-me56-saf
+    microelectronics-lab-safety-file: microelectronics-lab-safety-file-me56-saf
+    microelectronics-open-questions: microelectronics-open-questions-me56-saf
+  b57-micro-deep-research:
+    nxp-um10204-i2c: micro-ref-005
+  b57-micro-m1-lesson-1-what-is-microelectronics:
+    school-001: school-001-ml1
+  b57-micro-m1-lesson-2-breadboard-measurements:
+    analog-devices-mt-101: micro-ref-008
+    school-001: school-001-ml2
+  b57-micro-references:
+    analog-devices-mt-101: micro-ref-008
+    nxp-um10204-i2c: micro-ref-005
+    saleae-logic-docs: saleae-logic-docs-mrf
+    ti-ne555-datasheet: micro-ref-004
+  b57-micro-source-materials:
+    school-001: school-001-msm
+    school-002: school-002-msm
+    school-003: school-003-msm
+    school-004: school-004-msm
+    school-005: school-005-msm
+  b58-micro-m02-components-signals:
+    micro-ref-002: dennard-1974-mosfet
+  b58-micro-m03-digital-logic:
+    micro-ref-006: ti-sn74hc00-datasheet
+  b58-micro-m04-timers-interfaces:
+    micro-school-001: micro-school-001-me58-m04
+  b58-micro-m05-debug-project:
+    micro-ref-006: ti-sn74hc00-datasheet
+    micro-school-001: micro-school-001-me58-m05
+    micro-school-004: micro-school-004-me58-m05
+  b59-robotics-guide-open-sources:
+    robotics-open-questions: robotics-open-questions-rob
+    robotics-safety-file: robotics-safety-file-rob
+  b59-robotics-guide-structure:
+    robotics-archive-readme: robotics-archive-readme-rob-str
+  b59-robotics-passport:
+    robotics-archive-readme: robotics-archive-readme-rob-pass
+    robotics-open-questions: robotics-open-questions-rob-pass
+    robotics-reference-list: robotics-reference-list-rob-pass
+    robotics-safety-file: robotics-safety-file-rob-pass
+    robotics-sources-registry: robotics-sources-registry-rob-pass
+  b60-robotics-research-references:
+    rob-011: b61-rob-ref002
+    rob-013: b61-rob-ref003
+    rob-ref-handbook: b61-rob-ref007
+    rob-ref-iso: b61-rob-ref008
+    rob-ref-ros2docs: b61-rob-ref001
+  b60-robotics-sources-index:
+    rob-009: rob-009-robsrc
+    rob-011: b61-rob-ref002
+    rob-013: b61-rob-ref003
+    rob-028: rob-028-robsrc
+  b61-m02-kinematics-control:
+    b61-rob-ref004: b61-rob-ref004-b61-m02-kinematics-contr
+  b61-m03-sensing-perception:
+    b61-rob-ref004: b61-rob-ref004-b61-m03-sensing-percepti
+    b61-rob-ref006: rob-015
+  b61-m05-slam-planning-safety:
+    b61-rob-ref004: b61-rob-ref004-b61-m05-slam-planning-sa
+    b61-rob-ref005: rob-014
+  b62-rtos-guide-evidence-sources:
+    liu-layland-scheduling: b64-ref004
+  b62-rtos-guide-map-modules:
+    rtos-research-brief: rtos-research-brief-b62
+  b62-rtos-guide-safety-open-noloss:
+    rtos-research-brief: rtos-research-brief-b62-2
+  b62-rtos-readme-passport:
+    rtos-research-brief: rtos-research-brief-b62-rtos
+    rtos-safety-note: rtos-safety-note-b62-rtos
+  b63-rtos-deep-research-sources:
+    b63-dr-001: b64-ref001
+    b63-dr-013: b64-ref003
+    b63-dr-016: b64-ref004
+    b63-dr-017: sha-priority-inheritance
+    b63-dr-018: wcet-and-static-priority-papers
+    b63-dr-020: b64-ref008
+    b63-dr-021: iec-61508
+  b63-rtos-m1-lesson-1:
+    b63-l-ref-001: b64-ref001
+    b63-l-ref-002: b64-ref002
+    b63-l-ref-003: b64-ref003
+    b63-l-ref-004: b64-ref004
+    b63-l-ref-008: b64-ref008
+  b63-rtos-m1-lesson-2:
+    b63-l-ref-001: b64-ref001
+    b63-l-ref-004: b64-ref004
+    b63-l-ref-008: b64-ref008
+  b63-rtos-references-and-source-map:
+    b63-f-ref-001: b64-ref001
+    b63-f-ref-002: b64-ref002
+    b63-f-ref-003: b64-ref003
+    b63-f-ref-004: b64-ref004
+    b63-f-ref-006: b63-l-ref-006
+    b63-f-ref-008: b64-ref008
+  b63-rtos-research-brief:
+    b63-brief-iec-61508: iec-61508
+    b63-brief-liu-layland-1973: b64-ref004
+    b63-brief-segger-systemview: b64-ref008
+    b63-brief-wcet-survey-2008: wcet-and-static-priority-papers
+  b64-rtos-m03-sync-priority-inversion:
+    b64-ref005: b63-f-ref-005
+  b64-rtos-m04-memory-isr-drivers:
+    b64-rtos-practice-implicit: b64-rtos-practice-implicit-b64-rtos-m04-memory-isr
+  b64-rtos-m05-products-verification:
+    b64-ref007: b63-f-ref-007
+    b64-rtos-practice-implicit: b64-rtos-practice-implicit-b64-rtos-m05-products-ve
+  b65-security-ssh-evidence:
+    sshc-cisa-ics: b67-ssh-ref005
+    sshc-coredumpctl: b67-ssh-ref008
+    sshc-deep-research-implicit: sshc-deep-research-implicit-sshc-ev
+    sshc-gdb-manual: b67-ssh-ref004
+    sshc-nist-800-193: b67-ssh-ref002
+    sshc-nist-800-82: b67-ssh-ref001
+    sshc-research-brief: sshc-research-brief-sshc-ev
+    sshc-sources-yaml: sshc-sources-yaml-sshc-ev
+    sshc-strace-man: b67-ssh-ref007
+  b65-security-ssh-open-questions:
+    sshc-xz-utils-case: sshc-xz-utils-case-sshc-oq
+  b65-security-ssh-readme:
+    sshc-archive-readme: sshc-archive-readme-sshc
+    sshc-references-tsv: sshc-references-tsv-sshc
+    sshc-research-brief: sshc-research-brief-sshc
+    sshc-safety-file: sshc-safety-file-sshc
+    sshc-sources-yaml: sshc-sources-yaml-sshc
+  b65-security-ssh-safety:
+    sshc-archive-readme: sshc-archive-readme-sshc-sf
+    sshc-research-brief: sshc-research-brief-sshc-sf
+    sshc-safety-file: sshc-safety-file-sshc-sf
+  b65-security-ssh-sources-figures:
+    sshc-archive-readme: sshc-archive-readme-sshc-2
+  b66-ssh-deep-sources:
+    b66-dr-010: b67-ssh-ref004
+    b66-dr-011: b48sy-drs-009
+    b66-dr-013: b67-ssh-ref007
+    b66-dr-015: b67-ssh-ref008
+    b66-dr-018: b67-ssh-ref001
+    b66-dr-025: b67-ssh-ref002
+  b66-ssh-m1-l1-map-roles-lab:
+    b66-m1l1-ref001: b67-ssh-ref001
+    b66-m1l1-ref004: b67-ssh-ref004
+    b66-m1l1-ref007: b67-ssh-ref007
+  b66-ssh-m1-l2-assets-threats-scope:
+    b66-m1l2-ref001: b67-ssh-ref001
+    b66-m1l2-ref005: b67-ssh-ref005
+  b66-ssh-research-references:
+    b66-ref-001: b67-ssh-ref001
+    b66-ref-002: b67-ssh-ref002
+    b66-ref-004: b67-ssh-ref004
+    b66-ref-005: b67-ssh-ref005
+    b66-ref-007: b67-ssh-ref007
+    b66-ref-008: b67-ssh-ref008
+  b67-ssh-m04-firmware:
+    b67-ssh-practice-implicit: b67-ssh-practice-implicit-b67-firmware
+  b67-ssh-m05-incident:
+    b67-ssh-practice-implicit: b67-ssh-practice-implicit-b67-incident
+  b68-tarot-guide-sources-open:
+    tarot-open-questions-file: tarot-open-questions-file-b68-tarot
+    tarot-ref-001-peirce: b69-tds-semiotics-peirce-sep
+  b68-tarot-guide-structure:
+    tarot-deep-research-sources-yaml: tarot-deep-research-sources-yaml-tarst
+    tarot-research-brief: tarot-research-brief-tarst
+  b68-tarot-readme:
+    tarot-references-tsv: tarot-references-tsv-tarrd
+    tarot-research-brief: tarot-research-brief-tarrd
+    tarot-safety-file: tarot-safety-file-tarrd
+  b69-tarot-m01-lessons:
+    b69-m1-ref001: b69-tds-semiotics-peirce-sep
+    b69-m1-ref002: tarot-ref-002-wicked-pack
+    b69-m1-ref003: tarot-ref-003-tarot-history
+  b69-tarot-m02-lessons:
+    b69-m2-ref001: b69-tds-semiotics-peirce-sep
+    b69-m2-ref002: tarot-ref-002-wicked-pack
+  b69-tarot-m03-lessons:
+    b69-m3-ref001: b69-tds-semiotics-peirce-sep
+    b69-m3-ref002: tarot-ref-002-wicked-pack
+  b69-tarot-m04-l01-spread-protocol:
+    b69-m4-ref001: b69-tds-semiotics-peirce-sep
+    b69-m4-ref002: tarot-ref-002-wicked-pack
+  x01-es-m01-l00-origin-tradition:
+    orig-asrp-reincarnation-article: asrp-reincarnation-article
+  x02-es-m02-l01-gaia-hypothesis:
+    gaia-asrp-reincarnation-article: asrp-reincarnation-article
+  x02-es-m02-l02-castes-as-stages:
+    caste-arcanum-know-caste: gaia-arcanum-know-caste
+    caste-arcanum-motivation-scale: gaia-arcanum-motivation-scale
+    caste-arcanum-reincarnation-narrative: gaia-arcanum-reincarnation-narrative
+    caste-asrp-reincarnation-article: asrp-reincarnation-article
+  x02-es-m02-l03-reincarnation-allies:
+    reinc-arcanum-narrative: gaia-arcanum-reincarnation-narrative
+    reinc-asrp-article: asrp-reincarnation-article
+  x05-es-m03-l04-homework:
+    x05-evidence-ladder: x05-evidence-ladder-x05hw4
+  x10-es-m05-l03-body-energy:
+    crystals-centers-doc: x05-l4-arcanum-chakra-article
+    market-artifacts-doc: x05-l4-arcanum-market-forms
+  x10-es-m06-l01-minor-arcana:
+    art-of-dreaming-course: orig-lucid-dreaming-course
+  x11-es-m06-l01-minor-arcana-skill-code:
+    xm6l1-article-sixth-channel: sixth-channel-article
+    xm6l1-course-dreaming: orig-lucid-dreaming-course
+  x12-es-m06-l03-elemental-spirits:
+    es63-arcanum-article: xm6l3-article-i-see-you
+  x13-es-m08-l01-practice-with-elements:
+    esx-course-research-map: esx-course-research-map-x13m8
+  x18-es-m08-l07-homework:
+    xhw-bem-honorton-1994: xaw-bem-honorton-1994
+  x20-es-m08-l11-senior-map:
+    x20c-hyman-2010: x20a-hyman-2010
+    x20c-milton-wiseman-1999: x20a-milton-wiseman-1999
+    x20c-murray-okeeffe-2006: x20a-murray-okeeffe-2006
+    x20c-puthoff-1996: x20a-puthoff-1996
+    x20c-rosa-1998: x20a-rosa-1998
+    x20c-sweat-durm-1993: x20a-sweat-durm-1993
+  x21-es-m08-l11-senior-card-theory:
+    s11-cardena: h11-cardena
+  x21-es-m08-l12-magic-circle-laboratory:
+    s12-src128: s11-src128
+    s12-src138: s11-src138
+    s12-src139: s11-src139
+    s12-src141: s11-src141
+  x24-es-m09-l03-channels:
+    breathing-literature-implicit: breathing-literature-implicit-x24ch
+  x24-es-m09-l03-channels-homework:
+    nasal-cycle-literature-implicit: nasal-cycle-literature-implicit-x24hw
+notes_en: 'Corner of the hub documents (17 files, batches b01-b09) and the 15 course repositories (batches b10-b70 and optional
+  x01-x25). Course files were read at the default-branch heads of the course repositories on 2026-12-13, NOT at the commits
+  the hub pins (the hub''s submodule pointers are older). Course commits read: ai-agents f697f0f, artifacts 96c62d9, body-building
+  a69661f, breathing-practices 7c163cb, communication-protocols 28f3c4f, embedded-systems eb687d7, extrasensory 0e75376, finsler-geometry
+  3557e81, lucid-dreams bf6e9a5, microelectronics e1f1c7b, robotics b18b278, rtos-embedded-os 63bb2a6, security-ssh-debugging
+  a6a31a7, tarot 24ceffc, uap-reverse-engineering c4e81d5. Batches not done (no parts delivered): b70 (tarot module 4 lesson
+  2 and module 5), x04, x06, x07 (extrasensory module 3 lessons 1-3 homework and module 4 lessons 1-5); their files are listed
+  in not_extracted. Batch x01 (extrasensory module 1 lessons 0-1, 59 findings) is extracted but not verified: its findings
+  stay stated and semantic pending. Document paths: course records are files or folders inside courses/<name>/; where a record
+  quotes several files its path is the folder that holds them (the original path is in the record''s verification notes).
+  A folder path does not mean every file under it was read; only the locators show what was read. not_extracted is curated
+  by hand (the copy of run/assemble.py under run/c2/asrp.courses-hub keeps it). Merge and mechanical fixes: run/c2/asrp.courses-hub/assemble.py
+  (2026-12-14) and a hub fix pass whose every change is written into the record''s verification notes.'
+notes_ru: 'Уголок документов хаба (17 файлов, батчи b01-b09) и 15 репозиториев курсов (батчи b10-b70 и дополнительные x01-x25).
+  Файлы курсов прочитаны на вершинах веток по умолчанию репозиториев курсов 2026-12-13, а НЕ на коммитах, закреплённых в хабе
+  (указатели субмодулей хаба старее). Прочитанные коммиты курсов: ai-agents f697f0f, artifacts 96c62d9, body-building a69661f,
+  breathing-practices 7c163cb, communication-protocols 28f3c4f, embedded-systems eb687d7, extrasensory 0e75376, finsler-geometry
+  3557e81, lucid-dreams bf6e9a5, microelectronics e1f1c7b, robotics b18b278, rtos-embedded-os 63bb2a6, security-ssh-debugging
+  a6a31a7, tarot 24ceffc, uap-reverse-engineering c4e81d5. Не выполненные батчи (частей нет): b70 (таро, модуль 4 урок 2 и
+  модуль 5), x04, x06, x07 (экстрасенсорика, домашние задания уроков 1-3 модуля 3 и уроки 1-5 модуля 4); их файлы перечислены
+  в not_extracted. Батч x01 (экстрасенсорика, модуль 1, уроки 0-1, 59 выводов) извлечён, но не проверен: его выводы остаются
+  stated, semantic pending. Пути документов: записи курсов — файлы или папки внутри courses/<name>/; если запись цитирует
+  несколько файлов, её путь — папка, где они лежат (исходный путь записан в verification notes записи). Путь-папка не значит,
+  что прочитан каждый файл в ней; что прочитано, показывают только локаторы. not_extracted составлен вручную (копия run/assemble.py
+  в run/c2/asrp.courses-hub его сохраняет). Слияние и механические правки: run/c2/asrp.courses-hub/assemble.py (2026-12-14)
+  и проход правок хаба; каждая правка записана в verification notes записи.'

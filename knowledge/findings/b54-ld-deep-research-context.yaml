@@ -1,0 +1,1529 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ld-sc-snapshot-counts
+  claim_en: 'The context file records backup-export counts of the school platform snapshot: 9 course modules, 53 lessons of
+    which 28 have content, 118 homeworks (pulled June 2026).'
+  claim_ru: 'Файл контекста фиксирует числа экспорта резервной копии снимка школьной платформы: 9 модулей курса, 53 урока,
+    из них 28 с содержимым, 118 домашних заданий (получено в июне 2026).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:7
+    quote: 'Source: `knowledge/platform-snapshot/summary.json`'
+    relation: supports
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:16
+    quote: 'Course modules: 9'
+    relation: supports
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:19
+    quote: 'Lessons: 53'
+    relation: supports
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:20
+    quote: 'Lessons with content: 28'
+    relation: supports
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:22
+    quote: 'Homeworks: 118'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-live-api-zero
+  claim_en: 'The live author API export lists 9 course modules but ''Course lessons: 0'', while the backup export lists 53
+    lessons; the two exports differ on course lessons.'
+  claim_ru: 'Экспорт через живой API автора показывает 9 модулей курса, но «Course lessons: 0», тогда как резервная копия
+    — 53 урока; два экспорта расходятся по урокам курса.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:35
+    quote: 'Course lessons: 0'
+    relation: supports
+  - source: b54-ld-platform-summary
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:19
+    quote: 'Lessons: 53'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: The file reports two different exports (backup: 53 lessons; live author API: 0 course lessons)
+      as separate lists and never says they should agree; no contradiction inside the text, so type internal-inconsistency
+      is not supported (same ruling as b30 aaro-chain). The two values are quoted correctly.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-current-structure
+  claim_en: The current course structure is four modules with 2, 2, 2 and 1 lessons, seven lesson content files in all.
+  claim_ru: Текущая структура курса — четыре модуля с 2, 2, 2 и 1 уроком, всего семь файлов уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:52
+    quote: '"Введение и безопасность", 2 lessons.'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:53
+    quote: '"Базовые навыки осознания", 2 lessons.'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:54
+    quote: '"Вход в осознанный сон", 2 lessons.'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:55
+    quote: '"Интеграция и практика", 1 lesson.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-snapshot-not-evidence
+  claim_en: The file says the key platform-snapshot modules are school/platform context, not primary scientific evidence;
+    among them are modules on visual cortex training, the Banchenko algorithm (induction, VR/technology) and the assemblage-point/cocoon
+    model.
+  claim_ru: Файл говорит, что ключевые модули снимка платформы — контекст школы и платформы, а не первичные научные данные;
+    среди них модули о тренировке затылочной коры, алгоритме Банченко (индукция, VR/технологии) и модели точки сборки и кокона.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:68
+    quote: 'Use these as school/platform context, not as primary scientific evidence:'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:73
+    quote: visual cortex training claims.
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:74
+    quote: Banchenko algorithm, induction, VR/technology framing.
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:75
+    quote: school model of cocoon/assemblage point.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-research-areas
+  claim_en: 'The local research corpus is organised in seven areas: LaBerge verification, induction techniques, neuroscience
+    of lucidity, prevalence and frequency, applications and clinical, stimulation and two-way communication, risks and critique.'
+  claim_ru: 'Локальный научный корпус разбит на семь областей: верификация Лаберж, техники индукции, нейронаука осознанности,
+    распространённость и частота, применения и клиника, стимуляция и двусторонняя коммуникация, риски и критика.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:96
+    quote: '`knowledge/research/areas/01-laberge-verification/`'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:99
+    quote: '`knowledge/research/areas/04-prevalence-frequency/`'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:102
+    quote: '`knowledge/research/areas/07-risks-critique/`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-quarantine-list
+  claim_en: 'Under ''Quarantine/use-with-caution context'' the file lists three materials: the ASRP.media Banchenko-algorithm
+    article (stimulation ''that has a positive impact on health''), the ASRP.media ''dreams will be prescribed as medicine''
+    article and a school adrenochrome fragment.'
+  claim_ru: 'В разделе «Quarantine/use-with-caution context» файл перечисляет три материала: статью ASRP.media об алгоритме
+    Банченко (стимуляция «с положительным влиянием на здоровье»), статью ASRP.media «сны будут прописывать как лекарство»
+    и школьный фрагмент об адренохроме.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-media-011
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:140
+    quote: 'Quarantine/use-with-caution context:'
+    relation: supports
+  - source: b54-ld-media-011
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:141
+    quote: the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: supports
+  - source: b54-ld-media-012
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:142
+    quote: in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+    relation: supports
+  - source: b54-ld-school-007
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:143
+    quote: adrenochrome-or-how-to-become-a-superhuman
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-videos-count-mismatch
+  claim_en: The file counts 28 video rows including 24 in the art-of-dreaming block, plus an intro, three lectures and a course
+    video, which sums to 29; videos.tsv has 28 rows with 23 in that block (part IX absent).
+  claim_ru: Файл насчитывает 28 строк видео, включая 24 в блоке «Искусство сновиденья», плюс вступление, три лекции и видео
+    курса, что в сумме даёт 29; в videos.tsv 28 строк, из них 23 в этом блоке (части IX нет).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:148
+    quote: '28 rows observed: intro/NII, 24 "Искусство сновиденья" videos'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/videos.tsv:10
+    quote: Искусство сновиденья VIII
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/videos.tsv:11
+    quote: Искусство сновиденья X
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-transcripts-use
+  claim_en: Transcripts of the school videos are to be treated as school lineage and terminology mining, without long quotations,
+    and scientific claims in them are to be cross-checked against peer-reviewed or institutional sources before entering lessons.
+  claim_ru: Транскрипты школьных видео использовать как происхождение школы и добычу терминологии, без длинных цитат; научные
+    утверждения в них сверять с рецензируемыми или институциональными источниками, прежде чем вносить в уроки.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:158
+    quote: Treat transcripts as school lineage and terminology mining.
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:159
+    quote: Do not quote long passages.
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/school-context.md:160
+    quote: Cross-check scientific claims against peer-reviewed or institutional sources before adding to lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-catalog-size
+  claim_en: sources.yaml holds 47 structured entries of 15 types (21 peer-reviewed works, public-institution explainers, local
+    catalogues, ASRP.media articles and interviews, school materials, platform snapshot items and local course files), each
+    with module mapping, use and caution.
+  claim_ru: sources.yaml содержит 47 структурированных записей 15 типов (21 рецензируемых работ, пояснения общественных институтов,
+    локальные каталоги, статьи и интервью ASRP.media, материалы школы, элементы снимка платформы и локальные файлы курса),
+    у каждой указаны модули, назначение и оговорка.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:1
+    quote: 'sources:'
+    relation: supports
+  - source: self
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:2
+    quote: '- id: sci-laberge-1981-eye-signals'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-asrp-cautions
+  claim_en: 'For ASRP.media items the catalogue attaches cautions: verify LaBerge details against primary sources, health
+    claims need careful clinical boundaries, no guaranteed performance gains or VR requirement, and separate Raduga''s ''phase''
+    framing from course terminology and science claims.'
+  claim_ru: 'Для материалов ASRP.media каталог прикладывает оговорки: сверять детали о Лаберже с первичными источниками, health-утверждения
+    требуют аккуратных клинических границ, нет гарантированного прироста результата и обязательности VR, разделять рамку «фазы»
+    Радуги и терминологию курса и научные утверждения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-asrp-laberge
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:209
+    quote: Verify scientific details against primary LaBerge sources.
+    relation: supports
+  - source: b54-ld-asrp-schredl
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:233
+    quote: Health claims need careful clinical boundaries.
+    relation: supports
+  - source: b54-ld-asrp-erlacher
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:241
+    quote: No guaranteed performance gains or VR requirement.
+    relation: supports
+  - source: b54-ld-asrp-raduga
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:265
+    quote: Separate Raduga's 'phase' framing from course terminology and science claims.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-school-cautions
+  claim_en: 'For school and platform items the catalogue attaches cautions: author model only (contested claims need evidence
+    translation), high-risk biochemical and neuro claims not to be used as a scientific basis, not to be converted into medical
+    or autonomic-control instruction, and the Banchenko algorithm not to be presented as a validated induction method without
+    evidence.'
+  claim_ru: 'Для материалов школы и платформы каталог прикладывает оговорки: только модель автора (спорные утверждения требуют
+    перевода в доказательный язык), высокорисковые биохимические и нейро-утверждения нельзя использовать как научную основу,
+    нельзя превращать в медицинскую инструкцию или инструкцию по управлению автономной системой, алгоритм Банченко нельзя
+    подавать как валидированный метод индукции без данных.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-school-what-are-dreams
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:273
+    quote: Author model only; contested claims need evidence translation.
+    relation: supports
+  - source: b54-ld-school-003
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:281
+    quote: High-risk biochemical/neuro claims; do not use as scientific basis.
+    relation: supports
+  - source: b54-ld-school-004
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:289
+    quote: Do not convert into medical or autonomic-control instruction.
+    relation: supports
+  - source: b54-ld-platform-banchenko
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:321
+    quote: Do not present as validated induction method without evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-draft-lessons
+  claim_en: The catalogue calls the current module 1 lesson 'draft content' whose evidence citations are to be refined later,
+    and requires that the 30-day plan make no guarantee of lucid dreaming within 30 days.
+  claim_ru: Каталог называет текущий урок модуля 1 «draft content», доказательные ссылки в котором нужно доработать позже,
+    и требует, чтобы 30-дневный план не гарантировал осознанный сон за 30 дней.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-ld-lesson-m1-l1
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:353
+    quote: Draft content; refine evidence citations later.
+    relation: supports
+  - source: b54-ld-lesson-m4-l1
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:377
+    quote: No guarantee of lucid dreaming within 30 days.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-sc-no-medication
+  claim_en: 'For the galantamine paper the catalogue cautions: do not recommend medication or supplement use in course practice.'
+  claim_ru: 'Для работы о галантамине каталог оговаривает: не рекомендовать приём лекарств или добавок в практике курса.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-laberge-2018-galantamine
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:89
+    quote: Do not recommend medication/supplement use in course practice.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-laberge-1981-eye-signals
+  claim_en: 'deep-research/sources.yaml lists the work "Lucid Dreaming Verified by Volitional Communication During REM Sleep"
+    (1981) as a peer-reviewed primary and attaches the caution: Classic small laboratory study; use as verification, not as
+    induction evidence.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Lucid Dreaming Verified by Volitional Communication During REM Sleep»
+    (1981, первичная работа) и прикладывает оговорку: Классическое малое лабораторное исследование; использовать как верификацию,
+    а не как свидетельство об индукции.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-laberge-1981-eye-signals
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:9
+    quote: Classic small laboratory study; use as verification, not as induction evidence.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-voss-2009-state
+  claim_en: 'deep-research/sources.yaml lists the work "Lucid Dreaming: A State of Consciousness with Features of Both Waking
+    and Non-Lucid Dre..." (2009) as a peer-reviewed primary and attaches the caution: Do not simplify into full waking consciousness
+    inside sleep.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Lucid Dreaming: A State of Consciousness with Features of Both Waking
+    and Non-Lucid Dre...» (2009, первичная работа) и прикладывает оговорку: Не упрощать до полного бодрствующего сознания
+    внутри сна.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-voss-2009-state
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:17
+    quote: Do not simplify into full waking consciousness inside sleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-dresler-2012-neural-correlates
+  claim_en: 'deep-research/sources.yaml lists the work "Neural Correlates of Dream Lucidity Obtained from Contrasting Lucid
+    versus Non-Lucid RE..." (2012) as a peer-reviewed primary and attaches the caution: Case-study scale; do not overgeneralize
+    individual neuroimaging.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Neural Correlates of Dream Lucidity Obtained from Contrasting Lucid
+    versus Non-Lucid RE...» (2012, первичная работа) и прикладывает оговорку: Масштаб описания случаев; не обобщать индивидуальную
+    нейровизуализацию.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-dresler-2012-neural-correlates
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:25
+    quote: Case-study scale; do not overgeneralize individual neuroimaging.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-baird-2022-activated-rem
+  claim_en: 'deep-research/sources.yaml lists the work "Lucid Dreaming Occurs in Activated Rapid Eye Movement Sleep, Not a
+    Mixture of Sleep and..." (2022) as a peer-reviewed primary and attaches the caution: Use to correct oversimplified ''half-awake''
+    language.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Lucid Dreaming Occurs in Activated Rapid Eye Movement Sleep, Not
+    a Mixture of Sleep and...» (2022, первичная работа) и прикладывает оговорку: Использовать, чтобы исправлять упрощённое
+    описание «наполовину бодрствует».'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-baird-2022-activated-rem
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:33
+    quote: Use to correct oversimplified 'half-awake' language.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-baird-2019-review
+  claim_en: 'deep-research/sources.yaml lists the work "The Cognitive Neuroscience of Lucid Dreaming" (2019) as a peer-reviewed
+    review and attaches the caution: Review-level synthesis; check primary papers for exact claims.'
+  claim_ru: 'deep-research/sources.yaml включает работу «The Cognitive Neuroscience of Lucid Dreaming» (2019, обзор) и прикладывает
+    оговорку: Обзорный синтез; точные утверждения сверять с первичными работами.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-baird-2019-review
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:41
+    quote: Review-level synthesis; check primary papers for exact claims.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-stumbrys-2012-induction-review
+  claim_en: 'deep-research/sources.yaml lists the work "Induction of Lucid Dreams: A Systematic Review of Evidence" (2012)
+    as a peer-reviewed review and attaches the caution: Older review; pair with Tan/Fan 2023 and newer studies.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Induction of Lucid Dreams: A Systematic Review of Evidence» (2012,
+    обзор) и прикладывает оговорку: Более старый обзор; сочетать с Tan/Fan 2023 и новыми работами.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-stumbrys-2012-induction-review
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:49
+    quote: Older review; pair with Tan/Fan 2023 and newer studies.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-aspy-2017-reality-mild
+  claim_en: 'deep-research/sources.yaml lists the work "Reality Testing and the Mnemonic Induction of Lucid Dreams" (2017)
+    as a peer-reviewed primary and attaches the caution: Field design; translate into modest probability language.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Reality Testing and the Mnemonic Induction of Lucid Dreams» (2017,
+    первичная работа) и прикладывает оговорку: Полевой дизайн; переводить в скромный язык вероятностей.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-aspy-2017-reality-mild
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:57
+    quote: Field design; translate into modest probability language.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-aspy-2020-international
+  claim_en: 'deep-research/sources.yaml lists the work "Findings From the International Lucid Dream Induction Study" (2020)
+    as a peer-reviewed primary and attaches the caution: Reality testing in short windows appears weak as a standalone method.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Findings From the International Lucid Dream Induction Study» (2020,
+    первичная работа) и прикладывает оговорку: Проверки реальности в коротких окнах, по-видимому, слабы как самостоятельный
+    метод.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-aspy-2020-international
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:65
+    quote: Reality testing in short windows appears weak as a standalone method.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-tan-fan-2023-induction-review
+  claim_en: 'deep-research/sources.yaml lists the work "A Systematic Review of New Empirical Data on Lucid Dream Induction
+    Techniques" (2023) as a peer-reviewed review and attaches the caution: Promising techniques are not automatically course
+    recommendations.'
+  claim_ru: 'deep-research/sources.yaml включает работу «A Systematic Review of New Empirical Data on Lucid Dream Induction
+    Techniques» (2023, обзор) и прикладывает оговорку: Перспективные техники не становятся автоматически рекомендациями курса.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-tan-fan-2023-induction-review
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:73
+    quote: Promising techniques are not automatically course recommendations.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-schredl-2025-diary-study
+  claim_en: 'deep-research/sources.yaml lists the work "Testing the Effectiveness of Two Lucid Dream Induction Methods: A
+    Four-Week Diary Study" (2025) as a peer-reviewed primary and attaches the caution: Use as a negative/mixed finding; do
+    not overstate one study.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Testing the Effectiveness of Two Lucid Dream Induction Methods: A
+    Four-Week Diary Study» (2025, первичная работа) и прикладывает оговорку: Использовать как отрицательный или смешанный
+    результат; не преувеличивать одно исследование.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-schredl-2025-diary-study
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:81
+    quote: Use as a negative/mixed finding; do not overstate one study.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-konkoly-2021-dialogue
+  claim_en: 'deep-research/sources.yaml lists the work "Real-Time Dialogue Between Experimenters and Dreamers" (2021) as a
+    peer-reviewed primary and attaches the caution: Research-lab frontier; not a student outcome.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Real-Time Dialogue Between Experimenters and Dreamers» (2021, первичная
+    работа) и прикладывает оговорку: Передний край лабораторных исследований; не результат для студента.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-konkoly-2021-dialogue
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:97
+    quote: Research-lab frontier; not a student outcome.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-laberge-2018-smooth-tracking
+  claim_en: 'deep-research/sources.yaml lists the work "Smooth Tracking of Visual Targets Distinguishes Lucid REM Sleep Dreaming
+    and Waking Per..." (2018) as a peer-reviewed primary and attaches the caution: Specialized lab design; avoid using it
+    as everyday-practice evidence.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Smooth Tracking of Visual Targets Distinguishes Lucid REM Sleep Dreaming
+    and Waking Per...» (2018, первичная работа) и прикладывает оговорку: Специализированный лабораторный дизайн; не использовать
+    как свидетельство о повседневной практике.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-laberge-2018-smooth-tracking
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:105
+    quote: Specialized lab design; avoid using it as everyday-practice evidence.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-spoormaker-2006-nightmares
+  claim_en: 'deep-research/sources.yaml lists the work "Lucid Dreaming Treatment for Nightmares: A Pilot Study" (2006) as
+    a peer-reviewed primary and attaches the caution: Not a medical recommendation; mechanism and generalizability limited.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Lucid Dreaming Treatment for Nightmares: A Pilot Study» (2006, первичная
+    работа) и прикладывает оговорку: Не медицинская рекомендация; механизм и обобщаемость ограничены.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-spoormaker-2006-nightmares
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:113
+    quote: Not a medical recommendation; mechanism and generalizability limited.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-macedo-2019-nightmares-review
+  claim_en: 'deep-research/sources.yaml lists the work "My Dream, My Rules: Can Lucid Dreaming Treat Nightmares?" (2019) as
+    a peer-reviewed review and attaches the caution: Clinical claims must stay tentative and referral-oriented.'
+  claim_ru: 'deep-research/sources.yaml включает работу «My Dream, My Rules: Can Lucid Dreaming Treat Nightmares?» (2019,
+    обзор) и прикладывает оговорку: Клинические утверждения должны оставаться осторожными и направлять к специалисту.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-macedo-2019-nightmares-review
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:121
+    quote: Clinical claims must stay tentative and referral-oriented.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-vallat-ruby-2019-caution
+  claim_en: 'deep-research/sources.yaml lists the work "Is It a Good Idea to Cultivate Lucid Dreaming?" (2019) as a peer-reviewed
+    commentary and attaches the caution: Commentary; use with empirical risk studies.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Is It a Good Idea to Cultivate Lucid Dreaming?» (2019, комментарий)
+    и прикладывает оговорку: Комментарий; использовать вместе с эмпирическими исследованиями рисков.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-vallat-ruby-2019-caution
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:129
+    quote: Commentary; use with empirical risk studies.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-soffer-dudek-2020-risks
+  claim_en: 'deep-research/sources.yaml lists the work "Are Lucid Dreams Good for Us? Are We Asking the Right Question?" (2020)
+    as a peer-reviewed primary and attaches the caution: Risk associations require careful, non-alarmist wording.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Are Lucid Dreams Good for Us? Are We Asking the Right Question?»
+    (2020, первичная работа) и прикладывает оговорку: Связи с рисками требуют аккуратных, не пугающих формулировок.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-soffer-dudek-2020-risks
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:137
+    quote: Risk associations require careful, non-alarmist wording.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-mota-rolim-2019-devices
+  claim_en: 'deep-research/sources.yaml lists the work "Portable Devices to Induce Lucid Dreams: Are They Reliable?" (2019)
+    as a peer-reviewed review and attaches the caution: Do not imply students need a gadget.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Portable Devices to Induce Lucid Dreams: Are They Reliable?» (2019,
+    обзор) и прикладывает оговорку: Не создавать впечатления, что студентам нужен гаджет.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-mota-rolim-2019-devices
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:145
+    quote: Do not imply students need a gadget.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-voss-2014-tacs
+  claim_en: 'deep-research/sources.yaml lists the work "Induction of Self Awareness in Dreams Through Frontal Low Current
+    Stimulation of Gamma ..." (2014) as a peer-reviewed primary and attaches the caution: Lab stimulation; not a consumer
+    protocol.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Induction of Self Awareness in Dreams Through Frontal Low Current
+    Stimulation of Gamma ...» (2014, первичная работа) и прикладывает оговорку: Лабораторная стимуляция; не потребительский
+    протокол.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-voss-2014-tacs
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:153
+    quote: Lab stimulation; not a consumer protocol.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-konkoly-2024-home-cues
+  claim_en: 'deep-research/sources.yaml lists the work "Provoking Lucid Dreams at Home with Sensory Cues Paired with Pre-Sleep
+    Cognitive Training" (2024) as a peer-reviewed primary and attaches the caution: Needs careful comparison with sleep disruption
+    and expectancy effects.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Provoking Lucid Dreams at Home with Sensory Cues Paired with Pre-Sleep
+    Cognitive Training» (2024, первичная работа) и прикладывает оговорку: Требует аккуратного сопоставления с нарушением сна
+    и эффектами ожидания.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-konkoly-2024-home-cues
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:161
+    quote: Needs careful comparison with sleep disruption and expectancy effects.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54
+- id: f-ld-ctx-erlacher-2010-motor
+  claim_en: 'deep-research/sources.yaml lists the work "Practicing a Motor Task in a Lucid Dream Enhances Subsequent Performance"
+    (2010) as a peer-reviewed primary and attaches the caution: Small application study; no broad performance promises.'
+  claim_ru: 'deep-research/sources.yaml включает работу «Practicing a Motor Task in a Lucid Dream Enhances Subsequent Performance»
+    (2010, первичная работа) и прикладывает оговорку: Небольшое прикладное исследование; без широких обещаний результата.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b54-sci-erlacher-2010-motor
+    locator: courses/lucid-dreams/knowledge/deep-research/sources.yaml:169
+    quote: Small application study; no broad performance promises.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b54
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b54

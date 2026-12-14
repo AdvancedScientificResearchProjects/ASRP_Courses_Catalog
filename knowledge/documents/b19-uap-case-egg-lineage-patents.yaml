@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b19-uap-case-egg-lineage-patents
+  path: courses/uap-reverse-engineering/knowledge/case-studies/eg-g-corporate-lineage-patents.md
+  title_en: 'Case study: a corporate lineage and its patents, read as an OSINT teaching case'
+  title_ru: 'Учебный кейс: корпоративная линия и её патенты как OSINT-разбор'
+  genre: course-fragment
+  topic: courses-uap-reverse-engineering
+  thesis_en: 'The case study teaches OSINT discipline: a company''s succession is a documented L3 fact, a claimant''s employer
+    statement is L1, and the link to UAP is a hypothesis; the level of a node is not inherited through the edges of a graph,
+    so a graph does not prove a programme.'
+  thesis_ru: 'Разбор учит дисциплине OSINT: преемственность компаний — документированный факт L3, заявление заявителя о работодателе
+    — L1, а связь с UAP — гипотеза; уровень узла не передаётся по рёбрам графа, поэтому граф не доказывает программу.'
+  rests_on:
+  - finding: f-uapeg-node-level
+    relation: supports
+  - finding: f-uapeg-chain
+    relation: supports
+  - finding: f-uapeg-employer-statement
+    relation: supports
+  - finding: f-uapeg-not-asserted
+    relation: supports
+  - finding: f-uapeg-closed-loop
+    relation: hypothesis_source
+  - finding: f-uapeg-author-model-boundary
+    relation: supports
+  - finding: f-uapeg-inventors
+    relation: qualifies
+  source_base_en: Corporate filings and patent databases named without record numbers (numbers deferred to a check pass),
+    a claimant's own statement, and an ASRP study archive. The documented part (corporate chain) is clearly separated from
+    the unsupported part (programme continuity), and the case study says so; the patent inventory is not yet number-checked.
+  source_base_ru: Корпоративные документы и патентные базы названы без номеров записей (номера отложены на проверочный проход),
+    собственное заявление заявителя и архив исследования ASRP. Документированная часть (корпоративная цепочка) чётко отделена
+    от неподкреплённой (программная преемственность), и разбор так и говорит; патентный инвентарь пока не сверен по номерам.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/uap-reverse-engineering/knowledge/case-studies/bob-lazar-s4-element115.md
+    relation: related
+    note_en: Takes up the same claimant's employer statement.
+    note_ru: Подхватывает заявление того же заявителя о работодателе.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    note_en: The case limits perceptual 'scans' to hypothesis generation; the hub treats percipient reports as hypothesis
+      generation only.
+    note_ru: Разбор ограничивает перципиентные «сканы» генерацией гипотез; хаб считает перципиентные отчёты лишь генерацией
+      гипотез.
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: explains
+    strength: direct
+    finding: f-uapeg-role
+    note_en: The case retells the study's archive track (corporate and OSINT), which records claims without validating them.
+    note_ru: Разбор пересказывает архивную дорожку исследования (корпоративную и OSINT), фиксирующую утверждения без валидации.
+  links_other_hubs:
+  - target: 'course: UAP Reverse Engineering course, module 04 and lab 16 (corporate patent OSINT)'
+    relation: part_of
+    note_en: Placed in module 4; lab 16 is the corporate patent OSINT pass.
+    note_ru: Отнесён к модулю 4; лабораторная 16 — проход по корпоративному патентному OSINT.
+  open_questions_en:
+  - Patent numbers and the 11-inventor inventory are not yet verified (the case study says so); inventor names are not recorded
+    here.
+  - The perceptual 'scan' of executive role classes is an ASRP method on named kinds of persons; no result is shown.
+  open_questions_ru:
+  - Номера патентов и инвентарь из 11 изобретателей ещё не сверены (разбор сам так говорит); имена изобретателей здесь не
+    записаны.
+  - Перципиентный «скан» ролевых классов руководителей — метод ASRP по названным видам лиц; результат не приведён.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

@@ -1,0 +1,569 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-m2-l1-uart-i2c-spi-status-draft
+  claim_en: 'The lesson file is marked status: draft (active: true): it is written but not marked final.'
+  claim_ru: 'Файл урока помечен status: draft (active: true): урок написан, но не помечен как окончательный.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-goal
+  claim_en: 'Stated goal: to teach choosing among UART, I2C and SPI deliberately and, above all, repairing a bus when ''nothing
+    works'', on the physical level of the module-1 model.'
+  claim_ru: 'Заявленная цель: научить осознанно выбирать между UART, I2C и SPI и, главное, чинить шину, когда «ничего не работает»,
+    на физическом уровне модели из модуля 1.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:9
+    quote: 'осознанно и, главное, чинить её, когда «ничего не работает»: 80% проблем здесь'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-outcome-claim
+  claim_en: After the lesson the learner is said to tell UART, I2C and SPI apart, choose a bus for a task, read typical failure
+    symptoms and confirm a hypothesis with a logic analyser.
+  claim_ru: По заявлению урока, после него ученик различает UART, I2C и SPI, выбирает шину под задачу, читает типичные симптомы
+    отказа и подтверждает гипотезу логическим анализатором.
+  type: teaching
+  polarity: positive
+  scope_en: Intended learning outcome only; no assessment, learner data or result is shown in the lesson.
+  scope_ru: Только намеченный результат обучения; оценок, данных учеников и результатов в уроке нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:92
+    quote: После урока вы различаете UART, I2C и SPI по проводке, способу синхронизации и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-safety-rule
+  claim_en: 'Safety rule: own or training devices and isolated benches only; keep voltages within limits and match logic levels
+    so chips are not damaged; captures of the exchange may hold sensitive data.'
+  claim_ru: 'Правило безопасности: только свои или учебные устройства и изолированные стенды; не превышать допустимые напряжения
+    и согласовать уровни логики, чтобы не повредить чипы; захваты обмена могут содержать чувствительные данные.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:84
+    quote: разрешения владельца и плана отката; не превышайте допустимые напряжения линий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-practice-journal
+  claim_en: The practice is a one-sheet debug log for a real or training exchange (wiring, timing, observation, diagnosis),
+    ending with observation, limitation and next question.
+  claim_ru: 'Практика — мини-журнал отладки на одном листе для реального или учебного обмена (проводка, тайминг, наблюдение,
+    диагноз) с итогом: наблюдение, ограничение, следующий вопрос.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:77
+    quote: 'Запишите итог тремя строками: одно **наблюдение** (что подтвердилось на линии),'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-eighty-percent
+  claim_en: 'Claim: 80% of problems on these buses are in wiring, clocking and ground, not in code. The figure is given without
+    a source, survey or count.'
+  claim_ru: 'Утверждение: 80% проблем на этих шинах — в проводке, тактировании и земле, а не в коде. Цифра приведена без источника,
+    опроса или подсчёта.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:10
+    quote: 'осознанно и, главное, чинить её, когда «ничего не работает»: 80% проблем здесь'
+    relation: supports
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:11
+    quote: не в коде, а в проводке, тактировании и земле.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-uart-basics
+  claim_en: 'UART as taught: two signal wires TX and RX plus a common ground, no clock, agreed baud rate, resynchronisation
+    on the start bit, point to point without addressing; typical frame 8N1.'
+  claim_ru: 'UART в изложении урока: два сигнальных провода TX и RX и общая земля, такта нет, скорость согласована заранее,
+    ресинхронизация по старт-биту, точка–точка без адресации; типичный кадр 8N1.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:16
+    quote: '**UART (асинхронный).** Два сигнальных провода: `TX` и `RX`, плюс обязательная'
+    relation: supports
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:23
+    quote: '`8N1`: старт-бит, 8 бит данных (младшим вперёд), без чётности, один стоп-бит;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-uart-clock-tolerance
+  claim_en: Total clock mismatch per frame must fit roughly within a few percent, or the last bits 'drift'; no source or exact
+    figure is given.
+  claim_ru: Суммарное рассогласование тактов за кадр должно укладываться примерно в единицы процентов, иначе последние биты
+    «уплывут»; источник и точная цифра не указаны.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:21
+    quote: тактовых генераторов — суммарное рассогласование за кадр должно укладываться
+    relation: supports
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:22
+    quote: примерно в единицы процентов, иначе последние биты «уплывут». Типичный кадр —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-i2c-basics
+  claim_en: 'I2C as taught: SDA and SCL, open-drain lines needing pull-up resistors (about 4.7 kOhm at 100 kHz, lower at 400
+    kHz), 7-bit addresses, ACK/NACK per byte, clock stretching.'
+  claim_ru: 'I2C в изложении урока: SDA и SCL, линии с открытым стоком требуют подтягивающих резисторов (около 4,7 кОм при
+    100 кГц, меньше при 400 кГц), 7-битные адреса, ACK/NACK на каждый байт, clock stretching.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:29
+    quote: 'нужны подтягивающие резисторы к питанию: типично ~4.7 кОм для стандартного'
+    relation: supports
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:33
+    quote: 'многоустройственный: мастер выдаёт START, 7-битный адрес ведомого, бит R/W,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-spi-modes
+  claim_en: 'SPI as taught: four lines (SCLK, MOSI, MISO, CS), no addressing, and four modes (0-3) set by CPOL and CPHA; a
+    mode mismatch between master and slave produces garbage.'
+  claim_ru: 'SPI в изложении урока: четыре линии (SCLK, MOSI, MISO, CS), адресации нет, четыре режима (0–3) задаются CPOL
+    и CPHA; несовпадение режимов мастера и ведомого даёт «мусор».'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:43
+    quote: покоя такта) и `CPHA` (фронт семплирования) задают 4 режима (0–3); если режим
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-bus-choice
+  claim_en: 'Selection rule: UART for simple point-to-point exchange and consoles; I2C for many small sensors on two wires
+    when speed is not critical; SPI when speed is needed (displays, ADC, flash) and wires are not scarce.'
+  claim_ru: 'Правило выбора: UART — простой двухточечный обмен и консоли; I2C — много мелких датчиков на двух проводах, когда
+    скорость не критична; SPI — когда нужна скорость (дисплеи, АЦП, флеш) и проводов не жалко.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:47
+    quote: 'Коротко выбор: UART — простой двухточечный обмен и консоли; I2C — много мелких'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-symptom-table
+  claim_en: 'Symptom reading: garbage on UART is ''almost always'' a wrong baud rate or mismatched voltage levels; no exchange
+    is often swapped TX/RX or missing ground; an invisible I2C device is usually missing pull-ups, swapped lines or an address
+    clash; SPI garbage is ''almost always'' a wrong CPOL/CPHA or CS not pulled low. Frequencies are asserted, not counted.'
+  claim_ru: 'Чтение симптомов: «мусор» в UART — «почти всегда» неверный baud rate или несовпадение уровней; нет обмена — часто
+    перепутаны TX/RX или нет общей земли; I2C «не видит устройство» — обычно нет подтяжек, перепутаны линии или конфликт адресов;
+    «мусор» в SPI — «почти всегда» неверный CPOL/CPHA или CS не опускается. Частоты утверждаются, а не подсчитаны.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:51
+    quote: '**Debug.** Симптомы читаются по электрике. Сплошной «мусор» в UART — почти'
+    relation: supports
+  - source: b45-cp-m2-l1-uart-i2c-spi-engineering-background-implicit
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:55
+    quote: подтягивающих резисторов, или две линии перепутаны, или конфликт адресов. SPI читает мусор — почти всегда неверный
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-m2-l1-uart-i2c-spi-tools
+  claim_en: The main debugging tool is a logic analyser with protocol decoders; an oscilloscope checks levels and edges; Wireshark
+    shows decoded frames and higher layers by structure (REF-008).
+  claim_ru: Главный инструмент отладки — логический анализатор с декодерами протоколов; осциллограф проверяет уровни и фронты;
+    Wireshark показывает декодированные кадры и верхние слои по структуре (REF-008).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b46-ref-008
+    locator: courses/communication-protocols/modules/02-board-field-buses/lessons/01-uart-i2c-spi-wiring-timing-i-debug/content.md:59
+    quote: кадров и сетевого слоя выше пригодится Wireshark с его иерархическим показом
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

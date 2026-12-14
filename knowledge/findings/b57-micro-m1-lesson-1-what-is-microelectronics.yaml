@@ -1,0 +1,877 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ml1-status-draft
+  claim_en: Lesson 1 is marked draft, in the lesson text and in lesson.yaml.
+  claim_ru: Урок 1 помечен как черновик в тексте урока и в lesson.yaml.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-empty-remote-id
+  claim_en: lesson.yaml has the key remote_id with no value.
+  claim_ru: В lesson.yaml ключ remote_id пуст.
+  type: observation
+  polarity: positive
+  scope_en: The file does not say what an empty remote_id means.
+  scope_ru: Файл не говорит, что значит пустой remote_id.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/lesson.yaml:4
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-purpose
+  claim_en: 'The lesson says it gives the map of the whole course: microelectronics is a sequence of understandable levels,
+    not ''chip magic''.'
+  claim_ru: 'Урок говорит, что задаёт карту всего курса: микроэлектроника - последовательность понятных уровней, а не «магия
+    чипов».'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:16
+    quote: Этот урок задаёт карту всего курса. Микроэлектроника — это не «магия чипов», а
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-definition
+  claim_en: The lesson defines microelectronics as technology in which many components (transistors, resistors, capacitors)
+    are integrated on one silicon die.
+  claim_ru: Урок определяет микроэлектронику как технологию, где множество компонентов (транзисторов, резисторов, конденсаторов)
+    интегрируются на одном кристалле кремния.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:26
+    quote: '**Что такое микроэлектроника.** Это технология, в которой множество электронных'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:27
+    quote: компонентов — транзисторов, резисторов, конденсаторов — интегрируются на одном
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:28
+    quote: кристалле кремния.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-moore
+  claim_en: The lesson states that the number of components per chip grew exponentially, roughly doubling every ~1-2 years,
+    and credits this to an observation of Gordon Moore (REF-001).
+  claim_ru: Урок утверждает, что число компонентов на кристалле росло экспоненциально, примерно удваиваясь каждые ~1-2 года,
+    и приписывает это наблюдению Гордона Мура (REF-001).
+  type: observation
+  polarity: positive
+  scope_en: The lesson cites the code REF-001 only; the doubling period as printed is a range with a tilde.
+  scope_ru: Урок ссылается только на код REF-001; период удвоения напечатан диапазоном с тильдой.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:29
+    quote: 'кристалле росло экспоненциально: примерно удвоение каждые ~1–2 года (наблюдение'
+    relation: supports
+  - source: moore-1965-cramming
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:30
+    quote: Гордона Мура, REF-001). Это стало возможным благодаря масштабированию MOSFET —
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-dennard
+  claim_en: The lesson says this growth became possible through MOSFET scaling, shrinking the transistor while keeping it
+    controllable (Dennard et al., REF-002).
+  claim_ru: Урок говорит, что этот рост стал возможным благодаря масштабированию MOSFET, то есть уменьшению транзистора с
+    сохранением управляемости (Деннард и соавт., REF-002).
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:30
+    quote: Гордона Мура, REF-001). Это стало возможным благодаря масштабированию MOSFET —
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:31
+    quote: уменьшению физических размеров транзистора с сохранением управляемости
+    relation: supports
+  - source: dennard-1974-mosfet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:32
+    quote: (Деннард и др., REF-002). Дисциплина проектирования больших интегральных схем из
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-vlsi
+  claim_en: The lesson names the discipline of designing large integrated circuits from such elements VLSI, Very Large Scale
+    Integration (REF-003).
+  claim_ru: Урок называет дисциплину проектирования больших интегральных схем из таких элементов VLSI, Very Large Scale Integration
+    (REF-003).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: mead-conway-1980-vlsi
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:33
+    quote: таких элементов называется VLSI (Very Large Scale Integration, REF-003). Для
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-thousands
+  claim_en: The lesson says one chip package hides thousands of analog elements used through a digital interface.
+  claim_ru: Урок говорит, что один корпус микросхемы скрывает тысячи аналоговых элементов, которые используются через цифровой
+    интерфейс.
+  type: observation
+  polarity: positive
+  scope_en: No source or count is given for 'thousands'.
+  scope_ru: Для «тысяч» источник и счёт не даны.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:35
+    quote: микросхемы скрывает тысячи аналоговых элементов, которые мы используем через
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-ladder
+  claim_en: The lesson teaches a five-level ladder of abstraction (component, circuit, signal, logic level, protocol) resting
+    on the school material SCHOOL-001.
+  claim_ru: Урок учит лестнице абстракции из пяти уровней (компонент, схема, сигнал, логический уровень, протокол) на основе
+    школьного материала SCHOOL-001.
+  type: teaching
+  polarity: positive
+  scope_en: The school article was not opened; the record means 'the lesson says it follows SCHOOL-001'.
+  scope_ru: Школьная статья не открывалась; запись значит «урок говорит, что следует SCHOOL-001».
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: school-001-ml1
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:38
+    quote: '**Лестница абстракции курса.** Разберём пять уровней, опираясь на школьный'
+    relation: supports
+  - source: school-001-ml1
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:39
+    quote: 'материал (SCHOOL-001):'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-signal-analog
+  claim_en: The lesson states that a signal is always analog, even when it is read as a digital value.
+  claim_ru: Урок утверждает, что сигнал всегда аналоговый, даже когда его трактуют как «цифру».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:49
+    quote: способность. Сигнал всегда аналоговый, даже когда мы трактуем его как «цифру».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-logic-level
+  claim_en: The lesson says logic thresholds depend on the supply voltage and logic family (for example the CMOS 74HC series,
+    REF-006), and that a 'one' is a real voltage near the supply level.
+  claim_ru: Урок говорит, что логические пороги зависят от напряжения питания и семейства логики (например, CMOS-серия 74HC,
+    REF-006), а «единица» - это реальное напряжение около уровня питания.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:51
+    quote: пороги зависят от напряжения питания и семейства
+    relation: supports
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:52
+    quote: логики (например, CMOS-серия 74HC, REF-006). «Единица» — это не абстракция,
+    relation: supports
+  - source: ti-sn74hc00-datasheet
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:53
+    quote: а реальное напряжение около уровня питания.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-low-level-errors
+  claim_en: The lesson says errors at the lower level (noise, bad contact, wrong threshold) show up as 'incomprehensible'
+    failures at the upper level.
+  claim_ru: Урок говорит, что ошибки на нижнем уровне (шум, плохой контакт, неверный порог) проявляются как «непонятные» сбои
+    на верхнем.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:59
+    quote: непрерывный переход. Ошибки на нижнем уровне (шум, плохой контакт, неверный
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:60
+    quote: порог) проявляются как «непонятные» сбои на верхнем.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-practice-goal
+  claim_en: The first practice aims to show that a logical 'one' is just a voltage, using a 5 V current-limited supply, an
+    LED, a resistor of about 330 ohm and a multimeter.
+  claim_ru: Цель первой практики - показать, что логическая «единица» это просто напряжение; нужны источник 5 В с ограничением
+    тока, светодиод, резистор около 330 Ом и мультиметр.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:64
+    quote: Цель первой практики — увидеть, что логическая «единица» это просто напряжение.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:65
+    quote: Нам понадобятся макетная плата, источник питания на 5 В с ограничением тока,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-measurement-expectations
+  claim_en: The practice expects an LED drop of usually 1.8-2.2 V for a red LED, and that the drops sum to the supply voltage;
+    it sets a source current limit of for example 20-50 mA.
+  claim_ru: Практика ожидает падение на красном светодиоде обычно 1,8-2,2 В и что сумма падений равна напряжению питания;
+    ограничение тока источника задано, например, 20-50 мА.
+  type: observation
+  polarity: positive
+  scope_en: Values are stated without a source.
+  scope_ru: Значения даны без источника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:73
+    quote: (например, 20–50 мА), напряжение 5 В. Это защищает схему при ошибке.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:78
+    quote: 1.8–2.2 В у красного), напряжение на резисторе. Убедитесь, что сумма падений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-bus-as-logic-one
+  claim_en: The practice step tells the student that the ~5 V bus level is the 'logical 1' for 5-volt CMOS logic and that
+    the student has just measured the physical basis of a digital signal.
+  claim_ru: Шаг практики говорит студенту, что уровень шины ~5 В - это «логическая 1» для 5-вольтовой CMOS-логики и что он
+    только что измерил физическую основу цифрового сигнала.
+  type: teaching
+  polarity: positive
+  scope_en: The measured quantity is a supply rail feeding an LED, not the output of a logic gate; the lesson treats them
+    as the same physical idea.
+  scope_ru: Измеряется шина питания светодиода, а не выход логического элемента; урок трактует их как одну физическую идею.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:80
+    quote: 6. **Свяжите с теорией.** Уровень шины ~5 В — это и есть «логическая 1» для
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:81
+    quote: 5-вольтовой CMOS-логики. Вы только что измерили физическую основу цифрового
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-esd-ref
+  claim_en: The safety list says to remember ESD when handling CMOS chips (REF-009) and not to touch the pins without grounding.
+  claim_ru: Список безопасности велит помнить об ESD при работе с CMOS-микросхемами (REF-009) и не трогать выводы без заземления.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: jedec-jesd625
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:97
+    quote: '- помним про ESD при работе с CMOS-микросхемами (REF-009): не трогаем выводы'
+    relation: supports
+  - source: jedec-jesd625
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:98
+    quote: без заземления;
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-safety-rules
+  claim_en: The safety section limits the lesson to low-voltage breadboard circuits without mains, assembling with power off,
+    starting with a limited source current, checking polarity, and cutting power at heat, smell or smoke.
+  claim_ru: Раздел безопасности ограничивает урок низковольтными схемами на макетной плате без сети, сборкой при выключенном
+    питании, началом с ограниченного тока источника, проверкой полярности и отключением при нагреве, запахе или дыме.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:92
+    quote: '- работаем только с низковольтными схемами на макетной плате, без сетевого'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:94
+    quote: '- собираем и меняем схему только при отключённом питании;'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:95
+    quote: '- начинаем с ограниченного тока источника;'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:99
+    quote: '- при нагреве, запахе или дыме немедленно отключаем питание.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-outcome
+  claim_en: The closing section says the student understands the course map, can explain component, circuit, signal, logic
+    level and protocol, and can measure on a breadboard the voltage that is the physical meaning of a logical one.
+  claim_ru: Итог урока говорит, что студент понимает карту курса, может объяснить разницу между компонентом, схемой, сигналом,
+    логическим уровнем и протоколом и умеет измерить на макетной плате напряжение, которое и есть физический смысл логической
+    единицы.
+  type: prediction
+  polarity: positive
+  scope_en: A statement of intended outcome; the lesson shows no assessment, exercise key or learner data.
+  scope_ru: Заявление о задуманном результате; урок не показывает оценки, ключа или данных учащихся.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:103
+    quote: Студент понимает карту курса и может объяснить разницу между компонентом,
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:107
+    quote: макетной плате измерить напряжение, которое и есть физический смысл «логической
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-ml1-forward-promise
+  claim_en: Lesson 1 promises that the next lesson returns to measurement accuracy and to how thresholds change at another
+    supply voltage; lesson 2 text covers meter use and Ohm's law and does not discuss thresholds at other supply voltages.
+  claim_ru: Урок 1 обещает, что следующий урок вернётся к точности измерений и к тому, как меняются пороги при другом напряжении
+    питания; текст урока 2 разбирает мультиметр и закон Ома и не обсуждает пороги при другом напряжении питания.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Checked by search of lesson 2 for the word 'порог' (threshold); no hit.
+  scope_ru: Проверено поиском в уроке 2 по слову «порог»; совпадений нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:84
+    quote: Запишите все три измерения — в следующем уроке мы вернёмся к точности измерений
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:85
+    quote: и к тому, как меняются пороги при другом напряжении питания.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya/content.md:111
+    quote: Вы умеете читать топологию макетной платы (шины питания и рабочие колонки),
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

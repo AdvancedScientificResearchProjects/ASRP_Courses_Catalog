@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-me-passport
+  path: courses/microelectronics
+  title_en: 'Microelectronics course: passport (README, course.yaml, arcanum.yaml)'
+  title_ru: 'Курс по микроэлектронике: паспорт (README, course.yaml, arcanum.yaml)'
+  genre: reference
+  topic: microelectronics-course
+  thesis_en: A bilingual passport of a private, draft course on microelectronics and digital logic (5 modules, 10 lessons,
+    Russian lesson text) built for the Arcanum12th platform; it states a low-voltage breadboard boundary, a source policy
+    and an unpublished state, and claims no effect on health, ability or outcome.
+  thesis_ru: Двуязычный паспорт приватного курса-черновика по микроэлектронике и цифровой логике (5 модулей, 10 уроков, текст
+    уроков на русском) для платформы Arcanum12th; он задаёт границу низковольтной макетной платы, политику источников и неопубликованное
+    состояние и не заявляет эффектов для здоровья, способностей или результата.
+  rests_on:
+  - finding: f-me56-pass-goal
+    relation: supports
+  - finding: f-me56-pass-draft-status
+    relation: supports
+  - finding: f-me56-pass-unpublished
+    relation: supports
+  - finding: f-me56-pass-structure-counts
+    relation: supports
+  - finding: f-me56-pass-boundary-lowvoltage
+    relation: supports
+  - finding: f-me56-pass-source-policy
+    relation: supports
+  - finding: f-me56-pass-not-stated
+    relation: qualifies
+  source_base_en: 'The passport leans on the course''s own files: an archived README, a Russian lab-safety file, a deep-research
+    README and source catalogue, a 10-entry reference list and an open-questions file; all are ASRP course files, no outside
+    study is retold. It cites by path and line and labels its translations. Strength: the passport says what the repository
+    does not state (audience, level, prerequisites, evidence class) and declines to rank claims. Limit: it does not say the
+    course is a draft although course.yaml does, and it does not check that lessons follow the stated boundary. No health,
+    ability or result claim and no price appear.'
+  source_base_ru: 'Паспорт опирается на собственные файлы курса: архивный README, русский файл безопасности лаборатории, README
+    и каталог источников deep-research, список литературы из 10 записей и файл открытых вопросов; все это файлы курса ASRP,
+    чужих исследований он не пересказывает. Он цитирует по пути и строке и помечает переводы. Сильная сторона: паспорт говорит,
+    чего репозиторий не указывает (аудитория, уровень, пререквизиты, класс доказательности), и не ранжирует утверждения. Предел:
+    он не говорит, что курс — черновик, хотя course.yaml это говорит, и не проверяет, следуют ли уроки заявленной границе.
+    Утверждений о здоровье, способностях или результате и цен нет.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/microelectronics/guide/EVIDENCE.md
+    relation: expands
+    note_en: The evidence page expands the boundary and source policy quoted in the passport.
+    note_ru: Страница доказательности разворачивает границу и политику источников, процитированные в паспорте.
+    evidence: courses/microelectronics/README.md:92
+  - document: courses/embedded-systems/README.md
+    relation: related
+    note_en: course.yaml names the link between microelectronics and embedded systems; the embedded-systems course is a sibling
+      course of the hub.
+    note_ru: course.yaml называет связь микроэлектроники с embedded systems; курс по встраиваемым системам — соседний курс
+      хаба.
+    evidence: courses/microelectronics/course.yaml:6
+  links_research: []
+  links_other_hubs:
+  - target: 'platform: Arcanum12th'
+    relation: part_of
+    note_en: The course is built for the Arcanum12th platform; the course id is not copied here.
+    note_ru: Курс сделан для платформы Arcanum12th; id курса здесь не копируется.
+  - target: 'hub: arcanum12th-documents and asrp.media-documents (submodules)'
+    relation: same_topic
+    note_en: The passport lists both as submodules inside the course repository.
+    note_ru: Паспорт перечисляет оба как субмодули внутри репозитория курса.
+  open_questions_en:
+  - Do the ten lessons follow the stated low-voltage boundary and source policy? The passport only quotes them.
+  - course.yaml and all 15 module and lesson files carry status draft; the passport does not say so. A human should decide
+    whether the draft status should be shown to readers.
+  - Is the course published or synced to the platform? The repository only shows empty remote_id.
+  - No research-catalog thesis covers microelectronics; no research link was recorded.
+  open_questions_ru:
+  - Следуют ли десять уроков заявленной низковольтной границе и политике источников? Паспорт только цитирует их.
+  - course.yaml и все 15 файлов модулей и уроков имеют статус draft; паспорт об этом не говорит. Человеку решить, показывать
+    ли читателям статус черновика.
+  - Опубликован ли курс или синхронизирован с платформой? Репозиторий показывает лишь пустые remote_id.
+  - Ни один тезис каталога исследований не касается микроэлектроники; связей с исследованиями не записано.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open). [assemble-hub] path ''courses/microelectronics/README.md''
+      -> ''courses/microelectronics'': one path per record, no duplicate paths (K2), and every quoted file of the record lies
+      inside a document of the corner (K3 self locators). The files read are those of the findings'' locators. [assemble-hub]
+      links_other_hubs relation ''related'' -> ''same_topic'' (closed list) for ''hub: arcanum12th-documents and asrp.media-documents
+      (submodules)''.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

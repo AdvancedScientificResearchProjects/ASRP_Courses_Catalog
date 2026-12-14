@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-rob-guide-evidence-safety
+  path: courses/robotics/guide/EVIDENCE.md
+  title_en: 'Robotics course guide: evidence, boundary and safety pages'
+  title_ru: 'Руководство по курсу робототехники: страницы о доказательности, границе и безопасности'
+  genre: reference
+  topic: robotics-course
+  thesis_en: The course states a safety boundary (E-stop, speed limit, physical safety zone; practices are educational and
+    research, not a guarantee of a result) and no health or ability claim; its research brief recommends a systems loop and
+    a safety case per lab, and its own reference list carries cautions; the pages quote this and pass no verdict, and the
+    repository names no evidence class.
+  thesis_ru: Курс задаёт границу безопасности (аварийный останов, ограничение скорости, физическая зона безопасности; практики
+    учебные и исследовательские, а не гарантия результата) и не заявляет эффектов для здоровья или способностей; исследовательская
+    записка рекомендует системный цикл и safety case для каждой лабораторной, а список литературы сам содержит предостережения;
+    страницы лишь цитируют это и вердикта не выносят, класс доказательности репозиторий не называет.
+  rests_on:
+  - finding: f-rob-ev-boundary
+    relation: supports
+  - finding: f-rob-ev-no-medical
+    relation: supports
+  - finding: f-rob-ev-no-class
+    relation: qualifies
+  - finding: f-rob-ev-systems-loop
+    relation: supports
+  - finding: f-rob-ev-safety-first
+    relation: supports
+  - finding: f-rob-sa-safety-case
+    relation: supports
+  - finding: f-rob-ev-sim-limit
+    relation: qualifies
+  - finding: f-rob-ev-ref-cautions
+    relation: qualifies
+  - finding: f-rob-sa-lessons-safety
+    relation: qualifies
+  source_base_en: 'The pages quote four of the course''s own files (safety file, research brief, reference list, source registry)
+    with path and line; they name outside works only as table rows (ROS 2, Gazebo, MoveIt, Nav2 documentation, two SLAM papers,
+    a robotics handbook, ISO standards, datasets) and retell none of them. Strength: the course states its own limits (simulation
+    is not physical validation, ISO standards may be paid, legal claims need a safety owner) and forbids health promises.
+    Limit: the registry tags every source with all five modules, so no source is tied to a lesson; whether lessons follow
+    the brief or the E-stop rule is not checked here.'
+  source_base_ru: 'Страницы цитируют четыре собственных файла курса (файл безопасности, исследовательскую записку, список
+    литературы, реестр источников) с путём и строкой; внешние работы названы лишь строками таблиц (документация ROS 2, Gazebo,
+    MoveIt, Nav2, две статьи по SLAM, справочник по робототехнике, стандарты ISO, наборы данных) и не пересказываются. Сильная
+    сторона: курс сам называет свои пределы (симуляция не равна физической проверке, стандарты ISO могут быть платными, юридические
+    утверждения требуют владельца безопасности) и запрещает обещания о здоровье. Предел: реестр помечает каждый источник всеми
+    пятью модулями, поэтому ни один источник не привязан к уроку; следуют ли уроки записке или правилу аварийного останова,
+    здесь не проверено.'
+  author_en: null
+  series:
+    id: robotics-course-showcase
+    part: 3
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/robotics
+    relation: expands
+    note_en: The passport quotes the same boundary and the registry counts; these pages expand them.
+    note_ru: Паспорт цитирует ту же границу и подсчёты реестра; эти страницы их разворачивают.
+    evidence: courses/robotics/guide/EVIDENCE.md:3
+  links_research: []
+  links_other_hubs:
+  - target: 'standard: ISO/TS 15066:2016 and ISO 13849-1:2023'
+    relation: mentions
+    note_en: Named in the source registry only; no standard text is retold and full standards may require purchase.
+    note_ru: Названы только в реестре источников; текст стандартов не пересказывается, полные стандарты могут требовать покупки.
+  - target: 'page: courses/extrasensory'
+    relation: same_topic
+    note_en: Sibling course whose evidence page also quotes the course's own boundary without a verdict; same showcase format.
+    note_ru: Соседний курс, чья страница доказательности тоже цитирует границу курса без вердикта; тот же формат витрины.
+  open_questions_en:
+  - Do lessons apply the E-stop rule and the safety-case template? The pages only count a Safety heading per lesson.
+  - The brief is written in the course's own English file; who wrote it, and whether it was produced by an agent or a person,
+    is not stated.
+  - The market-report rows (factory robot demand, service robot sales) were not opened; a human should check whether the lessons
+    use them.
+  - No research-catalog thesis covers robotics; no research link was recorded.
+  open_questions_ru:
+  - Применяют ли уроки правило аварийного останова и шаблон safety case? Страницы лишь считают заголовок Safety в каждом уроке.
+  - Записка написана в собственном английском файле курса; кто её автор и создана ли она агентом или человеком, не указано.
+  - Строки с рыночными отчётами (спрос на заводских роботов, продажи сервисных роботов) не открывались; человеку проверить,
+    используют ли их уроки.
+  - Ни один тезис каталога исследований не касается робототехники; связей с исследованиями не записано.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/robotics/guide'' -> ''courses/robotics/guide/EVIDENCE.md'': one path per record,
+      no duplicate paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators).
+      The files read are those of the findings'' locators. [assemble-hub] links_internal to courses/extrasensory moved to
+      links_other_hubs: that path has no single document record (records exist only for files below it).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b59

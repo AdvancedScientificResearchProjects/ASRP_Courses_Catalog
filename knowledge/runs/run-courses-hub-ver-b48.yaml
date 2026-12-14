@@ -1,0 +1,77 @@
+run_id: run-courses-hub-ver-b48
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/embedded-systems/course-safety-policy
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/embedded-systems/deep-research-sources
+  findings_checked: 12
+  passed: 10
+  failed: 2
+  failed_ids:
+  - f-b48sy-year-inconsistency
+  - f-b48sy-mcu-specific-manuals
+  promoted_core: 0
+- path: courses/embedded-systems/labs-readme
+  findings_checked: 7
+  passed: 4
+  failed: 3
+  failed_ids:
+  - f-b48lb-deliverables
+  - f-b48lb-rtos-labs
+  - f-b48lb-no-module-mapping
+  promoted_core: 0
+- path: courses/embedded-systems/research-brief
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/embedded-systems/rtos-comparative-matrix
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/embedded-systems/safety-security-case
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/embedded-systems/school-context
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+- path: courses/embedded-systems/source-materials
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  failed_ids:
+  - f-b48sm-map-vs-workflow
+  promoted_core: 0
+notes: 'Every quote opened in context; quote_check.py 0 errors before and after. Own-text findings that passed set to proven
+  (= the document says this); study-text passes stay stated; 6 failures set to open with the reason in verification.notes.
+  No personal data, prices, student data or secrets recorded (the course UUID and DRS ids are not personal). Strengths recorded
+  fairly: the safety policy, safety-security case and matrix state limits (licence, demo is not safety, Tesla closed details
+  unknown, simulator is not silicon). Unrecorded in the corner: modules count five (school-context.md:11) against 15 modules
+  in the course README; sources.yaml lists M1-M5 for every entry. Core candidates not promoted (K12 needs falsifiability fields):
+  see document rests_on. Document records not edited by the verifier; document-b48-embedded-labs-readme.yaml line 64 repeats
+  ''five modules'' and f-b48lb-* rests_on must drop failed ids if present. Failure reasons are in verification.notes of each
+  failed finding.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b48-embedded-*.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b48-embedded-*.yaml
+  sha256: n/a

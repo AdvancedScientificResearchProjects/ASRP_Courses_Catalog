@@ -1,0 +1,1494 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-bb2-status-draft
+  claim_en: 'The module and both of its lessons are marked draft (status: draft in module.yaml and both lesson.yaml; Status:
+    draft in each lesson text), and each is marked active.'
+  claim_ru: 'Модуль и оба его урока помечены как черновик (status: draft в module.yaml и обоих lesson.yaml; Status: draft
+    в тексте каждого урока), и все помечены active.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:4
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-structure
+  claim_en: 'Module 2 is Biomechanics and technique with two lessons: Basic movements (squat, pull, press, row, pelvic pattern)
+    and Errors and correction of technique (video review, compensations, cueing).'
+  claim_ru: 'Модуль 2 — «Биомеханика и техника» из двух уроков: «Базовые движения» (присед, тяга, жим, тяга к себе, тазовый
+    паттерн) и «Ошибки и коррекция техники» (видео-разбор, компенсации, cueing).'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/README.md:5
+    quote: Присед, тяга, жим, тяга к себе, тазовый паттерн
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/README.md:6
+    quote: Видео-разбор, компенсации, cueing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-module-goal
+  claim_en: The module's stated goal is to analyse the basic movements through joints, range of motion, trunk control, path,
+    stability and the feeling of the target muscle.
+  claim_ru: Заявленная цель модуля — разобрать основные движения через суставы, амплитуду, контроль корпуса, траекторию, устойчивость
+    и ощущение целевой мышцы.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/content.md:3
+    quote: Модуль разбирает основные движения через суставы, амплитуду, контроль корпуса,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-remote-id-empty
+  claim_en: The remote_id field is empty in module.yaml and in both lesson.yaml files, so no platform identifier is recorded
+    for this module or its lessons.
+  claim_ru: Поле remote_id пусто в module.yaml и в обоих lesson.yaml, то есть идентификатор на платформе для модуля и его
+    уроков не записан.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/module.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/lesson.yaml:3
+    quote: 'remote_id:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-patterns-map
+  claim_en: 'Lesson 1 teaches that most training movements decompose into a few patterns: squat, hip hinge, press, pull, hip
+    extension and trunk stabilisation.'
+  claim_ru: 'Урок 1 учит, что большинство тренировочных движений раскладывается на несколько паттернов: присед, наклон от
+    бедра (hip hinge), жим, тяга, разгибание бедра и стабилизация корпуса.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:20
+    quote: 'Большинство тренировочных движений раскладывается на несколько паттернов:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-good-technique-def
+  claim_en: The lesson defines good technique not as a pretty pose but as a load distribution in which the joints move in
+    a comfortable range while the target muscles actually work.
+  claim_ru: Урок определяет хорошую технику не как красивую позу, а как такое распределение нагрузки, при котором суставы
+    движутся в комфортной амплитуде, а целевые мышцы реально работают.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:34
+    quote: Хорошая техника — это не «красивая поза», а такое распределение нагрузки, при котором суставы движутся в комфортной
+      амплитуде, а целевые мышцы реально работают.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-anatomy-varies
+  claim_en: The lesson says individual anatomy (thigh length, ankle mobility, pelvis width) changes how a movement looks,
+    so squat depth or stance width differ between people and that is normal.
+  claim_ru: Урок говорит, что индивидуальная анатомия (длина бедра, подвижность голеностопа, ширина таза) меняет внешний вид
+    движения, поэтому глубина приседа или ширина стойки у разных людей разные, и это нормально.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:36
+    quote: Индивидуальная анатомия (длина бедра, подвижность голеностопа, ширина
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-static-stretch-effect
+  claim_en: The lesson states, citing REF-009, that long static stretching immediately before a strength set can temporarily
+    reduce force and power, whereas dynamic warm-up in working range usually does not.
+  claim_ru: Урок утверждает со ссылкой на REF-009, что длительное статическое растягивание непосредственно перед силовым подходом
+    может временно снижать проявление силы и мощности, а динамическая разминка в рабочей амплитуде обычно к этому не ведёт.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:41
+    quote: Длительное статическое растягивание непосредственно перед силовым подходом может временно снижать проявление силы
+      и мощности
+    relation: supports
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:43
+    quote: к таким потерям обычно не ведёт (REF-009)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison of strength after static stretching versus dynamic warm-up showing no difference
+    would count against it.
+  falsifiable_by_ru: Контролируемое сравнение силы после статической растяжки и динамической разминки без различий говорило
+    бы против.
+  alternatives_en:
+  - Effects may depend on stretch duration and context; the register itself warns against universal bans.
+  alternatives_ru:
+  - Эффект может зависеть от длительности и контекста; сам реестр предостерегает от универсальных запретов.
+  assumptions_en:
+  - The lesson reports the review correctly; the work was not opened.
+  assumptions_ru:
+  - Урок верно передаёт обзор; работа не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-stretch-no-ban
+  claim_en: 'The lesson limits its own advice: it says this should not become a hard ban, that stretching is not harmful and
+    simply has its own place (REF-009).'
+  claim_ru: 'Урок сам ограничивает свой совет: это не должно становиться жёстким запретом, растяжка не вредна, просто у неё
+    своё место (REF-009).'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:46
+    quote: При этом не делайте из этого жёсткого запрета — растяжка не «вредна», просто у неё своё место (REF-009).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-video-more-objective
+  claim_en: The lesson teaches filming the movement from the side and front and claims this is more objective than how it
+    feels.
+  claim_ru: Урок учит снимать движение сбоку и спереди и утверждает, что это объективнее ощущений.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:59
+    quote: 3. **Снимите видео сбоку и спереди.** Со стороны вы видите траекторию таза и
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:60
+    quote: спины, спереди — устойчивость и симметрию. Это объективнее ощущений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-four-point-check
+  claim_en: 'The lesson gives a four-point self-check of a movement: path, stability, range of motion and muscle feel, and
+    says to fix one main error per set.'
+  claim_ru: 'Урок даёт самопроверку движения по четырём пунктам: траектория, устойчивость, амплитуда и мышечное чувство, и
+    советует чинить по одной главной ошибке за подход.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:61
+    quote: 4. **Оцените по четырём пунктам:** траектория (плавная, без рывков),
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:64
+    quote: 5. **Чините по одному.** Не пытайтесь исправить всё сразу — выберите одну
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-technique-before-load
+  claim_en: 'The lesson teaches progression from technique to load: first a clean pattern in full comfortable range, then
+    repetitions, then small weight steps, while checking that technique does not fall apart.'
+  claim_ru: 'Урок учит двигаться от техники к нагрузке: сначала чистый паттерн в полной комфортной амплитуде, затем повторения,
+    затем небольшие шаги по весу, следя, чтобы техника не разваливалась.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:67
+    quote: '**Прогрессия.** Двигайтесь от техники к нагрузке, а не наоборот. Сначала —'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-not-massive
+  claim_en: Lesson 1 states that basic movements with weight do not make a woman's body massive.
+  claim_ru: Урок 1 утверждает, что базовые движения с весом не делают женское тело массивным.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no study or number is given.
+  scope_ru: Аудитория — женщины; исследование или число не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:14
+    quote: 'Важно сразу снять частый страх: базовые движения с весом не делают женское тело'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:15
+    quote: «массивным». Они учат тело управлять нагрузкой, делают его сильнее, ровнее и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-benefit-claim
+  claim_en: Lesson 1 claims weighted basic movements teach the body to manage load and make it stronger, more even and more
+    enduring, and says this is about control and shape.
+  claim_ru: Урок 1 утверждает, что базовые движения с весом учат тело управлять нагрузкой и делают его сильнее, ровнее и выносливее,
+    и говорит, что это про контроль и форму.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:15
+    quote: «массивным». Они учат тело управлять нагрузкой, делают его сильнее, ровнее и
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:16
+    quote: выносливее. Это про контроль и форму, а не про «перекачаться».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-not-medical
+  claim_en: The lesson states that the course teaches technique and is not a medical, physiotherapy or rehabilitation service.
+  claim_ru: Урок заявляет, что курс обучает технике и не является медицинской, физиотерапевтической или реабилитационной услугой.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:75
+    quote: Этот курс — обучение технике, а не медицинская, физиотерапевтическая или
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-stop-rules
+  claim_en: 'The lesson lists stop conditions: sharp pain, numbness or loss of control; chest pain, severe breathlessness,
+    dizziness or near-fainting; pain that grows from set to set; an injury or limitation that changes technique.'
+  claim_ru: 'Урок перечисляет условия остановки: резкая боль, онемение или потеря контроля; боль в груди, сильная одышка,
+    головокружение, предобморочное состояние; боль, нарастающая от подхода к подходу; травма или ограничение, меняющие технику.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:80
+    quote: '- резкая боль, онемение, потеря контроля над движением;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:81
+    quote: '- боль в груди, сильная одышка, головокружение, предобморочное состояние;'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:82
+    quote: '- боль, которая усиливается от подхода к подходу;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-referral
+  claim_en: The lesson tells readers with chronic pain, injuries, pregnancy or cardiovascular, endocrine or other clinical
+    conditions to agree training with a specialist, and points to the SAFETY material for detailed limits.
+  claim_ru: Урок велит читательницам с хронической болью, травмами, беременностью, сердечно-сосудистыми, эндокринными или
+    иными клиническими состояниями согласовать тренировки со специалистом и отсылает к материалу SAFETY за подробными границами.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:86
+    quote: тренируйтесь через острую боль. При хронической боли, травмах, беременности,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:88
+    quote: тренировки со специалистом. Подробные границы — в материале
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l1-outcome
+  claim_en: The lesson's summary says the learner can name the basic movements, understands that their outer form depends
+    on her anatomy and knows how to warm up without losing strength before a set, and calls this the foundation of later technique,
+    load and result.
+  claim_ru: 'Итог урока: читательница умеет назвать базовые движения, понимает, что их внешняя форма зависит от её анатомии,
+    и знает, как разогреться без потери силы перед подходом; это названо фундаментом техники, нагрузки и результата.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:94
+    quote: упражнений, а как на несколько понятных паттернов движения. Вы умеете назвать
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/01-bazovye-dvizheniya/content.md:96
+    quote: знаете, как разогреться без потери силы перед подходом (REF-009). Главное — вы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-error-as-signal
+  claim_en: Lesson 2 treats a technique error as a signal that load, range, coordination or exercise choice does not match
+    current ability, and says almost any error is cured by changing conditions, not by willpower.
+  claim_ru: Урок 2 трактует ошибку техники как сигнал, что нагрузка, амплитуда, координация или выбор упражнения не совпали
+    с текущими возможностями, и говорит, что почти любая ошибка лечится изменением условий, а не силой воли.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:8
+    quote: 'Ошибка техники — это не приговор и не «вы делаете плохо». Это сигнал: нагрузка,'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:12
+    quote: ошибка лечится не силой воли, а изменением условий.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-months-hypertrophy
+  claim_en: Lesson 2 says visible hypertrophy is the result of months of targeted training volume, nutrition and recovery,
+    not a side effect of a few good sets, and cites Schoenfeld, REF-002. The register describes REF-002 as a weekly-volume
+    dose-response meta-analysis, so the cited work bears on the volume part, not on the statement about women.
+  claim_ru: Урок 2 говорит, что заметная гипертрофия — результат месяцев целенаправленного объёма нагрузки, питания и восстановления,
+    а не побочный эффект пары удачных подходов, и ссылается на Schoenfeld, REF-002. Реестр описывает REF-002 как мета-анализ
+    зависимости «доза–ответ» по недельному объёму, так что работа относится к части про объём, а не к утверждению про женщин.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:17
+    quote: Заметная гипертрофия — это результат месяцев целенаправленного объёма нагрузки,
+    relation: supports
+  - source: weekly-volume-muscle-mass-meta
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:19
+    quote: (Schoenfeld, REF-002).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-not-massive
+  claim_en: Lesson 2 states that working with weights will not make the reader massive.
+  claim_ru: Урок 2 утверждает, что работа с весами не сделает читательницу массивной.
+  type: causal
+  polarity: null
+  scope_en: Audience is women; no number or study given for this statement.
+  scope_ru: Аудитория — женщины; для этого утверждения число или исследование не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:16
+    quote: 'Сразу развенчаем частый страх: от работы с весами вы не «станете массивной».'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trainee who lifts weights regularly for the stated period without visible increase in muscle size,
+    or a study of women on such programmes showing typical large gains, would count against it.
+  falsifiable_by_ru: Тренирующиеся с весами в указанный срок без заметного роста мышечного объёма, либо исследование женщин
+    на таких программах с типичным крупным приростом, говорили бы против.
+  alternatives_en:
+  - Individual response varies widely (genetics, drug use, starting level); 'massive' is undefined.
+  alternatives_ru:
+  - Индивидуальный ответ сильно различается (генетика, препараты, стартовый уровень); «массивная» не определено.
+  assumptions_en:
+  - '''Massive'' means beyond what the reader wants; the reader follows moderate programmes.'
+  assumptions_ru:
+  - «Массивная» значит больше, чем хочет читательница; она следует умеренным программам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-acsm-technique-first
+  claim_en: Lesson 2 states, citing ACSM REF-001, that progression models for healthy adults first teach the movement pattern
+    and only then raise load gradually.
+  claim_ru: Урок 2 утверждает со ссылкой на ACSM, REF-001, что модели прогрессии для здоровых взрослых сначала осваивают паттерн
+    движения и лишь затем постепенно повышают нагрузку.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:24
+    quote: 'Принцип номер один доказательной практики: начинать с техники, а не с'
+    relation: supports
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:26
+    quote: сначала осваивается паттерн движения, и только потом постепенно растёт нагрузка
+    relation: supports
+  - source: acsm-progression-models
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:27
+    quote: (ACSM, REF-001).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-premature-weight
+  claim_en: Added after the ACSM citation, the lesson concludes that most technique errors are not weak muscles but premature
+    weight; this inference is the lesson's own.
+  claim_ru: После ссылки на ACSM урок делает вывод, что большинство ошибок техники — это не слабые мышцы, а преждевременный
+    вес; этот вывод принадлежит самому уроку.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:27
+    quote: (ACSM, REF-001). Поэтому большинство «ошибок» — это не слабые мышцы, а
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-rep-ranges
+  claim_en: The lesson states, citing REF-003, that both lighter and heavier rep ranges can work for hypertrophy, but only
+    with controlled technique and sufficient closeness to failure.
+  claim_ru: Урок утверждает со ссылкой на REF-003, что для гипертрофии могут работать и более лёгкие, и более тяжёлые диапазоны
+    повторений, но только при контроле техники и достаточной близости к отказу.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: low-vs-high-load-meta
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:31
+    quote: гипертрофии могут работать разные диапазоны повторений — и более лёгкие, и более
+    relation: supports
+  - source: low-vs-high-load-meta
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:32
+    quote: тяжёлые — но только при контроле техники и достаточной близости к отказу
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-leak-mechanism
+  claim_en: The lesson claims that when form breaks, load leaks to joints and compensating muscles and the set stops serving
+    the goal even if the bar went up.
+  claim_ru: Урок утверждает, что при разрушении формы нагрузка утекает в суставы и компенсаторные мышцы, и подход перестаёт
+    решать задачу, даже если штанга поднялась.
+  type: mechanism
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:33
+    quote: (REF-003). Если форма разрушается, нагрузка «утекает» в суставы и компенсаторные
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-warmup-cite
+  claim_en: The lesson says warm-up and preparation reduce the chance of technique breaking down in the first working sets
+    and cites REF-009; the register describes REF-009 as a review of the acute effect of stretching on performance, so whether
+    it covers technique breakdown is not shown here.
+  claim_ru: Урок говорит, что разминка и подготовка снижают вероятность срыва техники в первых рабочих подходах, и ссылается
+    на REF-009; реестр описывает REF-009 как обзор острого влияния растяжки на результат, поэтому здесь не показано, что он
+    охватывает срыв техники.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:36
+    quote: 'Третий принцип: разминка и подготовка снижают вероятность срыва техники в первых'
+    relation: supports
+  - source: stretching-acute-effects-review
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:37
+    quote: рабочих подходах (REF-009).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-error-categories
+  claim_en: 'The lesson classifies technique errors into five categories: range, path, stabilisation, tempo and brain-muscle
+    connection.'
+  claim_ru: 'Урок делит ошибки техники на пять категорий: амплитудные, траекторные, стабилизационные, темповые и связь «мозг–мышца».'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:42
+    quote: '- **Амплитудные** — слишком короткая или, наоборот, неконтролируемая амплитуда.'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:47
+    quote: '- **Связь «мозг–мышца»** — вы делаете движение, но не чувствуете целевую мышцу.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-cues
+  claim_en: The lesson teaches fixing one error at a time by reducing load and adding one short cue, for example pushing the
+    knees out when they cave in, or slowing the lowering to 3 seconds with a pause when the muscle is not felt.
+  claim_ru: 'Урок учит исправлять по одной ошибке: снизить вес и добавить один короткий cue, например толкать колени наружу
+    при завале внутрь или замедлить опускание до 3 секунд с паузой, если мышца не чувствуется.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:56
+    quote: '3. **Добавьте один cue** — короткую подсказку под конкретную ошибку:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:59
+    quote: '- не чувствуете мышцу → замедлите опускание до 3 секунд и сделайте паузу.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-two-weeks
+  claim_en: The lesson teaches working 1-2 weeks at a clean weight with the new cue until the movement is automatic, then
+    adding load in small steps only while technique holds; no source is given for the duration.
+  claim_ru: Урок учит 1–2 недели работать на чистом весе с новым cue, пока движение не станет автоматическим, затем добавлять
+    нагрузку маленькими шагами, пока техника держится; источник срока не указан.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:64
+    quote: 'Прогрессия: 1–2 недели работайте на «чистом» весе с новым cue, пока движение не'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-not-medical
+  claim_en: The lesson states that the course does not replace a doctor, physiotherapist or rehabilitation, and lists stop
+    conditions, adding that working through pain for the sake of technique is a risk of injury, not heroism.
+  claim_ru: Урок заявляет, что курс не заменяет врача, физиотерапевта или реабилитацию, перечисляет условия остановки и добавляет,
+    что «дорабатывать через боль» ради техники — риск травмы, а не геройство.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:71
+    quote: Этот курс — про обучение и построение тренировки, он не заменяет врача,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:78
+    quote: Не «дорабатывайте через боль» ради коррекции техники — это не геройство, а риск
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-referral
+  claim_en: The lesson tells readers with injury, chronic pain, pregnancy or cardiovascular, endocrine or other clinical conditions
+    to agree loads with a specialist and points to the SAFETY material.
+  claim_ru: Урок велит читательницам с травмой, хронической болью, беременностью, сердечно-сосудистыми, эндокринными или иными
+    клиническими состояниями согласовать нагрузки со специалистом и отсылает к материалу SAFETY.
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:79
+    quote: травмы. Если есть травма, хроническая боль, беременность, сердечно-сосудистые,
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:80
+    quote: эндокринные или иные клинические состояния — согласуйте нагрузки со специалистом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40
+- id: f-bb2-l2-injury-free-claim
+  claim_en: The lesson's summary calls the sequence 'clean movement first, then weight' safe progression without injuries
+    and says each exercise will then work for the reader's result; the same lesson elsewhere names injury risk, and no source
+    supports the absolute wording.
+  claim_ru: Итог урока называет последовательность «сначала чистое движение, потом вес» безопасной прогрессией без травм и
+    говорит, что тогда каждое упражнение работает на результат; тот же урок в другом месте называет риск травмы, а абсолютная
+    формулировка источником не подкреплена.
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:88
+    quote: 'тогда, когда техника это позволяет. Это и есть безопасная прогрессия без травм:'
+    relation: supports
+  - source: self
+    locator: courses/body-building/modules/02-biomekhanika-i-tekhnika/lessons/02-oshibki-i-korrektsiya-tekhniki/content.md:89
+    quote: сначала чистое движение, потом вес. Так каждое упражнение начинает работать на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case where the stated practice does not give the stated effect.
+  falsifiable_by_ru: Наблюдаемый случай, когда названная практика не даёт названного эффекта.
+  alternatives_en:
+  - Other factors (sleep, load, prior training) may produce the same result.
+  alternatives_ru:
+  - Тот же результат могут давать другие факторы (сон, нагрузка, прежняя подготовка).
+  assumptions_en:
+  - Reader is a healthy adult following the lesson as written.
+  assumptions_ru:
+  - Читательница — здоровый взрослый, следующий уроку как написано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b40
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b40

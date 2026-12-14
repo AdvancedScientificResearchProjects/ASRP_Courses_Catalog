@@ -1,0 +1,56 @@
+run_id: run-courses-hub-ver-b23
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/labs (LAB-03 to LAB-16)
+  findings_checked: 50
+  passed: 47
+  failed: 3
+  failed_ids:
+  - f-uaplab-l08-pais-claims
+  - f-uaplab-all-structure
+  - f-uaplab-all-generic-literature
+  promoted_core: 0
+notes: 'All 73 quotes stand at their locators (quote_check.py: 50 findings, 0 errors) and each was read in context in the
+  lab files; lab sections for LAB-03 to LAB-16 were read in full. 47 passed; own-text findings that passed set to proven =
+  the document says this (no external check); study-text findings stay stated. Core candidates are listed in rests_on and
+  not promoted (K12 needs falsifiability fields); f-uaplab-all-structure is in the document rests_on and failed: the document
+  record should drop it or replace it with a narrower finding (record left unchanged, semantic pending, for the assembler).
+  Even-handed reading: the labs state source values as reported or claimed, rank speculative explanations last, bar hazardous
+  hardware (high voltage, high-power RF, plasma, cryogens, radioactive material) without approval, and state no effect on
+  health or abilities (LAB-09 and LAB-10 explicitly exclude biological or human-subject claims); the labs also name no results
+  of their own and cite almost no opened source, which the writer recorded. Weak-quote notes on passed findings (claim true
+  to the text, quote covers only part): f-uaplab-l03-goal (quote ends mid-sentence, the parameter list is in lines 35-38),
+  f-uaplab-l10-goal (identifier RU2003110067A is printed at lines 9 and 28, not in the quoted line), f-uaplab-l10-separate-claims
+  (evidence 1 is credited to the Chernobrov archive, but line 33 names patent, conference paper and media claim, not the archive),
+  f-uaplab-l11-speculation (the material-test clause is line 37). Document links_research targets exist in the research catalog
+  (p-archives-record-not-validate, p-no-validation, f-dubna-element115-refs-no-antigravity-observed); same_topic is the right
+  weak strength. Sources: no DOI or id was guessed; Musha 2008 and the patent numbers are printed in the labs; the Honda 1996
+  and archive sources are unresolved as recorded. No personal data, prices or student data found in the three parts or the
+  labs read; public figures named in the labs (Kozyrev, Chernobrov, Lazar, Pais, Dean, Wallace, Shawyer, Laithwaite, Musha)
+  appear only as claim or patent labels, and LAB-16 itself forbids person dossiers. The checker prints K3 errors for source
+  self in the unassembled findings of this corner; not caused by this verification. Failed reasons — f-uaplab-l08-pais-claims:
+  The claim calls both numbers "patent applications". LAB-08 prints only the numbers (US20190295733A1, US20190348597A1) and
+  the words "Plasma compression fusion device" and "Piezoelectric room-temperature superconductor claim"; the word "application"
+  or the filing status is not in the lab. It is the writer''s inference from the A1 kind code. Status of such documents (application
+  vs granted) is a patent-law point and must not be stated beyond the text. The rest of the claim (two Pais documents as the
+  sources) is right. The source titles in the sources part repeat "application". f-uaplab-all-structure: Overreach: "Every
+  lab in this batch has the same shape" with sections Source Anchors, required plots and an output list. LAB-03 has none of
+  Source Anchors, Required plots or Output (its sections are Source Basis, Extracted Parameters, three work packages, Report
+  Template, Pass/Fail Criteria). The three quotes are all from LAB-04 and show only one lab. Also not every Source Anchors
+  table names patents or articles (LAB-09 lists Kozyrev selected works and timing reports, LAB-15 lists method workflows).
+  The true narrower statement is that LAB-04 to LAB-16 share goal, source anchors, work package, plots, safety boundary and
+  output headings. f-uaplab-all-generic-literature: "Each lab also cites generic reference classes" is not shown: the three
+  quotes come from LAB-07, LAB-13 and LAB-15 only; LAB-03 and LAB-16 have no such row, and the claim list ("nuclear-data")
+  is not quoted. Correct for the labs quoted, wrong for "each". The same kind of unnamed references does appear in most of
+  LAB-04 to LAB-15.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b23-uap-labs-03-16.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b23-uap-labs-03-16.yaml
+  sha256: n/a

@@ -1,0 +1,1237 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-me56-pass-scope
+  claim_en: The passport describes a course repository for the Arcanum12th platform called 'Fundamentals of Microelectronics
+    and Digital Logic', with 5 modules and 10 lessons.
+  claim_ru: Паспорт описывает репозиторий курса для платформы Arcanum12th «Основы микроэлектроники и цифровой логики» из 5
+    модулей и 10 уроков.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:9
+    quote: 'A course repository for the Arcanum12th platform: 5 modules, 10 lessons'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-goal
+  claim_en: 'The stated goal of the course: to lead from safe work with a breadboard and measuring instruments to basic components,
+    digital logic, timers, communication interfaces, debugging and the final mini-project.'
+  claim_ru: 'Заявленная цель курса: провести от безопасной работы с макетной платой и измерительными приборами к базовым компонентам,
+    цифровой логике, таймерам, интерфейсам связи, отладке и финальному мини-проекту.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-archive-readme-me56-pass
+    locator: courses/microelectronics/README.md:24
+    quote: it leads from safe work with a breadboard and measuring instruments to basic components, digital logic, timers,
+      communication interfaces, debugging and the final mini-project
+    relation: supports
+  - source: microelectronics-archive-readme-me56-pass
+    locator: courses/microelectronics/README.md:149
+    quote: The course leads from safe work with a breadboard and measuring instruments to basic components
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-description
+  claim_en: course.yaml describes the subject (in Russian) as digital logic, CMOS, timing, memory, interfaces, measurements
+    and the link between microelectronics and embedded systems; the lesson map is narrower (for memory only the RS flip-flop).
+  claim_ru: course.yaml описывает предмет (по-русски) как цифровую логику, CMOS, timing, память, интерфейсы, измерения и связь
+    микроэлектроники с embedded systems; карта уроков уже (из памяти только RS-триггер).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/course.yaml:6
+    quote: Курс по цифровой логике, CMOS, timing, памяти, интерфейсам, измерениям и связи микроэлектроники с embedded systems.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:84
+    quote: RS flip-flop and memory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Verifier: the first half is true (course.yaml:6 names digital logic, CMOS, timing, memory, interfaces, measurements,
+      embedded link). The second half, that the lesson map is ''narrower'' and covers memory ''only the RS flip-flop'', is
+      the writer''s comparison; README.md:84 gives the lesson title ''RS flip-flop and memory'' and a description (feedback,
+      latch, state), and no text says memory is limited to the flip-flop or that the map is narrower. Claim says more than
+      the text; stays open.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-draft-status
+  claim_en: course.yaml marks the course status as draft and active; every module.yaml and lesson.yaml was checked by the
+    writer to carry the same draft status (15 of 15), yet the passport itself never says the course is a draft.
+  claim_ru: course.yaml помечает курс как черновик (draft) и активный; писатель проверил, что и все module.yaml и lesson.yaml
+    имеют статус draft (15 из 15), но сам паспорт нигде не говорит, что курс — черновик.
+  type: observation
+  polarity: positive
+  scope_en: Writer counted status lines in the 15 yaml files of modules/ and course.yaml outside the quoted batch; only course.yaml
+    is quoted.
+  scope_ru: Писатель посчитал строки статуса в 15 yaml-файлах modules/ вне процитированной партии; цитируется только course.yaml.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/course.yaml:10
+    quote: 'active: true'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-unpublished
+  claim_en: 'Publication state: remote_id is empty in course.yaml and in all 15 module and lesson yaml files, so nothing is
+    published from this repository yet.'
+  claim_ru: 'Состояние публикации: remote_id пуст в course.yaml и во всех 15 файлах module и lesson, то есть из этого репозитория
+    пока ничего не опубликовано.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:26
+    quote: so nothing is published from this repository yet
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:53
+    quote: nothing is published from this repository yet
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-structure-counts
+  claim_en: 'Structure counts: 5 modules, 10 lessons, 10 references in the course reference list, and a deep-research source
+    catalogue that declares 32 sources.'
+  claim_ru: 'Счётчики структуры: 5 модулей, 10 уроков, 10 ссылок в списке литературы курса и каталог источников deep-research,
+    декларирующий 32 источника.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:25
+    quote: 5 modules, 10 lessons, 10 references in `knowledge/research/microelectronics-references.tsv`
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:54
+    quote: '`knowledge/deep-research/sources.yaml` declares `source_count: 32`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-modules
+  claim_en: 'The five modules in order: Introduction and tools; Components and signals; Digital logic; Timers and interfaces;
+    Debugging and project; two lessons each.'
+  claim_ru: 'Пять модулей по порядку: Введение и инструменты; Компоненты и сигналы; Цифровая логика; Таймеры и интерфейсы;
+    Отладка и проект; по два урока в каждом.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:69
+    quote: '| 1 | Introduction and tools |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:70
+    quote: '| 2 | Components and signals |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:71
+    quote: '| 3 | Digital logic |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:72
+    quote: '| 4 | Timers and interfaces |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:73
+    quote: '| 5 | Debugging and project |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-lessons
+  claim_en: 'The ten lessons: what microelectronics is; breadboard and measurements; resistors, capacitors, diodes; transistors
+    and switches; bits, bytes and signal levels; RS flip-flop and memory; NE555 and oscillators; I2C and protocols; logic
+    analyzer; final project.'
+  claim_ru: 'Десять уроков: что такое микроэлектроника; макетная плата и измерения; резисторы, конденсаторы, диоды; транзисторы
+    и ключи; биты, байты и уровни сигнала; RS-триггер и память; NE555 и генераторы; I2C и протоколы; логический анализатор;
+    финальный проект.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:79
+    quote: '| 1.1 | What microelectronics is |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:80
+    quote: '| 1.2 | Breadboard and measurements |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:81
+    quote: '| 2.1 | Resistors, capacitors, diodes |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:82
+    quote: '| 2.2 | Transistors and switches |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:83
+    quote: '| 3.1 | Bits, bytes and signal levels |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:84
+    quote: '| 3.2 | RS flip-flop and memory |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:85
+    quote: '| 4.1 | NE555 and oscillators |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:86
+    quote: '| 4.2 | I2C and communication protocols |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:87
+    quote: '| 5.1 | Logic analyzer |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:88
+    quote: '| 5.2 | Final project |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-final-project
+  claim_en: The final lesson is described as a mini-project with power, signal, interface and a debug log; the passport gives
+    no result or learning-outcome claim for it.
+  claim_ru: Последний урок описан как мини-проект с питанием, сигналом, интерфейсом и журналом отладки; паспорт не даёт утверждений
+    о результатах или образовательных итогах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:88
+    quote: A mini-project with power, signal, interface and a debug log.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-language
+  claim_en: The lesson text is Russian with English terms (default_language ru); English pages of the showcase are translations,
+    marked as such.
+  claim_ru: Текст уроков русский с английскими терминами (default_language ru); английские страницы витрины — переводы, помеченные
+    как переводы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:27
+    quote: 'The lesson text is Russian with English terms (`default_language: ru`)'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/arcanum.yaml:3
+    quote: 'default_language: ru'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-private
+  claim_en: The repository is private on GitHub (checked 2026-11-20 by the passport author).
+  claim_ru: Репозиторий приватный на GitHub (проверено 2026-11-20 автором паспорта).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:13
+    quote: '`microelectronics-course` | PRIVATE'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:19
+    quote: This repository is **private on GitHub** (checked 2026-11-20).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-not-stated
+  claim_en: The passport says the repository does not state audience, level, prerequisites, individual lesson authors or an
+    evidence class; the level and math level are listed as open questions.
+  claim_ru: Паспорт говорит, что репозиторий не указывает аудиторию, уровень, предварительные требования, авторов отдельных
+    уроков и класс доказательности; уровень и уровень математики записаны как открытые вопросы.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:30
+    quote: '**Not stated by the repository.** Audience, level, prerequisites, individual lesson authors.'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:55
+    quote: '| Audience | The repository does not state it |'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:59
+    quote: The repository does not state a class
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-evidence-position
+  claim_en: The passport says the course states its own boundary (only low-voltage breadboard circuits, with safety rules),
+    prefers academic, official, standards and vendor documentation, and names no evidence class.
+  claim_ru: Паспорт говорит, что курс сам обозначает границу (только низковольтные схемы на макетной плате, с правилами безопасности),
+    предпочитает академические, официальные, стандартные и вендорские документы и не называет класс доказательности.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:28
+    quote: 'The course states its own boundary: only low-voltage breadboard circuits, with safety rules'
+    relation: supports
+  - source: microelectronics-deep-research-readme-me56-pass
+    locator: courses/microelectronics/README.md:28
+    quote: its source policy prefers academic, official, standards and vendor documentation. The repository names no evidence
+      class.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-boundary-lowvoltage
+  claim_en: 'The course boundary: the basic course works only with low-voltage circuits on a breadboard (passport quotes the
+    Russian safety file in translation).'
+  claim_ru: 'Граница курса: базовый курс работает только с низковольтными схемами на макетной плате (паспорт цитирует русский
+    файл безопасности в переводе).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:96
+    quote: The basic course works only with low-voltage circuits on a breadboard.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-source-policy
+  claim_en: 'Source policy: academic, official, standards and vendor documentation for technical claims; industry and media
+    sources only for context (supply chain, chiplets, EUV, fab investment, packaging) and marked industry_secondary or media_secondary.'
+  claim_ru: 'Политика источников: академические, официальные, стандартные и вендорские документы для технических утверждений;
+    отраслевые и медийные источники только для контекста (цепочки поставок, чиплеты, EUV, инвестиции в фабрики, упаковка)
+    и помечены industry_secondary или media_secondary.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-readme-me56-pass
+    locator: courses/microelectronics/README.md:102
+    quote: Use academic, official, standards, and vendor documentation for technical
+    relation: supports
+  - source: microelectronics-deep-research-readme-me56-pass
+    locator: courses/microelectronics/README.md:103
+    quote: claims. Use industry/media sources only for context such as supply chain,
+    relation: supports
+  - source: microelectronics-deep-research-readme-me56-pass
+    locator: courses/microelectronics/README.md:105
+    quote: '`industry_secondary` or `media_secondary` in `sources.yaml`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-reference-registry
+  claim_en: The reference list has 10 entries (2 book, 2 datasheet, 2 paper, 2 standard, 1 app-note, 1 docs), each with a
+    caution column.
+  claim_ru: В списке литературы 10 записей (2 книги, 2 даташита, 2 статьи, 2 стандарта, 1 app-note, 1 docs), у каждой есть
+    колонка caution.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-references-tsv-me56-pass
+    locator: courses/microelectronics/README.md:111
+    quote: '10 entries, types as the file labels them: 2 book, 2 datasheet, 2 paper, 2 standard, 1 app-note, 1 docs.'
+    relation: supports
+  - source: microelectronics-references-tsv-me56-pass
+    locator: courses/microelectronics/README.md:111
+    quote: Each entry has a `caution` column.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-sources-yaml
+  claim_en: The deep-research catalogue declares source_count 32 and 32 entries listed by type; it asks for summaries only
+    and no long copyrighted excerpts.
+  claim_ru: Каталог deep-research декларирует source_count 32 и содержит 32 записи по типам; он требует только краткие изложения
+    без длинных защищённых авторским правом цитат.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-deep-research-sources-yaml-me56-pass
+    locator: courses/microelectronics/README.md:112
+    quote: 'declares `source_count: 32` (`knowledge/deep-research/sources.yaml:5`); 32 entries listed'
+    relation: supports
+  - source: microelectronics-deep-research-sources-yaml-me56-pass
+    locator: courses/microelectronics/README.md:112
+    quote: '"Summaries only; avoid long copyrighted excerpts."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-open-scope
+  claim_en: 'The course records an open question about its own scope: stay a beginner electronics course with optional deepening
+    boxes, or become a two-level course with an RTL/EDA/manufacturing track.'
+  claim_ru: 'Курс сам записал открытый вопрос о своём объёме: остаться начальным курсом электроники с факультативными врезками
+    или стать двухуровневым курсом с треком RTL/EDA/производство.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-open-questions-me56-pass
+    locator: courses/microelectronics/README.md:114
+    quote: Should the course remain a beginner electronics course with optional deepening boxes, or become a two-level course
+      with an RTL/EDA/manufacturing track?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-no-ranking
+  claim_en: The passport declines to rank the course's claims and says nothing in it is a claim of the showcase itself; it
+    points to the course's own caution fields.
+  claim_ru: Паспорт отказывается ранжировать утверждения курса и говорит, что ничто в нём не является утверждением самой витрины;
+    он отсылает к полям caution самого курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:116
+    quote: This page does not rank the course's claims
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:17
+    quote: Nothing here is a claim of the showcase itself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-safety-rules
+  claim_en: 'Lab rules quoted: no mains voltage; assemble and change circuits only with power off; start with limited supply
+    current; check polarity; no direct power-to-ground short; current-limiting resistors; ESD care for CMOS; check ground
+    and input range before connecting an analyzer or oscilloscope; power off at once on heating, smell, smoke or instability.'
+  claim_ru: 'Цитируемые правила лаборатории: не работать с сетевым напряжением; собирать и менять схему только при выключенном
+    питании; начинать с ограниченного тока источника; проверять полярность; не замыкать питание на землю; токоограничивающие
+    резисторы; защита от ESD для CMOS; проверять землю и диапазон входа перед подключением анализатора или осциллографа; при
+    нагреве, запахе, дыме или нестабильности сразу выключать питание.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:122
+    quote: do not work with mains voltage;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:123
+    quote: assemble and change a circuit only with the power off;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:124
+    quote: start with a limited current of the power source;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:126
+    quote: do not short power directly to ground;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:128
+    quote: take ESD into account for CMOS chips and sensors;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:129
+    quote: do not connect a logic analyzer or an oscilloscope to unknown levels without checking the ground and the input
+      range;
+    relation: supports
+  - source: microelectronics-lab-safety-file-me56-pass
+    locator: courses/microelectronics/README.md:130
+    quote: on heating, smell, smoke or unstable operation, switch the power off at once.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-learner-records
+  claim_en: A showcase note (flagged by the passport as not a quotation from the repository) says student work, lab logs and
+    other learner records must not be committed to the repository.
+  claim_ru: 'Примечание витрины (паспорт помечает его как не цитату из репозитория): работы студентов, лабораторные журналы
+    и другие записи учащихся нельзя коммитить в репозиторий.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:138
+    quote: student work, lab logs and other records of learners must not be committed to this repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-editing-contract
+  claim_en: 'Editing contract: lesson text is edited in content.md; YAML holds structure and IDs; remote_id stays empty until
+    synchronisation or publishing through the CLI; hardware practicals are described through safety.'
+  claim_ru: 'Редакторский контракт: текст урока правится в content.md; YAML хранит структуру и ID; remote_id остаётся пустым
+    до синхронизации или публикации через CLI; практикумы описываются через безопасность.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: microelectronics-archive-readme-me56-pass
+    locator: courses/microelectronics/README.md:195
+    quote: The main lesson text is edited in `modules/<module>/lessons/<lesson>/content.md`.
+    relation: supports
+  - source: microelectronics-archive-readme-me56-pass
+    locator: courses/microelectronics/README.md:197
+    quote: '`remote_id` is left empty until synchronisation or publishing through the CLI.'
+    relation: supports
+  - source: microelectronics-archive-readme-me56-pass
+    locator: courses/microelectronics/README.md:198
+    quote: 'Describe hardware practicals through safety: power off during assembly'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-platform-mode
+  claim_en: arcanum.yaml sets the platform sync mode to non-destructive with content root modules; the passport lists the
+    three CLI commands (status, plan publish, publish apply with a confirm id).
+  claim_ru: arcanum.yaml задаёт режим синхронизации с платформой non-destructive и корень контента modules; паспорт перечисляет
+    три команды CLI (status, plan publish, publish apply с confirm id).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/arcanum.yaml:7
+    quote: 'mode: non-destructive'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/arcanum.yaml:4
+    quote: 'content_root: modules'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:211
+    quote: arcanum12th plan publish --local-structure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-source-layers
+  claim_en: 'Source layers named: modules (published structure), knowledge, a curated source map of school and media materials,
+    a research layer, and three submodules (Arcanum12th documents, ASRP.media documents, the CLI).'
+  claim_ru: 'Названные слои источников: modules (опубликованная структура), knowledge, курируемая карта материалов школы и
+    медиа, слой research и три субмодуля (документы Arcanum12th, документы ASRP.media, CLI).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:178
+    quote: 'Published course structure: modules and lessons.'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:180
+    quote: Curated map of the school's and ASRP.media materials.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:182
+    quote: '`knowledge/arcanum12th-documents/` | Submodule with Arcanum12th documents.'
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:183
+    quote: '`knowledge/asrp.media-documents/` | Submodule with ASRP.media materials.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56
+- id: f-me56-pass-no-loss
+  claim_en: 'No-loss claim: the previous README is kept byte-identical in archive/, all other files are unchanged, and a script
+    compares sha256 of every file with a git tag.'
+  claim_ru: 'Утверждение о без потерь: прежний README сохранён побайтно в archive/, остальные файлы не изменены, а скрипт
+    сверяет sha256 каждого файла с git-тегом.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/microelectronics/README.md:219
+    quote: The previous README is kept byte-identical in
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/README.md:219
+    quote: compares sha256 of every file against the git tag `pre-showcase-2026-11`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b56
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b56

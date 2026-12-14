@@ -1,0 +1,707 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b62-rtosev-no-verdict
+  claim_en: The evidence page says it quotes repository files and passes no verdict of its own, and that the repository does
+    not name an evidence class for the course.
+  claim_ru: Страница доказательности говорит, что цитирует файлы репозитория и собственного вердикта не выносит, а класс доказательности
+    курса репозиторий не называет.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:11
+    quote: The showcase quotes the repository files and passes no verdict of its own.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:33
+    quote: The repository does not name an evidence class for the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-guard-deadline
+  claim_en: 'Editorial guardrail: do not write ''an RTOS guarantees the deadline'' without workload, config and evidence.'
+  claim_ru: 'Редакторская защита: не писать «RTOS гарантирует дедлайн» без нагрузки, конфигурации и доказательств.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:39
+    quote: '- Do not write "an RTOS guarantees the deadline" without workload, config and evidence.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-guard-inheritance
+  claim_en: 'Editorial guardrail: do not write that priority inheritance solves all priority inversion; it reduces one failure
+    mode, while deadlocks, long critical sections and wrong lock ordering remain.'
+  claim_ru: 'Редакторская защита: не писать, что наследование приоритета решает все проблемы инверсии; оно снижает один режим
+    отказа, а взаимные блокировки, длинные критические секции и неверный порядок захвата остаются.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:40
+    quote: '- Do not write "priority inheritance solves all priority inversion issues": it reduces one specific failure mode,
+      but deadlocks, long critical sections and wrong lock ordering remain.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-guard-static
+  claim_en: 'Editorial guardrails also forbid ''static allocation is always better'' and ''Zephyr/FreeRTOS/RTEMS is faster'':
+    the lessons must name the risk removed, the tradeoffs added, and compare specific configurations and workloads.'
+  claim_ru: 'Редакторские защиты также запрещают «статическое выделение всегда лучше» и «Zephyr/FreeRTOS/RTEMS быстрее»: нужно
+    называть снимаемый риск, добавляемые компромиссы и сравнивать конкретные конфигурации и нагрузки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:41
+    quote: '- Do not write "static allocation is always better": it is more correct to explain which risk it removes and which
+      tradeoffs it adds.'
+    relation: supports
+  - source: rtos-research-brief
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:42
+    quote: '- Do not write "Zephyr/FreeRTOS/RTEMS is faster": specific configurations, platforms and workloads are compared.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-guard-lab
+  claim_en: 'Editorial guardrail: do not mix an observed lab result with proof; a lab result is evidence for a bounded classroom
+    setup.'
+  claim_ru: 'Редакторская защита: не смешивать наблюдённый лабораторный результат с доказательством; он — свидетельство для
+    ограниченной учебной постановки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rtos-research-brief
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:43
+    quote: '- Do not mix an observed lab result with proof. A lab result is evidence for a bounded classroom setup.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-liu-layland
+  claim_en: The reference list names Liu and Layland's paper as the foundational rate-monotonic scheduling model and cautions
+    that its classical assumptions rarely hold fully in devices.
+  claim_ru: Список литературы называет статью Liu и Layland основой модели rate-monotonic планирования и предупреждает, что
+    её классические допущения редко полностью выполняются в устройствах.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:58
+    quote: '| REF-004 | Liu and Layland | Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment | paper
+      |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-sha-inheritance
+  claim_en: The reference list names a priority-inheritance protocols paper for priority inversion control and cautions that
+    RTOS-specific semantics must be checked.
+  claim_ru: Список литературы называет статью о протоколах наследования приоритета для контроля инверсии приоритетов и предупреждает,
+    что семантику конкретной RTOS надо проверять.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sha-priority-inheritance
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:59
+    quote: '| REF-005 | Sha, Rajkumar, Lehoczky | Priority Inheritance Protocols | paper |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-cautions
+  claim_en: Every entry of the reference list carries a caution; for example, rolling Zephyr docs need version pinning, CMSIS-RTOS2
+    is not implemented the same way by every RTOS, and seL4 is advanced material, not baseline RTOS.
+  claim_ru: У каждой записи списка литературы есть предостережение; например, плавающая документация Zephyr требует фиксации
+    версии, CMSIS-RTOS2 реализован не одинаково во всех RTOS, а seL4 — продвинутый материал, не база по RTOS.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:56
+    quote: Rolling docs need version pinning for lessons.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:57
+    quote: Not every RTOS implements it the same way.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:61
+    quote: Advanced material, not baseline RTOS.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-counts
+  claim_en: The evidence page says the reference list has 8 entries and the deep-research layer lists 25 sources (14 official_docs,
+    4 academic, 4 school, 3 standard).
+  claim_ru: Страница доказательности говорит, что в списке литературы 8 записей, а слой deep-research перечисляет 25 источников
+    (14 official_docs, 4 academic, 4 school, 3 standard).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:51
+    quote: '8 entries (types as the file labels them: 4 official-docs, 2 paper, 1 standard, 1 tool-docs).'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/EVIDENCE.md:64
+    quote: The deep-research layer lists 25 sources
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosev-vendor-docs
+  claim_en: Most listed sources are vendor or project documentation (FreeRTOS, Zephyr, RTEMS, CMSIS-RTOS2, SEGGER SystemView,
+    seL4); four are academic papers and three are standards.
+  claim_ru: Большинство перечисленных источников — документация производителей и проектов (FreeRTOS, Zephyr, RTEMS, CMSIS-RTOS2,
+    SEGGER SystemView, seL4); четыре — научные статьи, три — стандарты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:47
+    quote: '`source_type`: 14 official_docs, 4 academic, 4 school, 3 standard'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two lists: seL4 is in the 8-entry reference list, not in the 25 deep-research sources, and ''vendor
+      or project documentation'' is the claim''s own gloss of the file label official_docs (14 of 25 also include POSIX/academic/school
+      items outside the quote). The quoted line supports only the 14/4/4/3 type counts.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossrc-iec61508
+  claim_en: The deep-research list includes IEC 61508 functional safety as a standard (DR-021).
+  claim_ru: Список deep-research включает функциональную безопасность IEC 61508 как стандарт (DR-021).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iec-61508
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:71
+    quote: '| DR-021 | IEC 61508 Functional Safety | standard |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossrc-wcet
+  claim_en: The deep-research list includes a worst-case execution-time survey of methods and tools (DR-018) and a paper on
+    applying new scheduling theory to static-priority pre-emptive scheduling (DR-019).
+  claim_ru: Список deep-research включает обзор методов и инструментов анализа времени выполнения в худшем случае (DR-018)
+    и статью о применении новой теории планирования к статическим приоритетам с вытеснением (DR-019).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wcet-and-static-priority-papers
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:68
+    quote: '| DR-018 | ''The Worst-Case Execution-Time Problem: Overview of Methods and Survey of Tools'' | academic |'
+    relation: supports
+  - source: wcet-and-static-priority-papers
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:69
+    quote: '| DR-019 | Applying New Scheduling Theory to Static Priority Pre-emptive Scheduling | academic |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossrc-local-missing
+  claim_en: The source map has four rows (RTOS lab notebooks, board support materials, embedded engineering articles, vendor
+    docs and release notes); the page notes that the lab notebooks and board support materials were not found locally.
+  claim_ru: В карте источников четыре строки (лабораторные тетради RTOS, материалы по платам, статьи по embedded-инженерии,
+    документация и релизные заметки производителей); страница отмечает, что тетради и материалы по платам локально не найдены.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:34
+    quote: '4 rows; by layer: media 2, school 2.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:43
+    quote: are not found locally
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossrc-submodules-empty
+  claim_en: In the clone examined, the two knowledge submodule folders (school documents and media documents) are empty.
+  claim_ru: В исследованном клоне две папки субмодулей знаний (документы школы и медиа) пусты.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:30
+    quote: In this clone the two `knowledge/` submodule folders are empty.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtossrc-workflow-not-run
+  claim_en: The sources page gives a CLI publishing workflow and says nothing in the repository shows it has been run, since
+    all remote_id fields are empty.
+  claim_ru: Страница источников приводит порядок публикации через CLI и говорит, что ничто в репозитории не показывает его
+    запуск, так как все remote_id пусты.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/SOURCES.md:91
+    quote: 'Nothing in this repository shows that the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62
+- id: f-b62-rtosfig-none
+  claim_en: The figures page says there are no photographs or data charts; the only scheme is a redrawn module flow, and the
+    other images are generated illustrations or icons.
+  claim_ru: Страница иллюстраций говорит, что фотографий и диаграмм с данными нет; единственная схема — перерисованный поток
+    модулей, остальные изображения — генерируемые иллюстрации и значки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/guide/FIGURES.md:35
+    quote: No photographs or data charts exist, so nothing is withheld and nothing is left unredrawn.
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/guide/FIGURES.md:20
+    quote: 'Navigation icons in `guide/assets/icons/` are generated and carry no content:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b62
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b62

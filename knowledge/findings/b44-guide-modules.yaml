@@ -1,0 +1,338 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44gm-five-modules
+  claim_en: 'The course has five modules: how to think in protocols; boards and field buses; IoT messaging protocols; robotics/industrial
+    data exchange; telemetry and observability.'
+  claim_ru: 'В курсе пять модулей: как мыслить протоколами; платы и полевые шины; протоколы обмена сообщениями IoT; робототехника
+    и промышленный обмен данными; телеметрия и наблюдаемость.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-lesson-yaml
+    locator: courses/communication-protocols/guide/MODULES.md:13
+    quote: '## Module 1. How to think in protocols'
+    relation: supports
+  - source: b44s-lesson-yaml
+    locator: courses/communication-protocols/guide/MODULES.md:33
+    quote: '## Module 2. Boards and field buses'
+    relation: supports
+  - source: b44s-lesson-yaml
+    locator: courses/communication-protocols/guide/MODULES.md:53
+    quote: '## Module 3. IoT messaging protocols'
+    relation: supports
+  - source: b44s-lesson-yaml
+    locator: courses/communication-protocols/guide/MODULES.md:73
+    quote: '## Module 4. Robotics/industrial data exchange'
+    relation: supports
+  - source: b44s-lesson-yaml
+    locator: courses/communication-protocols/guide/MODULES.md:93
+    quote: '## Module 5. Telemetry and observability'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-ten-lessons
+  claim_en: The course has ten lessons (two per module), each with a content.md text file.
+  claim_ru: В курсе десять уроков (по два на модуль), у каждого есть текстовый файл content.md.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:115
+    quote: 'Counted from the `##` headings of the 10 lesson `content.md` files (original headings are Russian; translated
+      here):'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-text-russian
+  claim_en: The lesson text is in Russian; the English guide translates only titles and descriptions.
+  claim_ru: Текст уроков русский; английское руководство переводит только заголовки и описания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:11
+    quote: Lesson text itself is Russian and is not translated here; read it in the linked `content.md`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-lesson-template
+  claim_en: 'All ten lessons share one five-part section pattern: What it is and why, Analysis, Practice, Safety, Summary.'
+  claim_ru: 'Все десять уроков имеют один шаблон из пяти разделов: что это и зачем, анализ, практика, безопасность, итог.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:119
+    quote: '| What it is and why | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:120
+    quote: '| Analysis | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:121
+    quote: '| Practice | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:122
+    quote: '| Safety | 10 |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:123
+    quote: '| Summary | 10 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-uneven-length
+  claim_en: 'Lesson text length is uneven: most lessons run 94-105 lines, while lessons 3.1 (55), 5.1 (42) and 5.2 (56) are
+    about half as long; the guide does not comment on this.'
+  claim_ru: 'Объём уроков неравномерен: большинство 94-105 строк, а уроки 3.1 (55), 5.1 (42) и 5.2 (56) примерно вдвое короче;
+    руководство это не комментирует.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:103
+    quote: '- Text: [`content.md`](../modules/05-telemetry-observability/lessons/01-schema-timestamps-units-i-data-quality/content.md)
+      (42 lines)'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:90
+    quote: '- Text: [`content.md`](../modules/04-robotics-industrial-data/lessons/02-opc-ua-information-model-i-gateways/content.md)
+      (105 lines)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-ref008
+  claim_en: Every one of the ten lessons cites the reference id REF-008; other reference ids (REF-001 to REF-007) appear in
+    only some lessons, and lessons 2.1 and 2.2 cite REF-008 alone. The guide does not say what REF-008 is.
+  claim_ru: Каждый из десяти уроков ссылается на REF-008; остальные идентификаторы (REF-001 ... REF-007) есть лишь в части
+    уроков, а уроки 2.1 и 2.2 ссылаются только на REF-008. Руководство не говорит, что такое REF-008.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:24
+    quote: '- Reference ids cited: REF-003, REF-008'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:44
+    quote: '- Reference ids cited: REF-008'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:111
+    quote: '- Reference ids cited: REF-001, REF-002, REF-007, REF-008'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44gm-no-status
+  claim_en: The page gives structure only (titles, files, reference ids) and says nothing about whether lessons are finished
+    or draft; no result or ability claim appears.
+  claim_ru: Страница даёт только структуру (названия, файлы, идентификаторы ссылок) и ничего не говорит о готовности уроков;
+    утверждений о результатах и способностях нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/MODULES.md:11
+    quote: One section per module, taken from `module.yaml` and `lesson.yaml`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

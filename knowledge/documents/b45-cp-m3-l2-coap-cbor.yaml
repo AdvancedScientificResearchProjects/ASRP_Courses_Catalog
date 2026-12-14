@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-cp-m3l2-coap-cbor
+  path: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'Lesson 3.2: CoAP, CBOR and constrained-device patterns'
+  title_ru: 'Урок 3.2: CoAP, CBOR и паттерны constrained-устройств'
+  genre: course-fragment
+  topic: communication-protocols-course
+  thesis_en: A lesson on the light CoAP/CBOR stack for constrained devices, with a worked 16-byte versus 9-byte example and
+    an explicit warning that security (DTLS/OSCORE) must be planned.
+  thesis_ru: Урок о лёгком стеке CoAP/CBOR для constrained-устройств с разобранным примером 16 против 9 байт и явным предупреждением,
+    что безопасность (DTLS/OSCORE) нужно планировать.
+  rests_on:
+  - finding: f-b45-cp-m3-l2-coap-cbor-goal
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-coap-basics
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-cbor-format
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-size-example
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-security-not-default
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-savings-to-battery
+    relation: hypothesis_source
+  - finding: f-b45-cp-m3-l2-coap-cbor-outcome-claim
+    relation: supports
+  - finding: f-b45-cp-m3-l2-coap-cbor-status-draft
+    relation: supports
+  source_base_en: A lesson of the course, in Russian, written by the course authors as teaching text. It cites the course's
+    own reference list by ID (REF-0xx) for named standards and tools; most technical statements (numbers, rules of thumb,
+    diagnoses) carry no citation and rest on general engineering knowledge. No study, learner data or measured result appears;
+    the practice asks the learner to observe and record and gives no outcome.
+  source_base_ru: Урок курса на русском языке, написанный авторами курса как учебный текст. Для стандартов и инструментов
+    он ссылается на список источников курса по ID (REF-0xx); большая часть технических утверждений (числа, практические правила,
+    диагнозы) без ссылок и опирается на общие инженерные знания. Исследований, данных учеников и измеренных результатов нет;
+    практика просит наблюдать и записывать и результата не даёт.
+  links_internal:
+  - document: courses/communication-protocols/modules/03-iot-messaging/lessons/01-mqtt-topics-qos-retained-messages-i-sessions
+    relation: related
+    note_en: The lesson compares CoAP Observe with an MQTT subscription, but without a broker.
+    note_ru: Урок сравнивает CoAP Observe с подпиской MQTT, но без брокера.
+    evidence: courses/communication-protocols/modules/03-iot-messaging/lessons/02-coap-cbor-i-constrained-device-patterns/content.md:35
+  - document: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power
+    relation: expands
+    note_en: Lesson 1.2 says CBOR saves channel and energy compared with JSON; this lesson gives a worked size example.
+    note_ru: Урок 1.2 говорит, что CBOR экономит канал и энергию по сравнению с JSON; этот урок даёт пример размера.
+    evidence: courses/communication-protocols/modules/01-protocol-thinking/lessons/02-requirements-latency-bandwidth-reliability-power/content.md:32
+  links_research: []
+  links_other_hubs:
+  - target: 'course: communication-protocols'
+    relation: part_of
+    note_en: Lesson of the course; status draft.
+    note_ru: Урок курса; статус draft.
+  open_questions_en:
+  - The battery-life and traffic-cost saving is asserted without measurement.
+  open_questions_ru:
+  - Экономия срока батареи и стоимости трафика утверждается без измерений.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b45

@@ -1,0 +1,119 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b27-uap-m02-l01-sensors
+  path: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/01-eo-ir-radar-ads-b-astronomy-i-pogodnyy-kontekst
+  author_en: null
+  series:
+    id: uap-reverse-engineering-lessons
+    part: 1
+    of: 2
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP Reverse Engineering, Module 02 lesson 01: The Camera Is a Witness: EO/IR, Radar, ADS-B, Astronomy and Weather
+    (content.md and lesson.yaml, grouped as one lesson)'
+  title_ru: 'Курс «Реверс-инжиниринг UAP», модуль 02, урок 01: «Камера как свидетель»: EO/IR, радар, ADS-B, астрономия и погода
+    (content.md и lesson.yaml, сгруппированы в один урок)'
+  genre: course-fragment
+  topic: uap-course
+  thesis_en: A draft lesson teaching that a sensor recording is only what the sensor captured plus its metadata, that range
+    is the master variable (same pixels fit a jogger, a drone or an aircraft), and that ordinary explanations (ADS-B gaps,
+    satellites, planets, weather, parallax, saturation) must be excluded before any anomaly claim; it explicitly refuses to
+    infer origin from a clip.
+  thesis_ru: Черновой урок, учащий, что запись сенсора — это лишь то, что захватил сенсор, плюс метаданные, что дальность
+    — главная переменная (одни и те же пиксели подходят бегуну, дрону или самолёту), и что обычные объяснения (пробелы ADS-B,
+    спутники, планеты, погода, параллакс, насыщение) надо исключить до любого утверждения об аномалии; он прямо отказывается
+    выводить происхождение из клипа.
+  rests_on:
+  - finding: f-uapsens-goal
+    relation: supports
+  - finding: f-uapsens-range-master
+    relation: supports
+  - finding: f-uapsens-frame-no-origin
+    relation: supports
+  - finding: f-uapsens-draft-status
+    relation: qualifies
+  - finding: f-uapsens-nasa-deficit
+    relation: supports
+  - finding: f-uapsens-gofast-parallax
+    relation: supports
+  - finding: f-uapsens-adsb-absence
+    relation: supports
+  - finding: f-uapsens-metadata-spine
+    relation: supports
+  - finding: f-uapsens-calibration
+    relation: supports
+  - finding: f-uapsens-starlink-base-rate
+    relation: qualifies
+  - finding: f-uapsens-code-comment-mismatch
+    relation: qualifies
+  source_base_en: 'Own course teaching plus three named government reports (NASA 2023 panel, DoD 2020 video release, AARO
+    Historical Record Vol. I 2024), each graded A by the course and none opened; ODNI and an AARO Mg-Zn-Bi result are named
+    without references. Physics (angular size, Wien''s law, saturation) is standard and worked in the text; Starlink counts,
+    ADS-B volume and the 40 percent range uncertainty are unsourced. It is even-handed: it records the GOFAST dispute with
+    both readings, lets weather and base rates be wrong too, and states what a positive result would not prove. One numeric
+    slip (code comment values) and a few cross-reference slips are visible. No claim of effects on health or abilities. Marked
+    draft. No price, no student data.'
+  source_base_ru: 'Собственное преподавание курса плюс три названных правительственных отчёта (группа NASA 2023, публикация
+    видео Минобороны 2020, Historical Record Vol. I AARO 2024), каждый оценён курсом как класс A, ни один не открывался; ODNI
+    и результат AARO по Mg-Zn-Bi названы без ссылок. Физика (угловой размер, закон Вина, насыщение) стандартна и разобрана
+    в тексте; числа Starlink, объём ADS-B и неопределённость дальности 40 % — без источников. Урок беспристрастен: фиксирует
+    спор о GOFAST с обоими прочтениями, допускает ошибочность погодных объяснений и базовых частот и говорит, чего не доказывает
+    положительный результат. Видны одна числовая неточность (значения в комментарии кода) и несколько ошибок перекрёстных
+    ссылок. Заявлений о влиянии на здоровье или способности нет. Статус draft. Цен и данных студентов нет.'
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification
+    relation: continues
+    note_en: The lesson's navigation and See also link to lesson 02 on sensor artifacts (content.md:151).
+    note_ru: Навигация и «См. также» ведут к уроку 02 об артефактах сенсоров (content.md:151).
+    evidence: content.md:151
+  - document: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/04-safety-legal-and-export-control
+    relation: cites
+    note_en: Points to M01-L04 for k-anonymity and export limits (content.md:148, 151).
+    note_ru: Отсылает к M01-L04 за k-анонимностью и экспортными ограничениями (content.md:148, 151).
+    evidence: content.md:151
+  - document: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics
+    relation: part_of_series
+    note_en: Lesson 1 of module 02.
+    note_ru: Урок 1 модуля 02.
+    evidence: content.md:2
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-uapsens-frame-no-origin
+    note_en: The sibling UAP study keeps its machine-vision and percipient results descriptive and notes a headline score
+      that held only on a crop; the lesson teaches the same evidence-first caution for sensor clips.
+    note_ru: Родственное исследование UAP держит результаты машинного зрения и перципиентов описательными и отмечает балл,
+      державшийся только на вырезке; урок учит той же осторожности для сенсорных клипов.
+  links_other_hubs:
+  - target: 'course: Embedded Systems Programming'
+    relation: mentions
+    note_en: ADC sampling and sensor metadata as prior knowledge (content.md:15).
+    note_ru: АЦП и метаданные сенсоров как предварительные знания (content.md:15).
+  - target: 'course: Communication Protocols and Telemetry'
+    relation: mentions
+    note_en: ADS-B and IFF as prior knowledge (content.md:15, 151).
+    note_ru: ADS-B и IFF как предварительные знания (content.md:15, 151).
+  - target: 'course: ASRP_UAP_Reverse_Engineering_Course'
+    relation: part_of
+    note_en: The course this lesson belongs to.
+    note_ru: Курс, которому принадлежит урок.
+  open_questions_en:
+  - Do the NASA 2023, AARO Vol. I and DoD 2020 documents say what the lesson attributes to them (deficit, parallax resolution,
+    'video is real')?
+  - Is the GOFAST 'object unidentified' (DoD) compatible with AARO's balloon-like reading as the lesson presents them?
+  - Where do the Starlink figures and report-wave claim come from?
+  - Fix the code comment values (22 and 87 m/s versus 19 and 76 m/s) and the Q3 cross-reference.
+  open_questions_ru:
+  - Говорят ли документы NASA 2023, AARO Vol. I и DoD 2020 то, что им приписывает урок (дефицит, разбор параллакса, «видео
+    реально»)?
+  - Совместимо ли «объект неопознан» (DoD) в GOFAST с шароподобным прочтением AARO, как их подаёт урок?
+  - Откуда числа Starlink и утверждение о волне сообщений?
+  - Исправить значения в комментарии кода (22 и 87 м/с против 19 и 76 м/с) и ссылку на Q3.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b27

@@ -1,0 +1,51 @@
+run_id: vrf-courses-hub-b24
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/labs/article-patent-lab-matrix.md
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/labs/README.md
+  findings_checked: 24
+  passed: 23
+  failed: 1
+  failed_ids:
+  - f-labrm-lab02-06-shawyer
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/lectures (README and lectures 01-08)
+  findings_checked: 30
+  passed: 29
+  failed: 1
+  failed_ids:
+  - f-lec08-lazar-dubna
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules (README, module 01 content, module.yaml, README)
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  promoted_core: 0
+notes: 'All 103 quotes verbatim at their locators (quote_check: no quote errors; the remaining reports are the expected writer-rule flags after proven was set, plus document-record links_internal ids). Each quote read in the source file in context. Passed own-text findings set to proven = the document says this; study-text passes stay stated (names a source, nothing opened). Failures: f-labrm-lab02-06-shawyer merges two README rows (the mode "low-power RF only" and the Lorentz artifact belong to LAB-06; LAB-02 is "low-power metrology" with thermal drift and cable forces), so the claim says more than the cited row; f-lec08-lazar-dubna says "without citing a document" but the lecture header links a Research References file and an Eskridge dossier plan, so the absence claim is too strong (the body text cites none). Weak-evidence notes on passes: f-mod-coursekit-six and f-mod-ocw-eight quote only the last list item/row, the claim (six / eight entries) is true of the lists; f-mod1-draft-status "not yet published" is a mild inference from status draft and empty remote_id; f-lec02-hal5 rests on a navigation link labelled HAL5 Source. Course claims are about method only: no effect on health or abilities, no results, no prices, no student data, no personal data recorded; named people are public authors or patent holders. Patent numbers, Musha 2008 JBIS and the Honda 18 kV / 8 kV figures are the matrix retelling, not checked against patent records or the papers. Core candidates, not promoted (K12 needs falsifiability fields): f-labmx-not-belief, f-labmx-anchor-rule, f-labmx-coverage-rule, f-labmx-tajmar-needs-ref, f-labmx-bahder-needs-ref, f-labmx-holochron-pending, f-labrm-not-a-build-claim, f-labrm-gate-certified, f-lec01-patent-not-proof, f-lec08-no-public-fuel-evidence, f-mod1-purpose, f-mod-two-module-lists. Document records of b24 reference each other (d-b24-uap-lectures-01-08, d-b24-uap-lab-matrix, d-b24-uap-labs-readme); the checker flags them only because the records are not yet assembled into the corner.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b24-uap-lab-matrix.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-labs-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-lectures.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-modules-01.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b24-uap-lab-matrix.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-labs-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-lectures.yaml
+  sha256: n/a
+- path: knowledge/findings/b24-uap-modules-01.yaml
+  sha256: n/a

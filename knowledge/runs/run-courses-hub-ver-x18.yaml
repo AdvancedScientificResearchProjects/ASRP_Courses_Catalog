@@ -1,0 +1,56 @@
+run_id: run-courses-hub-ver-x18
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/07-dvojka-zhezlov-vozduh-veroyatnost (lesson text)
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/07-dvojka-zhezlov-vozduh-veroyatnost/homework
+  findings_checked: 14
+  passed: 14
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/08-dvojka-zhizni-zhivoe-kak-sostoyanie (lesson text)
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-xtl-draft-gaps
+notes: 'Batch x18 (extrasensory course, M8-U7 Two of Wands / Air, its homework, M8-U8 Two of Life). 68 findings, 96 quotes,
+  all verbatim at their locators (own check on the parts files: 0 misses). Each quote read in context in the lesson (RU for
+  U7, EN for U8), the U7 homework and the lesson files. Own-text findings that pass are set to proven = the document says
+  this; no outside check of the ganzfeld, therapeutic-touch or biofield literature. Study-text findings stay stated. Fidelity:
+  the lessons'' frames (author model, not proven science, no medical or predictive guarantees, forbidden wording, physician
+  for any symptom, Life never pointed at a person''s health, somatic layer as attention regulation) and the contested ganzfeld
+  record (null replication, critiques, "the literature is genuinely contested") are recorded as faithfully as the teaching
+  content. No effect, ability or success-rate claim exists in these lessons; the record says so (f-xaw-no-effect-claims,
+  checked by reading the whole lesson). Draft gaps are real (empty exam score fields, empty research entries, placeholder
+  English title "Lecture 8", unfinished lesson-map diagram). No personal data, prices, student data or contract terms in
+  findings, sources or documents (the worked example uses a fictional student, not recorded by name). Source resolutions
+  are probable, taken from the course registry and not opened; fine at this stage. Failed: f-xtl-draft-gaps - the quotes
+  show the placeholder title, the empty Research map entry and the empty Russian score field, but not the claim that the
+  lesson-map diagram is mostly empty lines (it has four content lines and an unfinished node); the finding says more than
+  its evidence, stays open. Accepted with notes: f-xtl-chance-ambiguity (an unexplained gap rather than a strict contradiction).
+  Document records stay semantic pending for the assembler; core candidates not promoted.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/_parts/findings-x18-es-m08-l07-air-wands.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x18-es-m08-l07-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x18-es-m08-l08-two-of-life.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/_parts/findings-x18-es-m08-l07-air-wands.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x18-es-m08-l07-homework.yaml
+  sha256: n/a
+- path: knowledge/_parts/findings-x18-es-m08-l08-two-of-life.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

@@ -1,0 +1,1918 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-censusc-stance-inventory
+  claim_en: The census says it is an inventory of structural conventions, not a critique; the critique is kept in a separate
+    document.
+  claim_ru: Перепись заявляет, что это инвентарь структурных конвенций, а не критика; критика вынесена в отдельный документ.
+  type: epistemic-stance
+  polarity: null
+  scope_en: Framing statement at the top of the document.
+  scope_ru: Рамочное заявление в начале документа.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:5
+    quote: Это инвентарь, не критика.
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:6
+    quote: Критика — в отдельном документе, не повторяется здесь.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-scope-five-courses
+  claim_en: 'The census covers five of the 15 courses: extrasensory, embedded-systems, uap-reverse-engineering, lucid-dreams
+    and tarot; the other ten are not in this document.'
+  claim_ru: 'Перепись охватывает пять из 15 курсов: extrasensory, embedded-systems, uap-reverse-engineering, lucid-dreams
+    и tarot; остальные десять в этом документе не рассматриваются.'
+  type: observation
+  polarity: positive
+  scope_en: Scope only; the scaffold courses are said to be covered by another document.
+  scope_ru: Только охват; курсы-заготовки, по словам документа, разобраны в другом файле.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:5
+    quote: 'Курсы: extrasensory, embedded-systems, uap-reverse-engineering, lucid-dreams, tarot.'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:8
+    quote: Параллельно другой агент пишет docs/census/scaffold-courses.md (курсы-заготовки) — не пересекаемся.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Text never says "15" or "ten others"; section 8 (line 348) also compares the scaffold course ai-agents, so "the
+      other ten are not in this document" overstates. Reword to the five named courses plus ai-agents as baseline.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-date-author
+  claim_en: The census is dated 2026-09-07 and names an AI agent as its author.
+  claim_ru: Перепись датирована 2026-09-07 и называет автором ИИ-агента.
+  type: observation
+  polarity: positive
+  scope_en: Header line. A contact e-mail printed there is not recorded.
+  scope_ru: Строка заголовка. Напечатанный там контактный адрес почты не фиксируется.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:3
+    quote: 'Дата: 2026-09-07.'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:3
+    quote: 'Автор переписи: агент Claude'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-method-yaml-parse
+  claim_en: 'Method: the census parsed every course.yaml (5), module.yaml (39), lesson.yaml (123) and arcanum.yaml (5) in
+    the five courses and merged their keys.'
+  claim_ru: 'Метод: перепись распарсила все course.yaml (5), module.yaml (39), lesson.yaml (123) и arcanum.yaml (5) пяти курсов
+    и объединила ключи.'
+  type: method
+  polarity: positive
+  scope_en: Counts of module and lesson files per course are given as 9+15+6+4+5 and 40+52+14+7+10.
+  scope_ru: Числа файлов модулей и уроков по курсам даны как 9+15+6+4+5 и 40+52+14+7+10.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:44
+    quote: 'распарсил все `course.yaml` (5), все `module.yaml` (39: 9+15+6+4+5), все `lesson.yaml` (123: 40+52+14+7+10) и
+      все `arcanum.yaml` (5) в пяти курсах'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-method-script-not-stored
+  claim_en: The script that produced the key tables is stated to be outside the repository, so the key counts cannot be re-run
+    from the repository alone.
+  claim_ru: Скрипт, давший таблицы ключей, по словам документа лежит вне репозитория, поэтому подсчёт ключей нельзя повторить
+    только по репозиторию.
+  type: observation
+  polarity: negative
+  scope_en: Limit of reproducibility, admitted by the document.
+  scope_ru: Ограничение воспроизводимости, признанное самим документом.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:44
+    quote: Скрипт — `/tmp/census/keys.py` (не в репозитории).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-modules-per-course
+  claim_en: 'Every one of the five courses has a modules/ folder: 9 modules in extrasensory, 15 in embedded-systems, 6 in
+    uap-reverse-engineering, 4 in lucid-dreams, 5 in tarot.'
+  claim_ru: 'У каждого из пяти курсов есть каталог modules/: 9 модулей у extrasensory, 15 у embedded-systems, 6 у uap-reverse-engineering,
+    4 у lucid-dreams, 5 у tarot.'
+  type: observation
+  polarity: positive
+  scope_en: 'Structure: the size of each course in modules; the 39 modules together hold 123 lessons.'
+  scope_ru: 'Структура: размер курсов в модулях; 39 модулей вместе содержат 123 урока.'
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:28
+    quote: '| `modules/` | да (9) | да (15) | да (6) | да (4) | да (5) |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:157
+    quote: Число `lesson.yaml` совпадает с заявленным числом уроков по курсам (52/40/14/7/10) — подтверждено.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-layout-thin-vs-grown
+  claim_en: lucid-dreams and tarot have only the base skeleton (.asrp, clis, knowledge, modules), while embedded-systems and
+    uap-reverse-engineering added lectures, labs, assignments, exams and more; extrasensory sits in between.
+  claim_ru: У lucid-dreams и tarot только базовый каркас (.asrp, clis, knowledge, modules), тогда как embedded-systems и uap-reverse-engineering
+    добавили lectures, labs, assignments, exams и др.; extrasensory занимает промежуточное положение.
+  type: observation
+  polarity: positive
+  scope_en: Directory layout; no statement about quality of content.
+  scope_ru: Раскладка каталогов; без оценки качества содержания.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:40
+    quote: lucid-dreams и tarot — самые «тонкие» из пяти курсов по верхнеуровневой раскладке
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-status-draft
+  claim_en: 'Every course, module and lesson YAML carries a status field (5 of 5 courses), and the examples shown are draft;
+    a lucid-dreams lesson header reads "Status: draft". The document does not count how many files are draft versus published.'
+  claim_ru: 'У course, module и lesson YAML есть поле status (5 из 5 курсов), в примерах значение draft; в шапке урока lucid-dreams
+    стоит «Status: draft». Сколько файлов draft и сколько опубликовано, документ не считает.'
+  type: observation
+  polarity: positive
+  scope_en: Draft status as shown in examples, not a census of statuses.
+  scope_ru: Статус draft по примерам, не подсчёт статусов.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:58
+    quote: '| status | 5/5 | str | `draft` |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:275
+    quote: '**Status / Статус:** draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Locator line 275 for the "Status: draft" quote is actually line 274 (within the allowed window).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-status-draft-check
+  claim_en: 'Check against the checked-out repositories: course.yaml of tarot and lucid-dreams both carry status: draft, as
+    the census examples suggest.'
+  claim_ru: 'Проверка по подключённым репозиториям: course.yaml у tarot и lucid-dreams содержит status: draft, как и намекают
+    примеры переписи.'
+  type: claim-check
+  polarity: positive
+  scope_en: Two of five courses checked, course level only.
+  scope_ru: Проверены два из пяти курсов, только уровень курса.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: five-course-repositories
+    locator: courses/tarot/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: five-course-repositories
+    locator: courses/lucid-dreams/course.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-schema-base-identical
+  claim_en: The base YAML schema (type, id, slug, title, description, status, active plus foreign keys) is identical in all
+    five courses at all four levels; only a few descriptive keys differ.
+  claim_ru: Базовая YAML-схема (type, id, slug, title, description, status, active и внешние ключи) одинакова во всех пяти
+    курсах на всех четырёх уровнях; различаются лишь несколько описательных ключей.
+  type: observation
+  polarity: positive
+  scope_en: Key names and presence, not values.
+  scope_ru: Имена и наличие ключей, не значения.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:131
+    quote: Базовая схема (type/id/slug/title/description/status/active + FK-поля) — единообразна на 100% по всем пяти курсам
+      на всех четырёх уровнях.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says only "a few descriptive keys differ". Lines 131 and 90-110 say the differences also include the bilingual
+      contract (content_type/content_mode/languages/language_ids) and strip_navigation, which are not decorative; and the
+      "base" key list includes description, which line 106 gives as 4/5 at lesson level (document is itself inconsistent).
+      Reword and consider an internal-inconsistency finding.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-course-level-goal-fields
+  claim_en: Only embedded-systems declares course-level fields on its audience level and evidence posture; no other course
+    states them in course.yaml.
+  claim_ru: Только embedded-systems объявляет в course.yaml поля об уровне аудитории и позиции по доказательности; другие
+    курсы их не задают.
+  type: observation
+  polarity: positive
+  scope_en: The census treats these as descriptive metadata; the values are labels, not tested statements.
+  scope_ru: Перепись считает их описательными метаданными; значения — метки, а не проверенные утверждения.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:60
+    quote: '| level | 1/5 (embedded-systems) | str | `MIT_advanced_undergraduate_to_graduate` |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:61
+    quote: '| evidence_posture | 1/5 (embedded-systems) | str | `source_first_vendor_docs_standards_and_reproducible_labs`
+      |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-planning-fields-embedded
+  claim_en: Only embedded-systems has scheduling fields (availability date, weeks, outputs) in module.yaml, for example an
+    availability date of 2026-09-10; no other course plans release dates in its YAML.
+  claim_ru: Только у embedded-systems в module.yaml есть поля расписания (дата доступности, недели, результаты), например
+    дата доступности 2026-09-10; другие курсы не планируют даты выхода в YAML.
+  type: observation
+  polarity: positive
+  scope_en: Planning structure; the document does not say whether the dates were kept.
+  scope_ru: Структура планирования; соблюдались ли даты, документ не говорит.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:90
+    quote: embedded-systems — единственный курс с полями планирования (`availability_date`, `weeks`, `outputs`)
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:84
+    quote: '| availability_date | 1/5 (embedded-systems) | str (дата) | `''2026-09-10''` |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-bilingual-contract-2of5
+  claim_en: 'Only extrasensory and embedded-systems declare content_mode: separate_files in lesson.yaml; the other three courses
+    have no such field at all, so their language mode is not documented in YAML.'
+  claim_ru: 'Только extrasensory и embedded-systems объявляют content_mode: separate_files в lesson.yaml; у остальных трёх
+    курсов такого поля нет вовсе, их языковой режим в YAML не задокументирован.'
+  type: observation
+  polarity: positive
+  scope_en: Absence of a field is not read as another mode.
+  scope_ru: Отсутствие поля не читается как иной режим.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:110
+    quote: '**у extrasensory и embedded-systems (2 из 5) `lesson.yaml` явно объявляет `content_mode: separate_files`; у uap-reverse-engineering,
+      lucid-dreams и tarot (3 из 5) поле `content_mode` в lesson.yaml вообще отсутствует**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-strip-navigation-flag
+  claim_en: 'Only extrasensory has a declared flag to cut navigation blocks when exporting to the platform (strip_navigation:
+    true in arcanum.yaml); the other four courses do not have it.'
+  claim_ru: 'Только у extrasensory есть объявленный флаг вырезания навигационных блоков при выгрузке на платформу (strip_navigation:
+    true в arcanum.yaml); у остальных четырёх его нет.'
+  type: observation
+  polarity: positive
+  scope_en: Reported from the census snapshot of 2026-09-07; see the check on extrasensory below.
+  scope_ru: По снимку переписи от 2026-09-07; см. проверку по extrasensory ниже.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:127
+    quote: '`extrasensory/arcanum.yaml` содержит `strip_navigation: true`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-no-front-matter
+  claim_en: None of the 248 content.md files in the five courses starts with YAML front matter; metadata lives in neighbouring
+    course, module, lesson and arcanum YAML files (about 172 files).
+  claim_ru: Ни один из 248 файлов content.md в пяти курсах не начинается с YAML front matter; метаданные лежат в соседних
+    YAML course, module, lesson и arcanum (около 172 файлов).
+  type: observation
+  polarity: positive
+  scope_en: The check read the first line of every content.md.
+  scope_ru: Проверка читала первую строку каждого content.md.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:135
+    quote: '**Ответ: front-matter (YAML-блок `---...---` в начале файла) отсутствует в 100% content.md во всех пяти курсах.**'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:135
+    quote: (85+117+20+11+15 = 248 файлов)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-written-layers-homework
+  claim_en: A homework/ layer exists only in extrasensory and embedded-systems; uap-reverse-engineering, lucid-dreams and
+    tarot have none, so for them homework is a missing layer, not a differently formatted one.
+  claim_ru: Слой homework/ есть только у extrasensory и embedded-systems; у uap-reverse-engineering, lucid-dreams и tarot
+    его нет, то есть домашнее задание у них отсутствует, а не оформлено иначе.
+  type: observation
+  polarity: positive
+  scope_en: Written versus absent content layer, per the census.
+  scope_ru: Написанный и отсутствующий слой содержания по переписи.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:418
+    quote: '| `homework/` каталог у уроков | да | да | нет | нет | нет |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:431
+    quote: '**`homework/` есть только у extrasensory и embedded** (0 у остальных трёх)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-bilingual-three-modes
+  claim_en: 'Lesson text exists in three language modes: both interleaved and separate files at once (extrasensory, embedded-systems),
+    interleaved only (uap-reverse-engineering), Russian only (lucid-dreams, tarot).'
+  claim_ru: 'Текст уроков существует в трёх языковых режимах: одновременно построчный и раздельные файлы (extrasensory, embedded-systems),
+    только построчный (uap-reverse-engineering), только русский (lucid-dreams, tarot).'
+  type: observation
+  polarity: positive
+  scope_en: Structure of language versions; says nothing on translation quality.
+  scope_ru: Структура языковых версий; о качестве перевода не говорит.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:163
+    quote: 'Три реально существующих режима, а не «пять разных»:'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:217
+    quote: 'Реальных режимов — три:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-extrasensory-legacy-note
+  claim_en: extrasensory states in its own modules README that separate contents/ru.md and contents/en.md files are authoritative
+    and a root content.md may remain only as a legacy audit snapshot (the census quotes it).
+  claim_ru: extrasensory сам заявляет в README модулей, что авторитетны раздельные файлы contents/ru.md и contents/en.md,
+    а корневой content.md может оставаться лишь как legacy-снимок для аудита (перепись цитирует это).
+  type: observation
+  polarity: positive
+  scope_en: Quoted at second hand; the README is absent in the current checkout.
+  scope_ru: Цитата из вторых рук; README в текущем checkout отсутствует.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: extrasensory-modules-readme
+    locator: docs/census/content-courses.md:168
+    quote: A root `content.md` may remain as a legacy audit snapshot only.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-conversion-not-complete
+  claim_en: 'The move of extrasensory to separate ru/en files is finished in declarations but not on disk at the census date:
+    both forms still exist side by side, and no course keeps only the separate files.'
+  claim_ru: 'Переход extrasensory на раздельные файлы ru/en на дату переписи завершён в декларациях, но не на диске: обе формы
+    лежат рядом, и ни один курс не хранит только раздельные файлы.'
+  type: observation
+  polarity: negative
+  scope_en: 'A self-limiting finding: an unfinished transition is recorded as such.'
+  scope_ru: 'Самоограничивающее утверждение: незавершённый переход записан как незавершённый.'
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:217
+    quote: заявленный в задаче переход extrasensory «на contents/ru.md + en.md» пока не завершён физически
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-embedded-no-disclaimer
+  claim_en: embedded-systems has the same doubled files as extrasensory but its modules README gives no statement about which
+    file is primary.
+  claim_ru: У embedded-systems та же двойственность файлов, что у extrasensory, но README модулей не говорит, какой файл главный.
+  type: observation
+  polarity: negative
+  scope_en: Absence of a documented policy.
+  scope_ru: Отсутствие документированной политики.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:186
+    quote: '`embedded-systems/modules/README.md` не содержит аналогичного disclaimer''а про legacy-статус `content.md`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-lucid-dreams-ru-only
+  claim_en: 'lucid-dreams is Russian-only in content: only the lesson heading and the word "Navigation" are bilingual labels
+    inherited from a shared template.'
+  claim_ru: 'lucid-dreams по содержанию только русский: двуязычны лишь заголовок урока и слово «Navigation» — ярлыки, унаследованные
+    от общего шаблона.'
+  type: observation
+  polarity: positive
+  scope_en: Language of lesson bodies.
+  scope_ru: Язык тел уроков.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:205
+    quote: Это **не двуязычный курс по содержанию**, двуязычны только ярлыки навигации/шапки, унаследованные от общего шаблона.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-tarot-ru-only
+  claim_en: tarot is the cleanest Russian-only course of the five, with no bilingual labels at all.
+  claim_ru: tarot — самый «чистый» русскоязычный курс из пяти, без двуязычных ярлыков.
+  type: observation
+  polarity: positive
+  scope_en: Language of headings and labels.
+  scope_ru: Язык заголовков и ярлыков.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:213
+    quote: Это самый «чистый» монолингвальный курс из пяти
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-navigation-three-forms
+  claim_en: At lesson level there are three navigation forms in content.md (an HTML comment block, a markdown table, or none),
+    and they do not group by course as the task premise expected.
+  claim_ru: На уровне уроков в content.md три формы навигации (HTML-комментарий, markdown-таблица или отсутствие блока), и
+    по курсам они группируются иначе, чем предполагала постановка.
+  type: observation
+  polarity: positive
+  scope_en: 'Counts per course: NAV-TOP 52 of 117 (embedded), 14 of 14 (uap lessons); table 24 of 85 (extrasensory), 7 of
+    7 (lucid-dreams); none in tarot.'
+  scope_ru: 'Счёт по курсам: NAV-TOP 52 из 117 (embedded), 14 из 14 (уроки uap); таблица 24 из 85 (extrasensory), 7 из 7 (lucid-dreams);
+    у tarot нет.'
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:301
+    quote: 'Реальных навигационных конвенций на уровне lesson `content.md` — **три**, не пять, и группировка иная, чем предполагалось
+      в задаче:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-premise-corrected
+  claim_en: 'The census says the premise that uap uses a "## Navigation" heading unlike embedded was wrong at modules level:
+    uap lessons use the same NAV-TOP form as embedded, and the heading appears only in a separate lectures/ folder.'
+  claim_ru: 'Перепись заявляет, что предпосылка «uap использует заголовок ## Navigation, в отличие от embedded» неверна на
+    уровне modules: уроки uap используют ту же форму NAV-TOP, а заголовок есть лишь в отдельном каталоге lectures/.'
+  type: claim-check
+  polarity: negative
+  scope_en: A correction of the task premise by the census itself; an even-handed self-correction.
+  scope_ru: Исправление предпосылки задачи самой переписью; честная самокоррекция.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:436
+    quote: неверно на уровне `modules/`
+    relation: qualifies
+  - source: self
+    locator: docs/census/content-courses.md:264
+    quote: Заголовок `## Navigation` в этом курсе реально существует, но **не в `modules/`**, а в `lectures/`
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-extrasensory-both-nav
+  claim_en: extrasensory uses both navigation forms inside one course (table in 24 of 85 files, HTML comment in 16), so even
+    locally there is no single convention.
+  claim_ru: extrasensory использует обе формы навигации внутри одного курса (таблица в 24 из 85 файлов, HTML-комментарий в
+    16), то есть даже локально единой конвенции нет.
+  type: observation
+  polarity: positive
+  scope_en: Counts as of the census snapshot.
+  scope_ru: Счёт на снимок переписи.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:233
+    quote: '**обе** формы сосуществуют внутри одного курса'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-provenance-and-safety-blocks
+  claim_en: Lessons of lucid-dreams and tarot end with a safety section that links to a separate safety file; extrasensory
+    lesson headers carry "Source Material" and "Evidence Frame" lines; tarot adds inline reference markers. The census names
+    these blocks but does not describe their content.
+  claim_ru: Уроки lucid-dreams и tarot содержат раздел безопасности со ссылкой на отдельный файл; в шапках уроков extrasensory
+    есть строки «Source Material» и «Evidence Frame»; tarot добавляет встроенные маркеры ссылок. Перепись называет эти блоки,
+    но не описывает их содержание.
+  type: observation
+  polarity: positive
+  scope_en: Structural presence only. This is the only place the document touches health-related practice; it makes no claim
+    about effects.
+  scope_ru: Только наличие блоков. Единственное место, где документ касается практик, связанных со здоровьем; о действии он
+    ничего не утверждает.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:290
+    quote: 'Провенанс/safety: раздел `## Безопасность` со ссылкой на отдельный файл, например `[SAFETY](../../../../knowledge/practices/SAFETY-sleep-practices.md)`'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:297
+    quote: 'Провенанс/safety: раздел `## Безопасность` со ссылкой, например `[Безопасность](../../../../knowledge/safety/tarot-course-safety.md)`'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:236
+    quote: 'Провенанс: да — `**Source Material / Источник материала:**` и `**Evidence Frame / Рамка доказательности:**` строки
+      в шапке урока'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:297
+    quote: также внутритекстовые сноски вида `[REF-002]`, `[REF-006]`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-uap-provenance-patent-links
+  claim_en: uap lessons link to a patent-corpus file as provenance; the census records only the link target and does not describe
+    any patent claim.
+  claim_ru: Уроки uap ссылаются на файл с корпусом патентов как на провенанс; перепись фиксирует лишь цель ссылок и не описывает
+    патентных утверждений.
+  type: observation
+  polarity: positive
+  scope_en: Path only; no patent status is stated.
+  scope_ru: Только путь; статус патентов не указан.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-patent-corpus-md
+    locator: docs/census/content-courses.md:265
+    quote: 'Провенанс: ссылки на `knowledge/engineering/patents/patent-corpus.md#...`'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 265 says the uap course (provenance section) links to patent-corpus.md; it does not say lessons do. Claim
+      and source note say "uap lessons", which the text does not support. Reword to "the uap course".
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-slug-pattern
+  claim_en: Module and lesson folders use a two-digit prefix everywhere; the only 00- prefix is one extrasensory lesson. Slugs
+    mix Russian transliteration and English terms by one mechanical pattern in three of five courses, which the census reads
+    as one generation mechanism, not as chaos.
+  claim_ru: Каталоги модулей и уроков везде имеют двузначный префикс; единственный префикс 00- у одного урока extrasensory.
+    В трёх из пяти курсов слаги смешивают русскую транслитерацию и английские термины по одному механическому образцу, что
+    перепись читает как единый механизм генерации, а не хаос.
+  type: observation
+  polarity: positive
+  scope_en: Reading of the pattern ("видимо") is a hedge in the text.
+  scope_ru: Прочтение образца дано с оговоркой («видимо»).
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:316
+    quote: единственный `00-` во всех пяти курсах, нарушает паттерн «нумерация с 01»
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:324
+    quote: Это единый механический паттерн генерации слагов (видимо, из русского заголовка), общий для 3 из 5 курсов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-lfs-none-systemic
+  claim_en: 'No course has a systematic Git LFS policy: one extrasensory PDF (of 78, total 447 MB) is tracked by a single-file
+    rule, and all other PDFs in all courses are plain git objects.'
+  claim_ru: 'Ни у одного курса нет системной политики Git LFS: один PDF extrasensory (из 78, всего 447 МБ) отслеживается правилом
+    на один файл, все остальные PDF во всех курсах лежат обычными git-объектами.'
+  type: observation
+  polarity: negative
+  scope_en: Weight and tracking facts, as of the census snapshot.
+  scope_ru: Факты о весе и отслеживании на снимок переписи.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:332
+    quote: '| extrasensory | 78 | 447 МБ | 1 из 78 (`SRC-003_rhine...dli-scan.pdf`, 162 МБ) | 1 правило, точечное на конкретный
+      файл, не по маске `*.pdf` |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:344
+    quote: '**Вывод**: LFS-политики как таковой нет ни в одном из пяти курсов'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-lfs-numbers-conflict
+  claim_en: 'The PDF weight figures disagree inside the document: the summary says about 155 MB of PDFs are plain git objects
+    across all courses, while the table gives 447 MB of PDFs in extrasensory alone (162 MB tracked by LFS), and section 7
+    sums the remainder as 133 MB for extrasensory plus 21 MB for lucid-dreams.'
+  claim_ru: 'Цифры веса PDF внутри документа расходятся: в кратком выводе около 155 МБ PDF в обычных git-объектах по всем
+    курсам, а в таблице у одного extrasensory 447 МБ PDF (162 МБ под LFS), и в разделе 7 остаток сведён к 133 МБ у extrasensory
+    плюс 21 МБ у lucid-dreams.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Not reconciled in the text; the list "44+23+21+19+19+18" given for the 133 MB does not sum to 133 either.
+  scope_ru: В тексте не согласовано; перечень «44+23+21+19+19+18», данный для 133 МБ, тоже не даёт 133.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:16
+    quote: остальные ~155 МБ PDF во всех курсах лежат обычными git-объектами
+    relation: qualifies
+  - source: self
+    locator: docs/census/content-courses.md:332
+    quote: '| extrasensory | 78 | 447 МБ | 1 из 78'
+    relation: qualifies
+  - source: self
+    locator: docs/census/content-courses.md:344
+    quote: Остальные 133 МБ (44+23+21+19+19+18 МБ и мельче) PDF в extrasensory и все 21 МБ PDF в lucid-dreams
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Core mismatch is arithmetic: 447 - 162 = 285 MB versus the 133 MB stated for the remainder (133 + 21 = 154 matches
+      the ~155 summary).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-research-library-named-files
+  claim_en: The census names research PDFs held in the courses only by file name (Rhine, Richet, a Konkoly 2021 real-time
+    dialogue paper, an anti-gravity talk from December 2018) and records a shared folder convention for them; it states no
+    result of any of them.
+  claim_ru: Перепись называет хранимые в курсах PDF исследований только по именам файлов (Rhine, Richet, статья Konkoly 2021
+    о диалоге в реальном времени, доклад об антигравитации декабря 2018) и фиксирует общую конвенцию каталога; результатов
+    этих работ она не излагает.
+  type: observation
+  polarity: positive
+  scope_en: Sources recorded as named, mostly unresolved; no study is retold.
+  scope_ru: Источники записаны как названные, большей частью неопознанные; ни одно исследование не пересказывается.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-004-rhine-1937-pdf
+    locator: docs/census/content-courses.md:338
+    quote: (`SRC-150_richet...`, `SRC-004_rhine-1937...`)
+    relation: supports
+  - source: konkoly-2021-real-time-dialogue
+    locator: docs/census/content-courses.md:340
+    quote: '`lucid-dreams/knowledge/research/areas/06-stimulation-two-way/papers/SRC-027_konkoly-2021-real-time-dialogue.pdf`'
+    relation: supports
+  - source: hal5-antigravity-talk-censusc
+    locator: docs/census/content-courses.md:340
+    quote: '`sources/primary/HAL5-Dec2018-Talk-AntiGravity.pdf`'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:340
+    quote: '**общая конвенция расположения источников** (`knowledge/research/areas/<NN-topic>/papers/SRC-NNN_*.pdf`), но без
+      общей политики LFS'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-platform-snapshot-in-repo
+  claim_en: lucid-dreams and tarot each keep an exported JSON snapshot of the platform inside the content repository; the
+    census calls it a service backup, not course source material, and notes that no course moves such snapshots to LFS or
+    .gitignore.
+  claim_ru: lucid-dreams и tarot хранят в репозитории контента экспортированный JSON-снимок платформы; перепись называет его
+    служебным бэкапом, а не материалом курса, и отмечает, что ни один курс не выносит такие снимки в LFS или .gitignore.
+  type: observation
+  polarity: positive
+  scope_en: Content of the snapshots is not described.
+  scope_ru: Содержимое снимков не описано.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:342
+    quote: это не source-материалы курса, а служебный бэкап данных платформы, лежащий внутри репозитория контента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-knowledge-file-counts
+  claim_en: The knowledge/ folder of tarot (131 files) and lucid-dreams (231 files) is far larger than that of the scaffold
+    course ai-agents (12 files), so both have real source material beyond the template.
+  claim_ru: Каталог knowledge/ у tarot (131 файл) и lucid-dreams (231 файл) намного больше, чем у курса-заготовки ai-agents
+    (12 файлов), то есть у обоих есть реальные источники сверх шаблона.
+  type: observation
+  polarity: positive
+  scope_en: File counts only; the census does not assess the material.
+  scope_ru: Только число файлов; материал перепись не оценивает.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:364
+    quote: По этому измерению lucid-dreams и tarot далеко ушли от заготовки
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:361
+    quote: '| tarot | 131 |'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:362
+    quote: '| lucid-dreams | 231 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-tarot-module-template
+  claim_en: All five module-level content.md files of tarot are word for word the scaffold template text of the empty scaffold
+    courses except the H1 title; nobody has filled them with real module text, while the lesson texts are written.
+  claim_ru: Все пять module-level content.md у tarot слово в слово совпадают с шаблонным текстом пустых курсов-заготовок,
+    кроме заголовка H1; реальным текстом их никто не заполнил, хотя тексты уроков написаны.
+  type: observation
+  polarity: negative
+  scope_en: Draft status of the module layer in tarot, stated by the census.
+  scope_ru: Статус черновика модульного слоя tarot по переписи.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:368
+    quote: '**все 5 module-level `content.md` в tarot побайтово совпадают со scaffold-текстом курса-заготовки, кроме заголовка
+      H1.**'
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:375
+    quote: у tarot **никто не заполнил module-level content.md реальным текстом**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-tarot-module-template-check
+  claim_en: 'Check against the checked-out repositories: the tarot module file 01-history-evidence-boundaries/content.md still
+    holds the generic scaffold goal text, and a line-by-line comparison with the ai-agents module file differs only in the
+    title.'
+  claim_ru: 'Проверка по подключённым репозиториям: файл модуля tarot 01-history-evidence-boundaries/content.md всё ещё содержит
+    общий шаблонный текст цели, а построчное сравнение с файлом модуля ai-agents отличается только заголовком.'
+  type: claim-check
+  polarity: positive
+  scope_en: One module compared in detail; all five files exist.
+  scope_ru: Подробно сравнён один модуль; все пять файлов существуют.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: five-course-repositories
+    locator: courses/tarot/modules/01-history-evidence-boundaries/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-lucid-module-rewritten
+  claim_en: lucid-dreams module-level content.md files were rewritten by hand and contain no scaffold phrase; description
+    fields in module.yaml are template text in embedded-systems (15 of 15), uap-reverse-engineering (6 of 6) and tarot (5
+    of 5).
+  claim_ru: Module-level content.md у lucid-dreams переписаны вручную и не содержат шаблонной фразы; поля description в module.yaml
+    шаблонные у embedded-systems (15 из 15), uap-reverse-engineering (6 из 6) и tarot (5 из 5).
+  type: observation
+  polarity: positive
+  scope_en: Written versus template layer.
+  scope_ru: Написанный слой против шаблонного.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:377
+    quote: У lucid-dreams module-level `content.md`, напротив, переписан вручную
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:389
+    quote: '`module.yaml.description` у embedded-systems (15/15) и uap-reverse-engineering (6/6) — тоже шаблонное авто-поле
+      вида `Модуль курса: <title>`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Document also says module.yaml descriptions of uap are author text in the summary table (line 403) while line 389
+      says template 6/6; an internal-inconsistency finding is missing.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-extrasensory-structure-changed
+  claim_en: 'Check against the checked-out extrasensory repository: it no longer matches the census snapshot of 2026-09-07;
+    there are no content.md files in modules/ and no arcanum.yaml at the root, and course.yaml uses default_locale where the
+    census lists default_language.'
+  claim_ru: 'Проверка по подключённому репозиторию extrasensory: он больше не соответствует снимку переписи от 2026-09-07;
+    в modules/ нет файлов content.md, в корне нет arcanum.yaml, а course.yaml использует default_locale там, где перепись
+    называет default_language.'
+  type: claim-check
+  polarity: negative
+  scope_en: The census counts (85 content.md, strip_navigation) describe the earlier state; the hub pin has moved on.
+  scope_ru: Числа переписи (85 content.md, strip_navigation) описывают прежнее состояние; закрепление в хабе ушло вперёд.
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:151
+    quote: '| extrasensory | 40 | 85 (40 lesson + 45 module/прочие) |'
+    relation: qualifies
+  - source: five-course-repositories
+    locator: courses/extrasensory/course.yaml:11
+    quote: 'default_locale: ru'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-rec-target-mode
+  claim_en: 'Recommendation: the single standard should fix one target language mode, probably separate contents/<lang>.md
+    files, with a converter for uap and a decision for the Russian-only courses.'
+  claim_ru: 'Рекомендация: единый стандарт должен закрепить один целевой языковой режим, скорее всего раздельные файлы contents/<lang>.md,
+    с конвертером для uap и решением для русскоязычных курсов.'
+  type: opinion
+  polarity: null
+  scope_en: Normative advice to the format standard.
+  scope_ru: Нормативный совет стандарту формата.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:424
+    quote: Единый стандарт должен явно зафиксировать один целевой режим
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-rec-yaml-not-frontmatter
+  claim_en: 'Recommendation: do not add front matter to about 500 md files; normalise the existing 172 YAML files to one JSON
+    Schema, an order of magnitude less work.'
+  claim_ru: 'Рекомендация: не добавлять front matter в около 500 md-файлов, а привести существующие 172 YAML-файла к одной
+    JSON Schema, что на порядок меньше работы.'
+  type: opinion
+  polarity: null
+  scope_en: The "order of magnitude" is the document's own estimate.
+  scope_ru: «На порядок» — собственная оценка документа.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:435
+    quote: '**Мигрировать нужно не ~500 md-файлов, а нормализовать уже существующие ~172 YAML-файла под единую JSON Schema'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-rec-nav-form
+  claim_en: 'Recommendation: choose one navigation form, preferably the NAV-TOP HTML comment because it marks the block boundaries
+    machine-readably, or move all navigation into module README files.'
+  claim_ru: 'Рекомендация: выбрать одну форму навигации, предпочтительно HTML-комментарий NAV-TOP, так как он машиночитаемо
+    отмечает границы блока, либо перенести всю навигацию в README модулей.'
+  type: opinion
+  polarity: null
+  scope_en: Advice tied to the aim of stripping extras on export.
+  scope_ru: Совет связан с целью вырезать лишнее при выгрузке.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:426
+    quote: Нужно выбрать одну форму (скорее HTML-комментарий `<!--NAV-TOP-->`/`<!--/NAV-TOP-->`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-rec-lfs-and-tarot
+  claim_en: 'Recommendations: one Git LFS mask for PDFs across the hub or each course, and before exporting tarot either write
+    its five module texts or decide not to export them.'
+  claim_ru: 'Рекомендации: единая маска Git LFS для PDF на уровне хаба или каждого курса, а перед выгрузкой tarot либо дописать
+    пять модульных текстов, либо решить не выгружать их.'
+  type: opinion
+  polarity: null
+  scope_en: Two separate recommendations in one record.
+  scope_ru: Две отдельные рекомендации в одной записи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:428
+    quote: Нужна единая политика (маска `*.pdf filter=lfs diff=lfs merge=lfs -text`
+    relation: supports
+  - source: self
+    locator: docs/census/content-courses.md:430
+    quote: Перед выгрузкой tarot на платформу нужно либо дописать 5 текстов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06
+- id: f-censusc-no-effect-claims
+  claim_en: The census says it measures file structure and conventions only; it contains no claim about effects on health,
+    abilities or results, and it takes no position on the research claims of the courses.
+  claim_ru: Перепись заявляет, что измеряет лишь структуру и конвенции файлов; в ней нет утверждений о действии на здоровье,
+    способности или результаты, и она не занимает позиции по исследовательским утверждениям курсов.
+  type: epistemic-stance
+  polarity: null
+  scope_en: Recorded from the document type and the framing line; absence of a claim cannot be quoted, so the quote is the
+    framing line.
+  scope_ru: Записано по типу документа и рамочной строке; отсутствие утверждения нельзя процитировать, поэтому цитата — рамочная
+    строка.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/census/content-courses.md:5
+    quote: Это инвентарь, не критика.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-vf06
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim attributes to the census a statement about health, abilities and results that the text does not make;
+      the only quote (line 5) says "inventory, not critique". An absence in the writer's reading is not a statement of the
+      document; drop it or reword to the quoted inventory framing (already f-censusc-stance-inventory).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06

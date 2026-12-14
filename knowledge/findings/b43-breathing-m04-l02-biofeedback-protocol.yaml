@@ -1,0 +1,604 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b43-hrv2-status-draft
+  claim_en: 'The lesson file marks the lesson as a draft (status: draft, active: true).'
+  claim_ru: 'Файл урока помечает его как черновик (status: draft, active: true).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-goal-reproducible-session
+  claim_en: The stated goal is a reproducible biofeedback session that can be repeated tomorrow and compared, and discarding
+    data that cannot be trusted ("clean signal first, interpretation second").
+  claim_ru: 'Заявленная цель: воспроизводимая сессия biofeedback, которую можно повторить завтра и сравнить, и отбрасывание
+    данных, которым нельзя доверять («сначала чистый сигнал, потом интерпретация»).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:5
+    quote: Цель — научиться собирать сессию так, чтобы её можно было повторить завтра и сравнить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-lehrer-gevirtz-session
+  claim_en: The lesson describes an HRV-biofeedback session in the Lehrer-Gevirtz model as a short training of slow breathing
+    (about 6 a minute, in the resonance zone) with real-time display of heart-rate variability (REF-003).
+  claim_ru: Урок описывает сессию HRV-biofeedback в модели Lehrer-Gevirtz как короткую тренировку медленного дыхания (около
+    6 в минуту, в зоне резонанса) с показом вариабельности пульса в реальном времени (REF-003).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: br-ref-003
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:9
+    quote: В модели Lehrer–Gevirtz сессия HRV-biofeedback — это короткая тренировка
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-slow-breathing-amplifies-rsa
+  claim_en: The lesson says slow breathing increases respiratory sinus arrhythmia and the amplitude of HRV oscillations, calling
+    it a "steadily described" physiological effect in healthy people (REF-001, REF-002).
+  claim_ru: Урок говорит, что медленное дыхание усиливает дыхательную синусовую аритмию и амплитуду колебаний HRV, называя
+    это «устойчиво описанным» физиологическим эффектом у здоровых людей (REF-001, REF-002).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: b42-br-russo
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:9
+    quote: это устойчиво описанный физиологический эффект медленного дыхания у здоровых людей [REF-001], [REF-002]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-training-not-treatment
+  claim_en: 'Self-limit: the lesson calls the session a learning/research self-regulation training, not a treatment procedure.'
+  claim_ru: 'Самоограничение: урок называет сессию учебно-исследовательской тренировкой саморегуляции, а не лечебной процедурой.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:9
+    quote: 'Важно: это учебно-исследовательская тренировка саморегуляции, а не лечебная процедура.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-protocol-phases
+  claim_en: 'The lesson teaches a protocol in phases: sensor setup, a 2-5 minute rest baseline, an 8-15 minute resonance-breathing
+    phase, a short recovery and a journal entry; one parameter is changed per session.'
+  claim_ru: 'Урок учит протоколу по фазам: установка датчика, baseline в покое 2-5 минут, фаза резонансного дыхания 8-15 минут,
+    короткое восстановление, запись в журнал; за сессию меняется один параметр.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:11
+    quote: (3) рабочая фаза резонансного дыхания 8–15 минут
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:11
+    quote: Один параметр за сессию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-missed-beat-distorts
+  claim_en: The lesson says any missed or falsely counted heartbeat distorts HRV metrics more than real physiological change,
+    and consumer sensors, especially wrist optics in motion, are noisy (REF-007).
+  claim_ru: Урок говорит, что любой пропущенный или ложно посчитанный удар искажает метрики HRV сильнее реальных физиологических
+    изменений, а потребительские датчики, особенно оптика на запястье при движении, шумят (REF-007).
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: br-ref-007
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:13
+    quote: Любой пропущенный или ложно посчитанный удар искажает метрики сильнее, чем реальные физиологические изменения [REF-007].
+    relation: supports
+  - source: br-ref-007
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:13
+    quote: Потребительские датчики (нагрудные ремни, оптические на запястье) шумят, особенно оптика при движении [REF-007].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-five-percent-threshold
+  claim_en: The lesson sets a rule that when more than about 5% of beats had to be corrected the data are doubtful and the
+    session is marked low quality; no source is named for the 5% threshold.
+  claim_ru: 'Урок задаёт правило: если скорректировано более ~5% ударов, данные сомнительны, и сессия помечается как низкого
+    качества; источник порога 5% не назван.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:13
+    quote: Доля скорректированных ударов выше ~5% — данные сомнительны, сессию помечаем как «низкое качество».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-compare-own-baseline
+  claim_en: The lesson teaches reading HRV metrics only against one's own baseline under the same conditions, not as a health
+    score and not against other people's norms (REF-007).
+  claim_ru: Урок учит читать метрики HRV только относительно собственного baseline в тех же условиях, а не как оценку здоровья
+    и не по чужим нормам (REF-007).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: br-ref-007
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:15
+    quote: Числа сравнивайте только с вашим собственным baseline в тех же условиях
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-pseudocode-quality-flag
+  claim_en: The lesson gives a pseudocode quality check that flags an interval jump above 1.3 or below 0.7 times the previous
+    one, and labels the session low quality at 5% flagged or more.
+  claim_ru: 'Урок даёт псевдокод проверки качества: скачок интервала более чем в 1,3 или менее чем в 0,7 раза относительно
+    предыдущего помечается, при доле 5% и более сессия «low_quality».'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:33
+    quote: 'if ratio > 1.3 or ratio < 0.7:   # резкий скачок интервала'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-hrv-not-health-assessment
+  claim_en: 'Self-limit: the lesson says HRV figures here are a learning feedback signal, not a health assessment or a basis
+    for medical decisions, the course does not replace a doctor, and it gives no guarantee of result.'
+  claim_ru: 'Самоограничение: урок говорит, что показатели HRV здесь — учебный сигнал обратной связи, а не оценка здоровья
+    и не основание для медицинских решений; курс не заменяет врача и не гарантирует результат.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:48
+    quote: HRV-показатели здесь — учебный сигнал обратной связи, а не оценка здоровья и не основание для медицинских решений.
+    relation: supports
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:48
+    quote: Курс не заменяет врача и не даёт гарантий результата.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-stop-signals-contraindications
+  claim_en: The lesson says dizziness, tingling, anxiety or lack of air are a signal to stop (REF-006) and not to practise
+    in pregnancy, cardiovascular or neurological risks, or panic states without specialist clearance.
+  claim_ru: Урок говорит, что головокружение, покалывание, тревога или нехватка воздуха — сигнал остановиться (REF-006), и
+    не практиковать при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях без допуска специалиста.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: br-ref-006
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:48
+    quote: Головокружение, покалывание, тревога или нехватка воздуха — это сигнал остановиться и вернуться к обычному дыханию
+      [REF-006].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-sample-journal-row
+  claim_en: The lesson shows a sample journal row (TSV) with a date, chest strap, 2% artifacts and signal_ok "yes"; it is
+    an example row of the template, not collected data.
+  claim_ru: 'Урок показывает пример строки журнала (TSV): дата, нагрудный ремень, 2% артефактов, signal_ok «yes»; это пример
+    шаблона, а не собранные данные.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:23
+    quote: "2026-06-28\tchest_strap\t3\t6\t10\t2\tyes\tровно, без движения"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-hrv2-outcome
+  claim_en: 'The stated outcome: the learner can build a reproducible session protocol with a baseline and one controlled
+    variable, tell clean RR signal from artifacts, read HRV against their own baseline, and keep a journal with one observation,
+    one limit and one next question.'
+  claim_ru: 'Заявленный результат: ученик умеет собрать воспроизводимый протокол сессии с baseline и одной управляемой переменной,
+    отличить чистый RR-сигнал от артефактов, читать HRV относительно своего baseline и вести журнал с одним наблюдением, одним
+    ограничением и одним следующим вопросом.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/breathing-practices/modules/04-hrv-biofeedback/lessons/02-biofeedback-session-protocol-and-data-quality/content.md:52
+    quote: 'После урока ученик умеет: собрать воспроизводимый протокол biofeedback-сессии'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43

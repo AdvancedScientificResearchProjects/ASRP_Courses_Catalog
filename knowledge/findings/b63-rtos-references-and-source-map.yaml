@@ -1,0 +1,322 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b63-rtos-references-and-source-map-folders
+  claim_en: 'The knowledge README names the folders of the course knowledge base: source-materials, research, safety, and
+    two submodules (school documents and media documents).'
+  claim_ru: 'README базы знаний называет папки базы знаний курса: source-materials, research, safety и два submodule (документы
+    школы и материалы СМИ).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/README.md:9
+    quote: '`safety/` — границы практик, stop rules и формулировки, которых нужно избегать.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-use-rule
+  claim_en: 'Usage rule: do not carry a claim into a lesson without checking the source''s context, level of evidence and
+    the limits in the ''caution'' field.'
+  claim_ru: 'Правило использования: не переносить claim в урок без проверки контекста источника, уровня доказательности и
+    ограничений из поля caution.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/research/README.md:7
+    quote: не переносить claim в урок без проверки контекста источника,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-eight-refs
+  claim_en: 'The reference list holds eight entries: FreeRTOS, Zephyr, CMSIS-RTOS2 documentation, the Liu and Layland scheduling
+    paper, a priority-inheritance paper, POSIX realtime interfaces, the seL4 manual and SEGGER SystemView documentation. Each
+    has a ''use'' and a ''caution''.'
+  claim_ru: 'Список references содержит восемь записей: документация FreeRTOS, Zephyr, CMSIS-RTOS2, статья Liu и Layland о
+    планировании, статья о priority inheritance, POSIX realtime interfaces, руководство seL4 и документация SEGGER SystemView.
+    У каждой есть use и caution.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:9
+    quote: "REF-008\tSEGGER\tSystemView Documentation\ttool-docs"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-cautions-version
+  claim_en: 'Cautions attached to references include: FreeRTOS API details depend on the kernel version; Zephyr rolling docs
+    need version pinning; CMSIS-RTOS2 is not implemented identically by all RTOSes; seL4 is advanced material, not baseline
+    RTOS.'
+  claim_ru: 'Среди предостережений к references: детали API FreeRTOS зависят от версии ядра; rolling-документацию Zephyr нужно
+    привязать к версии; CMSIS-RTOS2 реализован не одинаково во всех RTOS; seL4 - продвинутый материал, не базовая RTOS.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref001
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:2
+    quote: API details depend on kernel version.
+    relation: supports
+  - source: b64-ref002
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:3
+    quote: Rolling docs need version pinning for lessons.
+    relation: supports
+  - source: b63-f-ref-007
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:8
+    quote: Advanced material, not baseline RTOS.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-cautions-theory
+  claim_en: The cautions on the two papers say the classical rate-monotonic assumptions rarely hold fully in real devices,
+    and that the priority-inheritance result needs checking against each RTOS's own semantics.
+  claim_ru: Предостережения к двум статьям говорят, что классические допущения rate-monotonic редко полностью выполняются
+    в реальных устройствах, а результат о priority inheritance нужно сверять с семантикой конкретной RTOS.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: b64-ref004
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:5
+    quote: Классические assumptions rarely hold fully in devices.
+    relation: supports
+  - source: b63-f-ref-005
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.tsv:6
+    quote: Требует проверки RTOS-specific semantics.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-map-planned
+  claim_en: The source map lists four planned materials (RTOS lab notebooks, board support materials, embedded engineering
+    articles, vendor docs and release notes) with verbs such as 'collect', 'link', 'select'; none is attached in the files
+    read.
+  claim_ru: Карта источников перечисляет четыре планируемых материала (RTOS lab notebooks, board support materials, статьи
+    по embedded engineering, vendor docs и release notes) с глаголами «собрать», «привязать», «отобрать»; ни один в прочитанных
+    файлах не приложен.
+  type: observation
+  polarity: positive
+  scope_en: Planned materials; their absence is reported also by open-questions.md.
+  scope_ru: Планируемые материалы; об их отсутствии говорит и open-questions.md.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/source-materials/course-source-map.tsv:2
+    quote: 'Собрать практики: task scheduling, queues, ISR-to-task handoff, stack overflow.'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/source-materials/course-source-map.tsv:4
+    quote: Отобрать разборы latency, priority inversion и memory bugs.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63
+- id: f-b63-rtos-references-and-source-map-md-tsv-twin
+  claim_en: The Markdown references table and the Markdown source-materials table repeat the TSV tables row by row (same eight
+    and four rows).
+  claim_ru: Markdown-таблица references и Markdown-таблица source-materials повторяют TSV-таблицы построчно (те же восемь
+    и четыре строки).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/research/rtos-embedded-os-course-references.md:12
+    quote: '| REF-008 | [SystemView Documentation]'
+    relation: supports
+  - source: self
+    locator: courses/rtos-embedded-os/knowledge/source-materials/README.md:10
+    quote: Выделять API changes и ограничения конкретных версий RTOS.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b63
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b63

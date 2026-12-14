@@ -1,0 +1,113 @@
+run_id: run-courses-hub-ver-b57
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/microelectronics/deep-research
+  findings_checked: 33
+  passed: 33
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/knowledge-layer
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/lab-safety
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/m1-lesson-1-what-is-microelectronics
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/m1-lesson-2-breadboard-measurements
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/module-1-structure
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-mm1-instrument-gap
+- path: courses/microelectronics/references
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+- path: courses/microelectronics/source-materials
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+  failed_ids: []
+notes: 'Batch b57 (microelectronics course: module 1 structure and navigator, lessons 1-2, lab safety, knowledge-layer README,
+  source-materials map, references register, deep-research pack). All 265 quotes stand at their locators and were read in
+  context against the full files, including sources.yaml cautions for DR-023 and DR-029 to DR-032. Passed own-text findings
+  are set to proven = the document says this; study-text findings (register entries, retold sources, school articles by code)
+  stay stated because no outside work was opened (submodules are empty in this clone). Fidelity: the draft status of the course,
+  module and lessons, the empty remote_id and thread_id (no inference drawn), the unsourced numbers in the practices (5 V,
+  330 and 220 ohm, 1.8-2.2 V, 20 mA, a few pF) flagged by the writer as unsourced, the self-limiting statements (deep-research
+  pack is expansion scaffolding, open questions, caution columns, media marked not a technical source) are recorded faithfully.
+  Minor wording notes, not failures: f-ml2-breadboard-layout attaches the SCHOOL-001 citation to the whole breadboard description
+  rather than only the pitch; f-msm-curated-map counts (seven school, two media) come from the tables, not from the quoted
+  line; f-ml1-forward-promise is accepted because lesson 2 contains neither threshold nor accuracy discussion (checked by
+  search). Document record for module 1: its thesis says the module promises oscilloscope and logic analyzer work that the
+  lessons lack; that rests on module text content.md:6-7 and stands, but the navigator should not be cited for it. No personal
+  data, prices, student data or contract terms found. Health and ability claims: only learner-outcome goals in lessons 1-2
+  (no assessment shown); no health effects. Core candidates not promoted; document and sources parts left semantic pending
+  for the assembler. Failed reasons — f-mm1-instrument-gap: The navigator row says only ''oscilloscope/logic analyzer context''
+  (README.md:24), which is weaker than the ''introduction'' the claim attributes to it; module content.md:6-7 does say the
+  student gets to know both instruments. That the two lesson files do not teach them is an absence found by search, not a
+  quoted statement, and module 5 (not in this batch) lists the logic analyzer, so a planned later lesson is not excluded.
+  The quotes are accurate; the type internal-inconsistency and the ''navigator promises'' wording go further than the text.
+  Kept open; a reworded finding (module text says X; lessons 1-2 contain no oscilloscope teaching) would pass.'
+prompt_version: knowledge-verify/1.0
+standard: asrp-knowledge/1.2
+inputs:
+- path: courses/microelectronics/deep-research
+  sha256: null
+- path: courses/microelectronics/knowledge-layer
+  sha256: null
+- path: courses/microelectronics/lab-safety
+  sha256: null
+- path: courses/microelectronics/m1-lesson-1-what-is-microelectronics
+  sha256: null
+- path: courses/microelectronics/m1-lesson-2-breadboard-measurements
+  sha256: null
+- path: courses/microelectronics/module-1-structure
+  sha256: null
+- path: courses/microelectronics/references
+  sha256: null
+- path: courses/microelectronics/source-materials
+  sha256: null
+outputs:
+- path: knowledge/findings/b57-micro-deep-research.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-knowledge-layer.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-lab-safety.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-m1-lesson-1-what-is-microelectronics.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-m1-lesson-2-breadboard-measurements.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-module-1-structure.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-references.yaml
+  sha256: null
+- path: knowledge/findings/b57-micro-source-materials.yaml
+  sha256: null

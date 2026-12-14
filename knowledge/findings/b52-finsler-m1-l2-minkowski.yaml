@@ -1,0 +1,693 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b52-m1l2-goal
+  claim_en: The lesson gives exact definitions, the link to the Riemannian case and first working examples; it treats a Finsler
+    metric as a smooth family of Minkowski norms on the tangent spaces.
+  claim_ru: Урок даёт точные определения, связь с римановым случаем и первые работающие примеры; финслерову метрику он трактует
+    как гладкое семейство норм Минковского на касательных пространствах.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:5
+    quote: Финслерова метрика на многообразии `M` — это, по сути, гладкое семейство норм
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:10
+    quote: и первые работающие примеры.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-minkowski-conditions
+  claim_en: 'A Minkowski norm F on V = R^n must satisfy three conditions: smoothness on V minus zero, positive homogeneity
+    of degree 1 (only for lambda > 0) and strong convexity (positive definite fundamental tensor away from zero).'
+  claim_ru: 'Норма Минковского F на V = R^n должна удовлетворять трём условиям: гладкость на V без нуля, положительная однородность
+    степени 1 (только для lambda > 0) и сильная выпуклость (положительно определённый фундаментальный тензор вне нуля).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:15
+    quote: 'Пусть `V ≅ ℝⁿ`. Функция `F: V → [0,∞)` называется нормой'
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:16
+    quote: Минковского, если выполнены три условия [FIN-BAO-CHERN-SHEN-2000;
+    relation: supports
+  - source: fin-shen-2001
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:19
+    quote: '*Регулярность.* `F` гладкая на `V \ {0}`'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-asymmetry
+  claim_en: Because homogeneity is required only for positive lambda, F(-y) generally differs from F(y), so Minkowski norms
+    can be non-reversible (asymmetric).
+  claim_ru: Поскольку однородность требуется только для положительных lambda, F(-y) в общем случае не равно F(y), и нормы
+    Минковского могут быть необратимыми (асимметричными).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:21
+    quote: 'Обратите внимание: только для положительных `λ`. Поэтому `F(-y)` в общем случае'
+    relation: supports
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:22
+    quote: не равно `F(y)` — нормы Минковского могут быть необратимыми (asymmetric).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-fundamental-tensor
+  claim_en: The fundamental tensor is the half-Hessian of F squared; by Euler's theorem it is homogeneous of degree 0 in y
+    and satisfies F*F_yi = g_ij y^j and g_ij y^i y^j = F^2; strong convexity means it is positive definite, equivalent to
+    strict convexity of the indicatrix.
+  claim_ru: Фундаментальный тензор — половина гессиана F в квадрате; по теореме Эйлера он однороден степени 0 по y и удовлетворяет
+    F*F_yi = g_ij y^j и g_ij y^i y^j = F^2; сильная выпуклость означает его положительную определённость, что эквивалентно
+    строгой выпуклости индикатрисы.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:25
+    quote: '**Fundamental tensor.** Центральный объект урока определяется как гессиан квадрата'
+    relation: supports
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:32
+    quote: Так как `F` однородна степени 1, то `F²` однородна степени 2, и по теореме Эйлера об
+    relation: supports
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:36
+    quote: '[FIN-BAO-CHERN-SHEN-2000]. Условие 3 означает, что симметричная матрица `(g_ij)`'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-chern-quote
+  claim_en: The lesson repeats Chern's formulation that Finsler geometry is Riemannian geometry without the quadratic restriction;
+    in the Riemannian case g_ij = a_ij does not depend on y.
+  claim_ru: 'Урок повторяет формулировку Черна: финслерова геометрия — риманова геометрия без квадратичного ограничения; в
+    римановом случае g_ij = a_ij и не зависит от y.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-chern-1996
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:44
+    quote: формулировка Черна — «финслерова геометрия есть риманова геометрия без квадратичного
+    relation: supports
+  - source: fin-chern-1996
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:41
+    quote: и тогда `g_ij = a_ij` — fundamental tensor *не зависит* от `y`.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-cartan-deicke
+  claim_en: The Cartan tensor vanishes if and only if the metric is Riemannian; the lesson cites Deicke's theorem that, in
+    the positive-definite case, even the vanishing of the mean Cartan tensor implies Riemannian.
+  claim_ru: 'Тензор Картана обращается в нуль тогда и только тогда, когда метрика риманова; урок ссылается на теорему Дейке:
+    в положительно определённом случае уже обращение в нуль среднего тензора Картана влечёт римановость.'
+  type: observation
+  polarity: positive
+  scope_en: The first lesson spells the theorem "Дейке", this one "Дайке (Deicke)"; one theorem, two Russian spellings.
+  scope_ru: Первый урок пишет «Дейке», этот — «Дайке (Deicke)»; одна теорема, два русских написания.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:46
+    quote: 'тензор Картана `A_ijk = (F/2) ∂g_ij/∂yᵏ`: он обращается в нуль тогда и только тогда,'
+    relation: supports
+  - source: fin-deicke-theorem-b52-m1l2
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:47
+    quote: когда метрика риманова. В положительно определённом случае работает теорема Дайке
+    relation: supports
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:49
+    quote: '[FIN-BAO-CHERN-SHEN-2000].'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-randers-example
+  claim_en: The Randers metric F = alpha + beta (beta a 1-form with norm below 1) is called non-reversible with nonzero Cartan
+    tensor, the simplest truly Finsler example.
+  claim_ru: Метрика Рандерса F = alpha + beta (beta — 1-форма с нормой меньше 1) названа необратимой с ненулевым тензором
+    Картана — простейшим по-настоящему финслеровым примером.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-randers-1941
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:55
+    quote: '*Метрика Рандерса:* `F = α + β`, где `α = √(a_ij yⁱ yʲ)` риманова, а `β = b_i yⁱ` —'
+    relation: supports
+  - source: fin-bao-chern-shen-2000
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:57
+    quote: ненулевой — простейший по-настоящему финслеров пример
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-lp-example
+  claim_en: The lesson says the l^p norm is a Minkowski norm (smooth on V minus zero and strongly convex) only for p > 1,
+    and loses smoothness and strict convexity at p = 1 or infinity, which shows why conditions 1 and 3 cannot be dropped.
+  claim_ru: Урок говорит, что l^p-норма является нормой Минковского (гладкой вне нуля и сильно выпуклой) только при p > 1,
+    а при p = 1 или p = бесконечность теряет гладкость и строгую выпуклость, что показывает, почему условия 1 и 3 нельзя опускать.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fin-js-2012
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:59
+    quote: '*Осторожный пример — `ℓᵖ`-нормы:* `F(y) = (Σ|yⁱ|ᵖ)^{1/p}` является нормой'
+    relation: supports
+  - source: fin-js-2012
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:60
+    quote: Минковского (гладкой на `V\0` и сильно выпуклой) только при `p > 1`; при `p = 1`
+    relation: supports
+  - source: fin-js-2012
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:62
+    quote: условия 1 и 3 нельзя опускать [FIN-JAVALOYES-SANCHEZ-2012-DEFINITION].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-lp-check
+  claim_en: 'Writer''s check, open for a mathematician: for p other than 2 the l^p expression is not smooth on V minus zero
+    (for 1 < p < 2 its second derivatives fail on the coordinate axes) and for p > 2 the fundamental tensor degenerates on
+    the axes, so "only for p > 1" reads as too weak a condition for the smooth, strongly convex Minkowski norm the lesson
+    defines.'
+  claim_ru: 'Проверка автора записи, открытая для математика: при p, отличном от 2, выражение l^p не гладко вне нуля (при
+    1 < p < 2 вторые производные не существуют на осях координат), а при p > 2 фундаментальный тензор вырождается на осях,
+    так что «только при p > 1» выглядит слишком слабым условием для гладкой сильно выпуклой нормы Минковского, определённой
+    в уроке.'
+  type: claim-check
+  polarity: negative
+  scope_en: This is the writer's own mathematical reading, not verified by a source; the lesson may intend only the convexity
+    side, and it calls the example "cautious".
+  scope_ru: Это собственное математическое прочтение автора записи, не проверенное по источнику; урок мог иметь в виду только
+    выпуклость и сам называет пример «осторожным».
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:59
+    quote: '*Осторожный пример — `ℓᵖ`-нормы:* `F(y) = (Σ|yⁱ|ᵖ)^{1/p}` является нормой'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:60
+    quote: Минковского (гладкой на `V\0` и сильно выпуклой) только при `p > 1`; при `p = 1`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Verifier recomputed: for p=1.5 the second derivative of F^2 in y2 at (1,0) grows without bound as y2 -> 0; for
+      p=3 it tends to 0 (degenerate). The writer''s reading holds. It is the writer''s mathematics, not a statement of the
+      document, so the record stays stated. RU: Проверяющий пересчитал: при p=1.5 вторая производная F^2 по y2 в точке (1,0)
+      неограниченно растёт при y2 -> 0; при p=3 стремится к 0 (вырождение). Прочтение писателя верно. Это математика писателя,
+      а не утверждение документа, поэтому запись остаётся stated.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-practice-protocol
+  claim_en: The practice has the learner run SymPy code for the 2D Randers metric F = sqrt(y1^2 + y2^2) + b*y1, check det
+    g > 0 and trace g > 0 for |b| < 1, then substitute b = 1 and b = 1.5 and "see" loss of positive definiteness.
+  claim_ru: Практика предлагает выполнить код SymPy для 2D-метрики Рандерса F = sqrt(y1^2 + y2^2) + b*y1, проверить det g
+    > 0 и trace g > 0 при |b| < 1, затем подставить b = 1 и b = 1.5 и «увидеть» потерю положительной определённости.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:67
+    quote: '`F = √(y1² + y2²) + b·y1` и проверим, при'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:92
+    quote: 1. Запустите код, убедитесь, что `det g > 0` и `trace g > 0` при `|b| < 1`.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:93
+    quote: 2. Подставьте `b = 1` и `b = 1.5` — увидите потерю положительной определённости
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-protocol-check
+  claim_en: 'Writer''s check: the code evaluates g only at the single direction (y1=1, y2=0); a hand and SymPy calculation
+    at that direction gives det g = (1+b)^3, which stays positive for b = 1 and b = 1.5, while the degeneration appears in
+    the opposite direction (y1=-1, y2=0). As written, step 2 of the protocol would not show the loss it announces.'
+  claim_ru: 'Проверка автора записи: код вычисляет g только в одном направлении (y1=1, y2=0); расчёт вручную и в SymPy в этом
+    направлении даёт det g = (1+b)^3, что остаётся положительным при b = 1 и b = 1.5, а вырождение возникает в противоположном
+    направлении (y1=-1, y2=0). В записанном виде шаг 2 протокола не покажет объявленной потери.'
+  type: claim-check
+  polarity: negative
+  scope_en: Writer's own computation with SymPy (det g at (1,0) is 8 for b = 1 and 15.625 for b = 1.5; at (-1,0) it is 0 and
+    -0.125); not verified by another agent.
+  scope_ru: Собственный расчёт автора записи в SymPy (det g в (1,0) равен 8 при b = 1 и 15.625 при b = 1.5; в (-1,0) — 0 и
+    -0.125); другим агентом не проверен.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:82
+    quote: '# проверки в точке направления (y1=1, y2=0):'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:85
+    quote: 'print("det g =", sp.simplify(g.det().subs(subs)))   # должен быть > 0'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:93
+    quote: 2. Подставьте `b = 1` и `b = 1.5` — увидите потерю положительной определённости
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Verifier recomputed with SymPy: det g at (1,0) = (1+b)^3 (8 for b=1, 15.625 for b=1.5); at (-1,0) it is (1-b)^3
+      (0 and -0.125). Matches the writer. It is the writer''s computation, not a statement of the document, so the record
+      stays stated. RU: Проверяющий пересчитал в SymPy: det g в (1,0) = (1+b)^3 (8 при b=1, 15.625 при b=1.5); в (-1,0) =
+      (1-b)^3 (0 и -0.125). Совпадает с писателем. Это вычисление писателя, а не утверждение документа, поэтому запись остаётся
+      stated.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-safety
+  claim_en: The Safety section states that the main risk is wrong claims, not physical risk; assumptions must be stated, standard
+    Finsler metrics separated from pseudo-Finsler and conic variants, and Randers's historical physical interpretations not
+    presented as modern consensus.
+  claim_ru: Раздел «Безопасность» говорит, что главный риск — ошибочные утверждения, а не физический; предположения надо указывать
+    явно, стандартные финслеровы метрики отделять от псевдо-финслеровых и конических вариантов, а исторические физические
+    интерпретации Рандерса не выдавать за современный консенсус.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:100
+    quote: Это математический урок; главный риск — не физический, а ошибочные утверждения.
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:103
+    quote: исторические физические интерпретации Рандерса за современный консенсус.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-outcome
+  claim_en: 'Stated outcome: the learner can give the exact definition of a Minkowski norm, compute the fundamental tensor
+    and apply Euler identities, explain strong convexity, show on the Cartan tensor where Finsler geometry departs from Riemannian,
+    and tell correct examples (Euclidean, Randers) from borderline ones (l^1, l^infinity) by numerically checking convexity.
+    No assessment is shown.'
+  claim_ru: 'Заявленный результат: ученик умеет дать точное определение нормы Минковского, вычислить фундаментальный тензор
+    и применить тождества Эйлера, объяснить сильную выпуклость, показать на тензоре Картана, где финслерова геометрия отходит
+    от римановой, и отличить корректные примеры (евклидов, Рандерс) от пограничных (l^1, l^бесконечность), численно проверив
+    выпуклость. Оценки не показано.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:109
+    quote: 'После урока ученик умеет: дать точное определение нормы Минковского с тремя'
+    relation: supports
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/content.md:112
+    quote: определённость `g_ij` = строгая выпуклость индикатрисы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52
+- id: f-b52-m1l2-draft
+  claim_en: The lesson descriptor has status draft.
+  claim_ru: Дескриптор урока имеет статус draft.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/finsler-geometry/modules/01-foundations-minkowski-finsler/lessons/02-minkowski-norms-and-fundamental-tensor/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b52
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b52

@@ -1,0 +1,62 @@
+run_id: run-courses-hub-ver-b63
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/rtos-embedded-os (knowledge/deep-research README, research-brief, school-context, sources.yaml, open-questions;
+    knowledge README, research and source-materials tables, safety notes; modules index, module 1 files, lessons 1 and 2)
+  findings_checked: 91
+  passed: 90
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b63-rtos-school-context-scaffold-vs-lessons
+notes: 'Batch b63 (RTOS and embedded OS course: deep-research package, knowledge folders, safety notes, modules index, module
+  1 and its two lessons). All 106 quotes stand at their locators (quote_check 0 errors) and were read in context. Own-text
+  findings that pass are set to proven = the document says this; nothing outside the files was checked (the retellings of
+  Liu and Layland, the bounded-overhead statement for FreeRTOS, Zephyr and CMSIS-RTOS2, POSIX, SystemView and the reference-list
+  cautions are study-text and stay stated). Counts checked against the files: the registry has 25 entries (14 official docs,
+  4 academic, 3 standard, 4 school; 21 of the first three), the references list has 8 rows, the modules index has 5 modules
+  of 2 lessons. Fidelity: the course states goals and ability outcomes only as intended results with no learner data or assessment;
+  it states what is planned versus written (module and lesson metadata say draft; labs are a recommended track, lab notebooks
+  and board materials are absent; module 2-5 lessons not read in this batch); it makes no claim about health or ability effects,
+  and the one body-or-mind rule is a prohibition on promising treatment or diagnosis; it limits itself (no certification claims,
+  no universal timing guarantees, lab result is not proof). Sources are named and mostly resolved only as probable (not opened),
+  as the writer says. Minor notes, not failures: several findings quote one line while the claim covers a short list in the
+  same place (readme-contents, sources-count, version-caution, cautions-version, seed-expansion, folders, eight-refs) and
+  each was confirmed against the neighbouring lines or files; the 8-item count in seed-expansion is printed in school-context.md:62,
+  not in the quoted line; sources-scaffold-note and the failed inconsistency finding both rest on the same dated-snapshot
+  question. No personal data, prices, student data or contract terms found. Document and sources parts left semantic pending
+  for the assembler. Failed reasons — f-b63-rtos-school-context-scaffold-vs-lessons: The context file says lesson content
+  is "still scaffold" (Outcome, Core Notes, Practice) and gives no date; it does not say the lessons hold no deep technical
+  content. A snapshot older than lessons 1-2 is staleness, not two contradicting statements, so internal-inconsistency is
+  not supported. The quoted facts are accurate; kept open.'
+prompt_version: knowledge-verify/1.0
+standard: asrp-knowledge/1.2
+inputs:
+- path: courses/rtos-embedded-os (knowledge/deep-research README, research-brief, school-context, sources.yaml, open-questions;
+    knowledge README, research and source-materials tables, safety notes; modules index, module 1 files, lessons 1 and 2)
+  sha256: null
+outputs:
+- path: knowledge/findings/b63-rtos-deep-research-readme.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-deep-research-sources.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-m1-lesson-1.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-m1-lesson-2.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-modules-and-module-1.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-open-questions.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-references-and-source-map.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-research-brief.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-safety.yaml
+  sha256: null
+- path: knowledge/findings/b63-rtos-school-context.yaml
+  sha256: null

@@ -1,0 +1,114 @@
+run_id: run-courses-hub-ver-b49
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/embedded-systems/lectures/README
+  findings_checked: 6
+  passed: 5
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-lec-no-status
+- path: courses/embedded-systems/modules/README
+  findings_checked: 4
+  passed: 3
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-mod-beyond-main-line
+- path: courses/embedded-systems/modules/01-mcu-architecture-toolchain
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: courses/embedded-systems/modules/02-c-cpp-correctness
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  promoted_core: 0
+- path: courses/embedded-systems/modules/03-peripherals-drivers
+  findings_checked: 7
+  passed: 6
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-m03-bilingual-content
+- path: courses/embedded-systems/modules/04-build-test-debug
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+- path: courses/embedded-systems/modules/05-power-reliability
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  promoted_core: 0
+- path: courses/embedded-systems/modules/06-qnx-deep-case
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-m06-bilingual-content
+- path: courses/embedded-systems/modules/07-tron-tkernel-deep-case
+  findings_checked: 7
+  passed: 6
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-m07-bilingual-content
+- path: courses/embedded-systems/modules/08-open-rtos-platforms
+  findings_checked: 7
+  passed: 6
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-b49-m08-bilingual-content
+notes: 'Batch b49 (embedded-systems course: lectures index, modules index, module overviews 01-08). 67 findings, 105 quotes;
+  quote_check 0 errors and each claim compared with the text at its locator and the surrounding file. 61 passed, 6 failed
+  (one overstated absence of status, one wrong ranking, four bilingual-content claims where the RU file is partial or the
+  module files were wrongly said to be absent). Passing own-text findings that were stated are set to proven = the document
+  says this (54); study-text findings stay stated; two absence statements (no required output, modules index has no status)
+  stay stated, since a quote cannot prove an absence; failed findings are set to open. Fidelity: draft status of modules 01-05
+  (modules 06-08 carry no status field), the learner outcomes as intended only, the lecture/module index count mismatch (26
+  vs 52), the partial RU twins of modules 03, 06, 07, 08, and uncited technical claims (volatile, microkernel relevance, platform
+  roles) are recorded faithfully. Also noted: modules 04 and 05 also lack a Required Output section, not only 02. The mixed-language-titles
+  finding passes but "Russian only" for modules 01-05 ignores English technical terms inside the titles. No personal data,
+  prices, student data or contract terms found. Document and source records were not changed; no core promoted. Failed reasons:
+  f-b49-lec-no-status: The same file calls each lesson "a complete bilingual (EN/RU) lecture" (line 3), a completeness statement
+  that is close to a final status, so "no draft or final status" is stated more strongly than the text supports; the table
+  itself shows no draft flag. f-b49-mod-beyond-main-line: Claim says modules 14 and 15 have the largest lesson counts; module
+  14 has 10 but module 15 has 7 and module 08 has 8, so only module 14 is the largest. f-b49-m03-bilingual-content: contents/ru.md
+  has the Required Output heading with no list (the seven items are missing), so the two files do not hold the same text.
+  f-b49-m06-bilingual-content: contents/ru.md has only the Purpose text; Core Questions, Required Output and Completion headings
+  are empty, so the files do not hold the same text (the writer recorded this in f-b49-m06-ru-partial). f-b49-m07-bilingual-content:
+  contents/ru.md has only the Purpose text; the three later sections are empty, so the files do not hold the same text (see
+  f-b49-m07-ru-partial). f-b49-m08-bilingual-content: The claim says module 08 has no module.yaml or contents files; it has
+  module.yaml, contents/en.md and contents/ru.md (and f-b49-m08-twin-ru-thin quotes contents/ru.md). The ru.md is also much
+  shorter than en.md.'
+prompt_version: knowledge-verify/1.0
+inputs: &id001
+- path: knowledge/findings/b49-lectures-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-modules-readme.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-01-mcu-architecture-toolchain.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-02-c-cpp-correctness.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-03-peripherals-drivers.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-04-build-test-debug.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-05-power-reliability.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-06-qnx-deep-case.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-07-tron-tkernel-deep-case.yaml
+  sha256: n/a
+- path: knowledge/findings/b49-module-08-open-rtos-platforms.yaml
+  sha256: n/a
+outputs: *id001

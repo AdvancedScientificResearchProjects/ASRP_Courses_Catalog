@@ -1,0 +1,127 @@
+standard: asrp-knowledge/1.2
+run_id: vrf-courses-hub-b39
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/body-building/knowledge/deep-research
+  sha256: null
+- path: courses/body-building/guide
+  sha256: null
+- path: courses/body-building/modules/01-vvedenie-i-bezopasnost
+  sha256: null
+- path: courses/body-building/knowledge/research
+  sha256: null
+outputs:
+- path: knowledge/findings/b39-bb-deep-research.yaml
+  sha256: null
+- path: knowledge/findings/b39-bb-guide-showcase.yaml
+  sha256: null
+- path: knowledge/findings/b39-bb-module1-lessons.yaml
+  sha256: null
+- path: knowledge/findings/b39-bb-references-safety-sources.yaml
+  sha256: null
+counts:
+  findings_checked: 109
+  passed: 107
+  failed: 2
+  promoted_core: 0
+documents:
+- path: courses/body-building/knowledge/deep-research
+  findings_checked: 36
+  passed: 35
+  failed: 1
+  failed_ids:
+  - f-bbd-planned-use
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors) and read in context in deep-research README, research-brief, school-context,
+    open-questions, sources.yaml (20 entries, each with modules, use and caution: confirmed) and knowledge/README. Own-text
+    passes set proven (the document says this); study-text and own-data stay stated. Fair reading: the layer limits itself
+    (no guaranteed gain, no treatment, no universal safety; landing and media context not evidence; ACSM 2026 entry says check
+    publication details; sleep-training article not to be used to promise skill transfer) and the brief claims no effect beyond
+    ''develops strength, muscle function and training literacy''. Failed: f-bbd-planned-use, because ''planned, not done''
+    goes beyond ''suitable for'' in README.md:30-39 (only platform sync is explicitly future). Weak points on passed findings:
+    some locators are one to two lines before the quoted text (sources.yaml:21 vs 23) but stay inside the check window. links_research
+    is empty in the document record; the research catalog holds no thesis on resistance training, so this is correct. No personal
+    data, price or student data (course ID is a repository identifier and is not recorded). Core candidates not promoted (K12
+    needs falsifiability fields).'
+  notes_ru: 'Цитаты дословны (quote_check без ошибок), прочитаны в контексте README, research-brief, school-context, open-questions,
+    sources.yaml (20 записей, у каждой modules, use и caution: подтверждено) и knowledge/README. Проходы own-text получили
+    proven (документ так говорит); study-text и own-data остаются stated. Слой сам себя ограничивает (нет гарантий набора,
+    лечения и универсальной безопасности; лендинг и медиа не доказательства; запись ACSM 2026 требует проверить выходные данные;
+    статью о тренировке во сне нельзя использовать для обещания переноса навыка), эффектов сверх «развивает силу, мышечную
+    функцию и тренировочную грамотность» бриф не заявляет. Не пройден f-bbd-planned-use: «запланировано, не сделано» шире,
+    чем «подходит для» (README.md:30-39). links_research пуст: в каталоге исследований нет тезисов о силовых тренировках.
+    Персональных данных, цен, данных студентов нет. Кандидаты в core не повышены.'
+- path: courses/body-building/guide
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - f-bbg-production-data
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors) and read in context in guide README, SAFETY, SOURCES, OPEN and NO_LOSS.
+    Own-text passes set proven; study-text and own-data stay stated; f-bbg-layer-published-word is true to the text but a
+    reading, so it stays stated. Fair reading: the guide quotes the course''s safety file faithfully (not a medical service,
+    stop rules, editorial ban on result promises), states what the repository does not state (audience, prerequisites, authors,
+    evidence class) and says nothing shows publication; it makes no health or ability claim. Failed: f-bbg-production-data,
+    because ''planned, not done'' is the writer''s inference (scope admits the guide does not say it) and lessons already
+    cite REF ids. The learner-records rule is a rule, not student data; no student data, price, personal name or secret recorded
+    (the course ID and confirm token in the CLI example are left out).'
+  notes_ru: 'Цитаты дословны (quote_check без ошибок), прочитаны в контексте README, SAFETY, SOURCES, OPEN и NO_LOSS руководства.
+    Проходы own-text получили proven; study-text и own-data остаются stated; f-bbg-layer-published-word верно тексту, но это
+    прочтение, потому stated. Руководство верно цитирует файл безопасности (не медицинская услуга, правила остановки, запрет
+    обещаний результата), прямо называет нераскрытое (аудитория, требования, авторы, класс доказательности) и не показывает
+    публикацию; эффектов для здоровья не заявляет. Не пройден f-bbg-production-data: «запланировано, не сделано» — вывод писателя,
+    а уроки уже ссылаются на REF. Правило о записях учеников — правило, не данные студентов; персональных данных, цен, секретов
+    нет.'
+- path: courses/body-building/modules/01-vvedenie-i-bezopasnost
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors) and read in full against modules/README.md, module README, module content.md,
+    module.yaml, both lesson.yaml and both lesson content.md. All 28 pass. Own-text passes set proven; study-text and the
+    internal-inconsistency finding f-bbm-audience-vs-guide stay stated (reading). Fair reading: lessons teach technique before
+    weight, gradual progression, stop rules, say the course is not medical or rehabilitation, and cite ACSM, WHO, Schoenfeld
+    and the stretching review for specific points; the same texts state unsourced effects (shape, tone, back, posture, energy;
+    female hormonal profile ''myth''; ''safe and useful for women'') which the findings record as E0 own-text, not as supported.
+    Draft status confirmed in module.yaml, both lesson.yaml and both content.md. Only module 1 is covered; modules 2-5 are
+    outside the batch. No health effect is recorded as established; no personal data, price or student data.'
+  notes_ru: Цитаты дословны (quote_check без ошибок), прочитаны полностью вместе с modules/README.md, README и content.md
+    модуля, module.yaml, обоими lesson.yaml и content.md уроков. Все 28 пройдены. Own-text получили proven; study-text и f-bbm-audience-vs-guide
+    остаются stated (прочтение). Уроки учат технике прежде веса, постепенности, правилам остановки, заявляют, что курс не
+    медицинский, и ссылаются на ACSM, WHO, Schoenfeld и обзор о растяжке; те же тексты утверждают без источника эффекты (форма,
+    тонус, спина, осанка, энергия; «миф» о гормональном профиле; «безопасно и полезно для женщин»), что записано как E0 own-text,
+    а не как подтверждённое. Статус draft подтверждён. Охвачен только модуль 1. Персональных данных, цен, данных студентов
+    нет.
+- path: courses/body-building/knowledge/research
+  findings_checked: 23
+  passed: 23
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'Quotes verbatim (quote_check 0 errors) and read in context in bodybuilding-references md and tsv, research README,
+    training-safety, landing-context, source-materials README and course-source-map.tsv, plus sources.yaml for the two cross-file
+    mismatches (DOI of REF-002 and year of REF-009: both confirmed). Own-text passes set proven; study-text and own-data stay
+    stated. Fair reading: every reference carries a use and a caution, the safety file bans result and treatment promises,
+    the landing copy is classed as positioning not evidence, and the one unqualified result wording in the landing copy (''safe
+    progression without injuries'') is recorded as such. Weak points on passed findings: f-bbr-ten-references scope sentence
+    is awkwardly worded (count of three Schoenfeld works is right); f-bbr-source-map-two-rows mixes source ids self and bbr-media-sleep
+    inside one own-data finding; f-bbr-course-takeaways scope says the takeaways summarise the ten references, which is a
+    reading (the file does not say so); the scope remark on the landing wording (''would not allow'') is the writer''s inference,
+    the claim itself is faithful. No personal data (the interviewee named in the media file path is not recorded), price or
+    student data.'
+  notes_ru: 'Цитаты дословны (quote_check без ошибок), прочитаны в контексте списка литературы (md и tsv), README, training-safety,
+    landing-context, README и карты источников, а также sources.yaml для двух расхождений (DOI REF-002 и год REF-009: оба
+    подтверждены). Own-text получили proven; study-text и own-data остаются stated. У каждой ссылки есть применение и оговорка,
+    файл безопасности запрещает обещания результата и лечения, лендинг назван позиционированием, а единственная безоговорочная
+    формулировка результата («безопасная прогрессия без травм») записана как таковая. Слабые места: формулировка scope в f-bbr-ten-references
+    неловка; f-bbr-source-map-two-rows смешивает id self и bbr-media-sleep; scope в f-bbr-course-takeaways («обобщают десять
+    ссылок») и «would not allow» в f-bbr-landing-wording — прочтение писателя. Персональных данных (интервьюируемый в пути
+    файла не записан), цен, данных студентов нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

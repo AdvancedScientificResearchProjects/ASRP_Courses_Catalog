@@ -1,0 +1,301 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-msf-low-voltage-scope
+  claim_en: The safety file limits the basic course to low-voltage circuits on a breadboard and forbids mains voltage.
+  claim_ru: Файл безопасности ограничивает базовый курс низковольтными схемами на макетной плате и запрещает сетевое напряжение.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:3
+    quote: Базовый курс работает только с низковольтными схемами на макетной плате.
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:7
+    quote: не работать с сетевым напряжением;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-power-off
+  claim_en: 'Rule: assemble and change the circuit only with the power off.'
+  claim_ru: 'Правило: собирать и менять схему только при отключённом питании.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:8
+    quote: собирать и менять схему только при отключенном питании;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-current-limit
+  claim_en: 'Rule: start with a current-limited supply, and use a current-limiting resistor for LEDs and for transistor bases
+    or gates where needed.'
+  claim_ru: 'Правило: начинать с источника с ограничением тока и ставить токоограничивающий резистор для светодиодов и баз
+    или затворов, где нужно.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:9
+    quote: начинать с ограниченного тока источника питания;
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:12
+    quote: использовать резистор ограничения тока для светодиодов и баз/затворов там, где это нужно;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-polarity-short
+  claim_en: 'Rule: check the polarity of electrolytic capacitors, diodes and IC power, and never short supply directly to
+    ground.'
+  claim_ru: 'Правило: проверять полярность электролитических конденсаторов, диодов и питания микросхем и не замыкать питание
+    прямо на землю.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:10
+    quote: проверять полярность электролитических конденсаторов, диодов и питания микросхем;
+    relation: supports
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:11
+    quote: не замыкать напрямую питание на землю;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-esd
+  claim_en: 'Rule: take ESD into account for CMOS chips and sensors.'
+  claim_ru: 'Правило: учитывать ESD для CMOS-микросхем и сенсоров.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:13
+    quote: учитывать ESD для CMOS-микросхем и сенсоров;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-instrument-ground
+  claim_en: 'Rule: do not connect a logic analyzer or oscilloscope to unknown levels without checking the ground and the input
+    range.'
+  claim_ru: 'Правило: не подключать логический анализатор или осциллограф к неизвестным уровням без проверки земли и диапазона
+    входов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:14
+    quote: не подключать логический анализатор или осциллограф к неизвестным уровням без проверки земли и диапазона входов;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57
+- id: f-msf-stop-on-fault
+  claim_en: 'Rule: on heat, smell, smoke or unstable behaviour, cut the power at once.'
+  claim_ru: 'Правило: при нагреве, запахе, дыме или нестабильной работе сразу отключить питание.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/microelectronics/knowledge/safety/electronics-lab-safety.md:15
+    quote: при нагреве, запахе, дыме или нестабильной работе сразу отключить питание.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b57
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b57

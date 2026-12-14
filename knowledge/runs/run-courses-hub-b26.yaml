@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b26
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/02-evidence-ladder-chain-of-custody-i-red-team-myshlenie/content.md
+  sha256: null
+- path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/03-statistics-of-not-knowing/content.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b26-uap-m01-l02-evidence-ladder.yaml
+  sha256: null
+- path: knowledge/findings/b26-uap-m01-l03-statistics.yaml
+  sha256: null
+counts:
+  findings: 67
+notes: Writer run; the model is not recorded in `origin`.

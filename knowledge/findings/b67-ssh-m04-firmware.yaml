@@ -1,0 +1,1583 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b67-firmware-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 4 (firmware, secrets and updates) and its two lessons
+    as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 4 (прошивка, секреты и обновления) и два его урока
+    как черновик (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-module-structure
+  claim_en: 'The module lists two lessons: secrets, configs and secure storage; signing, rollback, OTA and firmware resilience.
+    The README repeats the same two-lesson list.'
+  claim_ru: 'Модуль включает два урока: секреты, конфиги и secure storage; подпись, rollback, OTA и firmware resilience. README
+    повторяет тот же список из двух уроков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/module.yaml:15
+    quote: 'path: lessons/01-secrets-config-secure-storage/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/module.yaml:19
+    quote: 'path: lessons/02-signing-rollback-ota-resilience/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/README.md:7
+    quote: '- 1. [Секреты, конфиги и secure storage](lessons/01-secrets-config-secure-storage/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/README.md:8
+    quote: '- 2. [Подпись, rollback, OTA и firmware resilience](lessons/02-signing-rollback-ota-resilience/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-module-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage of the course) and names no topic-specific content; the same text sits
+    in the other modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа курса) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-module-outcome-claim
+  claim_en: The module states, without any assessment or data, that after it the learner can explain the key limits of the
+    topic, carry out a minimal practice and record the result in an engineering or research journal.
+  claim_ru: Модуль заявляет, без оценки и данных, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и зафиксировать результат в инженерном или исследовательском журнале.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/content.md:11
+    quote: минимальную практику и зафиксировать результат в инженерном/исследовательском журнале.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-module-source-guidance
+  claim_en: The module's source guidance points to two folders of the course (knowledge/source-materials for the authorial
+    and media frame, knowledge/research for verifiable publications, standards and documentation) and names no work.
+  claim_ru: Указание по источникам модуля отсылает к двум папкам курса (knowledge/source-materials для авторской и медийной
+    рамки, knowledge/research для проверяемых публикаций, стандартов и документации) и не называет ни одной работы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-goal
+  claim_en: Lesson 1 teaches how to separate configuration from secrets, where to store secrets safely and how not to spill
+    them through diagnostics, dumps and tracing.
+  claim_ru: Урок 1 учит отделять конфигурацию от секретов, безопасно хранить секреты и не разливать их случайно через диагностику,
+    дампы и трассировку.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:10
+    quote: урок про то, как отделить конфигурацию от секретов, где секреты безопасно
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:11
+    quote: хранить и как не разлить их случайно через диагностику, дампы и трассировку.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-hardcode-iot-risk
+  claim_en: The lesson says hardcoded secrets are one of the persistent risk items in IoT, citing the OWASP IoT Top 10 (REF-006).
+  claim_ru: Урок говорит, что хардкод секретов — один из устойчивых пунктов риска в IoT, ссылаясь на OWASP IoT Top 10 (REF-006).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref006
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:12
+    quote: Хардкод секретов — один из устойчивых пунктов риска в IoT [REF-006].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-firmware-image-readable
+  claim_en: The lesson states that a firmware image can often be read from flash and that a hardcoded secret is almost impossible
+    to fix after thousands of devices are released; no reference or figure is given.
+  claim_ru: Урок утверждает, что образ прошивки часто можно считать с флешки, а исправить зашитый секрет после выпуска тысяч
+    устройств почти невозможно; ссылки и цифр нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:8
+    quote: 'embedded это особенно больно: образ прошивки часто можно считать с флешки, а'
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:9
+    quote: исправить «зашитый» секрет после выпуска тысяч устройств почти невозможно. Этот
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-config-vs-secret-rule
+  claim_en: The lesson teaches that config describes behaviour and may live in the repository while a secret grants access
+    and must not enter git or the image in clear; secrets come through environment or protected storage and .env goes into
+    .gitignore.
+  claim_ru: Урок учит, что конфиг описывает поведение и может лежать в репозитории, а секрет даёт доступ и не должен попадать
+    в git или образ в открытом виде; секреты подают через окружение или защищённое хранилище, .env — в .gitignore.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:16
+    quote: '**Конфиг и секрет — это не одно и то же.** Конфиг описывает поведение (адреса,'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:19
+    quote: подаются через окружение или защищённое хранилище, а не пишутся в код, и `.env`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-git-history-token
+  claim_en: The lesson states that a token that entered git history counts as compromised even after the file is deleted,
+    because it stays in git objects; no reference is given.
+  claim_ru: Урок утверждает, что токен, попавший в историю git, считается скомпрометированным даже после удаления файла, потому
+    что остаётся в объектах git; ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:21
+    quote: ключи — токен, случайно попавший в историю, считается скомпрометированным даже
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:22
+    quote: после удаления файла, потому что остаётся в объектах git.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-storage-layers
+  claim_en: 'The lesson ranks four storage layers by falling trust: hardcode in firmware (worst), open config on the file
+    system, encryption at rest with the key kept elsewhere, and a hardware root of trust (TPM, Secure Element, TrustZone,
+    MCU keystore).'
+  claim_ru: 'Урок ранжирует четыре слоя хранения по убыванию доверия: хардкод в прошивке (худший), открытый конфиг на ФС,
+    шифрование на покое с ключом в отдельном месте и аппаратный корень доверия (TPM, Secure Element, TrustZone, keystore MCU).'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:24
+    quote: '**Слои хранения по убыванию доверия.** (1) *Хардкод в прошивке* — худший вариант:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:29
+    quote: (нельзя класть ключ рядом с шифртекстом). (4) *Аппаратный корень доверия* — TPM,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-hardcode-strings
+  claim_en: The lesson states that strings hardcoded in firmware can be extracted from the image with the ordinary strings
+    tool; no reference is given.
+  claim_ru: Урок утверждает, что строки, зашитые в прошивку, извлекаются из образа обычным инструментом strings; ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:25
+    quote: строки извлекаются из образа обычным `strings`. (2) *Открытый конфиг на ФС* —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-hardware-root-private-key
+  claim_en: The lesson states that in a hardware root of trust the private key is generated and kept in the chip and never
+    leaves it, only operations (signing, decryption) being exposed; no reference is given.
+  claim_ru: Урок утверждает, что в аппаратном корне доверия приватный ключ генерируется и хранится в чипе и не покидает его,
+    наружу выдаются только операции (подпись, расшифровка); ссылки нет.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:31
+    quote: генерируется и хранится в чипе и физически не покидает его, наружу выдаются
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-nist-isolated-storage
+  claim_en: The lesson says NIST recommends protected, isolated storage of critical keys and configuration rather than keeping
+    them next to ordinary memory, citing REF-002 (the register names NIST SP 800-193); whether that document says so in these
+    words was not checked.
+  claim_ru: Урок говорит, что NIST рекомендует защищённое изолированное хранение критичных ключей и конфигурации, а не их
+    соседство с обычной памятью, ссылаясь на REF-002 (реестр называет NIST SP 800-193); говорит ли документ так именно, не
+    проверялось.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:33
+    quote: NIST рекомендует именно защищённое, изолированное хранение критичных ключей и
+    relation: supports
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:34
+    quote: конфигурации, а не их соседство с обычной памятью [REF-002].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-ssh-key-handling
+  claim_en: The lesson teaches that a private SSH key is kept with 600 permissions, ideally under a passphrase and in ssh-agent,
+    and only the public part sits on the device in authorized_keys, citing the OpenSSH manual (REF-003).
+  claim_ru: Урок учит, что приватный SSH-ключ хранится с правами 600, по возможности под парольной фразой и в ssh-agent, а
+    на устройстве лежит только публичная часть в authorized_keys, ссылаясь на руководство OpenSSH (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:37
+    quote: SSH-ключ хранится с правами `600`, по возможности под парольной фразой и в
+    relation: supports
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:38
+    quote: ssh-agent, а на устройстве лежит только публичная часть в `authorized_keys`
+    relation: supports
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:39
+    quote: '[REF-003]. Общий «зашитый» во всю партию приватный ключ — антипаттерн: компрометация'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-shared-key-antipattern
+  claim_en: The lesson calls one private key baked into a whole device batch an anti-pattern, because compromising one device
+    compromises all.
+  claim_ru: 'Урок называет один приватный ключ, зашитый во всю партию устройств, антипаттерном: компрометация одного устройства
+    компрометирует все.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:39
+    quote: 'Общий «зашитый» во всю партию приватный ключ — антипаттерн: компрометация'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:40
+    quote: одного устройства компрометирует все.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-diagnostics-leak-strace-core
+  claim_en: 'The lesson names diagnostics as the main leak path: strace shows arguments and data of system calls including
+    passwords and tokens (REF-007), and a core dump keeps keys and sessions (REF-008); it adds debug logs, shell history and
+    /proc/<pid>/environ.'
+  claim_ru: 'Урок называет диагностику главным каналом утечки: strace показывает аргументы и данные системных вызовов, включая
+    пароли и токены (REF-007), а core dump хранит ключи и сессии (REF-008); добавляет debug-логи, history shell и /proc/<pid>/environ.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:44
+    quote: системных вызовов, включая пароли и токены, проходящие через процесс [REF-007].
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:45
+    quote: Core dump — это снимок всей памяти процесса, и в нём остаются ключи и сессии
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-never-log-secrets-rule
+  claim_en: 'The lesson sets a rule: do not log secrets, treat traces and dumps containing secrets as sensitive artifacts,
+    and do not print token-bearing environments into a journal.'
+  claim_ru: 'Урок задаёт правило: секрет не логировать, трассировки и дампы с секретами считать чувствительными артефактами,
+    окружение с токенами не печатать в журнал.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:47
+    quote: '`/proc/<pid>/environ`. Поэтому правило: секрет не логируем, трассировки и дампы с'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-practice-fake-token
+  claim_en: The practice first hardcodes a fake token, shows with strings that it is visible in the binary, then fixes it
+    via .env, permissions and environment, simulates a leak with strace and builds a leak checklist; only fake secrets are
+    used.
+  claim_ru: Практика сначала зашивает фейковый токен и показывает через strings, что он виден в бинарнике, затем исправляет
+    через .env, права и окружение, моделирует утечку через strace и составляет чеклист утечек; используются только фейковые
+    секреты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:56
+    quote: 'Сначала «сделайте плохо»: захардкодьте фейковый токен `TOKEN=DEMO123` прямо в'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:72
+    quote: Все действия выполняются с фейковыми секретами на учебном стенде или на системах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-scope-own-systems
+  claim_en: The lesson puts extracting secrets from other people's firmware, configs or dumps outside the course; the aim
+    is to protect and diagnose one's own systems, and practice files holding sensitive data are to be kept restricted, not
+    committed and deleted after review.
+  claim_ru: 'Урок выносит извлечение секретов из чужих прошивок, конфигов или дампов за рамки курса: цель — защищать и диагностировать
+    свои системы; файлы практики с чувствительными данными хранить с ограничением, не коммитить, удалять после разбора.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:73
+    quote: с письменным разрешением владельца. Извлечение секретов из чужих прошивок,
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:74
+    quote: конфигов или дампов — вне рамок курса; здесь мы учимся защищать и диагностировать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l1-outcome
+  claim_en: The lesson states that afterwards the learner can tell config from secret, choose a storage layer by trust level,
+    keep SSH and TLS keys with correct permissions and per-device uniqueness, and close typical leak channels; no assessment
+    is described.
+  claim_ru: Урок заявляет, что после него ученик умеет отличать конфиг от секрета, выбирать слой хранения по уровню доверия,
+    держать SSH- и TLS-ключи с корректными правами и per-device уникальностью и закрывать типовые каналы утечки; оценка не
+    описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/01-secrets-config-secure-storage/content.md:82
+    quote: 'После урока ученик умеет: отличать конфиг от секрета, выбирать слой хранения по'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-goal
+  claim_en: Lesson 2 teaches signing (a device installs only what a trusted key signed), rollback protection and OTA update
+    as one architecture of firmware resilience.
+  claim_ru: Урок 2 учит подпись (устройство ставит только подписанное доверенным ключом), защиту от rollback и OTA-обновление
+    как единую архитектуру firmware resilience.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:10
+    quote: работают в связке — криптографическая **подпись** (устройство ставит только то,
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:13
+    quote: но без риска «окирпичить» устройство). Этот урок учит видеть их как единую
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-compromised-firmware-voids-defences
+  claim_en: The lesson argues that if an attacker can replace a firmware image or roll a device back to an old vulnerable
+    version, all higher defences (SSH keys, secure storage) mean nothing, since a compromised code checks them; no reference
+    is given.
+  claim_ru: Урок доказывает, что если злоумышленник сможет подменить образ прошивки или откатить устройство на старую уязвимую
+    версию, все защиты выше (SSH-ключи, secure storage) теряют смысл, ведь их проверяет скомпрометированный код; ссылки нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:7
+    quote: прошивки или откатить устройство на старую уязвимую версию, все защиты выше
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:8
+    quote: '(SSH-ключи, secure storage из прошлого урока) перестают что-либо значить: их'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-secure-boot-chain
+  claim_en: The lesson describes secure boot as an immutable root of trust verifying the signature of the next loader at each
+    stage, the chain breaking at the first mismatch, citing REF-002.
+  claim_ru: Урок описывает secure boot как неизменяемый корень доверия, проверяющий подпись следующего загрузчика на каждом
+    этапе, с разрывом цепочки при первом несовпадении, ссылаясь на REF-002.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:18
+    quote: '**Подпись и chain of trust.** Современная защита прошивки строится на secure boot:'
+    relation: supports
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:22
+    quote: рвётся при первом несовпадении [REF-002]. Технически устройство хранит **публичный**
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-private-key-never-leaves
+  claim_en: The lesson states that the signing private key never leaves an HSM or protected build server and that its compromise
+    means compromise of the whole device fleet.
+  claim_ru: Урок утверждает, что приватный ключ подписи никогда не покидает HSM или защищённый билд-сервер, а его компрометация
+    означает компрометацию всего парка устройств.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:24
+    quote: производителя в защищённой среде. Приватный ключ никогда не покидает HSM/защищённый
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:25
+    quote: билд-сервер — его компрометация означает компрометацию всего парка устройств.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-nist-protection-principle
+  claim_en: 'The lesson says NIST SP 800-193 formalizes the Protection principle: firmware and its critical data should be
+    updated only through an authenticated mechanism (REF-002); not checked against the standard.'
+  claim_ru: 'Урок говорит, что NIST SP 800-193 формализует принцип Protection: firmware и его критичные данные должны обновляться
+    только через аутентифицированный механизм (REF-002); с самим стандартом не сверялось.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:26
+    quote: 'NIST SP 800-193 формализует это как принцип Protection: firmware и его критичные'
+    relation: supports
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:27
+    quote: данные должны обновляться только через аутентифицированный механизм [REF-002].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-anti-rollback-counter
+  claim_en: 'The lesson explains anti-rollback as a monotonic version counter in write-once storage (eFuse or secure counter):
+    an image is accepted only if its version is not below the counter, and a validly signed old image is rejected; no reference
+    is given.'
+  claim_ru: 'Урок объясняет anti-rollback как монотонный счётчик версий в хранилище без перезаписи вниз (eFuse или secure
+    counter): образ принимается, только если его версия не меньше счётчика, а валидно подписанный старый образ отвергается;
+    ссылки нет.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:29
+    quote: '**Rollback protection.** Подписи мало: старая версия тоже была подписана'
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:31
+    quote: прошивку. Реализуют это монотонным счётчиком версий, который хранится в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-efuse-irreversible-caveat
+  claim_en: 'The lesson adds an engineering caveat: burning an eFuse is irreversible, so the counter must be raised carefully
+    and only after an update is confirmed working, or recovery paths may be lost.'
+  claim_ru: 'Урок добавляет инженерную оговорку: сжигание eFuse необратимо, поэтому счётчик нужно повышать осторожно и только
+    после подтверждённо рабочего обновления, иначе можно лишить себя путей восстановления.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:35
+    quote: обновлении счётчик повышается. Откат на образ со старым номером отвергается даже
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:36
+    quote: 'при валидной подписи. Важная инженерная оговорка: сжигание eFuse необратимо,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-ab-ota-fail-safe
+  claim_en: The lesson states that A/B (dual-bank) OTA writes a new image to the inactive slot, checks signature and integrity,
+    then switches, and falls back automatically on failed self-check, giving a fail-safe property (a failed update never leaves
+    the device without working firmware); no reference is given.
+  claim_ru: Урок утверждает, что A/B (dual-bank) OTA пишет новый образ в неактивный слот, проверяет подпись и целостность
+    и только затем переключается, а при провале самопроверки автоматически откатывается, давая свойство fail-safe (неудачное
+    обновление не оставляет устройство без рабочей прошивки); ссылки нет.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:40
+    quote: 'Базовый паттерн — **A/B (dual-bank)**: на устройстве два'
+    relation: supports
+  - source: b67-ssh-practice-implicit-b67-firmware
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:45
+    quote: '**fail-safe**: неудачное обновление не оставляет устройство без рабочей прошивки.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-owasp-update-risk
+  claim_en: The lesson says the OWASP IoT Top 10 explicitly names the lack of a secure update mechanism as a key IoT risk
+    (REF-006).
+  claim_ru: Урок говорит, что OWASP IoT Top 10 прямо называет отсутствие безопасного механизма обновления одним из ключевых
+    рисков IoT (REF-006).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref006
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:47
+    quote: или подписанный fallback-загрузчик. OWASP IoT Top 10 прямо называет отсутствие
+    relation: supports
+  - source: b67-ssh-ref006
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:48
+    quote: безопасного механизма обновления одним из ключевых рисков IoT [REF-006].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-protect-detect-recover
+  claim_en: The lesson says NIST SP 800-193 describes a mature resilience model through three properties, Protection, Detection
+    and Recovery (REF-002), and links fleet practice (controlled rollout, version inventory, vulnerability response plan)
+    to asset-owner practices (REF-005).
+  claim_ru: Урок говорит, что NIST SP 800-193 описывает зрелую модель устойчивости тремя свойствами — Protection, Detection
+    и Recovery (REF-002) — и связывает практику для парка устройств (контролируемое развёртывание, инвентаризация версий,
+    план реагирования на уязвимость) с практиками владельца актива (REF-005).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref002
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:50
+    quote: '**Resilience: Protect / Detect / Recover.** NIST SP 800-193 описывает зрелую'
+    relation: supports
+  - source: b67-ssh-ref005
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:57
+    quote: и план реагирования на уязвимость прошивки [REF-005].
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-practice-simulated-bootloader
+  claim_en: The practice models signing, version-counter rollback protection and A/B switching with openssl and a small script
+    and directories on the learner's bench, not on real secure-boot hardware.
+  claim_ru: Практика моделирует подпись, защиту от rollback счётчиком версий и A/B-переключение через openssl, небольшой скрипт
+    и каталоги на стенде ученика, а не на реальном железе secure boot.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:67
+    quote: 2. Напишите мини-«загрузчик»-скрипт, который перед «установкой» проверяет подпись
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:73
+    quote: '4. Смоделируйте A/B: два каталога `slot_a`/`slot_b`, флаг `active`. Запишите новый'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-safety-limits
+  claim_en: The lesson keeps work to the learner's own bench, tells the learner to keep signing keys outside the repository
+    (ideally in an HSM) and never publish them, to run anti-rollback experiments on emulation rather than real hardware that
+    could be locked for good, and puts modifying, unlocking or rolling back other people's firmware outside the course.
+  claim_ru: Урок ограничивает работу собственным стендом, велит держать ключи подписи вне репозитория (в идеале в HSM) и не
+    публиковать, ставить эксперименты с anti-rollback на эмуляцию, а не на реальное железо, которое можно заблокировать безвозвратно,
+    и выносит модификацию, разблокировку и откат чужих прошивок за рамки курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:84
+    quote: 'ключи подписи — критичный секрет: храните их вне репозитория, в идеале в HSM, и'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:86
+    quote: 'чужие прошивки — это вне рамок курса. Помните про необратимость eFuse: учебные'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:87
+    quote: эксперименты с anti-rollback ставьте на эмуляции, а не на реальном железе, которое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-firmware-l2-outcome
+  claim_en: The lesson states that afterwards the learner can explain chain of trust and secure boot, sign and verify an image,
+    design rollback protection with a monotonic counter, describe atomic A/B OTA with automatic rollback and relate it all
+    to the NIST SP 800-193 Protect/Detect/Recover model; no assessment is described.
+  claim_ru: Урок заявляет, что после него ученик умеет объяснить chain of trust и secure boot, подписать и проверить образ,
+    спроектировать защиту от rollback монотонным счётчиком, описать атомарный A/B-OTA с автоматическим откатом и связать это
+    с моделью Protect/Detect/Recover из NIST SP 800-193; оценка не описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/04-firmware-secrets-updates/lessons/02-signing-rollback-ota-resilience/content.md:93
+    quote: 'После урока ученик умеет: объяснить chain of trust и роль secure boot, подписать и'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

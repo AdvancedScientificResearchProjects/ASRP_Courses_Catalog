@@ -1,0 +1,60 @@
+run_id: run-courses-hub-ver-b67
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/security-ssh-debugging/modules/02-ssh-kak-inzhenernyy-kanal/lessons/02-bastion-forwarding-jump-hosts-audit/lesson.yaml
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  promoted_core: 0
+- path: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded (module files, lessons 01 and 02)
+  findings_checked: 32
+  passed: 32
+  failed: 0
+  promoted_core: 0
+- path: courses/security-ssh-debugging/modules/04-firmware-secrets-updates (module files, lessons 01 and 02)
+  findings_checked: 34
+  passed: 34
+  failed: 0
+  promoted_core: 0
+- path: courses/security-ssh-debugging/modules/05-incident-response (module files, lessons 01 and 02)
+  findings_checked: 31
+  passed: 31
+  failed: 0
+  promoted_core: 0
+notes: 'Batch b67 (security and SSH debugging course: bastion lesson descriptor, modules 03, 04, 05). 100 findings; every
+  quote stands at its locator (checked with a window of line-1..line+3; three quotes sit one line above the cited line,
+  within the tolerance). Each quote read in context against the claim. Own-text findings are set to proven = the document
+  says this; no outside check of the engineering, NIST, CISA or OWASP content. Study-text findings stay stated; the NIST,
+  CISA and OWASP statements are the lesson''s own reading of REF-codes whose works were not opened. Fidelity: draft status,
+  stated goals and outcome sentences (no assessment described), the generic module goal text repeated in all five modules
+  (confirmed), absence of any source or effect claim in the bastion descriptor, and the lessons'' own safety limits are
+  recorded faithfully; unsupported statements (anti-rollback counter, A/B OTA, blameless causal claim, hardcoded-secret
+  and stripped-binary statements) are flagged E0 with the implicit-practice source. Small gap, not failing: the three
+  module-draft findings say descriptors are draft and active but quote only module active:true and lesson status:draft;
+  lesson active:true stands in the same lesson.yaml files (line 10) and was confirmed. No personal data, prices, student
+  data or contract terms found; no health or ability effect claims. Core candidates not promoted. Document records stay
+  semantic pending for the assembler.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/_parts/b67-ssh-bastion-descriptor.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m03-debugging.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m04-firmware.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m05-incident.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/_parts/b67-ssh-bastion-descriptor.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m03-debugging.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m04-firmware.yaml
+  sha256: n/a
+- path: knowledge/_parts/b67-ssh-m05-incident.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

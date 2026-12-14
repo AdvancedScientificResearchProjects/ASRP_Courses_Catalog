@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-micro-m1-lesson-1-what-is-microelectronics
+  path: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika
+  title_en: 'Microelectronics course, module 1, lesson 1: What is microelectronics'
+  title_ru: 'Курс микроэлектроники, модуль 1, урок 1: Что такое микроэлектроника'
+  genre: course-fragment
+  topic: microelectronics-course
+  thesis_en: A draft lesson that maps the course as a ladder of five abstraction levels and uses a 5 V LED breadboard measurement
+    to show that a logical 'one' is a real voltage, resting on three cited historical works, one datasheet code and one school
+    article by code.
+  thesis_ru: Черновой урок, который строит карту курса как лестницу из пяти уровней абстракции и на измерении светодиода на
+    макетной плате при 5 В показывает, что логическая «единица» - реальное напряжение; опирается на три исторические работы,
+    код одного datasheet и одну школьную статью по коду.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-ml1-status-draft
+    relation: supports
+  - finding: f-ml1-ladder
+    relation: supports
+  - finding: f-ml1-signal-analog
+    relation: supports
+  - finding: f-ml1-moore
+    relation: supports
+  - finding: f-ml1-dennard
+    relation: supports
+  - finding: f-ml1-logic-level
+    relation: supports
+  - finding: f-ml1-practice-goal
+    relation: supports
+  - finding: f-ml1-bus-as-logic-one
+    relation: qualifies
+  - finding: f-ml1-outcome
+    relation: qualifies
+  - finding: f-ml1-forward-promise
+    relation: qualifies
+  source_base_en: Short citations by register code (REF-001, -002, -003, -006, -009, SCHOOL-001) with a few names; no titles,
+    years or links in the lesson, which sit in the course register. Numbers in the practice (5 V, 330 ohm, 20-50 mA, 1.8-2.2
+    V) carry no source. The only result-type statement is the closing 'student understands and can measure', a goal with no
+    assessment shown. Safety limits are stated plainly. Nothing about health or abilities.
+  source_base_ru: Короткие ссылки по коду реестра (REF-001, -002, -003, -006, -009, SCHOOL-001) с несколькими именами; названий,
+    годов и ссылок в уроке нет, они в реестре курса. Числа в практике (5 В, 330 Ом, 20-50 мА, 1,8-2,2 В) без источника. Единственное
+    утверждение о результате - итоговое «студент понимает и умеет измерить», цель без показанной оценки. Границы безопасности
+    названы прямо. О здоровье и способностях ничего нет.
+  links_internal:
+  - document: courses/microelectronics/modules/01-vvedenie-i-instrumenty/lessons/02-maketnaya-plata-i-izmereniya
+    relation: continues
+    note_en: The navigation table names lesson 2 as the next lesson.
+    note_ru: Таблица навигации называет урок 2 следующим.
+    evidence: content.md:12
+  - document: courses/microelectronics/modules
+    relation: related
+    note_en: Lesson 1 is part of module 1; its navigation table links to the module page.
+    note_ru: Урок 1 входит в модуль 1; таблица навигации ссылается на страницу модуля.
+    evidence: thematic
+  - document: courses/microelectronics/knowledge/safety
+    relation: cites
+    note_en: The Safety section links to the course safety file.
+    note_ru: Раздел «Безопасность» ссылается на файл безопасности курса.
+    evidence: content.md:90
+  links_research: []
+  links_other_hubs:
+  - target: 'school article: Electronics and Microelectronics (SCHOOL-001)'
+    relation: cites
+    note_en: The abstraction ladder is built on it, by code.
+    note_ru: Лестница абстракции построена на ней, по коду.
+  - target: 'hub doc: courses/microelectronics/knowledge/research/microelectronics-references.tsv (REF codes)'
+    relation: cites
+    note_en: REF-001, -002, -003, -006, -009 resolve to this register.
+    note_ru: REF-001, -002, -003, -006, -009 разрешаются по этому реестру.
+  open_questions_en:
+  - Do REF-001 to REF-003 say what the lesson attributes to them (doubling period, scaling, VLSI name)? None opened.
+  - Does measuring a 5 V LED supply rail show a logic level, or only a supply voltage? The lesson treats them as one idea.
+  - 'Lesson 2 does not return to thresholds at other supply voltages as lesson 1 promises: planned elsewhere or dropped?'
+  open_questions_ru:
+  - Говорят ли REF-001-REF-003 то, что им приписывает урок (период удвоения, масштабирование, название VLSI)? Ни одна не открывалась.
+  - Показывает ли измерение шины питания светодиода 5 В логический уровень или только напряжение питания? Урок трактует это
+    как одну идею.
+  - 'Урок 2 не возвращается к порогам при другом напряжении питания, как обещает урок 1: запланировано в другом месте или
+    опущено?'
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Grouping: one document for the lesson, covering content.md and lesson.yaml. [assemble-hub] links_internal courses/microelectronics/modules/01-vvedenie-i-instrumenty
+      -> courses/microelectronics/modules (the document record that holds this file).'
+  origin: agent:2026-12-13:run-courses-hub-b57

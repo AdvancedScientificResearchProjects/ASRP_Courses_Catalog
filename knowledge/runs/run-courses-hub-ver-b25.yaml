@@ -1,0 +1,36 @@
+run_id: run-courses-hub-ver-b25
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/01-chto-takoe-uap-observation-claim-hypothesis/content.md
+    (with lesson.yaml)
+  findings_checked: 53
+  passed: 52
+  failed: 1
+  failed_ids:
+  - f-b25-uap1-odni-inconsistency-reason-scope
+  promoted_core: 0
+notes: 'All 53 quotes stand verbatim at their locators (checked by script against content.md and lesson.yaml, window line..line+3)
+  and each was read in context. Own-text passes set to proven = the document says this (no external check); study-text passes
+  stay stated. Weak-quote notes on passed findings (claim true to the text, quote shows part): f-b25-uap1-layers-table (inference
+  row at line 71 not quoted), f-b25-uap1-sources-fetch-status (the landing-page remark is a reading of the URL strings), f-b25-uap1-case-d-custody-aaro
+  (REF-AARO is listed in Sources, so without a reference means no specific passage cited), f-b25-uap1-no-health-or-result-claims
+  (absence confirmed by reading the whole lesson). f-b25-uap1-odni-unresolved-for-now kept own-text: it is the lesson definitional
+  statement, not a retelling. Document and sources parts untouched: no personal data, prices or student data; no e-mail, phone
+  or private names found; links_research targets exist in the catalog. Core candidates in rests_on not promoted (K12 needs
+  falsifiability fields; precedent of earlier runs). Failed reasons — f-b25-uap1-odni-inconsistency-reason-scope: The two
+  ODNI wordings (all 143 unattributed for lack of data at line 26 versus insufficient data in most cases at line 73) are a
+  real difference in wording and are quoted. The second sentence of the claim (resolved one versus resolved with high confidence)
+  is not a contradiction and is not quoted: one is a count, the other a confidence qualifier on the same count. The claim
+  says more than its evidence; stays open.'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/uap-reverse-engineering/modules/01-evidence-safety-frame/lessons/01-chto-takoe-uap-observation-claim-hypothesis/content.md
+    (with lesson.yaml)
+  sha256: null
+outputs:
+- path: knowledge/findings/b25-uap-m01-l01-what-is-uap.yaml
+  sha256: null

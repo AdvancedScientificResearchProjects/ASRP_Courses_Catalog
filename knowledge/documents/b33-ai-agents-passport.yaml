@@ -1,0 +1,84 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b33-ai-agents-passport
+  path: courses/ai-agents
+  title_en: 'AI Agents course: passport (README, course.yaml, arcanum.yaml; grouped as one document)'
+  title_ru: 'Курс «ИИ-агенты»: паспорт (README, course.yaml, arcanum.yaml; сгруппированы как один документ)'
+  genre: course-fragment
+  topic: course-ai-agents
+  thesis_en: The course is a draft CourseKit repository for the Arcanum12th platform, teaching the design of AI agents in
+    5 modules and 10 lessons; the passport only quotes the repository, names no audience, level or evidence class, and makes
+    no health or ability claim.
+  thesis_ru: Курс — черновой репозиторий CourseKit для платформы Arcanum12th, обучающий проектированию ИИ-агентов в 5 модулях
+    и 10 уроках; паспорт лишь цитирует репозиторий, не называет аудиторию, уровень и класс доказательности и не делает заявлений
+    о здоровье или способностях.
+  rests_on:
+  - finding: f-aipass-goal
+    relation: supports
+  - finding: f-aipass-draft-status
+    relation: supports
+  - finding: f-aipass-structure-counts
+    relation: supports
+  - finding: f-aipass-safety-boundary
+    relation: supports
+  - finding: f-aipass-engineered-loop
+    relation: supports
+  - finding: f-aipass-not-stated
+    relation: qualifies
+  - finding: f-aipass-no-evidence-class
+    relation: qualifies
+  - finding: f-aipass-remote-id-empty
+    relation: qualifies
+  source_base_en: 'Grouping used: README.md, course.yaml and arcanum.yaml are recorded as one document (the course passport).
+    The README is a showcase page that quotes the repository (a safety file, a research brief, two source registers, an archived
+    README); every such quote is recorded as a retelling of that named file. The passport is candid about what it does not
+    state and about its own limits. No external study is cited; no price, student data or personal data is recorded (the passport
+    also carries a creator attribution line, not recorded here).'
+  source_base_ru: 'Группировка: README.md, course.yaml и arcanum.yaml записаны как один документ (паспорт курса). README —
+    страница витрины, цитирующая репозиторий (файл безопасности, исследовательскую записку, два реестра источников, архивный
+    README); каждая такая цитата записана как пересказ названного файла. Паспорт откровенен о том, чего не указывает, и о
+    своих пределах. Внешних исследований не цитируется; цены, данные студентов и персональные данные не записаны (в паспорте
+    есть строка об авторстве проекта, здесь не записана).'
+  author_en: null
+  series:
+    id: ai-agents-course-hub
+    part: 1
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: courses/ai-agents/guide
+    relation: part_of_series
+    note_en: The guide pages expand every section of the passport (map, modules, evidence, safety, sources, open questions).
+    note_ru: Страницы руководства разворачивают каждый раздел паспорта (карта, модули, доказательства, безопасность, источники,
+      открытые вопросы).
+    evidence: README.md:34
+  links_research: []
+  links_other_hubs:
+  - target: 'course: AI Agents (ai-agents-course)'
+    relation: part_of
+    note_en: The passport of that course repository.
+    note_ru: Паспорт этого репозитория курса.
+  - target: 'platform: Arcanum12th'
+    relation: mentions
+    note_en: The course is published to this platform through its CLI.
+    note_ru: Курс публикуется на эту платформу через её CLI.
+  open_questions_en:
+  - 'Is the course published on the platform (remote_id is empty) and what does status: draft cover: structure, lesson texts,
+    or both?'
+  - What audience, level and prerequisites will the course assume?
+  - Do the ten lesson texts match the claims of the passport (five sections each)? Lesson text is outside this batch.
+  open_questions_ru:
+  - 'Опубликован ли курс на платформе (remote_id пуст) и что охватывает status: draft: структуру, тексты уроков или то и другое?'
+  - Какие аудиторию, уровень и предварительные требования предполагает курс?
+  - Соответствуют ли тексты десяти уроков заявлениям паспорта (по пять разделов в каждом)? Тексты уроков вне этого пакета.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] path ''courses/ai-agents/README.md'' -> ''courses/ai-agents'': one path per record, no duplicate
+      paths (K2), and every quoted file of the record lies inside a document of the corner (K3 self locators). The files read
+      are those of the findings'' locators.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33

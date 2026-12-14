@@ -1,0 +1,102 @@
+run_id: vrf-courses-hub-b22
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/course-source-map
+  findings_checked: 10
+  passed: 7
+  failed: 3
+  failed_ids:
+  - f-uapmap-theory-heterodox
+  - f-uapmap-lazar-contradictions
+  - f-uapmap-no-effects
+  promoted_core: 3
+- path: courses/uap-reverse-engineering/lab01-hv-capacitor
+  findings_checked: 16
+  passed: 13
+  failed: 3
+  failed_ids:
+  - f-uaplab1-mechanism-map
+  - f-uaplab1-skew-to-ordinary
+  - f-uaplab1-no-effect-claims
+  promoted_core: 6
+- path: courses/uap-reverse-engineering/lab02-torsion-null
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-uaplab2-no-effect-claims
+  promoted_core: 4
+- path: courses/uap-reverse-engineering/patent-corpus
+  findings_checked: 21
+  passed: 19
+  failed: 2
+  failed_ids:
+  - f-uappat-fourteen-cards
+  - f-uappat-no-effect-claims
+  promoted_core: 5
+- path: courses/uap-reverse-engineering/safety-notes
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-uapsafe-no-effects
+  promoted_core: 5
+- path: courses/uap-reverse-engineering/source-materials-readme
+  findings_checked: 8
+  passed: 6
+  failed: 2
+  failed_ids:
+  - f-uapsrc-separation-rule
+  - f-uapsrc-media-leads
+  promoted_core: 3
+notes: 'Quotes open at their locators and are verbatim (mechanical pass for all). No personal data, prices, contract terms
+  or student data recorded; names are public patent holders and authors of cited works. Failures: f-uapsafe-no-effects: absence
+  claim; the only quote is the title line, which cannot show that nothing else is claimed; f-uapmap-no-effects: absence claim;
+  the only quote is the header row of the table; f-uaplab1-no-effect-claims: absence claim (no health/learner claims, no status)
+  quoted only by the file title; f-uaplab2-no-effect-claims: absence claim (no price, health, learner result, status); quotes
+  show only the goal and the design-only line; f-uappat-no-effect-claims: universal claim over fourteen cards ("every card
+  pairs the claim with controls...") not shown by three sampled quotes; f-uaplab1-skew-to-ordinary: aggregate characterisation
+  of eleven table rows ("papers mostly ordinary-physics", "no source demonstrates anti-gravity") rests on the header and one
+  row only; f-uaplab1-mechanism-map: quotes cover only the pressure-reduction decision; the three ordinary paths (lines 62-70)
+  are not quoted; f-uappat-fourteen-cards: "1920s Tesla patent" is not in the text (no date is printed for the Tesla card);
+  other parts (PAT-001..014, 2003 from the number, negative-searches table) hold; f-uapsrc-separation-rule: the diagram (lines
+  4-8) routes five layers into the rule; the primary layer is not in the diagram although the table has six, so "every layer"
+  is more than the diagram shows; f-uapsrc-media-leads: "not as evidence" is not in the text; the line says only "Source leads
+  for ..."; f-uapmap-theory-heterodox: the gloss that "heterodox" labels the hypotheses as outside mainstream physics is the
+  writer''s, not the text''s; f-uapmap-lazar-contradictions: "not as a confirmation of the claims" is not stated; the line
+  says only "Claim-history and contradiction training". Failed findings set to record_status open. Document records of LAB-01
+  and LAB-02 fail semantic only on links_internal evidence: the cited line (LAB-01:34, LAB-02:36) names a patent, not the
+  patent-corpus document (the corpus link stands at LAB-01:3 only). own-text passes set to proven (the document says this);
+  study-text stay stated. Core promoted only from rests_on among passes, non-empirical types. Mermaid-diagram and table-row
+  quotes are verbatim but thin; the count claims ("ten controls", "five plots") were checked against the file by counting.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b22-uap-course-source-map.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-lab01-hv-capacitor.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-lab02-torsion-null.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-patent-corpus.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-safety-notes.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-source-materials-readme.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b22-uap-course-source-map.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-lab01-hv-capacitor.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-lab02-torsion-null.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-patent-corpus.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-safety-notes.yaml
+  sha256: n/a
+- path: knowledge/findings/b22-uap-source-materials-readme.yaml
+  sha256: n/a

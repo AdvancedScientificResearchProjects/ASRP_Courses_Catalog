@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-ver-b65
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models: {}
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: None
+  sha256: null
+outputs:
+- path: knowledge/findings/b65-security-ssh.yaml
+  sha256: null
+counts:
+  findings_checked: 96
+  passed: 94
+  failed: 2
+documents:
+- path: None
+  findings_checked: 96
+  passed: 94
+  failed: 2
+  failed_ids:
+  - f-sshc-dr-lesson-sections
+  - f-sshc-fig-generated
+  normalised_fields:
+  - mechanical pending -> pass on all 96 (quotes verbatim at locators, window line-1..line+3); semantic pass on 94, fail on
+    2
+  - 'own-text findings that passed: record_status stated -> proven (the document says this); study-text findings stay stated;
+    the two failed findings: stated -> open'
+  - tier core promoted for passed findings named in each document's rests_on (50 findings); f-sshc-dr-labs-planned (hypothesis,
+    no falsifiability fields) left raw
+  notes_en: 'Quotes verbatim (96 findings, 0 mismatches). No personal data, prices, secrets or student data recorded (README.md:59
+    names a platform architect in a project note; the batch did not record it; findings say only that no individual lesson
+    authors are named). Near-passes worth knowing: f-sshc-structure-counts adds a batch-scope remark not from the passport;
+    f-sshc-src-plan-not-reading and f-sshc-stub-descriptions are fair readings (imperative ''use'' column; descriptions repeat
+    titles) but interpretive; f-sshc-price-none is an absence claim, confirmed by grep of README.md, course.yaml, arcanum.yaml
+    (only the rule not to promise results and a learner-records note). deep-research rests_on still lists the failed finding
+    f-sshc-dr-lesson-sections (relation qualifies); it was not promoted. Strengths recorded fairly: the course states its
+    boundary, six stop rules and six named risks, a caution per reference, warns against over-trusting checklists, names its
+    own gaps (24 open questions), says it names no evidence class and no audience, and makes no health, ability or result
+    claims. Limits: draft status, nothing published (remote_id empty), only 1 academic source of 42 in the registry, lesson
+    texts not read in this batch, no research-study links exist for this course.'
+  notes_ru: 'Цитаты дословны (96 findings, расхождений нет). Персональных данных, цен, секретов и данных студентов нет (README.md:59
+    называет архитектора платформы в служебной заметке; батч это не записал). Не прошли: f-sshc-dr-lesson-sections (из шести
+    секций брифа по имени совпадает только Practice; Safety в списке брифа нет; заголовки переведены, содержимое не сравнивалось)
+    и f-sshc-fig-generated (текст говорит, что без содержания только иконки навигации; баннер и карта курса содержание несут).
+    Рассуждение о цене, здоровье и результатах: курс таких заявлений не делает, только правило не обещать результат. Сильные
+    стороны: граница, шесть правил остановки, шесть рисков, поле caution у каждой ссылки, 24 открытых вопроса. Пределы: статус
+    draft, ничего не опубликовано, один академический источник из 42, тексты уроков в батче не читались.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

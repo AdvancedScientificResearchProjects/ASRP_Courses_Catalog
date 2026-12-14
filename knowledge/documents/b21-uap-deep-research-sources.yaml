@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b21-uap-deep-research-sources
+  path: courses/uap-reverse-engineering/knowledge/deep-research/sources.yaml
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  title_en: 'UAP course: deep-research source registry (sources.yaml)'
+  title_ru: 'Курс UAP: реестр источников глубокого исследования (sources.yaml)'
+  genre: reference
+  topic: uap-course
+  thesis_en: The registry is a seed list of 122 official, archival, scientific, patent-office, procurement and media sources
+    for the UAP Reverse Engineering course, each marked with what it cannot establish; it is a lead list, not evidence that
+    any extraordinary claim holds.
+  thesis_ru: Реестр — стартовый список из 122 официальных, архивных, научных, патентных, закупочных и медийных источников
+    для курса UAP Reverse Engineering, у каждого указан предел; это список наводок, а не доказательство какого-либо необычного
+    утверждения.
+  rests_on:
+  - finding: f-b21-uap-deep-research-sources-scope-seed-corpus
+    relation: supports
+  - finding: f-b21-uap-deep-research-sources-does-not-establish-pattern
+    relation: supports
+  - finding: f-b21-uap-deep-research-sources-patent-allowance-not-physics
+    relation: supports
+  - finding: f-b21-uap-deep-research-sources-asrp-filings-status
+    relation: qualifies
+  - finding: f-b21-uap-deep-research-sources-pursue-lead-unverified
+    relation: qualifies
+  - finding: f-b21-uap-deep-research-sources-count-header-vs-entries
+    relation: qualifies
+  - finding: f-b21-uap-deep-research-sources-duplicate-russia-block
+    relation: qualifies
+  source_base_en: A course reference file of source links with grades, use notes and cautions. No study is retold; entries
+    retelling government reports (AARO, ODNI, NASA, DoD, GEIPAN) are the registry's own one-line summaries, with URLs for
+    most entries. The registry shows many careful limits and states unreached sources honestly. It also has bookkeeping flaws
+    (header count, dates, duplicated blocks) and carries a short ASRP patent-status statement without a register reference.
+  source_base_ru: Справочный файл курса со ссылками на источники, оценками, пометками об использовании и оговорками. Исследований
+    не пересказывает; записи о правительственных отчётах — собственные однострочные резюме реестра, у большинства есть URL.
+    Реестр показывает много аккуратных ограничений и честно отмечает недоступные источники. Есть и учётные огрехи (счёт в
+    заголовке, даты, повторяющиеся блоки), а также краткое утверждение о статусе патентов ASRP без ссылки на реестр.
+  links_internal:
+  - document: courses/uap-reverse-engineering/knowledge/engineering/patent-studio.md
+    relation: related
+    note_en: Patent-office entries (REF-0001 onward) back the patent reading method of the studio.
+    note_ru: Записи патентных ведомств (REF-0001 и далее) поддерживают метод чтения патентов студии.
+    evidence: thematic
+  - document: courses/uap-reverse-engineering/knowledge/engineering/patents/README.md
+    relation: related
+    note_en: The Frolov/Chernobrov patent RU2003110067A appears here (REF-0056) and in the patent corpus index (PAT-014).
+    note_ru: Патент Фролова/Черноброва RU2003110067A есть здесь (REF-0056) и в индексе патентного корпуса (PAT-014).
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The registry states ASRP filings are mostly under examination and not granted; the hub claim records ASRP ecosystem
+      patent items as applications, not grants. The registry retells no study.
+    note_ru: Реестр сообщает, что заявки ASRP в основном на экспертизе и не выданы; заявление хаба записывает патентные позиции
+      ASRP как заявки, а не патенты. Исследований реестр не пересказывает.
+    finding: f-b21-uap-deep-research-sources-asrp-filings-status
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    note_en: The registry's caution that archives, releases and patents record claims without validating them parallels the
+      study premise that archive tracks do not validate their claims.
+    note_ru: Оговорка реестра, что архивы, релизы и патенты фиксируют заявления, но не подтверждают их, созвучна посылке исследования
+      о том, что архивные треки не подтверждают свои заявления.
+    finding: f-b21-uap-deep-research-sources-pursue-lead-unverified
+  links_other_hubs:
+  - target: 'course: UAP Reverse Engineering'
+    relation: part_of
+    note_en: Deep-research source file of the course (knowledge/deep-research).
+    note_ru: Файл источников глубокого исследования курса (knowledge/deep-research).
+  open_questions_en:
+  - Which course file defines the evidence grades A to D?
+  - Is the 38-entry seed block or the 84-entry REF block the current list, and why is the Russia/Eurasia block duplicated?
+  - The ASRP patent-status statements (REF-0011, -0035, -0052) need a check against the owner-verified status; path only,
+    a legal item.
+  open_questions_ru:
+  - Какой файл курса определяет оценки A–D?
+  - Какой блок актуален — 38 начальных записей или 84 записи REF, и почему блок «Россия и Евразия» продублирован?
+  - Утверждения о статусе патентов ASRP (REF-0011, -0035, -0052) нужно сверить с проверенным владельцем статусом; только путь,
+    юридический вопрос.
+  as_of: '2026-12-13'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  origin: agent:2026-12-13:run-courses-hub-b21

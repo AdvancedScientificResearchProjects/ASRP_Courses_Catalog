@@ -1,0 +1,116 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-census-content-courses
+  path: docs/census/content-courses.md
+  title_en: Census of structural conventions of the content courses
+  title_ru: Перепись структурных конвенций контентных курсов
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: A dated inventory (2026-09-07) of five course repositories finds the base YAML schema identical across them and
+    differences only in language mode, navigation form, file weight policy and how far module texts are written; it recommends
+    normalising the YAML rather than adding front matter.
+  thesis_ru: Датированный инвентарь (2026-09-07) пяти репозиториев курсов находит одинаковую базовую YAML-схему и различия
+    лишь в языковом режиме, форме навигации, политике веса файлов и степени написанности модульных текстов; он рекомендует
+    нормализовать YAML, а не добавлять front matter.
+  rests_on:
+  - finding: f-censusc-no-front-matter
+    relation: supports
+  - finding: f-censusc-bilingual-three-modes
+    relation: supports
+  - finding: f-censusc-navigation-three-forms
+    relation: supports
+  - finding: f-censusc-rec-yaml-not-frontmatter
+    relation: supports
+  - finding: f-censusc-tarot-module-template
+    relation: supports
+  - finding: f-censusc-status-draft
+    relation: supports
+  - finding: f-censusc-lfs-none-systemic
+    relation: supports
+  - finding: f-censusc-lfs-numbers-conflict
+    relation: qualifies
+  - finding: f-censusc-extrasensory-structure-changed
+    relation: qualifies
+  - finding: f-censusc-stance-inventory
+    relation: qualifies
+  source_base_en: The author's own file counts and inspection of five course repositories at pinned commits, reported with
+    tables and paths; the key-counting script is stored outside the repository. Course files are quoted at second hand, and
+    a few research PDFs are named only by file name. No study is retold and no result is claimed; one figure group (PDF weights)
+    is internally inconsistent, and the extrasensory repository has moved on since the snapshot.
+  source_base_ru: Собственные подсчёты и осмотр файлов пяти репозиториев курсов на закреплённых коммитах, с таблицами и путями;
+    скрипт подсчёта ключей лежит вне репозитория. Файлы курсов цитируются из вторых рук, несколько PDF исследований названы
+    только по именам файлов. Ни одно исследование не пересказывается и результатов не утверждается; одна группа цифр (вес
+    PDF) внутренне противоречива, а репозиторий extrasensory с момента снимка изменился.
+  author_en: an AI agent (as printed in the header)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/COURSE_FORMAT_INVENTORY.md
+    relation: continues
+    note_en: The census confirms and corrects the original inventory (0 front matter confirmed, the interpretation corrected).
+    note_ru: Перепись подтверждает и поправляет исходный инвентарь (отсутствие front matter подтверждено, вывод скорректирован).
+    evidence: docs/census/content-courses.md:145
+  - document: docs/COURSE_FORMAT_SPEC.md
+    relation: related
+    note_en: The recommendations feed the format standard that the spec describes; the census does not name the spec.
+    note_ru: Рекомендации питают стандарт формата, который описывает спецификация; перепись её не называет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-censusc-research-library-named-files
+    note_en: The census only lists psi-literature PDFs (Rhine, Richet) held in the extrasensory library by file name; it states
+      no result, so the link is by topic and not a retelling.
+    note_ru: Перепись лишь перечисляет по именам файлов PDF по литературе о пси (Rhine, Richet) в библиотеке extrasensory;
+      результатов она не приводит, поэтому связь тематическая, а не пересказ.
+  links_other_hubs:
+  - target: 'course: extrasensory'
+    relation: mentions
+    note_en: Measured as one of five courses; the census does not describe its goal or effect claims.
+    note_ru: Измерен как один из пяти курсов; цель и утверждения о действии перепись не описывает.
+  - target: 'course: embedded-systems'
+    relation: mentions
+    note_en: Measured as one of five courses; the only one with planning fields.
+    note_ru: Измерен как один из пяти курсов; единственный с полями планирования.
+  - target: 'course: uap-reverse-engineering'
+    relation: mentions
+    note_en: Measured; the only one with agents/, tools/ and 16 labs.
+    note_ru: Измерен; единственный с agents/, tools/ и 16 лабораторными.
+  - target: 'course: lucid-dreams'
+    relation: mentions
+    note_en: Measured; module texts written by hand, safety section in lessons.
+    note_ru: Измерен; тексты модулей написаны вручную, в уроках есть раздел безопасности.
+  - target: 'course: tarot'
+    relation: mentions
+    note_en: Measured; module texts are an unfilled template.
+    note_ru: Измерен; тексты модулей — незаполненный шаблон.
+  - target: 'course: ai-agents'
+    relation: mentions
+    note_en: Used only as the scaffold baseline for comparison.
+    note_ru: Использован только как базовый курс-заготовка для сравнения.
+  open_questions_en:
+  - Does the extrasensory repository, which no longer has content.md or arcanum.yaml, make the census counts for that course
+    obsolete? A later run should re-measure.
+  - Which of the PDF weight figures (about 155 MB, 447 MB, 133 MB) is right?
+  - The census covers five of 15 courses and records no goal, effect or ability claims of any course; those belong to the
+    course files themselves and to other batches (for example the extrasensory course.yaml title).
+  - Names of the platform backup JSON files are given; whether they hold user data was not checked.
+  open_questions_ru:
+  - Делает ли репозиторий extrasensory, в котором больше нет content.md и arcanum.yaml, числа переписи по этому курсу устаревшими?
+    Нужен повторный замер.
+  - Какая из цифр веса PDF верна (около 155 МБ, 447 МБ, 133 МБ)?
+  - Перепись охватывает пять из 15 курсов и не фиксирует целей, утверждений о действии или способностях ни одного курса; они
+    относятся к самим файлам курсов и другим батчам (например, заголовок course.yaml у extrasensory).
+  - Названы JSON-файлы бэкапа платформы; содержат ли они данные пользователей, не проверялось.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Finding batch verified by agent:sonnet:verify-courses-hub-vf06; rests_on lists f-censusc-no-effect-claims, which
+      failed. Core candidates not promoted (K12 needs falsifiability fields only for empirical types; promotion left to coordinator).
+      [assemble] 2 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b06

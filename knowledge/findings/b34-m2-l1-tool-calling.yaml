@@ -1,0 +1,630 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b34l3-def
+  claim_en: Tool calling is defined as the mechanism by which the model picks a tool and arguments, the execution layer runs
+    the real function and returns the result to the loop (the action-to-observation step).
+  claim_ru: Tool calling определён как механизм, где модель выбирает инструмент и аргументы, слой исполнения вызывает настоящую
+    функцию и возвращает результат в цикл (шаг действие-наблюдение).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:5
+    quote: Tool calling — это механизм, через который модель перестаёт быть генератором
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-three-layers
+  claim_en: It claims that without the three layers (schema, permissions, error handling) tool calling works in a demo and
+    breaks in reality, listing hallucinated fields, dangerous calls and hanging on the first error. No data.
+  claim_ru: 'Утверждает, что без трёх слоёв (схема, разрешения, обработка ошибок) вызов инструментов работает в демо и ломается
+    в реальности: выдуманные поля, опасные вызовы, зависание на первой ошибке. Данных нет.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:11
+    quote: Без этих трёх слоёв tool calling работает в демо и ломается в реальности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-description-prompt
+  claim_en: A tool description is part of the prompt, not a comment, because the model chooses the tool by that text.
+  claim_ru: 'Описание инструмента это часть промпта, а не комментарий: модель выбирает инструмент по этому тексту.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:20
+    quote: Описание — это не комментарий, а часть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-toolformer
+  claim_en: It says the idea that the model itself decides which external tool to call and with which arguments was shown
+    in Toolformer (Schick et al., REF-002).
+  claim_ru: Говорит, что идея, где модель сама решает, какой внешний инструмент вызвать и с какими аргументами, была показана
+    в Toolformer (Schick et al., REF-002).
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-toolformer
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:21
+    quote: Идея «модель сама решает,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-toolformer-limit
+  claim_en: 'It limits the Toolformer point: a research setting, not a production architecture.'
+  claim_ru: 'Ограничивает тезис о Toolformer: исследовательская постановка, а не промышленная архитектура.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-toolformer
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:24
+    quote: это исследовательская постановка, а не production-архитектура
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-strict-schema
+  claim_en: 'Engineering rule: a strict schema (required, explicit types, enum instead of free string); the narrower the allowed
+    arguments, the less room for hallucination.'
+  claim_ru: 'Инженерное правило: строгая схема (required, явные типы, enum вместо свободной строки); чем уже допустимые аргументы,
+    тем меньше места для галлюцинации.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:25
+    quote: 'Инженерное правило: схема должна быть строгой (`required`, явные типы, enum вместо свободной строки) —'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-validate
+  claim_en: The execution layer must validate model arguments against the schema before calling the real function; schema
+    validation is the first line of defence, business checks the second.
+  claim_ru: Слой исполнения обязан валидировать аргументы модели по схеме до вызова функции; валидация схемы это первая линия
+    обороны, бизнес-проверки вторая.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:31
+    quote: Поэтому слой исполнения **обязан** валидировать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-permission-classes
+  claim_en: 'Tools are split by risk class: read-only usually without confirmation; external mutations (write, send, payment,
+    infrastructure) through an allowlist and human approval.'
+  claim_ru: 'Инструменты делятся по классам риска: только чтение обычно без подтверждения; внешние изменения (запись, отправка,
+    оплата, инфраструктура) через список разрешённого и одобрение человека.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:36
+    quote: Не каждый инструмент равноценен.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-course-frame
+  claim_en: 'It restates the course safety frame: no access to production secrets, payments, infrastructure or external actions
+    without sandbox, allowlist, logging, human approval and rollback; permissions are a policy, not a flag.'
+  claim_ru: 'Повторяет рамку безопасности курса: никакого доступа к production-секретам, платежам, инфраструктуре и внешним
+    действиям без песочницы, списка, журнала, одобрения и отката; разрешения это политика, а не флажок.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:44
+    quote: 'Базовая рамка безопасности курса прямо требует: никакого доступа к production'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-error-observation
+  claim_en: It says a key principle from the reason-action loop (ReAct, REF-001) is that an error is also an observation,
+    to be returned to the model in a structured way, with bounded retries, backoff and loop detection.
+  claim_ru: 'Говорит, что ключевой принцип цикла reason-action (ReAct, REF-001): ошибка это тоже наблюдение, её возвращают
+    модели структурированно, с ограниченными повторами, задержкой и обнаружением зацикливания.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-001-react
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:51
+    quote: 'невалидный ответ, отказ по правам. Ключевой принцип из reason-action цикла: ошибка'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-no-stack-trace
+  claim_en: Errors going outward should be generic; do not pass stack traces or internal details.
+  claim_ru: Ошибки наружу должны быть обобщёнными; не передавать stack trace и внутренние детали.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:58
+    quote: не прокидывайте stack trace и внутренние детали в ответ
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-sweagent
+  claim_en: It says the pattern "call tool, check result, correct" underlies coding agents such as SWE-agent (Yang et al.,
+    REF-007), limited to the domain of software tasks.
+  claim_ru: Говорит, что паттерн «вызвал инструмент, проверил результат, исправился» лежит в основе coding-агентов вроде SWE-agent
+    (Yang et al., REF-007), ограниченных областью программных задач.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ai-agents-ref-007-swe-agent
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:60
+    quote: лежит и в основе coding-агентов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-practice
+  claim_en: 'Practice: design on paper one read_file tool with a strict JSON Schema, a path-scope rule against path traversal,
+    a three-case validation journal including a deliberately bad path, and a structured error with a retryable flag.'
+  claim_ru: 'Практика: на бумаге спроектировать инструмент read_file со строгой JSON-схемой, правилом области пути против
+    выхода за каталог, журналом валидации из трёх случаев (включая заведомо плохой путь) и структурированной ошибкой с признаком
+    retryable.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:67
+    quote: Спроектируйте и «прогоните на бумаге» один инструмент с полным контуром защиты.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-own-systems
+  claim_en: All examples are said to be about protecting and diagnosing the learner own systems, not bypassing others rights
+    or unauthorised access.
+  claim_ru: Все примеры, по уроку, о защите и диагностике собственных систем, а не об обходе чужих прав и несанкционированном
+    доступе.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:99
+    quote: Все примеры — про защиту и диагностику **своих** систем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34
+- id: f-b34l3-outcome
+  claim_en: 'Stated outcome: the learner can describe a tool by a strict JSON schema, validate arguments before execution,
+    separate tools by permissions and handle errors with bounded retry, to build tool calling that does not fall apart outside
+    a demo. An ability claim, no assessment shown.'
+  claim_ru: 'Заявленный результат: ученик умеет описать инструмент строгой JSON-схемой, проверять аргументы до исполнения,
+    разводить инструменты по разрешениям и обрабатывать ошибки с ограниченным повтором, чтобы вызов инструментов не разваливался
+    за пределами демо. Заявление об умении, оценки не показано.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/ai-agents/modules/02-tools-memory-rag/lessons/01-tool-calling-schemas-permissions-i-error-handling/content.md:106
+    quote: После урока вы умеете описать инструмент строгой JSON-схемой, валидировать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b34
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b34

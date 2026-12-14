@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b33
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/ai-agents/guide/EVIDENCE.md
+  sha256: null
+- path: courses/ai-agents/guide/SAFETY.md
+  sha256: null
+- path: courses/ai-agents/guide/COURSE_MAP.md
+  sha256: null
+- path: courses/ai-agents/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b33-ai-agents-guide-evidence.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-guide-safety-open.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-guide-structure.yaml
+  sha256: null
+- path: knowledge/findings/b33-ai-agents-passport.yaml
+  sha256: null
+counts:
+  findings: 97
+notes: Writer run; the model is not recorded in `origin`.

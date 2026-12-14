@@ -1,0 +1,567 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-sshc-sf-boundary
+  claim_en: 'The safety page repeats the permission boundary: no use of access, scanning and debugging techniques on other
+    people''s systems without written permission; practice on the training lab.'
+  claim_ru: 'Страница о безопасности повторяет границу разрешённого: не применять техники доступа, сканирования и отладки
+    на чужих системах без письменного разрешения; практика на учебном стенде.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-safety-file-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:15
+    quote: Do not use access, scanning and debugging techniques on other people's systems without written permission; all
+      practices are done on the training lab.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-no-result
+  claim_en: The editorial rules require practices to be phrased as educational and research ones, not as a guarantee of a
+    result, with prerequisites, stop conditions and cases for turning to a specialist marked.
+  claim_ru: Редакторские правила требуют подавать практики как учебные и исследовательские, а не как гарантию результата,
+    и отмечать предпосылки, условия остановки и случаи обращения к специалисту.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-safety-file-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:25
+    quote: Phrase practices as educational and research ones, not as a guarantee of a result.
+    relation: supports
+  - source: sshc-safety-file-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:26
+    quote: Mark prerequisites, stop conditions and the cases for turning to a specialist.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-no-unauthorised
+  claim_en: The editorial rules forbid instructions for unauthorised access in technical courses and forbid promising treatment,
+    diagnosis or a replacement for a doctor in body/mind practices.
+  claim_ru: Редакторские правила запрещают в технических курсах инструкции для несанкционированного доступа, а в телесных
+    и ментальных практиках — обещать лечение, диагностику или замену врача.
+  type: teaching
+  polarity: positive
+  scope_en: A general rule of the safety file, written for several course types; it is the only health-related wording in
+    this batch and is a restriction, not a claim.
+  scope_ru: Общее правило файла безопасности, написанное для разных типов курсов; единственная формулировка о здоровье в партии,
+    и это ограничение, а не утверждение.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-safety-file-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:27
+    quote: For technical courses, do not give instructions for unauthorised access.
+    relation: supports
+  - source: sshc-safety-file-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:28
+    quote: do not promise treatment, diagnosis or a replacement for a doctor
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-stop-rules
+  claim_en: 'The stop rules list six conditions: an unknown system, someone else''s IP or device, a production database, real
+    personal data, an irreversible command, no backup or recovery.'
+  claim_ru: 'Правила остановки перечисляют шесть условий: неизвестная система, чужой IP или устройство, рабочая база, реальные
+    персональные данные, необратимая команда, отсутствие резервной копии или восстановления.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:36
+    quote: an unknown system, someone else's IP/device, a production database, real personal data, a command with an irreversible
+      effect, no backup/recovery
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-dual-use
+  claim_en: 'The course names a dual-use risk: SSH hardening, forwarding, gdbserver and audit techniques can be used outside
+    the permitted lab, so lessons must repeat the boundary and give no exploit procedures.'
+  claim_ru: 'Курс называет риск двойного назначения: усиление SSH, проброс портов, gdbserver и аудит можно использовать вне
+    разрешённого стенда, поэтому уроки должны повторять границу и не давать эксплуатационных процедур.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:46
+    quote: '**Dual-use risk**: SSH hardening, forwarding, gdbserver and audit techniques can be used outside the permitted
+      lab.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-production
+  claim_en: 'The course names production impact: debugging can change timing, block a process, create core dumps with secrets
+    or break real-time behaviour of embedded or OT devices.'
+  claim_ru: 'Курс называет влияние на рабочие системы: отладка может менять тайминг, блокировать процесс, создавать дампы
+    памяти с секретами или нарушать работу в реальном времени встраиваемых и OT-устройств.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:47
+    quote: debugging can change timing, block a process, create core dumps with secrets or break the real-time behaviour of
+      embedded/OT devices
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-secrets
+  claim_en: The course warns that strace output, core dumps, logs and shell history can contain tokens, private keys, passwords,
+    IP addresses and personal data.
+  claim_ru: Курс предупреждает, что вывод strace, дампы памяти, журналы и история командной оболочки могут содержать токены,
+    закрытые ключи, пароли, IP-адреса и персональные данные.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:48
+    quote: can contain tokens, private keys, passwords, IP addresses and personal data
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-version-drift
+  claim_en: 'The course names version drift: OpenSSH, systemd, GDB, auditd and distribution patches differ, so labs must fix
+    versions and check the target system''s man pages.'
+  claim_ru: 'Курс называет дрейф версий: OpenSSH, systemd, GDB, auditd и патчи дистрибутивов различаются, поэтому лабораторные
+    должны фиксировать версии и сверяться с man-страницами целевой системы.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:49
+    quote: Labs must fix versions and check the man pages of the target system.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-false-confidence
+  claim_en: The course states that a hardening checklist does not replace a threat model, patch management, monitoring and
+    incident response.
+  claim_ru: Курс заявляет, что чек-лист усиления не заменяет модель угроз, управление обновлениями, мониторинг и реагирование
+    на инциденты.
+  type: opinion
+  polarity: negative
+  scope_en: 'A self-limiting statement: the course warns against over-trusting its own checklists.'
+  scope_ru: 'Самоограничивающее утверждение: курс предостерегает от чрезмерного доверия собственным чек-листам.'
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:50
+    quote: a hardening checklist does not replace a threat model, patch management, monitoring and incident response
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-bricking
+  claim_en: 'The course names firmware bricking as a risk: any flash or update task must have a safe emulator path or a physical
+    recovery method.'
+  claim_ru: 'Курс называет риск «окирпичивания» прошивки: любое задание с прошивкой или обновлением должно иметь безопасный
+    путь через эмулятор или физический способ восстановления.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-research-brief-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:51
+    quote: any flash/update task must have a safe emulator path or a physical recovery method
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-editing-contract
+  claim_en: 'The editing contract: lesson text is edited in content.md, YAML holds structure and IDs, and remote_id stays
+    empty until synchronisation or publishing through the CLI.'
+  claim_ru: 'Редакторский контракт: текст урока правится в content.md, YAML хранит структуру и идентификаторы, remote_id остаётся
+    пустым до синхронизации или публикации через CLI.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-archive-readme-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:59
+    quote: The main lesson text is edited in `modules/<module>/lessons/<lesson>/content.md`.
+    relation: supports
+  - source: sshc-archive-readme-sshc-sf
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:61
+    quote: '`remote_id` is left empty until synchronisation or publishing through the CLI.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-lesson-safety
+  claim_en: The page counts that 10 of 10 lessons have a section headed Safety, and says the wording of those sections is
+    not summarised.
+  claim_ru: Страница считает, что у 10 из 10 уроков есть раздел «Безопасность», и оговаривает, что содержание разделов не
+    пересказывается.
+  type: observation
+  polarity: positive
+  scope_en: A heading count; whether the sections follow the stop rules is not checked.
+  scope_ru: Счёт заголовков; следуют ли разделы правилам остановки, не проверено.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:68
+    quote: 10 of 10 lesson `content.md` files have a section headed "Safety"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-sf-learner-records
+  claim_en: A showcase note, marked as not from the repository, says student work and lab logs must not be committed to this
+    repository.
+  claim_ru: 'Примечание витрины, помеченное как не из репозитория: работы учеников и журналы лабораторных нельзя коммитить
+    в этот репозиторий.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/SAFETY.md:72
+    quote: Student work, lab logs and other records of learners must not be committed to this repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

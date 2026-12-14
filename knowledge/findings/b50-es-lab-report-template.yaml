@@ -1,0 +1,220 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-lab-claim-first
+  claim_en: 'The template starts a lab report from a claim: what behaviour is being measured or demonstrated.'
+  claim_ru: 'Шаблон начинает лабораторный отчёт с утверждения: какое поведение измеряется или демонстрируется.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:10
+    quote: '## Claim / Claim'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:12
+    quote: What behavior is being measured or demonstrated?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-lab-setup-fields
+  claim_en: Setup fields are hardware, firmware, toolchain, RTOS and instruments, with method and results sections that ask
+    for exact commands, wiring, configuration, tables, plots, logs and failure cases.
+  claim_ru: Поля настройки — железо, firmware, toolchain, RTOS и инструменты; разделы метода и результатов требуют точных
+    команд, wiring, конфигурации, таблиц, графиков, журналов и случаев отказа.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:18
+    quote: '- Hardware / Железо:'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:32
+    quote: Include tables, plots, logs and failure cases.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-lab-failure-cases-required
+  claim_en: Results must include failure cases, not only successful runs.
+  claim_ru: Результаты должны включать случаи отказа, а не только успешные прогоны.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:32
+    quote: Include tables, plots, logs and failure cases.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-lab-evidence-grade-no-scale
+  claim_en: 'The template has an evidence grade table with rows for source docs, code, measurement and review, and columns
+    for grade and notes, but this file defines no grading scale: the meaning of a grade is left to the course.'
+  claim_ru: 'В шаблоне есть таблица уровня свидетельств со строками для документации, кода, измерения и ревью и колонками
+    уровня и заметок, но шкала оценок в этом файле не определена: смысл уровня оставлен курсу.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:38
+    quote: '| Evidence / Evidence | Grade / Уровень | Notes / Заметки |'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:40
+    quote: '| Source docs / Документация |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-lab-identity-fields-blank
+  claim_en: The identity block has blank fields for lab ID, student, platform and date; the file holds no student data.
+  claim_ru: Блок идентичности содержит пустые поля ID лабораторной, студента, платформы и даты; данных о студентах в файле
+    нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/templates/lab-report-template.md:6
+    quote: '- Student / Студент:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

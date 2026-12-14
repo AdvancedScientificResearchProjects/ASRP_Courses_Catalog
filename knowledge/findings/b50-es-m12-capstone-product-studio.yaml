@@ -1,0 +1,422 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b50-m12-purpose
+  claim_en: 'Stated goal: the capstone verifies that students can integrate the whole course: hardware constraints, embedded
+    C/C++ discipline, driver boundaries, RTOS selection, build/test/debug workflow, reliability, distributed behaviour, safety/security
+    and evidence-based technical communication.'
+  claim_ru: 'Заявленная цель: выпускной проект проверяет, что студенты умеют интегрировать весь курс: ограничения железа,
+    дисциплину встроенного C/C++, границы драйверов, выбор RTOS, процесс build/test/debug, надёжность, распределённое поведение,
+    safety/security и коммуникацию, основанную на свидетельствах.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:5
+    quote: 'The capstone verifies that students can integrate the whole course: hardware constraints, embedded C/C++ discipline,
+      driver boundaries, RTOS selection,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-six-tracks
+  claim_en: 'Six project tracks: industrial sensor node, robotics controller, automotive ECU model, medical/health monitor
+    model for non-clinical education, QNX-inspired message-passing service, TRON/T-Kernel-inspired appliance controller.'
+  claim_ru: 'Шесть треков проекта: промышленный узел датчика, контроллер робототехники, модель автомобильного ECU, модель
+    медицинского/health-монитора для нетерапевтического обучения, QNX-вдохновлённый сервис передачи сообщений, TRON/T-Kernel-вдохновлённый
+    контроллер бытового прибора.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b50-es-m12-capstone-product-studio-background-implicit
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:17
+    quote: '- industrial sensor node;'
+    relation: supports
+  - source: b50-es-m12-capstone-product-studio-background-implicit
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:22
+    quote: '- TRON/T-Kernel-inspired appliance controller.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-health-track-non-clinical
+  claim_en: 'The only health-related item in the batch is a project track: a medical/health monitor model "for non-clinical
+    education". The text sets the limit itself; it makes no claim of clinical use or health effect.'
+  claim_ru: 'Единственный пункт о здоровье в батче — трек проекта: модель медицинского/health-монитора «для нетерапевтического
+    обучения». Текст сам задаёт предел; утверждений о клиническом применении или влиянии на здоровье нет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:20
+    quote: '- medical/health monitor model for non-clinical education;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-success-needs-evidence
+  claim_en: 'The defence is successful only when product claims are matched by evidence: source code, build artifacts, test
+    logs, timing analysis, failure analysis, a safety-security argument and clear limitations.'
+  claim_ru: 'Защита успешна только тогда, когда утверждения о продукте подкреплены свидетельствами: исходный код, артефакты
+    сборки, журналы тестов, анализ времени, анализ отказов, аргумент safety-security и чёткие ограничения.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:26
+    quote: 'The final defense is successful only when the product claims are matched by evidence: source code, build artifacts,
+      test logs, timing analysis, failure'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-rejection-criteria
+  claim_en: A capstone is rejected if it has no reproducible build, no test evidence, no failure-mode analysis, unsafe hardware
+    assumptions or unsubstantiated claims about certification, real-time performance or security.
+  claim_ru: Выпускной проект не принимается, если нет воспроизводимой сборки, свидетельств тестов, анализа видов отказов,
+    есть небезопасные допущения о железе или необоснованные утверждения о сертификации, производительности реального времени
+    или security.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:43
+    quote: A capstone is not accepted if it has no reproducible build, no test evidence,
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:44
+    quote: no failure-mode analysis, unsafe hardware assumptions or unsubstantiated claims
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-defence-structure
+  claim_en: The defence has eight parts, from product boundary and assumptions to known limitations and next engineering steps,
+    with a live demo or simulation run as part seven.
+  claim_ru: 'Защита состоит из восьми частей: от границ продукта и допущений до известных ограничений и следующих инженерных
+    шагов; живая демонстрация или прогон симуляции — седьмая часть.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:32
+    quote: 1. Product boundary and operating assumptions.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:38
+    quote: 7. Live demo or simulation run.
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/content.md:39
+    quote: 8. Known limitations and next engineering steps.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-weeks-five-slots
+  claim_en: module.yaml places the module in weeks 4, 8, 12, 15 and 16 (a distributed capstone, not one block), availability_date
+    2026-10-08, with outputs a capstone product and a technical defence. The weeks equal the milestone weeks of projects/README.md.
+  claim_ru: module.yaml относит модуль к неделям 4, 8, 12, 15 и 16 (распределённый, а не единый блок), availability_date 2026-10-08,
+    результаты — выпускной продукт и техническая защита. Недели совпадают с неделями вех в projects/README.md.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/module.yaml:5
+    quote: 'weeks: - 4 - 8 - 12'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/module.yaml:9
+    quote: '- 15 - 16'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/module.yaml:15
+    quote: 'availability_date: ''2026-10-08'''
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/projects/README.md:26
+    quote: '| 04 | proposal, hazards and platform choice /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-lessons-two
+  claim_en: 'Structure: two lessons, course integration with product architecture, and project tracks with defence criteria.'
+  claim_ru: 'Структура: два урока — интеграция курса и архитектура продукта; треки проекта и критерии защиты.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/README.md:9
+    quote: '| 01 | Capstone: Course Integration and Product Architecture /'
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/README.md:10
+    quote: '| 02 | Capstone: Project Tracks and Defense Criteria /'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50
+- id: f-b50-m12-twin-files-damaged
+  claim_en: 'contents/en.md repeats the end of the purpose paragraph as a stray bilingual fragment; contents/ru.md breaks
+    off after a colon in the purpose paragraph and holds bare headings only: the twin files are damaged or unfinished while
+    content.md is complete.'
+  claim_ru: 'contents/en.md повторяет конец абзаца о цели как лишний двуязычный фрагмент; contents/ru.md обрывается на двоеточии
+    в абзаце о цели и содержит только пустые заголовки: файлы-двойники повреждены или не закончены, тогда как content.md полон.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/contents/en.md:10
+    quote: hardware constraints, embedded C/C++ discipline, driver boundaries, RTOS
+    relation: supports
+  - source: self
+    locator: courses/embedded-systems/modules/12-capstone-product-studio/contents/ru.md:5
+    quote: 'Выпускной проект проверяет, что студенты умеют интегрировать весь курс:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b50
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b50

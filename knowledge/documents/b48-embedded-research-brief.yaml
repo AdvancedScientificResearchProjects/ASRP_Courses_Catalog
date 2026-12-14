@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b48-es-research-brief
+  path: courses/embedded-systems/knowledge/deep-research/research-brief.md
+  title_en: Deep-research brief for the Embedded Systems Programming course (snapshot 2026-06-28)
+  title_ru: Исследовательская записка для курса «Программирование встроенных систем» (срез 2026-06-28)
+  genre: research-report
+  topic: embedded-systems-course
+  thesis_en: 'A recommendation brief: build the embedded course around a loop from hardware facts to reproducible artifacts
+    and field diagnostics, use MISRA and SEI CERT only as a local course subset, treat simulators as limited, and require
+    evidence in every assessment; it makes no claim about health, abilities or learning results.'
+  thesis_ru: 'Записка с рекомендациями: строить курс вокруг петли от фактов о железе до воспроизводимых артефактов и полевой
+    диагностики, брать MISRA и SEI CERT только как локальный набор правил курса, считать симуляторы ограниченными и требовать
+    evidence в каждой проверке; о здоровье, способностях или результатах обучения не заявляет ничего.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b48rb-loop-thesis
+    relation: supports
+  - finding: f-b48rb-misra-subset
+    relation: supports
+  - finding: f-b48rb-simulator-limit
+    relation: qualifies
+  - finding: f-b48rb-assessment-evidence
+    relation: supports
+  - finding: f-b48rb-module-spine
+    relation: supports
+  - finding: f-b48rb-reproducible-build
+    relation: supports
+  - finding: f-b48rb-test-pyramid
+    relation: supports
+  - finding: f-b48rb-nongoal-misra
+    relation: qualifies
+  - finding: f-b48rb-nongoal-blogs
+    relation: qualifies
+  source_base_en: 'Recommendations by the course writers, stated in the document own voice. Named but not cited by reference:
+    MISRA, SEI CERT, Arm/CMSIS, Zephyr, FreeRTOS, Ceedling/Unity/CMock, Renode, OpenOCD and pyOCD (the companion registry
+    sources.yaml holds URLs for most of them). It cites no science papers and no data. Its strongest feature is that it names
+    limits itself (simulator fidelity, no MISRA by checklist, blogs not normative, no generic electrical advice). Its weakest
+    feature is the unsupported general claim that most defects arise at boundaries.'
+  source_base_ru: 'Рекомендации авторов курса, сказанные от своего лица. Названы, но не процитированы ссылкой: MISRA, SEI
+    CERT, Arm/CMSIS, Zephyr, FreeRTOS, Ceedling/Unity/CMock, Renode, OpenOCD и pyOCD (парный реестр sources.yaml даёт URL
+    для большинства). Научных статей и данных не цитирует. Сильная сторона — сама называет пределы (точность симулятора, MISRA
+    не по чек-листу, блоги не нормативны, нет общих электрических советов). Слабая — общее утверждение без источника, что
+    большая часть дефектов возникает на границах.'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'hub doc: courses/embedded-systems/knowledge/deep-research/sources.yaml (extracted in batch b48/b44-style corner;
+      same course)'
+    relation: same_topic
+    note_en: Companion registry of 22 sources dated the same day; the brief does not cite its DRS ids (thematic). [thematic]
+    note_ru: Парный реестр из 22 источников той же даты; записка не ссылается на его DRS-id (тематически). [thematic]
+  - target: 'hub doc: courses/embedded-systems/knowledge/deep-research/school-context.md (extracted in batch b48/b44-style
+      corner; same course)'
+    relation: same_topic
+    note_en: Same-day companion that maps the brief onto the repository (thematic). [thematic]
+    note_ru: Парный документ той же даты, привязывающий записку к репозиторию (тематически). [thematic]
+  - target: 'hub doc: courses/embedded-systems/labs/README.md (extracted in batch b48/b44-style corner; same course)'
+    relation: same_topic
+    note_en: The brief asks for evidence artifacts (build log, test log); the labs README asks for deliverables of that kind
+      (thematic). [thematic]
+    note_ru: Записка требует артефакты-evidence (build log, test log); README лабораторных требует сдачи такого рода (тематически).
+      [thematic]
+  - target: 'course: Embedded Systems Programming (Программирование встроенных систем), courses/embedded-systems'
+    relation: part_of
+    note_en: Part of the embedded systems course repository.
+    note_ru: Часть репозитория курса по встроенным системам.
+  open_questions_en:
+  - The brief recommends a five-module spine; whether the repository lesson drafts follow it is not checked here (school-context
+    says only that the lessons are draft skeletons).
+  - The target MCU, toolchain and OS are not named, so most recommendations stay generic.
+  open_questions_ru:
+  - Записка рекомендует пятимодульный каркас; следуют ли ему черновики уроков в репозитории, здесь не проверялось (school-context
+    говорит лишь, что уроки — черновые скелеты).
+  - Целевой MCU, toolchain и ОС не названы, поэтому большинство рекомендаций остаются общими.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble-hub] links_other_hubs relation ''related'' -> ''same_topic'' (closed list) for ''hub doc: courses/embedded-systems/knowledge/deep-research/sources.yaml
+      (extracted in batch b48/b44-style corner; same course)''. [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic''
+      (closed list) for ''hub doc: courses/embedded-systems/knowledge/deep-research/school-context.md (extracted in batch
+      b48/b44-style corner; same course)''. [assemble-hub] links_other_hubs relation ''related'' -> ''same_topic'' (closed
+      list) for ''hub doc: courses/embedded-systems/labs/README.md (extracted in batch b48/b44-style corner; same course)''.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b48

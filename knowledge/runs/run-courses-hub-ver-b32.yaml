@@ -1,0 +1,82 @@
+run_id: run-courses-hub-ver-b32
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/uap-reverse-engineering/sources/primary/HAL5-2018-anti-gravity-source-note.md
+  findings_checked: 4
+  passed: 3
+  failed: 1
+  failed_ids:
+  - f-b32-hal5-speaker-bio-claims
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/sources/primary/HAL5-Dec2018-Talk-AntiGravity.txt
+  findings_checked: 15
+  passed: 11
+  failed: 4
+  failed_ids:
+  - f-b32-hal5-affiliation
+  - f-b32-hal5-morningstar-claim
+  - f-b32-hal5-mansfield-outsourced
+  - f-b32-hal5-no-origin-claim
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/modules/06-research-program-capstone/lessons/02-ethics-disclosure-publication-i-long-term-research-backlog/{content.md,lesson.yaml}
+  findings_checked: 39
+  passed: 38
+  failed: 1
+  failed_ids:
+  - f-b32-l02-meta-not-exported
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/projects/README.md
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/readings/README.md
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  promoted_core: 0
+- path: courses/uap-reverse-engineering/sources/README.md
+  findings_checked: 14
+  passed: 13
+  failed: 1
+  failed_ids:
+  - f-b32-reg-secondary-high-caution
+  promoted_core: 0
+notes: 'Every quoted location opened in the course files; quote_check.py reports 0 errors over 103 quotes. Passed own-text
+  findings set to proven = the document says this; study-text findings (5) stay stated. For the HAL5 talk, proven means the
+  slide text (pdftotext extract) says it, not that the antigravity claims are true; the deck''s own hedges (supposedly, widely
+  panned, unsubstantiated, question marks) were recorded faithfully and pass. No personal data, prices or student data recorded;
+  one quote in b32-uap-hal5-note (f-b32-hal5-speaker-bio-claims) carried a private person''s name and was shortened to a verbatim
+  name-free span (the finding still fails on other grounds). The $500,000 figure is a DoD contract in the talk, not a course
+  price. The sources registry rows on a named person''s death are recorded only generically. Document records still list failed
+  ids: document-b32-uap-hal5-note rests_on f-b32-hal5-speaker-bio-claims; document-b32-uap-hal5-talk rests_on f-b32-hal5-morningstar-claim
+  and f-b32-hal5-mansfield-outsourced and links_research f-b32-hal5-no-origin-claim; document-b32-uap-sources-registry rests_on
+  and links_research f-b32-reg-secondary-high-caution. Writer should drop or rework these. Systemic note: several talk statements
+  retell external history (Brown, Searl, Podkletnov, Mansfield) but are own-text/E0 without a recorded source; accepted as
+  ''the deck says this''. Lesson draft status: lesson.yaml status draft; modules lessons are draft per content.md line 97.
+  Core candidates not promoted (K12 needs falsifiability fields). Failed reasons — f-b32-hal5-speaker-bio-claims: The note
+  says only that the event page states these claims; it never says they are ''not verified facts'' (its own heading calls
+  them ''Confirmed Biographical Claims from Event Page''). The ''not verified'' label is the writer''s gloss. f-b32-hal5-affiliation:
+  Misattribution: the ''Public Benefit Corporation specializing in quantum computing...'' lines (10-14) sit under the institute
+  web address, not next to the CEO line for the company; the deck does not say the described company is the one the speaker
+  is CEO of. f-b32-hal5-morningstar-claim: ''With no data shown'' is an observation of absence drawn from a pdftotext extract;
+  slide images and charts are not in the text, so the text cannot support it. The 7% claim itself is stated at line 297. f-b32-hal5-mansfield-outsourced:
+  ''Stated without evidence'' is the writer''s absence observation on a text extract (slides may carry evidence as images);
+  the text supports only the quoted statement. f-b32-hal5-no-origin-claim: Absence claim contradicted in part: line 305 puts
+  ''Alien Reproduction Vehicle'' in a question, and line 220 ''Loss of ability'' is unexplained; the deck does not plainly
+  ''make no claim'' on origin or abilities, it only does not assert it as a conclusion. f-b32-reg-secondary-high-caution:
+  Count error: the registry has five secondary rows (lines 38-42: three fact-checks and two journalism rows), not three; ''High
+  caution'' appears on two. The claim as written does not match the rows. f-b32-l02-meta-not-exported: The interpretation
+  that an empty remote_id means ''not yet exported'' comes from other hub documents, not from this file; lesson.yaml only
+  shows an empty field.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b32-*.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b32-*.yaml
+  sha256: n/a

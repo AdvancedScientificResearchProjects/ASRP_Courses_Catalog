@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-x19
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/08-dvojka-zhizni-zhivoe-kak-sostoyanie/homework
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/09-dvojka-smerti-zavershenie
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/09-dvojka-smerti-zavershenie/homework
+  sha256: null
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/10-trojki-i-chetverki-svyazi-parametry/lesson.yaml
+  sha256: 35df496853b90c3d38503ae137c5d98862547a5a0f7b793b3c3eebc907954e4b
+outputs:
+- path: knowledge/findings/x19-es-m08-l08-homework.yaml
+  sha256: null
+- path: knowledge/findings/x19-es-m08-l09-death.yaml
+  sha256: null
+- path: knowledge/findings/x19-es-m08-l09-homework.yaml
+  sha256: null
+- path: knowledge/findings/x19-es-m08-l10-lesson-yaml.yaml
+  sha256: null
+counts:
+  findings_checked: 56
+  passed: 56
+  failed: 0
+  promoted_core: 24
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/08-dvojka-zhizni-zhivoe-kak-sostoyanie/homework
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: 'All 16 pass; quotes verbatim at their locators. Weak spots on passed findings: f-m8l8hw-yaml-meta quotes do not
+    show the absence of status/author/goal fields (true of the 13-line file). Rosa 1998 source is resolution probable (authors
+    and title from background knowledge, not opened), correctly marked. Fair reading: the homework limits itself to neutral
+    objects, asks for pre-registered labels, a chance baseline and honest scoring, forbids health use and any claim of proven
+    ESP, and lists ''a single blind run proves an ability'' only as a statement to rate. Own-text set proven (document says
+    this); study-text stay stated. No personal data, prices or student data.'
+  notes_ru: Все 16 прошли, цитаты дословны. Задание ограничено нейтральными объектами, просит заранее записанные метки, базовый
+    уровень случайности и честный подсчёт, запрещает применение к здоровью и утверждения о доказанной ЭСВ. Own-text получили
+    proven, study-text остались stated. Персональных данных, цен и данных студентов нет.
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/09-dvojka-smerti-zavershenie
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  failed_ids: []
+  promoted_core: 10
+  notes_en: 'All 27 pass; quotes verbatim. Weak spots: f-m8l9-damaged-text and f-m8l9-structure rely on partial quotes (the
+    absence of fields or the broken diagram is not itself quotable); f-m8l9-bounded-by-claims is study-text on a file reference,
+    not a retold result. The retold police-psychic reviews (SRC-139/141/157) are label-only and unresolved; the writer''s
+    guess about SRC-139 is only in resolution_note and is not asserted. Fair reading: the lesson says its research layer is
+    not evidence for the card, calls its worked example one data point, forbids every person, forensic and grief use, makes
+    an ethics-only exam and claims no ability or health effect. The English file is visibly damaged (cut-off notice and sentences);
+    the Russian twin holds the full author-model notice. Own-text set proven (document says this); study-text stay stated.
+    No personal data, prices or student data.'
+  notes_ru: Все 27 прошли, цитаты дословны. Урок говорит, что исследовательский слой не доказывает карту, называет пример
+    одной точкой данных, запрещает применение к людям, в судебных делах и при горе, экзамен этический; способностей и эффектов
+    для здоровья не заявляется. Английский файл повреждён, русский содержит полное предупреждение. Own-text получили proven,
+    study-text остались stated. Персональных данных, цен и данных студентов нет.
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/09-dvojka-smerti-zavershenie/homework
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: 'All 11 pass; quotes verbatim. One wording fix in the document record: source_base said the practicum log may
+    hold an invented entry; the text lets only the flat-phrasing check list a catch ''even if invented'', so the sentence
+    was corrected (EN and RU). Fair reading: explicit refusal scripts, ability and diagnosis disclaimer, ladder task; no chance
+    baseline is requested, and homework.yaml has a cut-off description. Own-text set proven; study-text stay stated. No personal
+    data, prices or student data.'
+  notes_ru: 'Все 11 прошли, цитаты дословны. В записи документа исправлена формулировка: придуманный пример допускает только
+    проверка плоской формулировки, а не журнал практикума. Явные скрипты отказа, оговорка о способностях и диагнозах; базовый
+    уровень случайности не требуется; описание в homework.yaml оборвано. Персональных данных, цен и данных студентов нет.'
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/10-trojki-i-chetverki-svyazi-parametry/lesson.yaml
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  promoted_core: 2
+  notes_en: Both pass; quotes verbatim. The file is a 10-line metadata record with no goal, status, author or effect claim;
+    the second finding's absence claim is true of the whole file. Own-text set proven (document says this). No personal data,
+    prices or student data.
+  notes_ru: Оба прошли, цитаты дословны. Файл — 10 строк метаданных без цели, статуса, автора и заявлений об эффектах. Персональных
+    данных, цен и данных студентов нет.
+notes: Strict default-reject semantic verifier; not the writer of the records.

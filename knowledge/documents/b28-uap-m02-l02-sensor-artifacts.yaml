@@ -1,0 +1,99 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b28-uap-m02-l02-sensor-artifacts
+  path: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification
+  title_en: 'UAP Reverse Engineering, Module 02 lesson 2: Sensor Artifacts, Parallax, Compression and Misidentification (content.md
+    and lesson.yaml grouped)'
+  title_ru: 'UAP Reverse Engineering, модуль 02, урок 2: артефакты сенсоров, параллакс, сжатие и ошибочная идентификация (content.md
+    и lesson.yaml вместе)'
+  genre: course-fragment
+  topic: uap-reverse-engineering-course
+  thesis_en: 'A lesson that teaches the student to clear ordinary explanations first: four families of sensor artifacts (parallax,
+    compression, rolling shutter, gimbal de-rotation) each with a control, high base rates of misidentification, and a reproduction
+    test that can kill an anomaly claim but never proves origin. Its metadata marks it as draft.'
+  thesis_ru: 'Урок учит сначала снимать обычные объяснения: четыре семейства артефактов сенсоров (параллакс, сжатие, rolling
+    shutter, de-rotation подвеса) с контролем к каждому, высокая базовая частота ошибочного опознания и тест воспроизведения,
+    который может убить claim об аномалии, но не доказывает происхождения. Метаданные помечают его как черновик.'
+  rests_on:
+  - finding: f-uapm2l2-goal
+    relation: supports
+  - finding: f-uapm2l2-frame-no-origin
+    relation: supports
+  - finding: f-uapm2l2-four-families
+    relation: supports
+  - finding: f-uapm2l2-parallax-range
+    relation: supports
+  - finding: f-uapm2l2-gofast-aaro
+    relation: supports
+  - finding: f-uapm2l2-gimbal-limit
+    relation: supports
+  - finding: f-uapm2l2-base-rate
+    relation: supports
+  - finding: f-uapm2l2-multisensor-rule
+    relation: supports
+  - finding: f-uapm2l2-reproduction-test
+    relation: supports
+  - finding: f-uapm2l2-reproduction-limit
+    relation: supports
+  - finding: f-uapm2l2-status-draft
+    relation: supports
+  source_base_en: 'Mostly the course''s own teaching: physics of parallax and codecs stated in its own voice with a runnable
+    snippet. Named but unopened sources are the AARO Historical Record (2024), the DoD Navy-video release (2020) and ODNI,
+    each graded A by the lesson; the grade C analyses and grade B turret literature are not named. The base-rate statement
+    and the claim that ODNI''s cases are overwhelmingly single-sensor have no count behind them. The lesson states no effect
+    on health, abilities or results, no price, and no student data. Status: draft (lesson.yaml). Grouping used: content.md
+    and lesson.yaml of one lesson as one document.'
+  source_base_ru: 'В основном собственное преподавание курса: физика параллакса и кодеков изложена своим голосом с исполняемым
+    кодом. Названные, но не открытые источники — AARO Historical Record (2024), публикация видео ВМФ DoD (2020) и ODNI, каждый
+    с оценкой A от урока; анализы оценки C и литература оценки B о подвесах не названы. За утверждением о базовой частоте
+    и за тем, что случаи ODNI в основном однодатчиковые, нет числа. Урок не заявляет влияния на здоровье, способности или
+    результаты, не называет цен и не содержит данных студентов. Статус: черновик (lesson.yaml). Группировка: content.md и
+    lesson.yaml одного урока как один документ.'
+  author_en: null
+  series:
+    id: uap-course-module-02
+    part: 2
+    of: 2
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty
+    relation: part_of_series
+    note_en: The next module's first lesson builds on this lesson's point that range is the master variable.
+    note_ru: Первый урок следующего модуля развивает мысль этого урока о том, что дальность — главная переменная.
+    evidence: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:15
+  links_research:
+  - target: uap-reverse-engineering:p-no-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The study calls its results descriptive, not validation; the lesson likewise says a reproduction or an unmatched
+      effect never establishes origin.
+    note_ru: Исследование называет свои результаты описательными, не валидацией; урок так же говорит, что воспроизведение
+      или несовпавший эффект не устанавливает происхождения.
+    finding: f-uapm2l2-reproduction-limit
+  links_other_hubs:
+  - target: 'course: Microelectronics'
+    relation: mentions
+    note_en: Cross-referenced as related ASRP work.
+    note_ru: Указан как смежная работа ASRP.
+  - target: 'course: Embedded Systems Programming'
+    relation: mentions
+    note_en: Named as prior knowledge for sampling, aliasing and ADC.
+    note_ru: Назван как предыдущее знание о дискретизации, алиасинге и АЦП.
+  open_questions_en:
+  - When the lesson will leave draft is not stated; a human should confirm.
+  - The AARO, DoD and ODNI documents were not opened; the grade A labels and the GOFAST resolution are the lesson's reading.
+  - The 'high base rate' has no figure; a human or a later run could look for one.
+  - Lessons 1 of module 02 and the module README belong to other batches.
+  open_questions_ru:
+  - Когда урок выйдет из черновика, не указано; нужно подтверждение человека.
+  - Документы AARO, DoD и ODNI не открывались; оценки A и разбор GOFAST — это прочтение урока.
+  - У «высокой базовой частоты» нет числа; человек или следующий прогон могут его поискать.
+  - Урок 1 модуля 02 и README модуля относятся к другим партиям.
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-13:run-courses-hub-b28
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'

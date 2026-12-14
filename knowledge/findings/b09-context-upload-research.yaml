@@ -1,0 +1,1455 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-ctxup-question
+  claim_en: The review asks whether the course platform has a mechanism for uploading course context documents, so that the
+    "Context" table, the provenance footer and the "Required sources" table can be cut out of the lesson bodies.
+  claim_ru: Обзор спрашивает, есть ли на платформе механизм загрузки документов контекста курса, чтобы вырезать из тела уроков
+    таблицу «Контекст», провенанс-футер и таблицу «Обязательные источники».
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:3
+    quote: 'Вопрос: существует ли механизм загрузки документов контекста курса на платформу'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-stopped-by-budget
+  claim_en: The research was stopped by budget before all sections were filled; the text says it records only what was established
+    from the code with exact references, and marks the unclosed places.
+  claim_ru: Ресерч остановлен по бюджету до заполнения всех разделов; записано только то, что успели установить по коду с
+    точными ссылками, незакрытые места помечены.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:7
+    quote: Ресерч остановлен по бюджету до заполнения всех разделов.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:7
+    quote: то, что успело быть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-summary-document-entity
+  claim_en: 'The short answer says a "course document" entity exists on the platform: a documents table with its own API,
+    public rendering and display on the course page as free materials.'
+  claim_ru: 'Краткий ответ: сущность «документ курса» на платформе есть: таблица documents со своим API, публичным рендерингом
+    и показом на странице курса как «бесплатные материалы».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:12
+    quote: Сущность «документ курса» на платформе есть.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-no-upload-mechanism
+  claim_en: There is no dedicated mechanism for uploading knowledge/** as course context; the platform side exists and works,
+    what is missing is the link from the repository and the CLI.
+  claim_ru: Отдельного механизма «загрузить knowledge/** как контекст курса» нет; платформенная сторона есть и работает, не
+    хватает связки со стороны репозитория и CLI.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:31
+    quote: Отдельного механизма «загрузить knowledge/** как контекст курса»
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:52
+    quote: Не хватает связки со стороны репозитория и CLI.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-document-model
+  claim_en: The Document model stores title and description as per-language maps, a course id that is optional, an active
+    flag and soft deletion; the author API has list, get, create, update, delete, a JSON export and a notify call.
+  claim_ru: 'Модель Document хранит заголовок и описание как карты по языкам, необязательный id курса, флаг active и мягкое
+    удаление; API автора: список, чтение, создание, правка, удаление, JSON-экспорт и уведомление.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:34
+    quote: Модель `Document` — `app/api/prisma/schema.prisma:1294-1337`
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:45
+    quote: '`GET /:id/download` (478, это JSON-экспорт,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-bilingual-by-row
+  claim_en: Document bodies are stored separately, one row per language, and markdown is supported alongside HTML, so two
+    languages are handled without merging them into one string.
+  claim_ru: Тело документа хранится отдельно, по одной записи на язык, markdown поддерживается наравне с HTML, так что два
+    языка решаются штатно без склейки в одну строку.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:58
+    quote: '**Одна запись на язык.**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:61
+    quote: То есть **markdown поддерживается штатно**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-no-lesson-module-link
+  claim_en: A document is tied only to a course, and only optionally; the platform has no link from a document to a module
+    or a lesson, so "context of this lesson" cannot be expressed. The text says a search for such links gave zero matches.
+  claim_ru: Документ привязывается только к курсу и то необязательно; связи документа с модулем или уроком нет, поэтому «контекст
+    этого урока» не выражается. По тексту поиск таких связей дал ноль совпадений.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:18
+    quote: Связи с модулем и уроком нет вообще.
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:162
+    quote: '| **Урок** | — | **связи нет** |'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:165
+    quote: ноль совпадений. Документы существуют на уровне курса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-three-levels
+  claim_en: The review sorts the repository's context documents into course, module and lesson levels and says the platform
+    expresses only the course level; it calls this the main structural limit.
+  claim_ru: Обзор делит документы контекста репозитория на курсовые, модульные и урочные и говорит, что платформа выражает
+    только курсовой уровень; это названо главным структурным ограничением.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:171
+    quote: '**Это главное структурное ограничение.**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:174
+    quote: только курсовой уровень.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-upload-limit
+  claim_en: The author upload limit is 15 MiB per file (one file per call), plus an image pixel cap against decompression
+    bombs.
+  claim_ru: Лимит загрузки автора — 15 МиБ на файл (один файл за вызов), плюс предел числа пикселей изображения против декомпрессионных
+    бомб.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:76
+    quote: '`MAX_UPLOAD_BYTES = 15 * 1024 * 1024` (15 МиБ)'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:77
+    quote: '`MAX_IMAGE_PIXELS = 40_000_000`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-extrasensory-pdf-over-limit
+  claim_en: The extrasensory course PDFs (447 MB, the largest files tens of MB) do not fit the 15 MiB limit, so uploading
+    the books to the platform is not an option as things stand.
+  claim_ru: PDF курса extrasensory (447 МБ, крупнейшие файлы десятки МБ) не проходят в лимит 15 МиБ, поэтому «загрузить книги
+    на платформу» в текущем виде не вариант.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:80
+    quote: PDF курса extrasensory (447 МБ, крупнейшие
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:81
+    quote: в этот лимит не проходят
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-no-mime-check
+  claim_en: The editor asset upload validates only that an image decodes; the "file" branch stores a file verbatim with no
+    type check, and no database record is created.
+  claim_ru: Загрузка ассетов редактора проверяет лишь декодируемость изображения; ветка «file» кладёт файл дословно без проверки
+    типа, запись в БД не создаётся.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:84
+    quote: Валидация только по декодируемости изображения
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:86
+    quote: кладёт файл дословно без проверки типа.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quotes cover the type-check part; the 'no database record is created' clause rests on text lines 72-73, not on
+      the cited quotes. Supported by the document.
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-limits-not-passed
+  claim_en: 'The review notes a gap against the platform''s own policy: all calls of the multi-field file interceptor omit
+    the upload limits, so up to 50 images are allowed with an unlimited file size. It calls this a platform finding, not a
+    course one, for the platform backlog.'
+  claim_ru: 'Обзор отмечает расхождение с политикой самой платформы: все вызовы мульти-полевого интерцептора не передают лимиты,
+    поэтому допускается до 50 изображений с неограниченным размером файла; это находка про платформу, а не про курсы, для
+    её бэклога.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:89
+    quote: '`FileFieldsInterceptor` его не передают'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:92
+    quote: Это находка про платформу, а не про курсы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-no-slug
+  claim_en: Documents have no slug; the stable id is a generated id, so a link to a context document cannot be written in
+    the repository in advance and a mapping from repository path to platform id is needed, as for lessons through remote_id.
+  claim_ru: У документов нет slug, стабильный идентификатор — сгенерированный id, поэтому ссылку на документ контекста нельзя
+    написать в репозитории заранее; нужен маппинг «путь в репозитории → id на платформе», как для уроков через remote_id.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:96
+    quote: '**Колонки `slug` нет.**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:110
+    quote: Значит нужен маппинг «путь в репозитории → id
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-free-materials-display
+  claim_en: Documents are already shown on the course page under a "free materials" anchor, and the public API requires active
+    documents.
+  claim_ru: 'Документы уже показываются на странице курса под якорем «бесплатные материалы»; публичное API требует active:
+    true.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:106
+    quote: с подписью «бесплатные материалы»
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:99
+    quote: 'принудительно требует `active: true`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-no-link-rewriting
+  claim_en: 'The review calls the absence of relative-link rewriting its key finding: a search of the website, API, CLI and
+    course-kit for rewriting patterns gave zero matches in code, and the markdown pipeline has no link override or base URL.'
+  claim_ru: 'Отсутствие переписывания относительных ссылок названо ключевой находкой: поиск по сайту, API, CLI и course-kit
+    дал ноль совпадений в коде, в конвейере markdown нет ни переопределения ссылок, ни базового URL.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:115
+    quote: '**Не существует. Это ключевая находка ресерча.**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:119
+    quote: дал ноль совпадений в коде
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:124
+    quote: '**Нет ни переопределения `md.renderer.rules.link_open`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-relative-links-404
+  claim_en: Consequently a relative link to a knowledge file reaches the platform verbatim and, in the text's words, gives
+    a guaranteed 404 for the student; the sanitiser does not rewrite it either.
+  claim_ru: Следовательно, относительная ссылка на файл knowledge доезжает до платформы дословно и, по словам текста, даёт
+    гарантированный 404 у студента; санитайзер её тоже не переписывает.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:128
+    quote: это гарантированный 404 у студента.
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:131
+    quote: относительные `href` не трогает
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-broken-links-nobody-fixes
+  claim_en: The review confirms an owner remark that broken links from the source also go to school, adding that no step of
+    the pipeline repairs them.
+  claim_ru: Обзор подтверждает замечание владельца о том, что битые ссылки из источника тоже пойдут в школу, и добавляет,
+    что на каждом шаге конвейера их некому починить.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: owner-notes-reconciliation-ctxup
+    locator: docs/reviews/2026-09-07-context-upload-research.md:133
+    quote: Это подтверждает и уточняет замечание владельца N-7
+    relation: supports
+  - source: owner-notes-reconciliation-ctxup
+    locator: docs/reviews/2026-09-07-context-upload-research.md:134
+    quote: их **некому** починить ни на одном шаге конвейера.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-mermaid-supported
+  claim_en: The platform supports mermaid diagrams through a custom fence rule, which closes the open question N-4; diagrams
+    need not be moved or pre-rendered.
+  claim_ru: Платформа поддерживает диаграммы mermaid через собственное правило fence, что закрывает открытый вопрос N-4; переносить
+    или пререндеривать диаграммы не нужно.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:138
+    quote: '**Платформа mermaid поддерживает.**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:142
+    quote: переносить не нужно и пререндеривать в картинки тоже не нужно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-mermaid-language-leak
+  claim_en: Diagram labels stay English in the Russian version because the content splitter copies fenced blocks into both
+    languages unchanged; the fix is on the repository side with one-language labels and a separate diagram per language.
+  claim_ru: Подписи диаграмм остаются английскими в русской версии, потому что сплиттер копирует fenced-блоки в оба языка
+    без изменений; чинится на стороне репозитория одноязычными подписями и отдельной диаграммой для каждого языка.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:145
+    quote: в русской версии остаются английские подписи.
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:144
+    quote: трактует fenced-блоки как непрозрачные
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-weak-course-link-table
+  claim_en: 'The review tabulates the links of a document: course owner (nullable), recommendations, author, category, video
+    and favourites; the module and lesson rows read "no link".'
+  claim_ru: 'Обзор сводит в таблицу связи документа: курс-владелец (необязательный), рекомендации, автор, категория, видео,
+    избранное; строки «Модуль» и «Урок» — «связи нет».'
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:151
+    quote: 'Есть, но связь только с курсом, и она слабая:'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:161
+    quote: '| **Модуль** | — | **связи нет** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-plan-by-cost
+  claim_en: 'The review proposes six additions ordered by cost: one-language mermaid labels, provenance and sources kept in
+    lesson YAML, a path-to-id registry, link rewriting in the export, document attachment levels on the platform, and a decision
+    on large PDFs.'
+  claim_ru: 'Обзор предлагает шесть доработок по возрастанию стоимости: одноязычные подписи mermaid, провенанс и источники
+    в YAML урока, реестр «путь → id», переписывание ссылок при выгрузке, уровни привязки документов на платформе, решение
+    по крупным PDF.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:178
+    quote: 'По возрастанию стоимости:'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:180
+    quote: 1. **Одноязычные подписи в mermaid**
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:195
+    quote: 5. **Уровни привязки документа** (платформа, дорого).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-provenance-in-yaml
+  claim_en: 'The cheap option: keep transcript, kb_object, evidence_frame, research_appendix and sources[] in lesson.yaml
+    and generate the footer only into the GitHub view, so it does not reach the published content and no information is lost;
+    the text says this closes N-8 and most of N-7 without platform work.'
+  claim_ru: 'Дешёвый вариант: держать поля transcript, kb_object, evidence_frame, research_appendix и sources[] в lesson.yaml,
+    а футер генерировать только в GitHub-представление, чтобы он не попадал в публикуемый контент и информация не терялась;
+    по тексту это закрывает N-8 и большую часть N-7 без платформенной работы.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:184
+    quote: Провенанс и источники — в YAML
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:186
+    quote: и **не попадает** в публикуемый контент.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:187
+    quote: Это закрывает N-8 и большую часть N-7 без платформенной работы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-unresolved-link-is-error
+  claim_en: 'Proposal: at publish time relative paths become /documents/<id> by the registry, and an unresolved link is a
+    publish error, not a silent skip.'
+  claim_ru: 'Предложение: при публикации заменять относительные пути на /documents/<id> по реестру, а неразрешённую ссылку
+    считать ошибкой публикации, а не молчаливым пропуском.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:193
+    quote: неразрешённая ссылка —
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:194
+    quote: а не молчаливый пропуск.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-cannot-cut-blocks-now
+  claim_en: 'The review concludes that the three blocks cannot be cut from the lesson bodies now without losing information:
+    context documents must first be tied to the lesson and the export taught to rewrite links.'
+  claim_ru: 'Вывод обзора: вырезать три блока из тела уроков сейчас нельзя без потери информации; сначала нужно связать документы
+    контекста с уроком и научить выгрузку переписывать ссылки.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:24
+    quote: Вырезать три блока из тела уроков прямо сейчас нельзя без потери информации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-pdf-closed-repo
+  claim_en: 'For large PDFs the review offers two options: do not upload them and keep them in the closed repository, which
+    it says copyright requires, or use external storage with a link.'
+  claim_ru: 'Для крупных PDF обзор предлагает два варианта: не грузить и оставить в закрытом репозитории, что, по его словам,
+    и требуется по копирайту, либо внешнее хранилище со ссылкой.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:199
+    quote: Лимит 15 МиБ не пропускает книги из extrasensory.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:201
+    quote: по копирайту), либо внешнее хранилище со ссылкой в `url`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-command-file-not-it
+  claim_en: A checked lead, the "transfer materials" command file in each course, is not an upload mechanism but an instruction
+    for the authoring agent that wraps plan and apply in two phases and does not mention knowledge/.
+  claim_ru: Проверенная зацепка, командный файл «transfer materials» в каждом курсе, — не механизм загрузки, а инструкция
+    агенту-автору с двумя фазами (план, затем применение), про knowledge/ в ней ничего нет.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:207
+    quote: Это **не** механизм загрузки контекста,
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:210
+    quote: про `knowledge/` не упоминает.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source id arcanum-platform-code is loose: the retold file is a course command file (.asrp/commands), not platform
+      code. Claim matches the text.'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-two-phase-rule
+  claim_en: 'The review keeps one rule from that file as a procedural requirement for any future automatic export: a command
+    that changes platform data should always be split into two phases, plan then apply after explicit confirmation.'
+  claim_ru: 'Из этого файла обзор сохраняет одно правило как процедурное требование к любой будущей автоматической выгрузке:
+    команду, меняющую данные платформы, всегда делить на две фазы, сначала план, потом применение после явного подтверждения.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:214
+    quote: всегда разделяй на две фазы
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:214
+    quote: Стоит сохранить как процедурное требование
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-cli-registry-has-documents
+  claim_en: The CLI already has a generic resource registry that includes documents with list, get, create, update, delete
+    and download, so a document can be uploaded by hand today; but the course publishing pipeline does not touch documents,
+    nothing links knowledge files to them and nothing rewrites links.
+  claim_ru: В CLI уже есть общий реестр ресурсов, где есть documents (список, чтение, создание, правка, удаление, выгрузка),
+    так что документ можно загрузить вручную уже сейчас; но пайплайн публикации курса документов не касается, ничто не связывает
+    файлы knowledge с ними и не переписывает ссылки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:223
+    quote: '**`documents` в реестре есть**'
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:230
+    quote: загрузить документ на платформу через CLI **можно уже сейчас**
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:227
+    quote: '**Но пайплайн публикации курса документов не касается вообще.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-revised-conclusion
+  claim_en: 'The review revises its conclusion upward: what is missing is not the capability but the wiring, a registry from
+    repository file to platform id and a link-rewriting step, and no API client needs to be written.'
+  claim_ru: 'Обзор уточняет свой вывод в лучшую сторону: не хватает не возможности, а обвязки, реестра «файл → id документа»
+    и шага переписывания ссылок; писать клиент к API не нужно.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:234
+    quote: 'Не хватает не возможности, а обвязки:'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:236
+    quote: писать клиент
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-threads-entity
+  claim_en: 'A side finding for the open question on streams (N-12): the registry has a "threads" resource, an existing platform
+    entity bound to a course, with no delete by design; extrasensory also has a local threads folder whose model is still
+    to be checked.'
+  claim_ru: 'Побочная находка для вопроса о потоках (N-12): в реестре есть ресурс «threads», существующая сущность платформы,
+    привязанная к курсу, без удаления by design; у extrasensory есть и локальный каталог threads, его модель ещё предстоит
+    проверить.'
+  type: observation
+  polarity: 'null'
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:243
+    quote: «поток» — существующая сущность платформы,
+    relation: supports
+  - source: arcanum-platform-code
+    locator: docs/reviews/2026-09-07-context-upload-research.md:248
+    quote: Проверить,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09
+- id: f-ctxup-not-closed
+  claim_en: 'The text lists what stays open: whether the platform has a "course context" concept distinct from documents (for
+    feeding material to a model, not to students; not checked), and the thread schema and its link to modules.'
+  claim_ru: 'Текст перечисляет, что остаётся открытым: есть ли на платформе понятие «контекст курса», отличное от documents
+    (для подачи материалов модели, не студенту; не проверялось), и схема threads и её связь с модулями.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:251
+    quote: '## Не закрыто'
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:254
+    quote: Не проверялось.
+    relation: supports
+  - source: self
+    locator: docs/reviews/2026-09-07-context-upload-research.md:255
+    quote: Схема сущности `threads` на платформе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b09
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-09-07'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b09

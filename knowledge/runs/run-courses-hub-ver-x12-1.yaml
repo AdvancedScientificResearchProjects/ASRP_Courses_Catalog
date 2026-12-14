@@ -1,0 +1,55 @@
+run_id: run-courses-hub-ver-x12-1
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/extrasensory/modules/06-taro-i-stikhii/lessons/03-duhi-stikhiy (lesson text and homework)
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/07-integratsiya-i-praktika/lessons/01-final-teorii (lesson text and homework)
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  promoted_core: 0
+- path: courses/extrasensory/modules/07-integratsiya-i-praktika/lessons/02-neyrofiziologiya-vospriyatiya
+  findings_checked: 17
+  passed: 16
+  failed: 1
+  promoted_core: 0
+  failed_ids:
+  - f-es72-ru-en-length
+notes: 'Batch x12 (extrasensory course, M6-U3, M7-U1, M7-U2). 72 findings, 163 quotes, all verbatim at their locators (quote_check:
+  0 errors). Each quote read in context in the lesson, homework and lesson.yaml files. Own-text findings that pass are set
+  to proven = the document says this; no outside check of the physics, neuroscience or esoteric claims. Study-text findings
+  stay stated. Fidelity: the frames (symbolic picture, not proven physics, no medical promises, doctor for health complaints),
+  the safety warning, the evidence-ladder homework limits, the lesson''s own separation of lucid dreaming from the Netzach
+  model, and the RNG footnote ("a history of debate, not proof") are recorded faithfully; unsupported items (22-dimensional
+  humans, Sahasrara collapse, dreams showing the future, motor-cortex route to extrasensory ability, thumb work against senility,
+  blood and nerve changes from a picture) are flagged by the writer as no-data. Some structure findings quote only part of
+  their claim (e.g. previous-lesson link, pack id); the text does state all of it. The English homework of M6-U3 is cut off
+  mid item 1 while the Russian is complete (recorded by the writer). No personal data, prices, student data or contract terms
+  in the findings, sources or documents (interview participants named in the lesson footer are not recorded). Health or ability
+  effect claims (senility advice, panic mechanism, motor-cortex route) are recorded as the lesson says them. Document records
+  stay semantic pending for the assembler; core candidates not promoted. Failed: f-es72-ru-en-length - The quotes show only
+  the shared provenance note; the claim that both language files carry the same sections is not shown by the quoted lines
+  (the verifier found it true on reading both files, but the finding says more than its evidence). Stays open.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/x12-es-m06-l03-elemental-spirits.yaml
+  sha256: n/a
+- path: knowledge/findings/x12-es-m07-l01-final-theory.yaml
+  sha256: n/a
+- path: knowledge/findings/x12-es-m07-l02-neurophysiology.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/x12-es-m06-l03-elemental-spirits.yaml
+  sha256: n/a
+- path: knowledge/findings/x12-es-m07-l01-final-theory.yaml
+  sha256: n/a
+- path: knowledge/findings/x12-es-m07-l02-neurophysiology.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

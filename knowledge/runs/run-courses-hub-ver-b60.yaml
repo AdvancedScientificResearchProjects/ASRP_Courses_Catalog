@@ -1,0 +1,36 @@
+run_id: run-courses-hub-ver-b60
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/robotics/knowledge/ and courses/robotics/modules/ (10 documents of batch b60)
+  findings_checked: 90
+  passed: 87
+  failed: 3
+  promoted_core: 0
+  failed_ids:
+  - f-robref-cautions
+  - f-robsc-assumptions
+  - f-robsc-templates-planned
+notes: 'Batch b60 (Robotics course, knowledge and modules documents). All 200 quotes stand at their locators (quote_check
+  0). Own-text findings with source self that pass are set to proven = the document says this; no outside check of ROS 2,
+  SLAM or ISO facts. Study-text stay stated. Two findings (f-robref-eight, f-robref-handbook) changed from own-text to study-text
+  because evidence rests on recorded sources (K20); nine teaching findings lowered from E1 to E0 (K21). Fidelity: draft status,
+  scaffold lessons, planned templates, open decisions (distro, hardware, safety owners) and the many cautions (simulation
+  is not safety proof, ISO not compliance, datasets biased) recorded faithfully; module 1 goal is generic, noted in scope.
+  No personal data, prices, student data or contract terms (course id is a repository id). No health or ability effect claims;
+  the safety note forbids promising treatment. No research-hub link exists (catalog has no robotics study). Core candidates
+  not promoted. Failed reasons — f-robref-cautions: The SLAM-paper caution "classic framing" is given in the TSV only for
+  Part I; Part II carries another caution that the claim omits. f-robsc-assumptions: Source line 38 opens with "Unless the
+  course owner decides otherwise"; the claim drops that caveat. f-robsc-templates-planned: Claim says the templates do not
+  yet exist; the text only says to add them when lessons are expanded.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b60-robotics-*.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b60-robotics-*.yaml
+  sha256: n/a
+standard: asrp-knowledge/1.2

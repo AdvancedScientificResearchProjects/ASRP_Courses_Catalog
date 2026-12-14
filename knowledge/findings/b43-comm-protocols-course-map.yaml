@@ -1,0 +1,311 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b43-cpm-structure-5-10
+  claim_en: The course map states the course has 5 modules and 10 lessons, with titles and descriptions translated from the
+    Russian module and lesson files.
+  claim_ru: Карта курса утверждает, что в курсе 5 модулей и 10 уроков; названия и описания переведены из русских файлов модулей
+    и уроков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-generated-from-yaml
+  claim_en: The map is generated from module.yaml and lesson.yaml files and from the reference ids found in each content.md.
+  claim_ru: Карта сгенерирована из файлов module.yaml и lesson.yaml и из номеров ссылок в каждом content.md.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:17
+    quote: Generated from `modules/*/module.yaml`, `modules/*/lessons/*/lesson.yaml` and the reference ids found in each `content.md`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-five-modules-topics
+  claim_en: 'The five modules are: how to think in protocols, boards and field buses, IoT messaging protocols, robotics/industrial
+    data exchange, telemetry and observability, two lessons each.'
+  claim_ru: 'Пять модулей: как мыслить протоколами, платы и полевые шины, IoT-протоколы обмена сообщениями, обмен данными
+    в робототехнике и промышленности, телеметрия и наблюдаемость, по два урока.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:29
+    quote: How to think in protocols
+    relation: supports
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:33
+    quote: Telemetry and observability
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-bus-lessons-cite-only-wireshark
+  claim_en: In the map the two field-bus lessons (UART/I2C/SPI and CAN/CAN FD/RS-485) cite only REF-008, which is the Wireshark
+    User Guide in the course register; no standard or specification is cited there.
+  claim_ru: В карте два урока по полевым шинам (UART/I2C/SPI и CAN/CAN FD/RS-485) ссылаются только на REF-008 — руководство
+    Wireshark из реестра курса; стандарт или спецификация там не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:41
+    quote: 'UART, I2C, SPI: wiring, timing and debug | REF-008'
+    relation: supports
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:42
+    quote: 'CAN/CAN FD/RS-485: arbitration, termination and faults | REF-008'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-lesson-length-range
+  claim_en: The map lists lesson file lengths from 42 lines (lesson 5.1, schema, timestamps, units) and 55-56 lines (3.1 and
+    5.2) up to 105 lines (4.2, OPC UA), so the lessons are of uneven length.
+  claim_ru: 'Карта называет длину файлов уроков: от 42 строк (урок 5.1, схема, метки времени, единицы) и 55-56 строк (3.1
+    и 5.2) до 105 строк (4.2, OPC UA), то есть уроки неравной длины.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:47
+    quote: REF-003, REF-005, REF-007, REF-008 | 42
+    relation: supports
+  - source: cp-course-files
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:46
+    quote: REF-001, REF-005, REF-008 | 105
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''cp-course-files''] (K10).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-refs-show-names-not-correctness
+  claim_en: 'Self-limit: the map says the reference ids counted per lesson show which sources a lesson names, not whether
+    the lesson reproduces them correctly.'
+  claim_ru: 'Самоограничение: карта говорит, что число ссылок на урок показывает, какие источники урок называет, а не верно
+    ли он их воспроизводит.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:50
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43
+- id: f-b43-cpm-flow-redrawn-labels
+  claim_en: The module flow is redrawn from the Mermaid block of the old README; the labels of modules 1 and 5 are translated
+    and those of modules 3 and 4 were English in the original.
+  claim_ru: Поток модулей перерисован из блока Mermaid старого README; подписи модулей 1 и 5 переведены, а подписи модулей
+    3 и 4 в оригинале были английскими.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/COURSE_MAP.md:23
+    quote: module 1 and module 5 labels are translated; the labels of modules 3 and 4 are English in the original
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-ch-semantic-b43
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b43

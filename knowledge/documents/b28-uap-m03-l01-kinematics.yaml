@@ -1,0 +1,107 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b28-uap-m03-l01-kinematics
+  path: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty
+  title_en: 'UAP Reverse Engineering, Module 03 lesson 1: Kinematics, Energy Budget and Uncertainty (content.md and lesson.yaml
+    grouped)'
+  title_ru: 'UAP Reverse Engineering, модуль 03, урок 1: кинематика, энергетический баланс и неопределённость (content.md
+    и lesson.yaml вместе)'
+  genre: course-fragment
+  topic: uap-reverse-engineering-course
+  thesis_en: A lesson that shows kinematic claims from a single sensor are functions of an assumed range, so 'hundreds of
+    g' is a claim about the assumption, and that an advanced-transport (AIT) conclusion needs independent range, multi-sensor
+    alignment and a ruled-out ordinary explanation. Marked draft in its metadata.
+  thesis_ru: Урок показывает, что кинематические утверждения по одному сенсору — функции предполагаемой дальности, так что
+    «сотни g» — утверждение о допущении, а вывод о перспективном транспорте (AIT) требует независимой дальности, мультисенсорной
+    привязки и исключённого обычного объяснения. В метаданных помечен как черновик.
+  rests_on:
+  - finding: f-uapm3l1-linear-in-range
+    relation: supports
+  - finding: f-uapm3l1-hundred-g
+    relation: supports
+  - finding: f-uapm3l1-ait-requirements
+    relation: supports
+  - finding: f-uapm3l1-contested-100g
+    relation: supports
+  - finding: f-uapm3l1-boundary
+    relation: supports
+  - finding: f-uapm3l1-energy-budget
+    relation: supports
+  - finding: f-uapm3l1-capstone-lab
+    relation: supports
+  - finding: f-uapm3l1-status-draft
+    relation: supports
+  - finding: f-uapm3l1-asweep-ordinary-subband
+    relation: hypothesis_source
+  - finding: f-uapm3l1-g-limit-inconsistency
+    relation: qualifies
+  - finding: f-uapm3l1-ait-class-inconsistency
+    relation: qualifies
+  source_base_en: 'Mostly the course''s own physics and method, stated in its own voice with runnable code and worked arithmetic
+    that is internally consistent (range scaling, 5e8 W, rocket-equation numbers, 2.55 plus or minus 1.02 g). Three named
+    official sources (ODNI 2021, NASA 2023, AARO 2024) are listed with URLs and graded A by the lesson; none was opened. Unsupported:
+    the typical 40 percent range error, the g-tolerance table, and the claim of always having an ordinary sub-band of range.
+    Two internal inconsistencies are recorded (payload g limits; the class label of AIT). The lesson states no effect on health,
+    abilities or results, no price, and no student data. Status: draft (lesson.yaml). Grouping used: content.md and lesson.yaml
+    of one lesson as one document.'
+  source_base_ru: 'В основном собственные физика и метод курса, изложенные своим голосом с исполняемым кодом и внутренне согласованной
+    арифметикой (масштабирование по дальности, 5·10⁸ Вт, числа уравнения ракеты, 2,55 ± 1,02 g). Три названных официальных
+    источника (ODNI 2021, NASA 2023, AARO 2024) указаны с URL и оценены уроком как A; ни один не открывался. Не подкреплено:
+    типичная ошибка дальности 40 %, таблица пределов g и утверждение, что обычная полоса дальностей есть всегда. Записаны
+    два внутренних несоответствия (пределы g для нагрузок; класс-метка AIT). Урок не заявляет влияния на здоровье, способности
+    или результаты, не называет цен и не содержит данных студентов. Статус: черновик (lesson.yaml). Группировка: content.md
+    и lesson.yaml одного урока как один документ.'
+  author_en: null
+  series:
+    id: uap-course-module-03
+    part: 1
+    of: 2
+  links_internal:
+  - document: courses/uap-reverse-engineering/modules/02-observation-sensor-forensics/lessons/02-artefakty-sensorov-parallax-compression-i-misidentification
+    relation: continues
+    note_en: Builds on the earlier lesson's point that range is the master variable.
+    note_ru: Опирается на мысль предыдущего урока о том, что дальность — главная переменная.
+    evidence: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/lessons/01-kinematika-acceleration-energy-budget-i-uncertainty/content.md:15
+  - document: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints
+    relation: part_of_series
+    note_en: First lesson of Module 03.
+    note_ru: Первый урок модуля 03.
+    evidence: courses/uap-reverse-engineering/modules/03-flight-dynamics-constraints/README.md:18
+  links_research:
+  - target: uap-reverse-engineering:p-no-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The study calls its results descriptive, not validation; the lesson likewise says even a genuinely high-g object
+      would be unidentified, not origin-established.
+    note_ru: Исследование называет свои результаты описательными, не валидацией; урок так же говорит, что даже реально высокое
+      g оставило бы объект неидентифицированным, а не «происхождение установлено».
+    finding: f-uapm3l1-capstone-lab
+  links_other_hubs:
+  - target: 'course: Finsler Geometry'
+    relation: mentions
+    note_en: Cross-referenced as non-Euclidean intuition for exotic-propulsion claims.
+    note_ru: Указан как неевклидова интуиция для claims об экзотических движителях.
+  - target: 'school corner: Arcanum12th'
+    relation: mentions
+    note_en: Named as an ASRP work.
+    note_ru: Назван как работа ASRP.
+  open_questions_en:
+  - When the lesson leaves draft is not stated; a human should confirm.
+  - The typical 40 percent range error and the g-tolerance values have no source; a human or later run could source them.
+  - The ODNI, NASA and AARO statements were not checked against the documents.
+  - The AIT acronym expansion and its class label (C3+ in the diagram, C4 in the ladder) should be reconciled by the course
+    authors.
+  open_questions_ru:
+  - Когда урок выйдет из черновика, не указано; нужно подтверждение человека.
+  - У типичной ошибки дальности 40 % и значений пределов g нет источника; человек или следующий прогон могут его найти.
+  - Утверждения об ODNI, NASA и AARO не сверялись с документами.
+  - Расшифровку AIT и её класс (C3+ в диаграмме, C4 в лестнице) должны согласовать авторы курса.
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-13:run-courses-hub-b28
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'

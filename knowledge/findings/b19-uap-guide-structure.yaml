@@ -1,0 +1,863 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapst-no-evaluation
+  claim_en: The guide index says every page quotes course files by path and line and that nothing in it is an evaluation of
+    the course.
+  claim_ru: Указатель руководства говорит, что каждая страница цитирует файлы курса по пути и строке и что ничего в нём не
+    является оценкой курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/README.md:7
+    quote: nothing here is an evaluation of the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-course-size
+  claim_en: The guide gives the size of the course as 6 modules, 14 lessons, 16 lab pages, 8 lecture files and 14 weeks, with
+    a source registry of 21 SRC rows and a reference table of 100 rows.
+  claim_ru: 'Руководство даёт размер курса: 6 модулей, 14 уроков, 16 страниц лабораторных, 8 файлов лекций, 14 недель, реестр
+    источников из 21 строки SRC и таблица ссылок из 100 строк.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:7
+    quote: 6 modules, 14 lessons, 16 lab pages, 8 lecture files, 14 weeks; source registry 21 `SRC-` rows, reference table
+      100 rows.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-six-modules
+  claim_en: 'The six modules are: Evidence Frame and Research Safety; Observation and Sensor Forensics; Flight Dynamics and
+    Aerospace Classification; Reverse-Engineering Method and Subsystems; Materials, Signatures and Laboratory Verification;
+    Research Program, Patents and Capstone Dossier.'
+  claim_ru: 'Шесть модулей: основа доказательности и безопасность исследования; наблюдение и сенсорная форензика; динамика
+    полёта и аэрокосмическая классификация; метод реверс-инжиниринга и подсистемы; материалы, сигнатуры и лабораторная проверка;
+    программа исследований, патенты и итоговое досье.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:14
+    quote: 01 · Evidence Frame and Research Safety
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:25
+    quote: 02 · Observation and Sensor Forensics
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:34
+    quote: 03 · Flight Dynamics and Aerospace Classification
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:43
+    quote: 04 · Reverse-Engineering Method and Subsystems
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:52
+    quote: 05 · Materials, Signatures and Laboratory Verification
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:61
+    quote: 06 · Research Program, Patents and Capstone Dossier
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-lesson-counts
+  claim_en: 'The 14 lessons are spread unevenly over the modules: 4 in module 1 and 2 in each of the others.'
+  claim_ru: '14 уроков распределены неровно: 4 в модуле 1 и по 2 в каждом из остальных.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:16
+    quote: module.yaml), 4 lessons.
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:27
+    quote: module.yaml), 2 lessons.
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:63
+    quote: module.yaml), 2 lessons.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-module1-goal
+  claim_en: Module 1 aims at separating observation, claim, hypothesis, engineering inference and unsupported narrative.
+  claim_ru: Модуль 1 нацелен на разделение наблюдения, утверждения, гипотезы, инженерного вывода и неподтверждённого нарратива.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:16
+    quote: 'Course module: separating observation, claim, hypothesis, engineering inference and unsupported narrative.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-lesson-claim-map
+  claim_en: The first lesson builds a first engineering claim map 'without jumping from ambiguity to exotic explanation'.
+  claim_ru: Первый урок строит первую инженерную карту утверждений «без прыжка от неоднозначности к экзотическому объяснению».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:20
+    quote: building the first engineering claim map without jumping from ambiguity to exotic explanation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-stats-lesson
+  claim_en: A lesson on statistics (chance baselines, confidence intervals, effect size, power, base rates) is described as
+    'the deliberate upgrade over procedural-only rigour'.
+  claim_ru: Урок статистики (случайные базовые уровни, доверительные интервалы, размер эффекта, мощность, базовые частоты)
+    описан как «сознательное усиление поверх чисто процедурной строгости».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:22
+    quote: The deliberate upgrade over procedural-only rigour.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-safety-lesson
+  claim_en: A safety lesson covers lab safety tiers (HV, vacuum, cryo, RF), ITAR and EAR export control and personal data,
+    with 'the non-negotiable boundaries stated flatly'.
+  claim_ru: Урок безопасности охватывает уровни лабораторной безопасности (ВН, вакуум, крио, РЧ), экспортный контроль ITAR
+    и EAR и персональные данные; «непреложные границы названы прямо».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:23
+    quote: the non-negotiable boundaries stated flatly.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-no-hidden-access
+  claim_en: Module 4 maps candidate craft behaviour to engineering subsystems 'without claiming hidden access'; module 6 aims
+    at a source-graded dossier that can lead to a laboratory or circuit-level experiment.
+  claim_ru: Модуль 4 сопоставляет поведение гипотетического аппарата с инженерными подсистемами «без утверждений о скрытом
+    доступе»; модуль 6 нацелен на досье с градацией источников, ведущее к лабораторному или схемному эксперименту.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:50
+    quote: without claiming hidden access.
+    relation: supports
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:67
+    quote: building a full source-graded dossier that can lead to a laboratory or circuit-level experiment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-guide-reads-yaml-only
+  claim_en: The modules and lessons page records titles, descriptions and paths read from module.yaml and lesson.yaml only;
+    it does not say whether the lesson texts exist or are finished.
+  claim_ru: Страница модулей и уроков фиксирует названия, описания и пути из module.yaml и lesson.yaml; она не говорит, существуют
+    ли тексты уроков и закончены ли они.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-module-lesson-yaml
+    locator: courses/uap-reverse-engineering/guide/MODULES.md:7
+    quote: Read from `module.yaml` and `lesson.yaml`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-calendar-14-weeks
+  claim_en: 'The calendar runs 14 weeks from ''Course frame: UAP as research object'' (output: claim map) to ''Presentation
+    and defense'' (output: final dossier).'
+  claim_ru: 'Календарь идёт 14 недель: от «Рамка курса: UAP как объект исследования» (результат: карта утверждений) до «Презентация
+    и защита» (результат: итоговое досье).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:37
+    quote: '| 1 | Course frame: UAP as research object | Evidence ladder workshop | Claim map v1 |'
+    relation: supports
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:50
+    quote: '| 14 | Presentation and defense | Peer review | Final dossier |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-calendar-percipients
+  claim_en: Week 11 of the calendar presents extrasensory consultation and percipients as 'hypothesis generation', paired
+    with blinding and convergence, and week 12 asks why trained cognition is used when instruments are insufficient.
+  claim_ru: Неделя 11 календаря подаёт экстрасенсорную консультацию и перципиентов как «генерацию гипотез» с темой ослепления
+    и сходимости, а неделя 12 спрашивает, зачем использовать тренированное познание, когда приборов недостаточно.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:47
+    quote: ECP and percipients as hypothesis generation | Blinding and convergence | Protocol critique
+    relation: supports
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:48
+    quote: Why use trained cognition when instruments are insufficient | Instrument-gap case study | Method justification
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-calendar-patents-week
+  claim_en: Week 10 reads patent records (USPTO, Justia) and week 6 covers element 115 and Dubna as stable versus synthetic
+    isotopes.
+  claim_ru: 'Неделя 10 читает патентные записи (USPTO, Justia), неделя 6 — элемент 115 и Дубна: стабильные и синтетические
+    изотопы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:42
+    quote: Element 115 and Dubna context | Stable vs synthetic isotopes | Technical note
+    relation: supports
+  - source: uap-course-calendar
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:46
+    quote: Patents and corporate OSINT | USPTO/Justia record reading | Patent map
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-learning-spine
+  claim_en: The learning spine of six stages ends with 'Which claims survive controls?' and a 'reproducible dossier', and
+    its third stage asks 'Can ordinary aerospace explain it?'.
+  claim_ru: Учебный хребет из шести стадий заканчивается вопросом «Какие утверждения выдерживают контроли?» и «воспроизводимым
+    досье»; третья стадия спрашивает «Объяснит ли это обычная аэрокосмика?».
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:70
+    quote: Can ordinary aerospace explain it?
+    relation: supports
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:73
+    quote: Which claims survive controls?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-syllabus-outcomes
+  claim_en: The course contract (outcomes, grading, academic rules) is in SYLLABUS.md, which the guide only points to; the
+    guide does not reproduce the outcomes.
+  claim_ru: Контракт курса (результаты, оценивание, академические правила) лежит в SYLLABUS.md; руководство лишь указывает
+    на него и не воспроизводит результаты обучения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:56
+    quote: outcomes, grading, academic rules
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-labs-source-anchored
+  claim_en: The original README describes the lab track as '16 source-anchored labs with plots and controls'.
+  claim_ru: Исходный README описывает лабораторный трек как «16 лабораторных, привязанных к источникам, с графиками и контролями».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/COURSE_MAP.md:60
+    quote: 16 source-anchored labs with plots and controls
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-seven-tracks
+  claim_en: Seven engineering tracks are listed, including 'Time and gravity anomalies' (with labs on a time-asymmetry protocol
+    and a time-rate audit) and 'Corporate patent OSINT'.
+  claim_ru: Перечислены семь инженерных треков, среди них «Аномалии времени и гравитации» (лабораторные по протоколу асимметрии
+    времени и аудиту темпа времени) и «Корпоративный патентный OSINT».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:7
+    quote: The seven tracks of the original README
+    relation: supports
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:21
+    quote: Time and gravity anomalies
+    relation: supports
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:23
+    quote: Corporate patent OSINT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-decision-map
+  claim_en: The engineering decision map sends an observation first to ordinary alternatives and closes it as ordinary if
+    it is not still unidentified; only then does it move to an anomalous candidate, kinematic envelope, subsystem hypotheses,
+    patent and literature map, safe test and dossier.
+  claim_ru: Карта инженерного решения сначала отправляет наблюдение к обычным альтернативам и закрывает как обычное, если
+    оно не остаётся неопознанным; лишь затем идут аномальный кандидат, кинематический конверт, гипотезы подсистем, карта патентов
+    и литературы, безопасный тест и досье.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:33
+    quote: 'observation, ordinary alternatives, still unidentified? no: close as ordinary; yes: anomalous candidate, kinematic
+      envelope'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19
+- id: f-uapst-lecture-lab-counts
+  claim_en: The guide counts 8 lecture files and 16 lab pages for the course.
+  claim_ru: Руководство насчитывает 8 файлов лекций и 16 страниц лабораторных.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:37
+    quote: (8 lecture files)
+    relation: supports
+  - source: uap-archived-readme-uapst
+    locator: courses/uap-reverse-engineering/guide/TRACKS.md:37
+    quote: (16 lab pages)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b19
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b19

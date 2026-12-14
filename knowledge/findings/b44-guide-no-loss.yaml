@@ -1,0 +1,297 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b44nl-rule
+  claim_en: The showcase was built under a rule that nothing is deleted or modified in the course; only the presentation changes.
+  claim_ru: 'Витрина строилась по правилу: в курсе ничего не удаляется и не меняется, меняется только подача.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:11
+    quote: 'The owner''s rule for this showcase: nothing is deleted and nothing is modified; only the presentation changes.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-archive
+  claim_en: The previous README is kept byte-identical in an archive file; the page says it was a short passport (Mermaid
+    flow, module table, source layers, editing contract, CLI workflow) whose content is all on the new pages.
+  claim_ru: Прежний README сохранён побайтно в архивном файле; страница говорит, что это был короткий паспорт (схема потока,
+    таблица модулей, слои источников, контракт редактирования, работа через CLI), и всё его содержание есть на новых страницах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b44s-archive-readme-b44nl
+    locator: courses/communication-protocols/guide/NO_LOSS.md:15
+    quote: The previous `README.md` is kept byte-identical in [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-unchanged
+  claim_en: Only the front README was rewritten; guide, tools, tests and archive were added, and every file that existed at
+    the tag is stated to be unchanged by sha256.
+  claim_ru: Переписан только титульный README; guide, tools, tests и archive добавлены, и все файлы, существовавшие на теге,
+    по sha256 заявлены неизменными.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:19
+    quote: 'Rewritten: `README.md`, and the new `README.ru.md`. Everything else is added: `guide/`, `tools/`, `tests/`, `archive/`.
+      Every file that existed at the tag is unchanged (sha256).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-hard-checks
+  claim_en: A verification script runs 14 named hard checks (H1-H14) covering the archive, every URL, number and date of the
+    old README, headings, links, file hashes, wording and language parity.
+  claim_ru: 'Проверочный скрипт выполняет 14 именованных жёстких проверок (H1-H14): архив, все URL, числа и даты старого README,
+    заголовки, ссылки, хэши файлов, формулировки и языковая симметрия.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:28
+    quote: '`tools/verify_no_loss.py` runs these hard checks (a failure fails the run):'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:32
+    quote: '| H1 | archive byte-identical to the tagged README |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-privacy-check
+  claim_en: One check guards against forbidden wording and against personal names from the platform snapshot appearing on
+    the pages.
+  claim_ru: Одна проверка не допускает запрещённых формулировок и личных имён из снимка платформы на страницах.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:38
+    quote: '| H11-H12 | no forbidden wording, no personal names from the platform snapshot on the pages |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-soft-checks
+  claim_en: Four soft checks are not enforced and are left to human review.
+  claim_ru: Четыре мягкие проверки не принудительны и оставлены на ручной просмотр.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:42
+    quote: 'Soft checks (S1-S4: proper names, sentence coverage, table rows, EN/RU parity) are listed for human review.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44
+- id: f-b44nl-no-run-output
+  claim_en: The page shows the commands to run the checks but stores no output of a run, so the no-loss claim is a claim backed
+    by a reproducible script, not by a shown result.
+  claim_ru: Страница показывает команды запуска проверок, но не хранит вывода запуска, так что утверждение о «без потерь»
+    опирается на воспроизводимый скрипт, а не на показанный результат.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/guide/NO_LOSS.md:24
+    quote: python3 -B tools/verify_no_loss.py
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b44
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-14'
+  origin: agent:2026-12-13:run-courses-hub-b44

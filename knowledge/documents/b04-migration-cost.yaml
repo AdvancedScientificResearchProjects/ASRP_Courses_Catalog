@@ -1,0 +1,124 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-courses-hub-migration-cost
+  path: docs/MIGRATION_COST.md
+  title_en: Cost of fork N-10 in numbers (2026-09-07)
+  title_ru: Цена развилки N-10 в числах (2026-09-07)
+  genre: research-report
+  topic: courses-hub-docs
+  thesis_en: A dated measurement of all 15 course repositories shows what it would take to make the courses arcanum12th-native
+    (option A) or to keep GitHub as a draft and edit by hand on the platform (option B), and what staying as-is already costs;
+    it deliberately picks neither option.
+  thesis_ru: Датированный замер 15 репозиториев курсов показывает, чего потребует перевод курсов в arcanum12th-native (вариант
+    А) или оставление GitHub черновиком с ручной правкой на платформе (вариант Б) и сколько уже стоит состояние «как сейчас»;
+    документ намеренно не выбирает вариант.
+  rests_on:
+  - finding: f-migcost-purpose-no-choice
+    relation: qualifies
+  - finding: f-migcost-portfolio-size
+    relation: supports
+  - finding: f-migcost-written-vs-stubs
+    relation: supports
+  - finding: f-migcost-two-representations-201
+    relation: supports
+  - finding: f-migcost-divergence-161
+    relation: supports
+  - finding: f-migcost-bilingual-156-of-404
+    relation: supports
+  - finding: f-migcost-broken-links-884
+    relation: supports
+  - finding: f-migcost-copyright-103-files
+    relation: supports
+  - finding: f-migcost-reversibility-asymmetry
+    relation: supports
+  - finding: f-migcost-owner-key-question
+    relation: supports
+  source_base_en: The author's own counts over the 15 course repositories (files, lessons, links, YAML fields, commits) with
+    the method of each count described but no script or output stored, plus the hub's own review documents (CLI review, context-upload
+    research, copyright audit), the format spec, and named commits and platform code files that were not opened. It retells
+    no external study and makes no claim about health, abilities or results of any course; it gives no prices. The cost forecasts
+    for option B are interpretation, not measured.
+  source_base_ru: Собственные подсчёты автора по 15 репозиториям курсов (файлы, уроки, ссылки, поля YAML, коммиты) с описанием
+    метода каждого подсчёта, но без скриптов и вывода; плюс собственные обзорные документы хаба (обзор CLI, исследование загрузки
+    контекста, аудит копирайта), спека формата, названные коммиты и файлы кода платформы, которые не открывались. Внешние
+    исследования не пересказываются, утверждений о здоровье, способностях или результатах курсов нет; цен нет. Прогнозы цены
+    варианта Б — интерпретация, не измерение.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: docs/COURSE_FORMAT_SPEC.md
+    relation: cites
+    note_en: Cites the spec for its 84 rules, of which 42 are implemented in the prototype linter.
+    note_ru: 'Ссылается на спеку: 84 правила, из них 42 реализованы в прототипе линтера.'
+    evidence: docs/MIGRATION_COST.md:465
+  - document: docs/OWNER_NOTES_RECONCILIATION.md
+    relation: cites
+    note_en: The fork N-10 is stated there by the owner; this document prices it.
+    note_ru: Развилка N-10 сформулирована там владельцем; этот документ её оценивает.
+    evidence: docs/MIGRATION_COST.md:3
+  - document: docs/COURSE_READINESS.md
+    relation: related
+    note_en: Same hub, readiness metric (N-6) is named as independent of the fork; the file itself is not named.
+    note_ru: Тот же хаб; метрика готовности (N-6) названа независимой от развилки; сам файл не назван.
+    evidence: thematic
+  - document: docs/COURSE_FORMAT_INVENTORY.md
+    relation: related
+    note_en: Both measure the same portfolio; the inventory covers three courses, this one all 15.
+    note_ru: Оба измеряют один портфель; инвентаризация охватывает три курса, этот документ все 15.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: embedded-systems'
+    relation: mentions
+    note_en: Most measured course (117 nodes, 14.1 MB of text); half-migrated.
+    note_ru: Самый измеренный курс (117 узлов, 14,1 МБ текста); миграция наполовину.
+  - target: 'course: extrasensory'
+    relation: mentions
+    note_en: Second large course (86 nodes); 84 nodes in two representations; 78 copyright-sensitive files.
+    note_ru: Второй крупный курс (86 узлов); 84 узла в двух представлениях; 78 копирайтных файлов.
+  - target: 'course: uap-reverse-engineering'
+    relation: mentions
+    note_en: 20 nodes, all bilingual, no contents/ folder yet.
+    note_ru: 20 узлов, все двуязычные, каталога contents/ ещё нет.
+  - target: 'course: lucid-dreams'
+    relation: mentions
+    note_en: 11 nodes, Russian only, no contents/ yet; 24 copyright-sensitive files.
+    note_ru: 11 узлов, только русский, contents/ нет; 24 копирайтных файла.
+  - target: 'course: tarot'
+    relation: mentions
+    note_en: 15 nodes; module content.md files are the stub template.
+    note_ru: 15 узлов; модульные content.md — шаблон заготовки.
+  - target: 'course: ten stub courses (ai-agents, finsler-geometry, rtos-embedded-os, security-ssh-debugging, communication-protocols,
+      robotics, artifacts, body-building, breathing-practices, microelectronics)'
+    relation: mentions
+    note_en: 150 template nodes, no homework; the document asks whether they are future courses.
+    note_ru: 150 шаблонных узлов без домашних заданий; документ спрашивает, будут ли это будущие курсы.
+  open_questions_en:
+  - The portfolio table counts tarot among five written courses, while the document says its five module content.md files
+    are the stub template; a later run should check lesson-level text of tarot against both statements.
+  - The numbers were measured on 2026-09-07 at pinned commits; whether they still hold at the current commits is not checked
+    here.
+  - No script or output backs the counts; a verifier with the repositories can recompute them (divergence, broken links, service
+    blocks).
+  - Which of the CLI defects are the author's own test runs and which come from the CLI review is not always marked.
+  - Copyright audit figures and the private-only/ ban are repeated from a hub review; the legal status is for the owner, not
+    recorded here.
+  open_questions_ru:
+  - Таблица портфеля числит tarot среди пяти написанных курсов, а документ говорит, что его пять модульных content.md — шаблон
+    заготовки; последующий прогон должен сверить тексты уроков tarot с обоими утверждениями.
+  - Числа измерены 2026-09-07 на закреплённых коммитах; соответствуют ли они текущим коммитам, здесь не проверено.
+  - Подсчёты не подкреплены скриптом или выводом; проверяющий с репозиториями может их пересчитать (расхождения, битые ссылки,
+    служебные блоки).
+  - Какие дефекты CLI взяты из собственных прогонов автора, а какие из обзора CLI, не всегда отмечено.
+  - Цифры аудита копирайта и запрет в private-only/ повторены из обзора хаба; юридический статус — вопрос владельца и здесь
+    не записывается.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 2 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b04

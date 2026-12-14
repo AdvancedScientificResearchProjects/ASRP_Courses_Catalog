@@ -1,0 +1,53 @@
+run_id: run-courses-hub-ver-b40
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+documents:
+- path: courses/body-building/modules/01-vvedenie-i-bezopasnost/lessons/02-safety-i-samodiagnostika/lesson.yaml
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/modules/02-biomekhanika-i-tekhnika
+  findings_checked: 32
+  passed: 32
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/modules/03-myshechnaya-aktivatsiya-i-gipertrofiya
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/modules/04-programmirovanie-trenirovok
+  findings_checked: 31
+  passed: 31
+  failed: 0
+  promoted_core: 0
+- path: courses/body-building/modules/05-individualizatsiya-i-plan
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  promoted_core: 0
+notes: 'Every quote opened at its locator and found verbatim (quote_check 0 errors, 263 quotes); claims compared with the
+  full lesson text. own-text findings set to proven: the document says this, nothing more. study-text findings stay stated:
+  cited works (REF codes) not opened. Evidence level raised E0 to E1 on f-bb4-l1-spread-not-accumulate and f-bb4-l2-measure-progress
+  (they cite a register code). Weaker evidence, not failed: the status-draft findings of modules 2-5 claim active too and
+  quote only status draft (active: true stands at line 10 of each module.yaml and lesson.yaml); f-bb5-structure says last
+  module while its quote shows a final lesson (module index 5 of 5 stands in module.yaml); f-bb2-l1-stop-rules quotes three
+  of four stop items. No core promotion: causal, mechanism and prediction candidates lack falsifiable_by, alternatives and
+  assumptions fields. Course register inconsistency outside the batch: bodybuilding-references.md gives REF-002 and REF-003
+  the same DOI (10.1519/JSC.0000000000002200) while the .tsv gives REF-002 10.1080/02640414.2016.1210197; the sources parts
+  follow the .tsv. Cross-module point left open by the writer: visible hypertrophy takes months (module 2) versus years (module
+  3, module 4). No personal data, prices, contract terms or student data in the b40 files.'
+prompt_version: knowledge-verify/1.0
+inputs:
+- path: knowledge/findings/b40-*.yaml
+  sha256: n/a
+outputs:
+- path: knowledge/findings/b40-*.yaml
+  sha256: n/a
+counts:
+  sources: 0
+  findings: 121

@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: run-courses-hub-b22
+date: '2026-12-13'
+corner: courses-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: courses/uap-reverse-engineering/knowledge/source-materials/course-source-map.tsv
+  sha256: null
+- path: courses/uap-reverse-engineering/labs/LAB-01-high-voltage-capacitor.md
+  sha256: null
+- path: courses/uap-reverse-engineering/labs/LAB-02-torsion-balance-null-test.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/engineering/patents/patent-corpus.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/safety/uap-reverse-engineering-safety.md
+  sha256: null
+- path: courses/uap-reverse-engineering/knowledge/source-materials/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b22-uap-course-source-map.yaml
+  sha256: null
+- path: knowledge/findings/b22-uap-lab01-hv-capacitor.yaml
+  sha256: null
+- path: knowledge/findings/b22-uap-lab02-torsion-null.yaml
+  sha256: null
+- path: knowledge/findings/b22-uap-patent-corpus.yaml
+  sha256: null
+- path: knowledge/findings/b22-uap-safety-notes.yaml
+  sha256: null
+- path: knowledge/findings/b22-uap-source-materials-readme.yaml
+  sha256: null
+counts:
+  findings: 73
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,515 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-sshc-src-layers
+  claim_en: The source layers are the course metadata, the modules, a knowledge folder with safety, source map and research
+    layers, and three submodules (school documents, media documents, a CLI).
+  claim_ru: 'Слои источников: метаданные курса, модули, папка knowledge со слоями безопасности, карты источников и исследований,
+    и три подмодуля (документы школы, материалы СМИ, CLI).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:17
+    quote: Safety, source map, research/reference layer.
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:30
+    quote: 'three entries: `knowledge/arcanum12th-documents`, `knowledge/asrp.media-documents`, `clis/arcanum12th-cli`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-src-map
+  claim_en: 'The source map has 4 rows: two school themes (SSH/GDB lab stands; safe-debugging checklists) and two media themes
+    (IoT/ICS incident cases; Linux hardening explainers).'
+  claim_ru: 'Карта источников содержит 4 строки: две темы школы (стенды SSH/GDB; чек-листы безопасной отладки) и две темы
+    СМИ (случаи инцидентов IoT/ICS; объяснения по усилению Linux).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:34
+    quote: '4 rows; by layer: media 2, school 2'
+    relation: supports
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:38
+    quote: SSH/GDB lab stands
+    relation: supports
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:41
+    quote: Linux hardening explainers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-src-incident-context
+  claim_en: The source map says media incident cases are used as context for threats, not as an attack instruction, and media
+    articles are to be chosen with practical diagnostics and without an exploit-first approach.
+  claim_ru: Карта источников говорит, что случаи инцидентов из СМИ используются как контекст угроз, а не как инструкция по
+    атаке, а статьи выбираются с практической диагностикой и без подхода «эксплойт прежде всего».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:40
+    quote: Use as context for threats, not as an attack instruction.
+    relation: supports
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:41
+    quote: without an exploit-first approach
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-src-plan-not-reading
+  claim_en: The source map states uses ('Collect teaching scenarios...', 'Turn practices into step-by-step checklists...')
+    as intended tasks for school materials, which reads as planned work rather than finished incorporation.
+  claim_ru: Карта источников формулирует применение («собрать учебные сценарии...», «превратить практики в пошаговые чек-листы...»)
+    как намеченные задачи для материалов школы, что читается как планируемая работа, а не как завершённое включение.
+  type: observation
+  polarity: positive
+  scope_en: A reading of imperative wording; the page does not say whether the work is done.
+  scope_ru: Прочтение повелительных формулировок; страница не говорит, выполнена ли работа.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:38
+    quote: Collect teaching scenarios of access, authorization errors, process crashes and access recovery.
+    relation: supports
+  - source: sshc-source-map
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:39
+    quote: Turn practices into step-by-step checklists for classes and review.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-src-not-run
+  claim_en: The sources page says nothing in the repository shows that the publishing workflow has been run, since all remote_id
+    fields are empty.
+  claim_ru: 'Страница об источниках говорит, что ничто в репозитории не показывает запуска процесса публикации: все поля remote_id
+    пусты.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/SOURCES.md:57
+    quote: 'Nothing in this repository shows that the workflow has been run: all `remote_id` fields are empty.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-fig-schemes
+  claim_en: The guide counts, at a tag before the showcase, 4 scheme blocks (Mermaid) and 0 image, PDF or video files in the
+    repository; one scheme is redrawn and three are listed only.
+  claim_ru: Руководство считает на теге до витрины 4 блока схем (Mermaid) и 0 файлов изображений, PDF или видео в репозитории;
+    одна схема перерисована, три только перечислены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/FIGURES.md:35
+    quote: '**4** scheme(s) (Mermaid blocks or `.mmd` files) and **0** image/PDF/video file(s)'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/FIGURES.md:44
+    quote: 1 scheme(s) redrawn (README.md:17); 3 listed only
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-fig-generated
+  claim_en: The banner, icons and course map are generated illustrations that carry no content of their own; the repository
+    has no photographs or data charts.
+  claim_ru: Баннер, значки и карта курса — сгенерированные иллюстрации без собственного содержания; в репозитории нет фотографий
+    и диаграмм с данными.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/FIGURES.md:20
+    quote: Navigation icons in `guide/assets/icons/` are generated and carry no content
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/FIGURES.md:46
+    quote: The repository has no photographs, data charts or other image files, so nothing is withheld.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-noloss-rule
+  claim_en: 'The no-loss rule of the showcase: nothing is deleted and nothing is modified, only the presentation changes;
+    the old README is archived byte-identical.'
+  claim_ru: 'Правило «без потерь» витрины: ничего не удаляется и не изменяется, меняется только подача; прежний README архивирован
+    побайтно.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/NO_LOSS.md:11
+    quote: nothing is deleted and nothing is modified; only the presentation changes
+    relation: supports
+  - source: sshc-archive-readme-sshc-2
+    locator: courses/security-ssh-debugging/guide/NO_LOSS.md:15
+    quote: kept byte-identical in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''sshc-archive-readme-sshc-2''] (Addendum
+      C rule 3). [assemble] record_status proven → stated: a retelling (study-text) does not show what the retold source says
+      (K13).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-noloss-checks
+  claim_en: The no-loss script runs fourteen hard checks (archive identity, numbers and links preserved, no file changed against
+    the tag, no forbidden wording or personal names, English pages free of Cyrillic) and soft checks left for human review.
+  claim_ru: Скрипт «без потерь» выполняет четырнадцать жёстких проверок (тождество архива, сохранность чисел и ссылок, отсутствие
+    изменённых файлов относительно тега, отсутствие запрещённых формулировок и личных имён, отсутствие кириллицы на английских
+    страницах) и мягкие проверки для просмотра человеком.
+  type: method
+  polarity: positive
+  scope_en: The page describes the checks; it does not report a run result.
+  scope_ru: Страница описывает проверки; результат запуска она не приводит.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/NO_LOSS.md:37
+    quote: no file deleted or changed against the tag
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/NO_LOSS.md:38
+    quote: no forbidden wording, no personal names from a platform snapshot on the pages
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/guide/NO_LOSS.md:42
+    quote: Soft checks (S1-S4
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-guide-index
+  claim_en: The guide index lists eight pages and says numbers on them are computed from repository files by a facts script;
+    every page has a Russian twin.
+  claim_ru: Индекс руководства перечисляет восемь страниц и говорит, что числа на них вычислены по файлам репозитория скриптом
+    фактов; у каждой страницы есть русская пара.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65
+- id: f-sshc-kb-folders
+  claim_en: 'The knowledge README describes four areas in Russian: a map of school, media and platform materials; research
+    (publications, standards, documentation, evidence notes); safety (practice limits, stop rules, wording to avoid); and
+    two submodules.'
+  claim_ru: 'README базы знаний описывает на русском четыре области: карту материалов школы, СМИ и платформы; исследования
+    (публикации, стандарты, документация, заметки о доказательствах); безопасность (границы практик, правила остановки, формулировки,
+    которых надо избегать); и два подмодуля.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/README.md:7
+    quote: карта материалов школы, ASRP.media и платформенного контекста
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/knowledge/README.md:9
+    quote: границы практик, stop rules и формулировки, которых нужно избегать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b65
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b65

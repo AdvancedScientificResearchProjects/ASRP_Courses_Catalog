@@ -1,0 +1,994 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-aigs-counts
+  claim_en: The course map states the course has 5 modules and 10 lessons, generated from module.yaml and lesson.yaml files.
+  claim_ru: Карта курса сообщает, что в курсе 5 модулей и 10 уроков, построено по файлам module.yaml и lesson.yaml.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:11
+    quote: The course has 5 modules and 10 lessons.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:17
+    quote: Generated from `modules/*/module.yaml`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-ref-ids-limit
+  claim_en: The map's reference ids are counted from each lesson's text; the page says this shows which sources a lesson names,
+    not whether the lesson reproduces them correctly.
+  claim_ru: Идентификаторы литературы на карте подсчитаны по тексту каждого урока; страница оговаривает, что это показывает,
+    какие источники урок называет, а не верно ли урок их передаёт.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:50
+    quote: it shows which sources a lesson names, not whether the lesson reproduces them correctly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-lesson-refs
+  claim_en: Lesson 1.1 names one reference id (REF-001) while lesson 5.1 names five (REF-001, REF-003, REF-006, REF-007, REF-008);
+    the map lists ids per lesson.
+  claim_ru: Урок 1.1 называет один идентификатор литературы (REF-001), урок 5.1 — пять (REF-001, REF-003, REF-006, REF-007,
+    REF-008); карта перечисляет их по урокам.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:39
+    quote: 'Agent loop: goal, state, action, observation | REF-001 | 105 |'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:47
+    quote: REF-001, REF-003, REF-006, REF-007, REF-008 | 98 |
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-lesson-lengths
+  claim_en: Lesson text lengths in the map range from 46 lines (lesson 5.2) and 48 lines (lesson 1.2) to 110 lines (lesson
+    2.1); whether the short lessons are finished is not stated.
+  claim_ru: Длина текстов уроков на карте — от 46 строк (урок 5.2) и 48 строк (урок 1.2) до 110 строк (урок 2.1); завершены
+    ли короткие уроки, не сказано.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:48
+    quote: REF-001, REF-006, REF-008 | 46 |
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:40
+    quote: REF-001, REF-006, REF-008 | 48 |
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:41
+    quote: REF-001, REF-002, REF-007 | 110 |
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-flow-redrawn
+  claim_en: The module flow diagram is redrawn from a Mermaid block of the old README; the original block stays in the archive
+    at lines 17-24.
+  claim_ru: Схема последовательности модулей перерисована из блока Mermaid старого README; исходный блок остаётся в архиве,
+    строки 17-24.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/COURSE_MAP.md:23
+    quote: lines 17-24 (the box labels there are the module titles; labels translated)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-module-goal
+  claim_en: 'The same goal text appears for all five modules: give the student a working map of the topic, basic terminology
+    and verifiable practical actions for the next stage of the course.'
+  claim_ru: 'Один и тот же текст цели повторяется во всех пяти модулях: дать студенту рабочую карту темы, базовую терминологию
+    и проверяемые практические действия для следующего этапа курса.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:18
+    quote: Give the student a working map of the topic, basic terminology and verifiable practical actions for the next stage
+      of the course.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:43
+    quote: Give the student a working map of the topic, basic terminology and verifiable practical actions for the next stage
+      of the course.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:118
+    quote: Give the student a working map of the topic, basic terminology and verifiable practical actions for the next stage
+      of the course.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-module-result
+  claim_en: 'The stated learner outcome is identical for all five modules: the student can explain the key limitations of
+    the topic, carry out a minimal practice and record the result in an engineering/research journal; no measured result is
+    given.'
+  claim_ru: 'Заявленный результат для учащегося одинаков во всех пяти модулях: студент может объяснить ключевые ограничения
+    темы, выполнить минимальную практику и записать результат в инженерный/исследовательский журнал; измеренных результатов
+    не приводится.'
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:19
+    quote: After the module the student can explain the key limitations of the topic, carry out a minimal practice and record
+      the result in an engineering/research journal.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:94
+    quote: After the module the student can explain the key limitations of the topic, carry out a minimal practice and record
+      the result in an engineering/research journal.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-lessons-not-translated
+  claim_en: The guide says lesson text itself is Russian and is not translated in the guide, so lesson content is not summarised
+    there.
+  claim_ru: Руководство сообщает, что сам текст уроков русский и в нём не переведён, поэтому содержание уроков там не пересказано.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:11
+    quote: Lesson text itself is Russian and is not translated here
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-lesson-section-names
+  claim_en: 'Every lesson lists the same five sections: What it is and why, Breakdown, Practice, Safety, Summary.'
+  claim_ru: 'В каждом уроке указаны одни и те же пять разделов: что это и зачем, разбор, практика, безопасность, итог.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:28
+    quote: What it is and why, Breakdown, Practice, Safety, Summary
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:136
+    quote: What it is and why, Breakdown, Practice, Safety, Summary
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-lesson-titles
+  claim_en: 'The ten lesson titles are: agent loop; planning, reasoning traces and limits of autonomy; tool calling and permissions;
+    memory, retrieval and grounding; roles, handoffs, debate, supervisor patterns; task decomposition and shared state; benchmarks
+    and regression suites; sandboxing, policy, approvals and incident review; observability, queues, retries and cost control;
+    human-in-the-loop operations and continuous improvement.'
+  claim_ru: 'Десять уроков: цикл агента; планирование, трассы рассуждений и пределы автономии; вызов инструментов и права;
+    память, извлечение и привязка к источникам; роли, передачи, дебаты, паттерны супервайзера; декомпозиция задач и общее
+    состояние; бенчмарки и регрессионные наборы; песочница, политика, одобрения и разбор инцидентов; наблюдаемость, очереди,
+    повторы и контроль стоимости; операции с человеком в контуре и непрерывное улучшение.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:22
+    quote: 'Lesson 1.1. Agent loop: goal, state, action, observation'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:30
+    quote: Lesson 1.2. Planning, reasoning traces and limits of autonomy
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:122
+    quote: Lesson 5.1. Observability, queues, retries and cost control
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/MODULES.md:130
+    quote: Lesson 5.2. Human-in-the-loop operations and continuous improvement
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Failed semantic check: Claim presents ten titles but shortens them (e.g. 2.1 ''Tool calling, schemas, permissions
+      and error handling'' given as ''tool calling and permissions''; 2.2 drops ''types''; 4.1 drops ''task success''), and
+      only 4 of the 10 titles are quoted. Titles at MODULES.md:22-130 are in the text; the finding does not reproduce them
+      exactly.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-brief-best-sources
+  claim_en: For each module the guide names source ids the research brief marks as best, for example react-2022, reflexion-2023
+    and toolformer-2023 for module 1; the ids are not resolved to works on these pages.
+  claim_ru: Для каждого модуля руководство называет идентификаторы источников, которые исследовательская записка считает лучшими,
+    например react-2022, reflexion-2023 и toolformer-2023 для модуля 1; на этих страницах идентификаторы не раскрыты до конкретных
+    работ.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ai-agents-research-brief-aigs
+    locator: courses/ai-agents/guide/MODULES.md:20
+    quote: '`react-2022`, `reflexion-2023`, `toolformer-2023`'
+    relation: supports
+  - source: ai-agents-research-brief-aigs
+    locator: courses/ai-agents/guide/MODULES.md:45
+    quote: '`rag-2020`, `openai-function-calling`, `anthropic-tool-use`'
+    relation: supports
+  - source: ai-agents-research-brief-aigs
+    locator: courses/ai-agents/guide/MODULES.md:95
+    quote: '`agentbench-2023`, `gaia-2023`, `swe-bench-2023`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-figures-redrawn
+  claim_en: The four schemes the repository shows (a Mermaid block in the old README and three in .asrp/architecture.md) are
+    redrawn as English/Russian SVG pairs; the originals stay in place.
+  claim_ru: Четыре схемы репозитория (блок Mermaid в старом README и три в .asrp/architecture.md) перерисованы как пары SVG
+    на английском и русском; оригиналы остаются на месте.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/FIGURES.md:11
+    quote: The four schemes the repository shows (a Mermaid block in the old README and three in `.asrp/architecture.md`)
+      are redrawn as EN/RU SVG pairs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-no-data-figures
+  claim_en: The guide states that the repository has no photographs or data charts and no image, PDF or video files outside
+    the showcase, so no result data is shown as a figure.
+  claim_ru: Руководство сообщает, что в репозитории нет фотографий и графиков с данными, а также файлов изображений, PDF и
+    видео вне витрины, так что данные о результатах не показаны в виде рисунков.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/FIGURES.md:38
+    quote: No photographs or data charts exist, so nothing is withheld and nothing is left unredrawn.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/FIGURES.md:37
+    quote: '**0** image/PDF/video files outside the showcase'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-generated-visuals
+  claim_en: The banner and the course map figure are generated by a script from the YAML files; the banner is labelled a generated
+    illustration and the icons carry no content.
+  claim_ru: Баннер и рисунок карты курса создаются скриптом из YAML-файлов; баннер помечен как сгенерированная иллюстрация,
+    иконки не несут содержания.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/FIGURES.md:20
+    quote: 'Hero banner: five module nodes with lesson dots, title and three computed figures (generated illustration)'
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/FIGURES.md:24
+    quote: Navigation icons in `guide/assets/icons/` are generated and carry no content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-numbers-computed
+  claim_en: The guide index says the numbers on the guide pages are computed from the repository files by a script and every
+    page has a Russian twin.
+  claim_ru: Индекс руководства сообщает, что числа на страницах руководства вычислены из файлов репозитория скриптом и у каждой
+    страницы есть русский двойник.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/README.md:11
+    quote: Numbers on these pages are computed from the repository files by `tools/showcase/facts.py`.
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/README.md:11
+    quote: Every page has a Russian twin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-eight-pages
+  claim_en: 'The guide has eight pages: course map, modules and lessons, evidence and boundary, safety and editing rules,
+    sources and platform workflow, figures, open questions, no-loss and archive.'
+  claim_ru: 'В руководстве восемь страниц: карта курса, модули и уроки, доказательства и граница, безопасность и правила редактуры,
+    источники и работа с платформой, рисунки, открытые вопросы, no-loss и архив.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/README.md:19
+    quote: Course map
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/README.md:26
+    quote: No-loss and archive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-noloss-rule
+  claim_en: 'The owner''s rule for the showcase, as the page states it: nothing is deleted and nothing is modified; only the
+    presentation changes.'
+  claim_ru: 'Правило владельца для витрины, как оно сформулировано на странице: ничего не удаляется и не изменяется; меняется
+    только подача.'
+  type: teaching
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:11
+    quote: nothing is deleted and nothing is modified; only the presentation changes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-archive
+  claim_en: The previous README is kept byte-identical in an archive file and is said to have been a short passport that rendered
+    as one code block because its lines were indented by four spaces.
+  claim_ru: Прежний README сохранён побайтово в архивном файле; он назван коротким паспортом, который отображался одним блоком
+    кода из-за отступа в четыре пробела.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:15
+    quote: it rendered as one code block because its lines were indented by four spaces
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-verifier-checks
+  claim_en: The no-loss verifier runs hard checks H1-H14 (archive identical, every URL, number and date present, links resolve,
+    no file changed against the tag, no forbidden wording, no personal names from the platform snapshot, language parity of
+    pages); a failed hard check fails the run.
+  claim_ru: Скрипт no-loss выполняет жёсткие проверки H1-H14 (архив идентичен, на месте каждый URL, число и дата, ссылки работают,
+    ни один файл не изменён относительно тега, нет запрещённых формулировок, нет персональных имён из снимка платформы, паритет
+    языков); провал жёсткой проверки роняет запуск.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:28
+    quote: runs these hard checks (a failure fails the run)
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:38
+    quote: no forbidden wording, no personal names from the platform snapshot on the pages
+    relation: supports
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:37
+    quote: no file deleted or changed against the tag
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-soft-checks
+  claim_en: Soft checks S1-S4 (proper names, sentence coverage, table rows, English/Russian parity) are left for human review
+    and are not automatic gates.
+  claim_ru: Мягкие проверки S1-S4 (имена собственные, покрытие предложений, строки таблиц, паритет английского и русского)
+    оставлены для человеческой проверки и не являются автоматическими барьерами.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:42
+    quote: are listed for human review
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33
+- id: f-aigs-pages-rewritten
+  claim_en: Only README.md and README.ru.md were rewritten; guide, tools, tests and archive were added, and every file present
+    at the tag is said to be unchanged.
+  claim_ru: Переписаны только README.md и README.ru.md; добавлены guide, tools, tests и archive, а каждый файл, существовавший
+    на теге, как сказано, не изменён.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/ai-agents/guide/NO_LOSS.md:19
+    quote: Every file that existed at the tag is unchanged (sha256).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:vrf-courses-hub-b33
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: proven = the document says this (own-text, verifier is not the writer).
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b33

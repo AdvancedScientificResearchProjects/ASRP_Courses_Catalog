@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+run_id: verify-courses-hub-x22
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/12-magicheskij-krug-kak-laboratoriya/homework
+  sha256: null
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/01-fizika-mnogomernogo-mira/homework
+  sha256: null
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/01-fizika-mnogomernogo-mira
+  sha256: null
+outputs:
+- path: knowledge/findings/x22-es-m08-l12-homework.yaml
+  sha256: null
+- path: knowledge/findings/x22-es-m09-l01-homework.yaml
+  sha256: null
+- path: knowledge/findings/x22-es-m09-l01-lesson.yaml
+  sha256: null
+counts:
+  findings_checked: 51
+  passed: 49
+  failed: 2
+  promoted_core: 0
+documents:
+- path: courses/extrasensory/modules/08-praktikum-malyh-arkanov/lessons/12-magicheskij-krug-kak-laboratoriya/homework
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  failed_ids: []
+  promoted_core: 0
+  notes_en: 'All 20 quotes verbatim at their locators and read in context (en.md and homework.yaml; RU text spot-read, same
+    task list). 10 own-text findings set to proven (the document says this); 5 study-text stay stated. The homework is careful
+    and says so itself: protocol container only, ordinary physics first, no certification, no claim that science proved ESP.
+    The STARGATE/SRI and candle-test statements are only items to classify and carry no reference; the findings record that
+    correctly. No personal data, prices or student data. The folder has no status or draft field, so draft status stays an
+    open question. Core candidates not promoted.'
+  notes_ru: Все 20 цитат дословны и прочитаны в контексте (en.md и homework.yaml; RU-текст просмотрен выборочно, список заданий
+    тот же). 10 findings с basis own-text переведены в proven (документ так говорит); 5 study-text остаются stated. Задание
+    аккуратно и само это говорит - только контейнер протокола, сначала обычная физика, без сертификации, без заявления «наука
+    доказала ЭСВ». Утверждения про STARGATE/SRI и тест со свечой - лишь пункты для классификации без ссылок; findings это
+    передают верно. Персональных данных, цен и данных студентов нет. Поля статуса/черновика в папке нет, статус остаётся открытым
+    вопросом. Кандидаты в core не повышены.
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/01-fizika-mnogomernogo-mira/homework
+  findings_checked: 9
+  passed: 8
+  failed: 1
+  failed_ids:
+  - f-x22mdwhw-six-statements
+  promoted_core: 0
+  notes_en: All 14 quotes verbatim. f-x22mdwhw-six-statements fails and is set to open - contents/ru.md of the same folder
+    lists the six statements and defines layers A/B/D, so "not listed in the homework files" is wrong; the true finding is
+    an EN/RU difference (EN omits them). The document's source_base, open question 1 and rests_on entry depend on this and
+    need the writer's correction. heading-mismatch holds for EN only (RU headings agree); text-defects holds, with "doubling"
+    loose. 5 own-text findings proven, 3 study-text stay stated. No personal data, prices or student data.
+  notes_ru: Все 14 цитат дословны. f-x22mdwhw-six-statements не проходит и становится open - contents/ru.md той же папки перечисляет
+    шесть утверждений и расшифровывает слои A/B/D, поэтому «в файлах задания не перечислены» неверно; верный finding - расхождение
+    EN/RU (в EN их нет). source_base документа, первый открытый вопрос и запись rests_on зависят от этого и требуют правки
+    автора. heading-mismatch верен только для EN (в RU заголовки совпадают); text-defects верен, слово «удвоение» неточно.
+    5 own-text переведены в proven, 3 study-text остаются stated. Персональных данных, цен и данных студентов нет.
+- path: courses/extrasensory/modules/09-mnogomernyj-mir-i-edinaya-traditsiya/lessons/01-fizika-mnogomernogo-mira
+  findings_checked: 27
+  passed: 26
+  failed: 1
+  failed_ids:
+  - f-x22mdw-dimension-speed-claim
+  promoted_core: 0
+  notes_en: All 31 quotes verbatim and read in context in en.md and lesson.yaml. f-x22mdw-dimension-speed-claim fails and
+    is set to open - it paraphrases the mental plane as "more still", which can be read as calmer and contradicts line 33
+    ("more dimensional still and faster yet"); the quoted conclusion itself is fine. It is in the document's rests_on and
+    needs the writer's rewording. The lesson separates author model, tradition and ordinary observation carefully, calls dimensionality
+    a metaphor, refuses proof claims for planes, chakra frequencies, biofield diagnosis and creatures, and makes no medical
+    claim; the two research-flavoured statements (remote perception was studied; naming measurably changes perception) name
+    no study, recorded correctly as implicit sources at E0. 14 own-text findings proven, 12 study-text stay stated. No personal
+    data, prices or student data. Core candidates not promoted (need falsifiability fields).
+  notes_ru: Все 31 цитата дословны и прочитаны в контексте (en.md и lesson.yaml). f-x22mdw-dimension-speed-claim не проходит
+    и становится open - пересказ ментального плана как «more still» читается как «спокойнее» и противоречит строке 33 («more
+    dimensional still and faster yet»); сама цитата-вывод верна. Запись есть в rests_on документа и требует правки автора.
+    Урок аккуратно разделяет авторскую модель, традицию и обычное наблюдение, называет размерность метафорой, отказывается
+    от заявлений о доказанности планов, частот чакр, диагностики биополем и существ, медицинских заявлений нет; два утверждения
+    «научного вида» (удалённое восприятие изучалось; называние измеримо меняет восприятие) исследований не называют - записано
+    верно как неявные источники E0. 14 own-text в proven, 12 study-text остаются stated. Персональных данных, цен и данных
+    студентов нет. Кандидаты в core не повышены (нужны поля фальсифицируемости).
+notes: Strict default-reject semantic verifier; not the writer of the records.

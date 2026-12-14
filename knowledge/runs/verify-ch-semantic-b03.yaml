@@ -1,0 +1,50 @@
+standard: asrp-knowledge/1.2
+run_id: verify-ch-semantic-b03
+date: '2026-12-14'
+corner: courses-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: docs/COURSE_READINESS.md
+  sha256: 31ba4371ffcceeef8f13bbc83818d66f8e32a23ebcb13e13513ef45e0841efe0
+outputs:
+- path: knowledge/findings/b03-course-readiness.yaml
+  sha256: null
+counts:
+  findings_checked: 46
+  passed: 44
+  failed: 2
+  promoted_core: 0
+documents:
+- path: docs/COURSE_READINESS.md
+  findings_checked: 46
+  passed: 44
+  failed: 2
+  failed_ids:
+  - f-ready-no-effect-claims
+  - f-ready-seven-scaffolds-template
+  promoted_core: 0
+  normalised_fields:
+  - 'f-ready-lucid-profile: evidence locator :156 (body-building line) corrected to :196 (lucid-dreams line); same quote'
+  - 'f-ready-extra-links-discrepancy, f-ready-uap-cancelled-ecp: record_status open -> stated (the record states what the
+    document says; the underlying question stays open in the document)'
+  notes_en: 'Quotes verbatim (quote_check 0 errors before and after). 14 own-text findings set proven (the document says this);
+    own-data and study-text passes stay stated. No personal data, prices or student data recorded. Failed: no-effect-claims
+    (second half, ''states it does not judge lesson quality'', is not in the text); seven-scaffolds-template (drops the artifacts
+    caveat, lines 287-288). Unrecorded document inconsistencies seen: ''section 5'' cited but absent; three scripts (line
+    8) vs two named (394, 401); 16 labs files (247) vs 18 (265) for uap; figures 1044/105/234 given for extrasensory (128,
+    owner note) and for embedded-systems (220, review); ''at least half'' (221) vs 105 of 234 = 45 percent; ''a quarter of
+    the course'' (206) vs 25 of 52; ''all 15 course.yaml'' (144, 389) vs body-building has none (148). Core candidates not
+    promoted (precedent b02): f-ready-none-ready, f-ready-status-all-draft, f-ready-level-inconsistency, f-ready-extra-links-discrepancy,
+    f-ready-limit-template-metric. Strengths recorded fairly: the document names its limits (section 4), flags its own unresolved
+    discrepancy and claims no effects.'
+  notes_ru: 'Цитаты дословны (quote_check без ошибок до и после). 14 findings с basis own-text получили proven (документ так
+    говорит); own-data и study-text остаются stated. Персональных данных, цен и данных студентов нет. Не прошли: no-effect-claims
+    (вторая половина — «документ заявляет, что не оценивает качество уроков» — в тексте отсутствует); seven-scaffolds-template
+    (опущена оговорка про artifacts, строки 287-288). Неотражённые внутренние расхождения документа: ссылка на отсутствующий
+    §5; три скрипта (стр. 8) против двух названных; 16 файлов labs (247) против 18 (265); цифры 1044/105/234 для extrasensory
+    (128) и для embedded-systems (220); «не менее половины» против 105 из 234 = 45 %; «четверть курса» против 25 из 52; «все
+    15 course.yaml» против отсутствия у body-building.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,261 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b45-cp-source-materials-purpose
+  claim_en: The folder is a map of internal materials (school and media layers) for the course; it lists four planned themes,
+    not the materials themselves.
+  claim_ru: Папка — карта внутренних материалов (слои school и media) курса; в ней перечислены четыре запланированные темы,
+    а не сами материалы.
+  type: definition
+  polarity: positive
+  scope_en: 'Verification failed: The word ''planned'' is not in the text: the README calls the folder a map of internal materials;
+    only one row (collect templates) points to work still to do.'
+  scope_ru: 'Проверка не пройдена: Слова «запланированы» в тексте нет: README называет папку картой внутренних материалов;
+    к работе, которую ещё предстоит сделать, указывает лишь одна строка (собрать шаблоны).'
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/README.md:3
+    quote: Карта внутренних материалов для курса `Протоколы связи и телеметрия`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-source-materials-src001-protocol-labs
+  claim_en: 'SRC-001 (school layer): protocol labs, meaning oscilloscope or logic-analyzer traces, packet captures and broken-frame
+    exercises.'
+  claim_ru: 'SRC-001 (слой school): лаборатории протоколов — трассы осциллографа или логического анализатора, захваты пакетов,
+    упражнения с битыми кадрами.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/course-source-map.tsv:2
+    quote: SRC-001 school Protocol labs Осциллограф/logic analyzer traces, packet captures, broken frame exercises.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-source-materials-src002-telemetry-schemas
+  claim_en: 'SRC-002 (school layer): telemetry schemas, to be collected as templates for naming, units, timestamps and quality
+    flags; the verb ''Собрать'' marks this as work still to do.'
+  claim_ru: 'SRC-002 (слой school): схемы телеметрии — предстоит собрать шаблоны для именования, единиц, временных меток и
+    флагов качества; глагол «Собрать» указывает на невыполненную работу.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/course-source-map.tsv:3
+    quote: SRC-002 school Telemetry schemas Собрать шаблоны для naming, units, timestamps, quality flags.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-source-materials-src003-iot-failures
+  claim_en: 'SRC-003 (media layer): IoT failure stories, i.e. cases of data loss, poor QoS and version incompatibility. No
+    story is named or linked.'
+  claim_ru: 'SRC-003 (слой media): истории отказов IoT — случаи потери данных, плохого QoS и несовместимости версий. Ни одна
+    история не названа и не связана ссылкой.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/course-source-map.tsv:4
+    quote: SRC-003 media IoT failure stories Кейсы потерь данных, плохой QoS и несовместимости версий.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-source-materials-src004-open-source-docs
+  claim_en: 'SRC-004 (media layer): open-source broker and tool documentation (Mosquitto, Wireshark, OpenTelemetry, ROS 2
+    traces).'
+  claim_ru: 'SRC-004 (слой media): документация открытых брокеров и инструментов (Mosquitto, Wireshark, OpenTelemetry, ROS
+    2 traces).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/course-source-map.tsv:5
+    quote: SRC-004 media Open-source broker/tool docs Mosquitto, Wireshark, OpenTelemetry, ROS 2 traces.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45
+- id: f-b45-cp-source-materials-no-existence-shown
+  claim_en: The map names themes and uses but gives no file path or link to any school or media article; whether the listed
+    materials exist is not shown by this folder.
+  claim_ru: Карта называет темы и назначение, но не даёт пути к файлам или ссылок на статьи school или media; существование
+    материалов эта папка не показывает.
+  type: observation
+  polarity: negative
+  scope_en: Reading of the two files; materials may exist elsewhere in the course repository.
+  scope_ru: Чтение двух файлов; материалы могут существовать в другом месте репозитория курса.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/README.md:5
+    quote: '| Layer | Theme | Use |'
+    relation: supports
+  - source: self
+    locator: courses/communication-protocols/knowledge/source-materials/README.md:10
+    quote: '| media | Open-source broker/tool docs | Mosquitto, Wireshark, OpenTelemetry, ROS 2 traces. |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-courses-hub-b45
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b45

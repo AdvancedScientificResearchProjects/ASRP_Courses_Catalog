@@ -1,0 +1,354 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-uapm5mod-status-draft
+  claim_en: module.yaml marks module 05 status draft and active, with the course id still a placeholder (pending-platform-course-id).
+  claim_ru: module.yaml помечает модуль 05 статусом draft и active; id курса — заглушка (pending-platform-course-id).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/module.yaml:4
+    quote: 'course_id: pending-platform-course-id'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-lessons-planned
+  claim_en: module.yaml lists two lessons; only lesson 01 is in this batch, the second is listed by slug.
+  claim_ru: module.yaml перечисляет два урока; в этой партии только урок 01, второй указан по слагу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/module.yaml:15
+    quote: 'path: lessons/01-nde-microscopy-spectroscopy-i-isotope-claims/content.md'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/module.yaml:19
+    quote: 'path: lessons/02-metamaterials-debris-claims-i-vosproizvodimost-analiza/content.md'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-purpose
+  claim_en: 'The module purpose is to turn material stories into test plans: microscopy, spectroscopy, mass spectrometry,
+    isotope ratios, non-destructive examination, contamination control and reproducibility.'
+  claim_ru: 'Цель модуля — превратить истории о материалах в планы проверки: микроскопия, спектроскопия, масс-спектрометрия,
+    изотопные отношения, неразрушающий контроль, контроль загрязнений и воспроизводимость.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:5
+    quote: 'This module turns material stories into test plans: microscopy, spectroscopy,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-none-alone-proves-origin
+  claim_en: The module boundary says radiocarbon dating, mass spectrometry and electron microscopy answer different questions
+    and none alone proves origin.
+  claim_ru: 'Граница модуля: радиоуглеродное датирование, масс-спектрометрия и электронная микроскопия отвечают на разные
+    вопросы, и ни один метод сам не доказывает происхождение.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:15
+    quote: Radiocarbon dating, mass spectrometry and electron microscopy answer different
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:16
+    quote: questions. None alone proves origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-ecp-routing-only
+  claim_en: The module says instrument gaps may justify ECP only as hypothesis routing; ECP is not expanded in this file.
+  claim_ru: Модуль говорит, что пробелы приборов могут оправдывать КП (ECP) только как маршрутизацию гипотез; сокращение ECP
+    в файле не раскрыто.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:17
+    quote: and where instrument gaps may justify ECP as hypothesis routing only.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-required-output
+  claim_en: The required student output is a material-analysis matrix with method, sample preparation, destructive risk, expected
+    finding, failure mode and replication requirement.
+  claim_ru: 'Обязательный результат студента — матрица анализа материала: метод, подготовка образца, разрушительный риск,
+    ожидаемый результат, режим ошибки и требование репликации.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:26
+    quote: The student produces a material-analysis matrix with method, sample
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-pipeline
+  claim_en: The README shows the module flow as chain of custody, then NDE, microscopy, spectroscopy and mass spectrometry,
+    isotopes, replication.
+  claim_ru: 'README показывает ход модуля: цепочка хранения, затем НК, микроскопия, спектроскопия и масс-спектрометрия, изотопы,
+    репликация.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/README.md:11
+    quote: C["Custody / Chain of custody"] --> NDE["NDE / Неразрушающий контроль"]
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/README.md:15
+    quote: ISO --> REP["Replication / Репликация"]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30
+- id: f-uapm5mod-no-effect-claims
+  claim_en: The module files make no claim about health, abilities or learner outcomes; they state a purpose, a boundary and
+    a required deliverable.
+  claim_ru: Файлы модуля не содержат утверждений о здоровье, способностях или результатах учащихся; они задают цель, границу
+    и обязательный результат.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:3
+    quote: '## Purpose / Цель'
+    relation: supports
+  - source: self
+    locator: courses/uap-reverse-engineering/modules/05-materials-signatures/content.md:24
+    quote: '## Required Output / Обязательный результат'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b30
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b30

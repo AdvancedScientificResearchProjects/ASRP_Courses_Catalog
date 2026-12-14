@@ -1,0 +1,1467 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- id: f-b67-debug-module-draft
+  claim_en: The module descriptor and both lesson descriptors mark module 3 (Linux and embedded debugging) and its two lessons
+    as draft and active.
+  claim_ru: Дескриптор модуля и дескрипторы обоих уроков помечают модуль 3 (отладка Linux и embedded) и два его урока как
+    черновик (draft) и активные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/module.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/module.yaml:10
+    quote: 'active: true'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-module-structure
+  claim_en: 'The module lists two lessons: GDB, gdbserver, core dumps and symbols; logs, strace, journalctl and reproducibility
+    of a failure. The README repeats the same two-lesson list.'
+  claim_ru: 'Модуль включает два урока: GDB, gdbserver, core dumps и символы; логи, strace, journalctl и воспроизводимость
+    сбоя. README повторяет тот же список из двух уроков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/module.yaml:15
+    quote: 'path: lessons/01-gdb-gdbserver-core-dumps-symboly/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/module.yaml:19
+    quote: 'path: lessons/02-logs-strace-journalctl-repro/content.md'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/README.md:7
+    quote: '- 1. [GDB, gdbserver, core dumps и символы](lessons/01-gdb-gdbserver-core-dumps-symboly/content.md)'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/README.md:8
+    quote: '- 2. [Логи, strace, journalctl и воспроизводимость сбоя](lessons/02-logs-strace-journalctl-repro/content.md)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-module-goal-generic
+  claim_en: The module-level content.md states its goal in generic wording (a working map of the topic, basic terminology
+    and checkable practical actions for the next stage of the course) and names no topic-specific content; the same text sits
+    in the other modules of the course.
+  claim_ru: Файл content.md уровня модуля формулирует цель общими словами (рабочая карта темы, базовая терминология и проверяемые
+    практические действия для следующего этапа курса) и не называет содержания темы; тот же текст стоит в других модулях курса.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/content.md:5
+    quote: Сформировать у ученика рабочую карту темы, базовую терминологию и проверяемые
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-module-outcome-claim
+  claim_en: The module states, without any assessment or data, that after it the learner can explain the key limits of the
+    topic, carry out a minimal practice and record the result in an engineering or research journal.
+  claim_ru: Модуль заявляет, без оценки и данных, что после него ученик умеет объяснить ключевые ограничения темы, выполнить
+    минимальную практику и зафиксировать результат в инженерном или исследовательском журнале.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/content.md:10
+    quote: После модуля ученик умеет объяснить ключевые ограничения темы, выполнить
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/content.md:11
+    quote: минимальную практику и зафиксировать результат в инженерном/исследовательском журнале.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-module-source-guidance
+  claim_en: The module's source guidance points to two folders of the course (knowledge/source-materials for the authorial
+    and media frame, knowledge/research for verifiable publications, standards and documentation) and names no work.
+  claim_ru: Указание по источникам модуля отсылает к двум папкам курса (knowledge/source-materials для авторской и медийной
+    рамки, knowledge/research для проверяемых публикаций, стандартов и документации) и не называет ни одной работы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/content.md:15
+    quote: Использовать `knowledge/source-materials/` для авторской и медийной рамки и
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/content.md:16
+    quote: '`knowledge/research/` для проверяемых публикаций, стандартов и документации.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-goal
+  claim_en: 'Lesson 1 sets out to teach the learner to tie three things together (a live process, remote debugging and a core
+    dump) under one requirement: without symbols each path turns into reading bare addresses.'
+  claim_ru: 'Урок 1 учит связать три вещи (живой процесс, удалённую отладку и core dump) с одним требованием: без символов
+    любой из путей превращается в чтение голых адресов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:12
+    quote: Этот урок учит связать
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:13
+    quote: 'требованием: без символов любой из этих путей превращается в чтение голых'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-gdb-symbols
+  claim_en: The lesson says GDB controls process execution and maps raw addresses to function, file and line names using debug
+    information, citing the GDB manual (REF-004).
+  claim_ru: Урок говорит, что GDB управляет выполнением процесса и переводит сырые адреса в имена функций, файлов и строк
+    с помощью отладочной информации, ссылаясь на руководство GDB (REF-004).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:20
+    quote: помощью отладочной информации [REF-004].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-stripped-binaries
+  claim_en: The lesson states that release binaries usually have symbols stripped for size, especially on embedded, and that
+    symbols are then kept in separate debug files; no reference is given.
+  claim_ru: Урок утверждает, что в релизных бинарниках символы обычно вырезаны ради размера, особенно на embedded, и тогда
+    их хранят в отдельных debug-файлах; ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:21
+    quote: секциях `.debug_*` и появляется при сборке с `-g`. В релизных бинарниках символы
+    relation: supports
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:22
+    quote: обычно вырезаны (`strip`) ради размера — особенно на embedded. Тогда используют
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-keep-unstripped-rule
+  claim_en: 'The lesson gives an embedded-debugging rule: keep unstripped binaries with the same build-id as the ones deployed
+    to the device.'
+  claim_ru: 'Урок формулирует правило embedded-отладки: хранить неотстриппанные бинарники с тем же build-id, что выкачены
+    на устройство.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:26
+    quote: 'адреса. Поэтому правило embedded-отладки: храните неотстриппанные бинарники'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:27
+    quote: с тем же build-id, что и выкаченные на устройство.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-gdbserver-split
+  claim_en: The lesson describes remote debugging as a light gdbserver on the target and full GDB on the host, citing the
+    GDB manual (REF-004); the host side supplies symbols and sources, so a stripped binary can stay on the device.
+  claim_ru: Урок описывает удалённую отладку как лёгкий gdbserver на устройстве и полноценный GDB на хосте со ссылкой на руководство
+    GDB (REF-004); символы и исходники берутся на стороне хоста, поэтому на устройстве может лежать отстриппанный бинарник.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:30
+    quote: '`gdbserver`, а вся «умная» часть с символами работает на хосте [REF-004].'
+    relation: supports
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:33
+    quote: 'target-ip:2345`. Ключевой момент: символы и исходники GDB берёт со стороны хоста,'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-breakpoint-timing-caveat
+  claim_en: The lesson warns that stopping a process at a breakpoint freezes it, changes timing and can trip a watchdog or
+    network timeouts, so debugging is done on a bench or in a maintenance window (REF-004).
+  claim_ru: Урок предупреждает, что остановка процесса на точке останова замораживает его, меняет тайминги и может «уронить»
+    watchdog или сетевые таймауты, поэтому отладку проводят на стенде или в окне обслуживания (REF-004).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:36
+    quote: на точке останова замораживает его — это меняет тайминги и может «уронить»
+    relation: supports
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:38
+    quote: обслуживания [REF-004]. Канал `gdbserver` по умолчанию не шифрован, и кто получил
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-gdbserver-unencrypted
+  claim_en: The lesson states that the gdbserver channel is not encrypted by default and whoever reaches it controls the process;
+    no reference is given for this statement.
+  claim_ru: Урок утверждает, что канал gdbserver по умолчанию не шифрован и кто получил к нему доступ, управляет процессом;
+    для этого утверждения ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:38
+    quote: Канал `gdbserver` по умолчанию не шифрован, и кто получил
+    relation: supports
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:39
+    quote: к нему доступ — управляет процессом; в полевых условиях его туннелируют через SSH
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-ssh-tunnel-gdbserver
+  claim_en: The lesson teaches to tunnel gdbserver through SSH (ssh -L) instead of exposing it, citing the OpenSSH manual
+    (REF-003).
+  claim_ru: Урок учит туннелировать gdbserver через SSH (ssh -L), а не выставлять наружу, ссылаясь на руководство OpenSSH
+    (REF-003).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref003
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:40
+    quote: (`ssh -L 2345:localhost:2345 target`) [REF-003], а не выставляют наружу.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-coredump-definition
+  claim_en: The lesson defines a core dump as a snapshot of process memory at abnormal termination, enabled by ulimit and
+    kernel.core_pattern; no reference is given for the definition.
+  claim_ru: Урок определяет core dump как снимок памяти процесса при аварийном завершении, включаемый через ulimit и kernel.core_pattern;
+    для определения ссылки нет.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:42
+    quote: Core dump — это снимок памяти процесса в момент аварийного
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-coredumpctl
+  claim_en: The lesson says systemd-coredump captures dumps and that coredumpctl gdb opens GDB with the right binary and symbols,
+    citing the coredumpctl manual (REF-008).
+  claim_ru: Урок говорит, что systemd-coredump перехватывает дампы, а coredumpctl gdb сразу открывает GDB с нужным бинарником
+    и символами, ссылаясь на руководство coredumpctl (REF-008).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:46
+    quote: и `coredumpctl gdb <pid|exe>`, что сразу открывает GDB с нужным бинарником и
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:47
+    quote: 'символами [REF-008]. Посмертный анализ: загрузить `gdb ./app core`, затем `bt`'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-coredump-needs-symbols
+  claim_en: 'The lesson holds that a core dump is as valuable as the matching debug symbols available: without them the backtrace
+    degrades to addresses.'
+  claim_ru: 'Урок считает, что core dump ценен ровно настолько, насколько есть соответствующие debug-символы: без них backtrace
+    снова деградирует до адресов.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:49
+    quote: символов backtrace снова деградирует до адресов, поэтому core dump ценен ровно
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:50
+    quote: настолько, насколько у вас есть соответствующие debug-символы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-coredump-secrets
+  claim_en: The lesson warns that a core dump holds all process memory including passwords, keys and tokens, so it must not
+    be stored or sent around without control (REF-008).
+  claim_ru: Урок предупреждает, что core dump содержит всю память процесса, включая пароли, ключи и токены, поэтому его нельзя
+    бесконтрольно хранить или пересылать (REF-008).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:51
+    quote: 'безопасность данных: core dump содержит всю память процесса, включая пароли,'
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:52
+    quote: ключи и токены, поэтому его нельзя бесконтрольно хранить или пересылать [REF-008].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-practice-protocol
+  claim_en: The lesson's practice has six steps on the learner's own bench (build a program with symbols that crashes, capture
+    a core dump, open it post mortem, rehearse remote gdbserver, repeat through an SSH tunnel, keep a journal).
+  claim_ru: Практика урока состоит из шести шагов на собственном стенде (собрать программу с символами и падением, поймать
+    core dump, открыть посмертно, отрепетировать удалённый gdbserver, повторить через SSH-туннель, вести журнал).
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:58
+    quote: '1. Соберите простую программу с символами и заведомым падением:'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:66
+    quote: 5. Повторите шаг 4, но прокинув канал через SSH-туннель, чтобы порт `gdbserver`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-journal-limit-field
+  claim_en: The lesson's journal template asks for one limitation and one next question after each exercise, for example how
+    to match the build-id of a stripped binary to its debug file.
+  claim_ru: Шаблон журнала урока требует после каждого упражнения записать одно ограничение и один следующий вопрос, например
+    как сопоставить build-id отстриппанного бинарника с debug-файлом.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:69
+    quote: 'достаточно → одно ограничение → следующий вопрос* (например: как сопоставить'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-safety-limits
+  claim_en: The lesson limits all work to a training bench or systems with the owner's written permission and puts attaching
+    to other people's processes or running a remote gdbserver on someone else's machine outside the course.
+  claim_ru: Урок ограничивает всю работу учебным стендом или системами с письменным разрешением владельца и выносит присоединение
+    к чужим процессам и удалённый gdbserver на чужой машине за рамки курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:74
+    quote: Отладка, подключение к процессам и снятие дампов выполняются только на учебном
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:76
+    quote: процессам и удалённый `gdbserver` на чужой машине вне рамок курса.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l1-outcome
+  claim_en: The lesson states that afterwards the learner can run GDB on a live process and on a core dump, separate gdbserver
+    from host GDB, read a backtrace, understand DWARF symbols and tunnel remote debugging through SSH; no assessment is described.
+  claim_ru: Урок заявляет, что после него ученик умеет запустить GDB на живом процессе и на core dump, развести gdbserver
+    и GDB хоста, читать backtrace, понимать DWARF-символы и туннелировать удалённую отладку через SSH; оценка не описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/01-gdb-gdbserver-core-dumps-symboly/content.md:83
+    quote: 'После урока ученик умеет: запустить GDB на живом процессе и на core dump, развести'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-goal
+  claim_en: Lesson 2 teaches that debugging starts from what the system itself recorded, not from guesses, and turns an intermittent
+    failure into a checkable, repeatable hypothesis by collecting evidence before changing code or config.
+  claim_ru: 'Урок 2 учит, что отладка начинается с того, что система зафиксировала сама, а не с догадок, и превращает «иногда
+    падает» в проверяемую повторяемую гипотезу: свидетельства собирают до изменения кода или конфига.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:5
+    quote: 'Любая отладка начинается не с догадок, а с фактов: что система зафиксировала'
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:9
+    quote: снимать наблюдаемые свидетельства до того, как менять код или конфиг, и
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-continues-l1
+  claim_en: 'Lesson 2 calls itself a direct continuation of lesson 1: GDB answers where in the code, logs and trace answer
+    under what external conditions.'
+  claim_ru: 'Урок 2 называет себя прямым продолжением урока 1: GDB отвечает на вопрос «где в коде», а логи и трейс — на вопрос
+    «при каких внешних условиях».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:11
+    quote: 'прямое продолжение работы с GDB и core dumps из первого урока модуля: GDB'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-journalctl
+  claim_en: The lesson describes the systemd journal as a structured store of events with timestamps, priorities and unit
+    binding, and lists journalctl filters by unit, boot, priority, time and kernel messages; no reference is given.
+  claim_ru: Урок описывает журнал systemd как структурированное хранилище событий с метками времени, приоритетами и привязкой
+    к юниту и перечисляет фильтры journalctl по юниту, загрузке, приоритету, времени и сообщениям ядра; ссылки нет.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:17
+    quote: '**journalctl как первичный источник.** В системах на systemd журнал —'
+    relation: supports
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:21
+    quote: '- `journalctl -u <service> -b` — записи юнита за текущую загрузку (`-b`);'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-dumps-logs-private
+  claim_en: The lesson warns that core dumps and journals may contain private data (passwords, tokens, memory fragments),
+    citing the coredumpctl manual (REF-008).
+  claim_ru: Урок предупреждает, что core dumps и журналы могут содержать приватные данные (пароли, токены, фрагменты памяти),
+    ссылаясь на руководство coredumpctl (REF-008).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:28
+    quote: 'смыкает этот урок с предыдущим. Важно: core dumps и журналы могут содержать'
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:29
+    quote: приватные данные — пароли, токены, фрагменты памяти (REF-008).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-strace-secrets
+  claim_en: The lesson warns that strace prints call arguments and so can reveal secrets such as keys and write-buffer contents,
+    citing the strace manual (REF-007).
+  claim_ru: Урок предупреждает, что strace выводит аргументы вызовов и потому может раскрыть секреты — ключи и содержимое
+    буферов записи, — ссылаясь на руководство strace (REF-007).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:45
+    quote: 'Два предостережения. Первое: трейс выводит аргументы вызовов, поэтому может'
+    relation: supports
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:46
+    quote: 'раскрыть секреты — ключи, содержимое буферов записи (REF-007). Второе:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-strace-timing-heisenbug
+  claim_en: The lesson states that strace slows the process and changes timing so races may vanish or appear differently,
+    likening it to an observer effect and referring to REF-004 on the debugger's effect on timing.
+  claim_ru: Урок утверждает, что strace тормозит процесс и меняет тайминг, так что гонки могут исчезнуть или проявиться иначе,
+    сравнивает это с наблюдательным эффектом и ссылается на REF-004 о влиянии отладчика на тайминг.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:47
+    quote: strace тормозит процесс и меняет тайминг, поэтому гонки и тонкие
+    relation: supports
+  - source: b67-ssh-ref004
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:49
+    quote: это аналог наблюдательного эффекта при отладке (ср. REF-004 про влияние
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-repro-principle
+  claim_en: The lesson holds that a failure that cannot be repeated cannot be reliably fixed, and asks for a minimal reproducible
+    example recording inputs, version, environment and exact command.
+  claim_ru: Урок считает, что сбой, который нельзя повторить, нельзя надёжно починить, и требует минимальный воспроизводящий
+    сценарий с входными данными, версией, окружением и точной командой.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:52
+    quote: Воспроизводимость как метод.** Сбой, который нельзя повторить, нельзя
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:54
+    quote: '(MRE, minimal reproducible example): зафиксировать входные данные, версию,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-embedded-hardware-state
+  claim_en: The lesson states that for embedded work the device state (firmware, power, peripherals) must be recorded too,
+    because a failure often depends on hardware, not only software; no reference is given.
+  claim_ru: Урок утверждает, что для embedded нужно фиксировать и состояние устройства (прошивка, питание, периферия), потому
+    что сбой часто зависит от железа, а не только от софта; ссылки нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-practice-implicit
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:58
+    quote: (прошивка, питание, периферия), потому что сбой часто зависит от железа, а
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-practice-limitation-example
+  claim_en: 'The practice asks for one observation, one limitation (example given: strace changes timing, the race was not
+    reproduced) and one next question, and says its aim is an artifact another engineer can repeat, not fixing at any cost.'
+  claim_ru: 'Практика требует одно наблюдение, одно ограничение (пример: strace меняет тайминг, гонку не воспроизвёл) и один
+    следующий вопрос и говорит, что цель — артефакт, который другой инженер повторит без автора, а не починка любой ценой.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:85
+    quote: (например, «strace меняет тайминг, гонку не воспроизвёл»), один
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:88
+    quote: Цель упражнения — не «починить любой ценой», а получить артефакт, который
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-safety-limits
+  claim_en: The lesson says logs, dumps and strace output often contain sensitive data (REF-007, REF-008), to keep evidence
+    with restricted access and not post raw traces to public bug trackers, and puts attaching strace to other people's processes
+    or reading their logs without authorization outside the course.
+  claim_ru: Урок говорит, что журналы, дампы и вывод strace часто содержат чувствительные данные (REF-007, REF-008), велит
+    хранить evidence с ограниченным доступом и не выкладывать сырые трейсы в публичные баг-трекеры, а присоединение strace
+    к чужим процессам и чтение чужих журналов без авторизации выносит за рамки курса.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: b67-ssh-ref007
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:96
+    quote: выкладывайте сырые трейсы в публичные баг-трекеры (REF-007, REF-008). Все
+    relation: supports
+  - source: b67-ssh-ref008
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:96
+    quote: выкладывайте сырые трейсы в публичные баг-трекеры (REF-007, REF-008). Все
+    relation: supports
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:98
+    quote: письменным разрешением владельца; присоединение strace к чужим процессам и
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67
+- id: f-b67-debug-l2-outcome
+  claim_en: The lesson states that afterwards the learner can pull primary evidence from journalctl, use strace to find the
+    failure point and understand its timing impact, build a minimal reproduction and handle artifacts as sensitive data; no
+    assessment is described.
+  claim_ru: Урок заявляет, что после него ученик умеет снимать первичные свидетельства из journalctl, применять strace для
+    поиска точки отказа и понимать его влияние на тайминг, строить минимальный воспроизводящий сценарий и обращаться с артефактами
+    как с чувствительными данными; оценка не описана.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: courses/security-ssh-debugging/modules/03-otladka-linux-i-embedded/lessons/02-logs-strace-journalctl-repro/content.md:104
+    quote: 'После урока ученик умеет: снимать первичные свидетельства из `journalctl` с'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: run-courses-hub-ver-b67
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-courses-hub-b67

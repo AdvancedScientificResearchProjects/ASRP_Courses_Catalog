@@ -1,0 +1,933 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+findings:
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson file marks the lesson as a draft (status draft, active true).
+  claim_ru: Файл урока помечает его как черновик (status draft, active true).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/lesson.yaml:9
+    quote: 'status: draft'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-status-draft
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: Metrics, traces and logs answer different questions about a system and confusing them is costly.
+  claim_ru: Метрики, трейсы и логи отвечают на разные вопросы о системе, и путать их дорого.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:5
+    quote: отвечают на разные вопросы о системе, и путать их дорого
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-signals-differ
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The channel that carries telemetry to the collector is a network entrance; if it is neither authenticated nor
+    encrypted it becomes both a leak channel and an injection point.
+  claim_ru: Канал, по которому телеметрия уходит в коллектор, — сетевой вход; без аутентификации и шифрования он становится
+    и каналом утечки, и точкой инъекции.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:5
+    quote: он становится и каналом утечки данных, и точкой инъекции
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-ingestion-risk
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: OpenTelemetry formalises observability as three signal types with common semantic conventions (REF-007).
+  claim_ru: OpenTelemetry формализует наблюдаемость как три типа сигналов с общими семантическими конвенциями (REF-007).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:9
+    quote: OpenTelemetry формализует наблюдаемость как три типа сигналов с общими семантическими конвенциями (REF-007)
+    relation: supports
+    source: b46-ref-007-b46l2
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-otel-three-signals
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Metrics are numeric aggregates over time (counter, gauge, histogram): cheap in volume, good for alerts and dashboards,
+    but they lose the context of a single event.'
+  claim_ru: 'Метрики — числовые агрегаты во времени (счётчик, измеритель, гистограмма): дёшевы по объёму, хороши для алертов
+    и дашбордов, но теряют контекст отдельного события.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:11
+    quote: Дёшевы по объёму, идеальны для алертов и дашбордов, но теряют контекст отдельного события.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-metrics
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: Traces follow one request through the system as a tree of spans linked by trace_id and span_id; they answer where
+    the time went and what caused what.
+  claim_ru: Трейсы прослеживают один запрос через систему как дерево span-ов, связанных trace_id и span_id; отвечают, где
+    ушло время и что вызвало что.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:12
+    quote: Отвечают на «где именно ушло время и что вызвало что»
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-traces
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Logs are discrete event records with timestamp and context: the most flexible and the costliest in volume, valuable
+    for post-incident analysis.'
+  claim_ru: 'Логи — дискретные событийные записи с временной меткой и контекстом: самые гибкие и самые дорогие по объёму,
+    ценны для разбора инцидента постфактум.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:13
+    quote: Самые гибкие и самые «дорогие» по объёму; ценны для разбора инцидента постфактум.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-logs
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'The strength of the modern approach is correlation: one trace_id in logs and tied to metrics lets the reader
+    go from an anomaly on a graph to the trace and its logs.'
+  claim_ru: 'Сильная сторона современного подхода — корреляция: один trace_id в логах и привязка к метрикам позволяют перейти
+    от аномалии на графике к трейсу и его логам.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:15
+    quote: один и тот же `trace_id` проставляется в логах и привязывается к метрикам
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-correlation
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: 'On embedded nodes all three signals are limited by resources: the export path must fit the memory and channel
+    budget (REF-007), often favouring metrics and sampled traces over full logging.'
+  claim_ru: 'На встраиваемых узлах все три сигнала ограничены ресурсами: путь экспорта должен вписываться в бюджет памяти
+    и канала (REF-007), часто предпочитая метрики и сэмплированные трейсы полному логированию.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:15
+    quote: путь экспорта нужно проектировать под бюджет памяти и канала (REF-007)
+    relation: supports
+    source: b46-ref-007-b46l2
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-embedded-budget
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: Trace sampling (keep 1 of N, or only slow or failed requests) lowers volume "without losing interesting cases"
+    (stated without qualification).
+  claim_ru: Сэмплирование трейсов (хранить 1 из N или только медленные и ошибочные запросы) снижает объём, «не теряя интересные
+    случаи» (без оговорок).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:17
+    quote: снижает объём, не теряя интересные случаи
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-sampling
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: Metric cardinality (unique label combinations) explodes storage when high-cardinality labels such as a device
+    serial number are used; identifiers belong in traces or logs, not in metric dimensions.
+  claim_ru: Кардинальность метрик (число уникальных комбинаций меток) взрывает объём хранения при высококардинальных метках
+    вроде серийного номера; идентификаторы — в трейсы и логи, а не в размерность метрик.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:17
+    quote: 'Правило: идентификаторы — в трейсы/логи, а не в размерность метрик.'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-cardinality
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: 'Transport encryption: TLS for TCP protocols, DTLS for UDP/CoAP on constrained devices (REF-002); without encryption
+    telemetry travels in clear text and is easily captured by a packet analyser (REF-008).'
+  claim_ru: 'Транспортное шифрование: TLS для TCP-протоколов, DTLS для UDP/CoAP на ограниченных устройствах (REF-002); без
+    шифрования телеметрия идёт открытым текстом и легко перехватывается анализатором пакетов (REF-008).'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:21
+    quote: TLS для TCP-протоколов, DTLS — для UDP/CoAP на constrained-устройствах (REF-002)
+    relation: supports
+    source: cp-ref-002
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:21
+    quote: Без шифрования телеметрия идёт открытым текстом и легко перехватывается анализатором пакетов (REF-008)
+    relation: supports
+    source: b46-ref-008
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-tls-dtls
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: MQTT 5.0 supports client authentication and enhanced authentication (REF-001); the lesson adds its own preference
+    for client certificates (mTLS) or tokens over a shared static password in production.
+  claim_ru: MQTT 5.0 поддерживает аутентификацию клиента и enhanced authentication (REF-001); предпочтение клиентских сертификатов
+    (mTLS) или токенов общему статическому паролю в продакшене — собственная рекомендация урока.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:22
+    quote: MQTT 5.0 поддерживает аутентификацию клиента и enhanced authentication
+    relation: supports
+    source: cp-ref-001
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-device-auth
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Authorisation per topic or resource: a device may write only to its own topic or namespace; least privilege limits
+    the damage from a compromised node.'
+  claim_ru: 'Авторизация по теме или ресурсу: устройство пишет только в свой топик или namespace; принцип наименьших привилегий
+    ограничивает ущерб от скомпрометированного узла.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:23
+    quote: принцип наименьших привилегий ограничивает ущерб от скомпрометированного узла
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-least-privilege
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Validation at entry: the collector does not trust the payload; schema check, message size limit and rate-limiting
+    against a storm from a misbehaving device.'
+  claim_ru: 'Валидация на входе: коллектор не доверяет полезной нагрузке; проверка схемы, лимит размера сообщения и rate-limiting
+    против шторма от взбесившегося устройства.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:24
+    quote: Коллектор не доверяет полезной нагрузке
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-input-validation
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: Captures and logs of telemetry may contain secrets, coordinates and keys and must not be forwarded or published
+    without redaction (REF-008).
+  claim_ru: Захваты и логи телеметрии могут содержать секреты, координаты, ключи и не пересылаются и не публикуются без редактирования
+    (REF-008).
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:25
+    quote: Очистка чувствительных данных.
+    relation: supports
+    source: b46-ref-008
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-sanitise
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The measures are for protecting one's own infrastructure, not for bypassing others'.
+  claim_ru: Эти меры — про защиту собственной инфраструктуры, а не про обход чужой.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:27
+    quote: Эти меры — про защиту собственной инфраструктуры, а не про обход чужой.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-defensive-frame
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Practice: describe a node sending temperature over MQTT by three signals (message counter, publish-latency histogram,
+    one trace span, a reconnect log event) and fill a five-point secure-ingestion checklist (TLS/DTLS on, device authentication,
+    topic rights, schema and size validation, no secrets in logs).'
+  claim_ru: 'Практика: описать узел, шлющий температуру по MQTT, тремя сигналами (счётчик сообщений, гистограмма задержки
+    публикации, один span, событие переподключения в логе) и заполнить чеклист из пяти пунктов secure ingestion.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:42
+    quote: TLS/DTLS включён, проверка сертификата сервера — не отключена.
+    relation: supports
+    source: self
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:46
+    quote: В логах/трейсах нет секретов и приватных координат.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-practice-checklist
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: method
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'The lesson leaves one question to the learner: how to rotate a client certificate on a node without RTC and without
+    UI.'
+  claim_ru: 'Урок оставляет ученику один вопрос: как ротировать клиентский сертификат на узле без RTC и без UI.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:48
+    quote: «как ротировать клиентский сертификат на узле без RTC и без UI?»
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-open-cert-rotation
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: open
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    notes: The lesson only offers this as an example of a next question ("например") for the learner to write down; it does
+      not leave it as an open question, so type hypothesis is not supported and the claim says more than the text.
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-13'
+  claim_en: 'Boundary: configure the ingestion endpoint only on own benches, with segmentation, owner permission and rollback
+    plan; traffic analysis is for diagnosing one''s own systems; captured payloads need cleaning before transfer (REF-008).'
+  claim_ru: 'Граница: endpoint приёма настраивать только на своих стендах, с сегментацией, разрешением владельца и планом
+    отката; анализ трафика — для диагностики своих систем; захваченные payload очищать перед передачей (REF-008).'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:52
+    quote: не подключайте устройства к промышленным или публичным сетям без сегментации, разрешения владельца и плана rollback
+    relation: supports
+    source: b46-ref-008
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:52
+    quote: захваченные payload-ы могут содержать секреты и требуют очистки перед передачей (REF-008)
+    relation: supports
+    source: b46-ref-008
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-own-systems-boundary
+  independence:
+    asrp_affiliated: 'no'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: stated
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: review-statement
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: 'Result claim: after the lesson the learner tells the three signals apart, links them through trace_id, controls
+    volume by sampling and cardinality and can design secure telemetry ingestion. No way of checking is stated.'
+  claim_ru: 'Заявленный результат: после урока ученик различает три сигнала, связывает их через trace_id, контролирует объём
+    сэмплированием и кардинальностью и умеет проектировать защищённый приём телеметрии. Способ проверки не назван.'
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:56
+    quote: После урока ученик различает три сигнала наблюдаемости (метрики/трейсы/логи)
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-outcome-ability
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: core
+  type: teaching
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-13'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-13'
+  claim_en: The lesson says the result is observability that can be trusted and that does not open a hole in the infrastructure;
+    no test or reference supports the "does not open a hole" outcome.
+  claim_ru: Урок говорит, что результат — наблюдаемость, которой можно доверять и которая не открывает дыру в инфраструктуре;
+    проверки или ссылки для «не открывает дыру» нет.
+  design: n/a
+  evidence:
+  - locator: courses/communication-protocols/modules/05-telemetry-observability/lessons/02-metrics-traces-logs-i-secure-ingestion/content.md:56
+    quote: которая не открывает дыру в инфраструктуре
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-b46l2-outcome-no-hole
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'yes'
+  origin: agent:2026-12-13:run-courses-hub-b46
+  polarity: positive
+  record_status: proven
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-14'
+    verified_by: agent:sonnet:run-courses-hub-ver-b46
+  voice: author

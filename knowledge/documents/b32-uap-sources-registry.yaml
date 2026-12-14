@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: courses-hub
+document:
+  id: d-b32-uap-sources-registry
+  path: courses/uap-reverse-engineering/sources/README.md
+  title_en: Source registry of the UAP course (working queue, 21 SRC rows)
+  title_ru: Реестр источников курса UAP (рабочая очередь, 21 строка SRC)
+  genre: reference
+  topic: courses-uap-reverse-engineering
+  thesis_en: The registry is an admittedly unfinished working queue of 21 named sources and a patent search queue, each with
+    an initial status that says in which lab or check it is used.
+  thesis_ru: Реестр — признанная незавершённой рабочая очередь из 21 названного источника и очереди поиска патентов, у каждого
+    есть начальный статус с указанием, в какой лаборатории или проверке он используется.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-b32-reg-working-queue
+    relation: supports
+  - finding: f-b32-reg-draft-status
+    relation: qualifies
+  - finding: f-b32-reg-musha-separation
+    relation: supports
+  - finding: f-b32-reg-tajmar-boundary
+    relation: supports
+  - finding: f-b32-reg-dubna-separation
+    relation: supports
+  - finding: f-b32-reg-patent-queue
+    relation: qualifies
+  source_base_en: 'The page is itself a list of sources: six arXiv or NASA technical items, one ASRP interview, popular-science
+    and news items, local archives, three secondary fact-check or journalism rows with "high caution" notes, and the ASRP
+    study. Links are printed for nearly every row; none was opened here. It says plainly that grades, access dates and archive
+    status are still to come. It makes no claim about health, abilities or results.'
+  source_base_ru: 'Сама страница — список источников: шесть технических работ arXiv или NASA, одно интервью ASRP, научно-популярные
+    и новостные материалы, локальные архивы, три вторичные строки с пометками «high caution» и исследование ASRP. Для почти
+    каждой строки указана ссылка; ни одна здесь не открывалась. Прямо сказано, что градации, даты доступа и архивный статус
+    ещё предстоят. Утверждений о здоровье, способностях или результатах нет.'
+  links_internal: []
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: direct
+    finding: f-b32-reg-own-research-base
+    note_en: The registry names the ASRP UAP study as the canonical internal source base.
+    note_ru: Реестр называет исследование ASRP по UAP канонической внутренней базой источников.
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-b32-reg-secondary-high-caution
+    note_en: Both treat archive and press claims as records to verify, not validated facts.
+    note_ru: Оба рассматривают архивные и газетные утверждения как записи для проверки, а не подтверждённые факты.
+  links_other_hubs:
+  - target: 'media: ASRP interview on Dubna, element 115 and Area S4'
+    relation: cites
+    note_en: Registered at row 33.
+    note_ru: Зарегистрировано в строке 33.
+  - target: 'course: ASRP_Arcanum12th_Extrasensory_Course'
+    relation: cites
+    note_en: Named as style reference at row 44.
+    note_ru: Назван образцом стиля в строке 44.
+  - target: 'page: courses/uap-reverse-engineering/readings/README.md'
+    relation: same_topic
+    note_en: The readings page uses the same four source levels.
+    note_ru: Страница материалов использует те же четыре уровня источников.
+  - target: 'page: courses/uap-reverse-engineering/guide/SOURCES.md'
+    relation: same_topic
+    note_en: Guide SOURCES page is the hub-level source overview.
+    note_ru: Страница SOURCES руководства — обзор источников на уровне хаба.
+  - target: 'page: courses/uap-reverse-engineering/knowledge/source-materials/course-source-map.tsv'
+    relation: same_topic
+    note_en: The TSV source map is a second, numbered register of sources.
+    note_ru: TSV-карта источников — второй, нумерованный реестр источников.
+  open_questions_en:
+  - Which rows have since received a provenance grade, access date and archive status (in the TSV source map or knowledge/deep-research)?
+  - Do the labs named (LAB-01, 03, 09, 11, 12) exist and use these sources as stated?
+  open_questions_ru:
+  - Какие строки с тех пор получили уровень провенанса, дату доступа и архивный статус (в TSV-карте или knowledge/deep-research)?
+  - Существуют ли названные лаборатории (LAB-01, 03, 09, 11, 12) и используют ли они эти источники, как заявлено?
+  origin: agent:2026-12-13:run-courses-hub-b32
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open).'
