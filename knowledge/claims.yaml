@@ -6,6 +6,8 @@
 # in notes_en/ru and verification (no schema slot). A member with record_status stated is unverified.
 # Research ids resolve with check_knowledge.py --corners. Known gaps (batches b70, x04, x06, x07; stated findings; course
 # heads read 2026-12-13, not the hub pins) are listed in hub.md and manifest.yaml.
+# Independent verification 2026-12-14: agent:sonnet:redteam-courses-hub-1214 (not the writer). Result: 57 pass, 5 fail (open). The writers self-check is kept
+# under verification.self_check. Local member quotes (376) were machine-checked at their locators; research ids resolve in asrp.research-hub.
 standard: asrp-knowledge/1.2
 corner: courses-hub
 claims:
@@ -36,14 +38,22 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Holds: README.md:6-7 and metadata.yaml:9 say aggregator of the course repositories; the README lists 15 mappings;
-      .gitmodules holds 15 submodules.'
-    notes_ru: 'Верно: README.md:6-7 и metadata.yaml:9 называют хаб агрегатором; README перечисляет 15 сопоставлений; в .gitmodules
-      15 субмодулей.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: 'Independent check, pass. README.md:6 and metadata.yaml:9 opened: both call the hub an aggregator of the course
+      repositories; README lists 15 mappings.'
+    notes_ru: 'Независимая проверка, пройдена. README.md:6 и metadata.yaml:9 открыты: оба называют хаб агрегатором репозиториев
+      курсов; в README 15 сопоставлений.'
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: 'Holds: README.md:6-7 and metadata.yaml:9 say aggregator of the course repositories; the README lists 15 mappings;
+        .gitmodules holds 15 submodules.'
+      notes_ru: 'Верно: README.md:6-7 и metadata.yaml:9 называют хаб агрегатором; README перечисляет 15 сопоставлений; в .gitmodules
+        15 субмодулей.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-hub-passport-consistent
@@ -71,12 +81,20 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Holds: status active and INTERNAL stand in both files; memory path sources/courses-hub in both.'
-    notes_ru: 'Верно: active и INTERNAL стоят в обоих файлах; путь sources/courses-hub — в обоих.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: 'Independent check, pass. README.md:4 and metadata.yaml:6-12 opened: status active, INTERNAL and sources/courses-hub
+      match in both.'
+    notes_ru: 'Независимая проверка, пройдена. README.md:4 и metadata.yaml:6-12 открыты: active, INTERNAL и sources/courses-hub
+      совпадают.'
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: 'Holds: status active and INTERNAL stand in both files; memory path sources/courses-hub in both.'
+      notes_ru: 'Верно: active и INTERNAL стоят в обоих файлах; путь sources/courses-hub — в обоих.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-hub-labels-private-and-internal-unrelated
@@ -104,17 +122,27 @@ claims:
   same_as: null
   verification:
     semantic: fail
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Does not hold as worded: README.md itself gives classification INTERNAL (line 4) and says the repositories are
-      private (line 33). The two labels name different things (repository visibility on GitHub and data classification of
-      the hub); nothing in the files puts them in conflict. Narrower wording that holds: the hub gives a data class (INTERNAL)
-      and a repository visibility (private) and does not define either.'
-    notes_ru: 'В такой формулировке неверно: сам README даёт и INTERNAL (строка 4), и «приватные» (строка 33). Пометки о разном
-      (видимость репозитория и класс данных хаба); файлы не ставят их в противоречие. Узкая формулировка: хаб указывает класс
-      данных (INTERNAL) и видимость (private) и не определяет ни то, ни другое.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: 'Independent check, fail. Confirmed fail. README.md:4 (INTERNAL, data class) and :33 (repositories private, visibility)
+      name different things; no file sets them in tension. Narrower wording that holds: the hub gives a data class (INTERNAL)
+      and a repository visibility (private) and defines neither.'
+    notes_ru: 'Независимая проверка, провал. Провал подтверждён. README.md:4 (INTERNAL, класс данных) и :33 (репозитории приватные,
+      видимость) называют разное; ни один файл не ставит их в конфликт. Верно уже: хаб даёт класс данных (INTERNAL) и видимость
+      репозиториев (private) и не определяет ни то, ни другое.'
     record_status: open
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: fail
+      notes: 'Does not hold as worded: README.md itself gives classification INTERNAL (line 4) and says the repositories are
+        private (line 33). The two labels name different things (repository visibility on GitHub and data classification of
+        the hub); nothing in the files puts them in conflict. Narrower wording that holds: the hub gives a data class (INTERNAL)
+        and a repository visibility (private) and does not define either.'
+      notes_ru: 'В такой формулировке неверно: сам README даёт и INTERNAL (строка 4), и «приватные» (строка 33). Пометки о
+        разном (видимость репозитория и класс данных хаба); файлы не ставят их в противоречие. Узкая формулировка: хаб указывает
+        класс данных (INTERNAL) и видимость (private) и не определяет ни то, ни другое.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-local-hook-is-the-only-gate
@@ -155,11 +183,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: validate.yml:1 and :4 say the workflow is parked and Actions is down; README and spec carry the rest.'
-    notes_ru: 'Верно: validate.yml:1 и :4 говорят, что workflow отложен, а Actions отключены; остальное — в README и спецификации.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened validate.yml:1-4 and README.md:42-51: workflow parked, Actions down for billing,
+      hook skips unchecked and v1 courses. The course-kit-parses-YAML-only point is a retelling in the spec (stated member).'
+    notes_ru: 'Независимая проверка, пройдена. Открыты validate.yml:1-4 и README.md:42-51: workflow припаркован, Actions отключён
+      из-за оплаты, хук пропускает не выкачанные курсы и v1. Пункт про разбор YAML в course-kit — пересказ в спецификации
+      (член stated).'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: validate.yml:1 and :4 say the workflow is parked and Actions is down; README and spec carry the rest.'
+      notes_ru: 'Верно: validate.yml:1 и :4 говорят, что workflow отложен, а Actions отключены; остальное — в README и спецификации.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-hub-docs-make-no-effect-claims
@@ -183,6 +219,10 @@ claims:
     relation: supports
   - finding: courses-hub:f-rp-extra-chance-level-normal
     relation: supports
+  - finding: courses-hub:f-rp-embedded-no-effect-claims
+    relation: supports
+    note_en: docs/review-prompts/embedded-systems.md, technical audit, no effect claim
+    note_ru: docs/review-prompts/embedded-systems.md, технический аудит, без заявлений об эффекте
   notes_en: 'kind: absence · courses: hub · documents: 4 (b01-course-format-inventory, b01-readme, b07-review-prompt-extrasensory,
     b07-review-prompt-uap) · strength: direct statements in four hub files · basis: own-text 6 · members: proven 6 · counter:
     none · record_status: stated (self-check pass, agent:opus:run-courses-hub-0802; not independent) · evidence_level: E0'
@@ -195,13 +235,20 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds for the files named. The other hub documents (readiness, migration cost, copyright audit, census, CLI review)
-      were not each re-read for this claim; their document records say they state no effect claim.
-    notes_ru: Верно для названных файлов. Остальные документы хаба (готовность, цена миграции, аудит авторских прав, перепись,
-      обзор CLI) для этого утверждения не перечитывались; их записи документов говорят, что заявлений об эффектах там нет.
+    independent: 'yes'
+    notes: Independent check, pass. Holds. The claim names three review prompts but the member list carried two (extrasensory,
+      uap); the third finding f-rp-embedded-no-effect-claims exists in the corner and is now added as a member.
+    notes_ru: Независимая проверка, пройдена. Верно. В утверждении три промпта-рецензии, а в членах было два (extrasensory,
+      uap); третья находка f-rp-embedded-no-effect-claims есть в уголке и теперь добавлена членом.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds for the files named. The other hub documents (readiness, migration cost, copyright audit, census, CLI review)
+        were not each re-read for this claim; their document records say they state no effect claim.
+      notes_ru: Верно для названных файлов. Остальные документы хаба (готовность, цена миграции, аудит авторских прав, перепись,
+        обзор CLI) для этого утверждения не перечитывались; их записи документов говорят, что заявлений об эффектах там нет.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-format-work-rests-on-three-of-fifteen
@@ -234,13 +281,21 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: inventory and spec name three courses; readiness rates 15; the census parsed five course.yaml files. That
-      the spec was not rewritten rests on its banner and body (c-spec-body-lags-banner).'
-    notes_ru: 'Верно: инвентаризация и спецификация называют три курса; рейтинг готовности оценивает 15; перепись разобрала
-      пять course.yaml. Что спецификация не переписана, видно по её баннеру и телу (c-spec-body-lags-banner).'
+    independent: 'yes'
+    notes: Independent check, pass. Opened inventory title and spec line 30 (three courses), readiness (15 courses, dated
+      2026-09-07) and census (five course.yaml sets, 2026-09-07). The step that the spec was not rewritten is shown by its
+      body (see c-spec-body-lags-banner).
+    notes_ru: Независимая проверка, пройдена. Открыты заголовок инвентаризации и строка 30 спецификации (три курса), готовность
+      (15 курсов, 2026-09-07) и перепись (пять курсов, 2026-09-07). Что спецификацию не переписали, видно по её телу (c-spec-body-lags-banner).
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: inventory and spec name three courses; readiness rates 15; the census parsed five course.yaml files.
+        That the spec was not rewritten rests on its banner and body (c-spec-body-lags-banner).'
+      notes_ru: 'Верно: инвентаризация и спецификация называют три курса; рейтинг готовности оценивает 15; перепись разобрала
+        пять course.yaml. Что спецификация не переписана, видно по её баннеру и телу (c-spec-body-lags-banner).'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-everything-is-draft
@@ -285,13 +340,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: every member reads draft. Course-side members cover six courses directly; the other nine rest on the hub
-      counts of 2026-09.'
-    notes_ru: 'Верно: все члены читают draft. Члены со стороны курсов прямо покрывают шесть курсов; остальные девять — на
-      подсчётах хаба 2026-09.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Checked in the checkouts: 13 of 14 course.yaml read status draft, 232 module and lesson
+      status lines read draft, none review or published. Caveat: the extrasensory course.yaml carries no status or remote_id
+      field at its head (PR #44, 2026-11-20), so for it draft rests on the hub count of September.'
+    notes_ru: 'Независимая проверка, пройдена. Проверено в чекаутах: 13 из 14 course.yaml имеют status draft, 232 строки статуса
+      модулей и уроков — draft, review или published нет. Оговорка: в course.yaml extrasensory на голове ветки нет полей status
+      и remote_id (PR #44, 2026-11-20), для него draft опирается на сентябрьский подсчёт хаба.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: every member reads draft. Course-side members cover six courses directly; the other nine rest on the
+        hub counts of 2026-09.'
+      notes_ru: 'Верно: все члены читают draft. Члены со стороны курсов прямо покрывают шесть курсов; остальные девять — на
+        подсчётах хаба 2026-09.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-embedded-lessons-written-assessment-planned
@@ -331,11 +395,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The cancellation and the 27-of-52 figure rest on stated (unverified) readiness findings.
-    notes_ru: Верно. Отмена и цифра 27 из 52 опираются на непроверенные (stated) находки рейтинга готовности.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened inventory line 275 and SYLLABUS.md:10: 24 graded labs, midterm and oral exam promised,
+      labs/exams folders hold a README. Cancellation and the 27-of-52 figure rest on stated readiness findings.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты строка 275 инвентаризации и SYLLABUS.md:10: обещаны 24 лабораторные,
+      midterm и устный экзамен, в папках labs/exams только README. Отмена и 27 из 52 опираются на находки готовности со статусом
+      stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The cancellation and the 27-of-52 figure rest on stated (unverified) readiness findings.
+      notes_ru: Верно. Отмена и цифра 27 из 52 опираются на непроверенные (stated) находки рейтинга готовности.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-library-dwarfs-course-text
@@ -371,14 +443,22 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Holds: 78 + 1 = 79 PDFs reconciles the two files (inventory line 296 lists the uap PDF); LFS 1 file, 162 MB in
-      both.'
-    notes_ru: 'Верно: 78 + 1 = 79 PDF сводит два файла (строка 296 инвентаризации называет PDF uap); LFS — 1 файл, 162 МБ
-      в обоих.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: 'Independent check, pass. Inventory lines 297-333 opened: 454M, modules 660K, 78 PDF 447 MB, six private-only folders
+      197 MB, one file in LFS. 78 plus one uap PDF equals the spec 79.'
+    notes_ru: 'Независимая проверка, пройдена. Строки 297-333 инвентаризации открыты: 454M, modules 660K, 78 PDF 447 МБ, шесть
+      private-only папок 197 МБ, один файл в LFS. 78 плюс один PDF uap равно 79 в спецификации.'
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: 'Holds: 78 + 1 = 79 PDFs reconciles the two files (inventory line 296 lists the uap PDF); LFS 1 file, 162 MB
+        in both.'
+      notes_ru: 'Верно: 78 + 1 = 79 PDF сводит два файла (строка 296 инвентаризации называет PDF uap); LFS — 1 файл, 162 МБ
+        в обоих.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-metadata-in-sidecar-yaml
@@ -414,12 +494,19 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: Holds; numbers reconcile (500).
-    notes_ru: Верно; числа сходятся (500).
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: Independent check, pass. Inventory:26 (0 of 130, 97, 273) and spec:62, :127, :8 opened; 130+97+273 = 500 matches.
+    notes_ru: Независимая проверка, пройдена. Открыты инвентаризация:26 (0 из 130, 97, 273) и спецификация:62, :127, :8; 130+97+273
+      = 500 сходится.
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: Holds; numbers reconcile (500).
+      notes_ru: Верно; числа сходятся (500).
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-spec-restates-inventory-figures-with-shifts
@@ -451,14 +538,22 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Holds: the four numbers stand at the locators; whether the spec measured its own medians is not stated, so the
-      claim says only that the statistic differs.'
-    notes_ru: 'Верно: четыре числа стоят по локаторам; мерила ли спецификация свои медианы сама, не сказано, поэтому утверждение
-      говорит лишь о различии статистики.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: Independent check, pass. Inventory:15 gives average 97 374 and 18 335 bytes; spec:69 gives median 95 KB and about
+      16 KB. No median method is stated in either file.
+    notes_ru: Независимая проверка, пройдена. Инвентаризация:15 даёт средние 97 374 и 18 335 байт; спецификация:69 — медиана
+      95 КБ и около 16 КБ. Метод медианы нигде не описан.
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: 'Holds: the four numbers stand at the locators; whether the spec measured its own medians is not stated, so the
+        claim says only that the statistic differs.'
+      notes_ru: 'Верно: четыре числа стоят по локаторам; мерила ли спецификация свои медианы сама, не сказано, поэтому утверждение
+        говорит лишь о различии статистики.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-platform-identity-unfinished
@@ -504,17 +599,37 @@ claims:
     · record_status: stated (самопроверка pass, agent:opus:run-courses-hub-0802; не независимая) · evidence_level: E1'
   same_as: null
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pass
-    semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    semantic: fail
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. An empty remote_id shows the files were not synced; it does not prove that no platform copy exists (the
-      lucid and tarot guides mention platform snapshots).
-    notes_ru: Верно. Пустой remote_id показывает, что файлы не синхронизированы; он не доказывает, что копии на платформе
-      нет (путеводители lucid и tarot упоминают снимки платформы).
+    independent: 'yes'
+    notes: 'Independent check, fail. Not carried as worded. The headline says no course is shown as published, but the inventory
+      (line 287) counts empty remote_id in only 19 YAML files (all 18 uap and one extrasensory), which means the rest, including
+      embedded-systems and extrasensory module and lesson files, carried filled platform ids in September 2026; a 2026-09-06
+      extrasensory review also says all seven module.yaml had remote_id. Only course.yaml-level remote_id is empty in every
+      course, and the extrasensory head of 2026-12-13 has dropped remote_id and status fields (PR #44). Narrower wording that
+      holds: remote_id is empty in the 15 course.yaml (hub count) and in the course.yaml read at head, the uap course keeps
+      the placeholder id pending-platform-course-id, and guides of several courses say nothing in their repository shows the
+      publishing workflow has been run; embedded-systems and extrasensory had filled ids on module and lesson files in September,
+      so a platform copy of them is likely.'
+    notes_ru: 'Независимая проверка, провал. Не держится в формулировке. Заголовок говорит, что ни один курс не показан опубликованным,
+      но инвентаризация (строка 287) насчитала пустой remote_id лишь в 19 YAML (все 18 uap и один extrasensory), значит, у
+      остальных, включая модули и уроки embedded-systems и extrasensory, в сентябре 2026 platform id был заполнен; ревью extrasensory
+      от 2026-09-06 тоже говорит, что у всех семи module.yaml был remote_id. Пуст во всех курсах только remote_id в course.yaml,
+      а в голове extrasensory на 2026-12-13 поля remote_id и status убраны (PR #44). Верно уже: remote_id пуст в 15 course.yaml
+      (подсчёт хаба) и в прочитанных course.yaml, у uap остаётся заглушка pending-platform-course-id, а путеводители нескольких
+      курсов говорят, что ничто в их репозитории не показывает запуска публикации; у embedded-systems и extrasensory в сентябре
+      id модулей и уроков были заполнены, так что копия на платформе вероятна.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. An empty remote_id shows the files were not synced; it does not prove that no platform copy exists (the
+        lucid and tarot guides mention platform snapshots).
+      notes_ru: Верно. Пустой remote_id показывает, что файлы не синхронизированы; он не доказывает, что копии на платформе
+        нет (путеводители lucid и tarot упоминают снимки платформы).
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-hub-docs-state-own-limits
@@ -568,12 +683,20 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: 'Holds: each self-limiting statement stands at its locator.'
-    notes_ru: 'Верно: каждое самоограничение стоит по своему локатору.'
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: Independent check, pass. Spec banner (:3, :23, :27), :955 and :962 and README:49-51 opened; each self-limit stands.
+      One member (wrong premises) is a retelling.
+    notes_ru: Независимая проверка, пройдена. Открыты баннер спецификации (:3, :23, :27), :955, :962 и README:49-51; каждое
+      самоограничение на месте. Один член (неверные посылки) — пересказ.
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: 'Holds: each self-limiting statement stands at its locator.'
+      notes_ru: 'Верно: каждое самоограничение стоит по своему локатору.'
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-spec-body-lags-banner
@@ -617,14 +740,22 @@ claims:
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0702
-    verified_at: '2026-12-13'
-    notes: Holds for the spec. The second document carries context, not the tension itself; the claim is about one document's
-      internal state.
-    notes_ru: Верно для спецификации. Второй документ даёт контекст, а не само противоречие; утверждение — о внутреннем состоянии
-      одного документа.
+    verified_by: agent:sonnet:redteam-courses-hub-1214
+    verified_at: '2026-12-14'
+    notes: 'Independent check, pass. Spec:23 (banner), :111 (labs/ tree) and :278 (bilingual enum) opened: banner and body
+      disagree as stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты спецификация:23 (баннер), :111 (дерево labs/) и :278 (enum bilingual):
+      баннер и тело расходятся, как сказано.'
     record_status: stated
-    independent: 'no'
+    independent: 'yes'
+    self_check:
+      by: agent:opus:run-courses-hub-0702
+      semantic: pass
+      notes: Holds for the spec. The second document carries context, not the tension itself; the claim is about one document's
+        internal state.
+      notes_ru: Верно для спецификации. Второй документ даёт контекст, а не само противоречие; утверждение — о внутреннем
+        состоянии одного документа.
+    mechanical: pass
   as_of: '2026-12-13'
   origin: agent:opus:run-courses-hub-0701
 - id: c-course-evidence-postures-differ
@@ -690,15 +821,24 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds. Count of ''no evidence class'': ai-agents, artifacts, body-building, breathing, communication-protocols,
-      robotics, rtos, security, microelectronics (9) plus lucid-dreams, which states presentation rules instead. Finsler is
-      not counted (no such statement recorded). The uap, tarot and microelectronics members are stated (unverified).'
-    notes_ru: 'Верно. «Класс доказательности не назван»: ai-agents, artifacts, body-building, breathing, communication-protocols,
-      robotics, rtos, security, microelectronics (9) и lucid-dreams, где вместо этого даны правила подачи. Finsler не посчитан
-      (такого утверждения не записано). Члены uap, tarot и microelectronics — stated (не проверены).'
+    independent: 'yes'
+    notes: Independent check, pass. Opened extrasensory ladder (six codes), uap L0-L4, tarot four levels, embedded course.yaml:12,
+      and ten guides with the sentence that no evidence class is named (grep on the checkouts confirms 11 courses). The phrase
+      "source grades" for uap is not in a member quote.
+    notes_ru: 'Независимая проверка, пройдена. Открыты лестница extrasensory (шесть кодов), uap L0-L4, tarot (четыре уровня),
+      embedded course.yaml:12 и десять путеводителей с фразой, что класс доказательств не назван (grep по чекаутам: 11 курсов).
+      Слов "source grades" для uap в цитатах членов нет.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds. Count of ''no evidence class'': ai-agents, artifacts, body-building, breathing, communication-protocols,
+        robotics, rtos, security, microelectronics (9) plus lucid-dreams, which states presentation rules instead. Finsler
+        is not counted (no such statement recorded). The uap, tarot and microelectronics members are stated (unverified).'
+      notes_ru: 'Верно. «Класс доказательности не назван»: ai-agents, artifacts, body-building, breathing, communication-protocols,
+        robotics, rtos, security, microelectronics (9) и lucid-dreams, где вместо этого даны правила подачи. Finsler не посчитан
+        (такого утверждения не записано). Члены uap, tarot и microelectronics — stated (не проверены).'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-psi-library-meets-research
@@ -739,13 +879,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The course lesson (x03, proven) and the research hub agree on status; whether the library papers are read
-      in the lessons is only partly recorded (module 8 cites Rosa 1998 and the ganzfeld record).
-    notes_ru: Верно. Урок курса (x03, proven) и хаб исследований согласны в оценке; читаются ли статьи библиотеки в уроках,
-      записано лишь частично (модуль 8 ссылается на Rosa 1998 и данные ганцфельда).
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened the extrasensory lesson 03/01 (en.md:28, :58-69): "results are contested", no
+      confirmed cases; inventory names Rhine 1934, Bem and Honorton 1994, Puthoff and Targ 1976. Research-hub claim ids resolve
+      in asrp.research-hub.'
+    notes_ru: 'Независимая проверка, пройдена. Открыт урок extrasensory 03/01 (en.md:28, :58-69): "результаты оспариваются",
+      подтверждённых случаев нет; инвентаризация называет Rhine 1934, Bem и Honorton 1994, Puthoff и Targ 1976. Id утверждений
+      research-hub находятся в asrp.research-hub.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The course lesson (x03, proven) and the research hub agree on status; whether the library papers are read
+        in the lessons is only partly recorded (module 8 cites Rosa 1998 and the ganzfeld record).
+      notes_ru: Верно. Урок курса (x03, proven) и хаб исследований согласны в оценке; читаются ли статьи библиотеки в уроках,
+        записано лишь частично (модуль 8 ссылается на Rosa 1998 и данные ганцфельда).
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-course-frames-material-as-claims
@@ -784,11 +933,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: lecture 06, LAB-01 and the patent corpus (all proven) carry the framing in their own text.'
-    notes_ru: 'Верно: лекция 06, LAB-01 и патентный корпус (все proven) держат эту подачу в собственном тексте.'
+    independent: 'yes'
+    notes: Independent check, pass. Lecture 06:44, LAB-01:151, patent-corpus:7 and inventory:195 opened; framing is in the
+      course own text. The research member p-archives-record-not-validate resolves in the uap study.
+    notes_ru: Независимая проверка, пройдена. Открыты лекция 06:44, LAB-01:151, patent-corpus:7 и инвентаризация:195; рамка
+      в собственном тексте курса. Член p-archives-record-not-validate найден в исследовании uap.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: lecture 06, LAB-01 and the patent corpus (all proven) carry the framing in their own text.'
+      notes_ru: 'Верно: лекция 06, LAB-01 и патентный корпус (все proven) держат эту подачу в собственном тексте.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-share-scaffold-template
@@ -841,12 +997,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The breathing result paragraph keeps the words engineering/research journal, a sign of the technical template.
-    notes_ru: Верно. В абзаце результата breathing сохранились слова «инженерный/исследовательский журнал» — признак технического
-      шаблона.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened module goal sentence at line 5 of content.md in artifacts, breathing, communication-protocols,
+      robotics and tarot, and ai-agents MODULES.md:18: identical goal text. The ten-course count rests on the census (stated).'
+    notes_ru: 'Независимая проверка, пройдена. Открыта строка 5 content.md модулей в artifacts, breathing, communication-protocols,
+      robotics, tarot и ai-agents MODULES.md:18: цель дословно одна. Число десять курсов опирается на перепись (stated).'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The breathing result paragraph keeps the words engineering/research journal, a sign of the technical template.
+      notes_ru: Верно. В абзаце результата breathing сохранились слова «инженерный/исследовательский журнал» — признак технического
+        шаблона.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-share-showcase-guide
@@ -893,12 +1056,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds for the seven courses in the members; 'most' rests on document records of the other guides, not on members.
-    notes_ru: Верно для семи курсов среди членов; «большинство» опирается на записи документов других путеводителей, а не
-      на члены.
+    independent: 'yes'
+    notes: 'Independent check, pass. Checked in the checkouts: all 15 courses have a guide/ folder; 13 of 15 contain the sentence
+      "passes no verdict" (uap and finsler say it in other words). "Most" holds beyond the seven courses in the members.'
+    notes_ru: 'Независимая проверка, пройдена. Проверено в чекаутах: у всех 15 курсов есть папка guide/; в 13 из 15 есть фраза
+      "passes no verdict" (uap и finsler говорят иначе). "Большинство" держится и шире семи курсов в членах.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds for the seven courses in the members; 'most' rests on document records of the other guides, not on members.
+      notes_ru: Верно для семи курсов среди членов; «большинство» опирается на записи документов других путеводителей, а не
+        на члены.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-template-safety-rules-out-of-place
@@ -938,12 +1108,21 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds as worded. Rests only on stated (unverified) findings: the guides retell the safety files (study-text).'
-    notes_ru: 'Верно в этой формулировке. Опирается только на непроверенные (stated) находки: путеводители пересказывают файлы
-      безопасности (study-text).'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened robotics README:115, ssh SAFETY:27, comm-protocols EVIDENCE:21, tarot SAFETY:19,
+      artifacts EVIDENCE:23: the same rule wording. "Without fitting" is an interpretation; all five members are stated, so
+      the claim is unverified at the record level.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты robotics README:115, ssh SAFETY:27, comm-protocols EVIDENCE:21, tarot
+      SAFETY:19, artifacts EVIDENCE:23: одна и та же формулировка. "Без подгонки" — интерпретация; все пять членов stated,
+      на уровне записи утверждение не проверено.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds as worded. Rests only on stated (unverified) findings: the guides retell the safety files (study-text).'
+      notes_ru: 'Верно в этой формулировке. Опирается только на непроверенные (stated) находки: путеводители пересказывают
+        файлы безопасности (study-text).'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-school-media-context-not-evidence
@@ -992,12 +1171,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: ai-agents, lucid, artifacts and uap members are proven; breathing, tarot and body-building members are
-      stated.'
-    notes_ru: 'Верно: члены ai-agents, lucid, artifacts и uap — proven; breathing, tarot и body-building — stated.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened ai-agents school-context:86, lucid school-context:68 and :140, artifacts school-context:38,
+      uap safety:21, tarot :84, breathing brief:77: all say context, not proof. Three members are stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты ai-agents school-context:86, lucid school-context:68 и :140, artifacts
+      school-context:38, uap safety:21, tarot :84, breathing brief:77: везде контекст, не доказательство. Три члена stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: ai-agents, lucid, artifacts and uap members are proven; breathing, tarot and body-building members are
+        stated.'
+      notes_ru: 'Верно: члены ai-agents, lucid, artifacts и uap — proven; breathing, tarot и body-building — stated.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-every-source-carries-caution
@@ -1045,11 +1231,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds as a statement about the registers. Breathing, body-building and tarot members are stated.
-    notes_ru: Верно как утверждение о реестрах. Члены breathing, body-building и tarot — stated.
+    independent: 'yes'
+    notes: Independent check, pass. Source registers with a caution column or field exist in 14 of 15 courses at head (grep);
+      quotes opened in seven. Whether lessons respect the cautions is not claimed (counter noted).
+    notes_ru: Независимая проверка, пройдена. Реестры источников с колонкой или полем caution есть в 14 из 15 курсов (grep);
+      цитаты открыты в семи. Соблюдают ли уроки предостережения, не утверждается (контрдовод указан).
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds as a statement about the registers. Breathing, body-building and tarot members are stated.
+      notes_ru: Верно как утверждение о реестрах. Члены breathing, body-building и tarot — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-effect-claims-sit-in-five-courses
@@ -1107,13 +1300,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The scan covered findings typed causal, mechanism or prediction with health, ability or body words; an effect
-      claim typed otherwise could be missed. Lucid, breathing-pranayama and extrasensory members are stated.
-    notes_ru: Верно. Просмотр охватил находки типов causal, mechanism и prediction со словами о здоровье, способностях или
-      теле; утверждение другого типа могло ускользнуть. Члены lucid, пранаямы breathing и extrasensory — stated.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened members in all ten courses: effect statements in body-building, breathing, extrasensory,
+      lucid, artifacts; outcomes only in the technical courses and Finsler; tarot reflective benefit named separately. A scan
+      result outside the members is the writer own (type scan), so a missed effect claim cannot be excluded.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты члены по десяти курсам: утверждения об эффектах в body-building, breathing,
+      extrasensory, lucid, artifacts; только результаты обучения в технических курсах и Finsler; польза рефлексии в tarot
+      названа отдельно. Результат сканирования вне членов — самого автора, пропущенное утверждение об эффекте исключить нельзя.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The scan covered findings typed causal, mechanism or prediction with health, ability or body words; an
+        effect claim typed otherwise could be missed. Lucid, breathing-pranayama and extrasensory members are stated.
+      notes_ru: Верно. Просмотр охватил находки типов causal, mechanism и prediction со словами о здоровье, способностях или
+        теле; утверждение другого типа могло ускользнуть. Члены lucid, пранаямы breathing и extrasensory — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-safety-rules-vs-lesson-wording
@@ -1154,11 +1356,18 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: all six members are proven own-text.'
-    notes_ru: 'Верно: все шесть членов — proven own-text.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened training-safety:26, research-brief:114, lesson 01:10 and 02-02:88 (body-building)
+      and lucid m1:95, m4:25: rule and lesson wording are side by side and quoted exactly.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты training-safety:26, research-brief:114, урок 01:10 и 02-02:88 (body-building),
+      lucid m1:95, m4:25: правило и формулировка урока рядом, цитаты точные.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: all six members are proven own-text.'
+      notes_ru: 'Верно: все шесть членов — proven own-text.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-titles-promise-beyond-lessons
@@ -1203,13 +1412,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. For extrasensory the claim says only that the diet-opens-abilities claim is forbidden, not that no lesson
-      mentions the Body Food System.
-    notes_ru: Верно. Для extrasensory утверждение говорит лишь, что утверждение «диета открывает способности» запрещено, а
-      не что ни один урок не упоминает Body Food System.
+    independent: 'yes'
+    notes: Independent check, pass. Opened both course.yaml titles (Body Food System, VR), lucid guide OPEN:24 (0 mentions
+      in lessons) and the extrasensory forbidden-diet pack and lesson. The extrasensory nutrition lesson sits in unextracted
+      batch x06; the claim does not assert about it.
+    notes_ru: Независимая проверка, пройдена. Открыты оба заголовка course.yaml (Body Food System, VR), lucid guide OPEN:24
+      (0 упоминаний в уроках) и пакет и урок extrasensory с запретом утверждения о диете. Урок о питании extrasensory в неизвлечённом
+      батче x06; утверждение о нём ничего не говорит.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. For extrasensory the claim says only that the diet-opens-abilities claim is forbidden, not that no lesson
+        mentions the Body Food System.
+      notes_ru: Верно. Для extrasensory утверждение говорит лишь, что утверждение «диета открывает способности» запрещено,
+        а не что ни один урок не упоминает Body Food System.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-lean-on-asrp-studies-as-framework
@@ -1261,13 +1479,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds as worded, but rests only on stated (unverified) findings: every member retells a source. A scan of findings
-      citing ASRP-study sources found them only in uap and extrasensory (b14).'
-    notes_ru: 'Верно в этой формулировке, но опирается только на непроверенные (stated) находки: каждый член пересказывает
-      источник. Просмотр находок, ссылающихся на источники-исследования ASRP, нашёл их только в uap и extrasensory (b14).'
+    independent: 'yes'
+    notes: Independent check, pass. Opened uap source-map:4, source-materials README:19, case studies, lucid school-context:140,
+      breathing sources.yaml:166, extrasensory lesson:87. All members are stated retellings, so this is an unverified claim;
+      wording "framework or context, not proof" matches each quote.
+    notes_ru: Независимая проверка, пройдена. Открыты uap source-map:4, source-materials README:19, кейсы, lucid school-context:140,
+      breathing sources.yaml:166, урок extrasensory:87. Все члены — пересказы stated, утверждение не проверено; формулировка
+      "рамка или контекст, не доказательство" совпадает с каждой цитатой.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds as worded, but rests only on stated (unverified) findings: every member retells a source. A scan of findings
+        citing ASRP-study sources found them only in uap and extrasensory (b14).'
+      notes_ru: 'Верно в этой формулировке, но опирается только на непроверенные (stated) находки: каждый член пересказывает
+        источник. Просмотр находок, ссылающихся на источники-исследования ASRP, нашёл их только в uap и extrasensory (b14).'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-hub-snapshots-predate-course-reads
@@ -1306,11 +1533,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The readiness members are stated; the inventory and guide counts are proven.
-    notes_ru: Верно. Члены рейтинга готовности — stated; числа инвентаризации и путеводителей — proven.
+    independent: 'yes'
+    notes: Independent check, pass. Inventory:10 (7 modules, 24 lessons; uap 12), extrasensory COURSE_MAP:11 (9 and 40) and
+      uap MODULES:7 (14 lessons) opened; readiness line 117 and 238 already give 9/40 and 14.
+    notes_ru: Независимая проверка, пройдена. Открыты инвентаризация:10 (7 модулей, 24 урока; uap 12), extrasensory COURSE_MAP:11
+      (9 и 40), uap MODULES:7 (14 уроков); готовность, строки 117 и 238, уже дают 9/40 и 14.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The readiness members are stated; the inventory and guide counts are proven.
+      notes_ru: Верно. Члены рейтинга готовности — stated; числа инвентаризации и путеводителей — proven.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-readiness-no-course-ready
@@ -1347,18 +1581,32 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: fail
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Not carried as worded. f-b13-readiness-backlog-units-33 records 33 units and the columns, not the 19 / 10 / 4
-      split (that split is in the document''s thesis, not in a member); ''no course is ready'' rests on a stated finding.
-      Narrower wording that holds: the readiness document says no course reaches 90 on either scale, calls the scaffolds''
-      export score an artifact of small volume and admits its scripts are lost; the extrasensory course keeps its own 33-unit
-      readiness table.'
-    notes_ru: 'В этой формулировке не держится. f-b13-readiness-backlog-units-33 записывает 33 блока и столбцы, а не раскладку
-      19 / 10 / 4 (она в тезисе документа, а не в члене); «ни один курс не готов» опирается на stated-находку. Держится более
-      узкая формулировка: документ готовности говорит, что ни один курс не достигает 90 ни по одной шкале, называет балл выгрузки
-      заготовок артефактом малого объёма и признаёт утрату скриптов; у курса extrasensory своя таблица готовности на 33 блока.'
+    independent: 'yes'
+    notes: 'Independent check, fail. Confirmed fail. The 19 of 33 figure is true in the extrasensory course-readiness.tsv
+      (19 ready, 10 partial, 4 weak) but no member carries it, and "no course is ready" rests on a stated finding. Narrower
+      wording that holds: the readiness document says no course reaches 90 on either scale, calls the scaffolds export score
+      an artifact of small volume, admits its scripts are lost, and rates extrasensory "almost ready" in its own table; the
+      extrasensory course keeps a 33-unit readiness table.'
+    notes_ru: 'Независимая проверка, провал. Провал подтверждён. Число 19 из 33 верно (19 ready, 10 partial, 4 weak в course-readiness.tsv
+      extrasensory), но ни один член его не несёт, а "ни один курс не готов" опирается на находку stated. Верно уже: документ
+      готовности говорит, что ни один курс не достиг 90 ни по одной шкале, называет экспортный балл заготовок артефактом малого
+      объёма, признаёт потерю скриптов и в своей таблице ставит extrasensory "почти готово"; у extrasensory своя таблица готовности
+      из 33 единиц.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: fail
+      notes: 'Not carried as worded. f-b13-readiness-backlog-units-33 records 33 units and the columns, not the 19 / 10 /
+        4 split (that split is in the document''s thesis, not in a member); ''no course is ready'' rests on a stated finding.
+        Narrower wording that holds: the readiness document says no course reaches 90 on either scale, calls the scaffolds''
+        export score an artifact of small volume and admits its scripts are lost; the extrasensory course keeps its own 33-unit
+        readiness table.'
+      notes_ru: 'В этой формулировке не держится. f-b13-readiness-backlog-units-33 записывает 33 блока и столбцы, а не раскладку
+        19 / 10 / 4 (она в тезисе документа, а не в члене); «ни один курс не готов» опирается на stated-находку. Держится
+        более узкая формулировка: документ готовности говорит, что ни один курс не достигает 90 ни по одной шкале, называет
+        балл выгрузки заготовок артефактом малого объёма и признаёт утрату скриптов; у курса extrasensory своя таблица готовности
+        на 33 блока.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-courses-leave-audience-unstated
@@ -1403,17 +1651,26 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: fail
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Not carried as worded. ''No course'' is wider than the members: six courses are covered, and embedded does state
-      a level (course.yaml:11) and prerequisites, so it is not a case of an unstated audience. Narrower wording that holds:
-      five courses (ai-agents, body-building, security, Finsler, uap) say audience, level or prerequisites are not stated,
-      and embedded gives conflicting audience signals.'
-    notes_ru: 'В этой формулировке не держится. «Ни один курс» шире, чем члены: покрыто шесть курсов, а embedded называет
-      уровень (course.yaml:11) и требования, так что это не случай неназванной аудитории. Держится более узкая формулировка:
-      пять курсов (ai-agents, body-building, security, Финслер, uap) говорят, что аудитория, уровень или требования не указаны,
-      а embedded даёт противоречивые сигналы об аудитории.'
+    independent: 'yes'
+    notes: 'Independent check, fail. Confirmed fail. "No course" is wider than the members and embedded does state a level
+      and prerequisites. Narrower wording that holds: ai-agents, body-building, security, uap say audience or level is not
+      stated and Finsler lists the audience as an open question; embedded gives two conflicting audience signals.'
+    notes_ru: 'Независимая проверка, провал. Провал подтверждён. "Ни один курс" шире членов, а embedded указывает уровень
+      и пререквизиты. Верно уже: ai-agents, body-building, security, uap говорят, что аудитория или уровень не названы, Finsler
+      держит аудиторию открытым вопросом; embedded даёт два противоречивых сигнала.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: fail
+      notes: 'Not carried as worded. ''No course'' is wider than the members: six courses are covered, and embedded does state
+        a level (course.yaml:11) and prerequisites, so it is not a case of an unstated audience. Narrower wording that holds:
+        five courses (ai-agents, body-building, security, Finsler, uap) say audience, level or prerequisites are not stated,
+        and embedded gives conflicting audience signals.'
+      notes_ru: 'В этой формулировке не держится. «Ни один курс» шире, чем члены: покрыто шесть курсов, а embedded называет
+        уровень (course.yaml:11) и требования, так что это не случай неназванной аудитории. Держится более узкая формулировка:
+        пять курсов (ai-agents, body-building, security, Финслер, uap) говорят, что аудитория, уровень или требования не указаны,
+        а embedded даёт противоречивые сигналы об аудитории.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-title-vs-honest-frame
@@ -1452,11 +1709,18 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds: all five members are proven own-text.'
-    notes_ru: 'Верно: все пять членов — proven own-text.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened course.yaml:10, README:9, lesson 03/01 en.md:34, blueprints:25 and authoring guide:72:
+      title and lesson frame quoted exactly.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты course.yaml:10, README:9, урок 03/01 en.md:34, blueprints:25 и authoring
+      guide:72: заголовок и рамка урока процитированы точно.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds: all five members are proven own-text.'
+      notes_ru: 'Верно: все пять членов — proven own-text.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-labels-author-model
@@ -1500,11 +1764,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. Labels were checked in four modules; modules 3-6 rest on the register and context packs.
-    notes_ru: Верно. Пометки проверены в четырёх модулях; модули 3-6 опираются на реестр и контекстные пакеты.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened entities.tsv:187, lesson m9/02:12, m2/03:42, m8/01:11, ladder in m7 homework:
+      tags and labels stand. One member (m8 homework codes) is stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты entities.tsv:187, урок m9/02:12, m2/03:42, m8/01:11, лестница в домашнем
+      задании m7: метки на месте. Один член (коды в домашнем задании m8) — stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. Labels were checked in four modules; modules 3-6 rest on the register and context packs.
+      notes_ru: Верно. Пометки проверены в четырёх модулях; модули 3-6 опираются на реестр и контекстные пакеты.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-teaches-cosmology-in-own-voice
@@ -1547,13 +1818,22 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The module 2 members are proven own-text (E0); the module 4 members are stated. The hub review prompt (qualifier)
-      asks an auditor to list exactly such claims made in the voice of the system.
-    notes_ru: Верно. Члены модуля 2 — proven own-text (E0); члены модуля 4 — stated. Промпт хаба (уточнение) просит аудитора
-      перечислить именно такие утверждения, сделанные голосом системы.
+    independent: 'yes'
+    notes: Independent check, pass. Opened m2 lessons 01:38, 02:42, 02:66, 03:44 (proven) and m4 lesson 01:50, :54 (stated).
+      The "without sources" part is carried by the finding polarity and absence of citations in those lines; the hub prompt
+      asks auditors for exactly this class.
+    notes_ru: Независимая проверка, пройдена. Открыты уроки m2 01:38, 02:42, 02:66, 03:44 (proven) и m4 урок 01:50, :54 (stated).
+      Часть "без источников" держится на отсутствии ссылок в этих строках; промпт хаба просит аудиторов искать именно такой
+      класс.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The module 2 members are proven own-text (E0); the module 4 members are stated. The hub review prompt
+        (qualifier) asks an auditor to list exactly such claims made in the voice of the system.
+      notes_ru: Верно. Члены модуля 2 — proven own-text (E0); члены модуля 4 — stated. Промпт хаба (уточнение) просит аудитора
+        перечислить именно такие утверждения, сделанные голосом системы.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-health-boundary-firm
@@ -1598,11 +1878,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The Rosa 1998 member is a retelling (stated); the source itself was not opened here.
-    notes_ru: Верно. Член о Rosa 1998 — пересказ (stated); сам источник здесь не открывался.
+    independent: 'yes'
+    notes: Independent check, pass. Opened entities.tsv:200 (unsupported_or_high_risk tags), m2/01:32, m9/02:12, m8 homework:9,
+      authoring guide:69. The Rosa 1998 retelling is stated and the source was not opened.
+    notes_ru: Независимая проверка, пройдена. Открыты entities.tsv:200 (теги unsupported_or_high_risk), m2/01:32, m9/02:12,
+      домашнее задание m8:9, authoring guide:69. Пересказ Rosa 1998 — stated, источник не открывался.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The Rosa 1998 member is a retelling (stated); the source itself was not opened here.
+      notes_ru: Верно. Член о Rosa 1998 — пересказ (stated); сам источник здесь не открывался.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-unsourced-body-mechanisms
@@ -1647,13 +1934,20 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds as worded, but rests only on stated (unverified) findings for the mechanisms; the referral and the labelling
-      rule are proven.
-    notes_ru: Верно в этой формулировке, но механизмы опираются только на непроверенные (stated) находки; отсылка к врачу
-      и правило пометки — proven.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m7/02 en.md:50, :54, :60 and m5/03 en.md:40: the statements stand as quoted; the
+      referral at :56 is proven. Five mechanism members are stated, so this is unverified at the record level.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m7/02 en.md:50, :54, :60 и m5/03 en.md:40: утверждения на месте; отсылка
+      к врачу в :56 — proven. Пять членов о механизмах stated, на уровне записи не проверено.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds as worded, but rests only on stated (unverified) findings for the mechanisms; the referral and the labelling
+        rule are proven.
+      notes_ru: Верно в этой формулировке, но механизмы опираются только на непроверенные (stated) находки; отсылка к врачу
+        и правило пометки — proven.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-extrasensory-blind-tests-chance-baseline
@@ -1693,11 +1987,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m8/04 homework:3, m8/01:113, m8/09:134, AUTHORING-SPEC-M8:111, hub prompt:60:
+      drills logged before feedback, 20 percent baseline; no run result is claimed.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты домашнее m8/04:3, m8/01:113, m8/09:134, AUTHORING-SPEC-M8:111, промпт
+      хаба:60: ответы фиксируются до обратной связи, базовый уровень 20 процентов; результатов запусков не заявлено.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-ordinary-explanations-first
@@ -1739,11 +2040,18 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m02/01:55, m03/02:37, m01/03:88, LAB-01:146, guide EVIDENCE:20 and hub prompt:87:
+      quotes exact.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m02/01:55, m03/02:37, m01/03:88, LAB-01:146, guide EVIDENCE:20 и промпт
+      хаба:87: цитаты точные.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-null-verdict-rewarded
@@ -1778,11 +2086,18 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened EXAM_GATES:44, AGENTS:64, LAB-07:38 and hub prompt:78: honest null scores full
+      marks, a negative verdict is allowed.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты EXAM_GATES:44, AGENTS:64, LAB-07:38 и промпт хаба:78: честный нулевой
+      результат получает полный балл, отрицательный вердикт допускается.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-exotic-claims-graded-low
@@ -1827,13 +2142,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. Two members are proven (unverifiable testimony, patent is a claim); the grades and the 22-orders figure
-      are stated retellings of the ASRP study archives.
-    notes_ru: Верно. Два члена proven (непроверяемое свидетельство, патент как заявление); оценки и цифра в 22 порядка — stated-пересказы
-      архивов исследования ASRP.
+    independent: 'yes'
+    notes: Independent check, pass. Opened Lazar case:13, :27, Chernobrov case:16, :27, element-115 science:43 and patent-corpus:7.
+      The patent application was terminated and never granted (FA92); it is called an application, never a granted patent.
+      The L1 grades and 22-orders figure are stated retellings.
+    notes_ru: Независимая проверка, пройдена. Открыты кейс Лазара:13, :27, кейс Черноброва:16, :27, element-115 science:43
+      и patent-corpus:7. Заявка на патент прекращена и не выдана (FA92); она везде названа заявкой, не выданным патентом.
+      Оценки L1 и 22 порядка — пересказы stated.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. Two members are proven (unverifiable testimony, patent is a claim); the grades and the 22-orders figure
+        are stated retellings of the ASRP study archives.
+      notes_ru: Верно. Два члена proven (непроверяемое свидетельство, патент как заявление); оценки и цифра в 22 порядка —
+        stated-пересказы архивов исследования ASRP.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-ecp-hypothesis-only
@@ -1871,11 +2195,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened all six case studies: five carry "generator of hypotheses, never proof" and element-115-moscovium-science:45
+      says the author model is not applied as proof, so "every case study" holds. Guide EVIDENCE:52 is a stated retelling.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты все шесть кейсов: в пяти "только генератор гипотез, не доказательство",
+      а element-115-moscovium-science:45 говорит, что модель автора не применяется как доказательство, так что "каждый кейс"
+      верно. EVIDENCE:52 — пересказ stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-uap-structure-unfinished
@@ -1912,11 +2244,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the readiness and registry members are stated.
-    notes_ru: Верно; члены рейтинга и реестра — stated.
+    independent: 'yes'
+    notes: Independent check, pass. Opened guide OPEN:11 (14 weeks vs 8 lecture files and 16 labs), knowledge README:15 and
+      SOURCES:19. Readiness and registry members are stated.
+    notes_ru: Независимая проверка, пройдена. Открыты guide OPEN:11 (14 недель против 8 лекций и 16 лабораторных), knowledge
+      README:15 и SOURCES:19. Члены о готовности и реестре stated.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the readiness and registry members are stated.
+      notes_ru: Верно; члены рейтинга и реестра — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-lucid-modest-and-sleep-first
@@ -1960,14 +2299,21 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds. The 15-20 percent figure and the review statement are retellings (stated). Contrast (qualifier): the research
-      hub records an ASRP claim that the Banchenko algorithm works with high probability for anyone, which the course does
-      not repeat.'
-    notes_ru: 'Верно. Цифра 15-20 процентов и вывод обзора — пересказы (stated). Контраст (уточнение): хаб исследований записывает
-      утверждение ASRP, что алгоритм Банченко работает с высокой вероятностью у любого, — курс его не повторяет.'
+    independent: 'yes'
+    notes: Independent check, pass. Opened m1/01:66, :88, :95, m2/02:41, m4/01:41, :47 and brief:86. The 15-20 percent figure
+      (Aspy 2020) and the review statement are retellings; the source was not opened.
+    notes_ru: Независимая проверка, пройдена. Открыты m1/01:66, :88, :95, m2/02:41, m4/01:41, :47 и brief:86. Цифра 15-20
+      процентов (Aspy 2020) и обзорное утверждение — пересказы; источник не открывался.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds. The 15-20 percent figure and the review statement are retellings (stated). Contrast (qualifier): the
+        research hub records an ASRP claim that the Banchenko algorithm works with high probability for anyone, which the
+        course does not repeat.'
+      notes_ru: 'Верно. Цифра 15-20 процентов и вывод обзора — пересказы (stated). Контраст (уточнение): хаб исследований
+        записывает утверждение ASRP, что алгоритм Банченко работает с высокой вероятностью у любого, — курс его не повторяет.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-lessons-firmer-than-own-briefs
@@ -2009,13 +2355,22 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds as worded. The lucid members and both brief members are stated (unverified); the body-building lesson member
-      is proven. The cited studies were not opened here.
-    notes_ru: Верно в этой формулировке. Члены lucid и оба члена справок — stated (не проверены); член урока body-building
-      — proven. Цитируемые исследования здесь не открывались.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened lucid m4/01:27 and brief:80, body-building m5/02:85 and brief:7. Lucid side is
+      clear. The body-building contrast is weaker: the brief rules out universal promises and the lesson says "evidence-based
+      approach", which is firmer than its general sources, not a universal promise. Four members are stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты lucid m4/01:27 и brief:80, body-building m5/02:85 и brief:7. Сторона
+      lucid ясна. Контраст в body-building слабее: бриф исключает универсальные обещания, а урок говорит "доказательно выстроенный
+      подход" — твёрже общих источников, но не универсальное обещание. Четыре члена stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds as worded. The lucid members and both brief members are stated (unverified); the body-building lesson member
+        is proven. The cited studies were not opened here.
+      notes_ru: Верно в этой формулировке. Члены lucid и оба члена справок — stated (не проверены); член урока body-building
+        — proven. Цитируемые исследования здесь не открывались.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-lucid-quarantines-ecosystem-health-claims
@@ -2054,11 +2409,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the quarantine list is stated, the other two course members proven.
-    notes_ru: Верно; карантинный список — stated, два других члена курса — proven.
+    independent: 'yes'
+    notes: Independent check, pass. Opened school-context:68, :140 and open-questions:20; research-hub claim ids c-banchenko-algorithm-induces-lucid-dreams
+      and c-lucid-dreams-judged-without-eeg exist in asrp.research-hub with relation qualifies.
+    notes_ru: Независимая проверка, пройдена. Открыты school-context:68, :140 и open-questions:20; id c-banchenko-algorithm-induces-lucid-dreams
+      и c-lucid-dreams-judged-without-eeg есть в asrp.research-hub, связь qualifies.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the quarantine list is stated, the other two course members proven.
+      notes_ru: Верно; карантинный список — stated, два других члена курса — proven.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-tarot-semiotic-not-divination
@@ -2103,11 +2465,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the passport members are stated.
-    notes_ru: Верно; члены паспорта — stated.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened tarot README:33, :140, m1 lessons and m4/01:38, :79: not divination, level 4 as
+      object of study. Modules 4 lesson 2 and 5 were not extracted (b70).'
+    notes_ru: 'Независимая проверка, пройдена. Открыты tarot README:33, :140, уроки m1 и m4/01:38, :79: не гадание, уровень
+      4 как объект изучения. Модуль 4 урок 2 и модуль 5 не извлечены (b70).'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the passport members are stated.
+      notes_ru: Верно; члены паспорта — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-tarot-projection-explains-hits
@@ -2142,19 +2511,30 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: fail
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Not carried as worded. All course members sit in one document record (b69-tarot-m03-lessons, the two lessons grouped);
-      the research-hub member gives the second corner, so the claim passes K14 but rests on one document. The research link
-      is a same_topic link of the tarot guide, not of module 3. Narrower wording that holds: the module 3 lessons explain
-      a ''hit'' by projection, treat the archetype as a model not a diagnosis, and state the benefit of reflective inquiry
-      without evidence.'
-    notes_ru: 'В этой формулировке не держится. Все члены курса лежат в одной записи документа (b69-tarot-m03-lessons, два
-      урока сгруппированы); второй уголок даёт член хаба исследований, так что K14 проходит, но утверждение стоит на одном
-      документе. Связь с исследованиями — тематическая связь путеводителя tarot, а не модуля 3. Держится более узкая формулировка:
-      уроки модуля 3 объясняют «попадание» проекцией, считают архетип моделью, а не диагнозом, и утверждают пользу рефлексии
-      без доказательств.'
+    independent: 'yes'
+    notes: 'Independent check, fail. Confirmed fail. All course members come from the two module 3 lessons (one document record);
+      the research member is a same_topic link of the tarot guide, not of module 3, so the closing sentence on the research
+      link is not carried. Narrower wording that holds: the module 3 lessons explain a "hit" by projection, treat the archetype
+      as a model not a diagnosis, and state the benefit of reflective inquiry without evidence.'
+    notes_ru: 'Независимая проверка, провал. Провал подтверждён. Все члены курса из двух уроков модуля 3 (одна запись документа);
+      связь с исследованием — same_topic у путеводителя tarot, не у модуля 3, поэтому заключительная фраза о ней не держится.
+      Верно уже: уроки модуля 3 объясняют "попадание" проекцией, считают архетип моделью, а не диагнозом, и называют пользу
+      рефлексивного исследования без доказательств.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: fail
+      notes: 'Not carried as worded. All course members sit in one document record (b69-tarot-m03-lessons, the two lessons
+        grouped); the research-hub member gives the second corner, so the claim passes K14 but rests on one document. The
+        research link is a same_topic link of the tarot guide, not of module 3. Narrower wording that holds: the module 3
+        lessons explain a ''hit'' by projection, treat the archetype as a model not a diagnosis, and state the benefit of
+        reflective inquiry without evidence.'
+      notes_ru: 'В этой формулировке не держится. Все члены курса лежат в одной записи документа (b69-tarot-m03-lessons, два
+        урока сгруппированы); второй уголок даёт член хаба исследований, так что K14 проходит, но утверждение стоит на одном
+        документе. Связь с исследованиями — тематическая связь путеводителя tarot, а не модуля 3. Держится более узкая формулировка:
+        уроки модуля 3 объясняют «попадание» проекцией, считают архетип моделью, а не диагнозом, и утверждают пользу рефлексии
+        без доказательств.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-breathing-promising-not-treatment
@@ -2199,14 +2579,21 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds; brief and registry members are stated. Qualifier: the research hub says ASRP''s own uncontrolled pilots
-      (among them a 77-person breathing pilot) cannot attribute an effect; the course does not cite that pilot as evidence.'
-    notes_ru: 'Верно; члены справки и реестра — stated. Уточнение: хаб исследований говорит, что собственные неконтролируемые
-      пилоты ASRP (среди них пилот по дыханию на 77 человек) не позволяют приписать эффект; курс не ссылается на этот пилот
-      как на доказательство.'
+    independent: 'yes'
+    notes: Independent check, pass. Opened brief:38, m1/01:11, :15, m3/02:17, :39 and registry:13. The research hub uncontrolled-pilots
+      claim resolves. Brief and registry members are stated.
+    notes_ru: Независимая проверка, пройдена. Открыты brief:38, m1/01:11, :15, m3/02:17, :39 и реестр:13. Утверждение research-hub
+      о неконтролируемых пилотах найдено. Члены brief и реестра stated.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds; brief and registry members are stated. Qualifier: the research hub says ASRP''s own uncontrolled pilots
+        (among them a 77-person breathing pilot) cannot attribute an effect; the course does not cite that pilot as evidence.'
+      notes_ru: 'Верно; члены справки и реестра — stated. Уточнение: хаб исследований говорит, что собственные неконтролируемые
+        пилоты ASRP (среди них пилот по дыханию на 77 человек) не позволяют приписать эффект; курс не ссылается на этот пилот
+        как на доказательство.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-breathing-inherited-energy-fragment
@@ -2247,11 +2634,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; most fragment members are stated, the oxygen claim and the extrasensory pack are proven.
-    notes_ru: Верно; большинство членов фрагмента — stated, утверждение о кислороде и пакет extrasensory — proven.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened asrp-extrasens-4.1_dyhanie.md:11, :14, :46, :70 and PACK-M4:15: energy-gain language
+      with no source or measure; the extrasensory pack allows it only as author language. Four members are stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты asrp-extrasens-4.1_dyhanie.md:11, :14, :46, :70 и PACK-M4:15: язык
+      "набора энергии" без источника и измерения; пакет extrasensory допускает его только как авторский язык. Четыре члена
+      stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; most fragment members are stated, the oxygen claim and the extrasensory pack are proven.
+      notes_ru: Верно; большинство членов фрагмента — stated, утверждение о кислороде и пакет extrasensory — proven.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-breathing-unsourced-mechanisms
@@ -2290,13 +2685,20 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds as a statement about citation. Whether the mechanisms are right is not judged here. Qualifier: the extrasensory
-      context pack names the same O2/CO2 and autonomic mechanisms as the physiological bridge breathing should use.'
-    notes_ru: 'Верно как утверждение о ссылках. Верны ли механизмы, здесь не оценивается. Уточнение: контекстный пакет extrasensory
-      называет те же механизмы O2/CO2 и вегетативной регуляции физиологическим мостом, которым должно пользоваться дыхание.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m1/01:5, :9, m3/01:13 and m1/02:19: mechanisms stated in own voice; the claim
+      is about citation, not about whether the mechanisms are right.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m1/01:5, :9, m3/01:13 и m1/02:19: механизмы заявлены своим голосом;
+      утверждение о цитировании, а не о правильности механизмов.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds as a statement about citation. Whether the mechanisms are right is not judged here. Qualifier: the extrasensory
+        context pack names the same O2/CO2 and autonomic mechanisms as the physiological bridge breathing should use.'
+      notes_ru: 'Верно как утверждение о ссылках. Верны ли механизмы, здесь не оценивается. Уточнение: контекстный пакет extrasensory
+        называет те же механизмы O2/CO2 и вегетативной регуляции физиологическим мостом, которым должно пользоваться дыхание.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-bodybuilding-boundary-and-red-flags
@@ -2335,11 +2737,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened training-safety:7-26, research-brief:114, README:176, m5/01:24: stop rules, boundary
+      and red-flag list as quoted.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты training-safety:7-26, research-brief:114, README:176, m5/01:24: правила
+      остановки, граница и список красных флагов как процитировано.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-bodybuilding-lessons-unsourced-effects
@@ -2392,11 +2801,18 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The six massive-claim members sit in four document records (module 1, 2, 3, 4).
-    notes_ru: Верно. Шесть членов об «массивности» лежат в четырёх записях документов (модули 1, 2, 3, 4).
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened the six massive-myth lines (m1/01:10, m1/02:15, m2/01:14, m3/02:15, m4/01:10,
+      m4/02:14), m2/02:88 and m5/02:85: statements stand, without a source.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты шесть строк о мифе "станешь массивной" (m1/01:10, m1/02:15, m2/01:14,
+      m3/02:15, m4/01:10, m4/02:14), m2/02:88 и m5/02:85: утверждения на месте, без источника.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The six massive-claim members sit in four document records (module 1, 2, 3, 4).
+      notes_ru: Верно. Шесть членов об «массивности» лежат в четырёх записях документов (модули 1, 2, 3, 4).
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-bodybuilding-cites-reviews-with-caveats
@@ -2434,12 +2850,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds as worded, but rests only on stated (unverified) findings; the cited reviews were not opened here.
-    notes_ru: Верно в этой формулировке, но опирается только на непроверенные (stated) находки; цитируемые обзоры здесь не
-      открывались.
+    independent: 'yes'
+    notes: Independent check, pass. Opened m4/02:21, m2/01:41, m2/02:17, :36 and the reference list:11. All five members are
+      stated; the cited reviews were not opened, so this is unverified at the record level.
+    notes_ru: Независимая проверка, пройдена. Открыты m4/02:21, m2/01:41, m2/02:17, :36 и список источников:11. Все пять членов
+      stated; цитируемые обзоры не открывались, на уровне записи не проверено.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds as worded, but rests only on stated (unverified) findings; the cited reviews were not opened here.
+      notes_ru: Верно в этой формулировке, но опирается только на непроверенные (stated) находки; цитируемые обзоры здесь
+        не открывались.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-artifacts-cultural-function-not-effect
@@ -2480,11 +2903,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the museum-position members are stated.
-    notes_ru: Верно; члены о позиции по музеям — stated.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened deep-research README:23, brief:35, m1/01:21, m1/02:38, m2/01:11: cultural function
+      yes, effect not confirmed. The research-hub placebo claim resolves.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты deep-research README:23, brief:35, m1/01:21, m1/02:38, m2/01:11: культурная
+      функция да, эффект не подтверждён. Утверждение research-hub о плацебо найдено.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the museum-position members are stated.
+      notes_ru: Верно; члены о позиции по музеям — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-artifacts-tradition-claims-untested
@@ -2527,15 +2957,22 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The lesson members sit in one document record (b37-artifacts-m2-lessons, two lessons grouped); the second
-      document is the research brief, which says an expectation-driven change is no proof of a physical effect (stated). The
-      amulet-device and Yin/Yang members are stated retellings of the school tradition.
-    notes_ru: Верно. Члены уроков лежат в одной записи документа (b37-artifacts-m2-lessons, два урока сгруппированы); второй
-      документ — исследовательская справка, которая говорит, что изменение через ожидание не доказывает физического эффекта
-      (stated). Члены об амулете-устройстве и Инь/Ян — stated-пересказы школьной традиции.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m2/02:19, :36, m2/01:11, references.tsv:7 and brief:55: tradition retold without
+      a named document, testable part without a measure.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m2/02:19, :36, m2/01:11, references.tsv:7 и brief:55: традиция пересказана
+      без названного документа, проверяемая часть без меры.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The lesson members sit in one document record (b37-artifacts-m2-lessons, two lessons grouped); the second
+        document is the research brief, which says an expectation-driven change is no proof of a physical effect (stated).
+        The amulet-device and Yin/Yang members are stated retellings of the school tradition.
+      notes_ru: Верно. Члены уроков лежат в одной записи документа (b37-artifacts-m2-lessons, два урока сгруппированы); второй
+        документ — исследовательская справка, которая говорит, что изменение через ожидание не доказывает физического эффекта
+        (stated). Члены об амулете-устройстве и Инь/Ян — stated-пересказы школьной традиции.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-aiagents-bounded-loop-and-limits
@@ -2576,12 +3013,19 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: 'Holds. Qualifier: the hub readiness rating checked by hand that the ten lessons are real topic text, not template.'
-    notes_ru: 'Верно. Уточнение: рейтинг готовности хаба вручную проверил, что десять уроков — настоящий текст по теме, а
-      не шаблон.'
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened research-brief:33, :53, lesson 01/02:24, README:36 and 02/01:11: quotes exact,
+      all proven own-text.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты research-brief:33, :53, урок 01/02:24, README:36 и 02/01:11: цитаты
+      точные, все proven own-text.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: 'Holds. Qualifier: the hub readiness rating checked by hand that the ten lessons are real topic text, not template.'
+      notes_ru: 'Верно. Уточнение: рейтинг готовности хаба вручную проверил, что десять уроков — настоящий текст по теме,
+        а не шаблон.'
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-aiagents-context-lags-lessons
@@ -2613,11 +3057,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened school-context:36, open-questions:66 and readiness:105: context says stubs, lessons
+      are real text.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты school-context:36, open-questions:66 и готовность:105: контекст говорит
+      о заглушках, уроки — настоящий текст.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-micro-measure-first-low-voltage
@@ -2660,13 +3111,20 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds. The instrument gap is carried by f-ml1-forward-promise only in part (it is about voltage thresholds); the
-      module-level gap finding (f-mm1-instrument-gap) failed verification and is not used.
-    notes_ru: Верно. Пробел с приборами лишь частично несёт f-ml1-forward-promise (он о порогах напряжения); находка о пробеле
-      на уровне модуля (f-mm1-instrument-gap) не прошла проверку и не использована.
+    independent: 'yes'
+    notes: Independent check, pass. Opened lesson 02:20, :111, README:122, brief:37 and lesson 01:84. Lab rules and the research-brief
+      point are stated retellings.
+    notes_ru: Независимая проверка, пройдена. Открыты урок 02:20, :111, README:122, brief:37 и урок 01:84. Правила лабораторных
+      и пункт брифа — пересказы stated.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds. The instrument gap is carried by f-ml1-forward-promise only in part (it is about voltage thresholds);
+        the module-level gap finding (f-mm1-instrument-gap) failed verification and is not used.
+      notes_ru: Верно. Пробел с приборами лишь частично несёт f-ml1-forward-promise (он о порогах напряжения); находка о пробеле
+        на уровне модуля (f-mm1-instrument-gap) не прошла проверку и не использована.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-finsler-rigour-with-open-checks
@@ -2709,11 +3167,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the unicorn and l^p members are stated.
-    notes_ru: Верно; члены о единороге и l^p — stated.
+    independent: 'yes'
+    notes: Independent check, pass. Opened guide SAFETY:21, lesson m1/01:32, m3/02:44, :31, EVIDENCE:47. The unicorn and l^p
+      members are stated; the guide says it did not check the mathematics, and neither did this check.
+    notes_ru: Независимая проверка, пройдена. Открыты guide SAFETY:21, урок m1/01:32, m3/02:44, :31, EVIDENCE:47. Члены про
+      unicorn и l^p stated; путеводитель говорит, что не проверял математику, и эта проверка тоже её не проверяла.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the unicorn and l^p members are stated.
+      notes_ru: Верно; члены о единороге и l^p — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-commproto-standards-first-claims-unmeasured
@@ -2754,11 +3219,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; the two lesson members are stated.
-    notes_ru: Верно; два члена уроков — stated.
+    independent: 'yes'
+    notes: Independent check, pass. Opened deep-research README:44, sources.yaml:683 (5 of 38 case studies), readings README:36,
+      m3/01:5 and m1/02:32. The two lesson members are stated.
+    notes_ru: Независимая проверка, пройдена. Открыты deep-research README:44, sources.yaml:683 (5 из 38 кейсов), readings
+      README:36, m3/01:5 и m1/02:32. Два члена об уроках stated.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; the two lesson members are stated.
+      notes_ru: Верно; два члена уроков — stated.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-embedded-rigour-vs-own-indexes
@@ -2797,11 +3269,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds; all members proven except the readiness figure.
-    notes_ru: Верно; все члены proven, кроме цифры рейтинга.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened course.yaml:12, README:20, :87, lectures/README:3 and :6: 15 modules and 52 lessons
+      vs 26 lessons in 13 modules.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты course.yaml:12, README:20, :87, lectures/README:3 и :6: 15 модулей
+      и 52 урока против 26 уроков в 13 модулях.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds; all members proven except the readiness figure.
+      notes_ru: Верно; все члены proven, кроме цифры рейтинга.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-robotics-safety-rule-parameters-open
@@ -2839,11 +3318,20 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: Independent check, pass. Opened robotics README:28 (E-stop, speed limit and safety zone), deep-research README:30,
+      open-questions:7, :16 and guide SAFETY:65. Quote of the passport member shows only the E-stop part; the rest is on the
+      same line 28.
+    notes_ru: Независимая проверка, пройдена. Открыты robotics README:28 (E-stop, ограничение скорости и зона безопасности),
+      deep-research README:30, open-questions:7, :16 и guide SAFETY:65. Цитата члена паспорта показывает только E-stop; остальное
+      в той же строке 28.
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-rtos-guarantees-need-measurement
@@ -2880,11 +3368,18 @@ claims:
     evidence_level: E1
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m1/01:43, m1/02:15, deep-research README:51, guide SOURCES:34 and open-questions:65:
+      quotes exact.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m1/01:43, m1/02:15, deep-research README:51, guide SOURCES:34 и open-questions:65:
+      цитаты точные.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801
 - id: c-security-defensive-boundary
@@ -2929,10 +3424,17 @@ claims:
     evidence_level: E0
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-courses-hub-0802
+    verified_by: agent:sonnet:redteam-courses-hub-1214
     verified_at: '2026-12-14'
-    independent: 'no'
-    notes: Holds.
-    notes_ru: Верно.
+    independent: 'yes'
+    notes: 'Independent check, pass. Opened m1/01:82, m1/02:92, m3/01:74, m2/01:53 and comm-protocols m2/02:84: defensive
+      boundary as quoted. The volatility rule member is stated.'
+    notes_ru: 'Независимая проверка, пройдена. Открыты m1/01:82, m1/02:92, m3/01:74, m2/01:53 и comm-protocols m2/02:84: оборонительная
+      граница как процитировано. Член о порядке летучести stated.'
+    self_check:
+      by: agent:opus:run-courses-hub-0802
+      semantic: pass
+      notes: Holds.
+      notes_ru: Верно.
   as_of: '2026-12-14'
   origin: agent:opus:run-courses-hub-0801

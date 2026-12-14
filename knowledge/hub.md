@@ -3,8 +3,9 @@
 This page covers what the hub documents and the 15 course repositories say as a body, what that rests on, and how they meet ASRP research. The registry is `knowledge/claims.yaml`: **62 claims, 392 members**.
 
 - Writers: `agent:opus:run-courses-hub-0701` wrote 8 hub claims, kept unchanged (2026-12-13). `agent:opus:run-courses-hub-0801` wrote the other 54 (2026-12-14). These include 9 old hub claims rewritten on the course base. One old claim, which said course text was unread, was removed.
-- Self-check: the same author checked every claim against its members (`run-courses-hub-0702`, `-0802`). **This self-check is not independent.**
-- Result: 58 claims hold as worded. 4 claims do not hold as worded and are marked **[open]**. The narrower wording that does hold is in their `verification.notes`.
+- Self-check: the same author checked every claim against its members (`run-courses-hub-0702`, `-0802`). That self-check is not independent and is kept under `verification.self_check`.
+- Independent verification (2026-12-14, `agent:sonnet:redteam-courses-hub-1214`, not the writer): every claim was read against its members, all 376 local member quotes were machine-checked at their locators, and members were opened in the course files. Result: 57 claims hold as worded. 5 claims do not hold as worded and are marked **[open]**. The narrower wording that does hold is in their `verification.notes`. The checker confirmed 4 of the writers' own 4 failures and added `c-platform-identity-unfinished`.
+- Sample of 40 core findings across 12 courses (ai-agents, artifacts, breathing-practices and body-building have no core findings): every quote stands at its locator and no `proven` rests on `study-text`. Weak spots: `f-b62-rtosev-cautions` says "every entry" but quotes three entries, and in `f-b46es-calendar-16-weeks` the quote is the heading while the per-week content is in the table below it.
 - Every number is computed from `knowledge/` files on 2026-12-14.
 
 How to read a claim:
@@ -14,7 +15,7 @@ How to read a claim:
 
 A claim marked "rests only on stated findings" has no member that an independent verifier confirmed. The hub never says whether a teaching is true. It says what the courses say and what that rests on.
 
-Здесь записано, что документы хаба и 15 репозиториев курсов говорят вместе, на что это опирается и как связано с исследованиями ASRP. В реестре 62 утверждения. 58 держатся в своей формулировке, 4 помечены **[open]**. Самопроверку делал тот же автор, она **не независимая**. Хаб не оценивает, истинно ли учение. Он фиксирует, что говорят курсы и на что это опирается.
+Здесь записано, что документы хаба и 15 репозиториев курсов говорят вместе, на что это опирается и как связано с исследованиями ASRP. В реестре 62 утверждения. После независимой проверки (2026-12-14) 57 держатся в своей формулировке, 5 помечены **[open]**. Самопроверка автора **не независимая**, она сохранена в `verification.self_check`. Хаб не оценивает, истинно ли учение. Он фиксирует, что говорят курсы и на что это опирается.
 
 ## Known gaps / Известные пробелы
 
@@ -27,7 +28,7 @@ Read every claim with these gaps in mind.
    - b68 delivered tarot guide pages that no finding quotes.
 2. **About a third of findings are `stated`** (2593 of 7799). Their verifier did not finish, so a stated finding is **unverified**. A retelling (`study-text`) is never `proven` either. Claims say when they rest on stated findings. 3 claims rest only on stated findings, and 3 more rest on them for a key part.
 3. **Course files were read at default-branch heads on 2026-12-13, not at the commits the hub pins.** The hub's own documents of September 2026 describe an older state (`c-hub-snapshots-predate-course-reads`). A count in a course claim is a count at the head that was read.
-4. **Privacy sweep.** The sweep of 2026-12-14 checked for e-mails, phone numbers, private names, prices and secrets. It found nothing to redact.
+4. **Privacy sweep.** The sweep of 2026-12-14 checked for e-mails, phone numbers, private names, prices and secrets. It found no e-mail, phone number, price or secret. One first name inside a folder name in two source titles was replaced by a placeholder.
    - One course's source materials note that a course price exists. The price is not recorded.
    - A historical company contract sum appears in a public talk retold in the UAP course. It is not a course price.
 
@@ -47,7 +48,7 @@ Read every claim with these gaps in mind.
 | Evidence levels | E0 5154 · E1 2645 · none higher |
 | Sources | 2015 (resolved 648 · probable 801 · unresolved 566), 2496 before dedup |
 | Runs | 180 |
-| Claims | 62 (58 hold · 4 open) · 12 link to research corners (research-hub, uap-reverse-engineering) |
+| Claims | 62 (57 hold · 5 open) · 12 link to research corners (research-hub, uap-reverse-engineering) |
 
 | Course | Docs | Findings | Core | Core proven |
 |---|---|---|---|---|
@@ -82,8 +83,8 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 - `c-hub-docs-make-no-effect-claims`: no hub document claims an effect of any course. The review prompts ask auditors to check the courses' empirical claims and to treat a chance result as normal.
 
 ### 2. What is written and what is planned / Написано и запланировано
-- `c-everything-is-draft`: every course is a draft. The hub counts and the course files agree. No file says review or published.
-- `c-platform-identity-unfinished`: remote_id is empty everywhere, and the UAP course keeps a placeholder id. The guides say the publishing workflow has not been run.
+- `c-everything-is-draft`: every course is a draft. The hub counts and the course files agree. No file says review or published. The extrasensory `course.yaml` carries no status field at its head, so its draft rests on the September hub count.
+- `c-platform-identity-unfinished` **[open]**: the claim "no course is shown as published" is too wide. The `course.yaml` files carry an empty remote_id and the UAP course keeps a placeholder id, and the guides say nothing in the repository shows the publishing workflow has been run. But the September inventory counts an empty remote_id in only 19 YAML files (all of UAP and one of extrasensory), so embedded-systems and extrasensory had platform ids on their module and lesson files. A platform copy of them is likely.
 - `c-readiness-no-course-ready` **[open]**: the readiness rating finds no course at 90 on either scale, and it admits its scripts are lost. The "19 of 33 units" figure is not in any member.
 - `c-hub-snapshots-predate-course-reads`: the September counts (extrasensory 7 modules and 24 lessons, UAP 12 lessons) differ from the course guides read now (9 and 40, and 14).
 - `c-embedded-lessons-written-assessment-planned`, `c-embedded-rigour-vs-own-indexes`: embedded has 52 lessons written. Its labs and exams are only promised, and its indexes disagree on the lesson count (52, 26 and 27).
@@ -145,7 +146,7 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 - 12 claims carry research members, always as `qualifies`, `same` or `explains`. Course findings that retell ASRP studies enter as `explains`, never as support (rule K22). The cross-references inside the ASRP ecosystem are not independent of each other (`research-hub:c-asrp-ecosystem-cross-references-not-independent`).
 
 ## What holds solidly / Что держится прочно
-- Every course is a draft and unpublished. The hub counts and the course files agree.
+- Every course is a draft. The hub counts and the course files agree: 13 of 14 `course.yaml` at the heads read say `draft` and none says review or published (extrasensory dropped its status field in November). Whether a course is published is not settled: see `c-platform-identity-unfinished`.
 - The UAP course's sceptical method: ordinary explanations first, a null verdict rewarded, exotic testimony graded L1. All of this is in proven own-text.
 - The extrasensory course's firm health boundary, and its own lesson saying there are no confirmed ESP cases. Both are proven, and both sit beside a title that promises more.
 - Body-building bans promises, and its lessons make them. The rule and the lessons are both proven own-text.
@@ -153,7 +154,7 @@ Extrasensory and UAP hold 43% of all findings. Four courses (ai-agents, artifact
 - The shared scaffold and guide layer: identical sentences were checked in six to seven courses.
 
 ## What stays open / Что остаётся открытым
-- The 4 open claims above.
+- The 5 open claims above.
 - Claims resting wholly or partly on stated findings: `c-courses-template-safety-rules-out-of-place`, `c-courses-lean-on-asrp-studies-as-framework`, `c-bodybuilding-cites-reviews-with-caveats`, `c-extrasensory-unsourced-body-mechanisms` (the mechanisms), and `c-lessons-firmer-than-own-briefs` (the brief side). These need an independent verifier.
 - Whether tarot modules 4–5 and extrasensory modules 3–4 change any claim. They are not extracted (b70, x04, x06, x07). The extrasensory nutrition lesson is among them.
 - Whether the course heads read on 2026-12-13 match the hub pins.

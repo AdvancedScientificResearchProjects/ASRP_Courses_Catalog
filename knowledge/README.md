@@ -23,7 +23,7 @@ The texts are the canon. This folder records what each text says, what it rests 
 | Basis | own-text 5073 · study-text 2502 · own-data 224 |
 | Evidence level | E1 2645 · E0 5154 |
 | Sources (`sources.yaml`) | 2015 after dedup, 2496 before (resolved 648 · probable 801 · unresolved 566) |
-| Claims (`claims.yaml`) | 62 (58 hold · 4 open). The map is in `hub.md` |
+| Claims (`claims.yaml`) | 62 (57 hold · 5 open). The map is in `hub.md` |
 | Runs (`runs/`) | 180 |
 
 To check the corner, run `python3 tools/check_knowledge.py <this repo>` from asrp.memory. It reports 0 errors, both with and without `--corners` (research-hub, uap-reverse-engineering).
@@ -32,8 +32,8 @@ To check the corner, run `python3 tools/check_knowledge.py <this repo>` from asr
 
 1. **Writers.** Per-batch agent runs recorded findings with verbatim quotes and `path:line` locators. They also recorded the sources each finding rests on, and one document record per file.
 2. **Verifiers.** Independent runs, not the writers, checked each finding against its quote with a default-reject rule. A strict pass then promoted core findings. Findings whose verifier did not finish stay `stated`.
-3. **Assembly** used `run/assemble.py`. A privacy sweep (latest: 2026-12-14) found no e-mails, phone numbers, private names, prices or secrets to redact.
-4. **Claims** (`claims.yaml`) were written by `agent:opus:run-courses-hub-0701` and `-0801`. The same author self-checked them (`-0702`, `-0802`). This is not an independent verification.
+3. **Assembly** used `run/assemble.py`. A privacy sweep (latest: 2026-12-14) found no e-mails, phone numbers, prices or secrets. It found one first name in a folder name inside two source titles; it was replaced by a placeholder (the course path itself is unchanged in the course repository).
+4. **Claims** (`claims.yaml`) were written by `agent:opus:run-courses-hub-0701` and `-0801`. The same author self-checked them (`-0702`, `-0802`); that is not independent. `agent:sonnet:redteam-courses-hub-1214` then verified every claim independently on 2026-12-14: 57 pass, 5 open.
 
 ## What `proven` means here
 
