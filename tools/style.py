@@ -43,7 +43,9 @@ ROLE = {
 }
 
 
-OPACITY = {"link": ".42", "halo": ".7"}   # course-to-course lines; group halo discs
+# course-to-course lines (>= .62 keeps accent2 over bg at >= 3:1, WCAG 1.4.11 non-text contrast); group halo discs;
+# stroke of "own" concept boxes (secondary to the cyan shared concepts, still >= 3:1 over bg)
+OPACITY = {"link": ".62", "halo": ".7", "own": ".55"}
 
 
 def col(role: str) -> str:
@@ -235,15 +237,31 @@ def chip(cv: Canvas, x: float, y: float, label: str, colour: str, mark: str | No
 
 
 def chips(cv: Canvas, x0: float, y: float, items: list[tuple], maxx: float | None = None) -> float:
-    """Flow (label, colour, mark) chips onto lines; returns the y below the last line."""
+    """Flow (label, colour, mark) chips onto lines; returns the y below the last line.
+
+    A label wider than the whole line is never cut: it becomes a full-width pill of wrapped lines (phone canvas)."""
     maxx = maxx or cv.w - cv.pad
-    x = x0
+    size = cv.S["chip"]
+    x, row_h = x0, 30
     for label, colour, mark in items:
-        wc = text_w(label, cv.S["chip"], True) + (44 if mark else 28)
+        extra = 44 if mark else 28
+        wc = text_w(label, size, True) + extra
+        if wc > maxx - x0 and not mark:
+            if x > x0:
+                x, y = x0, y + row_h + 8
+            lines = wrap(label, size, maxx - x0 - extra, True)
+            h = 30 + (len(lines) - 1) * (size + 5)
+            wl = max(text_w(ln, size, True) for ln in lines) + extra
+            cv.add(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wl:.0f}" height="{h:.0f}" rx="15" fill="{C["bg"]}" '
+                   f'stroke="{colour}" stroke-opacity=".65" stroke-width="1.4"/>')
+            for k, ln in enumerate(lines):
+                cv.text(x + 14, y + 20 + k * (size + 5), ln, size, weight=700, fill=colour, maxw=wl - 20)
+            y, row_h = y + h + 8, 30
+            continue
         if x > x0 and x + wc > maxx:
-            x, y = x0, y + 38
+            x, y, row_h = x0, y + row_h + 8, 30
         x += chip(cv, x, y, label, colour, mark) + 10
-    return y + 30
+    return y + (row_h if x > x0 else -8)
 
 
 def icon(body: str, stroke: str) -> str:

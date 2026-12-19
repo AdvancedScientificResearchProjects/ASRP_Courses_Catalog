@@ -32,16 +32,16 @@
 
 Igor Siberia
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
 *Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.*
 
-1. Физиология и baseline
-2. Safety и противопоказания
+1. Физиология и исходный уровень
+2. Безопасность и противопоказания
 3. Медленное дыхание и ритм
-4. HRV и biofeedback
+4. ВСР и биологическая обратная связь
 5. Интеграция и практика
 
 ## Ключевые понятия
@@ -60,7 +60,7 @@ Igor Siberia
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/course-breathing-practices.ru.svg" width="100%" alt="Карта понятий курса «Дыхательные практики»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/course-breathing-practices.ru.svg" width="100%" alt="Карта понятий курса «Дыхательные практики»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

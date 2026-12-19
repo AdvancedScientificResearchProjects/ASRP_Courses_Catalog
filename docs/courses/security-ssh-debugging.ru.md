@@ -32,7 +32,7 @@
 
 Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -62,7 +62,7 @@ Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/course-security-ssh-debugging.ru.svg" width="100%" alt="Карта понятий курса «Безопасность, SSH и отладка»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/course-security-ssh-debugging.ru.svg" width="100%" alt="Карта понятий курса «Безопасность, SSH и отладка»: ключевых понятий — 13, из них общих с другими курсами — 4; связанных курсов — 4"></picture>
 
 <details><summary>Описание рисунка</summary>
 

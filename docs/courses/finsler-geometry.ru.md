@@ -32,17 +32,17 @@
 
 Дмитрий Павлов
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
 *Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.*
 
-1. Основания: нормы Минковского и Finsler metric
-2. Геодезические, spray и вариационная картина
-3. Connections, curvature и non-Riemannian tensors
-4. Randers metrics, Zermelo navigation и приложения
-5. Research workflow и вычисления
+1. Основания: нормы Минковского и финслерова метрика
+2. Геодезические, спреи и вариационная картина
+3. Связности, кривизна и неримановы тензоры
+4. Метрики Рандерса, навигация Цермело и приложения
+5. Исследовательская работа и вычисления
 
 ## Ключевые понятия
 
@@ -61,7 +61,7 @@
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/course-finsler-geometry.ru.svg" width="100%" alt="Карта понятий курса «Финслерова геометрия и физика»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/course-finsler-geometry.ru.svg" width="100%" alt="Карта понятий курса «Финслерова геометрия и физика»: ключевых понятий — 12, общих с другими курсами нет"></picture>
 
 <details><summary>Описание рисунка</summary>
 

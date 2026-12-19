@@ -31,7 +31,7 @@
 
 Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -39,9 +39,9 @@ Valeria Ovseannicova
 
 1. Как мыслить протоколами
 2. Платы и полевые шины
-3. IoT messaging protocols
-4. Robotics/industrial data exchange
-5. Телеметрия и observability
+3. Протоколы обмена сообщениями IoT
+4. Обмен данными в робототехнике и промышленности
+5. Телеметрия и наблюдаемость
 
 ## Ключевые понятия
 
@@ -63,7 +63,7 @@ Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/course-communication-protocols.ru.svg" width="100%" alt="Карта понятий курса «Протоколы связи и телеметрия»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/course-communication-protocols.ru.svg" width="100%" alt="Карта понятий курса «Протоколы связи и телеметрия»: ключевых понятий — 15, из них общих с другими курсами — 9; связанных курсов — 6"></picture>
 
 <details><summary>Описание рисунка</summary>
 

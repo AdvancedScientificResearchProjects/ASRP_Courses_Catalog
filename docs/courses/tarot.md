@@ -32,7 +32,7 @@ A course on the Tarot as a system of symbols. The site program runs from an intr
 
 Denis Banchenko
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -62,7 +62,7 @@ Denis Banchenko
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-tarot-mobile.en.svg"><img src="../assets/visuals/course-tarot.en.svg" width="100%" alt="Concept map of Tarot: Semiotics and Hermeneutics: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-tarot-mobile.en.svg"><img src="../assets/visuals/course-tarot.en.svg" width="100%" alt="Concept map of Tarot: Semiotics and Hermeneutics: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

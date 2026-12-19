@@ -31,7 +31,7 @@
 
 Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -60,7 +60,7 @@ Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-microelectronics-mobile.ru.svg"><img src="../assets/visuals/course-microelectronics.ru.svg" width="100%" alt="Карта понятий курса «Микроэлектроника и цифровая логика»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-microelectronics-mobile.ru.svg"><img src="../assets/visuals/course-microelectronics.ru.svg" width="100%" alt="Карта понятий курса «Микроэлектроника и цифровая логика»: ключевых понятий — 12, из них общих с другими курсами — 2; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

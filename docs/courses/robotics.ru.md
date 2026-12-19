@@ -31,7 +31,7 @@
 
 Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -39,9 +39,9 @@ Valeria Ovseannicova
 
 1. Системная модель робота
 2. Кинематика и управление
-3. Сенсоры и perception
+3. Сенсоры и восприятие
 4. ROS 2 и симуляция
-5. SLAM, planning и safety
+5. SLAM, планирование и безопасность
 
 ## Ключевые понятия
 
@@ -62,7 +62,7 @@ Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-robotics-mobile.ru.svg"><img src="../assets/visuals/course-robotics.ru.svg" width="100%" alt="Карта понятий курса «Робототехника»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-robotics-mobile.ru.svg"><img src="../assets/visuals/course-robotics.ru.svg" width="100%" alt="Карта понятий курса «Робототехника»: ключевых понятий — 14, из них общих с другими курсами — 3; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

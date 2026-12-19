@@ -34,7 +34,7 @@
 
 Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -93,7 +93,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/course-embedded-systems.ru.svg" width="100%" alt="Карта понятий курса «Программирование встроенных систем»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/course-embedded-systems.ru.svg" width="100%" alt="Карта понятий курса «Программирование встроенных систем»: ключевых понятий — 19, из них общих с другими курсами — 12; связанных курсов — 5"></picture>
 
 <details><summary>Описание рисунка</summary>
 

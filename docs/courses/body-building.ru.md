@@ -32,7 +32,7 @@
 
 Valeria Ovseannicova
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -59,7 +59,7 @@ Valeria Ovseannicova
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-body-building-mobile.ru.svg"><img src="../assets/visuals/course-body-building.ru.svg" width="100%" alt="Карта понятий курса «Бодибилдинг для женщин»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-body-building-mobile.ru.svg"><img src="../assets/visuals/course-body-building.ru.svg" width="100%" alt="Карта понятий курса «Бодибилдинг для женщин»: ключевых понятий — 10, из них общих с другими курсами — 1; связанных курсов — 1"></picture>
 
 <details><summary>Описание рисунка</summary>
 

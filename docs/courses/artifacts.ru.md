@@ -32,7 +32,7 @@
 
 Denis Banchenko
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -41,7 +41,7 @@ Denis Banchenko
 1. Артефакт как система
 2. Материал, символ и дизайн
 3. Производство и документация
-4. Магические машины и wearables
+4. Магические машины и носимые устройства
 5. Оценка, этика и эксплуатация
 
 ## Ключевые понятия
@@ -61,7 +61,7 @@ Denis Banchenko
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.ru.svg"><img src="../assets/visuals/course-artifacts.ru.svg" width="100%" alt="Карта понятий курса «Артефакты»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.ru.svg"><img src="../assets/visuals/course-artifacts.ru.svg" width="100%" alt="Карта понятий курса «Артефакты»: ключевых понятий — 12, из них общих с другими курсами — 3; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

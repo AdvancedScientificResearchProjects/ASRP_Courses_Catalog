@@ -31,7 +31,7 @@ A course on AI agents: what separates an agent from ordinary software, agent arc
 
 Mykhailo Kapustin
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -61,7 +61,7 @@ Mykhailo Kapustin
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.en.svg"><img src="../assets/visuals/course-ai-agents.en.svg" width="100%" alt="Concept map of AI Agents: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.en.svg"><img src="../assets/visuals/course-ai-agents.en.svg" width="100%" alt="Concept map of AI Agents: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

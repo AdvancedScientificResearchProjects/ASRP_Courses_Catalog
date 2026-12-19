@@ -32,7 +32,7 @@ A course on strength training and bodybuilding that the site presents for women:
 
 Valeria Ovseannicova
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -59,7 +59,7 @@ Valeria Ovseannicova
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-body-building-mobile.en.svg"><img src="../assets/visuals/course-body-building.en.svg" width="100%" alt="Concept map of Bodybuilding for Women: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-body-building-mobile.en.svg"><img src="../assets/visuals/course-body-building.en.svg" width="100%" alt="Concept map of Bodybuilding for Women: 10 key concepts, 1 of them shared with other courses; 1 related course"></picture>
 
 <details><summary>Figure description</summary>
 

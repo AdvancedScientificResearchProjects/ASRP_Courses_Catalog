@@ -32,7 +32,7 @@ The school's largest esoteric course, bilingual in its repository. The site prog
 
 Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -67,7 +67,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.en.svg"><img src="../assets/visuals/course-extrasensory.en.svg" width="100%" alt="Concept map of Extrasensory Perception (author's approach): concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.en.svg"><img src="../assets/visuals/course-extrasensory.en.svg" width="100%" alt="Concept map of Extrasensory Perception (author's approach): 15 key concepts, 8 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

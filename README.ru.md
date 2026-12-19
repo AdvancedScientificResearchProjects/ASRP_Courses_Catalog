@@ -10,7 +10,7 @@
 Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; ничто здесь не является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Каталог курсов ASRP: курсов — 15 в 6 группах (в продаже — 14)"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Каталог курсов ASRP: курсов — 15 в 6 группах (в продаже — 14, в разработке — 1)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -45,7 +45,7 @@
 
 Курсы по группам (на рисунке линии соединяют курсы с общими понятиями).
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/catalog-map-mobile.ru.svg"><img src="docs/assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: все курсы по группам; линии соединяют курсы с общими понятиями"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/catalog-map-mobile.ru.svg"><img src="docs/assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: курсов — 15, по группам; линии соединяют курсы с общими понятиями (общих для двух и более курсов понятий — 28)"></picture>
 
 <details><summary>Описание рисунка</summary>
 

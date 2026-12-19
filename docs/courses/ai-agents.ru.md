@@ -31,7 +31,7 @@
 
 Mykhailo Kapustin
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -61,7 +61,7 @@ Mykhailo Kapustin
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.ru.svg"><img src="../assets/visuals/course-ai-agents.ru.svg" width="100%" alt="Карта понятий курса «ИИ-агенты»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.ru.svg"><img src="../assets/visuals/course-ai-agents.ru.svg" width="100%" alt="Карта понятий курса «ИИ-агенты»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

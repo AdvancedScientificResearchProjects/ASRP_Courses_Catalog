@@ -31,15 +31,15 @@
 
 Valeria Ovseannicova, Denis Banchenko
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
 *Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.*
 
-1. Модель real-time системы
+1. Модель системы реального времени
 2. Планировщик и задачи
-3. Синхронизация и priority inversion
+3. Синхронизация и инверсия приоритетов
 4. Память, ISR и драйверы
 5. RTOS-экосистемы и проверка
 
@@ -62,7 +62,7 @@ Valeria Ovseannicova, Denis Banchenko
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/course-rtos-embedded-os.ru.svg" width="100%" alt="Карта понятий курса «RTOS и встраиваемые ОС»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/course-rtos-embedded-os.ru.svg" width="100%" alt="Карта понятий курса «RTOS и встраиваемые ОС»: ключевых понятий — 14, из них общих с другими курсами — 6; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -32,7 +32,7 @@ A mathematics course on Finsler geometry, the generalisation of Riemannian geome
 
 Дмитрий Павлов
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -61,7 +61,7 @@ A mathematics course on Finsler geometry, the generalisation of Riemannian geome
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/course-finsler-geometry.en.svg" width="100%" alt="Concept map of Finsler Geometry and Physics: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/course-finsler-geometry.en.svg" width="100%" alt="Concept map of Finsler Geometry and Physics: 12 key concepts, none shared with another course"></picture>
 
 <details><summary>Figure description</summary>
 

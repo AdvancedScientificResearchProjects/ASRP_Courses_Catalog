@@ -32,7 +32,7 @@ A course on amulets, talismans and 'magical machines' as cultural and technical 
 
 Denis Banchenko
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -61,7 +61,7 @@ Denis Banchenko
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.en.svg"><img src="../assets/visuals/course-artifacts.en.svg" width="100%" alt="Concept map of Artifacts: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.en.svg"><img src="../assets/visuals/course-artifacts.en.svg" width="100%" alt="Concept map of Artifacts: 12 key concepts, 3 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

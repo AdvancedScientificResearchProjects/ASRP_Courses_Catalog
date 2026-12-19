@@ -32,7 +32,7 @@
 
 Denis Banchenko, Mykhailo Kapustin
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -64,7 +64,7 @@ Denis Banchenko, Mykhailo Kapustin
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.ru.svg"><img src="../assets/visuals/course-lucid-dreams.ru.svg" width="100%" alt="Карта понятий курса «Осознанные сновидения»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.ru.svg"><img src="../assets/visuals/course-lucid-dreams.ru.svg" width="100%" alt="Карта понятий курса «Осознанные сновидения»: ключевых понятий — 12, из них общих с другими курсами — 4; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

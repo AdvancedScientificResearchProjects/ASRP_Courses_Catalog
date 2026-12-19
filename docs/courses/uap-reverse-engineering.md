@@ -69,7 +69,7 @@ An engineering course in development on unidentified anomalous phenomena. It fir
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/course-uap-reverse-engineering.en.svg" width="100%" alt="Concept map of UAP Reverse Engineering: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/course-uap-reverse-engineering.en.svg" width="100%" alt="Concept map of UAP Reverse Engineering: 13 key concepts, 2 of them shared with other courses; 1 related course"></picture>
 
 <details><summary>Figure description</summary>
 

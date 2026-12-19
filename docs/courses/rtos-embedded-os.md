@@ -31,7 +31,7 @@ A course on real-time operating systems for embedded devices: the real-time mode
 
 Valeria Ovseannicova, Denis Banchenko
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -62,7 +62,7 @@ Valeria Ovseannicova, Denis Banchenko
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/course-rtos-embedded-os.en.svg" width="100%" alt="Concept map of RTOS and Embedded OS: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/course-rtos-embedded-os.en.svg" width="100%" alt="Concept map of RTOS and Embedded OS: 14 key concepts, 6 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

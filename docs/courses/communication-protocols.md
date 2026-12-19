@@ -31,7 +31,7 @@ A course on how embedded and robotic devices exchange data reliably: thinking in
 
 Valeria Ovseannicova
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -63,7 +63,7 @@ Valeria Ovseannicova
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: 15 key concepts, 9 of them shared with other courses; 6 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

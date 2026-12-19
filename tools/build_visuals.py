@@ -25,10 +25,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
 from catalog import short  # noqa: E402
-from style import (C, DESKTOP_W, PHONE_W, OPACITY, Canvas, chip, chips, col, fit, footer, header, icon,  # noqa: E402
+from style import (C, DESKTOP_W, PHONE_W, OPACITY, Canvas, chip, chips, col, footer, header, icon,  # noqa: E402
                    plural_ru, status_dot, text_w, wrap)
 
 OUT_REL = Path("docs") / "assets" / "visuals"
+HERO_ART_X1, HERO_TEXT_X = 524, 556   # desktop banner: constellation ends / text column starts (canvas units)
 LANES_PER_ROW = 3   # catalog map: group lanes per row on the desktop canvas (narrower lanes force hyphenation)
 SRC = {"en": "Data: metadata.yaml, data/courses/*.yaml", "ru": "Данные: metadata.yaml, data/courses/*.yaml"}
 
@@ -60,6 +61,7 @@ T = {
         cm_k="COURSE CONCEPT MAP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
         cm_s="Key concepts of the course. Cyan concepts are shared with other courses of the catalog; lines lead to the related courses.",
         via="via", no_rel="No related course is recorded for this course.",
+        no_sh="No concept of this course appears in another course of the catalog.",
         drawn="Each course is a dot (filled cyan: on sale on the school website; dashed grey ring: in development, not on sale), "
               "grouped by course group; lines join courses that share concepts",
     ),
@@ -76,6 +78,7 @@ T = {
         cm_k="КАРТА ПОНЯТИЙ КУРСА", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
         cm_s="Ключевые понятия курса. Голубые понятия есть и в других курсах каталога; линии ведут к связанным курсам.",
         via="через", no_rel="Связанные курсы для этого курса не записаны.",
+        no_sh="Ни одно понятие этого курса не встречается в других курсах каталога.",
         drawn="Каждый курс — точка (залитая голубая: в продаже на сайте школы; пунктирное серое кольцо: в разработке, "
               "не продаётся), сгруппированы по группам курсов; линии соединяют курсы с общими понятиями",
     ),
@@ -166,9 +169,9 @@ def hero(m, lang, w):
     cv = Canvas(w)
     S = cv.S
     if not cv.phone:
-        gx1 = 560
+        gx1, x0 = HERO_ART_X1, HERO_TEXT_X   # title on one line at 44, as the hub / press / school banners
         yb = constellation(cv, m, lang, cv.pad, 22, gx1, -(-len(m["groups"]) // 2) if len(m["groups"]) > 3 else len(m["groups"]))
-        x0, maxw = 600, w - 600 - cv.pad
+        maxw = w - x0 - cv.pad
         cv.text(w - cv.pad, 40, "ASRP", 15, weight=700, fill=C["accent"], anchor="end")
         y = cv.para(x0, 70, t["kicker"], S["kicker"], maxw - 50, S["kicker"] + 6, weight=700, fill=C["accent2"], spacing=1.2)
         y = cv.para(x0, y + S["hero"] - 6, t["title"], S["hero"], maxw, S["hero"] + 4, weight=700)
@@ -244,13 +247,14 @@ def catalog_map(m, lang, w):
             sw = 1.2 + 0.8 * min(len(via), 4)
             if abs(xa - xb) < 1:
                 xr, y1, y2 = xa + wa, ya + ha / 2, yb + hb / 2
-                d = f"M{xr:.1f},{y1:.1f} C{xr + 26:.1f},{y1:.1f} {xr + 26:.1f},{y2:.1f} {xr:.1f},{y2:.1f}"
+                bulge = 8 + 0.14 * abs(y2 - y1)   # farther pairs bulge more, so same-lane arcs nest instead of braiding
+                d = f"M{xr:.1f},{y1:.1f} C{xr + bulge:.1f},{y1:.1f} {xr + bulge:.1f},{y2:.1f} {xr:.1f},{y2:.1f}"
             else:
                 if xa > xb:
                     xa, ya, wa, ha, xb, yb, wb, hb = xb, yb, wb, hb, xa, ya, wa, ha
                 x1, y1, x2, y2 = xa + wa, ya + ha / 2, xb, yb + hb / 2
                 d = f"M{x1:.1f},{y1:.1f} C{x1 + 40:.1f},{y1:.1f} {x2 - 40:.1f},{y2:.1f} {x2:.1f},{y2:.1f}"
-            cv.add(f'<path d="{d}" fill="none" stroke="{col("link")}" stroke-width="{sw:.1f}" opacity=".55"/>')
+            cv.add(f'<path d="{d}" fill="none" stroke="{col("link")}" stroke-width="{sw:.1f}" opacity="{OPACITY['link']}"/>')
         for x, yy, bw, hgt, lines, c in boxes.values():
             dev = c["status"] != "on-sale"
             cv.rect(x, yy, bw, hgt, C["panel"], rx=8, stroke=C["border"] if not dev else col("in-development"),
@@ -274,8 +278,7 @@ def catalog_map(m, lang, w):
         y = cv.para(cv.pad, y + 14, t["shared_h"], 14, w - 2 * cv.pad, 19, weight=700)
         if k < len(m["shared"]):
             y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad, 18, fill=C["muted"])
-        maxl = w - 2 * cv.pad - 40
-        y = chips(cv, cv.pad, y, [(fit(f"{e[lang]} · {len(e['courses'])}", cv.S["chip"], maxl, True), col("link"), None)
+        y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("link"), None)
                                   for e in m["shared"][:k]]) + 10
     y = footer(cv, y + 8, SRC[lang])
     return cv.svg(y, t["map_t"](m), catalog_desc(m, lang), lang)
@@ -315,6 +318,8 @@ def box(cv, x, y, bw, label, colour, filled) -> float:
     lines = wrap(label, size, bw - 28, True)
     h = 12 + len(lines) * (size + 4)
     cv.rect(x, y, bw, h, C["bg"], rx=min(14, h / 2), stroke=colour, sw=1.4)
+    if not filled:   # own concepts: quieter outline, so the shared (cyan) column leads the eye
+        cv.els[-1] = cv.els[-1].replace("/>", f' stroke-opacity="{OPACITY["own"]}"/>')
     if filled:
         cv.add(f'<circle cx="{x + 12:.1f}" cy="{y + 6 + size * 0.65:.1f}" r="4" fill="{colour}"/>')
     else:
@@ -361,24 +366,25 @@ def course_map(m, c, lang, w):
                     x1, y1 = anchors[v]
                     y2 = yy + h / 2
                     cv.add(f'<path d="M{x1:.1f},{y1:.1f} C{x1 + 30:.1f},{y1:.1f} {rx - 30:.1f},{y2:.1f} {rx:.1f},{y2:.1f}" '
-                           f'fill="none" stroke="{col("link")}" stroke-width="1.6" opacity=".6"/>')
+                           f'fill="none" stroke="{col("link")}" stroke-width="1.6" opacity="{OPACITY['link']}"/>')
         for r, rc, yy, h, lines in cards:
             dev = rc["status"] != "on-sale"
             cv.rect(rx, yy, rw, h, C["panel"], rx=8, stroke=col("link"), dash="4 3" if dev else None)
             cv.add(status_dot(rc["status"], rx + 14, yy + 7 + S["label"] * 0.65, 5))
             for k, ln in enumerate(lines):
                 cv.text(rx + 26, yy + 7 + S["label"] + k * (S["label"] + 4), ln, S["label"], weight=700, maxw=rw - 32)
+        if not shared:
+            yb = cv.para(bx, y0 + 14, t["no_sh"], S["small"], colw, 18, fill=C["muted"])
         if not c["related"]:
             yr = cv.para(rx, y0 + 14, t["no_rel"], S["small"], rw, 18, fill=C["muted"])
         y = max(ya, yb, yr) + 6
     else:
-        maxl = w - 2 * cv.pad - 40
         if shared:
             y = cv.para(cv.pad, y + 12, t["sh_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=col("shared"))
-            y = chips(cv, cv.pad, y - 4, [(fit(k[lang], S["chip"], maxl, True), col("shared"), None) for k in shared]) + 6
+            y = chips(cv, cv.pad, y - 4, [(k[lang], col("shared"), None) for k in shared]) + 6
         if own:
             y = cv.para(cv.pad, y + 26, t["own_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=C["muted"])
-            y = chips(cv, cv.pad, y - 4, [(fit(k[lang], S["chip"], maxl, True), col("own"), None) for k in own]) + 6
+            y = chips(cv, cv.pad, y - 4, [(k[lang], col("own"), None) for k in own]) + 6
         y = cv.para(cv.pad, y + 26, t["rel_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=col("link"))
         if not c["related"]:
             y = cv.para(cv.pad, y, t["no_rel"], S["small"], w - 2 * cv.pad, 17, fill=C["muted"])

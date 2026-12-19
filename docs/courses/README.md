@@ -8,7 +8,7 @@
 
 All 15 courses of the catalog, by group. Each card opens with its frame.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: every course by group; lines join courses that share concepts"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses by group; lines join courses that share concepts (28 concepts are shared by two or more courses)"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -21,7 +21,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 <a id="group-engineering-stack"></a>
 
 - **[Microelectronics and Digital Logic](microelectronics.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)<br>An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on.
-- **[Programming of Embedded Systems](embedded-systems.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/programming-of-embedded-systems)<br>A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certified RTOS.
+- **[Programming of Embedded Systems](embedded-systems.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/programming-of-embedded-systems)<br>A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certifiable RTOS.
 - **[RTOS and Embedded OS](rtos-embedded-os.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)<br>A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour.
 - **[Communication Protocols and Telemetry](communication-protocols.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)<br>A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability.
 - **[Robotics](robotics.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/robotics)<br>A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety.

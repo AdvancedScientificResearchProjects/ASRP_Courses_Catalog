@@ -8,7 +8,7 @@
 
 Все курсы каталога (15) по группам. Каждая карточка открывается рамкой.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.ru.svg"><img src="../assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: все курсы по группам; линии соединяют курсы с общими понятиями"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.ru.svg"><img src="../assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: курсов — 15, по группам; линии соединяют курсы с общими понятиями (общих для двух и более курсов понятий — 28)"></picture>
 
 <details><summary>Описание рисунка</summary>
 

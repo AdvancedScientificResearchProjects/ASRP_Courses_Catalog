@@ -32,7 +32,7 @@ A course on lucid dreaming that combines the school's own dream teaching with sl
 
 Denis Banchenko, Mykhailo Kapustin
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -64,7 +64,7 @@ Denis Banchenko, Mykhailo Kapustin
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/course-lucid-dreams.en.svg" width="100%" alt="Concept map of Lucid Dreams: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/course-lucid-dreams.en.svg" width="100%" alt="Concept map of Lucid Dreams: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

@@ -33,6 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
+import build_visuals  # noqa: E402
 import mobile_pictures  # noqa: E402
 from catalog import ORG_GH, flat, short  # noqa: E402
 
@@ -55,8 +56,10 @@ L = {
                                    "closed: they are sold on the school website, and this catalog only describes them."),
         caveat=("Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; nothing here is "
                 "medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog."),
-        hero_alt=lambda m, on, dev: f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups ({on} on sale)",
-        map_alt="Catalog map: every course by group; lines join courses that share concepts",
+        hero_alt=lambda m, on, dev: (f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups "
+                                     f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
+        map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses by group; lines join courses that share concepts "
+                           f"({len(m['shared'])} concepts are shared by two or more courses)"),
         passport="**Passport:** `{repo}` · status `{status}` · repository visibility `{vis}` · machine-readable: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "All courses", "docs/courses/README", "", "Every course: by group, with format and status"),
@@ -98,14 +101,15 @@ L = {
         fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages", "level": "Level",
             "certificate": "Certificate"},
         yes="yes", no="no",
-        authors_h="Authors", authors_note="Names as listed on the school website.",
+        authors_h="Authors", authors_note="Names as on the school website, without honorifics.",
         authors_note_repo="Names as given in the course repository.",
         program_h="Program", prog_site="Module titles as listed on the school website.",
         prog_draft="Program in development (draft): module topics from the course repository; they may change.",
         prog_none="The program is not published yet.",
         outcomes_h="Learning outcomes", outcomes_note="What the course materials say a learner should be able to do, paraphrased; not a promise of results.",
         concepts_h="Key concepts", also_in="also in",
-        map_h="Concept map", map_card_alt=lambda s: f"Concept map of {s}: concepts of this course and the related courses they lead to",
+        map_h="Concept map", map_card_alt=lambda s, n, k, r: (f"Concept map of {s}: {n} key concepts, " + (f"{k} of them shared with other courses; {r} related "
+                                          f"{'course' if r == 1 else 'courses'}" if k else "none shared with another course")),
         built_h="What it is built on",
         sources_h="Public sources", sources_note="Public references the course draws on (books, papers, standards, archives).",
         kind={"book": "book", "paper": "paper", "standard": "standard", "archive": "archive", "web": "web page"},
@@ -144,8 +148,10 @@ L = {
                                    "материалы) закрыты: они продаются на сайте школы, а каталог их только описывает."),
         caveat=("Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; ничто здесь не "
                 "является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает."),
-        hero_alt=lambda m, on, dev: f"{m['title_ru']}: курсов — {len(m['courses'])} в {len(m['groups'])} группах (в продаже — {on})",
-        map_alt="Карта каталога: все курсы по группам; линии соединяют курсы с общими понятиями",
+        hero_alt=lambda m, on, dev: (f"{m['title_ru']}: курсов — {len(m['courses'])} в {len(m['groups'])} группах "
+                                     f"(в продаже — {on}" + (f", в разработке — {dev}" if dev else "") + ")"),
+        map_alt=lambda m: (f"Карта каталога: курсов — {len(m['courses'])}, по группам; линии соединяют курсы с общими "
+                           f"понятиями (общих для двух и более курсов понятий — {len(m['shared'])})"),
         passport="**Паспорт:** `{repo}` · статус `{status}` · видимость репозитория `{vis}` · машиночитаемо: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "Все курсы", "docs/courses/README", "", "Каждый курс: по группам, с форматом и статусом"),
@@ -186,14 +192,15 @@ L = {
         fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки", "level": "Уровень",
             "certificate": "Сертификат"},
         yes="да", no="нет",
-        authors_h="Авторы", authors_note="Имена так, как они указаны на сайте школы.",
+        authors_h="Авторы", authors_note="Имена как на сайте школы, без титулов.",
         authors_note_repo="Имена так, как они указаны в репозитории курса.",
         program_h="Программа", prog_site="Названия модулей так, как они указаны на сайте школы.",
         prog_draft="Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.",
         prog_none="Программа пока не опубликована.",
         outcomes_h="Результаты обучения", outcomes_note="Что, по материалам курса, должен уметь слушатель, пересказом; это не обещание результата.",
         concepts_h="Ключевые понятия", also_in="есть также в",
-        map_h="Карта понятий", map_card_alt=lambda s: f"Карта понятий курса «{s}»: понятия курса и связанные курсы, к которым они ведут",
+        map_h="Карта понятий", map_card_alt=lambda s, n, k, r: (f"Карта понятий курса «{s}»: ключевых понятий — {n}, " + (f"из них общих с другими курсами — {k}; "
+                                          f"связанных курсов — {r}" if k else "общих с другими курсами нет")),
         built_h="На чём построен",
         sources_h="Публичные источники", sources_note="Публичные источники, на которые опирается курс (книги, статьи, стандарты, архивы).",
         kind={"book": "книга", "paper": "статья", "standard": "стандарт", "archive": "архив", "web": "веб-страница"},
@@ -361,7 +368,7 @@ def landing(m, lang):
                                                     ("eco", "eco"), ("lic", "lic"), ("contact", "contact"), ("disc", "disc"))), ""]
     # groups
     o += [f"## {t['groups']}", "", "".join(f'<a id="{group_anchor(g)}"></a>' for g in m["groups"]), "", t["groups_intro"], ""]
-    o += p.figure("catalog-map", t["map_alt"])
+    o += p.figure("catalog-map", t["map_alt"](m))
     for g in m["groups"]:
         names = ", ".join(p.link(f"docs/courses/{c['slug']}", esc(short(c, lang))) for c in g["courses"])
         o.append(f"- **{esc(g[lang])}** — {names}")
@@ -421,7 +428,7 @@ def index_page(m, lang):
     t = p.t
     o = [p.switch(), "", f"{p.link('README', t['crumbs_root'])} › **{t['idx_title']}**", "", f"# {t['idx_title']}", "", GEN, "",
          t["idx_intro"](len(m["courses"])), ""]
-    o += p.figure("catalog-map", t["map_alt"])
+    o += p.figure("catalog-map", t["map_alt"](m))
     for g in m["groups"]:
         o += [f"## {g[lang]}", "", f'<a id="{group_anchor(g)}"></a>', ""]
         for c in g["courses"]:
@@ -485,7 +492,9 @@ def card(m, c, lang, prev, nxt):
             extra = (f" — {t['also_in']}: " + ", ".join(p.link(f"docs/courses/{x}", esc(short(m['by_slug'][x], lang))) for x in others)) if others else ""
             o.append(f"- {esc(k[lang])}{extra}")
         o.append("")
-        fig = p.figure(f"course-{c['slug']}", t["map_card_alt"](s).replace('"', "'"))
+        n_sh = len(build_visuals.split_concepts(m, c)[0])
+        fig = p.figure(f"course-{c['slug']}",
+                       t["map_card_alt"](s, len(c["concepts"]), n_sh, len(c["related"])).replace('"', "'"))
         o += [f"## {t['map_h']}", ""] + fig
     # built on
     blocks = []
@@ -827,10 +836,10 @@ def project_yaml(m) -> str:
         f"  role: public catalog of the {m['school']['name']} school courses; describes courses, holds no course content",
         "control_plane:",
         "  agent_hierarchy:", "    status: FOUND", "    path: ../ASRP_Agents_Hierarchy",
-        "    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy",
+        "    github: null  # private repository; relative path only",
         "    policy: used in place, never copied",
         "  model_vault:", "    status: FOUND", "    path: ../ASRP_Open_AI_Models_Vault",
-        "    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Open_AI_Models_Vault",
+        "    github: null  # private repository; relative path only",
         "    policy: models are used in place from the Vault, never copied",
         "    configured_binding: NOT_CONFIGURED", "    verified_binding: NOT_VERIFIED", "    runtime_readiness: NOT_PROBED",
         "repository_standard:", "  adopted: true", "  version: 1.0.0",
@@ -839,7 +848,7 @@ def project_yaml(m) -> str:
         "project_agent_profile:", "  status: NOT_BOUND", "  path: null", "  schema: null", "  central_source: null",
         "  central_available: false",
         "related:",
-        "  memory: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory  # private",
+        "  memory: ASRP_All_Memory  # private repository, no public URL",
         f"  research_hub: {ORG_GH}/ASRP_Research_Hub",
         f"  school: {m['school']['url']}",
         "  registry_metadata: metadata.yaml",

@@ -69,7 +69,7 @@
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/course-uap-reverse-engineering.ru.svg" width="100%" alt="Карта понятий курса «Реверс-инжиниринг UAP»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/course-uap-reverse-engineering.ru.svg" width="100%" alt="Карта понятий курса «Реверс-инжиниринг UAP»: ключевых понятий — 13, из них общих с другими курсами — 2; связанных курсов — 1"></picture>
 
 <details><summary>Описание рисунка</summary>
 

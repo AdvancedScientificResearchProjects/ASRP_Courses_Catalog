@@ -32,7 +32,7 @@
 
 Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
-*Имена так, как они указаны на сайте школы.*
+*Имена как на сайте школы, без титулов.*
 
 ## Программа
 
@@ -67,7 +67,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 ## Карта понятий
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.ru.svg"><img src="../assets/visuals/course-extrasensory.ru.svg" width="100%" alt="Карта понятий курса «Экстрасенсорное восприятие (авторский подход)»: понятия курса и связанные курсы, к которым они ведут"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.ru.svg"><img src="../assets/visuals/course-extrasensory.ru.svg" width="100%" alt="Карта понятий курса «Экстрасенсорное восприятие (авторский подход)»: ключевых понятий — 15, из них общих с другими курсами — 8; связанных курсов — 5"></picture>
 
 <details><summary>Описание рисунка</summary>
 

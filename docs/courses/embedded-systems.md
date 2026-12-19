@@ -15,7 +15,7 @@
 
 ## What it is and who it is for
 
-A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certified RTOS. Later modules cover assembly, the DRAKON visual language and the history of onboard computing in the Energia-Buran programme, and the course ends with a capstone product.
+A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certifiable RTOS. Later modules cover assembly, the DRAKON visual language and the history of onboard computing in the Energia-Buran programme, and the course ends with a capstone product.
 
 **For whom:** The site marks the level as beginner. The course repository lists prerequisites: C, data structures, basic computer architecture and electronics, the Linux command line and Git.
 
@@ -34,7 +34,7 @@ A large bilingual (EN/RU) course on programming microcontroller-based systems: t
 
 Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -93,7 +93,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.en.svg"><img src="../assets/visuals/course-embedded-systems.en.svg" width="100%" alt="Concept map of Programming of Embedded Systems: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.en.svg"><img src="../assets/visuals/course-embedded-systems.en.svg" width="100%" alt="Concept map of Programming of Embedded Systems: 19 key concepts, 12 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

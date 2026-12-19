@@ -32,7 +32,7 @@ A safety-first course on breathing: the physiology of breathing and a personal b
 
 Igor Siberia
 
-*Names as listed on the school website.*
+*Names as on the school website, without honorifics.*
 
 ## Program
 
@@ -60,7 +60,7 @@ Igor Siberia
 
 ## Concept map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: concepts of this course and the related courses they lead to"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 
