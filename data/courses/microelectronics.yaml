@@ -1,0 +1,150 @@
+# data/courses/microelectronics.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: microelectronics
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic
+  url_ru: https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic
+title_en: Fundamentals of Microelectronics and Digital Logic
+title_ru: Основы микроэлектроники и цифровой логики
+summary_en: An introductory course on electronic components, digital logic and the measurement habits that embedded
+  work depends on. It moves from components and signals to logic gates, latches, timers and simple bus interfaces,
+  and ends with a debugging project. It is the first step of the school's engineering stack.
+summary_ru: Вводный курс об электронных компонентах, цифровой логике и привычке измерять, на которых держится работа
+  со встроенными системами. От компонентов и сигналов — к логическим вентилям, защёлкам, таймерам и простым шинам;
+  в конце — отладочный проект. Первая ступень инженерного стека школы.
+audience_en: The school does not state an audience. The topics start from basics, so the course fits learners new
+  to electronics who plan to go on to embedded systems.
+audience_ru: Аудиторию школа не указывает. Темы начинаются с основ, поэтому курс подходит тем, кто только начинает
+  в электронике и собирается дальше во встроенные системы.
+authors:
+- Valeria Ovseannicova
+program:
+  source: repo-draft
+  items:
+  - en: Introduction and tools
+    ru: Введение и инструменты
+    translated: true
+  - en: Components and signals
+    ru: Компоненты и сигналы
+    translated: true
+  - en: Digital logic
+    ru: Цифровая логика
+    translated: true
+  - en: Timers and interfaces
+    ru: Таймеры и интерфейсы
+    translated: true
+  - en: Debugging and project
+    ru: Отладка и проект
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 5
+    source: repo
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: cmos
+  en: CMOS
+  ru: КМОП (CMOS)
+- id: logic-gates
+  en: Logic gates and NAND
+  ru: Логические вентили и NAND
+- id: sr-latch
+  en: SR latch
+  ru: SR-защёлка
+- id: signal-thresholds
+  en: Signal levels and thresholds
+  ru: Уровни и пороги сигналов
+- id: pull-up-open-drain
+  en: Pull-up and open-drain outputs
+  ru: Подтяжка и выход с открытым стоком
+- id: i2c
+  en: I2C bus
+  ru: Шина I2C
+- id: ne555-timer
+  en: NE555 timer
+  ru: Таймер NE555
+- id: decoupling
+  en: Decoupling
+  ru: Развязка питания
+- id: esd
+  en: Electrostatic discharge (ESD)
+  ru: Электростатический разряд (ESD)
+- id: logic-analyzer
+  en: Logic analyzer
+  ru: Логический анализатор
+- id: breadboard
+  en: Breadboard prototyping
+  ru: Макетная плата
+- id: measure-first-debugging
+  en: Hypothesis, measure, record debugging
+  ru: 'Отладка: гипотеза, измерение, запись'
+sources:
+- citation: Moore, G. E. (1965). Cramming more components onto integrated circuits. Electronics 38(8).
+  year: 1965
+  kind: paper
+- citation: Dennard, R. H. et al. (1974). Design of ion-implanted MOSFETs with very small physical dimensions. IEEE
+    Journal of Solid-State Circuits 9(5).
+  year: 1974
+  kind: paper
+- citation: Mead, C., Conway, L. (1980). Introduction to VLSI Systems.
+  year: 1980
+  kind: book
+- citation: Horowitz, P., Hill, W. The Art of Electronics (3rd ed.).
+  year: 2015
+  kind: book
+- citation: NXP UM10204. I2C-bus specification and user manual.
+  year: null
+  kind: standard
+- citation: JEDEC JESD625. Requirements for handling electrostatic-discharge-sensitive devices.
+  year: null
+  kind: standard
+- citation: Texas Instruments. NE555 precision timer datasheet.
+  year: null
+  kind: web
+memory:
+- id: microelectronics
+  name_en: Fundamentals of microelectronics and digital logic (course record)
+  name_ru: Основы микроэлектроники и цифровой логики (запись курса)
+hub_studies: []
+school_texts:
+- title: Electronics and Microelectronics
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/electronics-and-microelectronics/README.md
+- title: 'RS Latch Explained: How the Simplest Memory Element Works'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md
+- title: 'Bits and Bytes Demystified: Understanding How Digital Information Forms'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md
+press_texts: []
+related_courses:
+- slug: embedded-systems
+  via:
+  - i2c
+- slug: communication-protocols
+  via:
+  - i2c
+- slug: security-ssh-debugging
+  via:
+  - logic-analyzer
+provenance:
+  site: live 2026-12-19
+  repo: microelectronics-course@93abaf04eb9a821e97ea54cf811409da9f022b21

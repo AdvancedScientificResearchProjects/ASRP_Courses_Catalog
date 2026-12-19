@@ -1,13 +1,172 @@
-# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
-id: asrp.courses-hub
-title: "ASRP Courses Hub"
-title_ru: "Хаб курсов ASRP"
-organization: AdvancedScientificResearchProjects
-type: hub
-status: active
-data_classification: INTERNAL
-description: "Aggregator of the 15 Arcanum12th school course repositories (nested submodules under courses/)."
-description_ru: "Агрегатор 15 course-репозиториев школы Arcanum12th (вложенные субмодули в courses/)."
-language: [en, ru]
-memory_path: sources/courses-hub
-last_updated: "2026-11-19"
+# metadata.yaml — ASRP_Courses_Catalog
+# Machine-readable source of truth for the catalog level; one file per course in data/courses/.
+# catalog.visibility = real GitHub visibility of this repository (the owner flips it; the file follows).
+schema: asrp.courses_catalog/1
+catalog:
+  name: ASRP_Courses_Catalog
+  title_en: ASRP Courses Catalog
+  title_ru: Каталог курсов ASRP
+  type: catalog
+  status: Active
+  visibility: private
+  version: 1.0.0
+  date: '2026-12-19'
+  description_en: 'Public catalog of the courses of the Arcanum12th school: what each course covers, its format,
+    its authors and its frame, with links to the school''s course pages. The courses themselves (lessons and materials)
+    are not part of this repository.'
+  description_ru: 'Публичный каталог курсов школы Arcanum12th: что охватывает каждый курс, формат, авторы и рамка,
+    со ссылками на страницы курсов на сайте школы. Сами курсы (уроки и материалы) в этот репозиторий не входят.'
+  counts:
+    courses: 15
+    on_sale: 14
+    in_development: 1
+organization:
+  '@id': https://ror.org/03v7hjb52
+  name: Advanced Scientific Research Projects LLC
+  alternateName: ASRP
+  url: https://asrp.tech
+school:
+  name: Arcanum12th
+  url: https://arcanum12th.education
+  courses_url_en: https://arcanum12th.education/en/courses
+  courses_url_ru: https://arcanum12th.education/ru/courses
+license:
+  text: CC-BY-4.0
+  code: MIT
+  code_paths:
+  - tools/
+  - tests/
+  notice_en: The courses themselves are a commercial product of the Arcanum12th school. This licence covers the
+    catalog texts and code only, not the courses, their lessons or materials.
+  notice_ru: Сами курсы — коммерческий продукт школы Arcanum12th. Эта лицензия распространяется только на тексты
+    и код каталога, но не на курсы, их уроки и материалы.
+ecosystem:
+- repo: ASRP_Ecosystem_Marketing
+  public: true
+  role_en: the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
+  role_ru: хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать
+- repo: ASRP_ASRP.media_Documents
+  public: true
+  role_en: media catalogue, interviews, articles and research pieces about ASRP
+  role_ru: 'медиакаталог: интервью, статьи и материалы об ASRP'
+- repo: ASRP_ASRP.press_Documents
+  public: true
+  role_en: press and publication documents
+  role_ru: документы прессы и публикаций
+- repo: ASRP_Arcanum12th_Documents
+  public: true
+  role_en: Arcanum 12th documents
+  role_ru: документы Arcanum 12th
+- repo: ASRP_Research_Hub
+  public: true
+  role_en: registry hub of ASRP studies, publications and patents
+  role_ru: хаб-реестр исследований, публикаций и патентов ASRP
+knowledge:
+  standard: asrp-knowledge/1.2
+  corner: courses-catalog
+  path: knowledge/
+frames:
+  esoteric:
+    en: Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This
+      catalog does not present any ability, prediction or health effect as confirmed.
+    ru: Практика, традиция и авторский подход школы. Не научно подтверждённый метод. Каталог не представляет никакие
+      способности, предсказания или эффекты для здоровья как подтверждённые.
+  health:
+    en: Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified
+      professional before you start a physical or breathing practice.
+    ru: Образовательный материал, не медицинская рекомендация. Не заменяет врача. Перед началом физической или дыхательной
+      практики проверьте противопоказания у специалиста.
+  technical:
+    en: Engineering course. Content, level and format are as the school describes them; this catalog does not certify
+      skills or learning outcomes.
+    ru: Инженерный курс. Содержание, уровень и формат — по описанию школы; каталог не удостоверяет навыки и результаты
+      обучения.
+groups:
+- id: engineering-stack
+  name_en: Engineering stack
+  name_ru: Инженерный стек
+  note_en: 'Read in order: microelectronics, embedded systems, RTOS, protocols, then robotics or security.'
+  note_ru: 'Порядок чтения: микроэлектроника, встроенные системы, RTOS, протоколы, затем робототехника или безопасность.'
+  courses:
+  - microelectronics
+  - embedded-systems
+  - rtos-embedded-os
+  - communication-protocols
+  - robotics
+  - security-ssh-debugging
+- id: ai
+  name_en: Artificial intelligence
+  name_ru: Искусственный интеллект
+  courses:
+  - ai-agents
+- id: mathematics-physics
+  name_en: Mathematics and physics
+  name_ru: Математика и физика
+  courses:
+  - finsler-geometry
+- id: body-health
+  name_en: Body and health practice
+  name_ru: Тело и здоровье
+  courses:
+  - breathing-practices
+  - body-building
+- id: consciousness-practice
+  name_en: Consciousness and practice
+  name_ru: Сознание и практика
+  courses:
+  - lucid-dreams
+  - tarot
+  - extrasensory
+  - artifacts
+- id: uap
+  name_en: UAP studies
+  name_ru: Исследования UAP
+  courses:
+  - uap-reverse-engineering
+order:
+- microelectronics
+- embedded-systems
+- rtos-embedded-os
+- communication-protocols
+- robotics
+- security-ssh-debugging
+- ai-agents
+- finsler-geometry
+- breathing-practices
+- body-building
+- lucid-dreams
+- tarot
+- extrasensory
+- artifacts
+- uap-reverse-engineering
+courses:
+- slug: microelectronics
+  file: data/courses/microelectronics.yaml
+- slug: embedded-systems
+  file: data/courses/embedded-systems.yaml
+- slug: rtos-embedded-os
+  file: data/courses/rtos-embedded-os.yaml
+- slug: communication-protocols
+  file: data/courses/communication-protocols.yaml
+- slug: robotics
+  file: data/courses/robotics.yaml
+- slug: security-ssh-debugging
+  file: data/courses/security-ssh-debugging.yaml
+- slug: ai-agents
+  file: data/courses/ai-agents.yaml
+- slug: finsler-geometry
+  file: data/courses/finsler-geometry.yaml
+- slug: breathing-practices
+  file: data/courses/breathing-practices.yaml
+- slug: body-building
+  file: data/courses/body-building.yaml
+- slug: lucid-dreams
+  file: data/courses/lucid-dreams.yaml
+- slug: tarot
+  file: data/courses/tarot.yaml
+- slug: extrasensory
+  file: data/courses/extrasensory.yaml
+- slug: artifacts
+  file: data/courses/artifacts.yaml
+- slug: uap-reverse-engineering
+  file: data/courses/uap-reverse-engineering.yaml

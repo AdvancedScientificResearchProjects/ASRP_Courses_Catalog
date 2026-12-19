@@ -1,0 +1,160 @@
+# data/courses/rtos-embedded-os.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: rtos-embedded-os
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems
+  url_ru: https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems
+title_en: RTOS and Embedded Operating Systems
+title_ru: RTOS и встраиваемые операционные системы
+summary_en: 'A course on real-time operating systems for embedded devices: the real-time model, task scheduling,
+  synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with
+  ways to check real-time behaviour. The site program names QNX and TRON/µITRON among its topics.'
+summary_ru: 'Курс об операционных системах реального времени для встроенных устройств: модель реального времени,
+  планирование задач, синхронизация и инверсия приоритетов, память, прерывания и драйверы, сравнение экосистем RTOS
+  и способы проверить поведение в реальном времени. В программе сайта среди тем названы QNX и TRON/µITRON.'
+audience_en: The school does not state an audience. The topics assume some experience with microcontroller programming,
+  for example after the embedded systems course.
+audience_ru: Аудиторию школа не указывает. Темы предполагают опыт программирования микроконтроллеров, например после
+  курса по встроенным системам.
+authors:
+- Valeria Ovseannicova
+- Denis Banchenko
+program:
+  source: repo-draft
+  items:
+  - en: Real-time system model
+    ru: Модель real-time системы
+    translated: true
+  - en: Scheduler and tasks
+    ru: Планировщик и задачи
+    translated: true
+  - en: Synchronisation and priority inversion
+    ru: Синхронизация и priority inversion
+    translated: true
+  - en: Memory, ISRs and drivers
+    ru: Память, ISR и драйверы
+    translated: true
+  - en: RTOS ecosystems and verification
+    ru: RTOS-экосистемы и проверка
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 5
+    source: repo
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: hard-soft-real-time
+  en: Hard and soft real time
+  ru: Жёсткое и мягкое реальное время
+- id: jitter
+  en: Latency and jitter
+  ru: Задержка и джиттер
+- id: deadline-period
+  en: Deadline and period
+  ru: Дедлайн и период
+- id: preemptive-scheduling
+  en: Preemptive scheduling
+  ru: Вытесняющее планирование
+- id: context-switch
+  en: Context switch
+  ru: Переключение контекста
+- id: tickless
+  en: Tickless mode
+  ru: Режим без системного тика
+- id: mutex-semaphore
+  en: Mutexes, semaphores and queues
+  ru: Мьютексы, семафоры и очереди
+- id: priority-inversion
+  en: Priority inversion
+  ru: Инверсия приоритетов
+- id: priority-inheritance
+  en: Priority inheritance
+  ru: Наследование приоритетов
+- id: deadlock
+  en: Deadlock
+  ru: Взаимная блокировка
+- id: interrupts
+  en: Interrupts and ISRs
+  ru: Прерывания и обработчики (ISR)
+- id: static-allocation
+  en: Static allocation and stacks
+  ru: Статическое выделение памяти и стеки
+- id: qnx
+  en: QNX microkernel
+  ru: Микроядро QNX
+- id: tron
+  en: TRON / T-Kernel
+  ru: TRON / T-Kernel
+sources:
+- citation: Liu, C. L., Layland, J. W. (1973). Scheduling algorithms for multiprogramming in a hard-real-time environment.
+    Journal of the ACM 20(1).
+  year: 1973
+  kind: paper
+- citation: 'Sha, L., Rajkumar, R., Lehoczky, J. P. (1990). Priority inheritance protocols: an approach to real-time
+    synchronization. IEEE Transactions on Computers 39(9).'
+  year: 1990
+  kind: paper
+- citation: IEEE Std 1003.1 (POSIX), real-time interfaces.
+  year: null
+  kind: standard
+- citation: FreeRTOS documentation.
+  year: null
+  url: https://www.freertos.org/
+  kind: web
+- citation: Zephyr Project documentation.
+  year: null
+  url: https://docs.zephyrproject.org/
+  kind: web
+- citation: Arm CMSIS-RTOS2 API documentation.
+  year: null
+  kind: web
+- citation: seL4 reference manual.
+  year: null
+  kind: web
+memory:
+- id: rtos-embedded-os
+  name_en: RTOS and embedded operating systems (course record)
+  name_ru: RTOS и встраиваемые ОС (запись курса)
+hub_studies: []
+school_texts:
+- title: 'TRON - Япония, 1980‑е: рождение ОС, опередившей своё время'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md
+- title: 'Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md
+press_texts: []
+related_courses:
+- slug: embedded-systems
+  via:
+  - interrupts
+  - jitter
+  - preemptive-scheduling
+  - priority-inversion
+  - qnx
+  - tron
+- slug: communication-protocols
+  via:
+  - jitter
+provenance:
+  site: live 2026-12-19
+  repo: rtos-embedded-os-course@19df50f090bf1eb892b7f6f32e932e19ffbfb531

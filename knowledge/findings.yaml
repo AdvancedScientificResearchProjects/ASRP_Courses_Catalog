@@ -1,0 +1,2971 @@
+standard: asrp-knowledge/1.2
+corner: courses-catalog
+findings:
+- id: f-microelectronics-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-microelectronics
+    locator: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic (page text,
+      2026-12-19)
+    quote: Fundamentals of Microelectronics and Digital Logic
+    quote_lang: en
+    relation: supports
+  - source: site-microelectronics
+    locator: https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic (page text,
+      2026-12-19)
+    quote: Основы микроэлектроники и цифровой логики
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/microelectronics.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: &id001 []
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-microelectronics-site-size
+  claim_en: The course page shows 0 lessons in 4 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 4 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-microelectronics
+    locator: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic (page text,
+      2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-microelectronics
+    locator: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic (page text,
+      2026-12-19)
+    quote: 4 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/microelectronics.yaml:45
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-microelectronics-repo-scope
+  claim_en: The course repository describes the course as covering digital logic, CMOS, timing, memory, interfaces,
+    measurement and the link from microelectronics to embedded systems.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: цифровая логика, КМОП, тайминги, память, интерфейсы,
+    измерения и связь микроэлектроники со встроенными системами.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-microelectronics
+    locator: microelectronics-course@93abaf0 course.yaml, line 6
+    quote: Курс по цифровой логике, CMOS, timing, памяти, интерфейсам, измерениям и связи микроэлектроники с embedded
+      systems.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/microelectronics.yaml:150
+    quote: 'repo: microelectronics-course@93abaf04eb9a821e97ea54cf811409da9f022b21'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-microelectronics-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-microelectronics
+    locator: microelectronics-course@93abaf0 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/microelectronics.yaml:150
+    quote: 'repo: microelectronics-course@93abaf04eb9a821e97ea54cf811409da9f022b21'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-embedded-systems-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-embedded-systems
+    locator: https://arcanum12th.education/en/courses/programming-of-embedded-systems (page text, 2026-12-19)
+    quote: Programming of Embedded Systems
+    quote_lang: en
+    relation: supports
+  - source: site-embedded-systems
+    locator: https://arcanum12th.education/ru/courses/programming-of-embedded-systems (page text, 2026-12-19)
+    quote: Программирование встроенных систем
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/embedded-systems.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/programming-of-embedded-systems'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-embedded-systems-site-size
+  claim_en: The course page shows 52 lessons in 15 modules.
+  claim_ru: Страница курса показывает 52 уроков в 15 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-embedded-systems
+    locator: https://arcanum12th.education/en/courses/programming-of-embedded-systems (page text, 2026-12-19)
+    quote: 52 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-embedded-systems
+    locator: https://arcanum12th.education/en/courses/programming-of-embedded-systems (page text, 2026-12-19)
+    quote: 15 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/embedded-systems.yaml:73
+    quote: 'lessons: value: 52 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-embedded-systems-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-embedded-systems
+    locator: embedded-systems-programming-course@335e13f course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/embedded-systems.yaml:249
+    quote: 'repo: embedded-systems-programming-course@335e13f8dbf05bc3e16e3055d129efcafccdea0e'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-embedded-systems-repo-format
+  claim_en: The course repository plans 16 weeks with two lectures and one lab or seminar a week.
+  claim_ru: 'Репозиторий курса планирует 16 недель: две лекции и одна лабораторная или семинар в неделю.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-embedded-systems
+    locator: embedded-systems-programming-course@335e13f SYLLABUS.md, line 10
+    quote: 16 weeks, 2 lectures + 1 lab/seminar per week
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/embedded-systems.yaml:249
+    quote: 'repo: embedded-systems-programming-course@335e13f8dbf05bc3e16e3055d129efcafccdea0e'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-embedded-systems-site-level
+  claim_en: The course page marks the level as beginner.
+  claim_ru: Страница курса указывает уровень «начинающий».
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-embedded-systems
+    locator: https://arcanum12th.education/en/courses/programming-of-embedded-systems (page text, 2026-12-19)
+    quote: 'Level: Beginner'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/embedded-systems.yaml:87
+    quote: 'level: value: beginner source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-rtos-embedded-os-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-rtos-embedded-os
+    locator: https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems (page text, 2026-12-19)
+    quote: RTOS and Embedded Operating Systems
+    quote_lang: en
+    relation: supports
+  - source: site-rtos-embedded-os
+    locator: https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems (page text, 2026-12-19)
+    quote: RTOS и встраиваемые операционные системы
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/rtos-embedded-os.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-rtos-embedded-os-site-size
+  claim_en: The course page shows 0 lessons in 4 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 4 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-rtos-embedded-os
+    locator: https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems (page text, 2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-rtos-embedded-os
+    locator: https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems (page text, 2026-12-19)
+    quote: 4 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/rtos-embedded-os.yaml:46
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-rtos-embedded-os-repo-scope
+  claim_en: The course repository describes the course as covering RTOS architecture, task scheduling, synchronisation,
+    memory, drivers and checking real-time behaviour on embedded platforms.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: архитектура RTOS, планирование задач, синхронизация,
+    память, драйверы и проверка поведения в реальном времени на встроенных платформах.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-rtos-embedded-os
+    locator: rtos-embedded-os-course@19df50f course.yaml, line 6
+    quote: Курс по архитектуре RTOS, планированию задач, синхронизации, памяти, драйверам и проверке real-time поведения
+      на embedded-платформах.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/rtos-embedded-os.yaml:160
+    quote: 'repo: rtos-embedded-os-course@19df50f090bf1eb892b7f6f32e932e19ffbfb531'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-rtos-embedded-os-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-rtos-embedded-os
+    locator: rtos-embedded-os-course@19df50f course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/rtos-embedded-os.yaml:160
+    quote: 'repo: rtos-embedded-os-course@19df50f090bf1eb892b7f6f32e932e19ffbfb531'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-communication-protocols-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-communication-protocols
+    locator: https://arcanum12th.education/en/courses/communication-protocols-and-telemetry (page text, 2026-12-19)
+    quote: Communication Protocols and Telemetry
+    quote_lang: en
+    relation: supports
+  - source: site-communication-protocols
+    locator: https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry (page text, 2026-12-19)
+    quote: Протоколы связи и телеметрия
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/communication-protocols.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/communication-protocols-and-telemetry'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-communication-protocols-site-size
+  claim_en: The course page shows 0 lessons in 4 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 4 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-communication-protocols
+    locator: https://arcanum12th.education/en/courses/communication-protocols-and-telemetry (page text, 2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-communication-protocols
+    locator: https://arcanum12th.education/en/courses/communication-protocols-and-telemetry (page text, 2026-12-19)
+    quote: 4 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/communication-protocols.yaml:47
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-communication-protocols-repo-scope
+  claim_en: The course repository describes the course as covering reliable data exchange from UART, CAN, I2C, SPI
+    and fieldbuses to MQTT, CoAP and DDS, telemetry schemas and observability.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: надёжный обмен данными от UART, CAN, I2C, SPI и полевых
+    шин до MQTT, CoAP и DDS, схемы телеметрии и наблюдаемость.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-communication-protocols
+    locator: communication-protocols-telemetry-course@4e2aaf2 course.yaml, line 6
+    quote: 'Курс о проектировании надежного обмена данными: от UART/CAN/I2C/SPI и полевых шин до MQTT/CoAP/DDS,
+      схем телеметрии и наблюдаемости.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/communication-protocols.yaml:179
+    quote: 'repo: communication-protocols-telemetry-course@4e2aaf26fab3cc04ee7e7f034382a0aec5f89d7c'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-communication-protocols-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-communication-protocols
+    locator: communication-protocols-telemetry-course@4e2aaf2 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/communication-protocols.yaml:179
+    quote: 'repo: communication-protocols-telemetry-course@4e2aaf26fab3cc04ee7e7f034382a0aec5f89d7c'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-robotics-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-robotics
+    locator: https://arcanum12th.education/en/courses/robotics (page text, 2026-12-19)
+    quote: Robotics
+    quote_lang: en
+    relation: supports
+  - source: site-robotics
+    locator: https://arcanum12th.education/ru/courses/robotics (page text, 2026-12-19)
+    quote: Робототехника
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/robotics.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/robotics'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-robotics-site-size
+  claim_en: The course page shows 0 lessons in 4 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 4 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-robotics
+    locator: https://arcanum12th.education/en/courses/robotics (page text, 2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-robotics
+    locator: https://arcanum12th.education/en/courses/robotics (page text, 2026-12-19)
+    quote: 4 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/robotics.yaml:45
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-robotics-repo-scope
+  claim_en: 'The course repository describes the course as covering systems design of robots: mechanics, sensors,
+    control, ROS 2, SLAM, planning, simulation and a safety case.'
+  claim_ru: 'Репозиторий курса описывает содержание курса так: системное проектирование роботов: механика, сенсоры,
+    управление, ROS 2, SLAM, планирование, симуляция и обоснование безопасности.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-robotics
+    locator: robotics-course@e2c034e course.yaml, line 6
+    quote: 'Курс по системному проектированию роботов: механика, сенсоры, управление, ROS 2, SLAM, планирование,
+      симуляция и safety-case.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/robotics.yaml:150
+    quote: 'repo: robotics-course@e2c034e4b2f0f7346cfb9b97e3cc4f7b94932622'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-robotics-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-robotics
+    locator: robotics-course@e2c034e course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/robotics.yaml:150
+    quote: 'repo: robotics-course@e2c034e4b2f0f7346cfb9b97e3cc4f7b94932622'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-security-ssh-debugging-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-security-ssh-debugging
+    locator: https://arcanum12th.education/en/courses/security-ssh-and-debugging (page text, 2026-12-19)
+    quote: Security, SSH and Debugging
+    quote_lang: en
+    relation: supports
+  - source: site-security-ssh-debugging
+    locator: https://arcanum12th.education/ru/courses/security-ssh-and-debugging (page text, 2026-12-19)
+    quote: Безопасность, SSH и отладка
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/security-ssh-debugging.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/security-ssh-and-debugging'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-security-ssh-debugging-site-size
+  claim_en: The course page shows 0 lessons in 4 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 4 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-security-ssh-debugging
+    locator: https://arcanum12th.education/en/courses/security-ssh-and-debugging (page text, 2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-security-ssh-debugging
+    locator: https://arcanum12th.education/en/courses/security-ssh-and-debugging (page text, 2026-12-19)
+    quote: 4 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/security-ssh-debugging.yaml:49
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-security-ssh-debugging-repo-scope
+  claim_en: The course repository describes the course as covering safe remote access, diagnostics and debugging
+    of Linux and embedded systems without destroying the device state.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: безопасный удалённый доступ, диагностика и отладка
+    Linux- и встроенных систем без разрушения состояния устройства.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-security-ssh-debugging
+    locator: security-ssh-debugging-course@57a993a course.yaml, line 6
+    quote: Практический курс по безопасному удаленному доступу, диагностике и отладке Linux/embedded-систем без
+      разрушения состояния устройства.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/security-ssh-debugging.yaml:154
+    quote: 'repo: security-ssh-debugging-course@57a993a5828e70c2bede73d8900439695ccb2a65'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-security-ssh-debugging-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-security-ssh-debugging
+    locator: security-ssh-debugging-course@57a993a course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/security-ssh-debugging.yaml:154
+    quote: 'repo: security-ssh-debugging-course@57a993a5828e70c2bede73d8900439695ccb2a65'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-ai-agents-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-ai-agents
+    locator: https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems (page text, 2026-12-19)
+    quote: AI Agents — From Theory to Living Systems
+    quote_lang: en
+    relation: supports
+  - source: site-ai-agents
+    locator: https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems (page text, 2026-12-19)
+    quote: ИИ-агенты — от теории к живым системам
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/ai-agents.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-ai-agents-site-size
+  claim_en: The course page shows 26 lessons in 7 modules.
+  claim_ru: Страница курса показывает 26 уроков в 7 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-ai-agents
+    locator: https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems (page text, 2026-12-19)
+    quote: 26 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-ai-agents
+    locator: https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems (page text, 2026-12-19)
+    quote: 7 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/ai-agents.yaml:45
+    quote: 'lessons: value: 26 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-ai-agents-repo-scope
+  claim_en: 'The course repository describes the course as covering design of AI agents: reasoning and action loops,
+    tools, memory, multi-agent coordination, evaluation, safety, observability and production deployment.'
+  claim_ru: 'Репозиторий курса описывает содержание курса так: проектирование ИИ-агентов: циклы рассуждения и действия,
+    инструменты, память, координация нескольких агентов, оценка, безопасность, наблюдаемость и эксплуатация.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-ai-agents
+    locator: ai-agents-course@0eafc5e course.yaml, line 6
+    quote: 'Курс о проектировании AI agents: reasoning/action loops, tools, memory, multi-agent coordination, evaluation,
+      safety, observability and production deployment.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/ai-agents.yaml:168
+    quote: 'repo: ai-agents-course@0eafc5e890628404aa5a80570e6a7925995be8f1'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-ai-agents-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-ai-agents
+    locator: ai-agents-course@0eafc5e course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/ai-agents.yaml:168
+    quote: 'repo: ai-agents-course@0eafc5e890628404aa5a80570e6a7925995be8f1'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-finsler-geometry-site-title
+  claim_en: The school's course page shows the title only in Russian, on the English page as well.
+  claim_ru: Страница курса на сайте школы показывает название только на русском, в том числе на английской версии.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-finsler-geometry
+    locator: https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike (page
+      text, 2026-12-19)
+    quote: Основы финслеровой геометрии и ее приложения в физике
+    quote_lang: en
+    relation: supports
+  - source: site-finsler-geometry
+    locator: https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike (page
+      text, 2026-12-19)
+    quote: Основы финслеровой геометрии и ее приложения в физике
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/finsler-geometry.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-finsler-geometry-site-size
+  claim_en: The course page shows 0 lessons in 3 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 3 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-finsler-geometry
+    locator: https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike (page
+      text, 2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-finsler-geometry
+    locator: https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike (page
+      text, 2026-12-19)
+    quote: 3 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/finsler-geometry.yaml:49
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-finsler-geometry-repo-scope
+  claim_en: The course repository describes the course as covering from Minkowski norms and Finsler metrics to geodesics,
+    the Chern connection, flag curvature, Randers and Zermelo models and applications.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: от норм Минковского и финслеровых метрик до геодезических,
+    связности Черна, флаговой кривизны, моделей Рандерса и Цермело и приложений.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-finsler-geometry
+    locator: finsler-geometry-course@7ffb7e8 course.yaml, line 6
+    quote: 'Курс по Finsler geometry: от норм Минковского и Finsler metric до геодезических, Chern connection, flag
+      curvature, Randers/Zermelo моделей и современных приложений.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/finsler-geometry.yaml:145
+    quote: 'repo: finsler-geometry-course@7ffb7e8436b9b613e387d00f15183d9b364c6b00'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-finsler-geometry-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-finsler-geometry
+    locator: finsler-geometry-course@7ffb7e8 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/finsler-geometry.yaml:145
+    quote: 'repo: finsler-geometry-course@7ffb7e8436b9b613e387d00f15183d9b364c6b00'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-breathing-practices-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-breathing-practices
+    locator: https://arcanum12th.education/en/courses/breathing-practices (page text, 2026-12-19)
+    quote: Breathing Practices
+    quote_lang: en
+    relation: supports
+  - source: site-breathing-practices
+    locator: https://arcanum12th.education/ru/courses/breathing-practices (page text, 2026-12-19)
+    quote: Дыхательные практики
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/breathing-practices.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/breathing-practices'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-breathing-practices-site-size
+  claim_en: The course page shows 1 lessons in 1 modules.
+  claim_ru: Страница курса показывает 1 уроков в 1 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-breathing-practices
+    locator: https://arcanum12th.education/en/courses/breathing-practices (page text, 2026-12-19)
+    quote: 1 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-breathing-practices
+    locator: https://arcanum12th.education/en/courses/breathing-practices (page text, 2026-12-19)
+    quote: 1 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/breathing-practices.yaml:50
+    quote: 'lessons: value: 1 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-breathing-practices-repo-scope
+  claim_en: The course repository describes the course as covering breathing physiology, self-observation, slow
+    breathing, HRV and biofeedback, without medical promises.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: физиология дыхания, самонаблюдение, медленное дыхание,
+    HRV и биологическая обратная связь, без медицинских обещаний.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-breathing-practices
+    locator: breathing-practices-course@237ad89 course.yaml, line 6
+    quote: Safety-aware курс о физиологии дыхания, самонаблюдении, медленных дыхательных практиках, HRV/biofeedback
+      и интеграции в обучение без медицинских обещаний.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/breathing-practices.yaml:143
+    quote: 'repo: breathing-practices-course@237ad89f4bab81fd6a7656ce67cda14558313262'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-breathing-practices-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-breathing-practices
+    locator: breathing-practices-course@237ad89 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/breathing-practices.yaml:143
+    quote: 'repo: breathing-practices-course@237ad89f4bab81fd6a7656ce67cda14558313262'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-breathing-practices-repo-safety
+  claim_en: The course's safety file rules out breath holds, hyperventilation and intensive practice in pregnancy,
+    cardiovascular or neurological risk, panic states, or without medical clearance.
+  claim_ru: Файл безопасности курса исключает задержки дыхания, гипервентиляцию и интенсивные практики при беременности,
+    сердечно-сосудистых или неврологических рисках, панических состояниях и без медицинского допуска.
+  type: method
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-breathing-practices
+    locator: breathing-practices-course@237ad89 knowledge/safety/breathing-practices-course-safety.md, line 3
+    quote: Не использовать задержки дыхания, гипервентиляцию или интенсивные практики при беременности, сердечно-сосудистых/неврологических
+      рисках, панических состояниях или без медицинского допуска.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/breathing-practices.yaml:143
+    quote: 'repo: breathing-practices-course@237ad89f4bab81fd6a7656ce67cda14558313262'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-body-building-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-body-building
+    locator: https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach (page text,
+      2026-12-19)
+    quote: 'Bodybuilding for Women: A Comprehensive Approach'
+    quote_lang: en
+    relation: supports
+  - source: site-body-building
+    locator: https://arcanum12th.education/ru/courses/bodybuilding-for-women-a-comprehensive-approach (page text,
+      2026-12-19)
+    quote: 'Бодибилдинг для женщин: комплексный подход'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/body-building.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-body-building-site-size
+  claim_en: The course page shows 0 lessons in 6 modules. No lessons are listed yet; the program lists module topics
+    only.
+  claim_ru: Страница курса показывает 0 уроков в 6 модулях. Уроки пока не указаны; программа перечисляет только
+    темы модулей.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-body-building
+    locator: https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach (page text,
+      2026-12-19)
+    quote: 0 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-body-building
+    locator: https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach (page text,
+      2026-12-19)
+    quote: 6 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/body-building.yaml:49
+    quote: 'lessons: value: 0 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-body-building-repo-scope
+  claim_en: 'The course repository describes the course as covering a practical training system: technique of the
+    basic movements, muscle activation, load progression, hypertrophy, recovery and individualisation.'
+  claim_ru: 'Репозиторий курса описывает содержание курса так: практическая система тренировок: техника базовых
+    движений, активация мышц, прогрессия нагрузки, гипертрофия, восстановление и индивидуализация.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-body-building
+    locator: body-building-course@ab14b92 README.md, line 7
+    quote: 'Курс собирает практическую систему тренировок: техника базовых движений, активация мышц, прогрессия
+      нагрузки, гипертрофия, восстановление и индивидуализация под цель и ограничения.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/body-building.yaml:142
+    quote: 'repo: body-building-course@ab14b921d8d89c92a48f27ace62a61e2157ab18a'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-body-building-repo-safety
+  claim_en: The course's safety file names chronic pain, injury, pregnancy and cardiovascular or endocrine conditions
+    as cases that need special care.
+  claim_ru: Файл безопасности курса называет хроническую боль, травмы, беременность, сердечно-сосудистые и эндокринные
+    заболевания случаями, требующими особой осторожности.
+  type: method
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-body-building
+    locator: body-building-course@ab14b92 knowledge/safety/training-safety.md, line 19
+    quote: при хронической боли, травмах, беременности, сердечно-сосудистых, эндокринных
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/body-building.yaml:142
+    quote: 'repo: body-building-course@ab14b921d8d89c92a48f27ace62a61e2157ab18a'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-lucid-dreams-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-lucid-dreams
+    locator: https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and
+      (page text, 2026-12-19)
+    quote: 'Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring
+      Transcendental States of Consciousness, Paradoxical'
+    quote_lang: en
+    relation: supports
+  - source: site-lucid-dreams
+    locator: https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and
+      (page text, 2026-12-19)
+    quote: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики. Синергия Эксплорации
+      Трансцендентальных Состояний Сознания,'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/lucid-dreams.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-lucid-dreams-site-size
+  claim_en: The course page shows 56 lessons in 10 modules.
+  claim_ru: Страница курса показывает 56 уроков в 10 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-lucid-dreams
+    locator: https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and
+      (page text, 2026-12-19)
+    quote: 56 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-lucid-dreams
+    locator: https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and
+      (page text, 2026-12-19)
+    quote: 10 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/lucid-dreams.yaml:66
+    quote: 'lessons: value: 56 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-lucid-dreams-repo-scope
+  claim_en: The course repository describes the course as covering lucid dreams, REM sleep, the dream diary, reality
+    testing, neurotraining and safety-aware integration of the practice.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: осознанные сновидения, фаза быстрого сна, дневник
+    снов, проверка реальности, нейротренинг и безопасная интеграция практики.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-lucid-dreams
+    locator: lucid-dreams-course@73bd1b0 course.yaml, line 6
+    quote: Курс об осознанных сновидениях, REM sleep, дневнике снов, reality testing, нейротренинге и safety-aware
+      интеграции практики.
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/lucid-dreams.yaml:212
+    quote: 'repo: lucid-dreams-course@73bd1b0a05e014d4567e8890f3c22c3998b288e9'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-lucid-dreams-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-lucid-dreams
+    locator: lucid-dreams-course@73bd1b0 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/lucid-dreams.yaml:212
+    quote: 'repo: lucid-dreams-course@73bd1b0a05e014d4567e8890f3c22c3998b288e9'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-lucid-dreams-teaching
+  claim_en: The course teaches the school's concepts of the cocoon and the assembly point. This is a school teaching,
+    not a research result.
+  claim_ru: Курс излагает понятия школы «кокон» и «точка сборки». Это учение школы, а не результат исследования.
+  type: teaching
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: site-lucid-dreams
+    locator: https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and
+      (page text, 2026-12-19)
+    quote: Cocoon and Assembly Point
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/lucid-dreams.yaml:115
+    quote: Assembly point and cocoon (school teaching)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-tarot-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-tarot
+    locator: https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a
+      (page text, 2026-12-19)
+    quote: 'Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics,
+      meta-analysis, and hermeneutics in exploring'
+    quote_lang: en
+    relation: supports
+  - source: site-tarot
+    locator: https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a
+      (page text, 2026-12-19)
+    quote: 'Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ
+      и герменевтика в исследовании сознания через'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/tarot.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-tarot-site-size
+  claim_en: The course page shows 25 lessons in 6 modules.
+  claim_ru: Страница курса показывает 25 уроков в 6 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-tarot
+    locator: https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a
+      (page text, 2026-12-19)
+    quote: 25 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-tarot
+    locator: https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a
+      (page text, 2026-12-19)
+    quote: 6 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/tarot.yaml:49
+    quote: 'lessons: value: 25 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-tarot-repo-scope
+  claim_en: 'The course repository describes the course as covering the Tarot as a language of symbols: history,
+    semiotics, archetypes, hermeneutics, meta-analysis of interpretations and the discipline of a practice journal.'
+  claim_ru: 'Репозиторий курса описывает содержание курса так: Таро как язык символов: история, семиотика, архетипы,
+    герменевтика, метаанализ интерпретаций и дисциплина дневника практики.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-tarot
+    locator: tarot-course@25a3f8b course.yaml, line 6
+    quote: 'Исследовательский курс о системе Таро как языке символов: история, семиотика, архетипы, герменевтика,
+      метаанализ интерпретаций и дисциплина практического журнала.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/tarot.yaml:156
+    quote: 'repo: tarot-course@25a3f8b2d23f9823b766b93f4f16a0abc92f5b09'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-tarot-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-tarot
+    locator: tarot-course@25a3f8b course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/tarot.yaml:156
+    quote: 'repo: tarot-course@25a3f8b2d23f9823b766b93f4f16a0abc92f5b09'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-tarot-teaching
+  claim_en: The course teaches the school's own account of how the Tarot works ('secret mechanisms'). This is a
+    school teaching, not a research result.
+  claim_ru: Курс излагает собственное объяснение школы, как работает Таро («секретные механизмы»). Это учение школы,
+    а не результат исследования.
+  type: teaching
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: site-tarot
+    locator: https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a
+      (page text, 2026-12-19)
+    quote: Secret Mechanisms of Tarot
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/tarot.yaml:44
+    quote: Secret Mechanisms of Tarot
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-extrasensory-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-extrasensory
+    locator: https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by
+      (page text, 2026-12-19)
+    quote: 'Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas
+      of the brain - the synergy of neurotraining, high'
+    quote_lang: en
+    relation: supports
+  - source: site-extrasensory
+    locator: https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by
+      (page text, 2026-12-19)
+    quote: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных
+      областей головного мозга - синергия нейротренинга,'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/extrasensory.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-extrasensory-site-size
+  claim_en: The course page shows 40 lessons in 9 modules.
+  claim_ru: Страница курса показывает 40 уроков в 9 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-extrasensory
+    locator: https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by
+      (page text, 2026-12-19)
+    quote: 40 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-extrasensory
+    locator: https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by
+      (page text, 2026-12-19)
+    quote: 9 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/extrasensory.yaml:72
+    quote: 'lessons: value: 40 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-extrasensory-repo-scope
+  claim_en: The course repository describes the course as covering neuroengineering, extrasensory perception as
+    an ASRP frame, neurotraining and safety.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: нейроинженерия, экстрасенсорное восприятие как рамка
+    ASRP, нейротренинг и безопасность.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-extrasensory
+    locator: ASRP_Arcanum12th_Extrasensory_Course@03a55c0 course.yaml, line 16
+    quote: Курс-репозиторий по нейроинженерии, экстрасенсорному восприятию как ASRP-рамке, нейротренингу, safety
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/extrasensory.yaml:221
+    quote: 'repo: ASRP_Arcanum12th_Extrasensory_Course@03a55c01207c61c9a3a2800efbb849d7825fd419'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-extrasensory-teaching
+  claim_en: The course teaches the school's own model of castes and the evolution of consciousness. This is a school
+    teaching, not a research result.
+  claim_ru: Курс излагает собственную модель школы о кастах и эволюции сознания. Это учение школы, а не результат
+    исследования.
+  type: teaching
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: site-extrasensory
+    locator: https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by
+      (page text, 2026-12-19)
+    quote: 'Картина мира: касты и эволюция сознания'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/extrasensory.yaml:95
+    quote: Castes and evolution of consciousness (school teaching)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-artifacts-site-title
+  claim_en: The school's website offers the course under the title quoted in the evidence, on its English and Russian
+    pages.
+  claim_ru: Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-artifacts
+    locator: https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production
+      (page text, 2026-12-19)
+    quote: 'Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use'
+    quote_lang: en
+    relation: supports
+  - source: site-artifacts
+    locator: https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production
+      (page text, 2026-12-19)
+    quote: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и
+      использование'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/artifacts.yaml:10
+    quote: 'url_en: https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-artifacts-site-size
+  claim_en: The course page shows 1 lessons in 1 modules.
+  claim_ru: Страница курса показывает 1 уроков в 1 модулях.
+  type: observation
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-artifacts
+    locator: https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production
+      (page text, 2026-12-19)
+    quote: 1 lessons
+    quote_lang: en
+    relation: supports
+  - source: site-artifacts
+    locator: https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production
+      (page text, 2026-12-19)
+    quote: 1 modules
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/artifacts.yaml:53
+    quote: 'lessons: value: 1 source: site'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-artifacts-repo-scope
+  claim_en: 'The course repository describes the course as covering artifacts as cultural and technical objects:
+    materials, symbols, protocols of use, documentation and wearables, within a safety-aware research frame.'
+  claim_ru: 'Репозиторий курса описывает содержание курса так: артефакты как культурно-технические объекты: материалы,
+    символы, протоколы использования, документация и носимые устройства в исследовательской рамке с учётом безопасности.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-artifacts
+    locator: artifacts-course@e6ea88c course.yaml, line 6
+    quote: 'Курс о проектировании артефактов как культурно-технических объектов: материалы, символы, протоколы использования,
+      документация, wearables и safety-aware исследовательская рамка.'
+    quote_lang: ru
+    relation: supports
+  - source: self
+    locator: data/courses/artifacts.yaml:178
+    quote: 'repo: artifacts-course@e6ea88c96d264be4ac710306ec41b4099ceab55e'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-artifacts-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-artifacts
+    locator: artifacts-course@e6ea88c course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/artifacts.yaml:178
+    quote: 'repo: artifacts-course@e6ea88c96d264be4ac710306ec41b4099ceab55e'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-artifacts-teaching
+  claim_en: The course presents amulets, talismans and magical machines as 'high-tech devices'. This is the school's
+    teaching, not an engineering result.
+  claim_ru: Курс представляет амулеты, талисманы и магические машины как «высокотехнологичные устройства». Это учение
+    школы, а не инженерный результат.
+  type: teaching
+  polarity: positive
+  scope_en: One public course page of the school, read live on 2026-12-19.
+  scope_ru: Одна публичная страница курса на сайте школы, прочитана вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: site-artifacts
+    locator: https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production
+      (page text, 2026-12-19)
+    quote: 'Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/artifacts.yaml:81
+    quote: Amulet and talisman (tradition)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-uap-reverse-engineering-not-on-site
+  claim_en: The school's public course list has 14 courses and does not include the UAP course.
+  claim_ru: Публичный список курсов школы содержит 14 курсов и не включает курс по UAP.
+  type: observation
+  polarity: positive
+  scope_en: The public course list of the school, read live on 2026-12-19.
+  scope_ru: Публичный список курсов школы, прочитан вживую 2026-12-19.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: site-catalog-api
+    locator: https://arcanum12th.education/api/public/courses (languagecode en, 2026-12-19)
+    quote: '"total":14'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/uap-reverse-engineering.yaml:9
+    quote: 'site: null'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-uap-reverse-engineering-repo-scope
+  claim_en: The course repository describes the course as covering a bilingual engineering course that first separates
+    ordinary aerial objects from anomalous candidates.
+  claim_ru: 'Репозиторий курса описывает содержание курса так: двуязычный инженерный курс, который сначала отделяет
+    обычные воздушные объекты от аномальных кандидатов.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-uap-reverse-engineering
+    locator: ASRP_UAP_Reverse_Engineering_Course@0713ec0 course.yaml, line 6
+    quote: Bilingual EN/RU engineering course that separates ordinary aerial objects from anomalous candidates
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/uap-reverse-engineering.yaml:161
+    quote: 'repo: ASRP_UAP_Reverse_Engineering_Course@0713ec09c1951f781a27c073a0312939e01cde66'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-uap-reverse-engineering-repo-draft
+  claim_en: The course repository marks the course status as draft.
+  claim_ru: Репозиторий курса помечает статус курса как черновик (draft).
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-uap-reverse-engineering
+    locator: ASRP_UAP_Reverse_Engineering_Course@0713ec0 course.yaml, line 9
+    quote: 'status: draft'
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/uap-reverse-engineering.yaml:161
+    quote: 'repo: ASRP_UAP_Reverse_Engineering_Course@0713ec09c1951f781a27c073a0312939e01cde66'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-uap-reverse-engineering-repo-format
+  claim_en: The course repository plans 14 weeks with two lectures and one lab or seminar a week and a final research
+    dossier.
+  claim_ru: 'Репозиторий курса планирует 14 недель: две лекции и одна лабораторная или семинар в неделю, итоговое
+    исследовательское досье.'
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-uap-reverse-engineering
+    locator: ASRP_UAP_Reverse_Engineering_Course@0713ec0 SYLLABUS.md, line 12
+    quote: 14 weeks, 2 lectures + 1 lab/seminar per week, final research dossier.
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/uap-reverse-engineering.yaml:161
+    quote: 'repo: ASRP_UAP_Reverse_Engineering_Course@0713ec09c1951f781a27c073a0312939e01cde66'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: f-uap-reverse-engineering-percipient-frame
+  claim_en: The course repository lists as a learning outcome that percipient work is documented as hypothesis generation,
+    not as proof.
+  claim_ru: Репозиторий курса называет результатом обучения умение фиксировать работу перципиентов как порождение
+    гипотез, а не доказательство.
+  type: observation
+  polarity: positive
+  scope_en: Metadata of one course repository at the pin named in the locator; the repository is a draft.
+  scope_ru: Метаданные одного репозитория курса на пине из локатора; репозиторий — черновик.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: repo-uap-reverse-engineering
+    locator: ASRP_UAP_Reverse_Engineering_Course@0713ec0 SYLLABUS.md, line 43
+    quote: document ECP/percipient work as hypothesis-generation, not as proof;
+    quote_lang: en
+    relation: supports
+  - source: self
+    locator: data/courses/uap-reverse-engineering.yaml:161
+    quote: 'repo: ASRP_UAP_Reverse_Engineering_Course@0713ec09c1951f781a27c073a0312939e01cde66'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: *id001
+    spot_checked: 'no'
+    notes: 'Mechanical: quotes from the site and the course repository were matched by script against the page text
+      or file read on 2026-12-19 (URL or private-file locators, so the corner checker cannot re-run them); the `self`
+      quote is checked by the corner checker. Semantic check pending.'
+  external: caveat
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001

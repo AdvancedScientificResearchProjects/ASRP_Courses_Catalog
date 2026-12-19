@@ -1,0 +1,752 @@
+standard: asrp-knowledge/1.2
+corner: courses-catalog
+documents:
+- id: d-microelectronics
+  path: data/courses/microelectronics.yaml
+  title_en: Fundamentals of Microelectronics and Digital Logic
+  title_ru: Основы микроэлектроники и цифровой логики
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-microelectronics-site-title
+    relation: supports
+  - finding: f-microelectronics-site-size
+    relation: supports
+  - finding: f-microelectronics-repo-scope
+    relation: supports
+  - finding: f-microelectronics-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/embedded-systems.yaml
+    relation: related
+    evidence: 'thematic: shared concepts i2c'
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts i2c'
+  - document: data/courses/security-ssh-debugging.yaml
+    relation: related
+    evidence: 'thematic: shared concepts logic-analyzer'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/electronics-and-microelectronics'
+    relation: same_topic
+  - target: 'school-document: documents/rs-latch-explained-how-the-simplest-memory-element-works'
+    relation: same_topic
+  - target: 'school-document: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-embedded-systems
+  path: data/courses/embedded-systems.yaml
+  title_en: Programming of Embedded Systems
+  title_ru: Программирование встроенных систем
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source site.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — сайт.'
+  rests_on:
+  - finding: f-embedded-systems-site-title
+    relation: supports
+  - finding: f-embedded-systems-site-size
+    relation: supports
+  - finding: f-embedded-systems-repo-draft
+    relation: supports
+  - finding: f-embedded-systems-repo-format
+    relation: supports
+  - finding: f-embedded-systems-site-level
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/microelectronics.yaml
+    relation: related
+    evidence: 'thematic: shared concepts i2c'
+  - document: data/courses/rtos-embedded-os.yaml
+    relation: related
+    evidence: 'thematic: shared concepts interrupts, jitter, preemptive-scheduling, priority-inversion, qnx, tron'
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts can-bus, i2c, jitter, mqtt-dds, uart-spi'
+  - document: data/courses/robotics.yaml
+    relation: related
+    evidence: 'thematic: shared concepts safety-case'
+  - document: data/courses/security-ssh-debugging.yaml
+    relation: related
+    evidence: 'thematic: shared concepts gdb-openocd-debugging'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/electronics-and-microelectronics'
+    relation: same_topic
+  - target: 'school-document: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms'
+    relation: same_topic
+  - target: 'school-document: documents/rs-latch-explained-how-the-simplest-memory-element-works'
+    relation: same_topic
+  - target: 'school-document: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future'
+    relation: same_topic
+  - target: 'school-document: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-rtos-embedded-os
+  path: data/courses/rtos-embedded-os.yaml
+  title_en: RTOS and Embedded Operating Systems
+  title_ru: RTOS и встраиваемые операционные системы
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-rtos-embedded-os-site-title
+    relation: supports
+  - finding: f-rtos-embedded-os-site-size
+    relation: supports
+  - finding: f-rtos-embedded-os-repo-scope
+    relation: supports
+  - finding: f-rtos-embedded-os-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/embedded-systems.yaml
+    relation: related
+    evidence: 'thematic: shared concepts interrupts, jitter, preemptive-scheduling, priority-inversion, qnx, tron'
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts jitter'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya'
+    relation: same_topic
+  - target: 'school-document: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-communication-protocols
+  path: data/courses/communication-protocols.yaml
+  title_en: Communication Protocols and Telemetry
+  title_ru: Протоколы связи и телеметрия
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-communication-protocols-site-title
+    relation: supports
+  - finding: f-communication-protocols-site-size
+    relation: supports
+  - finding: f-communication-protocols-repo-scope
+    relation: supports
+  - finding: f-communication-protocols-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/microelectronics.yaml
+    relation: related
+    evidence: 'thematic: shared concepts i2c'
+  - document: data/courses/embedded-systems.yaml
+    relation: related
+    evidence: 'thematic: shared concepts can-bus, i2c, jitter, mqtt-dds, uart-spi'
+  - document: data/courses/rtos-embedded-os.yaml
+    relation: related
+    evidence: 'thematic: shared concepts jitter'
+  - document: data/courses/robotics.yaml
+    relation: related
+    evidence: 'thematic: shared concepts lora, ros2'
+  - document: data/courses/security-ssh-debugging.yaml
+    relation: related
+    evidence: 'thematic: shared concepts secure-transport'
+  - document: data/courses/ai-agents.yaml
+    relation: related
+    evidence: 'thematic: shared concepts observability'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/communication-protocols-the-language-of-electronic-devices'
+    relation: same_topic
+  - target: 'school-document: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-robotics
+  path: data/courses/robotics.yaml
+  title_en: Robotics
+  title_ru: Робототехника
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-robotics-site-title
+    relation: supports
+  - finding: f-robotics-site-size
+    relation: supports
+  - finding: f-robotics-repo-scope
+    relation: supports
+  - finding: f-robotics-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/embedded-systems.yaml
+    relation: related
+    evidence: 'thematic: shared concepts safety-case'
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts lora, ros2'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-security-ssh-debugging
+  path: data/courses/security-ssh-debugging.yaml
+  title_en: Security, SSH and Debugging
+  title_ru: Безопасность, SSH и отладка
+  genre: reference
+  topic: engineering-stack
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-security-ssh-debugging-site-title
+    relation: supports
+  - finding: f-security-ssh-debugging-site-size
+    relation: supports
+  - finding: f-security-ssh-debugging-repo-scope
+    relation: supports
+  - finding: f-security-ssh-debugging-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/microelectronics.yaml
+    relation: related
+    evidence: 'thematic: shared concepts logic-analyzer'
+  - document: data/courses/embedded-systems.yaml
+    relation: related
+    evidence: 'thematic: shared concepts gdb-openocd-debugging'
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts secure-transport'
+  - document: data/courses/ai-agents.yaml
+    relation: related
+    evidence: 'thematic: shared concepts incident-postmortem'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-ai-agents
+  path: data/courses/ai-agents.yaml
+  title_en: AI Agents — From Theory to Living Systems
+  title_ru: ИИ-агенты — от теории к живым системам
+  genre: reference
+  topic: ai
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source site.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — сайт.'
+  rests_on:
+  - finding: f-ai-agents-site-title
+    relation: supports
+  - finding: f-ai-agents-site-size
+    relation: supports
+  - finding: f-ai-agents-repo-scope
+    relation: supports
+  - finding: f-ai-agents-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/communication-protocols.yaml
+    relation: related
+    evidence: 'thematic: shared concepts observability'
+  - document: data/courses/security-ssh-debugging.yaml
+    relation: related
+    evidence: 'thematic: shared concepts incident-postmortem'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/google-adk-and-startup-technical-guide-ai-agents'
+    relation: same_topic
+  - target: 'school-document: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples'
+    relation: same_topic
+  - target: 'school-document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk'
+    relation: same_topic
+  - target: 'school-document: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam'
+    relation: same_topic
+  - target: 'school-document: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026'
+    relation: same_topic
+  - target: 'school-document: documents/docling-in-working-with-texts-languages-and-knowledge'
+    relation: same_topic
+  - target: 'school-document: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue'
+    relation: same_topic
+  - target: 'school-document: documents/the-voice-ai-agent-that-doesnt-own-the-call'
+    relation: same_topic
+  - target: 'press: press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems'
+    relation: mentions
+  - target: 'press: press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk'
+    relation: mentions
+  - target: 'press: press-mentions/docling-in-working-with-texts-languages-and-knowledge'
+    relation: mentions
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-finsler-geometry
+  path: data/courses/finsler-geometry.yaml
+  title_en: Foundations of Finsler Geometry and Its Applications in Physics
+  title_ru: Основы финслеровой геометрии и ее приложения в физике
+  genre: reference
+  topic: mathematics-physics
+  thesis_en: 'Catalog card: an engineering course, on sale on the school website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: инженерный курс, продаётся на сайте школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-finsler-geometry-site-title
+    relation: supports
+  - finding: f-finsler-geometry-site-size
+    relation: supports
+  - finding: f-finsler-geometry-repo-scope
+    relation: supports
+  - finding: f-finsler-geometry-repo-draft
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-breathing-practices
+  path: data/courses/breathing-practices.yaml
+  title_en: Breathing Practices
+  title_ru: Дыхательные практики
+  genre: reference
+  topic: body-health
+  thesis_en: 'Catalog card: a body and health practice course, not medical advice, on sale on the school website;
+    program source repo-draft.'
+  thesis_ru: 'Карточка каталога: курс практики для тела и здоровья, не медицинская рекомендация, продаётся на сайте
+    школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-breathing-practices-site-title
+    relation: supports
+  - finding: f-breathing-practices-site-size
+    relation: supports
+  - finding: f-breathing-practices-repo-scope
+    relation: supports
+  - finding: f-breathing-practices-repo-draft
+    relation: supports
+  - finding: f-breathing-practices-repo-safety
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/body-building.yaml
+    relation: related
+    evidence: 'thematic: shared concepts stop-rules'
+  - document: data/courses/extrasensory.yaml
+    relation: related
+    evidence: 'thematic: shared concepts breathing-techniques'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-body-building
+  path: data/courses/body-building.yaml
+  title_en: 'Bodybuilding for Women: A Comprehensive Approach'
+  title_ru: 'Бодибилдинг для женщин: комплексный подход'
+  genre: reference
+  topic: body-health
+  thesis_en: 'Catalog card: a body and health practice course, not medical advice, on sale on the school website;
+    program source repo-draft.'
+  thesis_ru: 'Карточка каталога: курс практики для тела и здоровья, не медицинская рекомендация, продаётся на сайте
+    школы; источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-body-building-site-title
+    relation: supports
+  - finding: f-body-building-site-size
+    relation: supports
+  - finding: f-body-building-repo-scope
+    relation: supports
+  - finding: f-body-building-repo-safety
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/breathing-practices.yaml
+    relation: related
+    evidence: 'thematic: shared concepts stop-rules'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-lucid-dreams
+  path: data/courses/lucid-dreams.yaml
+  title_en: 'Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring
+    Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the '
+  title_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики. Синергия Эксплорации
+    Трансцендентальных Состояний Сознания, Парадоксального Сна и Нейротренинга (в том числе с '
+  genre: reference
+  topic: consciousness-practice
+  thesis_en: 'Catalog card: an esoteric practice course framed as the school''s teaching, on sale on the school
+    website; program source site.'
+  thesis_ru: 'Карточка каталога: курс эзотерической практики в рамке учения школы, продаётся на сайте школы; источник
+    программы — сайт.'
+  rests_on:
+  - finding: f-lucid-dreams-site-title
+    relation: supports
+  - finding: f-lucid-dreams-site-size
+    relation: supports
+  - finding: f-lucid-dreams-repo-scope
+    relation: supports
+  - finding: f-lucid-dreams-repo-draft
+    relation: supports
+  - finding: f-lucid-dreams-teaching
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/tarot.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model'
+  - document: data/courses/extrasensory.yaml
+    relation: related
+    evidence: 'thematic: shared concepts altered-states, assembly-point, author-model, lucid-dream'
+  - document: data/courses/artifacts.yaml
+    relation: related
+    evidence: 'thematic: shared concepts assembly-point, author-model'
+  links_research:
+  - target: banchenko-dream-research:(private finding)
+    relation: same_topic
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi'
+    relation: same_topic
+  - target: 'school-document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir'
+    relation: same_topic
+  - target: 'school-document: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m'
+    relation: same_topic
+  - target: 'school-document: documents/what-is-cocoon-the-art-of-dreaming-first-gate'
+    relation: same_topic
+  - target: 'school-document: documents/totem-or-magical-animal-of-power'
+    relation: same_topic
+  - target: 'press: press-mentions/how-ai-helps-study-lucid-dreams'
+    relation: mentions
+  - target: 'press: press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness'
+    relation: mentions
+  - target: 'press: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits'
+    relation: mentions
+  - target: 'press: press-mentions/study-of-clear-dreams-in-russia'
+    relation: mentions
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-tarot
+  path: data/courses/tarot.yaml
+  title_en: 'Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics,
+    meta-analysis, and hermeneutics in exploring consciousness through archetypes'
+  title_ru: 'Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ
+    и герменевтика в исследовании сознания через архетипы'
+  genre: reference
+  topic: consciousness-practice
+  thesis_en: 'Catalog card: an esoteric practice course framed as the school''s teaching, on sale on the school
+    website; program source site.'
+  thesis_ru: 'Карточка каталога: курс эзотерической практики в рамке учения школы, продаётся на сайте школы; источник
+    программы — сайт.'
+  rests_on:
+  - finding: f-tarot-site-title
+    relation: supports
+  - finding: f-tarot-site-size
+    relation: supports
+  - finding: f-tarot-repo-scope
+    relation: supports
+  - finding: f-tarot-repo-draft
+    relation: supports
+  - finding: f-tarot-teaching
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/lucid-dreams.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model'
+  - document: data/courses/extrasensory.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model, evidence-ladder, tarot-arcana'
+  - document: data/courses/artifacts.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model, symbol-semiotics'
+  links_research: []
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-'
+    relation: same_topic
+  - target: 'school-document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-extrasensory
+  path: data/courses/extrasensory.yaml
+  title_en: 'Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas
+    of the brain - the synergy of neurotraining, high technology application, respiration deviation, an'
+  title_ru: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных
+    областей головного мозга - синергия нейротренинга, применения высоких технологий, девиации дыхания'
+  genre: reference
+  topic: consciousness-practice
+  thesis_en: 'Catalog card: an esoteric practice course framed as the school''s teaching, on sale on the school
+    website; program source site.'
+  thesis_ru: 'Карточка каталога: курс эзотерической практики в рамке учения школы, продаётся на сайте школы; источник
+    программы — сайт.'
+  rests_on:
+  - finding: f-extrasensory-site-title
+    relation: supports
+  - finding: f-extrasensory-site-size
+    relation: supports
+  - finding: f-extrasensory-repo-scope
+    relation: supports
+  - finding: f-extrasensory-teaching
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/breathing-practices.yaml
+    relation: related
+    evidence: 'thematic: shared concepts breathing-techniques'
+  - document: data/courses/lucid-dreams.yaml
+    relation: related
+    evidence: 'thematic: shared concepts altered-states, assembly-point, author-model, lucid-dream'
+  - document: data/courses/tarot.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model, evidence-ladder, tarot-arcana'
+  - document: data/courses/artifacts.yaml
+    relation: related
+    evidence: 'thematic: shared concepts assembly-point, author-model'
+  - document: data/courses/uap-reverse-engineering.yaml
+    relation: related
+    evidence: 'thematic: shared concepts blinding-chance-baseline, evidence-ladder'
+  links_research:
+  - target: research-hub:c-percipient-sessions-lack-blinding-and-baseline
+    relation: same_topic
+    strength: thematic
+    note_en: Public research-hub claim on blinding and chance baselines in percipient sessions; context, not support.
+    note_ru: Публичное утверждение научного хаба об ослеплении и уровне случайного угадывания в сессиях перципиентов;
+      контекст, а не подтверждение.
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications'
+    relation: same_topic
+  - target: 'school-document: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird'
+    relation: same_topic
+  - target: 'school-document: documents/know-your-caste'
+    relation: same_topic
+  - target: 'school-document: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-artifacts
+  path: data/courses/artifacts.yaml
+  title_en: 'Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use'
+  title_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство
+    и использование'
+  genre: reference
+  topic: consciousness-practice
+  thesis_en: 'Catalog card: an esoteric practice course framed as the school''s teaching, on sale on the school
+    website; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: курс эзотерической практики в рамке учения школы, продаётся на сайте школы; источник
+    программы — черновик репозитория.'
+  rests_on:
+  - finding: f-artifacts-site-title
+    relation: supports
+  - finding: f-artifacts-site-size
+    relation: supports
+  - finding: f-artifacts-repo-scope
+    relation: supports
+  - finding: f-artifacts-repo-draft
+    relation: supports
+  - finding: f-artifacts-teaching
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/lucid-dreams.yaml
+    relation: related
+    evidence: 'thematic: shared concepts assembly-point, author-model'
+  - document: data/courses/tarot.yaml
+    relation: related
+    evidence: 'thematic: shared concepts author-model, symbol-semiotics'
+  - document: data/courses/extrasensory.yaml
+    relation: related
+    evidence: 'thematic: shared concepts assembly-point, author-model'
+  links_research:
+  - target: hyperbolic-daat-crystal:(private finding)
+    relation: same_topic
+  - target: axionetic-art:(private finding)
+    relation: same_topic
+  links_other_hubs:
+  - target: 'school: arcanum12th.education course page'
+    relation: part_of
+  - target: 'school-document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment'
+    relation: same_topic
+  - target: 'school-document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course'
+    relation: same_topic
+  - target: 'school-document: documents/market-of-magical-forms-objects-and-technologies'
+    relation: same_topic
+  - target: 'school-document: documents/magical-technologies-part-one'
+    relation: same_topic
+  - target: 'school-document: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif'
+    relation: same_topic
+  - target: 'school-document: documents/does-magic-exist'
+    relation: same_topic
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001
+- id: d-uap-reverse-engineering
+  path: data/courses/uap-reverse-engineering.yaml
+  title_en: 'UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical
+    Reconstruction'
+  title_ru: 'Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической
+    реконструкции'
+  genre: reference
+  topic: uap
+  thesis_en: 'Catalog card: an esoteric practice course framed as the school''s teaching, in development and not
+    on sale; program source repo-draft.'
+  thesis_ru: 'Карточка каталога: курс эзотерической практики в рамке учения школы, в разработке и не продаётся;
+    источник программы — черновик репозитория.'
+  rests_on:
+  - finding: f-uap-reverse-engineering-not-on-site
+    relation: supports
+  - finding: f-uap-reverse-engineering-repo-scope
+    relation: supports
+  - finding: f-uap-reverse-engineering-repo-draft
+    relation: supports
+  - finding: f-uap-reverse-engineering-repo-format
+    relation: supports
+  - finding: f-uap-reverse-engineering-percipient-frame
+    relation: supports
+  source_base_en: The school's public course page and course list (read live 2026-12-19) and metadata files of the
+    private course repository at its pin. No lesson text, homework or lecture material was used.
+  source_base_ru: Публичная страница курса и список курсов на сайте школы (прочитаны вживую 2026-12-19) и файлы
+    метаданных закрытого репозитория курса на его пине. Текст уроков, домашние задания и лекции не использовались.
+  links_internal:
+  - document: data/courses/extrasensory.yaml
+    relation: related
+    evidence: 'thematic: shared concepts blinding-chance-baseline, evidence-ladder'
+  links_research:
+  - target: research-hub:c-percipient-sessions-lack-blinding-and-baseline
+    relation: same_topic
+    strength: thematic
+    note_en: Public research-hub claim on blinding and chance baselines in percipient sessions; context, not support.
+    note_ru: Публичное утверждение научного хаба об ослеплении и уровне случайного угадывания в сессиях перципиентов;
+      контекст, а не подтверждение.
+  links_other_hubs:
+  - target: 'school: Arcanum12th (not on sale)'
+    relation: part_of
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-19'
+  origin: agent:2026-12-19:run-courses-catalog-0001

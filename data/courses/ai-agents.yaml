@@ -1,0 +1,168 @@
+# data/courses/ai-agents.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: ai-agents
+status: on-sale
+group: ai
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems
+  url_ru: https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems
+title_en: AI Agents — From Theory to Living Systems
+title_ru: ИИ-агенты — от теории к живым системам
+summary_en: 'A course on AI agents: what separates an agent from ordinary software, agent architecture, language
+  models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners
+  build their own agent. The course repository adds tool calling, memory and retrieval, evaluation and production
+  operation.'
+summary_ru: 'Курс об ИИ-агентах: чем агент отличается от обычной программы, архитектура агента, языковые модели
+  как ядро, мультиагентные системы, обучение, этика и безопасность; в конце — проект собственного агента. Репозиторий
+  курса добавляет вызов инструментов, память и поиск, оценку и эксплуатацию в продакшене.'
+audience_en: The school does not state an audience. The topics suit developers and technical learners who want to
+  design agent systems.
+audience_ru: Аудиторию школа не указывает. Темы рассчитаны на разработчиков и технических слушателей, которые хотят
+  проектировать агентные системы.
+authors:
+- Mykhailo Kapustin
+program:
+  source: site
+  items:
+  - en: What is an AI Agent and Why Do We Need It
+    ru: Что такое ИИ-агент и зачем он нужен
+  - en: Agent Architecture and Mind
+    ru: Архитектура и мозг агента
+  - en: Language Models as the Core
+    ru: Языковые модели как ядро
+  - en: Multi-Agent Worlds
+    ru: Мультиагентные миры
+  - en: Learning and Evolution
+    ru: Обучение и эволюция
+  - en: Ethics, Safety, and the Future
+    ru: Этика, безопасность и будущее
+  - en: 'Final Project: Build Your Own Agent'
+    ru: 'Финальный проект: создаём собственного агента'
+format:
+  lessons:
+    value: 26
+    source: site
+  modules:
+    value: 7
+    source: site
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: agent-loop
+  en: 'Agent loop: goal, state, action, observation'
+  ru: 'Цикл агента: цель, состояние, действие, наблюдение'
+- id: reasoning-trace
+  en: Planning and reasoning traces
+  ru: Планирование и трассы рассуждений
+- id: tool-calling
+  en: Tool calling, schemas and permissions
+  ru: Вызов инструментов, схемы и права
+- id: rag-grounding
+  en: Retrieval and grounding (RAG)
+  ru: Поиск и опора на источники (RAG)
+- id: agent-memory
+  en: Agent memory types
+  ru: Типы памяти агента
+- id: multi-agent
+  en: Multi-agent roles, handoffs and supervisors
+  ru: Роли, передача задач и супервизоры в мультиагентных системах
+- id: evaluation
+  en: Benchmarks and regression suites
+  ru: Бенчмарки и регрессионные наборы
+- id: sandboxing
+  en: Sandboxing, policies and approvals
+  ru: Песочницы, политики и подтверждения
+- id: human-in-the-loop
+  en: Human in the loop
+  ru: Человек в контуре
+- id: observability
+  en: 'Observability: metrics, traces, logs'
+  ru: 'Наблюдаемость: метрики, трассы, логи'
+- id: incident-postmortem
+  en: Incident response and postmortem
+  ru: Реагирование на инциденты и постмортем
+sources:
+- citation: 'Yao, S. et al. (2022). ReAct: Synergizing Reasoning and Acting in Language Models. arXiv:2210.03629.'
+  year: 2022
+  url: https://arxiv.org/abs/2210.03629
+  kind: paper
+- citation: 'Schick, T. et al. (2023). Toolformer: Language Models Can Teach Themselves to Use Tools. arXiv:2302.04761.'
+  year: 2023
+  url: https://arxiv.org/abs/2302.04761
+  kind: paper
+- citation: 'Wu, Q. et al. (2023). AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation. arXiv:2308.08155.'
+  year: 2023
+  url: https://arxiv.org/abs/2308.08155
+  kind: paper
+- citation: 'Park, J. S. et al. (2023). Generative Agents: Interactive Simulacra of Human Behavior. arXiv:2304.03442.'
+  year: 2023
+  url: https://arxiv.org/abs/2304.03442
+  kind: paper
+- citation: 'Wang, G. et al. (2023). Voyager: An Open-Ended Embodied Agent with Large Language Models. arXiv:2305.16291.'
+  year: 2023
+  url: https://arxiv.org/abs/2305.16291
+  kind: paper
+- citation: 'Shinn, N. et al. (2023). Reflexion: Language Agents with Verbal Reinforcement Learning. arXiv:2303.11366.'
+  year: 2023
+  url: https://arxiv.org/abs/2303.11366
+  kind: paper
+- citation: 'Yang, J. et al. (2024). SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering.
+    arXiv:2405.15793.'
+  year: 2024
+  url: https://arxiv.org/abs/2405.15793
+  kind: paper
+memory:
+- id: ai-agents
+  name_en: 'AI agents: from theory to living systems (course record)'
+  name_ru: 'ИИ-агенты: от теории к живым системам (запись курса)'
+hub_studies: []
+school_texts:
+- title: 'Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/google-adk-and-startup-technical-guide-ai-agents/README.md
+- title: 'How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md
+- title: 'My Personal Exam: How I Built an MVP LLM Agent on Google ADK'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md
+- title: 'Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md
+- title: 'How to Run LLMs Locally with LM Studio: Complete Guide 2026'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md
+- title: Docling in Working with Texts, Languages, and Knowledge
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/docling-in-working-with-texts-languages-and-knowledge/README.md
+- title: 'Voice AI systems based on Jambonz: from telephony to human-machine dialogue'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md
+- title: 'The Voice AI Agent That Doesn''t Own the Phone Call: Four Channels, Honest Constraints, and an Agent That
+    Calls Itself'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md
+press_texts:
+- title: 'Building AI agent infrastructure: three paths from chaos to scalable systems'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/README.md
+- title: 'My personal exam: how I built an MVP LLM agent on Google ADK'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md
+- title: Docling in working with texts, languages, and knowledge
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/docling-in-working-with-texts-languages-and-knowledge/README.md
+related_courses:
+- slug: communication-protocols
+  via:
+  - observability
+- slug: security-ssh-debugging
+  via:
+  - incident-postmortem
+provenance:
+  site: live 2026-12-19
+  repo: ai-agents-course@0eafc5e890628404aa5a80570e6a7925995be8f1
