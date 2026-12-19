@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.2
+corner: courses-catalog
+findings:
+  - id: f-fx-cards-title-not-delivered
+    claim_en: "The lessons do not teach anything about brain areas."
+    claim_ru: "Уроки ничего не говорят о зонах мозга."
+    type: claim-check
+    polarity: negative
+    record_status: proven
+    evidence_level: E1
+    evidence: [{source: self, locator: "data/courses/fx-cards.yaml", quote: "fixture quote", relation: supports}]
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pending}
+    external: caveat
+    as_of: 2026-12-19
+    checked: 2026-12-19
+    origin: "agent:fixture"
+  - id: f-fx-breath-slow-breathing
+    claim_en: "Slow breathing near six breaths per minute is described in the literature."
+    claim_ru: "Медленное дыхание около шести вдохов в минуту описано в литературе."
+    type: review-statement
+    polarity: positive
+    record_status: stated
+    evidence_level: E2
+    evidence: [{source: zaccaro-2018, locator: "p. 3", quote: "fixture quote", relation: supports}]
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: no, circular: no}
+    verification: {mechanical: pass, semantic: pass}
+    external: ok
+    as_of: 2026-12-19
+    checked: 2026-12-19
+    origin: "agent:fixture"

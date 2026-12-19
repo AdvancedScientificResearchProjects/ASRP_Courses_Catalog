@@ -1,0 +1,928 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ror.org/03v7hjb52",
+   "name": "Advanced Scientific Research Projects LLC",
+   "alternateName": "ASRP",
+   "url": "https://asrp.tech"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog",
+   "name": "ASRP Courses Catalog",
+   "alternateName": "Каталог курсов ASRP",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "numberOfItems": 15,
+   "creator": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md",
+      "identifier": "microelectronics",
+      "name": "Fundamentals of Microelectronics and Digital Logic",
+      "alternateName": "Основы микроэлектроники и цифровой логики",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic",
+      "description": "An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. It moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. It is the first step of the school's engineering stack.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "CMOS",
+       "Logic gates and NAND",
+       "SR latch",
+       "Signal levels and thresholds",
+       "Pull-up and open-drain outputs",
+       "I2C bus",
+       "NE555 timer",
+       "Decoupling",
+       "Electrostatic discharge (ESD)",
+       "Logic analyzer",
+       "Breadboard prototyping",
+       "Hypothesis, measure, record debugging"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md",
+      "identifier": "embedded-systems",
+      "name": "Programming of Embedded Systems",
+      "alternateName": "Программирование встроенных систем",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/programming-of-embedded-systems",
+      "description": "A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certified RTOS. Later modules cover assembly, the DRAKON visual language and the history of onboard computing in the Energia-Buran programme, and the course ends with a capstone product.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/programming-of-embedded-systems"
+      ],
+      "inLanguage": [
+       "en",
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       },
+       {
+        "@type": "Person",
+        "name": "Alexandr Ovseannicov"
+       },
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "Memory map and linker script",
+       "Interrupts and ISRs",
+       "volatile and memory ordering",
+       "I2C bus",
+       "UART and SPI",
+       "CAN and CAN FD",
+       "DMA",
+       "Worst-case execution time (WCET)",
+       "Latency and jitter",
+       "Priority inversion",
+       "Preemptive scheduling",
+       "QNX microkernel",
+       "TRON / T-Kernel",
+       "Embedded Linux PREEMPT_RT",
+       "Safety case and hazard traceability",
+       "Hardware-in-the-loop and fault injection",
+       "Debugging with GDB and OpenOCD",
+       "MQTT and DDS",
+       "DRAKON visual language"
+      ],
+      "educationalLevel": "beginner",
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/rtos-embedded-os.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/robotics.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The level label and the course description are the site's wording; this catalog does not repeat the site's comparison with other institutions."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/rtos-embedded-os.md",
+      "identifier": "rtos-embedded-os",
+      "name": "RTOS and Embedded Operating Systems",
+      "alternateName": "RTOS и встраиваемые операционные системы",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems",
+      "description": "A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour. The site program names QNX and TRON/µITRON among its topics.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       },
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       }
+      ],
+      "teaches": [
+       "Hard and soft real time",
+       "Latency and jitter",
+       "Deadline and period",
+       "Preemptive scheduling",
+       "Context switch",
+       "Tickless mode",
+       "Mutexes, semaphores and queues",
+       "Priority inversion",
+       "Priority inheritance",
+       "Deadlock",
+       "Interrupts and ISRs",
+       "Static allocation and stacks",
+       "QNX microkernel",
+       "TRON / T-Kernel"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md",
+      "identifier": "communication-protocols",
+      "name": "Communication Protocols and Telemetry",
+      "alternateName": "Протоколы связи и телеметрия",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/communication-protocols-and-telemetry",
+      "description": "A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability. The site program lists LoRa, CAN, Bluetooth and infrared links.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "Layers, frames and state machines",
+       "Latency and jitter",
+       "UART and SPI",
+       "I2C bus",
+       "CAN and CAN FD",
+       "RS-485",
+       "MQTT and DDS",
+       "MQTT QoS and retained messages",
+       "CoAP and CBOR",
+       "ROS 2 graph",
+       "OPC UA",
+       "LoRa and LoRaWAN",
+       "Telemetry schema, timestamps and units",
+       "Observability: metrics, traces, logs",
+       "Secure channels and authentication"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/rtos-embedded-os.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/robotics.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/ai-agents.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/robotics.md",
+      "identifier": "robotics",
+      "name": "Robotics",
+      "alternateName": "Робототехника",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/robotics",
+      "description": "A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety. The site program covers drives, navigation and sensing, communication between robots, and human-machine interfaces.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/robotics"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "Robot as a system",
+       "Safety envelope and operating modes",
+       "Frames, transforms, forward and inverse kinematics",
+       "PID control",
+       "Actuator limits",
+       "IMU, encoders, camera, LiDAR",
+       "Sensor calibration",
+       "ROS 2 graph",
+       "Gazebo, MoveIt and the simulation-to-hardware gap",
+       "SLAM",
+       "Navigation2",
+       "LoRa and LoRaWAN",
+       "Safety case and hazard traceability",
+       "Field-test protocol"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md",
+      "identifier": "security-ssh-debugging",
+      "name": "Security, SSH and Debugging",
+      "alternateName": "Безопасность, SSH и отладка",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/security-ssh-and-debugging",
+      "description": "A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices: threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised systems.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/security-ssh-and-debugging"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "Threat model and assets",
+       "SSH keys, agents and known_hosts",
+       "Hardening",
+       "Bastion and jump hosts",
+       "Port forwarding",
+       "Debugging with GDB and OpenOCD",
+       "Core dumps and symbols",
+       "strace, journalctl and logs",
+       "Logic analyzer",
+       "Secrets and secure storage",
+       "Signed OTA updates and rollback",
+       "Incident response and postmortem",
+       "Secure channels and authentication"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/ai-agents.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. Defensive use only: practise on your own lab or on systems you are authorised to test."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/ai-agents.md",
+      "identifier": "ai-agents",
+      "name": "AI Agents — From Theory to Living Systems",
+      "alternateName": "ИИ-агенты — от теории к живым системам",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems",
+      "description": "A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent. The course repository adds tool calling, memory and retrieval, evaluation and production operation.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Mykhailo Kapustin"
+       }
+      ],
+      "teaches": [
+       "Agent loop: goal, state, action, observation",
+       "Planning and reasoning traces",
+       "Tool calling, schemas and permissions",
+       "Retrieval and grounding (RAG)",
+       "Agent memory types",
+       "Multi-agent roles, handoffs and supervisors",
+       "Benchmarks and regression suites",
+       "Sandboxing, policies and approvals",
+       "Human in the loop",
+       "Observability: metrics, traces, logs",
+       "Incident response and postmortem"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
+       }
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/finsler-geometry.md",
+      "identifier": "finsler-geometry",
+      "name": "Foundations of Finsler Geometry and Its Applications in Physics",
+      "alternateName": "Основы финслеровой геометрии и ее приложения в физике",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike",
+      "description": "A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers. The site describes it as foundations of Finsler geometry and its applications in physics.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Дмитрий Павлов"
+       }
+      ],
+      "teaches": [
+       "Minkowski norm",
+       "Finsler metric",
+       "Fundamental tensor",
+       "Geodesics",
+       "Spray and exponential map",
+       "Length, energy and the Euler–Lagrange equations",
+       "Chern connection",
+       "Cartan tensor",
+       "Flag and Ricci curvature",
+       "Berwald and Landsberg spaces",
+       "Randers metric",
+       "Zermelo navigation"
+      ],
+      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The site gives the title and program only in Russian; the English title and program here are translations."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/breathing-practices.md",
+      "identifier": "breathing-practices",
+      "name": "Breathing Practices",
+      "alternateName": "Дыхательные практики",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/breathing-practices",
+      "description": "A safety-first course on breathing: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress. The course repository describes it as free of medical promises.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/breathing-practices"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Igor Siberia"
+       }
+      ],
+      "teaches": [
+       "Breathing physiology: CO2 and O2",
+       "Autonomic nervous system",
+       "Baseline and practice journal",
+       "Red flags and stop rules",
+       "Hyperventilation and breath holds",
+       "Nasal and diaphragmatic breathing",
+       "Slow and paced breathing",
+       "Heart-rate variability (HRV)",
+       "Resonance breathing",
+       "Biofeedback",
+       "Breathing techniques as practice"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/body-building.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
+       }
+      ],
+      "comment": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. Breath holds, hyperventilation and intensive practice are not for pregnancy, cardiovascular or neurological risk, panic states, or anyone without medical clearance."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/body-building.md",
+      "identifier": "body-building",
+      "name": "Bodybuilding for Women: A Comprehensive Approach",
+      "alternateName": "Бодибилдинг для женщин: комплексный подход",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach",
+      "description": "A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan. The site program also lists cardio and nutrition.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/bodybuilding-for-women-a-comprehensive-approach"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Valeria Ovseannicova"
+       }
+      ],
+      "teaches": [
+       "Biomechanics and technique",
+       "Hypertrophy: mechanical tension and metabolic stress",
+       "Volume and intensity",
+       "Progressive overload",
+       "Training frequency and splits",
+       "Recovery",
+       "Protein intake",
+       "Mind-muscle connection",
+       "Individualisation",
+       "Red flags and stop rules"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/breathing-practices.md"
+       }
+      ],
+      "comment": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. With chronic pain, injury, pregnancy or cardiovascular or endocrine conditions, start only with a doctor's approval."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md",
+      "identifier": "lucid-dreams",
+      "name": "Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data.",
+      "alternateName": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики. Синергия Эксплорации Трансцендентальных Состояний Сознания, Парадоксального Сна и Нейротренинга (в том числе с использованием Виртуальной Реальности и других технологий для тренировки сознания ориентации в многомерных пространствах), учитывая индивидуальные особенности в рамках 'Системы Питания Человеческого Тела' ('Body Food System'), основанной на генетическом анализе человека и его микробиома и/или индивидуальных биометрических данных.",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and",
+      "description": "A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the school's concepts of the cocoon and the assembly point, modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and safe integration of the practice.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       },
+       {
+        "@type": "Person",
+        "name": "Mykhailo Kapustin"
+       }
+      ],
+      "teaches": [
+       "Lucid dream",
+       "REM sleep",
+       "Dream diary and recall",
+       "Reality testing",
+       "MILD technique",
+       "Wake back to bed (WBTB)",
+       "Hypnagogia",
+       "Dream stabilisation",
+       "Oneirology and oneirohermeneutics",
+       "Assembly point and cocoon (school teaching)",
+       "Altered states of consciousness",
+       "Author's model of the school"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
+       }
+      ],
+      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Not medical advice: sleep disorders, nightmares and mental-health conditions need a doctor. Two items of the site program are not listed here."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md",
+      "identifier": "tarot",
+      "name": "Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes",
+      "alternateName": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a",
+      "description": "A course on the Tarot as a system of symbols. The site program runs from an introduction to the Tarot system, elements and time, and the cards themselves to working with the Tarot, the school's 'secret mechanisms' and practice. The course repository treats the deck through history, semiotics, archetypes as models, hermeneutics and a practice journal.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       }
+      ],
+      "teaches": [
+       "Major and Minor Arcana",
+       "Semiotics: sign, index, icon, symbol",
+       "Archetype as a model",
+       "Hermeneutics",
+       "Projection and reflective inquiry",
+       "Spread as a question protocol",
+       "Thesis, counter-thesis, check",
+       "Confirmation bias",
+       "Practice journal",
+       "Elements and time (school teaching)",
+       "Evidence ladder",
+       "Author's model of the school"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
+       }
+      ],
+      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. A Tarot spread is not a prediction method. Nothing in the course replaces psychological, medical, legal or financial advice."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md",
+      "identifier": "extrasensory",
+      "name": "Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System')",
+      "alternateName": "Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных областей головного мозга - синергия нейротренинга, применения высоких технологий, девиации дыхания и системы Таро, как области научных исследований, с учетом индивидуальных особенностей, включая генетику и микробиом человека в рамках 'Системы Питания Человеческого Тела' ('Body Food System')",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by",
+      "description": "The school's largest esoteric course, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, both supportive and critical, and a safety file for altered-state practice.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by"
+      ],
+      "inLanguage": [
+       "ru",
+       "en"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       },
+       {
+        "@type": "Person",
+        "name": "Semiletau Uladzislau"
+       },
+       {
+        "@type": "Person",
+        "name": "Tatyana Burilova"
+       },
+       {
+        "@type": "Person",
+        "name": "Mykhailo Kapustin"
+       }
+      ],
+      "teaches": [
+       "Castes and evolution of consciousness (school teaching)",
+       "Assembly point and cocoon (school teaching)",
+       "Chakras and subtle bodies (tradition)",
+       "Extrasensory perception claims: telepathy, remote viewing, presentiment",
+       "Major and Minor Arcana",
+       "Tree of Sefirot (tradition)",
+       "Elementals and egregors (tradition)",
+       "Nadi channels and kundalini (tradition)",
+       "Altered states of consciousness",
+       "Lucid dream",
+       "Breathing techniques as practice",
+       "The '10% of the brain' myth",
+       "Blind tests and chance baseline",
+       "Evidence ladder",
+       "Author's model of the school"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/breathing-practices.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/uap-reverse-engineering.md"
+       }
+      ],
+      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md",
+      "identifier": "artifacts",
+      "name": "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use",
+      "alternateName": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production",
+      "description": "A course on amulets, talismans and 'magical machines' as cultural and technical objects. The course repository covers the artifact as a system with a user, context and protocol of use; materials, symbols and design; making and documentation; wearables with sensors and feedback; and evaluation, ethics and the limits of claims, including placebo and nocebo. The site lists one introductory lesson.",
+      "sameAs": [
+       "https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production"
+      ],
+      "inLanguage": [
+       "ru"
+      ],
+      "author": [
+       {
+        "@type": "Person",
+        "name": "Denis Banchenko"
+       }
+      ],
+      "teaches": [
+       "Artifact as a system",
+       "Protocol of use",
+       "Amulet and talisman (tradition)",
+       "Semiotics: sign, index, icon, symbol",
+       "Provenance and observation journal",
+       "Bill of materials",
+       "Wearables, sensors and feedback",
+       "Embodied interaction",
+       "Placebo and nocebo",
+       "Cultural function of objects",
+       "Assembly point and cocoon (school teaching)",
+       "Author's model of the school"
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
+       },
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
+       }
+      ],
+      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Course",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/uap-reverse-engineering.md",
+      "identifier": "uap-reverse-engineering",
+      "name": "UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction",
+      "alternateName": "Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической реконструкции",
+      "provider": {
+       "@type": "Organization",
+       "@id": "https://ror.org/03v7hjb52",
+       "name": "Advanced Scientific Research Projects LLC",
+       "alternateName": "ASRP",
+       "url": "https://asrp.tech"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/uap-reverse-engineering.md",
+      "description": "An engineering course in development on unidentified anomalous phenomena. It first separates ordinary aerial objects from anomalous candidates, then works through sensor forensics, flight dynamics, a reverse-engineering method, materials analysis, patents and a final source-graded research dossier. Propulsion and material claims are treated as claims to be tested, often with null-result experiments.",
+      "inLanguage": [
+       "en",
+       "ru"
+      ],
+      "teaches": [
+       "Unidentified anomalous phenomena (UAP)",
+       "Observation, claim and hypothesis",
+       "Evidence ladder",
+       "Chain of custody and provenance",
+       "Red team review",
+       "Sensor artefacts and parallax",
+       "Kinematics and energy budget",
+       "Functional decomposition and MBSE",
+       "Non-destructive evaluation, microscopy and spectroscopy",
+       "Null tests",
+       "Electrogravitics and reactionless-drive claims",
+       "Reading patents without overclaiming",
+       "Blind tests and chance baseline"
+      ],
+      "creativeWorkStatus": "in development, not on sale",
+      "isRelatedTo": [
+       {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
+       }
+      ],
+      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. In development, not on sale. Propulsion and material claims are studied as claims, not as established facts. Laboratory topics involve high voltage and need supervision."
+     }
+    }
+   ]
+  }
+ ]
+}
