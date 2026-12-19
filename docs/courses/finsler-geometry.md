@@ -10,7 +10,7 @@
 > **Note:** The site gives the title and program only in Russian; the English title and program here are translations.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**  
 **Group:** [Mathematics and physics](README.md#group-mathematics-physics)
 
 ## What it is and who it is for
@@ -109,7 +109,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

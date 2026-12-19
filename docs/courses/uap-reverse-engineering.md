@@ -10,7 +10,7 @@
 > **Note:** In development, not on sale. Propulsion and material claims are studied as claims, not as established facts. Laboratory topics involve high voltage and need supervision.<br>
 > The course is not on the school website yet; the heading is its working title from the course repository.
 
-**Status:** **In development, not on sale.**  
+**Status (as of 2026-12-19):** **In development, not on sale.**  
 **Group:** [UAP studies](README.md#group-uap)
 
 ## What it is and who it is for

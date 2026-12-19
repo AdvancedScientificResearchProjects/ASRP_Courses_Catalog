@@ -10,7 +10,7 @@
 > **Note:** Defensive use only: practise on your own lab or on systems you are authorised to test.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**  
 **Group:** [Engineering stack](README.md#group-engineering-stack)
 
 ## What it is and who it is for
@@ -115,7 +115,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

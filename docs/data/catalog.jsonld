@@ -9,7 +9,7 @@
    "url": "https://asrp.tech"
   },
   {
-   "@type": "ItemList",
+   "@type": "Dataset",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog",
    "name": "ASRP Courses Catalog",
    "alternateName": "Каталог курсов ASRP",
@@ -18,11 +18,26 @@
     "en",
     "ru"
    ],
-   "numberOfItems": 15,
    "creator": {
     "@id": "https://ror.org/03v7hjb52"
    },
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
    "license": "https://creativecommons.org/licenses/by/4.0/",
+   "mainEntity": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#courses"
+   },
+   "description": "Public catalog of the courses of the Arcanum12th school: what each course covers, its format, its authors and its frame, with links to the school's course pages. The courses themselves (lessons and materials) are not part of this repository.",
+   "version": "1.0.0",
+   "dateModified": "2026-12-19"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#courses",
+   "name": "ASRP Courses Catalog",
+   "alternateName": "Каталог курсов ASRP",
+   "numberOfItems": 15,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -68,18 +83,13 @@
        "Breadboard prototyping",
        "Hypothesis, measure, record debugging"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      }
      }
     },
     {
@@ -143,24 +153,13 @@
        "DRAKON visual language"
       ],
       "educationalLevel": "beginner",
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/rtos-embedded-os.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/robotics.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The level label and the course description are the site's wording; this catalog does not repeat the site's comparison with other institutions."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The level label and the course description are the site's wording; this catalog does not repeat the site's comparison with other institutions."
+      }
      }
     },
     {
@@ -213,15 +212,13 @@
        "QNX microkernel",
        "TRON / T-Kernel"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      }
      }
     },
     {
@@ -271,27 +268,13 @@
        "Observability: metrics, traces, logs",
        "Secure channels and authentication"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/rtos-embedded-os.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/robotics.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/ai-agents.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      }
      }
     },
     {
@@ -340,15 +323,13 @@
        "Safety case and hazard traceability",
        "Field-test protocol"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      }
      }
     },
     {
@@ -396,21 +377,13 @@
        "Incident response and postmortem",
        "Secure channels and authentication"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/microelectronics.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/ai-agents.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. Defensive use only: practise on your own lab or on systems you are authorised to test."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. Defensive use only: practise on your own lab or on systems you are authorised to test."
+      }
      }
     },
     {
@@ -456,15 +429,13 @@
        "Observability: metrics, traces, logs",
        "Incident response and postmortem"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/communication-protocols.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/security-ssh-debugging.md"
-       }
-      ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes."
+      }
      }
     },
     {
@@ -511,7 +482,13 @@
        "Randers metric",
        "Zermelo navigation"
       ],
-      "comment": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The site gives the title and program only in Russian; the English title and program here are translations."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes. The site gives the title and program only in Russian; the English title and program here are translations."
+      }
      }
     },
     {
@@ -557,15 +534,13 @@
        "Biofeedback",
        "Breathing techniques as practice"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/body-building.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
-       }
-      ],
-      "comment": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. Breath holds, hyperventilation and intensive practice are not for pregnancy, cardiovascular or neurological risk, panic states, or anyone without medical clearance."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. Breath holds, hyperventilation and intensive practice are not for pregnancy, cardiovascular or neurological risk, panic states, or anyone without medical clearance."
+      }
      }
     },
     {
@@ -610,12 +585,13 @@
        "Individualisation",
        "Red flags and stop rules"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/breathing-practices.md"
-       }
-      ],
-      "comment": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. With chronic pain, injury, pregnancy or cardiovascular or endocrine conditions, start only with a doctor's approval."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice. With chronic pain, injury, pregnancy or cardiovascular or endocrine conditions, start only with a doctor's approval."
+      }
      }
     },
     {
@@ -666,18 +642,13 @@
        "Altered states of consciousness",
        "Author's model of the school"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
-       }
-      ],
-      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Not medical advice: sleep disorders, nightmares and mental-health conditions need a doctor. Two items of the site program are not listed here."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Not medical advice: sleep disorders, nightmares and mental-health conditions need a doctor. Two items of the site program are not listed here."
+      }
      }
     },
     {
@@ -724,18 +695,13 @@
        "Evidence ladder",
        "Author's model of the school"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
-       }
-      ],
-      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. A Tarot spread is not a prediction method. Nothing in the course replaces psychological, medical, legal or financial advice."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. A Tarot spread is not a prediction method. Nothing in the course replaces psychological, medical, legal or financial advice."
+      }
      }
     },
     {
@@ -798,24 +764,13 @@
        "Evidence ladder",
        "Author's model of the school"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/breathing-practices.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/artifacts.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/uap-reverse-engineering.md"
-       }
-      ],
-      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth."
+      }
      }
     },
     {
@@ -862,18 +817,13 @@
        "Assembly point and cocoon (school teaching)",
        "Author's model of the school"
       ],
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/lucid-dreams.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/tarot.md"
-       },
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
-       }
-      ],
-      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson."
+      }
      }
     },
     {
@@ -914,12 +864,13 @@
        "Blind tests and chance baseline"
       ],
       "creativeWorkStatus": "in development, not on sale",
-      "isRelatedTo": [
-       {
-        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/extrasensory.md"
-       }
-      ],
-      "comment": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. In development, not on sale. Propulsion and material claims are studied as claims, not as established facts. Laboratory topics involve high voltage and need supervision."
+      "isPartOf": {
+       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog#catalog"
+      },
+      "comment": {
+       "@type": "Comment",
+       "text": "Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed. In development, not on sale. Propulsion and material claims are studied as claims, not as established facts. Laboratory topics involve high voltage and need supervision."
+      }
      }
     }
    ]

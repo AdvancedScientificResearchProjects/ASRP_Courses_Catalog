@@ -10,7 +10,7 @@
 > **Note:** A Tarot spread is not a prediction method. Nothing in the course replaces psychological, medical, legal or financial advice.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**  
 **Group:** [Consciousness and practice](README.md#group-consciousness-practice)
 
 ## What it is and who it is for
@@ -121,7 +121,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

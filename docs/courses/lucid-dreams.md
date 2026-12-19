@@ -10,7 +10,7 @@
 > **Note:** The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Not medical advice: sleep disorders, nightmares and mental-health conditions need a doctor. Two items of the site program are not listed here.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**  
 **Group:** [Consciousness and practice](README.md#group-consciousness-practice)
 
 ## What it is and who it is for
@@ -140,7 +140,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

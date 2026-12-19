@@ -9,7 +9,7 @@
 > **Educational course.** Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**  
 **Group:** [Artificial intelligence](README.md#group-ai)
 
 ## What it is and who it is for
@@ -127,7 +127,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

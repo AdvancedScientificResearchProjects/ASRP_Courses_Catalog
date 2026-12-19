@@ -60,7 +60,7 @@ L = {
                                      f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
         map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses by group; lines join courses that share concepts "
                            f"({len(m['shared'])} concepts are shared by two or more courses)"),
-        passport="**Passport:** `{repo}` · status `{status}` · repository visibility `{vis}` · machine-readable: "
+        passport="**Passport:** `{repo}` · status `{status}` · version `{ver}` · data as of {date} · repository visibility `{vis}` · machine-readable: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "All courses", "docs/courses/README", "", "Every course: by group, with format and status"),
              ("families", "Course groups", "README", "groups", "The groups and the courses in each"),
@@ -94,7 +94,7 @@ L = {
         # card
         title_note_site="The heading is the course title as the school website publishes it.",
         title_note_repo="The course is not on the school website yet; the heading is its working title from the course repository.",
-        note="Note", status="Status", group="Group",
+        note="Note", status="Status", as_of="as of", group="Group",
         buy="Buy / details on the school website", not_sale="In development, not on sale.",
         what_h="What it is and who it is for", for_whom="For whom",
         format_h="Format", src="Source", src_site="school website", src_repo="course repository", src_none="—",
@@ -132,6 +132,7 @@ L = {
         record={"proven": "record matches the source text", "stated": "stated", "open": "open", "refuted": "refuted"},
         where_h="On the school website",
         prov_h="Where the data comes from", prov_site="School website", prov_repo="Course repository", prov_repo_v="private; described, not linked",
+        prov_site_v="live pages checked on {}",
         card_disc=("This card describes the course in the catalog's own words; it is not the course and does not certify or "
                    "endorse it. Lessons and materials are closed and are not quoted here."),
         crumbs_root="ASRP Courses Catalog",
@@ -152,7 +153,7 @@ L = {
                                      f"(в продаже — {on}" + (f", в разработке — {dev}" if dev else "") + ")"),
         map_alt=lambda m: (f"Карта каталога: курсов — {len(m['courses'])}, по группам; линии соединяют курсы с общими "
                            f"понятиями (общих для двух и более курсов понятий — {len(m['shared'])})"),
-        passport="**Паспорт:** `{repo}` · статус `{status}` · видимость репозитория `{vis}` · машиночитаемо: "
+        passport="**Паспорт:** `{repo}` · статус `{status}` · версия `{ver}` · данные на {date} · видимость репозитория `{vis}` · машиночитаемо: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "Все курсы", "docs/courses/README", "", "Каждый курс: по группам, с форматом и статусом"),
              ("families", "Группы курсов", "README", "groups", "Группы и курсы в каждой"),
@@ -185,7 +186,7 @@ L = {
         col_concept="Понятие", col_in="В курсах",
         title_note_site="Заголовок — название курса так, как его публикует сайт школы.",
         title_note_repo="Курса пока нет на сайте школы; заголовок — его рабочее название из репозитория курса.",
-        note="Примечание", status="Статус", group="Группа",
+        note="Примечание", status="Статус", as_of="на", group="Группа",
         buy="Купить / подробнее на сайте школы", not_sale="В разработке, не продаётся.",
         what_h="Что это и для кого", for_whom="Для кого",
         format_h="Формат", src="Источник", src_site="сайт школы", src_repo="репозиторий курса", src_none="—",
@@ -223,6 +224,7 @@ L = {
         record={"proven": "запись совпадает с текстом источника", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"},
         where_h="На сайте школы",
         prov_h="Происхождение данных", prov_site="Сайт школы", prov_repo="Репозиторий курса", prov_repo_v="закрыт; описан, без ссылки",
+        prov_site_v="живые страницы проверены {}",
         card_disc=("Карточка описывает курс словами каталога; это не сам курс, и она его не сертифицирует и не рекомендует. "
                    "Уроки и материалы закрыты и здесь не цитируются."),
         crumbs_root="Каталог курсов ASRP",
@@ -351,6 +353,7 @@ def landing(m, lang):
     o += p.figure("hero-banner", t["hero_alt"](m, on, dev))
     o += ["</div>", "", "<!-- asrp.memory:passport -->",
           "> " + t["passport"].format(repo=m["repo"], status=m["status"].lower(), vis=m["visibility"].lower(),
+                                      ver=m["version"], date=m["date"],
                                       meta="metadata.yaml", ld="docs/data/catalog.jsonld", llms="llms.txt"), "",
           f"## {t['start']}", "", '<a id="navigation"></a>', "", f"|   | {t['section']} |", "|:-:|---|"]
     for ico, name, stem, anchor, sub in t["nav"]:
@@ -463,7 +466,7 @@ def card(m, c, lang, prev, nxt):
     o += ["> " + "<br>\n> ".join(q), ""]
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
-    o += [f"**{t['status']}:** {st}  ", f"**{t['group']}:** {p.link('docs/courses/README', esc(c['group_obj'][lang]), group_anchor(c['group_obj']))}", ""]
+    o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}  ", f"**{t['group']}:** {p.link('docs/courses/README', esc(c['group_obj'][lang]), group_anchor(c['group_obj']))}", ""]
     o += [f"## {t['what_h']}", "", c["summary_" + lang] or "—", ""]
     if c["audience_" + lang]:
         o += [f"**{t['for_whom']}:** {c['audience_' + lang]}", ""]
@@ -545,7 +548,8 @@ def card(m, c, lang, prev, nxt):
     prov = c["provenance"] or {}
     rows = []
     if prov.get("site") and c["status"] == "on-sale":
-        rows.append(f"| {t['prov_site']} | {esc(prov['site'])} |")
+        d = site_date(c)
+        rows.append(f"| {t['prov_site']} | {t['prov_site_v'].format(d) if d else esc(prov['site'])} |")
     if prov.get("repo"):
         rows.append(f"| {t['prov_repo']} | {t['prov_repo_v']} |")
     if rows:
@@ -559,6 +563,12 @@ def card(m, c, lang, prev, nxt):
     if nav:
         o += [" · ".join(nav), ""]
     return p.path, o
+
+
+def site_date(c) -> str:
+    """ISO date of the live-site check from provenance.site ("live 2026-12-19"), or ""."""
+    mm = re.search(r"\d{4}-\d{2}-\d{2}", str((c.get("provenance") or {}).get("site") or ""))
+    return mm.group(0) if mm else ""
 
 
 # ------------------------------------------------------------------ machine-readable
@@ -593,15 +603,28 @@ def jsonld(m) -> str:
             n["educationalLevel"] = str(c["format"]["level"][0])
         if c["status"] != "on-sale":
             n["creativeWorkStatus"] = "in development, not on sale"
-        if c["related"]:
-            n["isRelatedTo"] = [{"@id": f"{blob}/docs/courses/{r['slug']}.md"} for r in c["related"]]
-        n["comment"] = " ".join([m["frames"][f]["en"] for f in c["frames"] if f in m["frames"]]
-                                + ([c["caveat_en"]] if c["caveat_en"] else []))
+        # Related courses stay in the cards: schema.org has no Course-to-Course relation (isRelatedTo is for
+        # Product/Service). The frame and caveat go into a Comment node (comment expects Comment, not Text).
+        n["isPartOf"] = {"@id": f"{repo_url(m)}#catalog"}
+        n["comment"] = {"@type": "Comment", "text": " ".join(
+            [m["frames"][f]["en"] for f in c["frames"] if f in m["frames"]] + ([c["caveat_en"]] if c["caveat_en"] else []))}
         items.append({"@type": "ListItem", "position": i, "item": n})
-    g = [org_node(m),
-         {"@type": "ItemList", "@id": f"{repo_url(m)}#catalog", "name": m["title_en"], "alternateName": m["title_ru"],
-          "url": repo_url(m), "inLanguage": ["en", "ru"], "numberOfItems": len(items), "creator": {"@id": catalog.ROR},
-          "license": "https://creativecommons.org/licenses/by/4.0/", "itemListElement": items}]
+    # The catalog is a Dataset (creator, licence, version: CreativeWork properties); the course list is its
+    # mainEntity, an ItemList (Intangible, so it carries no licence or creator of its own).
+    ds = {"@type": "Dataset", "@id": f"{repo_url(m)}#catalog", "name": m["title_en"], "alternateName": m["title_ru"],
+          "url": repo_url(m), "inLanguage": ["en", "ru"], "creator": {"@id": catalog.ROR},
+          "publisher": {"@id": catalog.ROR}, "license": "https://creativecommons.org/licenses/by/4.0/",
+          "mainEntity": {"@id": f"{repo_url(m)}#courses"}}
+    desc = ((m["meta"].get("catalog") or {}).get("description_en") or "").strip()
+    if desc:
+        ds["description"] = " ".join(desc.split())
+    if m["version"]:
+        ds["version"] = str(m["version"])
+    if m["date"]:
+        ds["dateModified"] = m["date"]
+    g = [org_node(m), ds,
+         {"@type": "ItemList", "@id": f"{repo_url(m)}#courses", "name": m["title_en"], "alternateName": m["title_ru"],
+          "numberOfItems": len(items), "itemListElement": items}]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=1) + "\n"
 
 
@@ -630,13 +653,15 @@ def llms(m) -> str:
           "- Course titles are quoted as the school website publishes them; the catalog does not confirm what a title promises.",
           "- ASRP research is linked as related reading, never as support for a course claim.",
           "- No prices: buy and details only on the school website.",
-          "- Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", ""]
+          "- Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
+          GEN, ""]
     return "\n".join(o)
 
 
 def citation(m) -> str:
     date = m["date"] or "2026-12-19"
     return "\n".join([
+        "# generated by tools/build_pages.py from metadata.yaml; do not edit by hand",
         "cff-version: 1.2.0",
         'message: "If you use this catalog, please cite it as below."',
         f'title: "{m["title_en"]}: public catalog of the {m["school"]["name"]} school courses"',
@@ -663,7 +688,7 @@ def changelog(m, lang) -> list[str]:
     if lang == "en":
         return [p.switch(), "", f"[{m['repo']}](README.md) › **Changelog**", "", "# Changelog", "", GEN, "",
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
-                "## [Unreleased]", "", "## [2026-12-19]", "", "### Changed",
+                "## [Unreleased]", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- The internal course hub (`asrp.courses-hub`) becomes the public course catalog (`ASRP_Courses_Catalog`).",
                 "- Course repositories, internal documents and tooling moved to a closed module, `private/`, that a public clone does not fetch.",
                 "", "### Added",
@@ -673,7 +698,7 @@ def changelog(m, lang) -> list[str]:
                 "- Licensing: CC BY 4.0 for text, MIT for code in `tools/` and `tests/`, `NOTICE` for boundaries.", ""]
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **История изменений**", "", "# История изменений", "", GEN, "",
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
-            "## [Не выпущено]", "", "## [2026-12-19]", "", "### Изменено",
+            "## [Не выпущено]", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- Внутренний хаб курсов (`asrp.courses-hub`) становится публичным каталогом курсов (`ASRP_Courses_Catalog`).",
             "- Репозитории курсов, внутренние документы и инструменты вынесены в закрытый модуль `private/`, который публичный клон не загружает.",
             "", "### Добавлено",
@@ -772,7 +797,8 @@ def notice(m) -> str:
         "3. Cited works and bibliographic data listed in the cards remain the property of their authors and",
         "   publishers; the catalog cites them for identification only.",
         "4. Names, logos and trademarks are not licensed.", "",
-        "Where a file or folder carries its own licence statement, that statement prevails for that item.", ""])
+        "Where a file or folder carries its own licence statement, that statement prevails for that item.", "",
+        "(Generated by tools/build_pages.py from metadata.yaml; do not edit by hand.)", ""])
 
 
 def license_cc(m) -> str:

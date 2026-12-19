@@ -10,7 +10,7 @@
 > **Note:** The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**  
 **Group:** [Consciousness and practice](README.md#group-consciousness-practice)
 
 ## What it is and who it is for
@@ -137,7 +137,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---

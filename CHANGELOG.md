@@ -10,7 +10,7 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
-## [2026-12-19]
+## [1.0.0] - 2026-12-19
 
 ### Changed
 - The internal course hub (`asrp.courses-hub`) becomes the public course catalog (`ASRP_Courses_Catalog`).

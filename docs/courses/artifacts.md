@@ -10,7 +10,7 @@
 > **Note:** Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status:** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**  
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**  
 **Group:** [Consciousness and practice](README.md#group-consciousness-practice)
 
 ## What it is and who it is for
@@ -132,7 +132,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live 2026-12-19 |
+| School website | live pages checked on 2026-12-19 |
 | Course repository | private; described, not linked |
 
 ---
