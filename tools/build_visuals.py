@@ -18,6 +18,7 @@ filled dot, in development a dashed ring, and both are named in the legend and i
 from __future__ import annotations
 
 import argparse
+import itertools
 import math
 import sys
 from pathlib import Path
@@ -25,8 +26,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
 from catalog import short  # noqa: E402
-from style import (C, DESKTOP_W, PHONE_W, OPACITY, Canvas, chip, chips, col, footer, header, icon,  # noqa: E402
-                   plural_ru, status_dot, text_w, wrap)
+from style import (C, CAVEAT_MARK, DESKTOP_W, PHONE_W, OPACITY, Canvas, LayoutError, chip, chips, col, footer,  # noqa: E402
+                   gcol, header, icon, plural_ru, status_dot, text_w, text_y, wrap)
 
 OUT_REL = Path("docs") / "assets" / "visuals"
 HERO_ART_X1, HERO_TEXT_X = 524, 556   # desktop banner: constellation ends / text column starts (canvas units)
@@ -55,11 +56,23 @@ T = {
         on_sale=lambda n: f"{n} on sale", in_dev=lambda n: f"{n} in development",
         on_sale_w="on sale on the school website", in_dev_w="in development, not on sale",
         map_k="CATALOG MAP", map_t=lambda m: f"{n_courses(len(m['courses']), 'en')} in {n_groups(len(m['groups']), 'en')}, linked by shared concepts",
-        map_s="Each card is one course. A line joins two courses that share concepts; a thicker line, more shared concepts.",
+        map_s="Each row is one course. A numbered disc where a row meets a column: those two courses share that many "
+              "concepts. Shaded blocks hold the pairs inside one course group.",
+        map_s_ph="One card per course group: its courses (dots), linked pairs inside, links to other groups.",
+        pairs_in_ph=lambda k: f"{k} {'pair' if k == 1 else 'pairs'} inside",
+        pairs_in=lambda n, k: f"{n_courses(n, 'en')} · {k} linked {'pair' if k == 1 else 'pairs'} inside",
+        pairs_x=lambda g, k: f"↔ {g}: {k} {'pair' if k == 1 else 'pairs'}",
+        caveat_chip="frame: practice / not medical advice",
         shared_h="Concepts shared by two or more courses", top=lambda k, n: f"(the {k} most shared of {n})",
         linked="linked to", none_linked="no shared concepts recorded",
         cm_k="COURSE CONCEPT MAP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
-        cm_s="Key concepts of the course. Cyan concepts are shared with other courses of the catalog; lines lead to the related courses.",
+        cm_s="Key concepts of the course. Left: concepts found only in this course. Right: each related course with the "
+             "concepts it shares (cyan).",
+        cm_s_ph="Key concepts of the course. Cyan concepts are shared with other courses; the related courses are listed below.",
+        cm_s_none="Key concepts of the course. None of them appears in another course of the catalog.",
+        key_h="Key concepts", n_sh=lambda n: f"{n} shared",
+        also="Also in other catalog courses",
+        caveat={"esoteric": "Practice and tradition, not a scientifically confirmed method", "health": "Not medical advice"},
         via="via", no_rel="No related course is recorded for this course.",
         no_sh="No concept of this course appears in another course of the catalog.",
         drawn="Each course is a dot (filled cyan: on sale on the school website; dashed grey ring: in development, not on sale), "
@@ -72,11 +85,23 @@ T = {
         on_sale=lambda n: f"в продаже: {n}", in_dev=lambda n: f"в разработке: {n}",
         on_sale_w="в продаже на сайте школы", in_dev_w="в разработке, не продаётся",
         map_k="КАРТА КАТАЛОГА", map_t=lambda m: f"{n_courses(len(m['courses']), 'ru')} в {len(m['groups'])} {plural_ru(len(m['groups']), 'группе', 'группах', 'группах')}, связанных общими понятиями",
-        map_s="Каждая карточка — один курс. Линия соединяет два курса с общими понятиями; чем толще линия, тем их больше.",
+        map_s="Каждая строка — один курс. Диск с числом на пересечении строки и столбца: у этих двух курсов столько "
+              "общих понятий. Затенённые блоки — пары внутри одной группы курсов.",
+        map_s_ph="Карточка — группа курсов: её курсы (точки), связанные пары внутри, связи с другими группами.",
+        pairs_in_ph=lambda k: f"пар внутри: {k}",
+        pairs_in=lambda n, k: f"{n_courses(n, 'ru')} · связанных пар внутри: {k}",
+        pairs_x=lambda g, k: f"↔ {g}: {k} {plural_ru(k, 'пара', 'пары', 'пар')}",
+        caveat_chip="рамка: практика / не медицина",
         shared_h="Понятия, общие для двух и более курсов", top=lambda k, n: f"({k} самых частых из {n})",
         linked="связан с", none_linked="общих понятий не записано",
         cm_k="КАРТА ПОНЯТИЙ КУРСА", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
-        cm_s="Ключевые понятия курса. Голубые понятия есть и в других курсах каталога; линии ведут к связанным курсам.",
+        cm_s="Ключевые понятия курса. Слева — понятия только этого курса. Справа — каждый связанный курс и общие с ним "
+             "понятия (голубые).",
+        cm_s_ph="Ключевые понятия курса. Голубые понятия есть и в других курсах; связанные курсы перечислены ниже.",
+        cm_s_none="Ключевые понятия курса. Ни одно из них не встречается в других курсах каталога.",
+        key_h="Ключевые понятия", n_sh=lambda n: f"общих: {n}",
+        also="Есть и в других курсах каталога",
+        caveat={"esoteric": "Практика и традиция, не научно подтверждённый метод", "health": "Не медицинская рекомендация"},
         via="через", no_rel="Связанные курсы для этого курса не записаны.",
         no_sh="Ни одно понятие этого курса не встречается в других курсах каталога.",
         drawn="Каждый курс — точка (залитая голубая: в продаже на сайте школы; пунктирное серое кольцо: в разработке, "
@@ -110,12 +135,81 @@ def legend_items(m, lang, cv):
     return items
 
 
+T["en"].update(links_x="Links between course groups", see_map="Course-by-course links are listed with the catalog map.",
+               in_dev_mark="in development, not on sale")
+T["ru"].update(links_x="Связи между группами курсов", see_map="Связи курс за курсом перечислены у карты каталога.",
+               in_dev_mark="в разработке, не продаётся")
+
+
+T["en"].update(src_h="Public sources the course draws on",
+               kinds={"book": "book", "paper": "paper", "standard": "standard", "archive": "archive", "web": "web"})
+T["ru"].update(src_h="Публичные источники, на которых построен курс",
+               kinds={"book": "книга", "paper": "статья", "standard": "стандарт", "archive": "архив", "web": "веб"})
+
+
+def source_line(x, lang) -> str:
+    yr = str(x.get("year") or "")
+    return x["citation"] + (f" ({yr})" if yr and yr not in x["citation"] else "")
+
+
+def sources_block(cv: Canvas, c, lang, x, top, bw) -> float:
+    """Heading + one row per public source: a kind tag (muted pill) and the wrapped citation. Returns bottom y."""
+    t, S = T[lang], cv.S
+    y = cv.para(x, top + 14, t["src_h"], 14 if not cv.phone else 15, bw, 20, weight=700, fill=gcol(c["group"])) - 6
+    kinds = [t["kinds"].get(src.get("kind"), src.get("kind") or "") for src in c["sources"]]
+    kw = max((text_w(k, S["small"]) for k in kinds), default=0) + 16     # one tag width: citations align
+    for src, kind in zip(c["sources"], kinds):
+        cv.rect(x, y, kw, 22, C["bg"], rx=11, stroke=C["border"])
+        cv.text(x + kw / 2, text_y(y, 22, S["small"]), kind, S["small"], fill=C["muted"], anchor="middle")
+        y = cv.para(x + kw + 10, text_y(y, 22, S["label"]), source_line(src, lang), S["label"], bw - kw - 10,
+                    S["label"] + 5) + 6
+    return y
+
+
+def lines(*parts) -> str:
+    """Figure <desc>: a summary sentence, then one line per item (pages fold it as a bullet list)."""
+    return "\n".join(p for p in parts if p)
+
+
+def caveat_of(c, lang) -> str:
+    """Gold frame marker for esoteric / health courses ('' for technical ones)."""
+    cav = T[lang]["caveat"]
+    return " · ".join(cav[f] for f in ("esoteric", "health") if f in c["frames"])
+
+
+# ------------------------------------------------------------------ group order (linked groups side by side)
+def group_links(m) -> dict:
+    """{(i, j): linked course pairs} between groups i < j (indices into m['groups'])."""
+    gi = {c["slug"]: i for i, g in enumerate(m["groups"]) for c in g["courses"]}
+    out = {}
+    for a, b in m["pairs"]:
+        i, j = sorted((gi[a], gi[b]))
+        if i != j:
+            out[(i, j)] = out.get((i, j), 0) + 1
+    return out
+
+
+def grid_order(m, cols: int) -> list:
+    """Groups on a cols-wide grid with linked groups adjacent, so no link line crosses another cluster
+    (infographic rule: order nodes to minimise long links). Exhaustive up to 8 groups; ties keep metadata order."""
+    n, links = len(m["groups"]), group_links(m)
+    if n > 8 or not links:
+        return list(m["groups"])
+
+    def cost(perm):
+        at = {g: divmod(k, cols) for k, g in enumerate(perm)}
+        return sum(v * (abs(at[i][0] - at[j][0]) + abs(at[i][1] - at[j][1])) for (i, j), v in links.items())
+
+    best = min(itertools.permutations(range(n)), key=lambda q: (cost(q), q))
+    return [m["groups"][k] for k in best]
+
+
 # ------------------------------------------------------------------ constellation (hero)
 def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
     """Course groups as clusters (hub hero pattern); lines join courses that share concepts. Returns bottom y."""
-    groups = m["groups"]
-    n = len(groups)
+    n = len(m["groups"])
     cols = max(1, min(cols, n))
+    groups = grid_order(m, cols)
     rows = -(-n // cols)
     cw = (x1 - x0) / cols
     size = cv.S["label"]
@@ -145,23 +239,27 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
                f'stroke-width="{w:.1f}" opacity="{OPACITY["link"]}"/>')
     for g, cx, cy, rr, lb, ly in cells:
         for k, line in enumerate(lb):
-            cv.text(cx, ly + size + k * (size + 4), line, size, weight=700, fill=C["muted"], anchor="middle", halo=True)
+            cv.text(cx, ly + size + k * (size + 4), line, size, weight=700, fill=gcol(g["id"]), anchor="middle", halo=True)
         for c in g["courses"]:
             cv.add(status_dot(c["status"], *pos[c["slug"]], 6.5))
     return y
 
 
+def group_link_items(m, lang):
+    gl = group_links(m)
+    return [T[lang]["pairs_x"](f"{gname(m['groups'][i], lang)} ↔ {gname(m['groups'][j], lang)}", v)[2:]   # drop "↔ "
+            for (i, j), v in sorted(gl.items())]
+
+
 def hero_desc(m, lang):
     t = T[lang]
     on, dev = counts(m)
-    parts = []
-    for g in m["groups"]:
-        names = ", ".join(f"{short(c, lang)} ({t['on_sale_w'] if c['status'] == 'on-sale' else t['in_dev_w']})" for c in g["courses"])
-        parts.append(f"{gname(g, lang)}: {names}")
-    links = "; ".join(f"{cname(m, a, lang)} ↔ {cname(m, b, lang)} ({len(v)})" for (a, b), v in m["pairs"].items())
     head = (f"{t['kicker']}. {m['title_' + lang]}. {t['sub']} {n_courses(len(m['courses']), lang)}: "
-            f"{t['on_sale'](on)}" + (f", {t['in_dev'](dev)}" if dev else "") + ". ")
-    return head + f"{t['drawn']}. " + ". ".join(parts) + (f". {links}." if links else ".")
+            f"{t['on_sale'](on)}" + (f", {t['in_dev'](dev)}" if dev else "") + f". {t['drawn']}.")
+    groups = [f"{gname(g, lang)}: " + ", ".join(short(c, lang) + ("" if c["status"] == "on-sale" else f" ({t['in_dev_mark']})")
+                                                for c in g["courses"]) for g in m["groups"]]
+    gl = group_link_items(m, lang)
+    return lines(head, *groups, (f"{t['links_x']}: " + "; ".join(gl) + ".") if gl else "", t["see_map"])
 
 
 def hero(m, lang, w):
@@ -199,89 +297,149 @@ def partners(m, slug):
     return out
 
 
-def catalog_desc(m, lang):
+def catalog_desc(m, lang, phone=False):
     t = T[lang]
-    parts = []
+    if phone:
+        gl = group_links(m)
+        idx = {g["id"]: i for i, g in enumerate(m["groups"])}
+        rows = []
+        for g in grid_order(m, 1):
+            i = idx[g["id"]]
+            inside = sum(1 for a, b in m["pairs"] if a in {c["slug"] for c in g["courses"]} and b in {c["slug"] for c in g["courses"]})
+            xs = [t["pairs_x"](gname(m["groups"][j if i == k else k], lang), v)[2:] for (k, j), v in gl.items() if i in (k, j)]
+            rows.append(f"{gname(g, lang)}: " + ", ".join(short(c, lang) for c in g["courses"]) + f" — {t['pairs_in'](len(g['courses']), inside)}"
+                        + ("; " + "; ".join(xs) if xs else ""))
+        return lines(f"{t['map_t'](m)}. {t['map_s_ph']}", *rows)
+    rows = []
     for g in m["groups"]:
-        cs = []
         for c in g["courses"]:
             p = partners(m, c["slug"])
             st = t["on_sale_w"] if c["status"] == "on-sale" else t["in_dev_w"]
-            rel = (f"; {t['linked']}: " + ", ".join(f"{cname(m, s, lang)} ({len(v)})" for s, v in p)) if p else f"; {t['none_linked']}"
-            cs.append(f"{short(c, lang)} ({st}{rel})")
-        parts.append(f"{gname(g, lang)}: " + ", ".join(cs))
+            rel = (f"{t['linked']}: " + ", ".join(f"{cname(m, s, lang)} ({len(v)})" for s, v in p)) if p else t["none_linked"]
+            rows.append(f"{short(c, lang)} ({gname(g, lang)}; {st}): {rel}")
     sh = "; ".join(f"{e[lang]} ({len(e['courses'])})" for e in m["shared"])
-    return (f"{t['map_t'](m)}. {t['map_s']} " + ". ".join(parts) + "."
-            + (f" {t['shared_h']}: {sh}." if sh else ""))
+    return lines(f"{t['map_t'](m)}. {t['map_s']}", *rows, f"{t['shared_h']}: {sh}." if sh else "")
+
+
+def catalog_matrix(cv: Canvas, m, lang, y) -> float:
+    """Desktop: course-by-course matrix (data-viz rule: a matrix instead of crossing lines once a node has many links).
+    Rows and numbered columns follow the group order; a disc holds the number of shared concepts of the pair."""
+    lab = cv.S["label"]
+    order = [c for g in m["groups"] for c in g["courses"]]
+    num = {c["slug"]: k + 1 for k, c in enumerate(order)}
+    n_sh = {}
+    for (a, b), via in m["pairs"].items():
+        n_sh[(a, b)] = n_sh[(b, a)] = len(via)
+    gap = 8
+    name_x = cv.pad + 42
+    lw = max(text_w(short(c, lang), lab, True) + (22 if caveat_of(c, lang) else 0) for c in order) + 42 + 14
+    cw = min(36.0, (cv.w - 2 * cv.pad - lw - gap * (len(m["groups"]) - 1)) / len(order))
+    if cw < 28:
+        raise LayoutError(f"catalog matrix columns too narrow ({cw:.0f})")
+    rh = cw
+    x_end = cv.w - cv.pad
+    colx, x = {}, x_end - (cw * len(order) + gap * (len(m["groups"]) - 1))
+    mx0 = x
+    for g in m["groups"]:
+        for c in g["courses"]:
+            colx[c["slug"]] = x + cw / 2
+            x += cw
+        x += gap
+    for c in order:
+        cv.text(colx[c["slug"]], y + 14, str(num[c["slug"]]), lab, weight=700, fill=C["muted"], anchor="middle")
+    y += 24
+    rows, blocks = {}, []
+    for g in m["groups"]:
+        cv.add(f'<line x1="{cv.pad}" y1="{y + 3:.1f}" x2="{x_end}" y2="{y + 3:.1f}" stroke="{C["border"]}"/>')
+        cv.text(cv.pad, y + 21, gname(g, lang), 14, weight=700, fill=gcol(g["id"]), maxw=mx0 - cv.pad - 8)
+        y += 28
+        top = y
+        for c in g["courses"]:
+            rows[c["slug"]] = y + rh / 2
+            y += rh
+        blocks.append((g, top, y))
+    for g, top, bot in blocks:      # pairs inside one group: shaded diagonal block
+        xs = [colx[c["slug"]] for c in g["courses"]]
+        cv.rect(min(xs) - cw / 2, top, max(xs) - min(xs) + cw, bot - top, C["panel_hi"], rx=6, stroke=gcol(g["id"]))
+        cv.els[-1] = cv.els[-1].replace("/>", ' stroke-opacity=".55"/>')
+    for c in order:                 # faint row guide from the name to the last column
+        yy = rows[c["slug"]]
+        cv.add(f'<line x1="{mx0 - 6:.1f}" y1="{yy:.1f}" x2="{x_end:.1f}" y2="{yy:.1f}" stroke="{C["border"]}" '
+               f'stroke-opacity=".6"/>')
+    for a in order:
+        for b in order:
+            cx, cy = colx[b["slug"]], rows[a["slug"]]
+            k = n_sh.get((a["slug"], b["slug"]))
+            if a is b:
+                cv.add(f'<line x1="{cx - 5:.1f}" y1="{cy:.1f}" x2="{cx + 5:.1f}" y2="{cy:.1f}" stroke="{C["muted"]}" '
+                       f'stroke-opacity=".5" stroke-width="1.4"/>')
+            elif k:
+                r = min(cw / 2 - 3, 9.5 + 1.0 * (k - 1))
+                cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{col("link")}"/>')
+                cv.text(cx, cy + lab * 0.36, str(k), lab, weight=700, fill=C["bg"], anchor="middle")
+            else:
+                cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="1.6" fill="{C["muted"]}" opacity=".45"/>')
+    for c in order:
+        yy = rows[c["slug"]]
+        cv.text(cv.pad + 18, yy + lab * 0.36, str(num[c["slug"]]), lab, weight=700, fill=C["muted"], anchor="end")
+        cv.add(status_dot(c["status"], cv.pad + 30, yy, 5))
+        cv.text(name_x, yy + lab * 0.36, short(c, lang), lab, weight=700, maxw=mx0 - name_x - 30)
+        if caveat_of(c, lang):    # one aligned column of gold diamonds, left of the matrix
+            cv.text(mx0 - 20, yy + lab * 0.36, CAVEAT_MARK, lab, fill=col("caveat"), anchor="middle")
+    return y + 8
+
+
+def catalog_groups_phone(cv: Canvas, m, lang, y) -> float:
+    """Phone: one card per course group (courses as status dots, pairs inside, links to other groups)."""
+    t, S = T[lang], cv.S
+    gl = group_links(m)
+    idx = {g["id"]: i for i, g in enumerate(m["groups"])}
+    x0, bw = cv.pad, cv.w - 2 * cv.pad
+    for g in grid_order(m, 1):
+        i = idx[g["id"]]
+        slugs = {c["slug"] for c in g["courses"]}
+        inside = sum(1 for a, b in m["pairs"] if a in slugs and b in slugs)
+        at = len(cv.els)
+        top = y
+        yy = cv.para(x0 + 14, y + 24, gname(g, lang), 15, bw - 28, 20, weight=700, fill=gcol(g["id"]))
+        for k, c in enumerate(g["courses"]):     # one dot per course, then the pair count on the same line
+            cv.add(status_dot(c["status"], x0 + 20 + k * 18, yy - 5, 5))
+        xt = x0 + 20 + len(g["courses"]) * 18
+        yy = cv.para(xt, yy, t["pairs_in_ph"](inside), S["small"], x0 + bw - 14 - xt, S["small"] + 6, fill=C["muted"])
+        for (a, b), v in sorted(gl.items()):
+            if i in (a, b):
+                other = m["groups"][b if a == i else a]
+                yy = cv.para(x0 + 14, yy, t["pairs_x"](gname(other, lang), v), S["small"], bw - 28, S["small"] + 6,
+                             weight=700, fill=col("link"))
+        h = yy - top - 4
+        cv.els.insert(at, f'<rect x="{x0}" y="{top:.1f}" width="{bw}" height="{h:.1f}" rx="10" fill="{C["panel"]}" '
+                          f'stroke="{gcol(g["id"])}" stroke-opacity=".55"/>')
+        y = top + h + 10
+    return y
 
 
 def catalog_map(m, lang, w):
     t = T[lang]
     cv = Canvas(w)
-    S = cv.S
-    y = header(cv, t["map_k"], t["map_t"](m), t["map_s"])
-    y = chips(cv, cv.pad, y + 4, [(t["on_sale_w"], col("on-sale"), "on-sale")]
-              + ([(t["in_dev_w"], col("in-development"), "in-development")] if counts(m)[1] else [])) + 18
-    lab = S["label"]
-    if not cv.phone:
-        n = len(m["groups"])
-        per = min(n, LANES_PER_ROW)
-        gap = 40
-        lw = (w - 2 * cv.pad - gap * (per - 1)) / max(per, 1)
-        boxes, lane_bottom = {}, y
-        for r0 in range(0, n, per):                      # rows of at most LANES_PER_ROW lanes
-            row_top = lane_bottom
-            for i, g in enumerate(m["groups"][r0:r0 + per]):
-                x = cv.pad + i * (lw + gap)
-                yy = cv.para(x, row_top + 16, gname(g, lang), 14, lw, 19, weight=700, fill=col("group")) + 2
-                for c in g["courses"]:
-                    lines = wrap(short(c, lang), lab, lw - 34, True)
-                    hgt = 14 + len(lines) * (lab + 4)
-                    boxes[c["slug"]] = (x, yy, lw, hgt, lines, c)
-                    yy += hgt + 12
-                lane_bottom = max(lane_bottom, yy + 10)
-        # links first, cards on top
-        for (a, b), via in m["pairs"].items():
-            xa, ya, wa, ha, _, _ = boxes[a]
-            xb, yb, wb, hb, _, _ = boxes[b]
-            sw = 1.2 + 0.8 * min(len(via), 4)
-            if abs(xa - xb) < 1:
-                xr, y1, y2 = xa + wa, ya + ha / 2, yb + hb / 2
-                bulge = 8 + 0.14 * abs(y2 - y1)   # farther pairs bulge more, so same-lane arcs nest instead of braiding
-                d = f"M{xr:.1f},{y1:.1f} C{xr + bulge:.1f},{y1:.1f} {xr + bulge:.1f},{y2:.1f} {xr:.1f},{y2:.1f}"
-            else:
-                if xa > xb:
-                    xa, ya, wa, ha, xb, yb, wb, hb = xb, yb, wb, hb, xa, ya, wa, ha
-                x1, y1, x2, y2 = xa + wa, ya + ha / 2, xb, yb + hb / 2
-                d = f"M{x1:.1f},{y1:.1f} C{x1 + 40:.1f},{y1:.1f} {x2 - 40:.1f},{y2:.1f} {x2:.1f},{y2:.1f}"
-            cv.add(f'<path d="{d}" fill="none" stroke="{col("link")}" stroke-width="{sw:.1f}" opacity="{OPACITY['link']}"/>')
-        for x, yy, bw, hgt, lines, c in boxes.values():
-            dev = c["status"] != "on-sale"
-            cv.rect(x, yy, bw, hgt, C["panel"], rx=8, stroke=C["border"] if not dev else col("in-development"),
-                    dash="4 3" if dev else None)
-            cv.add(status_dot(c["status"], x + 14, yy + 7 + lab * 0.65, 5))
-            for k, ln in enumerate(lines):
-                cv.text(x + 26, yy + 7 + lab + k * (lab + 4), ln, lab, weight=700, maxw=bw - 32)
-        y = lane_bottom + 12
-    else:
-        for g in m["groups"]:
-            y = cv.para(cv.pad, y + 10, gname(g, lang), 14, w - 2 * cv.pad, 19, weight=700, fill=col("group")) + 2
-            for c in g["courses"]:
-                cv.add(status_dot(c["status"], cv.pad + 6, y - lab * 0.35, 5))
-                y = cv.para(cv.pad + 18, y, short(c, lang), lab, w - 2 * cv.pad - 18, lab + 5, weight=700)
-                p = partners(m, c["slug"])
-                txt = (f"{t['linked']}: " + ", ".join(f"{cname(m, s, lang)} ({len(v)})" for s, v in p)) if p else t["none_linked"]
-                y = cv.para(cv.pad + 18, y, txt, cv.S["small"], w - 2 * cv.pad - 18, cv.S["small"] + 5,
-                            fill=col("link") if p else C["muted"]) + 6
-    if m["shared"]:
-        k = min(len(m["shared"]), 8 if cv.phone else 16)
-        y = cv.para(cv.pad, y + 14, t["shared_h"], 14, w - 2 * cv.pad, 19, weight=700)
+    y = header(cv, t["map_k"], t["map_t"](m), t["map_s_ph"] if cv.phone else t["map_s"])
+    on, dev = counts(m)     # phone: the counted short labels fit one line
+    leg = [(t["on_sale"](on) if cv.phone else t["on_sale_w"], col("on-sale"), "on-sale")]
+    if dev:
+        leg.append((t["in_dev"](dev) if cv.phone else t["in_dev_w"], col("in-development"), "in-development"))
+    if any(caveat_of(c, lang) for c in m["courses"]) and not cv.phone:
+        leg.append((f"{CAVEAT_MARK} {t['caveat_chip']}", col("caveat"), None))
+    y = chips(cv, cv.pad, y + 4, leg) + 14
+    y = catalog_groups_phone(cv, m, lang, y) if cv.phone else catalog_matrix(cv, m, lang, y)
+    if m["shared"] and not cv.phone:     # phone: the shared concepts are in the list on the page, not in the image
+        k = min(len(m["shared"]), 16)
+        y = cv.para(cv.pad, y + 14, t["shared_h"], 14 if not cv.phone else 15, w - 2 * cv.pad, 20, weight=700)
         if k < len(m["shared"]):
-            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad, 18, fill=C["muted"])
+            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad, cv.S["small"] + 5,
+                        fill=C["muted"])
         y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("link"), None)
                                   for e in m["shared"][:k]]) + 10
     y = footer(cv, y + 8, SRC[lang])
-    return cv.svg(y, t["map_t"](m), catalog_desc(m, lang), lang)
+    return cv.svg(y, t["map_t"](m), catalog_desc(m, lang, cv.phone), lang)
 
 
 # ------------------------------------------------------------------ course concept map
@@ -294,38 +452,50 @@ def split_concepts(m, c):
     return shared, own
 
 
+def lanes(m, c, lang):
+    """[(related course or None, [concept names])]: one lane per related course (most shared first), then the
+    shared concepts that no related course lists ('also' lane)."""
+    names = {k["id"]: k[lang] for k in c["concepts"]}
+    shared, _ = split_concepts(m, c)
+    rel = sorted(enumerate(c["related"]), key=lambda e: (-len(e[1]["via"]), e[0]))
+    out, seen = [], set()
+    for _, r in rel:
+        seen |= set(r["via"])
+        out.append((m["by_slug"][r["slug"]],
+                    [names.get(v) or m["concept_index"].get(v, {}).get(lang, v) for v in r["via"]]))
+    rest = [k[lang] for k in shared if k["id"] not in seen]
+    if rest:
+        out.append((None, rest))
+    return out
+
+
 def course_desc(m, c, lang):
     t = T[lang]
     shared, own = split_concepts(m, c)
-    out = [f"{t['cm_k']}: {c['title_' + lang]}.",
-           f"{t['sh_h']}: " + (", ".join(k[lang] for k in shared) or "—") + ".",
-           f"{t['own_h']}: " + (", ".join(k[lang] for k in own) or "—") + "."]
-    if c["related"]:
-        rel = []
-        names = {k["id"]: k[lang] for k in c["concepts"]}
-        for r in c["related"]:
-            vias = ", ".join(names.get(v) or m["concept_index"].get(v, {}).get(lang, v) for v in r["via"])
-            rel.append(f"{cname(m, r['slug'], lang)}" + (f" ({t['via']}: {vias})" if vias else ""))
-        out.append(f"{t['rel_h']}: " + "; ".join(rel) + ".")
-    else:
-        out.append(t["no_rel"])
-    return " ".join(out)
+    head = f"{t['cm_k']}: {c['title_' + lang]}."
+    if not shared and not c["related"]:
+        return lines(head + f" {t['cm_s_none']}", f"{t['key_h']}: " + ", ".join(k[lang] for k in own) + ".",
+                     *[f"{t['src_h']} ({t['kinds'].get(x.get('kind'), x.get('kind'))}): {source_line(x, lang)}" for x in c["sources"]])
+    rows = [f"{short(rc, lang) if rc else t['also']} ({t['n_sh'](len(v))}): " + ", ".join(v) + "." for rc, v in lanes(m, c, lang)]
+    return lines(head, *rows, f"{t['own_h']}: " + (", ".join(k[lang] for k in own) or "—") + ".",
+                 "" if c["related"] else t["no_rel"])
 
 
 def box(cv, x, y, bw, label, colour, filled) -> float:
     """A fixed-width concept box with wrapped text; returns its height."""
     size = cv.S["label"]
-    lines = wrap(label, size, bw - 28, True)
-    h = 12 + len(lines) * (size + 4)
+    lines_ = wrap(label, size, bw - 30, True)
+    h = 12 + len(lines_) * (size + 4)
     cv.rect(x, y, bw, h, C["bg"], rx=min(14, h / 2), stroke=colour, sw=1.4)
-    if not filled:   # own concepts: quieter outline, so the shared (cyan) column leads the eye
+    if not filled:   # own concepts: quieter outline, so the shared (cyan) concepts lead the eye
         cv.els[-1] = cv.els[-1].replace("/>", f' stroke-opacity="{OPACITY["own"]}"/>')
+    b0 = text_y(y, h, size) - (len(lines_) - 1) * (size + 4) / 2   # first baseline, block optically centred
     if filled:
-        cv.add(f'<circle cx="{x + 12:.1f}" cy="{y + 6 + size * 0.65:.1f}" r="4" fill="{colour}"/>')
+        cv.add(f'<circle cx="{x + 12:.1f}" cy="{b0 - size * 0.36:.1f}" r="4" fill="{colour}"/>')
     else:
-        cv.add(f'<circle cx="{x + 12:.1f}" cy="{y + 6 + size * 0.65:.1f}" r="3.4" fill="none" stroke="{colour}" stroke-width="1.4"/>')
-    for k, ln in enumerate(lines):
-        cv.text(x + 22, y + 6 + size + k * (size + 4) - 2, ln, size, weight=700, fill=C["text"] if filled else C["muted"],
+        cv.add(f'<circle cx="{x + 12:.1f}" cy="{b0 - size * 0.36:.1f}" r="3.4" fill="none" stroke="{colour}" stroke-width="1.4"/>')
+    for k, ln in enumerate(lines_):
+        cv.text(x + 22, b0 + k * (size + 4), ln, size, weight=700, fill=C["text"] if filled else C["muted"],
                 maxw=bw - 26)
     return h
 
@@ -335,69 +505,76 @@ def course_map(m, c, lang, w):
     cv = Canvas(w)
     S = cv.S
     shared, own = split_concepts(m, c)
-    y = header(cv, t["cm_k"], short(c, lang), t["cm_s"])
-    if not cv.phone:
-        ax, bx, rx = cv.pad, 340, 690
-        colw, rw = 290, w - cv.pad - 690
+    none = not shared and not c["related"]
+    cav = caveat_of(c, lang)
+    lede = t["cm_s_none"] if none else t["cm_s_ph"] if cv.phone else t["cm_s"]
+    gc, gn = gcol(c["group"]), gname(c["group_obj"], lang)
+    bw_ = text_w(gn, S["chip"], True) + 28
+    if not cv.phone:     # group badge top right, kicker in the group accent
+        chip(cv, w - cv.pad - bw_, 18, gn, gc)
+    y = header(cv, t["cm_k"], short(c, lang), lede, note=f"{CAVEAT_MARK} {cav}" if cav else "", kcol=gc,
+               kmaxw=None if cv.phone else w - 2 * cv.pad - bw_ - 16)
+    if cv.phone:
+        y = chips(cv, cv.pad, y + 2, [(gn, gc, None)]) + 22
+    if not cv.phone and none:
+        # nothing shared (e.g. Finsler): key concepts on the left, the public sources the course draws on on the right
+        top = y + 8
+        colw, sx = 400, cv.pad + 432
+        sw = w - cv.pad - sx
+        cv.text(cv.pad, top + 14, t["key_h"], 14, weight=700, fill=C["muted"], maxw=colw)
+        ya = top + 28
+        for k in own:
+            ya += box(cv, cv.pad, ya, colw, k[lang], col("own"), False) + 8
+        ys = sources_block(cv, c, lang, sx, top, sw)
+        y = max(ya, ys) + 6
+    elif not cv.phone:
+        ax, colw, rx = cv.pad, 290, 346
+        rw = w - cv.pad - rx
         top = y + 8
         cv.text(ax, top + 14, t["own_h"], 14, weight=700, fill=C["muted"], maxw=colw)
-        cv.text(bx, top + 14, t["sh_h"], 14, weight=700, fill=col("shared"), maxw=colw)
-        cv.text(rx, top + 14, t["rel_h"], 14, weight=700, fill=col("link"), maxw=rw)
-        y0 = top + 28
-        ya = y0
+        cv.text(rx, top + 14, t["sh_h"], 14, weight=700, fill=col("shared"), maxw=rw)
+        ya = top + 28
         for k in own:
             ya += box(cv, ax, ya, colw, k[lang], col("own"), False) + 8
-        anchors, yb = {}, y0
-        for k in shared:
-            h = box(cv, bx, yb, colw, k[lang], col("shared"), True)
-            anchors[k["id"]] = (bx + colw, yb + h / 2)
-            yb += h + 8
-        yr = y0
-        cards = []
-        for r in c["related"]:
-            rc = m["by_slug"][r["slug"]]
-            lines = wrap(short(rc, lang), S["label"], rw - 34, True)
-            h = 14 + len(lines) * (S["label"] + 4)
-            cards.append((r, rc, yr, h, lines))
-            yr += h + 14
-        for r, rc, yy, h, lines in cards:
-            for v in r["via"]:
-                if v in anchors:
-                    x1, y1 = anchors[v]
-                    y2 = yy + h / 2
-                    cv.add(f'<path d="M{x1:.1f},{y1:.1f} C{x1 + 30:.1f},{y1:.1f} {rx - 30:.1f},{y2:.1f} {rx:.1f},{y2:.1f}" '
-                           f'fill="none" stroke="{col("link")}" stroke-width="1.6" opacity="{OPACITY['link']}"/>')
-        for r, rc, yy, h, lines in cards:
-            dev = rc["status"] != "on-sale"
-            cv.rect(rx, yy, rw, h, C["panel"], rx=8, stroke=col("link"), dash="4 3" if dev else None)
-            cv.add(status_dot(rc["status"], rx + 14, yy + 7 + S["label"] * 0.65, 5))
-            for k, ln in enumerate(lines):
-                cv.text(rx + 26, yy + 7 + S["label"] + k * (S["label"] + 4), ln, S["label"], weight=700, maxw=rw - 32)
-        if not shared:
-            yb = cv.para(bx, y0 + 14, t["no_sh"], S["small"], colw, 18, fill=C["muted"])
-        if not c["related"]:
-            yr = cv.para(rx, y0 + 14, t["no_rel"], S["small"], rw, 18, fill=C["muted"])
-        y = max(ya, yb, yr) + 6
+        yr = top + 28
+        for rc, vias in lanes(m, c, lang):
+            at = len(cv.els)
+            if rc is not None:
+                cv.add(status_dot(rc["status"], rx + 16, yr + 17, 5))
+                wn = cv.text(rx + 30, yr + 22, short(rc, lang), 14, weight=700, maxw=rw - 44)
+                tag = t["n_sh"](len(vias))
+                if rx + 30 + wn + 12 + text_w(tag, S["small"]) < rx + rw - 12:
+                    cv.text(rx + 30 + wn + 12, yr + 22, tag, S["small"], fill=C["muted"])
+            else:
+                cv.text(rx + 14, yr + 22, t["also"], 14, weight=700, fill=C["muted"], maxw=rw - 28)
+            yb = chips(cv, rx + 14, yr + 34, [(v, col("shared"), None) for v in vias], rx + rw - 12)
+            h = yb + 12 - yr
+            dev = rc is not None and rc["status"] != "on-sale"
+            cv.els.insert(at, f'<rect x="{rx}" y="{yr:.1f}" width="{rw}" height="{h:.1f}" rx="10" fill="{C["panel"]}" '
+                              f'stroke="{col("link")}" stroke-opacity=".7"' + (' stroke-dasharray="4 3"' if dev else "") + '/>')
+            yr += h + 12
+        y = max(ya, yr) + 6
     else:
         if shared:
-            y = cv.para(cv.pad, y + 12, t["sh_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=col("shared"))
+            y = cv.para(cv.pad, y + 12, t["sh_h"], 15, w - 2 * cv.pad, 20, weight=700, fill=col("shared"))
             y = chips(cv, cv.pad, y - 4, [(k[lang], col("shared"), None) for k in shared]) + 6
         if own:
-            y = cv.para(cv.pad, y + 26, t["own_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=C["muted"])
+            y = cv.para(cv.pad, y + 26, t["key_h"] if none else t["own_h"], 15, w - 2 * cv.pad, 20, weight=700,
+                        fill=C["muted"])
             y = chips(cv, cv.pad, y - 4, [(k[lang], col("own"), None) for k in own]) + 6
-        y = cv.para(cv.pad, y + 26, t["rel_h"], 13, w - 2 * cv.pad, 18, weight=700, fill=col("link"))
-        if not c["related"]:
-            y = cv.para(cv.pad, y, t["no_rel"], S["small"], w - 2 * cv.pad, 17, fill=C["muted"])
-        names = {k["id"]: k[lang] for k in c["concepts"]}
-        for r in c["related"]:
-            rc = m["by_slug"][r["slug"]]
-            cv.add(status_dot(rc["status"], cv.pad + 6, y - S["label"] * 0.35, 5))
-            y = cv.para(cv.pad + 18, y, short(rc, lang), S["label"], w - 2 * cv.pad - 18, S["label"] + 5, weight=700)
-            vias = ", ".join(names.get(v) or m["concept_index"].get(v, {}).get(lang, v) for v in r["via"])
-            if vias:
-                y = cv.para(cv.pad + 18, y, f"{t['via']}: {vias}", S["small"], w - 2 * cv.pad - 18, S["small"] + 5,
-                            fill=col("link"))
-            y += 6
+        if none and c["sources"]:
+            y = sources_block(cv, c, lang, cv.pad, y + 8, w - 2 * cv.pad)
+        if not none:
+            y = cv.para(cv.pad, y + 26, t["rel_h"], 15, w - 2 * cv.pad, 20, weight=700, fill=col("link"))
+            for rc, vias in lanes(m, c, lang):
+                if rc is not None:
+                    cv.add(status_dot(rc["status"], cv.pad + 6, y - S["label"] * 0.35, 5))
+                    y = cv.para(cv.pad + 18, y, short(rc, lang), S["label"], w - 2 * cv.pad - 18, S["label"] + 6, weight=700)
+                else:
+                    y = cv.para(cv.pad + 18, y, t["also"], S["label"], w - 2 * cv.pad - 18, S["label"] + 6, weight=700,
+                                fill=C["muted"])
+                y = cv.para(cv.pad + 18, y, f"{t['via']}: " + ", ".join(vias), S["small"], w - 2 * cv.pad - 18,
+                            S["small"] + 6, fill=col("link")) + 8
     y = footer(cv, y + 12, ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
     return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang)
 
@@ -425,8 +602,8 @@ def icons() -> dict[str, str]:
         "ecosystem": icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" stroke-width="2"/>'
                           f'<circle cx="32" cy="32" r="7" fill="{a}"/><circle cx="17" cy="19" r="4.5" fill="{v}"/><circle cx="47" cy="19" r="4.5" fill="{a2}"/>'
                           f'<circle cx="17" cy="45" r="4.5" fill="{im}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),
-        "overview": icon(f'<circle cx="32" cy="32" r="17" stroke="{a}" {sw}/><path d="M32 18 L36 32 L32 46 L28 32 Z" fill="{im}"/>'
-                         f'<circle cx="32" cy="32" r="3" fill="{tx}"/>', a),
+        "agents": icon(f'<path d="M18 12 H38 L46 20 V52 H18 Z" stroke="{mu}" {sw}/><path d="M38 12 V20 H46" stroke="{mu}" {sw}/>'
+                       f'<path d="M24 31 L30 36 L24 41" stroke="{a}" {sw}/><path d="M33 42 H41" stroke="{a}" {sw}/>', a2),
         "knowledge": icon(f'<path d="M14 50 H50" stroke="{mu}" {sw}/>'
                           f'<rect x="16" y="38" width="6" height="10" rx="1.5" fill="{mu}"/><rect x="25" y="32" width="6" height="16" rx="1.5" fill="{a2}"/>'
                           f'<rect x="34" y="24" width="6" height="24" rx="1.5" fill="{a}"/><rect x="43" y="16" width="6" height="32" rx="1.5" fill="none" stroke="{v}" stroke-width="2" stroke-dasharray="3 2"/>', a),

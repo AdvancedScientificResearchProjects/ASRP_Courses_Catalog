@@ -65,7 +65,16 @@ A mathematics course on Finsler geometry, the generalisation of Riemannian geome
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Foundations of Finsler Geometry and Its Applications in Physics. Shared with other courses: —. Only in this course: Minkowski norm, Finsler metric, Fundamental tensor, Geodesics, Spray and exponential map, Length, energy and the Euler–Lagrange equations, Chern connection, Cartan tensor, Flag and Ricci curvature, Berwald and Landsberg spaces, Randers metric, Zermelo navigation. No related course is recorded for this course.
+COURSE CONCEPT MAP: Foundations of Finsler Geometry and Its Applications in Physics. Key concepts of the course. None of them appears in another course of the catalog.
+
+- Key concepts: Minkowski norm, Finsler metric, Fundamental tensor, Geodesics, Spray and exponential map, Length, energy and the Euler–Lagrange equations, Chern connection, Cartan tensor, Flag and Ricci curvature, Berwald and Landsberg spaces, Randers metric, Zermelo navigation.
+- Public sources the course draws on (paper): Chern, S.-S. (1996). Finsler geometry is just Riemannian geometry without the quadratic restriction. Notices of the AMS 43(9).
+- Public sources the course draws on (book): Bao, D., Chern, S.-S., Shen, Z. (2000). An Introduction to Riemann-Finsler Geometry.
+- Public sources the course draws on (book): Shen, Z. (2001). Lectures on Finsler Geometry.
+- Public sources the course draws on (book): Chern, S.-S., Shen, Z. (2005). Riemann-Finsler Geometry.
+- Public sources the course draws on (book): Antonelli, P. L., Ingarden, R. S., Matsumoto, M. (1993). The Theory of Sprays and Finsler Spaces with Applications in Physics and Biology.
+- Public sources the course draws on (paper): Randers, G. (1941). On an asymmetrical metric in the four-space of general relativity. Physical Review 59.
+- Public sources the course draws on (paper): Bao, D., Robles, C., Shen, Z. (2004). Zermelo navigation on Riemannian manifolds. Journal of Differential Geometry 66.
 
 </details>
 

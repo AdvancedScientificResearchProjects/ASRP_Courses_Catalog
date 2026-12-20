@@ -66,7 +66,12 @@ Denis Banchenko
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes. Shared with other courses: Major and Minor Arcana, Semiotics: sign, index, icon, symbol, Evidence ladder, Author's model of the school. Only in this course: Archetype as a model, Hermeneutics, Projection and reflective inquiry, Spread as a question protocol, Thesis, counter-thesis, check, Confirmation bias, Practice journal, Elements and time (school teaching). Related courses: Lucid Dreams (via: Author's model of the school); Extrasensory Perception (author's approach) (via: Author's model of the school, Evidence ladder, Major and Minor Arcana); Artifacts (via: Author's model of the school, Semiotics: sign, index, icon, symbol).
+COURSE CONCEPT MAP: Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes.
+
+- Extrasensory Perception (author's approach) (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.
+- Artifacts (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.
+- Lucid Dreams (1 shared): Author's model of the school.
+- Only in this course: Archetype as a model, Hermeneutics, Projection and reflective inquiry, Spread as a question protocol, Thesis, counter-thesis, check, Confirmation bias, Practice journal, Elements and time (school teaching).
 
 </details>
 
@@ -93,7 +98,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 ### School and press texts
 
 - [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) — school text
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — school text
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — school text
 
 ## Related courses
 

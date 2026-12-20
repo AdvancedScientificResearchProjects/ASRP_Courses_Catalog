@@ -21,12 +21,14 @@ THEME = json.loads((Path(__file__).resolve().parent / "theme" / "asrp-dark.json"
 C, FONTS = THEME["colors"], THEME["fonts"]
 
 # ================================================================== DESIGN TOKENS (change here only)
-DESKTOP_W, PHONE_W = 1000, 380          # desktop figure and phone twin (<= 600 px; shown below 600 px by <picture>)
-FLOOR = {DESKTOP_W: 13, PHONE_W: 12}    # smallest font size allowed on each canvas (LayoutError below it)
-PAD = {DESKTOP_W: 28, PHONE_W: 20}
+# Phone twin: 340 units shown in a ~358 px phone column (scale 1.05), so the 14-unit floor renders at >= 14.7 px,
+# the theme's type_scale.small and the research hub's phone hero (typographer, round 2: was 12 u on 380 = 11.3 px).
+DESKTOP_W, PHONE_W = 1000, 340          # desktop figure and phone twin (<= 600 px; shown below 600 px by <picture>)
+FLOOR = {DESKTOP_W: 13, PHONE_W: 14}    # smallest font size allowed on each canvas (LayoutError below it)
+PAD = {DESKTOP_W: 28, PHONE_W: 18}
 SIZE = {                                 # type scale per canvas
     DESKTOP_W: dict(kicker=13, title=26, hero=44, sub=15, body=14, label=13, small=13, chip=14),
-    PHONE_W: dict(kicker=12, title=21, hero=34, sub=13, body=13, label=12, small=12, chip=12),
+    PHONE_W: dict(kicker=14, title=20, hero=32, sub=15, body=15, label=14, small=14, chip=14),
 }
 # meaning -> theme colour token. Colour is never the only signal: every status also has a shape and a word.
 ROLE = {
@@ -37,10 +39,24 @@ ROLE = {
     "own": "muted",               # concept of this course only
     "link": "accent2",            # course-to-course link via shared concepts
     "group": "accent2",
-    "frame-esoteric": "accent2",
-    "frame-health": "implemented",
-    "frame-technical": "accent",
+    # gold = the family header's caveat line (hub/press header(note=...)): the frame marker of esoteric and
+    # health courses ("practice and tradition", "not medical advice"); always with the ◆ shape and the words
+    "caveat": "implemented",
 }
+CAVEAT_MARK = "◆"
+# per-group accent (theme tokens only), shown with the group name in a badge, so colour is never the only signal:
+# engineering, AI, mathematics = cyan; consciousness practice and UAP studies = violet; body and health = gold
+GROUP_ACCENT = {"engineering-stack": "accent", "ai": "accent", "mathematics-physics": "accent",
+                "consciousness-practice": "accent2", "uap": "accent2", "body-health": "implemented"}
+
+
+def gcol(group_id: str) -> str:
+    return C[GROUP_ACCENT.get(group_id, "accent2")]
+
+
+def text_y(top: float, height: float, size: float) -> float:
+    """Baseline that centres mixed-case text optically in a box (between the cap-height and x-height centres)."""
+    return top + height / 2 + size * 0.45
 
 
 # course-to-course lines (>= .62 keeps accent2 over bg at >= 3:1, WCAG 1.4.11 non-text contrast); group halo discs;
@@ -205,13 +221,14 @@ def status_dot(status: str, x: float, y: float, r: float = 6.0) -> str:
             f'stroke-width="1.6" stroke-dasharray="3 2.4"/>')
 
 
-def header(cv: Canvas, kicker: str, title: str, sub: str = "", note: str = "") -> float:
+def header(cv: Canvas, kicker: str, title: str, sub: str = "", note: str = "", kcol: str | None = None,
+           kmaxw: float | None = None) -> float:
     """press/hub header(): kicker, title, an optional gold line and the muted subtitle. Returns next baseline."""
     pad, maxw, S = cv.pad, cv.w - 2 * cv.pad, cv.S
-    cv.text(pad, 40, kicker, S["kicker"], weight=700, fill=col("kicker"), spacing=1.2, maxw=maxw)
+    cv.text(pad, 40, kicker, S["kicker"], weight=700, fill=kcol or col("kicker"), spacing=1.2, maxw=kmaxw or maxw)
     y = cv.para(pad, 40 + S["title"] + 10, title, S["title"], maxw, S["title"] + 6, weight=700)
     if note:
-        y = cv.para(pad, y + 2, note, S["sub"], maxw, S["sub"] + 6, weight=700, fill=C["implemented"])
+        y = cv.para(pad, y + 2, note, S["sub"], maxw, S["sub"] + 6, weight=700, fill=col("caveat")) + 4
     if sub:
         y = cv.para(pad, y, sub, S["body"], maxw, S["body"] + 6, fill=C["muted"])
     return y + 4
@@ -232,7 +249,7 @@ def chip(cv: Canvas, x: float, y: float, label: str, colour: str, mark: str | No
            f'stroke="{colour}" stroke-opacity=".65" stroke-width="1.4"/>')
     if mark:
         cv.add(mark if mark.startswith("<") else status_dot(mark, x + 17, y + 15, 5))
-    cv.text(x + (30 if mark else 14), y + 20, label, size, weight=700, fill=colour, maxw=wc - 20)
+    cv.text(x + (30 if mark else 14), text_y(y, 30, size), label, size, weight=700, fill=colour, maxw=wc - 20)
     return wc
 
 
@@ -255,7 +272,7 @@ def chips(cv: Canvas, x0: float, y: float, items: list[tuple], maxx: float | Non
             cv.add(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wl:.0f}" height="{h:.0f}" rx="15" fill="{C["bg"]}" '
                    f'stroke="{colour}" stroke-opacity=".65" stroke-width="1.4"/>')
             for k, ln in enumerate(lines):
-                cv.text(x + 14, y + 20 + k * (size + 5), ln, size, weight=700, fill=colour, maxw=wl - 20)
+                cv.text(x + 14, text_y(y, 30, size) + k * (size + 5), ln, size, weight=700, fill=colour, maxw=wl - 20)
             y, row_h = y + h + 8, 30
             continue
         if x > x0 and x + wc > maxx:

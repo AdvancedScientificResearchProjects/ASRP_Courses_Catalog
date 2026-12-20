@@ -113,9 +113,13 @@ def described(md_path):
 
 
 def svg_desc(svg_path):
-    """The text of the figure's <desc> (entities decoded, white space collapsed); '' when there is none."""
+    """The text of the figure's <desc> (entities decoded, white space collapsed within each line; line breaks kept:
+    catalog change, the first line is the summary and every further line one item); '' when there is none."""
     m = re.search(r'<desc\b[^>]*>(.*?)</desc>', Path(svg_path).read_text(encoding='utf-8'), re.S)
-    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip() if m else ''
+    if not m:
+        return ''
+    text = html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))
+    return '\n'.join(ln for ln in (re.sub(r'[ \t\r\f\v]+', ' ', x).strip() for x in text.split('\n')) if ln)
 
 
 def escape_text(s):
@@ -137,9 +141,10 @@ def figure_of(line):
 
 
 def figure_desc(src, md_path):
-    """The description of a figure: the phone twin's <desc> when the twin exists, else the desktop SVG's."""
+    """The description of a figure: the desktop SVG's <desc> (the complete one; catalog change: the phone twin shows
+    a condensed view), else the phone twin's."""
     base = Path(md_path).parent
-    cands = ([] if '-mobile' in src else [base / twin(src)]) + [base / src]
+    cands = [base / src] + ([] if '-mobile' in src else [base / twin(src)])
     for cand in cands:
         d = svg_desc(cand) if cand.is_file() else ''
         if d:
@@ -153,7 +158,11 @@ def description_block(src, alt, md_path):
     if not desc or len(desc) <= len(alt):
         return ''
     lang = 'ru' if re.search(r'\.ru\.svg$', src) else 'en'
-    return f'\n\n<details><summary>{DESC_SUMMARY[lang]}</summary>\n\n{escape_text(desc)}\n\n</details>'
+    head, *items = desc.split('\n')     # short structured list: summary sentence, then one bullet per item
+    body = escape_text(head)
+    if items:
+        body += '\n\n' + '\n'.join(f'- {escape_text(it)}' for it in items)
+    return f'\n\n<details><summary>{DESC_SUMMARY[lang]}</summary>\n\n{body}\n\n</details>'
 
 
 def add_descriptions(text, md_path):

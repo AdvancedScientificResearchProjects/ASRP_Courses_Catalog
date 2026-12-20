@@ -66,7 +66,11 @@ Valeria Ovseannicova, Denis Banchenko
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: RTOS and Embedded Operating Systems. Shared with other courses: Latency and jitter, Preemptive scheduling, Priority inversion, Interrupts and ISRs, QNX microkernel, TRON / T-Kernel. Only in this course: Hard and soft real time, Deadline and period, Context switch, Tickless mode, Mutexes, semaphores and queues, Priority inheritance, Deadlock, Static allocation and stacks. Related courses: Programming of Embedded Systems (via: Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel); Communication Protocols and Telemetry (via: Latency and jitter).
+COURSE CONCEPT MAP: RTOS and Embedded Operating Systems.
+
+- Programming of Embedded Systems (6 shared): Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel.
+- Communication Protocols and Telemetry (1 shared): Latency and jitter.
+- Only in this course: Hard and soft real time, Deadline and period, Context switch, Tickless mode, Mutexes, semaphores and queues, Priority inheritance, Deadlock, Static allocation and stacks.
 
 </details>
 

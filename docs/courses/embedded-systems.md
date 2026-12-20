@@ -97,7 +97,14 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Programming of Embedded Systems. Shared with other courses: Interrupts and ISRs, I2C bus, UART and SPI, CAN and CAN FD, Latency and jitter, Priority inversion, Preemptive scheduling, QNX microkernel, TRON / T-Kernel, Safety case and hazard traceability, Debugging with GDB and OpenOCD, MQTT and DDS. Only in this course: Memory map and linker script, volatile and memory ordering, DMA, Worst-case execution time (WCET), Embedded Linux PREEMPT\_RT, Hardware-in-the-loop and fault injection, DRAKON visual language. Related courses: Microelectronics and Digital Logic (via: I2C bus); RTOS and Embedded OS (via: Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel); Communication Protocols and Telemetry (via: CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI); Robotics (via: Safety case and hazard traceability); Security, SSH and Debugging (via: Debugging with GDB and OpenOCD).
+COURSE CONCEPT MAP: Programming of Embedded Systems.
+
+- RTOS and Embedded OS (6 shared): Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel.
+- Communication Protocols and Telemetry (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.
+- Microelectronics and Digital Logic (1 shared): I2C bus.
+- Robotics (1 shared): Safety case and hazard traceability.
+- Security, SSH and Debugging (1 shared): Debugging with GDB and OpenOCD.
+- Only in this course: Memory map and linker script, volatile and memory ordering, DMA, Worst-case execution time (WCET), Embedded Linux PREEMPT\_RT, Hardware-in-the-loop and fault injection, DRAKON visual language.
 
 </details>
 

@@ -66,7 +66,11 @@ Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Robotics. Shared with other courses: ROS 2 graph, LoRa and LoRaWAN, Safety case and hazard traceability. Only in this course: Robot as a system, Safety envelope and operating modes, Frames, transforms, forward and inverse kinematics, PID control, Actuator limits, IMU, encoders, camera, LiDAR, Sensor calibration, Gazebo, MoveIt and the simulation-to-hardware gap, SLAM, Navigation2, Field-test protocol. Related courses: Programming of Embedded Systems (via: Safety case and hazard traceability); Communication Protocols and Telemetry (via: LoRa and LoRaWAN, ROS 2 graph).
+COURSE CONCEPT MAP: Robotics.
+
+- Communication Protocols and Telemetry (2 shared): LoRa and LoRaWAN, ROS 2 graph.
+- Programming of Embedded Systems (1 shared): Safety case and hazard traceability.
+- Only in this course: Robot as a system, Safety envelope and operating modes, Frames, transforms, forward and inverse kinematics, PID control, Actuator limits, IMU, encoders, camera, LiDAR, Sensor calibration, Gazebo, MoveIt and the simulation-to-hardware gap, SLAM, Navigation2, Field-test protocol.
 
 </details>
 

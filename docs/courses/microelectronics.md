@@ -64,7 +64,12 @@ Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Fundamentals of Microelectronics and Digital Logic. Shared with other courses: I2C bus, Logic analyzer. Only in this course: CMOS, Logic gates and NAND, SR latch, Signal levels and thresholds, Pull-up and open-drain outputs, NE555 timer, Decoupling, Electrostatic discharge (ESD), Breadboard prototyping, Hypothesis, measure, record debugging. Related courses: Programming of Embedded Systems (via: I2C bus); Communication Protocols and Telemetry (via: I2C bus); Security, SSH and Debugging (via: Logic analyzer).
+COURSE CONCEPT MAP: Fundamentals of Microelectronics and Digital Logic.
+
+- Programming of Embedded Systems (1 shared): I2C bus.
+- Communication Protocols and Telemetry (1 shared): I2C bus.
+- Security, SSH and Debugging (1 shared): Logic analyzer.
+- Only in this course: CMOS, Logic gates and NAND, SR latch, Signal levels and thresholds, Pull-up and open-drain outputs, NE555 timer, Decoupling, Electrostatic discharge (ESD), Breadboard prototyping, Hypothesis, measure, record debugging.
 
 </details>
 

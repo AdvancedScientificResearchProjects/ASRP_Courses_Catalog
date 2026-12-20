@@ -73,7 +73,10 @@ An engineering course in development on unidentified anomalous phenomena. It fir
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction. Shared with other courses: Evidence ladder, Blind tests and chance baseline. Only in this course: Unidentified anomalous phenomena (UAP), Observation, claim and hypothesis, Chain of custody and provenance, Red team review, Sensor artefacts and parallax, Kinematics and energy budget, Functional decomposition and MBSE, Non-destructive evaluation, microscopy and spectroscopy, Null tests, Electrogravitics and reactionless-drive claims, Reading patents without overclaiming. Related courses: Extrasensory Perception (author's approach) (via: Blind tests and chance baseline, Evidence ladder).
+COURSE CONCEPT MAP: UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction.
+
+- Extrasensory Perception (author's approach) (2 shared): Blind tests and chance baseline, Evidence ladder.
+- Only in this course: Unidentified anomalous phenomena (UAP), Observation, claim and hypothesis, Chain of custody and provenance, Red team review, Sensor artefacts and parallax, Kinematics and energy budget, Functional decomposition and MBSE, Non-destructive evaluation, microscopy and spectroscopy, Null tests, Electrogravitics and reactionless-drive claims, Reading patents without overclaiming.
 
 </details>
 

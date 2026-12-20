@@ -67,7 +67,15 @@ Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Communication Protocols and Telemetry. Shared with other courses: Latency and jitter, UART and SPI, I2C bus, CAN and CAN FD, MQTT and DDS, ROS 2 graph, LoRa and LoRaWAN, Observability: metrics, traces, logs, Secure channels and authentication. Only in this course: Layers, frames and state machines, RS-485, MQTT QoS and retained messages, CoAP and CBOR, OPC UA, Telemetry schema, timestamps and units. Related courses: Microelectronics and Digital Logic (via: I2C bus); Programming of Embedded Systems (via: CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI); RTOS and Embedded OS (via: Latency and jitter); Robotics (via: LoRa and LoRaWAN, ROS 2 graph); Security, SSH and Debugging (via: Secure channels and authentication); AI Agents (via: Observability: metrics, traces, logs).
+COURSE CONCEPT MAP: Communication Protocols and Telemetry.
+
+- Programming of Embedded Systems (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.
+- Robotics (2 shared): LoRa and LoRaWAN, ROS 2 graph.
+- Microelectronics and Digital Logic (1 shared): I2C bus.
+- RTOS and Embedded OS (1 shared): Latency and jitter.
+- Security, SSH and Debugging (1 shared): Secure channels and authentication.
+- AI Agents (1 shared): Observability: metrics, traces, logs.
+- Only in this course: Layers, frames and state machines, RS-485, MQTT QoS and retained messages, CoAP and CBOR, OPC UA, Telemetry schema, timestamps and units.
 
 </details>
 

@@ -58,7 +58,7 @@ L = {
                 "medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog."),
         hero_alt=lambda m, on, dev: (f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups "
                                      f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
-        map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses by group; lines join courses that share concepts "
+        map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses by group in a course-by-course matrix; a number marks two courses that share concepts "
                            f"({len(m['shared'])} concepts are shared by two or more courses)"),
         passport="**Passport:** `{repo}` · status `{status}` · version `{ver}` · data as of {date} · repository visibility `{vis}` · machine-readable: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
@@ -67,8 +67,9 @@ L = {
              ("map", "Shared concepts", "docs/courses/README", "shared", "Concepts that link courses across groups"),
              ("disclaimer", "How to read the cards", "README", "frames", "Frames, caveats and what a card does not claim"),
              ("structure", "Machine-readable data", "docs/data/catalog.jsonld", "", "Course list as schema.org JSON-LD; source: <code>metadata.yaml</code>"),
+             ("knowledge", "Knowledge corner", "knowledge/", "", "Claims about the courses with their evidence level (knowledge standard 1.2)"),
              ("ecosystem", "ASRP ecosystem", "README", "eco", "Other public ASRP repositories"),
-             ("overview", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked")],
+             ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked")],
         col_course="Course", col_group="Group", col_format="Format", col_status="Status", col_frame="Frame",
         on_sale="On sale", in_dev="In development, not on sale", details="details",
         frame_label={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
@@ -86,7 +87,7 @@ L = {
                    "the school's course titles. It does not review, certify or endorse any course, and it makes no "
                    "promise of results. Esoteric courses are presented as practices, traditions and the author's approach, "
                    "not as scientifically confirmed methods. Nothing here is medical advice."),
-        groups_intro="Courses by group (the figure: lines join courses that share concepts).",
+        groups_intro="Courses by group. In the figure, a numbered disc marks two courses that share concepts (on a phone: one card per group).",
         all_groups="Every course with its summary: **[All courses]({})**.",
         idx_title="Courses", idx_intro=lambda n: f"All {n} courses of the catalog, by group. Each card opens with its frame.",
         shared_h="Shared concepts", shared_intro="Concepts that appear in two or more courses (by concept id).",
@@ -151,7 +152,7 @@ L = {
                 "является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает."),
         hero_alt=lambda m, on, dev: (f"{m['title_ru']}: курсов — {len(m['courses'])} в {len(m['groups'])} группах "
                                      f"(в продаже — {on}" + (f", в разработке — {dev}" if dev else "") + ")"),
-        map_alt=lambda m: (f"Карта каталога: курсов — {len(m['courses'])}, по группам; линии соединяют курсы с общими "
+        map_alt=lambda m: (f"Карта каталога: курсов — {len(m['courses'])}, по группам, в матрице «курс × курс»; число отмечает два курса с общими "
                            f"понятиями (общих для двух и более курсов понятий — {len(m['shared'])})"),
         passport="**Паспорт:** `{repo}` · статус `{status}` · версия `{ver}` · данные на {date} · видимость репозитория `{vis}` · машиночитаемо: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
@@ -160,8 +161,9 @@ L = {
              ("map", "Общие понятия", "docs/courses/README", "shared", "Понятия, которые связывают курсы разных групп"),
              ("disclaimer", "Как читать карточки", "README", "frames", "Рамки, оговорки и чего карточка не утверждает"),
              ("structure", "Машиночитаемые данные", "docs/data/catalog.jsonld", "", "Список курсов в schema.org JSON-LD; источник: <code>metadata.yaml</code>"),
+             ("knowledge", "Уголок знаний", "knowledge/", "", "Утверждения о курсах с уровнем доказательности (стандарт знаний 1.2)"),
              ("ecosystem", "Экосистема ASRP", "README", "eco", "Другие публичные репозитории ASRP"),
-             ("overview", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются")],
+             ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются")],
         col_course="Курс", col_group="Группа", col_format="Формат", col_status="Статус", col_frame="Рамка",
         on_sale="В продаже", in_dev="В разработке, не продаётся", details="подробнее",
         frame_label={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
@@ -179,7 +181,7 @@ L = {
                    "названия курсов школы. Он не оценивает, не сертифицирует и не рекомендует курсы и не обещает "
                    "результатов. Эзотерические курсы представлены как практики, традиции и авторский подход, а не как "
                    "научно подтверждённые методы. Ничто здесь не является медицинской рекомендацией."),
-        groups_intro="Курсы по группам (на рисунке линии соединяют курсы с общими понятиями).",
+        groups_intro="Курсы по группам. На рисунке диск с числом отмечает два курса с общими понятиями (на телефоне — карточка на группу).",
         all_groups="Каждый курс с кратким описанием: **[Все курсы]({})**.",
         idx_title="Курсы", idx_intro=lambda n: f"Все курсы каталога ({n}) по группам. Каждая карточка открывается рамкой.",
         shared_h="Общие понятия", shared_intro="Понятия, которые встречаются в двух и более курсах (по идентификатору понятия).",
@@ -358,7 +360,7 @@ def landing(m, lang):
           f"## {t['start']}", "", '<a id="navigation"></a>', "", f"|   | {t['section']} |", "|:-:|---|"]
     for ico, name, stem, anchor, sub in t["nav"]:
         a = ids.get(anchor, "")
-        if stem.endswith(".jsonld"):
+        if stem.endswith(".jsonld") or stem.endswith("/"):
             href = stem
         elif stem == "AGENTS":
             href = "AGENTS.md"
@@ -377,11 +379,11 @@ def landing(m, lang):
         o.append(f"- **{esc(g[lang])}** — {names}")
     o += ["", t["all_groups"].format(rel(p.path, md("docs/courses/README", lang))), ""]
     # list
-    o += [f"## {t['list']}", "", f"| {t['col_course']} | {t['col_group']} | {t['col_format']} | {t['col_frame']} | {t['col_status']} |",
-          "|---|---|---|---|---|"]
+    # a list, not a 5-column table: it reads on a phone without sideways scrolling (group is in the list above,
+    # the frame on each card and in "How to read the cards")
+    o += [f"## {t['list']}", ""]
     for c in m["courses"]:
-        o.append(f"| {p.link('docs/courses/' + c['slug'], esc(short(c, lang)))} | {esc(c['group_obj'][lang])} | "
-                 f"{fmt_short(c, lang)} | {frame_names(c, lang)} | {status_cell(c, lang)} |")
+        o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
     o += frames_block(m, lang, f"## {t['frames']}")
     # ecosystem

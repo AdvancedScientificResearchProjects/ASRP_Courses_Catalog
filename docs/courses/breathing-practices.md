@@ -17,7 +17,7 @@
 
 A safety-first course on breathing: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress. The course repository describes it as free of medical promises.
 
-**For whom:** The school does not state an audience. The practice suits healthy adults; anyone with a medical condition should ask a doctor first.
+**For whom:** The school does not state an audience. Not medical advice; check contraindications with a doctor before practising.
 
 ## Format
 
@@ -64,7 +64,11 @@ Igor Siberia
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Breathing Practices. Shared with other courses: Red flags and stop rules, Breathing techniques as practice. Only in this course: Breathing physiology: CO2 and O2, Autonomic nervous system, Baseline and practice journal, Hyperventilation and breath holds, Nasal and diaphragmatic breathing, Slow and paced breathing, Heart-rate variability (HRV), Resonance breathing, Biofeedback. Related courses: Bodybuilding for Women (via: Red flags and stop rules); Extrasensory Perception (author's approach) (via: Breathing techniques as practice).
+COURSE CONCEPT MAP: Breathing Practices.
+
+- Bodybuilding for Women (1 shared): Red flags and stop rules.
+- Extrasensory Perception (author's approach) (1 shared): Breathing techniques as practice.
+- Only in this course: Breathing physiology: CO2 and O2, Autonomic nervous system, Baseline and practice journal, Hyperventilation and breath holds, Nasal and diaphragmatic breathing, Slow and paced breathing, Heart-rate variability (HRV), Resonance breathing, Biofeedback.
 
 </details>
 

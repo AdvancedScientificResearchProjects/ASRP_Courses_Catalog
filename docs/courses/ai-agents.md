@@ -65,7 +65,11 @@ Mykhailo Kapustin
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: AI Agents — From Theory to Living Systems. Shared with other courses: Observability: metrics, traces, logs, Incident response and postmortem. Only in this course: Agent loop: goal, state, action, observation, Planning and reasoning traces, Tool calling, schemas and permissions, Retrieval and grounding (RAG), Agent memory types, Multi-agent roles, handoffs and supervisors, Benchmarks and regression suites, Sandboxing, policies and approvals, Human in the loop. Related courses: Communication Protocols and Telemetry (via: Observability: metrics, traces, logs); Security, SSH and Debugging (via: Incident response and postmortem).
+COURSE CONCEPT MAP: AI Agents — From Theory to Living Systems.
+
+- Communication Protocols and Telemetry (1 shared): Observability: metrics, traces, logs.
+- Security, SSH and Debugging (1 shared): Incident response and postmortem.
+- Only in this course: Agent loop: goal, state, action, observation, Planning and reasoning traces, Tool calling, schemas and permissions, Retrieval and grounding (RAG), Agent memory types, Multi-agent roles, handoffs and supervisors, Benchmarks and regression suites, Sandboxing, policies and approvals, Human in the loop.
 
 </details>
 

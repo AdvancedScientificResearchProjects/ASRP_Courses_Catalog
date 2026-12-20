@@ -65,7 +65,12 @@ Denis Banchenko
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use. Shared with other courses: Semiotics: sign, index, icon, symbol, Assembly point and cocoon (school teaching), Author's model of the school. Only in this course: Artifact as a system, Protocol of use, Amulet and talisman (tradition), Provenance and observation journal, Bill of materials, Wearables, sensors and feedback, Embodied interaction, Placebo and nocebo, Cultural function of objects. Related courses: Lucid Dreams (via: Assembly point and cocoon (school teaching), Author's model of the school); Tarot: Semiotics and Hermeneutics (via: Author's model of the school, Semiotics: sign, index, icon, symbol); Extrasensory Perception (author's approach) (via: Assembly point and cocoon (school teaching), Author's model of the school).
+COURSE CONCEPT MAP: Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use.
+
+- Lucid Dreams (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
+- Tarot: Semiotics and Hermeneutics (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.
+- Extrasensory Perception (author's approach) (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
+- Only in this course: Artifact as a system, Protocol of use, Amulet and talisman (tradition), Provenance and observation journal, Bill of materials, Wearables, sensors and feedback, Embodied interaction, Placebo and nocebo, Cultural function of objects.
 
 </details>
 
@@ -100,7 +105,7 @@ ASRP studies that explain or relate to the course topic. A link means related re
 ### School and press texts
 
 - [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) — school text
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — school text
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — school text
 - [Market of Magical forms, objects, and technologies.](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/README.md) — school text
 - [Magical technologies—part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/magical-technologies-part-one/README.md) — school text
 - [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — school text

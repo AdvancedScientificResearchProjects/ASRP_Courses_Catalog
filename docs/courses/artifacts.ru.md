@@ -65,7 +65,12 @@ Denis Banchenko
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование. Общие с другими курсами: Семиотика: знак, индекс, икона, символ, Точка сборки и кокон (учение школы), Авторская модель школы. Только в этом курсе: Артефакт как система, Протокол использования, Амулет и талисман (традиция), Провенанс и журнал наблюдений, Спецификация материалов, Носимые устройства, сенсоры и обратная связь, Телесное взаимодействие, Плацебо и ноцебо, Культурная функция предметов. Связанные курсы: Осознанные сновидения (через: Точка сборки и кокон (учение школы), Авторская модель школы); Таро: семиотика и герменевтика (через: Авторская модель школы, Семиотика: знак, индекс, икона, символ); Экстрасенсорное восприятие (авторский подход) (через: Точка сборки и кокон (учение школы), Авторская модель школы).
+КАРТА ПОНЯТИЙ КУРСА: Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование.
+
+- Осознанные сновидения (общих: 2): Точка сборки и кокон (учение школы), Авторская модель школы.
+- Таро: семиотика и герменевтика (общих: 2): Авторская модель школы, Семиотика: знак, индекс, икона, символ.
+- Экстрасенсорное восприятие (авторский подход) (общих: 2): Точка сборки и кокон (учение школы), Авторская модель школы.
+- Только в этом курсе: Артефакт как система, Протокол использования, Амулет и талисман (традиция), Провенанс и журнал наблюдений, Спецификация материалов, Носимые устройства, сенсоры и обратная связь, Телесное взаимодействие, Плацебо и ноцебо, Культурная функция предметов.
 
 </details>
 
@@ -100,7 +105,7 @@ Denis Banchenko
 ### Тексты школы и прессы
 
 - [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) — текст школы
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — текст школы
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — текст школы
 - [Market of Magical forms, objects, and technologies.](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/README.md) — текст школы
 - [Magical technologies—part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/magical-technologies-part-one/README.md) — текст школы
 - [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — текст школы

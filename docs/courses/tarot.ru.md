@@ -66,7 +66,12 @@ Denis Banchenko
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы. Общие с другими курсами: Старшие и младшие арканы, Семиотика: знак, индекс, икона, символ, Лестница доказательности, Авторская модель школы. Только в этом курсе: Архетип как модель, Герменевтика, Проекция и рефлексивное исследование, Расклад как протокол вопроса, Тезис, антитезис, проверка, Предвзятость подтверждения, Дневник практики, Стихии и время (учение школы). Связанные курсы: Осознанные сновидения (через: Авторская модель школы); Экстрасенсорное восприятие (авторский подход) (через: Авторская модель школы, Лестница доказательности, Старшие и младшие арканы); Артефакты (через: Авторская модель школы, Семиотика: знак, индекс, икона, символ).
+КАРТА ПОНЯТИЙ КУРСА: Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы.
+
+- Экстрасенсорное восприятие (авторский подход) (общих: 3): Авторская модель школы, Лестница доказательности, Старшие и младшие арканы.
+- Артефакты (общих: 2): Авторская модель школы, Семиотика: знак, индекс, икона, символ.
+- Осознанные сновидения (общих: 1): Авторская модель школы.
+- Только в этом курсе: Архетип как модель, Герменевтика, Проекция и рефлексивное исследование, Расклад как протокол вопроса, Тезис, антитезис, проверка, Предвзятость подтверждения, Дневник практики, Стихии и время (учение школы).
 
 </details>
 
@@ -93,7 +98,7 @@ Denis Banchenko
 ### Тексты школы и прессы
 
 - [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) — текст школы
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — текст школы
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — текст школы
 
 ## Связанные курсы
 

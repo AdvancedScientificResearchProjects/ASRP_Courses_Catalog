@@ -66,7 +66,13 @@ Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Security, SSH and Debugging. Shared with other courses: Debugging with GDB and OpenOCD, Logic analyzer, Incident response and postmortem, Secure channels and authentication. Only in this course: Threat model and assets, SSH keys, agents and known\_hosts, Hardening, Bastion and jump hosts, Port forwarding, Core dumps and symbols, strace, journalctl and logs, Secrets and secure storage, Signed OTA updates and rollback. Related courses: Microelectronics and Digital Logic (via: Logic analyzer); Programming of Embedded Systems (via: Debugging with GDB and OpenOCD); Communication Protocols and Telemetry (via: Secure channels and authentication); AI Agents (via: Incident response and postmortem).
+COURSE CONCEPT MAP: Security, SSH and Debugging.
+
+- Microelectronics and Digital Logic (1 shared): Logic analyzer.
+- Programming of Embedded Systems (1 shared): Debugging with GDB and OpenOCD.
+- Communication Protocols and Telemetry (1 shared): Secure channels and authentication.
+- AI Agents (1 shared): Incident response and postmortem.
+- Only in this course: Threat model and assets, SSH keys, agents and known\_hosts, Hardening, Bastion and jump hosts, Port forwarding, Core dumps and symbols, strace, journalctl and logs, Secrets and secure storage, Signed OTA updates and rollback.
 
 </details>
 

@@ -63,7 +63,10 @@ Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Bodybuilding for Women: A Comprehensive Approach. Shared with other courses: Red flags and stop rules. Only in this course: Biomechanics and technique, Hypertrophy: mechanical tension and metabolic stress, Volume and intensity, Progressive overload, Training frequency and splits, Recovery, Protein intake, Mind-muscle connection, Individualisation. Related courses: Breathing Practices (via: Red flags and stop rules).
+COURSE CONCEPT MAP: Bodybuilding for Women: A Comprehensive Approach.
+
+- Breathing Practices (1 shared): Red flags and stop rules.
+- Only in this course: Biomechanics and technique, Hypertrophy: mechanical tension and metabolic stress, Volume and intensity, Progressive overload, Training frequency and splits, Recovery, Protein intake, Mind-muscle connection, Individualisation.
 
 </details>
 
