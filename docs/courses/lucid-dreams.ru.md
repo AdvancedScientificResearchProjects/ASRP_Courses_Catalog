@@ -8,7 +8,7 @@
 
 > **Практика и традиция.** Практика, традиция и авторский подход школы. Не научно подтверждённый метод. Каталог не представляет никакие способности, предсказания или эффекты для здоровья как подтверждённые.<br>
 > **Не медицинская рекомендация.** Образовательный материал, не медицинская рекомендация. Не заменяет врача. Перед началом физической или дыхательной практики проверьте противопоказания у специалиста.<br>
-> **Примечание:** Название приведено по сайту. Упоминания тренировки в виртуальной реальности и «Системы Питания Человеческого Тела» на основе генетического, микробиомного или биометрического анализа — формулировки сайта, они не подтверждены. Не медицинская рекомендация: при нарушениях сна, кошмарах и психических расстройствах нужен врач. Два пункта программы сайта здесь не приводятся.<br>
+> **Примечание:** Название приведено по сайту. Упоминания тренировки в виртуальной реальности и «Системы Питания Человеческого Тела» на основе генетического, микробиомного или биометрического анализа — формулировки сайта, они не подтверждены. Пункты программы, такие как тренировка затылочной части коры и алгоритм Банченко, — формулировки и собственный метод школы; их эффект не подтверждён. Не медицинская рекомендация. Такие техники, как WBTB, намеренно прерывают ночной сон и могут вызывать недосып и дневную сонливость (не садитесь за руль сонным); попытки вызвать осознанный сон могут сопровождаться сонным параличом или пугающими образами. Людям с нарушениями сна, кошмарами, эпилепсией, биполярным расстройством, психозом, диссоциативными или другими психическими расстройствами, а также работающим посменно — сначала посоветоваться с врачом. Два пункта программы сайта здесь не приводятся.<br>
 > Заголовок — название курса так, как его публикует сайт школы.
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**  
@@ -16,7 +16,7 @@
 
 ## Что это и для кого
 
-Курс об осознанных сновидениях, где собственное учение школы о снах сочетается с темами науки о сне. В программе сайта — что такое сны, понятия школы «кокон» и «точка сборки», режимы сознания и изменённые состояния, подход школы к вызыванию осознанных снов. Репозиторий курса работает с фазой быстрого сна, дневником снов, проверками реальности, техниками MILD и WBTB и безопасной интеграцией практики.
+Курс об осознанных сновидениях, где собственное учение школы о снах сочетается с темами науки о сне. В программе сайта — что такое сны, понятия школы «кокон» и «точка сборки», режимы сознания и изменённые состояния, подход школы к вызыванию осознанных снов. Репозиторий курса работает с фазой быстрого сна, дневником снов, проверками реальности, техниками MILD и WBTB и заметками о бережной интеграции практики с учётом безопасности.
 
 **Для кого:** Аудиторию школа не указывает. Людям с нарушениями сна, кошмарами или психическими расстройствами — только после консультации врача.
 
@@ -26,7 +26,9 @@
 |---|---|---|
 | Уроки | 56 | сайт школы |
 | Модули | 10 | сайт школы |
-| Языки | русский | репозиторий курса |
+| Недели | не указано | — |
+| Языки (материалы курса) | русский | репозиторий курса |
+| Уровень | не указано | — |
 | Сертификат | да | сайт школы |
 
 ## Авторы
@@ -45,10 +47,16 @@ Denis Banchenko, Mykhailo Kapustin
 4. Четвертый режим работы сознания
 5. Тренировка затылочной части коры головного мозга
 6. Вступление
-7. Алгоритм Банченко
+7. Алгоритм Банченко (название модуля на сайте сокращено)
 8. Управление режимами изменённого состояния сознания, применение высоких технологий
 
+## Результаты обучения
+
+Сайт школы и репозиторий курса не формулируют результаты обучения; каталог их не придумывает.
+
 ## Ключевые понятия
+
+*Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
 - Осознанное сновидение — есть также в: [Экстрасенсорное восприятие (авторский подход)](extrasensory.ru.md)
 - Фаза быстрого сна (REM)
@@ -57,7 +65,7 @@ Denis Banchenko, Mykhailo Kapustin
 - Техника MILD
 - Техника WBTB
 - Гипнагогия
-- Стабилизация сна
+- Стабилизация сновидения
 - Онейрология и онейрогерменевтика
 - Точка сборки и кокон (учение школы) — есть также в: [Экстрасенсорное восприятие (авторский подход)](extrasensory.ru.md), [Артефакты](artifacts.ru.md)
 - Изменённые состояния сознания — есть также в: [Экстрасенсорное восприятие (авторский подход)](extrasensory.ru.md)
@@ -74,41 +82,45 @@ Denis Banchenko, Mykhailo Kapustin
 - Экстрасенсорное восприятие (авторский подход) (общих: 4): Изменённые состояния сознания, Точка сборки и кокон (учение школы), Авторская модель школы, Осознанное сновидение.
 - Артефакты (общих: 2): Точка сборки и кокон (учение школы), Авторская модель школы.
 - Таро: семиотика и герменевтика (общих: 1): Авторская модель школы.
-- Только в этом курсе: Фаза быстрого сна (REM), Дневник снов и запоминание снов, Проверка реальности, Техника MILD, Техника WBTB, Гипнагогия, Стабилизация сна, Онейрология и онейрогерменевтика.
+- Только в этом курсе: Фаза быстрого сна (REM), Дневник снов и запоминание снов, Проверка реальности, Техника MILD, Техника WBTB, Гипнагогия, Стабилизация сновидения, Онейрология и онейрогерменевтика.
 
 </details>
 
 ## На чём построен
 
-### Публичные источники
+### Источники по теме; их перечень не подтверждает утверждения курса
 
-Публичные источники, на которые опирается курс (книги, статьи, стандарты, архивы).
+Публичные источники по теме курса (книги, статьи, стандарты, архивы). Источник может быть критическим к теме.
 
-- LaBerge, S. et al. (1981). Lucid dreaming verified by volitional communication during REM sleep. Perceptual and Motor Skills 52. (1981) — статья
-- Voss, U. et al. (2009). Lucid dreaming: a state of consciousness with features of both waking and non-lucid dreaming. Sleep 32(9). (2009) — статья
-- Dresler, M. et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep. Sleep 35(7). (2012) — статья
-- Stumbrys, T. et al. (2012). Induction of lucid dreams: a systematic review of evidence. Consciousness and Cognition 21(3). (2012) — статья
-- Saunders, D. T. et al. (2016). Lucid dreaming incidence: a quality effects meta-analysis of 50 years of research. Consciousness and Cognition 43. (2016) — статья
-- Aspy, D. J. et al. (2017). Reality testing and the mnemonic induction of lucid dreams. Dreaming 27(3). (2017) — статья
-- Konkoly, K. R. et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7). (2021) — статья
+- [LaBerge, S. et al. (1981). Lucid dreaming verified by volitional communication during REM sleep. Perceptual and Motor Skills 52.](https://doi.org/10.2466/pms.1981.52.3.727) — статья
+- [Voss, U. et al. (2009). Lucid dreaming: a state of consciousness with features of both waking and non-lucid dreaming. Sleep 32(9).](https://doi.org/10.1093/sleep/32.9.1191) — статья
+- [Dresler, M. et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep: a combined EEG/fMRI case study. Sleep 35(7).](https://doi.org/10.5665/sleep.1974) — статья
+- [Stumbrys, T. et al. (2012). Induction of lucid dreams: a systematic review of evidence. Consciousness and Cognition 21(3).](https://doi.org/10.1016/j.concog.2012.07.003) — статья
+- [Saunders, D. T. et al. (2016). Lucid dreaming incidence: a quality effects meta-analysis of 50 years of research. Consciousness and Cognition 43.](https://doi.org/10.1016/j.concog.2016.06.002) — статья
+- [Aspy, D. J. et al. (2017). Reality testing and the mnemonic induction of lucid dreams. Dreaming 27(3).](https://doi.org/10.1037/drm0000059) — статья
+- [Konkoly, K. R. et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7).](https://doi.org/10.1016/j.cub.2021.01.026) — статья
 
 ### Понятия памяти ASRP
 
 Понятия базы знаний ASRP, на которых построен курс. База знаний закрыта: только названия, без ссылок.
 
-- Курс осознанных сновидений (запись курса) (`lucid-dreams`; память ASRP, закрыто)
-- Курс «Искусство сновиденья — первые врата» (лекции 2020 года) (`art-of-dreaming-first-gates-2020`; память ASRP, закрыто)
-- Лекция «Точка сборки» (2020) (`assembly-point-lecture-2020`; память ASRP, закрыто)
-- Статьи ASRP.media об осознанных снах (2023) (`asrp-media-2023-lucid-wave`; память ASRP, закрыто)
-- Алгоритм Банченко (идея) (`banchenko-algorithm`; память ASRP, закрыто)
+- Курс осознанных сновидений (запись курса) (память ASRP, закрыто)
+- Курс «Искусство сновиденья — первые врата» (лекции 2020 года) (память ASRP, закрыто)
+- Лекция «Точка сборки» (2020) (память ASRP, закрыто)
+- Статьи ASRP.media об осознанных снах (2023) (память ASRP, закрыто)
+- Алгоритм Банченко (память ASRP, закрыто)
 
 ### Исследования ASRP
 
 Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление утверждений курса.
 
-- Banchenko Dream Research (proposed input to GFS/GMS) — связано; закрытое исследование, ещё не опубликовано
+- [Индукция осознанных сновидений (алгоритм Банченко)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.ru.md) (2023-03) — публикация ASRP Research Hub; связано
+- [Методология синхронизации сновидений](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.ru.md) (2024-01) — публикация ASRP Research Hub; связано
+- Исследование сновидений Банченко — связано; закрытое исследование, ещё не опубликовано
 
 ### Тексты школы и прессы
+
+Собственные тексты школы и прессы: взгляды авторов, а не результаты исследований.
 
 - [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems”](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/README.md) — текст школы
 - [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md) — текст школы

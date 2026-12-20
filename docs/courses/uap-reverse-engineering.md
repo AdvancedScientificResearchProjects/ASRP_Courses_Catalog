@@ -26,32 +26,17 @@ An engineering course in development on unidentified anomalous phenomena. It fir
 | Lessons | 14 | course repository |
 | Modules | 6 | course repository |
 | Weeks | 14 | course repository |
-| Languages | English, Russian | course repository |
+| Languages (course materials) | English, Russian | course repository |
+| Level | not stated | — |
+| Certificate | not stated | — |
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change.*
-
-1. Evidence Frame and Research Safety
-2. Observation and Sensor Forensics
-3. Flight Dynamics and Aerospace Classification
-4. Reverse-Engineering Method and Subsystems
-5. Materials, Signatures and Laboratory Verification
-6. Research Program, Patents and Capstone Dossier
-
-## Learning outcomes
-
-*What the course materials say a learner should be able to do, paraphrased; not a promise of results.*
-
-- Map the provenance of a UAP-related claim.
-- Tell primary sources from secondary journalism, archive mirrors and speculation.
-- Read a patent record without overstating what it shows.
-- Design a controlled workflow for material analysis.
-- Explain what radiocarbon dating, mass spectrometry and electron microscopy can and cannot answer.
-- Record percipient work as a source of hypotheses, not as proof.
-- Produce a bilingual research dossier with graded sources.
+Program in development, not published.
 
 ## Key concepts
+
+*Topics drawn from the course repository; the sold version may differ.*
 
 - Unidentified anomalous phenomena (UAP)
 - Observation, claim and hypothesis
@@ -82,21 +67,21 @@ COURSE CONCEPT MAP: UAP Reverse Engineering: Engineering Course on Observation, 
 
 ## What it is built on
 
-### Public sources
+### Sources on the topic; listing them does not confirm the course's claims
 
-Public references the course draws on (books, papers, standards, archives).
+Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.
 
-- Office of the Director of National Intelligence (2021). Preliminary Assessment: Unidentified Aerial Phenomena. (2021) — archive
-- NASA (2023). Unidentified Anomalous Phenomena Independent Study Team Report. (2023) — archive
-- All-domain Anomaly Resolution Office (2024). Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Volume 1. (2024) — archive
+- Office of the Director of National Intelligence (2021). Preliminary Assessment: Unidentified Aerial Phenomena. — archive
+- NASA (2023). Unidentified Anomalous Phenomena Independent Study Team Report. — archive
+- All-domain Anomaly Resolution Office (2024). Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Volume 1. — archive
 - U.S. National Archives. Unidentified Anomalous Phenomena records collection. — archive
 
 ### ASRP memory concepts
 
 Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
 
-- UAP direction (`uap`; ASRP memory, private)
-- UAP Reverse Engineering study (memory record) (`uap-reverse-engineering`; ASRP memory, private)
+- UAP direction (ASRP memory, private)
+- UAP Reverse Engineering study (memory record) (ASRP memory, private)
 
 ### ASRP research
 

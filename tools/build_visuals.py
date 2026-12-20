@@ -82,7 +82,7 @@ T = {
         kicker="ШКОЛА ARCANUM12TH · ASRP", title="Каталог курсов",
         sub="Чему учит каждый курс школы, для кого он и на чём построен. Сами курсы продаёт школа; каталог их только "
             "описывает.",
-        on_sale=lambda n: f"в продаже: {n}", in_dev=lambda n: f"в разработке: {n}",
+        on_sale=lambda n: f"{n} в продаже", in_dev=lambda n: f"{n} в разработке",
         on_sale_w="в продаже на сайте школы", in_dev_w="в разработке, не продаётся",
         map_k="КАРТА КАТАЛОГА", map_t=lambda m: f"{n_courses(len(m['courses']), 'ru')} в {len(m['groups'])} {plural_ru(len(m['groups']), 'группе', 'группах', 'группах')}, связанных общими понятиями",
         map_s="Каждая строка — один курс. Диск с числом на пересечении строки и столбца: у этих двух курсов столько "
@@ -141,9 +141,9 @@ T["ru"].update(links_x="Связи между группами курсов", se
                in_dev_mark="в разработке, не продаётся")
 
 
-T["en"].update(src_h="Public sources the course draws on",
+T["en"].update(src_h="Sources on the topic; listing them does not confirm the course's claims",
                kinds={"book": "book", "paper": "paper", "standard": "standard", "archive": "archive", "web": "web"})
-T["ru"].update(src_h="Публичные источники, на которых построен курс",
+T["ru"].update(src_h="Источники по теме; их перечень не подтверждает утверждения курса",
                kinds={"book": "книга", "paper": "статья", "standard": "стандарт", "archive": "архив", "web": "веб"})
 
 

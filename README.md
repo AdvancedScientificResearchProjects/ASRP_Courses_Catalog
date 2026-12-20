@@ -91,20 +91,20 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## Course list
 
-- **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
+- **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — 4 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
 - **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — 52 lessons · 15 modules · English, Russian · On sale · [details](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
-- **[RTOS and Embedded OS](docs/courses/rtos-embedded-os.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)
-- **[Communication Protocols and Telemetry](docs/courses/communication-protocols.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)
-- **[Robotics](docs/courses/robotics.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/robotics)
-- **[Security, SSH and Debugging](docs/courses/security-ssh-debugging.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/security-ssh-and-debugging)
+- **[RTOS and Embedded OS](docs/courses/rtos-embedded-os.md)** — 4 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)
+- **[Communication Protocols and Telemetry](docs/courses/communication-protocols.md)** — 4 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)
+- **[Robotics](docs/courses/robotics.md)** — 4 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/robotics)
+- **[Security, SSH and Debugging](docs/courses/security-ssh-debugging.md)** — 4 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/security-ssh-and-debugging)
 - **[AI Agents](docs/courses/ai-agents.md)** — 26 lessons · 7 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)
-- **[Finsler Geometry and Physics](docs/courses/finsler-geometry.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
-- **[Breathing Practices](docs/courses/breathing-practices.md)** — 1 lesson · 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/breathing-practices)
-- **[Bodybuilding for Women](docs/courses/body-building.md)** — 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)
+- **[Finsler Geometry and Physics](docs/courses/finsler-geometry.md)** — 3 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
+- **[Breathing Practices](docs/courses/breathing-practices.md)** — 1 lesson · 1 module · Russian · On sale · [details](https://arcanum12th.education/en/courses/breathing-practices)
+- **[Bodybuilding for Women](docs/courses/body-building.md)** — 6 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)
 - **[Lucid Dreams](docs/courses/lucid-dreams.md)** — 56 lessons · 10 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)
 - **[Tarot: Semiotics and Hermeneutics](docs/courses/tarot.md)** — 25 lessons · 6 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)
 - **[Extrasensory Perception (author's approach)](docs/courses/extrasensory.md)** — 40 lessons · 9 modules · Russian, English · On sale · [details](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)
-- **[Artifacts](docs/courses/artifacts.md)** — 1 lesson · 5 modules · Russian · On sale · [details](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
+- **[Artifacts](docs/courses/artifacts.md)** — 1 lesson · 1 module · Russian · On sale · [details](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
 - **[UAP Reverse Engineering](docs/courses/uap-reverse-engineering.md)** — 14 lessons · 6 modules · English, Russian · In development, not on sale
 
 ## How to read the cards
@@ -113,19 +113,21 @@ Every card starts with its frame, right under the course title. The frames are:
 
 - **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.
 - **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.
-- **Educational course.** Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
+- **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
 
 The card heading is the full course title as the school website publishes it. Where that title or the site's description promises more than the lessons deliver, the card says so in a caveat line. ASRP research is linked as related reading, never as proof of a course claim.
 
 ## ASRP ecosystem
 
-Machine-readable links: [`.asrp/project.yaml`](.asrp/project.yaml). Other public ASRP repositories:
+Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).
 
+Other public ASRP repositories:
+
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry hub of ASRP studies, publications and patents
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum 12th documents
-- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry hub of ASRP studies, publications and patents
 
 ## License
 
@@ -144,3 +146,7 @@ Text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`
 ## Disclaimer
 
 This repository is a **catalog**, not the courses: it describes them in its own neutral words and quotes the school's course titles. It does not review, certify or endorse any course, and it makes no promise of results. Esoteric courses are presented as practices, traditions and the author's approach, not as scientifically confirmed methods. Nothing here is medical advice.
+
+---
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

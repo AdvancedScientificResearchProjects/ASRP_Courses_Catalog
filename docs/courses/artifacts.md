@@ -24,8 +24,10 @@ A course on amulets, talismans and 'magical machines' as cultural and technical 
 | Field | Value | Source |
 |---|---|---|
 | Lessons | 1 | school website |
-| Modules | 5 | course repository |
-| Languages | Russian | course repository |
+| Modules | 1 | school website |
+| Weeks | not stated | — |
+| Languages (course materials) | Russian | course repository |
+| Level | not stated | — |
 | Certificate | yes | school website |
 
 ## Authors
@@ -36,15 +38,21 @@ Denis Banchenko
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change.*
+*Program in development (draft): module topics from the course repository; they may change. The site lists 1 module; the repository draft has 5.*
 
 1. The artifact as a system
 2. Material, symbol and design
-3. Making and documentation
+3. Production and documentation
 4. Magical machines and wearables
 5. Evaluation, ethics and operation
 
+## Learning outcomes
+
+The school website and the course repository do not state learning outcomes; this catalog does not invent them.
+
 ## Key concepts
+
+*Topics drawn from the course repository; the sold version may differ.*
 
 - Artifact as a system
 - Protocol of use
@@ -76,24 +84,24 @@ COURSE CONCEPT MAP: Artifacts as High-Tech Devices: Amulets, Talismans, Magical 
 
 ## What it is built on
 
-### Public sources
+### Sources on the topic; listing them does not confirm the course's claims
 
-Public references the course draws on (books, papers, standards, archives).
+Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.
 
 - The Metropolitan Museum of Art. Egyptian Amulets (Heilbrunn Timeline of Art History). — web page
 - British Museum. Collection online: amulets. — archive
-- Clark, A., Chalmers, D. (1998). The extended mind. Analysis 58(1). (1998) — paper
+- Clark, A., Chalmers, D. (1998). The extended mind. Analysis 58(1). — paper
 - Material Religion (journal). — web page
 
 ### ASRP memory concepts
 
 Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
 
-- Artifacts as high-tech devices (course record) (`artifacts`; ASRP memory, private)
-- 'Closed market of artifacts', fragment of the 2020 artifacts lectures (`market-of-magic-lecture-2020`; ASRP memory, private)
-- School text on crystals and so-called energy centres (2025) (`crystals-chakras-article-2025`; ASRP memory, private)
-- DAAT crystal study (private) (`hyperbolic-daat-crystal`; ASRP memory, private)
-- ASRP.art (project) (`asrp-art`; ASRP memory, private)
+- Artifacts as high-tech devices (course record) (ASRP memory, private)
+- 'Closed market of artifacts', fragment of the 2020 artifacts lectures (ASRP memory, private)
+- School text on crystals and so-called energy centres (2025) (ASRP memory, private)
+- DAAT crystal study (private) (ASRP memory, private)
+- ASRP.art (project) (ASRP memory, private)
 
 ### ASRP research
 
@@ -104,8 +112,10 @@ ASRP studies that explain or relate to the course topic. A link means related re
 
 ### School and press texts
 
+The school's and press's own texts: views of their authors, not research results.
+
 - [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) — school text
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — school text
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — school text
 - [Market of Magical forms, objects, and technologies.](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/README.md) — school text
 - [Magical technologies—part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/magical-technologies-part-one/README.md) — school text
 - [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — school text
@@ -126,7 +136,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 | The course presents amulets, talismans and magical machines as 'high-tech devices'. This is the school's teaching, not an engineering result. | E0: claimed only | stated |
 | The course repository marks the course status as draft. | E1: a document exists, data not shown | stated |
 | The course repository describes the course as covering artifacts as cultural and technical objects: materials, symbols, protocols of use, documentation and wearables, within a safety-aware research frame. | E1: a document exists, data not shown | stated |
-| The course page shows 1 lessons in 1 modules. | E1: a document exists, data not shown | stated |
+| The course page shows 1 lesson in 1 module. | E1: a document exists, data not shown | stated |
 | The school's website offers the course under the title quoted in the evidence, on its English and Russian pages. | E1: a document exists, data not shown | stated |
 
 ## On the school website

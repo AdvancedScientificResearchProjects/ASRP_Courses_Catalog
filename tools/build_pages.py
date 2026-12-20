@@ -6,10 +6,11 @@ Writes (all generated; never edit them by hand):
     README.md, README.ru.md                     landing page
     docs/courses/README(.ru).md                 course index: groups, list, shared concepts
     docs/courses/<slug>(.ru).md                 one card per course
-    docs/data/catalog.jsonld                    schema.org ItemList of Course (provider = ASRP, ROR @id; no offers)
+    docs/data/catalog.jsonld                    schema.org Dataset + ItemList of Course (provider = ASRP, ROR @id; no offers)
     llms.txt                                    reading guide for language models
     CITATION.cff                                version and date-released from metadata.yaml
-    CHANGELOG(.ru).md, SECURITY(.ru).md, AGENTS.md, CLAUDE.md, NOTICE, LICENSE, LICENSE-CODE, .asrp/project.yaml
+    CHANGELOG(.ru).md, SECURITY(.ru).md, CONTRIBUTING(.ru).md, AGENTS.md, CLAUDE.md, NOTICE, LICENSE, LICENSE-CODE,
+    .asrp/project.yaml, .gitattributes
 
 Deterministic: no timestamps; the only dates are those in the data. Figures are shown when
 docs/assets/visuals/<name>.<lang>.svg exists (written by tools/build_visuals.py, run it first); tools/mobile_pictures.py
@@ -17,7 +18,7 @@ adds the phone twin (<picture>) and the folded text description from the SVG's o
 
 Content rules enforced here (BRIEF, owner decisions 2026-12-19): no prices, no student counts, no reviews or ratings,
 no internal ids; author names without "Lord"; every card carries its frame right under the title; ASRP research is
-linked as "explains" or "related", never as support; private studies by name only; memory concepts by name only.
+linked as "explains" or "related", never as support; private studies by name only; memory concepts by name only (no ids).
 
     python3 tools/build_pages.py            # write the pages, remove orphaned generated pages
     python3 tools/build_pages.py --check    # exit 1 if any output would change or a generated page is orphaned
@@ -77,7 +78,9 @@ L = {
         frames_more=("The card heading is the full course title as the school website publishes it. Where that title or the "
                      "site's description promises more than the lessons deliver, the card says so in a caveat line. "
                      "ASRP research is linked as related reading, never as proof of a course claim."),
-        eco_intro="Machine-readable links: [`.asrp/project.yaml`]({proj}). Other public ASRP repositories:",
+        eco_intro="Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`]({proj}).", eco_list="Other public ASRP repositories:",
+        support="**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)",
+        florida="Florida, USA",
         lic_line=("Text: CC BY 4.0 ([`LICENSE`]({lic})) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
                   "boundaries: [`NOTICE`]({notice}). The courses themselves are a commercial product of the school; this "
                   "license does not cover them."),
@@ -94,25 +97,35 @@ L = {
         col_concept="Concept", col_in="In courses",
         # card
         title_note_site="The heading is the course title as the school website publishes it.",
+        title_note_tr="The heading is a translation of the Russian title on the school website.",
         title_note_repo="The course is not on the school website yet; the heading is its working title from the course repository.",
         note="Note", status="Status", as_of="as of", group="Group",
         buy="Buy / details on the school website", not_sale="In development, not on sale.",
         what_h="What it is and who it is for", for_whom="For whom",
         format_h="Format", src="Source", src_site="school website", src_repo="course repository", src_none="—",
-        fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages", "level": "Level",
-            "certificate": "Certificate"},
+        fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages (course materials)",
+            "level": "Level", "certificate": "Certificate"},
+        not_stated="not stated", lessons_zero="not listed yet (the site shows 0)",
+        plural=lambda n, w: f"{n} {w if n == 1 else w + 's'}",
         yes="yes", no="no",
         authors_h="Authors", authors_note="Names as on the school website, without honorifics.",
         authors_note_repo="Names as given in the course repository.",
         program_h="Program", prog_site="Module titles as listed on the school website.",
+        prog_site_tr="Module titles as listed on the school website; titles the site gives only in Russian are translated.",
+        prog_counts=lambda n, k: f"The site lists {n} {'module' if n == 1 else 'modules'}; the repository draft has {k}.",
+        prog_unpublished="Program in development, not published.",
         prog_draft="Program in development (draft): module topics from the course repository; they may change.",
         prog_none="The program is not published yet.",
         outcomes_h="Learning outcomes", outcomes_note="What the course materials say a learner should be able to do, paraphrased; not a promise of results.",
+        outcomes_none="The school website and the course repository do not state learning outcomes; this catalog does not invent them.",
         concepts_h="Key concepts", also_in="also in",
+        concepts_note="Topics drawn from the course repository and the site program; the sold version may differ.",
+        concepts_note_repo="Topics drawn from the course repository; the sold version may differ.",
         map_h="Concept map", map_card_alt=lambda s, n, k, r: (f"Concept map of {s}: {n} key concepts, " + (f"{k} of them shared with other courses; {r} related "
                                           f"{'course' if r == 1 else 'courses'}" if k else "none shared with another course")),
         built_h="What it is built on",
-        sources_h="Public sources", sources_note="Public references the course draws on (books, papers, standards, archives).",
+        sources_h="Sources on the topic; listing them does not confirm the course's claims",
+        sources_note="Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.",
         kind={"book": "book", "paper": "paper", "standard": "standard", "archive": "archive", "web": "web page"},
         memory_h="ASRP memory concepts",
         memory_note="Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.",
@@ -121,7 +134,9 @@ L = {
                                                     "related reading, not support for the course's claims."),
         rel_lbl={"explains": "explains", "related": "related"},
         private_study="private study, not yet published",
+        pub_t="ASRP Research Hub publication",
         texts_h="School and press texts",
+        texts_note="The school's and press's own texts: views of their authors, not research results.",
         school_t="school text", press_t="press",
         related_h="Related courses", via="shared concepts",
         kc_h="Knowledge corner", kc_intro=("Claims about this course recorded in the catalog's knowledge corner "
@@ -144,16 +159,17 @@ L = {
         eco="Экосистема ASRP", lic="Лицензия", contact="Контакты", disc="Оговорка", prev="Назад", next="Далее",
         lead=lambda m, on, dev: (f"**{m['title_ru']} — публичный каталог курсов школы {m['school']['name']}, "
                                  f"образовательного проекта Advanced Scientific Research Projects (ASRP).**"),
-        what=lambda m, on, dev: (f"В нём описаны курсы ({len(m['courses'])}: в продаже — {on}" + (f", в разработке — {dev}" if dev else "")
+        what=lambda m, on, dev: (f"В нём описаны {ru_n(len(m['courses']), 'курс')} ({on} в продаже" + (f", {dev} в разработке" if dev else "")
                                  + f") в {len(m['groups'])} {catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')}: чему учит "
                                    "каждый курс, для кого он, его формат и программа и на чём он построен. Сами курсы (уроки и "
                                    "материалы) закрыты: они продаются на сайте школы, а каталог их только описывает."),
         caveat=("Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; ничто здесь не "
                 "является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает."),
-        hero_alt=lambda m, on, dev: (f"{m['title_ru']}: курсов — {len(m['courses'])} в {len(m['groups'])} группах "
-                                     f"(в продаже — {on}" + (f", в разработке — {dev}" if dev else "") + ")"),
-        map_alt=lambda m: (f"Карта каталога: курсов — {len(m['courses'])}, по группам, в матрице «курс × курс»; число отмечает два курса с общими "
-                           f"понятиями (общих для двух и более курсов понятий — {len(m['shared'])})"),
+        hero_alt=lambda m, on, dev: (f"{m['title_ru']}: {ru_n(len(m['courses']), 'курс')} в {len(m['groups'])} "
+                                     f"{catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')} ({on} в продаже"
+                                     + (f", {dev} в разработке" if dev else "") + ")"),
+        map_alt=lambda m: (f"Карта каталога: {ru_n(len(m['courses']), 'курс')} по группам в матрице «курс × курс»; число отмечает два курса с общими "
+                           f"понятиями ({ru_n(len(m['shared']), 'понятие')} общие для двух и более курсов)"),
         passport="**Паспорт:** `{repo}` · статус `{status}` · версия `{ver}` · данные на {date} · видимость репозитория `{vis}` · машиночитаемо: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "Все курсы", "docs/courses/README", "", "Каждый курс: по группам, с форматом и статусом"),
@@ -171,7 +187,9 @@ L = {
         frames_more=("Заголовок карточки — полное название курса так, как его публикует сайт школы. Если это название или "
                      "описание на сайте обещает больше, чем дают уроки, карточка говорит об этом в строке оговорки. "
                      "Исследования ASRP указаны как связанное чтение, а не как доказательство утверждений курса."),
-        eco_intro="Машиночитаемые ссылки: [`.asrp/project.yaml`]({proj}). Другие публичные репозитории ASRP:",
+        eco_intro="Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`]({proj}).", eco_list="Другие публичные репозитории ASRP:",
+        support="**Поддержка:** если эта работа ценна для вас — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)",
+        florida="Флорида, США",
         lic_line=("Текст: CC BY 4.0 ([`LICENSE`]({lic})) · код в `tools/` и `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
                   "границы: [`NOTICE`]({notice}). Сами курсы — коммерческий продукт школы; эта лицензия на них не "
                   "распространяется."),
@@ -187,25 +205,35 @@ L = {
         shared_h="Общие понятия", shared_intro="Понятия, которые встречаются в двух и более курсах (по идентификатору понятия).",
         col_concept="Понятие", col_in="В курсах",
         title_note_site="Заголовок — название курса так, как его публикует сайт школы.",
+        title_note_tr="Заголовок — перевод русского названия с сайта школы.",
         title_note_repo="Курса пока нет на сайте школы; заголовок — его рабочее название из репозитория курса.",
         note="Примечание", status="Статус", as_of="на", group="Группа",
         buy="Купить / подробнее на сайте школы", not_sale="В разработке, не продаётся.",
         what_h="Что это и для кого", for_whom="Для кого",
         format_h="Формат", src="Источник", src_site="сайт школы", src_repo="репозиторий курса", src_none="—",
-        fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки", "level": "Уровень",
-            "certificate": "Сертификат"},
+        fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки (материалы курса)",
+            "level": "Уровень", "certificate": "Сертификат"},
+        not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)",
+        plural=lambda n, w: ru_n(n, w),
         yes="да", no="нет",
         authors_h="Авторы", authors_note="Имена как на сайте школы, без титулов.",
         authors_note_repo="Имена так, как они указаны в репозитории курса.",
         program_h="Программа", prog_site="Названия модулей так, как они указаны на сайте школы.",
+        prog_site_tr="Названия модулей так, как они указаны на сайте школы.",
+        prog_counts=lambda n, k: f"На сайте модулей — {n}; в черновике репозитория — {k}.",
+        prog_unpublished="Программа в разработке, не опубликована.",
         prog_draft="Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.",
         prog_none="Программа пока не опубликована.",
         outcomes_h="Результаты обучения", outcomes_note="Что, по материалам курса, должен уметь слушатель, пересказом; это не обещание результата.",
+        outcomes_none="Сайт школы и репозиторий курса не формулируют результаты обучения; каталог их не придумывает.",
         concepts_h="Ключевые понятия", also_in="есть также в",
+        concepts_note="Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.",
+        concepts_note_repo="Темы по репозиторию курса; продаваемая версия может отличаться.",
         map_h="Карта понятий", map_card_alt=lambda s, n, k, r: (f"Карта понятий курса «{s}»: ключевых понятий — {n}, " + (f"из них общих с другими курсами — {k}; "
                                           f"связанных курсов — {r}" if k else "общих с другими курсами нет")),
         built_h="На чём построен",
-        sources_h="Публичные источники", sources_note="Публичные источники, на которые опирается курс (книги, статьи, стандарты, архивы).",
+        sources_h="Источники по теме; их перечень не подтверждает утверждения курса",
+        sources_note="Публичные источники по теме курса (книги, статьи, стандарты, архивы). Источник может быть критическим к теме.",
         kind={"book": "книга", "paper": "статья", "standard": "стандарт", "archive": "архив", "web": "веб-страница"},
         memory_h="Понятия памяти ASRP",
         memory_note="Понятия базы знаний ASRP, на которых построен курс. База знаний закрыта: только названия, без ссылок.",
@@ -214,7 +242,9 @@ L = {
                                                         "Ссылка означает связанное чтение, а не подкрепление утверждений курса."),
         rel_lbl={"explains": "объясняет", "related": "связано"},
         private_study="закрытое исследование, ещё не опубликовано",
+        pub_t="публикация ASRP Research Hub",
         texts_h="Тексты школы и прессы",
+        texts_note="Собственные тексты школы и прессы: взгляды авторов, а не результаты исследований.",
         school_t="текст школы", press_t="пресса",
         related_h="Связанные курсы", via="общие понятия",
         kc_h="Уголок знаний", kc_intro=("Утверждения о курсе, записанные в уголке знаний каталога ([`knowledge/`]({k})), "
@@ -232,6 +262,15 @@ L = {
         crumbs_root="Каталог курсов ASRP",
     ),
 }
+
+
+RU_FORMS = {"lesson": ("урок", "урока", "уроков"), "module": ("модуль", "модуля", "модулей"),
+            "курс": ("курс", "курса", "курсов"), "понятие": ("понятие", "понятия", "понятий")}
+
+
+def ru_n(n, w):
+    f = RU_FORMS[w]
+    return f"{n} {catalog_ru(n, *f)}"
 
 
 def catalog_ru(n, one, few, many):
@@ -307,6 +346,10 @@ def frame_names(c, lang):
 
 def fmt_value(k, v, lang):
     t = L[lang]
+    if v is None:
+        return t["not_stated"]
+    if k == "lessons" and v == 0:
+        return t["lessons_zero"]
     if isinstance(v, bool):
         return t["yes"] if v else t["no"]
     if k == "languages":
@@ -321,12 +364,10 @@ def fmt_short(c, lang):
     parts = []
     f = c["format"]
     if "lessons" in f and f["lessons"][0]:
-        n = f["lessons"][0]
-        parts.append(f"{n} {'lessons' if n != 1 else 'lesson'}" if lang == "en" else f"уроков: {n}")
+        parts.append(L[lang]["plural"](f["lessons"][0], "lesson"))
     if "modules" in f and f["modules"][0]:
-        n = f["modules"][0]
-        parts.append(f"{n} {'modules' if n != 1 else 'module'}" if lang == "en" else f"модулей: {n}")
-    if "languages" in f:
+        parts.append(L[lang]["plural"](f["modules"][0], "module"))
+    if f.get("languages", (None,))[0]:
         parts.append(fmt_value("languages", f["languages"][0], lang))
     return " · ".join(str(x) for x in parts) or "—"
 
@@ -387,16 +428,16 @@ def landing(m, lang):
     o += [""]
     o += frames_block(m, lang, f"## {t['frames']}")
     # ecosystem
-    o += [f"## {t['eco']}", "", t["eco_intro"].format(proj=".asrp/project.yaml"), ""]
+    o += [f"## {t['eco']}", "", t["eco_intro"].format(proj=".asrp/project.yaml"), "", t["eco_list"], ""]
     o += [f"- [{e['repo']}]({ORG_GH}/{e['repo']}): {e.get('role_' + lang) or e.get('role_en', '')}" for e in m["ecosystem"]]
     o += ["", f"## {t['lic']}", "", t["lic_line"].format(lic="LICENSE", code="LICENSE-CODE", notice="NOTICE"), ""]
     o += [f"## {t['contact']}", "", f"| {t['field']} | {t['value']} |", "|---|---|",
-          f"| **{t['org']}** | {m['org']['name']} ({m['org']['alt']}), Florida, USA |",
+          f"| **{t['org']}** | {m['org']['name']} ({m['org']['alt']}), {t['florida']} |",
           f"| **{t['in_kz']}** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) |",
           f"| **{t['school']}** | [{m['school']['name']}]({m['school']['url']}) |",
           f"| **{t['web']}** | [{m['org']['url'].split('//')[-1]}]({m['org']['url']}) |",
           f"| **{t['email']}** | {m['org']['email']} — {t['security'].format(sec=md('SECURITY', lang))} |", ""]
-    o += [f"## {t['disc']}", "", t["disc_text"], ""]
+    o += [f"## {t['disc']}", "", t["disc_text"], "", "---", "", t["support"], ""]
     return p.path, o
 
 
@@ -464,7 +505,12 @@ def card(m, c, lang, prev, nxt):
     q = [frame_line(m, f, lang) for f in c["frames"]]
     if c["caveat_" + lang]:
         q.append(f"**{t['note']}:** {c['caveat_' + lang]}")
-    q.append(t["title_note_site"] if c["status"] == "on-sale" else t["title_note_repo"])
+    if c["status"] != "on-sale":
+        q.append(t["title_note_repo"])
+    elif f"title_{lang}" in c["translated_fields"]:
+        q.append(t["title_note_tr"])
+    else:
+        q.append(t["title_note_site"])
     o += ["> " + "<br>\n> ".join(q), ""]
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
@@ -482,16 +528,33 @@ def card(m, c, lang, prev, nxt):
               f"*{t['authors_note'] if c['status'] == 'on-sale' else t['authors_note_repo']}*", ""]
     o += [f"## {t['program_h']}", ""]
     items = c["program"]["items"]
-    if items:
-        o += [f"*{t['prog_site'] if c['program']['source'].startswith('site') else t['prog_draft']}*", ""]
-        o += [f"{i}. {it[lang] or it['en']}" for i, it in enumerate(items, 1)]
+    if c["status"] != "on-sale":
+        # a course not on sale: its program and outcomes are not announced (owner decision 2026-12-20)
+        o += [t["prog_unpublished"], ""]
     else:
-        o.append(t["prog_none"])
-    o.append("")
-    if c["outcomes"]:
-        o += [f"## {t['outcomes_h']}", "", f"*{t['outcomes_note']}*", ""] + [f"- {x[lang]}" for x in c["outcomes"] if x[lang]] + [""]
+        if items:
+            if c["program"]["source"].startswith("site"):
+                note = t["prog_site_tr"] if any(it["translated"] for it in items) else t["prog_site"]
+            else:
+                note = t["prog_draft"]
+                mods = c["format"].get("modules", (None, None))
+                if mods[0] and str(mods[1] or "").startswith("site") and mods[0] != len(items):
+                    note += " " + t["prog_counts"](mods[0], len(items))
+            if c["program_note_" + lang]:
+                note += " " + c["program_note_" + lang]
+            o += [f"*{note}*", ""]
+            o += [f"{i}. {it[lang] or it['en']}" for i, it in enumerate(items, 1)]
+        else:
+            o.append(t["prog_none"])
+        o.append("")
+        o += [f"## {t['outcomes_h']}", ""]
+        outs = [x[lang] for x in c["outcomes"] if x[lang]]
+        if outs:
+            o += [f"*{t['outcomes_note']}*", ""] + [f"- {x}" for x in outs] + [""]
+        else:
+            o += [t["outcomes_none"], ""]
     if c["concepts"]:
-        o += [f"## {t['concepts_h']}", ""]
+        o += [f"## {t['concepts_h']}", "", f"*{t['concepts_note'] if c['program']['source'].startswith('site') else t['concepts_note_repo']}*", ""]
         for k in c["concepts"]:
             others = [x for x in m["concept_index"].get(k["id"], {}).get("courses", []) if x != c["slug"]]
             extra = (f" — {t['also_in']}: " + ", ".join(p.link(f"docs/courses/{x}", esc(short(m['by_slug'][x], lang))) for x in others)) if others else ""
@@ -506,16 +569,19 @@ def card(m, c, lang, prev, nxt):
     if c["sources"]:
         b = [f"### {t['sources_h']}", "", t["sources_note"], ""]
         for x in c["sources"]:
-            yr = f" ({x['year']})" if x.get("year") else ""
+            yr = f" ({x['year']})" if x.get("year") and f"({x['year']})" not in x["citation"] else ""
             kind = t["kind"].get(x["kind"], x["kind"])
             cit = esc(x["citation"]) + yr
             b.append(f"- [{cit}]({x['url']}) — {kind}" if x.get("url") else f"- {cit} — {kind}")
         blocks += b + [""]
     if c["memory"]:
         blocks += [f"### {t['memory_h']}", "", t["memory_note"], ""]
-        blocks += [f"- {esc(x[lang])} (`{x['id']}`; {t['memory_tag']})" for x in c["memory"]] + [""]
-    if c["hub"]:
+        blocks += [f"- {esc(x[lang])} ({t['memory_tag']})" for x in c["memory"]] + [""]
+    if c["hub"] or c["hub_publications"]:
         blocks += [f"### {t['research_h']}", "", t["research_note"], ""]
+        for x in c["hub_publications"]:
+            dt = f" ({x['date']})" if x["date"] else ""
+            blocks.append(f"- [{esc(x[lang])}]({x['url_' + lang]}){dt} — {t['pub_t']}; {t['rel_lbl'][x['relation']]}")
         for h in c["hub"]:
             title = esc(h["title_ru"] if lang == "ru" else h["title"])
             lbl = t["rel_lbl"][h["relation"]]
@@ -525,7 +591,7 @@ def card(m, c, lang, prev, nxt):
                 blocks.append(f"- {title} — {lbl}; {t['private_study']}")
         blocks.append("")
     if c["school_texts"] or c["press_texts"]:
-        blocks += [f"### {t['texts_h']}", ""]
+        blocks += [f"### {t['texts_h']}", "", t["texts_note"], ""]
         blocks += [f"- [{esc(x['title_ru'] if lang == 'ru' else x['title'])}]({x['url']}) — {t['school_t']}" for x in c["school_texts"]]
         blocks += [f"- [{esc(x['title_ru'] if lang == 'ru' else x['title'])}]({x['url']}) — {t['press_t']}" for x in c["press_texts"]]
         blocks.append("")
@@ -579,8 +645,10 @@ def repo_url(m):
 
 
 def org_node(m):
+    """The same Organization node as the ASRP Research Hub's registry.jsonld (joins sibling graphs on the ROR @id)."""
     o = m["org"]
-    return {"@type": "Organization", "@id": catalog.ROR, "name": o["name"], "alternateName": o["alt"], "url": o["url"]}
+    return {"@type": "Organization", "@id": catalog.ROR, "name": o["legal"].replace(" LLC", ""), "legalName": o["legal"],
+            "alternateName": o["alt"], "url": o["url"], "identifier": catalog.ROR, "sameAs": catalog.ROR}
 
 
 def jsonld(m) -> str:
@@ -594,14 +662,14 @@ def jsonld(m) -> str:
             n["description"] = c["summary_en"]
         if c["url_ru"]:
             n["sameAs"] = [c["url_ru"]]
-        langs = c["format"].get("languages", (None,))[0]
+        langs = (c["format"].get("languages") or (None,))[0]
         if langs:
             n["inLanguage"] = langs if isinstance(langs, list) else [langs]
         if c["authors"]:
             n["author"] = [{"@type": "Person", "name": a} for a in c["authors"]]
         if c["concepts"]:
             n["teaches"] = [k["en"] for k in c["concepts"]]
-        if c["format"].get("level", (None,))[0]:
+        if (c["format"].get("level") or (None,))[0]:
             n["educationalLevel"] = str(c["format"]["level"][0])
         if c["status"] != "on-sale":
             n["creativeWorkStatus"] = "in development, not on sale"
@@ -640,7 +708,7 @@ def llms(m) -> str:
          f"> Machine-readable data: {blob}/docs/data/catalog.jsonld.", "", "## Read first",
          f"- [README]({blob}/README.md): overview, course groups, course list (Russian: [README.ru.md]({blob}/README.ru.md))",
          f"- [All courses]({blob}/docs/courses/README.md): index by group and shared concepts",
-         f"- [Catalog as JSON-LD]({blob}/docs/data/catalog.jsonld): schema.org ItemList of Course",
+         f"- [Catalog as JSON-LD]({blob}/docs/data/catalog.jsonld): schema.org Dataset (the catalog) with an ItemList of Course as its main entity",
          f"- [Catalog source]({blob}/metadata.yaml): wins over prose when they disagree", "", "## Courses"]
     for c in m["courses"]:
         st = "on sale" if c["status"] == "on-sale" else "in development, not on sale"
@@ -742,6 +810,57 @@ def security(m, lang) -> list[str]:
             "- Ссылки в закрытые репозитории и в закрытую базу знаний ASRP.", ""]
 
 
+def contributing(m, lang) -> list[str]:
+    """Modelled on the ASRP Research Hub's CONTRIBUTING(.ru).md, adapted to a generated catalog."""
+    p = Page(m, "CONTRIBUTING", lang)
+    if lang == "en":
+        return [p.switch(), "", f"[{m['repo']}](README.md) › **Contributing**", "", "# Contributing", "", GEN, "",
+                "The catalog describes courses, so every change keeps the source of each statement and never presents a "
+                "course claim as confirmed.", "",
+                "1. Work on a separate branch and open a pull request into `main`.",
+                "2. Change the data, never the outputs: [`metadata.yaml`](metadata.yaml) and `data/courses/<slug>.yaml`. "
+                "Pages, figures and repository files are generated; run `python3 tools/build_all.py`, then "
+                "`python3 tools/build_all.py --check` and `python3 -m pytest tests`.",
+                "3. Write every text field in both languages (`_en` and `_ru`); the English and Russian pages must say the same.",
+                "4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; body "
+                "and health courses are not medical advice. ASRP research is linked as related reading, never as support.",
+                "5. No prices, student counts, reviews, ratings or internal ids; lessons and course materials are never quoted or linked.",
+                "6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.2 and keeps its evidence level; "
+                "a line locator into `data/courses/` must still point at the quoted text after an edit.",
+                "7. Commit messages follow Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
+                "8. Never add secrets or personal data: see [`SECURITY.md`](SECURITY.md).",
+                "9. By contributing you agree that your contribution is licensed as the rest of the repository "
+                "(CC BY 4.0 for text, MIT for code in `tools/` and `tests/`; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).", ""]
+    return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **Внесение изменений**", "", "# Внесение изменений", "", GEN, "",
+            "Каталог описывает курсы, поэтому любое изменение сохраняет источник каждого утверждения и никогда не подаёт "
+            "утверждение курса как подтверждённое.", "",
+            "1. Работайте в отдельной ветке и открывайте pull request в `main`.",
+            "2. Меняйте данные, а не результаты генерации: [`metadata.yaml`](metadata.yaml) и `data/courses/<slug>.yaml`. "
+            "Страницы, рисунки и файлы репозитория генерируются; запустите `python3 tools/build_all.py`, затем "
+            "`python3 tools/build_all.py --check` и `python3 -m pytest tests`.",
+            "3. Каждое текстовое поле пишите на двух языках (`_en` и `_ru`); английская и русская страницы должны говорить одно и то же.",
+            "4. Сохраняйте рамки: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; курсы о теле "
+            "и здоровье — не медицинская рекомендация. Исследования ASRP указываются как связанное чтение, а не как подкрепление.",
+            "5. Никаких цен, числа студентов, отзывов, рейтингов и внутренних идентификаторов; уроки и материалы курсов не цитируются и не связываются ссылками.",
+            "6. Утверждение в [`knowledge/`](knowledge/) следует стандарту знаний ASRP 1.2 и сохраняет уровень доказательности; "
+            "локатор строки в `data/courses/` после правки должен указывать на цитируемый текст.",
+            "7. Сообщения коммитов — в формате Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
+            "8. Никогда не добавляйте секреты и персональные данные — см. [`SECURITY.ru.md`](SECURITY.ru.md).",
+            "9. Внося вклад, вы соглашаетесь, что он лицензируется как и остальной репозиторий "
+            "(CC BY 4.0 для текста, MIT для кода в `tools/` и `tests/`; см. [`LICENSE`](LICENSE) и [`NOTICE`](NOTICE)).", ""]
+
+
+def gitattributes(m) -> str:
+    return "\n".join([
+        "# Generated by tools/build_pages.py; do not edit by hand.",
+        "# Text files are stored with LF line endings, so generated pages compare byte for byte (--check).",
+        "* text=auto eol=lf",
+        "*.svg text eol=lf",
+        "*.png binary",
+        "*.jpg binary",
+        "*.pdf binary", ""])
+
+
 def agents_md(m) -> str:
     r = m["repo"]
     return "\n".join([
@@ -757,7 +876,8 @@ def agents_md(m) -> str:
         "  `knowledge/` (knowledge standard 1.2) adds the claims shown in each card's knowledge corner.",
         "- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`,",
         "  `docs/assets/visuals/`, `docs/data/catalog.jsonld`, `llms.txt`, `CITATION.cff`, `CHANGELOG(.ru).md`,",
-        "  `SECURITY(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`, `.asrp/project.yaml`.",
+        "  `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`,",
+        "  `.asrp/project.yaml`, `.gitattributes`.",
         "- Change the data, then run the generators:", "",
         "```bash",
         "python3 tools/build_all.py            # figures, pages, link check",
@@ -770,7 +890,7 @@ def agents_md(m) -> str:
         "  scientifically confirmed method; body and health = not medical advice, contraindications.",
         "- Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.",
         "- ASRP research is linked as `explains` or `related`, never as support. Private studies: name only, no URL.",
-        "- ASRP memory concepts: id and name only, marked private; no links into the knowledge base.",
+        "- ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.",
         "- Lessons, exercises, homework, lecture text and transcripts are never quoted or linked.",
         "- People: only the public names of course authors.", ""])
 
@@ -903,11 +1023,12 @@ def render(m) -> dict[str, str]:
             pages[k] = v
         pages[md("CHANGELOG", lang)] = changelog(m, lang)
         pages[md("SECURITY", lang)] = security(m, lang)
+        pages[md("CONTRIBUTING", lang)] = contributing(m, lang)
     out = {k: finish(root, k, v) for k, v in pages.items()}
     out.update({
         "docs/data/catalog.jsonld": jsonld(m), "llms.txt": llms(m), "CITATION.cff": citation(m),
         "AGENTS.md": agents_md(m), "CLAUDE.md": claude_md(m), "NOTICE": notice(m), "LICENSE": license_cc(m),
-        "LICENSE-CODE": license_mit(m), ".asrp/project.yaml": project_yaml(m),
+        "LICENSE-CODE": license_mit(m), ".asrp/project.yaml": project_yaml(m), ".gitattributes": gitattributes(m),
     })
     return out
 

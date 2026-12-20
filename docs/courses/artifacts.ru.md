@@ -24,8 +24,10 @@
 | Поле | Значение | Источник |
 |---|---|---|
 | Уроки | 1 | сайт школы |
-| Модули | 5 | репозиторий курса |
-| Языки | русский | репозиторий курса |
+| Модули | 1 | сайт школы |
+| Недели | не указано | — |
+| Языки (материалы курса) | русский | репозиторий курса |
+| Уровень | не указано | — |
 | Сертификат | да | сайт школы |
 
 ## Авторы
@@ -36,7 +38,7 @@ Denis Banchenko
 
 ## Программа
 
-*Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.*
+*Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться. На сайте модулей — 1; в черновике репозитория — 5.*
 
 1. Артефакт как система
 2. Материал, символ и дизайн
@@ -44,7 +46,13 @@ Denis Banchenko
 4. Магические машины и носимые устройства
 5. Оценка, этика и эксплуатация
 
+## Результаты обучения
+
+Сайт школы и репозиторий курса не формулируют результаты обучения; каталог их не придумывает.
+
 ## Ключевые понятия
+
+*Темы по репозиторию курса; продаваемая версия может отличаться.*
 
 - Артефакт как система
 - Протокол использования
@@ -76,24 +84,24 @@ Denis Banchenko
 
 ## На чём построен
 
-### Публичные источники
+### Источники по теме; их перечень не подтверждает утверждения курса
 
-Публичные источники, на которые опирается курс (книги, статьи, стандарты, архивы).
+Публичные источники по теме курса (книги, статьи, стандарты, архивы). Источник может быть критическим к теме.
 
 - The Metropolitan Museum of Art. Egyptian Amulets (Heilbrunn Timeline of Art History). — веб-страница
 - British Museum. Collection online: amulets. — архив
-- Clark, A., Chalmers, D. (1998). The extended mind. Analysis 58(1). (1998) — статья
+- Clark, A., Chalmers, D. (1998). The extended mind. Analysis 58(1). — статья
 - Material Religion (journal). — веб-страница
 
 ### Понятия памяти ASRP
 
 Понятия базы знаний ASRP, на которых построен курс. База знаний закрыта: только названия, без ссылок.
 
-- Артефакты как высокотехнологичные устройства (запись курса) (`artifacts`; память ASRP, закрыто)
-- «Закрытый рынок артефактов», фрагмент лекций 2020 года (`market-of-magic-lecture-2020`; память ASRP, закрыто)
-- Текст школы о кристаллах и так называемых энергетических центрах (2025) (`crystals-chakras-article-2025`; память ASRP, закрыто)
-- Исследование кристалла DAAT (закрытое) (`hyperbolic-daat-crystal`; память ASRP, закрыто)
-- ASRP.art (проект) (`asrp-art`; память ASRP, закрыто)
+- Артефакты как высокотехнологичные устройства (запись курса) (память ASRP, закрыто)
+- «Закрытый рынок артефактов», фрагмент лекций 2020 года (память ASRP, закрыто)
+- Текст школы о кристаллах и так называемых энергетических центрах (2025) (память ASRP, закрыто)
+- Исследование кристалла DAAT (закрытое) (память ASRP, закрыто)
+- ASRP.art (проект) (память ASRP, закрыто)
 
 ### Исследования ASRP
 
@@ -104,8 +112,10 @@ Denis Banchenko
 
 ### Тексты школы и прессы
 
+Собственные тексты школы и прессы: взгляды авторов, а не результаты исследований.
+
 - [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) — текст школы
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — текст школы
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — текст школы
 - [Market of Magical forms, objects, and technologies.](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/README.md) — текст школы
 - [Magical technologies—part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/magical-technologies-part-one/README.md) — текст школы
 - [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — текст школы
@@ -126,7 +136,7 @@ Denis Banchenko
 | Курс представляет амулеты, талисманы и магические машины как «высокотехнологичные устройства». Это учение школы, а не инженерный результат. | E0: только заявлено | заявлено |
 | Репозиторий курса помечает статус курса как черновик (draft). | E1: документ есть, данные не показаны | заявлено |
 | Репозиторий курса описывает содержание курса так: артефакты как культурно-технические объекты: материалы, символы, протоколы использования, документация и носимые устройства в исследовательской рамке с учётом безопасности. | E1: документ есть, данные не показаны | заявлено |
-| Страница курса показывает 1 уроков в 1 модулях. | E1: документ есть, данные не показаны | заявлено |
+| Страница курса показывает 1 урок в 1 модуле. | E1: документ есть, данные не показаны | заявлено |
 | Сайт школы предлагает курс под названием, приведённым в цитатах, на английской и русской страницах. | E1: документ есть, данные не показаны | заявлено |
 
 ## На сайте школы

@@ -60,7 +60,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 
 <a id="group-body-health"></a>
 
-- **[Breathing Practices](breathing-practices.md)** — Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/breathing-practices)<br>A safety-first course on breathing: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
+- **[Breathing Practices](breathing-practices.md)** — Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
 - **[Bodybuilding for Women](body-building.md)** — Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan.
 
 ## Consciousness and practice
@@ -119,6 +119,6 @@ Every card starts with its frame, right under the course title. The frames are:
 
 - **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.
 - **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.
-- **Educational course.** Engineering course. Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
+- **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
 
 The card heading is the full course title as the school website publishes it. Where that title or the site's description promises more than the lessons deliver, the card says so in a caveat line. ASRP research is linked as related reading, never as proof of a course claim.

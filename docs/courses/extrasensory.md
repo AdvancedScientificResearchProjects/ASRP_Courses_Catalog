@@ -8,7 +8,7 @@
 
 > **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.<br>
 > **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.<br>
-> **Note:** The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth. Not medical advice; it does not replace a doctor.<br>
+> **Note:** The title is quoted from the site. 'Unlocking low-activity areas of the brain', a 'Body Food System' based on genetics and the microbiome, and the description as scientific research are the site's wording and are not confirmed. The '10% of the brain' idea is a myth. Not medical advice; it does not replace a doctor. 'Respiration deviation' is the site's wording; intensive breathing (hyperventilation, breath holds) can cause dizziness, tingling, cramps or fainting: see the contraindications on the Breathing Practices card. The site lists a second 'Introduction' module, omitted here.<br>
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**  
@@ -16,7 +16,7 @@
 
 ## What it is and who it is for
 
-The school's largest esoteric course, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, both supportive and critical, and a safety file for altered-state practice.
+The school's largest esoteric course, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, with positive, null and critical results (mainstream science does not regard extrasensory perception as established), and a safety file for altered-state practice.
 
 **For whom:** The school does not state an audience. For people interested in esoteric traditions; not a substitute for medical or psychological help.
 
@@ -26,7 +26,9 @@ The school's largest esoteric course, bilingual in its repository. The site prog
 |---|---|---|
 | Lessons | 40 | school website |
 | Modules | 9 | school website |
-| Languages | Russian, English | course repository |
+| Weeks | not stated | — |
+| Languages (course materials) | Russian, English | course repository |
+| Level | not stated | — |
 | Certificate | yes | school website |
 
 ## Authors
@@ -37,7 +39,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 ## Program
 
-*Module titles as listed on the school website.*
+*Module titles as listed on the school website; titles the site gives only in Russian are translated.*
 
 1. Introduction
 2. Worldview: castes and the evolution of consciousness
@@ -48,7 +50,13 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 7. Integration and group practice
 8. Minor Arcana practicum: higher school of the operator
 
+## Learning outcomes
+
+The school website and the course repository do not state learning outcomes; this catalog does not invent them.
+
 ## Key concepts
+
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 - Castes and evolution of consciousness (school teaching)
 - Assembly point and cocoon (school teaching) — also in: [Lucid Dreams](lucid-dreams.md), [Artifacts](artifacts.md)
@@ -85,25 +93,26 @@ COURSE CONCEPT MAP: Neuroengineering: Metaphysical activation of extrasensory pe
 
 ## What it is built on
 
-### Public sources
+### Sources on the topic; listing them does not confirm the course's claims
 
-Public references the course draws on (books, papers, standards, archives).
+Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.
 
-- Rhine, J. B. (1934). Extra-Sensory Perception. (1934) — book
-- Bem, D. J., Honorton, C. (1994). Does psi exist? Replicable evidence for an anomalous process of information transfer. Psychological Bulletin 115(1). (1994) — paper
-- Mumford, M. D., Rose, A. M., Goslin, D. A. (1995). An Evaluation of Remote Viewing: Research and Applications. American Institutes for Research. (1995) — archive
-- Utts, J. (1995). An assessment of the evidence for psychic functioning. Journal of Scientific Exploration 10(1). (1995) — paper
-- Hyman, R. (1995). Evaluation of a program on anomalous mental phenomena. Journal of Scientific Exploration 10(1). (1995) — paper
-- Wiseman, R., West, D. (1997). An experimental test of psychic detection. Journal of the Society for Psychical Research 61. (1997) — paper
-- Storm, L., Tressoldi, P. E., Di Risio, L. (2010). Meta-analysis of free-response studies, 1992-2008: assessing the noise reduction model in parapsychology. Psychological Bulletin 136(4). (2010) — paper
+- Rhine, J. B. (1934). Extra-Sensory Perception. — book
+- Bem, D. J., Honorton, C. (1994). Does psi exist? Replicable evidence for an anomalous process of information transfer. Psychological Bulletin 115(1). — paper
+- Milton, J., Wiseman, R. (1999). Does psi exist? Lack of replication of an anomalous process of information transfer. Psychological Bulletin 125(4). — paper
+- Mumford, M. D., Rose, A. M., Goslin, D. A. (1995). An Evaluation of Remote Viewing: Research and Applications. American Institutes for Research. — archive
+- Utts, J. (1996). An assessment of the evidence for psychic functioning. Journal of Scientific Exploration 10(1). — paper
+- Hyman, R. (1996). Evaluation of a program on anomalous mental phenomena. Journal of Scientific Exploration 10(1). — paper
+- Wiseman, R., West, D. (1997). An experimental test of psychic detection. The Police Journal 70(1). — paper
+- Storm, L., Tressoldi, P. E., Di Risio, L. (2010). Meta-analysis of free-response studies, 1992-2008: assessing the noise reduction model in parapsychology. Psychological Bulletin 136(4). — paper
 - [CIA reading room. STARGATE collection (declassified documents).](https://www.cia.gov/readingroom/collection/stargate) — archive
 
 ### ASRP memory concepts
 
 Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
 
-- Neuroengineering: extrasensory perception course (course record) (`extrasensory`; ASRP memory, private)
-- Banchenko D., brief course on Tarot reading (2018 book) (`banchenko-tarot-book-2018`; ASRP memory, private)
+- Neuroengineering: extrasensory perception course (course record) (ASRP memory, private)
+- Banchenko D., brief course on Tarot reading (2018 book) (ASRP memory, private)
 
 ### ASRP research
 
@@ -112,6 +121,8 @@ ASRP studies that explain or relate to the course topic. A link means related re
 - [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md) — related
 
 ### School and press texts
+
+The school's and press's own texts: views of their authors, not research results.
 
 - ['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md) — school text
 - [Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md) — school text
@@ -133,7 +144,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 | Claim | Evidence level | Record |
 |---|---|---|
 | The course teaches the school's own model of castes and the evolution of consciousness. This is a school teaching, not a research result. | E0: claimed only | stated |
-| The course repository describes the course as covering neuroengineering, extrasensory perception as an ASRP frame, neurotraining and safety. | E1: a document exists, data not shown | stated |
+| The course repository describes the course as covering neuroengineering, extrasensory perception as the school frames it, neurotraining and safety. | E1: a document exists, data not shown | stated |
 | The course page shows 40 lessons in 9 modules. | E1: a document exists, data not shown | stated |
 | The school's website offers the course under the title quoted in the evidence, on its English and Russian pages. | E1: a document exists, data not shown | stated |
 

@@ -8,7 +8,7 @@
 
 > **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.<br>
 > **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.<br>
-> **Note:** The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Not medical advice: sleep disorders, nightmares and mental-health conditions need a doctor. Two items of the site program are not listed here.<br>
+> **Note:** The title is quoted from the site. Its references to virtual-reality training and to a 'Body Food System' based on genetic, microbiome or biometric analysis are the site's wording and are not confirmed. Program items such as training the occipital cortex and the Banchenko algorithm are the school's own wording and method; their effect is not confirmed. Not medical advice. Techniques such as WBTB deliberately interrupt night sleep and can cause sleep loss and daytime sleepiness (do not drive when sleepy); induction attempts can bring sleep paralysis or frightening imagery. People with sleep disorders, nightmares, epilepsy, bipolar disorder, psychosis, dissociative or other mental-health conditions, and shift workers, should talk to a doctor first. Two items of the site program are not listed here.<br>
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**  
@@ -16,7 +16,7 @@
 
 ## What it is and who it is for
 
-A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the school's concepts of the cocoon and the assembly point, modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and safe integration of the practice.
+A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the school's concepts of the cocoon and the assembly point, modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and notes on integrating the practice with attention to safety.
 
 **For whom:** The school does not state an audience. Not for people with sleep disorders, nightmares or mental-health conditions without a doctor's advice.
 
@@ -26,7 +26,9 @@ A course on lucid dreaming that combines the school's own dream teaching with sl
 |---|---|---|
 | Lessons | 56 | school website |
 | Modules | 10 | school website |
-| Languages | Russian | course repository |
+| Weeks | not stated | — |
+| Languages (course materials) | Russian | course repository |
+| Level | not stated | — |
 | Certificate | yes | school website |
 
 ## Authors
@@ -48,7 +50,13 @@ Denis Banchenko, Mykhailo Kapustin
 7. Banchenko algorithm
 8. Management of ASC Modes, Application of High Technologies
 
+## Learning outcomes
+
+The school website and the course repository do not state learning outcomes; this catalog does not invent them.
+
 ## Key concepts
+
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 - Lucid dream — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
 - REM sleep
@@ -80,35 +88,39 @@ COURSE CONCEPT MAP: Lucid Dreams: The First Transcendental Gates of Oneirology a
 
 ## What it is built on
 
-### Public sources
+### Sources on the topic; listing them does not confirm the course's claims
 
-Public references the course draws on (books, papers, standards, archives).
+Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.
 
-- LaBerge, S. et al. (1981). Lucid dreaming verified by volitional communication during REM sleep. Perceptual and Motor Skills 52. (1981) — paper
-- Voss, U. et al. (2009). Lucid dreaming: a state of consciousness with features of both waking and non-lucid dreaming. Sleep 32(9). (2009) — paper
-- Dresler, M. et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep. Sleep 35(7). (2012) — paper
-- Stumbrys, T. et al. (2012). Induction of lucid dreams: a systematic review of evidence. Consciousness and Cognition 21(3). (2012) — paper
-- Saunders, D. T. et al. (2016). Lucid dreaming incidence: a quality effects meta-analysis of 50 years of research. Consciousness and Cognition 43. (2016) — paper
-- Aspy, D. J. et al. (2017). Reality testing and the mnemonic induction of lucid dreams. Dreaming 27(3). (2017) — paper
-- Konkoly, K. R. et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7). (2021) — paper
+- [LaBerge, S. et al. (1981). Lucid dreaming verified by volitional communication during REM sleep. Perceptual and Motor Skills 52.](https://doi.org/10.2466/pms.1981.52.3.727) — paper
+- [Voss, U. et al. (2009). Lucid dreaming: a state of consciousness with features of both waking and non-lucid dreaming. Sleep 32(9).](https://doi.org/10.1093/sleep/32.9.1191) — paper
+- [Dresler, M. et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep: a combined EEG/fMRI case study. Sleep 35(7).](https://doi.org/10.5665/sleep.1974) — paper
+- [Stumbrys, T. et al. (2012). Induction of lucid dreams: a systematic review of evidence. Consciousness and Cognition 21(3).](https://doi.org/10.1016/j.concog.2012.07.003) — paper
+- [Saunders, D. T. et al. (2016). Lucid dreaming incidence: a quality effects meta-analysis of 50 years of research. Consciousness and Cognition 43.](https://doi.org/10.1016/j.concog.2016.06.002) — paper
+- [Aspy, D. J. et al. (2017). Reality testing and the mnemonic induction of lucid dreams. Dreaming 27(3).](https://doi.org/10.1037/drm0000059) — paper
+- [Konkoly, K. R. et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7).](https://doi.org/10.1016/j.cub.2021.01.026) — paper
 
 ### ASRP memory concepts
 
 Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
 
-- Lucid dreams course (course record) (`lucid-dreams`; ASRP memory, private)
-- Course 'The Art of Dreaming — The First Gates' (2020 lectures) (`art-of-dreaming-first-gates-2020`; ASRP memory, private)
-- Lecture 'Assembly point' (2020) (`assembly-point-lecture-2020`; ASRP memory, private)
-- ASRP.media lucid-dreaming articles (2023) (`asrp-media-2023-lucid-wave`; ASRP memory, private)
-- Banchenko algorithm (idea) (`banchenko-algorithm`; ASRP memory, private)
+- Lucid dreams course (course record) (ASRP memory, private)
+- Course 'The Art of Dreaming — The First Gates' (2020 lectures) (ASRP memory, private)
+- Lecture 'Assembly point' (2020) (ASRP memory, private)
+- ASRP.media lucid-dreaming articles (2023) (ASRP memory, private)
+- Banchenko algorithm (ASRP memory, private)
 
 ### ASRP research
 
 ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
 
-- Banchenko Dream Research (proposed input to GFS/GMS) — related; private study, not yet published
+- [Lucid dreaming induction (Banchenko Algorithm)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.md) (2023-03) — ASRP Research Hub publication; related
+- [Dream-synchronization methodology](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.md) (2024-01) — ASRP Research Hub publication; related
+- Banchenko Dream Research — related; private study, not yet published
 
 ### School and press texts
+
+The school's and press's own texts: views of their authors, not research results.
 
 - [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems”](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/README.md) — school text
 - [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md) — school text

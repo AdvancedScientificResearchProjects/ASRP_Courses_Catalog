@@ -25,7 +25,9 @@ A course on the Tarot as a system of symbols. The site program runs from an intr
 |---|---|---|
 | Lessons | 25 | school website |
 | Modules | 6 | school website |
-| Languages | Russian | course repository |
+| Weeks | not stated | — |
+| Languages (course materials) | Russian | course repository |
+| Level | not stated | — |
 | Certificate | yes | school website |
 
 ## Authors
@@ -45,7 +47,13 @@ Denis Banchenko
 5. Secret Mechanisms of Tarot
 6. Practice
 
+## Learning outcomes
+
+The school website and the course repository do not state learning outcomes; this catalog does not invent them.
+
 ## Key concepts
+
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 - Major and Minor Arcana — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
 - Semiotics: sign, index, icon, symbol — also in: [Artifacts](artifacts.md)
@@ -77,13 +85,13 @@ COURSE CONCEPT MAP: Course on the technology of interaction and synergy in the T
 
 ## What it is built on
 
-### Public sources
+### Sources on the topic; listing them does not confirm the course's claims
 
-Public references the course draws on (books, papers, standards, archives).
+Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.
 
 - [Stanford Encyclopedia of Philosophy. Peirce's Theory of Signs.](https://plato.stanford.edu/entries/peirce-semiotics/) — web page
-- Decker, R., Depaulis, T., Dummett, M. (1996). A Wicked Pack of Cards: The Origins of the Occult Tarot. (1996) — book
-- Place, R. M. (2005). The Tarot: History, Symbolism, and Divination. (2005) — book
+- Decker, R., Depaulis, T., Dummett, M. (1996). A Wicked Pack of Cards: The Origins of the Occult Tarot. — book
+- Place, R. M. (2005). The Tarot: History, Symbolism, and Divination. — book
 - Internet Encyclopedia of Philosophy. Hermeneutics. — web page
 - Jung Lexicon. Archetype. — web page
 
@@ -91,14 +99,15 @@ Public references the course draws on (books, papers, standards, archives).
 
 Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
 
-- Tarot course (course record) (`tarot`; ASRP memory, private)
-- Banchenko D., brief course on Tarot reading (2018 book) (`banchenko-tarot-book-2018`; ASRP memory, private)
-- School text on the 6th systemic channel and a Tarot spread (2020) (`sixth-channel-tarot-spread-article-2020`; ASRP memory, private)
+- Tarot course (course record) (ASRP memory, private)
+- Banchenko D., brief course on Tarot reading (2018 book) (ASRP memory, private)
+- School text on the 6th systemic channel and a Tarot spread (2020) (ASRP memory, private)
 
 ### School and press texts
 
+The school's and press's own texts: views of their authors, not research results.
+
 - [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) — school text
-- [The Society of 'Magi'—a fragment of the 'Artifacts' course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-private-course-repository/README.md) — school text
 
 ## Related courses
 

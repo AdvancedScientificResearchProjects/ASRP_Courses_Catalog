@@ -79,6 +79,7 @@ def load(root: Path = ROOT) -> dict:
         "org": {
             "id": _g(org, "id", "@id", "ror", default=ROR),
             "name": _g(org, "name", "legal_name", default="Advanced Scientific Research Projects LLC"),
+            "legal": _g(org, "legalName", "legal_name", "name", default="Advanced Scientific Research Projects LLC"),
             "alt": _g(org, "alternate_name", "alternateName", "alt", "short", default="ASRP"),
             "url": _g(org, "url", "website", default="https://asrp.tech"),
             "email": _g(org, "email", default="info@asrp.tech"),
@@ -242,16 +243,16 @@ def course(raw: dict, slug: str, W: list) -> dict:
             val, src = v.get("value"), v.get("source")
         else:
             val, src = v, rawf.get(f"{k}_source")
-        if val in (None, "", [], 0) and k not in ("lessons", "modules"):
-            continue
-        if val is None:
-            continue
+        if val in (None, "", []):
+            val, src = None, None          # kept: the card shows the field as "not stated" (missing stays visible)
         fmt[k] = (val, src)
 
     prog = raw.get("program") or {}
     if isinstance(prog, list):
         prog = {"items": prog}
-    items = [{"en": _bi(i, "en"), "ru": _bi(i, "ru") or _bi(i, "en")} for i in _list(prog.get("items") or prog.get("modules"))]
+    items = [{"en": _bi(i, "en"), "ru": _bi(i, "ru") or _bi(i, "en"),
+              "translated": bool(isinstance(i, dict) and i.get("translated"))}
+             for i in _list(prog.get("items") or prog.get("modules"))]
     psrc = str(prog.get("source") or ("site" if items else ""))
 
     concepts = []
@@ -279,6 +280,18 @@ def course(raw: dict, slug: str, W: list) -> dict:
         hub.append({"slug": h.get("slug"), "title": _bi(h.get("title") or h.get("slug"), "en"),
                     "title_ru": _bi(h.get("title_ru") or h.get("title") or h.get("slug"), "ru"),
                     "relation": rel, "public": public, "url": h.get("url") if public else None})
+
+    pubs = []
+    for x in _list(raw.get("hub_publications")):
+        if not (isinstance(x, dict) and x.get("public") and x.get("url_en")):
+            continue                       # only public hub publication pages are linked
+        rel = str(x.get("relation") or "related")
+        if rel not in ("explains", "related"):
+            W.append(f"{slug}: hub publication relation {rel!r} shown as 'related'")
+            rel = "related"
+        pubs.append({"id": str(x.get("id") or ""), "en": _bi(x, "en"), "ru": _bi(x, "ru") or _bi(x, "en"),
+                     "date": str(x.get("date") or ""), "relation": rel,
+                     "url_en": x["url_en"], "url_ru": x.get("url_ru") or x["url_en"]})
 
     def links(key):
         out = []
@@ -314,7 +327,10 @@ def course(raw: dict, slug: str, W: list) -> dict:
         "concepts": concepts, "sources": sources,
         "memory": [{"id": str(x.get("id")), "en": _bi(x, "en") or str(x.get("id")), "ru": _bi(x, "ru") or _bi(x, "en")}
                    for x in _list(raw.get("memory")) if isinstance(x, dict)],
-        "hub": hub, "school_texts": links("school_texts"), "press_texts": links("press_texts"),
+        "hub": hub, "hub_publications": pubs,
+        "program_note_en": flat(raw.get("program_note_en")), "program_note_ru": flat(raw.get("program_note_ru")),
+        "translated_fields": [str(x) for x in _list(raw.get("translated_fields"))],
+        "school_texts": links("school_texts"), "press_texts": links("press_texts"),
         "related": related, "provenance": raw.get("provenance") or {},
     }
 
