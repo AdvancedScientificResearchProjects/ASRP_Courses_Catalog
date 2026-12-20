@@ -29,7 +29,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 - Extrasensory Perception (author's approach) (Consciousness and practice; on sale on the school website): linked to: Artifacts (2), Breathing Practices (1), Lucid Dreams (4), Tarot: Semiotics and Hermeneutics (3), UAP Reverse Engineering (2)
 - Artifacts (Consciousness and practice; on sale on the school website): linked to: Extrasensory Perception (author's approach) (2), Lucid Dreams (2), Tarot: Semiotics and Hermeneutics (2)
 - UAP Reverse Engineering (UAP studies; in development, not on sale): linked to: Extrasensory Perception (author's approach) (2)
-- Concepts shared by two or more courses: Author's model of the school (4); Assembly point and cocoon (school teaching) (3); Evidence ladder (3); I2C bus (3); Latency and jitter (3); Altered states of consciousness (2); Blind tests and chance baseline (2); Breathing techniques as practice (2); CAN and CAN FD (2); Debugging with GDB and OpenOCD (2); Incident response and postmortem (2); Interrupts and ISRs (2); Logic analyzer (2); LoRa and LoRaWAN (2); Lucid dream (2); Major and Minor Arcana (2); MQTT and DDS (2); Observability: metrics, traces, logs (2); Preemptive scheduling (2); Priority inversion (2); QNX microkernel (2); Red flags and stop rules (2); ROS 2 graph (2); Safety case and hazard traceability (2); Secure channels and authentication (2); Semiotics: sign, index, icon, symbol (2); TRON / T-Kernel (2); UART and SPI (2).
+- Concepts shared by two or more courses: Author's model of the school (4); Assembly point and cocoon (school teaching) (3); Evidence ladder (3); I2C bus (3); Latency and jitter (3); Altered states of consciousness (2); Blind tests and chance baseline (2); Breathing techniques as practice (2); CAN and CAN FD (2); Debugging with GDB and OpenOCD (2); Incident response and postmortem (2); Interrupts and ISRs (2); Logic analyzer (2); LoRa and LoRaWAN (2); Lucid dream state (2); Major and Minor Arcana (2); MQTT and DDS (2); Observability: metrics, traces, logs (2); Preemptive scheduling (2); Priority inversion (2); QNX microkernel (2); Red flags and stop rules (2); ROS 2 graph (2); Safety case and hazard traceability (2); Secure channels and authentication (2); Semiotics: sign, index, icon, symbol (2); TRON / T-Kernel (2); UART and SPI (2).
 
 </details>
 
@@ -98,7 +98,7 @@ Concepts that appear in two or more courses (by concept id).
 | Interrupts and ISRs | [Programming of Embedded Systems](embedded-systems.md), [RTOS and Embedded OS](rtos-embedded-os.md) |
 | Logic analyzer | [Microelectronics and Digital Logic](microelectronics.md), [Security, SSH and Debugging](security-ssh-debugging.md) |
 | LoRa and LoRaWAN | [Communication Protocols and Telemetry](communication-protocols.md), [Robotics](robotics.md) |
-| Lucid dream | [Lucid Dreams](lucid-dreams.md), [Extrasensory Perception (author's approach)](extrasensory.md) |
+| Lucid dream state | [Lucid Dreams](lucid-dreams.md), [Extrasensory Perception (author's approach)](extrasensory.md) |
 | Major and Minor Arcana | [Tarot: Semiotics and Hermeneutics](tarot.md), [Extrasensory Perception (author's approach)](extrasensory.md) |
 | MQTT and DDS | [Programming of Embedded Systems](embedded-systems.md), [Communication Protocols and Telemetry](communication-protocols.md) |
 | Observability: metrics, traces, logs | [Communication Protocols and Telemetry](communication-protocols.md), [AI Agents](ai-agents.md) |

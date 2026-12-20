@@ -53,22 +53,6 @@ Program in development, not published.
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Unidentified anomalous phenomena (UAP)
-- Observation, claim and hypothesis
-- Evidence ladder — also in: [Tarot: Semiotics and Hermeneutics](tarot.md), [Extrasensory Perception (author's approach)](extrasensory.md)
-- Chain of custody and provenance
-- Red team review
-- Sensor artefacts and parallax
-- Kinematics and energy budget
-- Functional decomposition and MBSE
-- Non-destructive evaluation, microscopy and spectroscopy
-- Null tests
-- Electrogravitics and reactionless-drive claims
-- Reading patents without overclaiming
-- Blind tests and chance baseline — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/course-uap-reverse-engineering.en.svg" width="100%" alt="Concept map of UAP Reverse Engineering: 13 key concepts, 2 of them shared with other courses; 1 related course"></picture>
 
 <details><summary>Figure description</summary>

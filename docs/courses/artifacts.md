@@ -69,21 +69,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Artifact as a system
-- Protocol of use
-- Amulet and talisman (tradition)
-- Semiotics: sign, index, icon, symbol — also in: [Tarot: Semiotics and Hermeneutics](tarot.md)
-- Provenance and observation journal
-- Bill of materials
-- Wearables, sensors and feedback
-- Embodied interaction
-- Placebo and nocebo
-- Cultural function of objects
-- Assembly point and cocoon (school teaching) — also in: [Lucid Dreams](lucid-dreams.md), [Extrasensory Perception (author's approach)](extrasensory.md)
-- Author's model of the school — also in: [Lucid Dreams](lucid-dreams.md), [Tarot: Semiotics and Hermeneutics](tarot.md), [Extrasensory Perception (author's approach)](extrasensory.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.en.svg"><img src="../assets/visuals/course-artifacts.en.svg" width="100%" alt="Concept map of Artifacts: 12 key concepts, 3 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>

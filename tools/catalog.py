@@ -52,6 +52,14 @@ def _list(x) -> list:
     return x if isinstance(x, list) else [x]
 
 
+
+def brand(entry: dict, school: str) -> dict:
+    """The school's name as the school writes it (its own repository ASRP_Arcanum12th_Documents: "Arcanum12th" 41
+    times, never "Arcanum 12th"). The ecosystem roles are copied from the research hub, which also writes
+    "Arcanum 12th"; the pages print the school's spelling (audit 2026-12-20 F11)."""
+    spaced = re.compile(r"\b" + r"\s*".join(re.escape(p) for p in re.findall(r"[A-Za-z]+|\d+\w*", school)) + r"\b")
+    return {k: (spaced.sub(school, v) if isinstance(v, str) and k.startswith("role") else v) for k, v in entry.items()}
+
 def load(root: Path = ROOT) -> dict:
     root = Path(root)
     W: list[str] = []
@@ -86,7 +94,8 @@ def load(root: Path = ROOT) -> dict:
         },
         "school": {"name": _g(school, "name", default="Arcanum12th"),
                    "url": _g(school, "url", "website", default="https://arcanum12th.education")},
-        "ecosystem": [e for e in _list(meta.get("ecosystem")) if isinstance(e, dict) and e.get("public") and e.get("repo")],
+        "ecosystem": [brand(e, _g(school, "name", default="Arcanum12th")) for e in _list(meta.get("ecosystem"))
+                      if isinstance(e, dict) and e.get("public") and e.get("repo")],
         "warnings": W,
     }
     if str(m["org"]["id"]) != ROR:

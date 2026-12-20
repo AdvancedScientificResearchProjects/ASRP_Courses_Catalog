@@ -88,28 +88,6 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 *Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
-- Карта памяти и скрипт компоновщика
-- Прерывания и обработчики (ISR) — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- volatile и порядок доступа к памяти
-- Шина I2C — есть также в: [Микроэлектроника и цифровая логика](microelectronics.ru.md), [Протоколы связи и телеметрия](communication-protocols.ru.md)
-- UART и SPI — есть также в: [Протоколы связи и телеметрия](communication-protocols.ru.md)
-- CAN и CAN FD — есть также в: [Протоколы связи и телеметрия](communication-protocols.ru.md)
-- DMA
-- Наихудшее время выполнения (WCET)
-- Задержка и джиттер — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md), [Протоколы связи и телеметрия](communication-protocols.ru.md)
-- Инверсия приоритетов — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- Вытесняющее планирование — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- Микроядро QNX — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- TRON / T-Kernel — есть также в: [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- Встраиваемый Linux PREEMPT_RT
-- Обоснование безопасности и трассировка опасностей — есть также в: [Робототехника](robotics.ru.md)
-- Аппаратное моделирование в контуре (hardware-in-the-loop) и внесение отказов
-- Отладка с GDB и OpenOCD — есть также в: [Безопасность, SSH и отладка](security-ssh-debugging.ru.md)
-- MQTT и DDS — есть также в: [Протоколы связи и телеметрия](communication-protocols.ru.md)
-- Визуальный язык ДРАКОН
-
-## Карта понятий
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/course-embedded-systems.ru.svg" width="100%" alt="Карта понятий курса «Программирование встроенных систем»: ключевых понятий — 19, из них общих с другими курсами — 12; связанных курсов — 5"></picture>
 
 <details><summary>Описание рисунка</summary>

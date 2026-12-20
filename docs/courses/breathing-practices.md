@@ -69,20 +69,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Breathing physiology: CO2 and O2
-- Autonomic nervous system
-- Baseline and practice journal
-- Red flags and stop rules — also in: [Bodybuilding for Women](body-building.md)
-- Hyperventilation and breath holds
-- Nasal and diaphragmatic breathing
-- Slow and paced breathing
-- Heart-rate variability (HRV)
-- Resonance breathing
-- Biofeedback
-- Breathing techniques as practice — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>

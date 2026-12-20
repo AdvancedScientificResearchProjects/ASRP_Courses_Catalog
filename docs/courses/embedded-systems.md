@@ -88,28 +88,6 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-- Memory map and linker script
-- Interrupts and ISRs — also in: [RTOS and Embedded OS](rtos-embedded-os.md)
-- volatile and memory ordering
-- I2C bus — also in: [Microelectronics and Digital Logic](microelectronics.md), [Communication Protocols and Telemetry](communication-protocols.md)
-- UART and SPI — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- CAN and CAN FD — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- DMA
-- Worst-case execution time (WCET)
-- Latency and jitter — also in: [RTOS and Embedded OS](rtos-embedded-os.md), [Communication Protocols and Telemetry](communication-protocols.md)
-- Priority inversion — also in: [RTOS and Embedded OS](rtos-embedded-os.md)
-- Preemptive scheduling — also in: [RTOS and Embedded OS](rtos-embedded-os.md)
-- QNX microkernel — also in: [RTOS and Embedded OS](rtos-embedded-os.md)
-- TRON / T-Kernel — also in: [RTOS and Embedded OS](rtos-embedded-os.md)
-- Embedded Linux PREEMPT_RT
-- Safety case and hazard traceability — also in: [Robotics](robotics.md)
-- Hardware-in-the-loop and fault injection
-- Debugging with GDB and OpenOCD — also in: [Security, SSH and Debugging](security-ssh-debugging.md)
-- MQTT and DDS — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- DRAKON visual language
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.en.svg"><img src="../assets/visuals/course-embedded-systems.en.svg" width="100%" alt="Concept map of Programming of Embedded Systems: 19 key concepts, 12 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>

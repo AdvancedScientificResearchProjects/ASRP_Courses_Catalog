@@ -69,22 +69,6 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-- Модель угроз и активы
-- SSH-ключи, агенты и known_hosts
-- Усиление защиты (hardening)
-- Бастион и промежуточные (jump) хосты
-- Проброс портов
-- Отладка с GDB и OpenOCD — есть также в: [Программирование встроенных систем](embedded-systems.ru.md)
-- Дампы памяти и символы
-- strace, journalctl и логи
-- Логический анализатор — есть также в: [Микроэлектроника и цифровая логика](microelectronics.ru.md)
-- Секреты и защищённое хранение
-- Подписанные OTA-обновления и откат
-- Реагирование на инциденты и постмортем — есть также в: [ИИ-агенты](ai-agents.ru.md)
-- Защищённые каналы и аутентификация — есть также в: [Протоколы связи и телеметрия](communication-protocols.ru.md)
-
-## Карта понятий
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/course-security-ssh-debugging.ru.svg" width="100%" alt="Карта понятий курса «Безопасность, SSH и отладка»: ключевых понятий — 13, из них общих с другими курсами — 4; связанных курсов — 4"></picture>
 
 <details><summary>Описание рисунка</summary>

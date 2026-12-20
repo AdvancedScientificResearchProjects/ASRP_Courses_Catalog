@@ -73,31 +73,13 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-- Castes and evolution of consciousness (school teaching)
-- Assembly point and cocoon (school teaching) — also in: [Lucid Dreams](lucid-dreams.md), [Artifacts](artifacts.md)
-- Chakras and subtle bodies (tradition)
-- Extrasensory perception claims: telepathy, remote viewing, presentiment
-- Major and Minor Arcana — also in: [Tarot: Semiotics and Hermeneutics](tarot.md)
-- Tree of Sefirot (tradition)
-- Elementals and egregors (tradition)
-- Nadi channels and kundalini (tradition)
-- Altered states of consciousness — also in: [Lucid Dreams](lucid-dreams.md)
-- Lucid dream — also in: [Lucid Dreams](lucid-dreams.md)
-- Breathing techniques as practice — also in: [Breathing Practices](breathing-practices.md)
-- The '10% of the brain' myth
-- Blind tests and chance baseline — also in: [UAP Reverse Engineering](uap-reverse-engineering.md)
-- Evidence ladder — also in: [Tarot: Semiotics and Hermeneutics](tarot.md), [UAP Reverse Engineering](uap-reverse-engineering.md)
-- Author's model of the school — also in: [Lucid Dreams](lucid-dreams.md), [Tarot: Semiotics and Hermeneutics](tarot.md), [Artifacts](artifacts.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.en.svg"><img src="../assets/visuals/course-extrasensory.en.svg" width="100%" alt="Concept map of Extrasensory Perception (author's approach): 15 key concepts, 8 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>
 
 Course concept map: Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System').
 
-- Lucid Dreams (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream.
+- Lucid Dreams (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state.
 - Tarot: Semiotics and Hermeneutics (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.
 - Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
 - UAP Reverse Engineering (2 shared): Blind tests and chance baseline, Evidence ladder.
@@ -147,7 +129,7 @@ The school's and press's own texts: views of their authors, not research results
 ## Related courses
 
 - [Breathing Practices](breathing-practices.md) — shared concepts: Breathing techniques as practice
-- [Lucid Dreams](lucid-dreams.md) — shared concepts: Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream
+- [Lucid Dreams](lucid-dreams.md) — shared concepts: Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state
 - [Tarot: Semiotics and Hermeneutics](tarot.md) — shared concepts: Author's model of the school, Evidence ladder, Major and Minor Arcana
 - [Artifacts](artifacts.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
 - [UAP Reverse Engineering](uap-reverse-engineering.md) — shared concepts: Blind tests and chance baseline, Evidence ladder

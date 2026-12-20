@@ -68,24 +68,6 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-- Уровни, кадры и конечные автоматы
-- Задержка и джиттер — есть также в: [Программирование встроенных систем](embedded-systems.ru.md), [RTOS и встраиваемые ОС](rtos-embedded-os.ru.md)
-- UART и SPI — есть также в: [Программирование встроенных систем](embedded-systems.ru.md)
-- Шина I2C — есть также в: [Микроэлектроника и цифровая логика](microelectronics.ru.md), [Программирование встроенных систем](embedded-systems.ru.md)
-- CAN и CAN FD — есть также в: [Программирование встроенных систем](embedded-systems.ru.md)
-- RS-485
-- MQTT и DDS — есть также в: [Программирование встроенных систем](embedded-systems.ru.md)
-- QoS и сохраняемые сообщения (retained) в MQTT
-- CoAP и CBOR
-- Граф ROS 2 — есть также в: [Робототехника](robotics.ru.md)
-- OPC UA
-- LoRa и LoRaWAN — есть также в: [Робототехника](robotics.ru.md)
-- Схема телеметрии, метки времени и единицы
-- Наблюдаемость: метрики, трассы, логи — есть также в: [ИИ-агенты](ai-agents.ru.md)
-- Защищённые каналы и аутентификация — есть также в: [Безопасность, SSH и отладка](security-ssh-debugging.ru.md)
-
-## Карта понятий
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/course-communication-protocols.ru.svg" width="100%" alt="Карта понятий курса «Протоколы связи и телеметрия»: ключевых понятий — 15, из них общих с другими курсами — 9; связанных курсов — 6"></picture>
 
 <details><summary>Описание рисунка</summary>

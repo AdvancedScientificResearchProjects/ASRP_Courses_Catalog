@@ -69,19 +69,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Biomechanics and technique
-- Hypertrophy: mechanical tension and metabolic stress
-- Volume and intensity
-- Progressive overload
-- Training frequency and splits
-- Recovery
-- Protein intake
-- Mind-muscle connection
-- Individualisation
-- Red flags and stop rules — also in: [Breathing Practices](breathing-practices.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-body-building-mobile.en.svg"><img src="../assets/visuals/course-body-building.en.svg" width="100%" alt="Concept map of Bodybuilding for Women: 10 key concepts, 1 of them shared with other courses; 1 related course"></picture>
 
 <details><summary>Figure description</summary>

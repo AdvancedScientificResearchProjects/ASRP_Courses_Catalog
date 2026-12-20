@@ -69,21 +69,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Minkowski norm
-- Finsler metric
-- Fundamental tensor
-- Geodesics
-- Spray and exponential map
-- Length, energy and the Euler–Lagrange equations
-- Chern connection
-- Cartan tensor
-- Flag and Ricci curvature
-- Berwald and Landsberg spaces
-- Randers metric
-- Zermelo navigation
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/course-finsler-geometry.en.svg" width="100%" alt="Concept map of Finsler Geometry and Physics: 12 key concepts, none shared with another course"></picture>
 
 <details><summary>Figure description</summary>

@@ -69,22 +69,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Threat model and assets
-- SSH keys, agents and known_hosts
-- Hardening
-- Bastion and jump hosts
-- Port forwarding
-- Debugging with GDB and OpenOCD — also in: [Programming of Embedded Systems](embedded-systems.md)
-- Core dumps and symbols
-- strace, journalctl and logs
-- Logic analyzer — also in: [Microelectronics and Digital Logic](microelectronics.md)
-- Secrets and secure storage
-- Signed OTA updates and rollback
-- Incident response and postmortem — also in: [AI Agents](ai-agents.md)
-- Secure channels and authentication — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/course-security-ssh-debugging.en.svg" width="100%" alt="Concept map of Security, SSH and Debugging: 13 key concepts, 4 of them shared with other courses; 4 related courses"></picture>
 
 <details><summary>Figure description</summary>

@@ -30,7 +30,7 @@ from catalog import short  # noqa: E402
 from style import (ACCENT, BADGE, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, MOTION_CSS, OPACITY, PHONE_W,  # noqa: E402
                    RADIUS, SPACE, STROKE, SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, badge_w, chips,
                    col, dev_pulse, footer, gcol, glyph, group_badge, header, icon, plural_ru, status_dot, text_w,
-                   text_y, wrap)
+                   text_w_wide, text_y, wrap)
 
 B = WEIGHT["bold"]
 
@@ -73,6 +73,8 @@ T = {
         cm_k="COURSE CONCEPT MAP", cm_name="Course concept map", kicker_sc="Arcanum12th school · ASRP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
         cm_s="Key concepts of the course. Left: concepts found only in this course. Right: each related course with the "
              "concepts it shares (cyan).",
+        cm_s_stack="Key concepts of the course. Top: each related course with the concepts it shares (cyan). Below: "
+                   "concepts found only in this course.",
         cm_s_ph="Key concepts of the course. Cyan concepts are shared with other courses; the related courses are listed below.",
         cm_s_none="Key concepts of the course. None of them appears in another course of the catalog.",
         key_h="Key concepts", n_sh=lambda n: f"{n} shared",
@@ -102,6 +104,8 @@ T = {
         cm_k="КАРТА ПОНЯТИЙ КУРСА", cm_name="Карта понятий курса", kicker_sc="Школа Arcanum12th · ASRP", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
         cm_s="Ключевые понятия курса. Слева — понятия только этого курса. Справа — каждый связанный курс и общие с ним "
              "понятия (голубые).",
+        cm_s_stack="Ключевые понятия курса. Сверху — каждый связанный курс и общие с ним понятия (голубые). Ниже — "
+                   "понятия только этого курса.",
         cm_s_ph="Ключевые понятия курса. Голубые понятия есть и в других курсах; связанные курсы перечислены ниже.",
         cm_s_none="Ключевые понятия курса. Ни одно из них не встречается в других курсах каталога.",
         key_h="Ключевые понятия", n_sh=lambda n: f"общих: {n}",
@@ -347,9 +351,9 @@ def catalog_matrix(cv: Canvas, m, lang, y) -> float:
         n_sh[(a, b)] = n_sh[(b, a)] = len(via)
     gap = SPACE["xs"]
     name_x = cv.pad + 42
-    lw = max(text_w(short(c, lang), lab, True) + (22 if caveat_of(c, lang) else 0) for c in order) + 42 + 14
+    lw = max(text_w_wide(short(c, lang), lab, True) + (22 if caveat_of(c, lang) else 0) for c in order) + 42 + 14
     cw = min(36.0, (cv.w - 2 * cv.pad - lw - gap * (len(m["groups"]) - 1)) / len(order))
-    if cw < 28:
+    if cw < 27:     # a disc of r >= 10.5 still holds a 14-unit number
         raise LayoutError(f"catalog matrix columns too narrow ({cw:.0f})")
     rh = cw
     x_end = cv.w - cv.pad
@@ -455,8 +459,8 @@ def catalog_map(m, lang, w):
         k = min(len(m["shared"]), 16)
         y = cv.para(cv.pad, y + 14, t["shared_h"], cv.S["section"], w - 2 * cv.pad, LEADING["section"], weight=B)
         if k < len(m["shared"]):
-            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad,
-                        cv.S["small"] + LEADING["snug"], fill=TEXT["muted"])
+            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["label"], w - 2 * cv.pad,
+                        cv.S["label"] + LEADING["snug"], fill=TEXT["muted"])
         # concepts are cyan wherever they are drawn (course cards too); violet stays for the course pairs above
         y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("shared"), None)
                                   for e in m["shared"][:k]]) + 10
@@ -524,14 +528,63 @@ def box(cv, x, y, bw, label, colour, filled) -> float:
     return h
 
 
+def own_columns(cv, own, lang, x, top, width, ncols) -> float:
+    """Own-concept boxes in ncols equal columns (filled column by column, balanced); returns the bottom y."""
+    gap = SPACE["md"]
+    colw = (width - gap * (ncols - 1)) / ncols
+    per = -(-len(own) // ncols) if own else 0
+    bottom = top
+    for k in range(ncols):
+        ya = top
+        for item in own[k * per:(k + 1) * per]:
+            ya += box(cv, x + k * (colw + gap), ya, colw, item[lang], col("own"), False) + SPACE["xs"]
+        bottom = max(bottom, ya)
+    return bottom
+
+
+def lanes_block(cv, m, c, lang, rx, rw, yr) -> float:
+    """One panel per related course: status dot, name, the count right-aligned, the shared concepts as chips."""
+    t, S = T[lang], cv.S
+    for rc, vias in lanes(m, c, lang):
+        at = len(cv.els)
+        if rc is not None:
+            cv.add(status_dot(rc["status"], rx + 16, yr + 17, 5))
+            # count right-aligned in the lane (one column for every lane, whatever the title's font width)
+            tag = t["n_sh"](len(vias))
+            tw = text_w_wide(tag, S["label"])
+            cv.text(rx + 30, yr + 22, short(rc, lang), S["section"], weight=B, maxw=rw - 44 - tw - 16)
+            cv.text(rx + rw - 14, yr + 22, tag, S["label"], fill=TEXT["muted"], anchor="end")
+        else:
+            cv.text(rx + 14, yr + 22, t["also"], S["section"], weight=B, fill=TEXT["muted"], maxw=rw - 28)
+        yb = chips(cv, rx + 14, yr + 34, [(v, col("shared"), None) for v in vias], rx + rw - 12)
+        h = yb + SPACE["sm"] - yr
+        dev = rc is not None and rc["status"] != "on-sale"
+        cv.els.insert(at, f'<rect x="{rx}" y="{yr:.1f}" width="{rw}" height="{h:.1f}" rx="{RADIUS["panel"]}" '
+                          f'fill="{SURFACE["panel"]}" stroke="{col("link")}" stroke-opacity="{OPACITY["lane"]}"'
+                          + (f' stroke-dasharray="{DASH["lane"]}"' if dev else "") + '/>')
+        yr += h + SPACE["sm"]
+    return yr
+
+
+def is_stacked(m, c, lang, own) -> bool:
+    """Desktop: stack the map when the lanes would fill under 55 % of the own column's height (infographic r4)."""
+    if len(own) < 6:
+        return False
+    scratch = Canvas(DESKTOP_W)
+    ya = own_columns(scratch, own, lang, scratch.pad, 0, 290, 1)
+    yr = lanes_block(scratch, m, c, lang, 346, DESKTOP_W - scratch.pad - 346, 0)
+    return yr < 0.55 * ya
+
+
 def course_map(m, c, lang, w):
     t = T[lang]
     cv = Canvas(w)
     S = cv.S
     shared, own = split_concepts(m, c)
     none = not shared and not c["related"]
+    stacked = not cv.phone and not none and is_stacked(m, c, lang, own)
     cav = caveat_of(c, lang)
-    lede = t["cm_s_none"] if none else t["cm_s_ph"] if cv.phone else t["cm_s"]
+    lede = (t["cm_s_none"] if none else t["cm_s_ph"] if cv.phone else t["cm_s_stack"] if stacked else t["cm_s"])
     gc, gn = gcol(c["group"]), gname(c["group_obj"], lang)
     bw_ = badge_w(cv, gn)
     if not cv.phone:     # group badge (glyph + name, tinted) top right, kicker in the group accent
@@ -552,33 +605,21 @@ def course_map(m, c, lang, w):
             ya += box(cv, cv.pad, ya, colw, k[lang], col("own"), False) + SPACE["xs"]
         ys = sources_block(cv, c, lang, sx, top, sw)
         y = max(ya, ys) + 6
+    elif not cv.phone and stacked:
+        # one related course and a long own list (e.g. UAP): side by side, more than half the canvas stayed empty.
+        # Stacked instead: the related-course lanes across the full width, then the own concepts in three columns.
+        top = y + 8
+        cv.text(cv.pad, top + 14, t["sh_h"], S["section"], weight=B, fill=col("shared"), maxw=w - 2 * cv.pad)
+        yr = lanes_block(cv, m, c, lang, cv.pad, w - 2 * cv.pad, top + 28)
+        cv.text(cv.pad, yr + 22, t["own_h"], S["section"], weight=B, fill=TEXT["muted"], maxw=w - 2 * cv.pad)
+        y = own_columns(cv, own, lang, cv.pad, yr + 36, w - 2 * cv.pad, 3) + 6
     elif not cv.phone:
         ax, colw, rx = cv.pad, 290, 346
-        rw = w - cv.pad - rx
         top = y + 8
         cv.text(ax, top + 14, t["own_h"], S["section"], weight=B, fill=TEXT["muted"], maxw=colw)
-        cv.text(rx, top + 14, t["sh_h"], S["section"], weight=B, fill=col("shared"), maxw=rw)
-        ya = top + 28
-        for k in own:
-            ya += box(cv, ax, ya, colw, k[lang], col("own"), False) + SPACE["xs"]
-        yr = top + 28
-        for rc, vias in lanes(m, c, lang):
-            at = len(cv.els)
-            if rc is not None:
-                cv.add(status_dot(rc["status"], rx + 16, yr + 17, 5))
-                wn = cv.text(rx + 30, yr + 22, short(rc, lang), S["section"], weight=B, maxw=rw - 44)
-                tag = t["n_sh"](len(vias))
-                if rx + 30 + wn + 12 + text_w(tag, S["small"]) < rx + rw - 12:
-                    cv.text(rx + 30 + wn + 12, yr + 22, tag, S["small"], fill=TEXT["muted"])
-            else:
-                cv.text(rx + 14, yr + 22, t["also"], S["section"], weight=B, fill=TEXT["muted"], maxw=rw - 28)
-            yb = chips(cv, rx + 14, yr + 34, [(v, col("shared"), None) for v in vias], rx + rw - 12)
-            h = yb + SPACE["sm"] - yr
-            dev = rc is not None and rc["status"] != "on-sale"
-            cv.els.insert(at, f'<rect x="{rx}" y="{yr:.1f}" width="{rw}" height="{h:.1f}" rx="{RADIUS["panel"]}" '
-                              f'fill="{SURFACE["panel"]}" stroke="{col("link")}" stroke-opacity="{OPACITY["lane"]}"'
-                              + (f' stroke-dasharray="{DASH["lane"]}"' if dev else "") + '/>')
-            yr += h + SPACE["sm"]
+        cv.text(rx, top + 14, t["sh_h"], S["section"], weight=B, fill=col("shared"), maxw=w - cv.pad - rx)
+        ya = own_columns(cv, own, lang, ax, top + 28, colw, 1)
+        yr = lanes_block(cv, m, c, lang, rx, w - cv.pad - rx, top + 28)
         y = max(ya, yr) + 6
     else:
         if shared:
@@ -666,7 +707,7 @@ def _cell_value(cv: Canvas, x, y, maxw, items) -> float:
     """Value lines of one strip cell from baseline y; a status dot or a frame diamond leads its line."""
     S = cv.S
     for text, colour, bold, mark in items:
-        size = S["sub"] if bold else S["small"]
+        size = S["sub"] if bold else S["label"]
         xt = x
         if mark in ("on-sale", "in-development"):
             cv.add(status_dot(mark, x + 6, y - size * 0.35, 5))

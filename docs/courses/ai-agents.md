@@ -70,20 +70,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-- Agent loop: goal, state, action, observation
-- Planning and reasoning traces
-- Tool calling, schemas and permissions
-- Retrieval and grounding (RAG)
-- Agent memory types
-- Multi-agent roles, handoffs and supervisors
-- Benchmarks and regression suites
-- Sandboxing, policies and approvals
-- Human in the loop
-- Observability: metrics, traces, logs — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- Incident response and postmortem — also in: [Security, SSH and Debugging](security-ssh-debugging.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.en.svg"><img src="../assets/visuals/course-ai-agents.en.svg" width="100%" alt="Concept map of AI Agents: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>

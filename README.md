@@ -76,7 +76,7 @@ Courses by group. In the figure, a numbered disc marks two courses that share co
 - Extrasensory Perception (author's approach) (Consciousness and practice; on sale on the school website): linked to: Artifacts (2), Breathing Practices (1), Lucid Dreams (4), Tarot: Semiotics and Hermeneutics (3), UAP Reverse Engineering (2)
 - Artifacts (Consciousness and practice; on sale on the school website): linked to: Extrasensory Perception (author's approach) (2), Lucid Dreams (2), Tarot: Semiotics and Hermeneutics (2)
 - UAP Reverse Engineering (UAP studies; in development, not on sale): linked to: Extrasensory Perception (author's approach) (2)
-- Concepts shared by two or more courses: Author's model of the school (4); Assembly point and cocoon (school teaching) (3); Evidence ladder (3); I2C bus (3); Latency and jitter (3); Altered states of consciousness (2); Blind tests and chance baseline (2); Breathing techniques as practice (2); CAN and CAN FD (2); Debugging with GDB and OpenOCD (2); Incident response and postmortem (2); Interrupts and ISRs (2); Logic analyzer (2); LoRa and LoRaWAN (2); Lucid dream (2); Major and Minor Arcana (2); MQTT and DDS (2); Observability: metrics, traces, logs (2); Preemptive scheduling (2); Priority inversion (2); QNX microkernel (2); Red flags and stop rules (2); ROS 2 graph (2); Safety case and hazard traceability (2); Secure channels and authentication (2); Semiotics: sign, index, icon, symbol (2); TRON / T-Kernel (2); UART and SPI (2).
+- Concepts shared by two or more courses: Author's model of the school (4); Assembly point and cocoon (school teaching) (3); Evidence ladder (3); I2C bus (3); Latency and jitter (3); Altered states of consciousness (2); Blind tests and chance baseline (2); Breathing techniques as practice (2); CAN and CAN FD (2); Debugging with GDB and OpenOCD (2); Incident response and postmortem (2); Interrupts and ISRs (2); Logic analyzer (2); LoRa and LoRaWAN (2); Lucid dream state (2); Major and Minor Arcana (2); MQTT and DDS (2); Observability: metrics, traces, logs (2); Preemptive scheduling (2); Priority inversion (2); QNX microkernel (2); Red flags and stop rules (2); ROS 2 graph (2); Safety case and hazard traceability (2); Secure channels and authentication (2); Semiotics: sign, index, icon, symbol (2); TRON / T-Kernel (2); UART and SPI (2).
 
 </details>
 
@@ -157,7 +157,7 @@ Other public ASRP repositories:
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
-- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum 12th documents
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum12th documents
 
 ## License
 

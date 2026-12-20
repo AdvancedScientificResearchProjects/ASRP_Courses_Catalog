@@ -68,23 +68,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Robot as a system
-- Safety envelope and operating modes
-- Frames, transforms, forward and inverse kinematics
-- PID control
-- Actuator limits
-- IMU, encoders, camera, LiDAR
-- Sensor calibration
-- ROS 2 graph — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- Gazebo, MoveIt and the simulation-to-hardware gap
-- SLAM
-- Navigation2
-- LoRa and LoRaWAN — also in: [Communication Protocols and Telemetry](communication-protocols.md)
-- Safety case and hazard traceability — also in: [Programming of Embedded Systems](embedded-systems.md)
-- Field-test protocol
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-robotics-mobile.en.svg"><img src="../assets/visuals/course-robotics.en.svg" width="100%" alt="Concept map of Robotics: 14 key concepts, 3 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>

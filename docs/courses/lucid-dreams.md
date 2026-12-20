@@ -73,28 +73,13 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-- Lucid dream — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
-- REM sleep
-- Dream diary and recall
-- Reality testing
-- MILD technique
-- Wake back to bed (WBTB)
-- Hypnagogia
-- Dream stabilisation
-- Oneirology and oneirohermeneutics
-- Assembly point and cocoon (school teaching) — also in: [Extrasensory Perception (author's approach)](extrasensory.md), [Artifacts](artifacts.md)
-- Altered states of consciousness — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
-- Author's model of the school — also in: [Tarot: Semiotics and Hermeneutics](tarot.md), [Extrasensory Perception (author's approach)](extrasensory.md), [Artifacts](artifacts.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/course-lucid-dreams.en.svg" width="100%" alt="Concept map of Lucid Dreams: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 
 Course concept map: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data..
 
-- Extrasensory Perception (author's approach) (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream.
+- Extrasensory Perception (author's approach) (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state.
 - Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
 - Tarot: Semiotics and Hermeneutics (1 shared): Author's model of the school.
 - Only in this course: REM sleep, Dream diary and recall, Reality testing, MILD technique, Wake back to bed (WBTB), Hypnagogia, Dream stabilisation, Oneirology and oneirohermeneutics.
@@ -150,7 +135,7 @@ The school's and press's own texts: views of their authors, not research results
 ## Related courses
 
 - [Tarot: Semiotics and Hermeneutics](tarot.md) — shared concepts: Author's model of the school
-- [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream
+- [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state
 - [Artifacts](artifacts.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
 
 ## Knowledge corner

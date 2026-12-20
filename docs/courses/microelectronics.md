@@ -68,21 +68,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- CMOS
-- Logic gates and NAND
-- SR latch
-- Signal levels and thresholds
-- Pull-up and open-drain outputs
-- I2C bus — also in: [Programming of Embedded Systems](embedded-systems.md), [Communication Protocols and Telemetry](communication-protocols.md)
-- NE555 timer
-- Decoupling
-- Electrostatic discharge (ESD)
-- Logic analyzer — also in: [Security, SSH and Debugging](security-ssh-debugging.md)
-- Breadboard prototyping
-- Hypothesis, measure, record debugging
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-microelectronics-mobile.en.svg"><img src="../assets/visuals/course-microelectronics.en.svg" width="100%" alt="Concept map of Microelectronics and Digital Logic: 12 key concepts, 2 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>

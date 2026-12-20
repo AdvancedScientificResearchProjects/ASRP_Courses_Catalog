@@ -68,23 +68,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Hard and soft real time
-- Latency and jitter — also in: [Programming of Embedded Systems](embedded-systems.md), [Communication Protocols and Telemetry](communication-protocols.md)
-- Deadline and period
-- Preemptive scheduling — also in: [Programming of Embedded Systems](embedded-systems.md)
-- Context switch
-- Tickless mode
-- Mutexes, semaphores and queues
-- Priority inversion — also in: [Programming of Embedded Systems](embedded-systems.md)
-- Priority inheritance
-- Deadlock
-- Interrupts and ISRs — also in: [Programming of Embedded Systems](embedded-systems.md)
-- Static allocation and stacks
-- QNX microkernel — also in: [Programming of Embedded Systems](embedded-systems.md)
-- TRON / T-Kernel — also in: [Programming of Embedded Systems](embedded-systems.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/course-rtos-embedded-os.en.svg" width="100%" alt="Concept map of RTOS and Embedded OS: 14 key concepts, 6 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>

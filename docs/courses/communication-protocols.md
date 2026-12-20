@@ -68,24 +68,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-- Layers, frames and state machines
-- Latency and jitter — also in: [Programming of Embedded Systems](embedded-systems.md), [RTOS and Embedded OS](rtos-embedded-os.md)
-- UART and SPI — also in: [Programming of Embedded Systems](embedded-systems.md)
-- I2C bus — also in: [Microelectronics and Digital Logic](microelectronics.md), [Programming of Embedded Systems](embedded-systems.md)
-- CAN and CAN FD — also in: [Programming of Embedded Systems](embedded-systems.md)
-- RS-485
-- MQTT and DDS — also in: [Programming of Embedded Systems](embedded-systems.md)
-- MQTT QoS and retained messages
-- CoAP and CBOR
-- ROS 2 graph — also in: [Robotics](robotics.md)
-- OPC UA
-- LoRa and LoRaWAN — also in: [Robotics](robotics.md)
-- Telemetry schema, timestamps and units
-- Observability: metrics, traces, logs — also in: [AI Agents](ai-agents.md)
-- Secure channels and authentication — also in: [Security, SSH and Debugging](security-ssh-debugging.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: 15 key concepts, 9 of them shared with other courses; 6 related courses"></picture>
 
 <details><summary>Figure description</summary>

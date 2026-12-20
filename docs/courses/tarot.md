@@ -70,21 +70,6 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-- Major and Minor Arcana — also in: [Extrasensory Perception (author's approach)](extrasensory.md)
-- Semiotics: sign, index, icon, symbol — also in: [Artifacts](artifacts.md)
-- Archetype as a model
-- Hermeneutics
-- Projection and reflective inquiry
-- Spread as a question protocol
-- Thesis, counter-thesis, check
-- Confirmation bias
-- Practice journal
-- Elements and time (school teaching)
-- Evidence ladder — also in: [Extrasensory Perception (author's approach)](extrasensory.md), [UAP Reverse Engineering](uap-reverse-engineering.md)
-- Author's model of the school — also in: [Lucid Dreams](lucid-dreams.md), [Extrasensory Perception (author's approach)](extrasensory.md), [Artifacts](artifacts.md)
-
-## Concept map
-
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-tarot-mobile.en.svg"><img src="../assets/visuals/course-tarot.en.svg" width="100%" alt="Concept map of Tarot: Semiotics and Hermeneutics: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>

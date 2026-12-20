@@ -584,16 +584,16 @@ def card(m, c, lang, prev, nxt):
         else:
             o += [t["outcomes_none"], ""]
     if c["concepts"]:
+        # The key concepts are shown once (design round 4; review: they were listed three times): the concept map is
+        # the list, and its folded text description (mobile_pictures, from the SVG <desc>) names every concept for
+        # screen readers. The related courses, with links, follow under "Related courses".
         o += [f"## {t['concepts_h']}", "", f"*{t['concepts_note'] if c['program']['source'].startswith('site') else t['concepts_note_repo']}*", ""]
-        for k in c["concepts"]:
-            others = [x for x in m["concept_index"].get(k["id"], {}).get("courses", []) if x != c["slug"]]
-            extra = (f" — {t['also_in']}: " + ", ".join(p.link(f"docs/courses/{x}", esc(short(m['by_slug'][x], lang))) for x in others)) if others else ""
-            o.append(f"- {esc(k[lang])}{extra}")
-        o.append("")
         n_sh = len(build_visuals.split_concepts(m, c)[0])
         fig = p.figure(f"course-{c['slug']}",
                        t["map_card_alt"](s, len(c["concepts"]), n_sh, len(c["related"])).replace('"', "'"))
-        o += [f"## {t['map_h']}", ""] + fig
+        if fig[0].startswith("<!-- figure-slot"):     # no figure built yet: the plain list stands in for it
+            fig = [f"- {esc(k[lang])}" for k in c["concepts"]] + [""] + fig
+        o += fig
     # built on
     blocks = []
     if c["sources"]:
