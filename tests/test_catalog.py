@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 import build_all
+import build_knowledge_map
 import build_pages
 import build_visuals
 import catalog
@@ -24,7 +25,7 @@ STUDENTS = re.compile(r"\b\d[\d\s,.]*\s*(students?|learners?|enrolled|participan
 def outputs(root: Path) -> list[Path]:
     files = build_pages.render(catalog.load(root)).keys()
     out = [root / f for f in files]
-    out += sorted((root / "docs" / "assets" / "visuals").rglob("*.svg"))
+    out += sorted((root / "docs" / "assets").rglob("*.svg"))   # visuals/ and knowledge-map/
     return out
 
 
@@ -46,6 +47,7 @@ def strip_titles(text: str, ts: list[str]) -> str:
 
 def test_check_clean_after_build(built_root):
     assert build_visuals.main(["--root", str(built_root), "--check"]) == 0
+    assert build_knowledge_map.main(["--root", str(built_root), "--check"]) == 0
     assert build_pages.main(["--root", str(built_root), "--check"]) == 0
 
 
@@ -154,7 +156,7 @@ def test_citation_version_from_metadata(built_root):
 
 
 def test_svgs_self_contained_and_phone_width(built_root):
-    for p in sorted((built_root / "docs/assets/visuals").rglob("*.svg")):
+    for p in sorted((built_root / "docs/assets").rglob("*.svg")):
         s = p.read_text(encoding="utf-8")
         assert "<image" not in s and "@import" not in s and "url(http" not in s and "@font-face" not in s, p
         assert not re.search(r'(?:xlink:)?href="(?!#)', s), p
@@ -173,3 +175,22 @@ def test_private_items_have_no_url(built_root):
         s = p.read_text(encoding="utf-8")
         assert "ASRP_All_Memory/" not in s or p.name == "project.yaml", p
         assert "](private/" not in s and "](../../private" not in s, p
+
+
+def test_knowledge_map_in_readme(built_root):
+    for lang in ("en", "ru"):
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        assert f"docs/assets/knowledge-map/knowledge-map.{lang}.svg" in readme
+        assert f"docs/assets/knowledge-map/knowledge-map-mobile.{lang}.svg" in readme
+
+
+def test_dev_course_card_hides_outcome_and_format_findings(built_root):
+    m = catalog.load(built_root)
+    for c in m["courses"]:
+        if c["status"] == "on-sale":
+            continue
+        for lang in ("en", "ru"):
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            for f in m["knowledge"].get(c["slug"]) or []:
+                if build_pages.DEV_HIDDEN.search(f["en"]):
+                    assert f[lang] not in card, f["id"]

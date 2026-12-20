@@ -43,7 +43,8 @@ from pathlib import Path
 import html, re, sys
 
 ROOT = Path(__file__).resolve().parents[1]
-MEDIA = '(max-width: 600px)'
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from style import PHONE_MEDIA as MEDIA  # noqa: E402  (max-width: 600px): the breakpoint token of tools/style.py
 FROZEN_DIRS = ('archive', 'private')   # never edited: archive copies and the closed module
 
 MD_IMG = re.compile(r'!\[([^\]]*)\]\(([^)\s]+\.svg)\)')

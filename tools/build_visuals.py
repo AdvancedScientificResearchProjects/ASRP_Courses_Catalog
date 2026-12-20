@@ -4,7 +4,7 @@
     docs/assets/visuals/hero-banner.<lang>.svg            landing banner: course groups, courses, shared-concept links
     docs/assets/visuals/catalog-map.<lang>.svg            every course by group; lines = shared concepts
     docs/assets/visuals/course-<slug>.<lang>.svg          one concept map per course
-    docs/assets/visuals/NAME-mobile.<lang>.svg            phone twin of each (380 wide; pages show it below 600 px)
+    docs/assets/visuals/NAME-mobile.<lang>.svg            phone twin of each (340 wide; pages show it below 600 px)
     docs/assets/visuals/icons/NAME.svg                    "Start here" icons (64x64, no text, alt="")
 
 Visual system: tools/style.py (engine and design tokens), colours and fonts from tools/theme/asrp-dark.json (vendored
@@ -26,8 +26,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
 from catalog import short  # noqa: E402
-from style import (C, CAVEAT_MARK, DESKTOP_W, PHONE_W, OPACITY, Canvas, LayoutError, chip, chips, col, footer,  # noqa: E402
-                   gcol, header, icon, plural_ru, status_dot, text_w, text_y, wrap)
+from style import (ACCENT, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, OPACITY, PHONE_W, RADIUS, SPACE, STROKE,  # noqa: E402
+                   SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, chip, chips, col, footer, gcol, header,
+                   icon, plural_ru, status_dot, text_w, text_y, wrap)
+
+B = WEIGHT["bold"]
 
 OUT_REL = Path("docs") / "assets" / "visuals"
 HERO_ART_X1, HERO_TEXT_X = 524, 556   # desktop banner: constellation ends / text column starts (canvas units)
@@ -155,14 +158,15 @@ def source_line(x, lang) -> str:
 def sources_block(cv: Canvas, c, lang, x, top, bw) -> float:
     """Heading + one row per public source: a kind tag (muted pill) and the wrapped citation. Returns bottom y."""
     t, S = T[lang], cv.S
-    y = cv.para(x, top + 14, t["src_h"], 14 if not cv.phone else 15, bw, 20, weight=700, fill=gcol(c["group"])) - 6
+    y = cv.para(x, top + 14, t["src_h"], S["section"], bw, LEADING["section"], weight=B, fill=gcol(c["group"])) - 6
     kinds = [t["kinds"].get(src.get("kind"), src.get("kind") or "") for src in c["sources"]]
-    kw = max((text_w(k, S["small"]) for k in kinds), default=0) + 16     # one tag width: citations align
+    kw = max((text_w(k, S["small"]) for k in kinds), default=0) + TAG["pad"]     # one tag width: citations align
     for src, kind in zip(c["sources"], kinds):
-        cv.rect(x, y, kw, 22, C["bg"], rx=11, stroke=C["border"])
-        cv.text(x + kw / 2, text_y(y, 22, S["small"]), kind, S["small"], fill=C["muted"], anchor="middle")
-        y = cv.para(x + kw + 10, text_y(y, 22, S["label"]), source_line(src, lang), S["label"], bw - kw - 10,
-                    S["label"] + 5) + 6
+        th = TAG["h"]
+        cv.rect(x, y, kw, th, SURFACE["canvas"], rx=th // 2, stroke=SURFACE["border"])
+        cv.text(x + kw / 2, text_y(y, th, S["small"]), kind, S["small"], fill=TEXT["muted"], anchor="middle")
+        y = cv.para(x + kw + 10, text_y(y, th, S["label"]), source_line(src, lang), S["label"], bw - kw - 10,
+                    S["label"] + LEADING["snug"]) + 6
     return y
 
 
@@ -219,7 +223,7 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
         row = groups[r * cols:(r + 1) * cols]
         rad = [0 if len(g["courses"]) == 1 else 10 + 5 * len(g["courses"]) for g in row]
         labels = [wrap(gname(g, lang), size, cw - 12, True) for g in row]
-        lab_h = max(len(lb) for lb in labels) * (size + 4)
+        lab_h = max(len(lb) for lb in labels) * (size + LEADING["tight"])
         hmax = max(rad) + 18
         cy = y + lab_h + 8 + hmax
         for i, (g, rr, lb) in enumerate(zip(row, rad, labels)):
@@ -230,16 +234,17 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
                 pos[c["slug"]] = (cx + rr * math.cos(th), cy + rr * math.sin(th))
         y = cy + hmax + 16
     for g, cx, cy, rr, lb, ly in cells:
-        cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rr + 18}" fill="{C["panel"]}" opacity="{OPACITY["halo"]}" '
-               f'stroke="{C["border"]}" stroke-width="1"/>')
+        cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rr + 18}" fill="{SURFACE["panel"]}" opacity="{OPACITY["halo"]}" '
+               f'stroke="{SURFACE["border"]}" stroke-width="{STROKE["hairline"]}"/>')
     for (a, b), via in m["pairs"].items():
         (xa, ya), (xb, yb) = pos[a], pos[b]
-        w = 1.0 + 0.5 * min(len(via), 4)
+        w = STROKE["hairline"] + 0.5 * min(len(via), 4)      # thicker = more shared concepts
         cv.add(f'<line x1="{xa:.1f}" y1="{ya:.1f}" x2="{xb:.1f}" y2="{yb:.1f}" stroke="{col("link")}" '
                f'stroke-width="{w:.1f}" opacity="{OPACITY["link"]}"/>')
     for g, cx, cy, rr, lb, ly in cells:
         for k, line in enumerate(lb):
-            cv.text(cx, ly + size + k * (size + 4), line, size, weight=700, fill=gcol(g["id"]), anchor="middle", halo=True)
+            cv.text(cx, ly + size + k * (size + LEADING["tight"]), line, size, weight=B, fill=gcol(g["id"]),
+                    anchor="middle", halo=True)
         for c in g["courses"]:
             cv.add(status_dot(c["status"], *pos[c["slug"]], 6.5))
     return y
@@ -270,20 +275,22 @@ def hero(m, lang, w):
         gx1, x0 = HERO_ART_X1, HERO_TEXT_X   # title on one line at 44, as the hub / press / school banners
         yb = constellation(cv, m, lang, cv.pad, 22, gx1, -(-len(m["groups"]) // 2) if len(m["groups"]) > 3 else len(m["groups"]))
         maxw = w - x0 - cv.pad
-        cv.text(w - cv.pad, 40, "ASRP", 15, weight=700, fill=C["accent"], anchor="end")
-        y = cv.para(x0, 70, t["kicker"], S["kicker"], maxw - 50, S["kicker"] + 6, weight=700, fill=C["accent2"], spacing=1.2)
-        y = cv.para(x0, y + S["hero"] - 6, t["title"], S["hero"], maxw, S["hero"] + 4, weight=700)
-        y = cv.para(x0, y + 4, t["sub"], S["sub"], maxw, S["sub"] + 6, fill=C["muted"])
+        cv.text(w - cv.pad, 40, "ASRP", S["brand"], weight=B, fill=ACCENT["cyan"], anchor="end")
+        y = cv.para(x0, 70, t["kicker"], S["kicker"], maxw - 50, S["kicker"] + LEADING["normal"], weight=B,
+                    fill=ACCENT["violet"], spacing=TRACKING["kicker"])
+        y = cv.para(x0, y + S["hero"] - 6, t["title"], S["hero"], maxw, S["hero"] + LEADING["tight"], weight=B)
+        y = cv.para(x0, y + SPACE["2xs"], t["sub"], S["sub"], maxw, S["sub"] + LEADING["normal"], fill=TEXT["muted"])
         y = chips(cv, x0, y + 6, legend_items(m, lang, cv), w - cv.pad)
         h = max(yb, y) + 24
     else:
-        cv.text(w - cv.pad, 32, "ASRP", 14, weight=700, fill=C["accent"], anchor="end")
+        cv.text(w - cv.pad, 32, "ASRP", S["brand"], weight=B, fill=ACCENT["cyan"], anchor="end")
         yb = constellation(cv, m, lang, cv.pad, 40, w - cv.pad, 2)
-        y = cv.para(cv.pad, yb + 16, t["kicker"], S["kicker"], w - 2 * cv.pad, S["kicker"] + 6, weight=700,
-                    fill=C["accent2"], spacing=1.2)
-        y = cv.para(cv.pad, y + S["hero"] - 8, t["title"], S["hero"], w - 2 * cv.pad, S["hero"] + 4, weight=700)
-        y = cv.para(cv.pad, y + 2, t["sub"], S["sub"], w - 2 * cv.pad, S["sub"] + 6, fill=C["muted"])
-        y = chips(cv, cv.pad, y + 4, legend_items(m, lang, cv))
+        y = cv.para(cv.pad, yb + SPACE["md"], t["kicker"], S["kicker"], w - 2 * cv.pad, S["kicker"] + LEADING["normal"],
+                    weight=B, fill=ACCENT["violet"], spacing=TRACKING["kicker"])
+        y = cv.para(cv.pad, y + S["hero"] - 8, t["title"], S["hero"], w - 2 * cv.pad, S["hero"] + LEADING["tight"],
+                    weight=B)
+        y = cv.para(cv.pad, y + 2, t["sub"], S["sub"], w - 2 * cv.pad, S["sub"] + LEADING["normal"], fill=TEXT["muted"])
+        y = chips(cv, cv.pad, y + SPACE["2xs"], legend_items(m, lang, cv))
         h = y + 22
     return cv.svg(h, f"{m['title_' + lang]}", hero_desc(m, lang), lang)
 
@@ -330,7 +337,7 @@ def catalog_matrix(cv: Canvas, m, lang, y) -> float:
     n_sh = {}
     for (a, b), via in m["pairs"].items():
         n_sh[(a, b)] = n_sh[(b, a)] = len(via)
-    gap = 8
+    gap = SPACE["xs"]
     name_x = cv.pad + 42
     lw = max(text_w(short(c, lang), lab, True) + (22 if caveat_of(c, lang) else 0) for c in order) + 42 + 14
     cw = min(36.0, (cv.w - 2 * cv.pad - lw - gap * (len(m["groups"]) - 1)) / len(order))
@@ -346,12 +353,12 @@ def catalog_matrix(cv: Canvas, m, lang, y) -> float:
             x += cw
         x += gap
     for c in order:
-        cv.text(colx[c["slug"]], y + 14, str(num[c["slug"]]), lab, weight=700, fill=C["muted"], anchor="middle")
+        cv.text(colx[c["slug"]], y + 14, str(num[c["slug"]]), lab, weight=B, fill=TEXT["muted"], anchor="middle")
     y += 24
     rows, blocks = {}, []
     for g in m["groups"]:
-        cv.add(f'<line x1="{cv.pad}" y1="{y + 3:.1f}" x2="{x_end}" y2="{y + 3:.1f}" stroke="{C["border"]}"/>')
-        cv.text(cv.pad, y + 21, gname(g, lang), 14, weight=700, fill=gcol(g["id"]), maxw=mx0 - cv.pad - 8)
+        cv.add(f'<line x1="{cv.pad}" y1="{y + 3:.1f}" x2="{x_end}" y2="{y + 3:.1f}" stroke="{SURFACE["border"]}"/>')
+        cv.text(cv.pad, y + 21, gname(g, lang), cv.S["section"], weight=B, fill=gcol(g["id"]), maxw=mx0 - cv.pad - 8)
         y += 28
         top = y
         for c in g["courses"]:
@@ -360,33 +367,34 @@ def catalog_matrix(cv: Canvas, m, lang, y) -> float:
         blocks.append((g, top, y))
     for g, top, bot in blocks:      # pairs inside one group: shaded diagonal block
         xs = [colx[c["slug"]] for c in g["courses"]]
-        cv.rect(min(xs) - cw / 2, top, max(xs) - min(xs) + cw, bot - top, C["panel_hi"], rx=6, stroke=gcol(g["id"]))
-        cv.els[-1] = cv.els[-1].replace("/>", ' stroke-opacity=".55"/>')
+        cv.rect(min(xs) - cw / 2, top, max(xs) - min(xs) + cw, bot - top, SURFACE["raised"], rx=RADIUS["block"],
+                stroke=gcol(g["id"]))
+        cv.els[-1] = cv.els[-1].replace("/>", f' stroke-opacity="{OPACITY["card"]}"/>')
     for c in order:                 # faint row guide from the name to the last column
         yy = rows[c["slug"]]
-        cv.add(f'<line x1="{mx0 - 6:.1f}" y1="{yy:.1f}" x2="{x_end:.1f}" y2="{yy:.1f}" stroke="{C["border"]}" '
-               f'stroke-opacity=".6"/>')
+        cv.add(f'<line x1="{mx0 - 6:.1f}" y1="{yy:.1f}" x2="{x_end:.1f}" y2="{yy:.1f}" stroke="{SURFACE["border"]}" '
+               f'stroke-opacity="{OPACITY["guide"]}"/>')
     for a in order:
         for b in order:
             cx, cy = colx[b["slug"]], rows[a["slug"]]
             k = n_sh.get((a["slug"], b["slug"]))
             if a is b:
-                cv.add(f'<line x1="{cx - 5:.1f}" y1="{cy:.1f}" x2="{cx + 5:.1f}" y2="{cy:.1f}" stroke="{C["muted"]}" '
-                       f'stroke-opacity=".5" stroke-width="1.4"/>')
+                cv.add(f'<line x1="{cx - 5:.1f}" y1="{cy:.1f}" x2="{cx + 5:.1f}" y2="{cy:.1f}" stroke="{TEXT["muted"]}" '
+                       f'stroke-opacity="{OPACITY["diagonal"]}" stroke-width="{STROKE["outline"]}"/>')
             elif k:
                 r = min(cw / 2 - 3, 9.5 + 1.0 * (k - 1))
                 cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{col("link")}"/>')
-                cv.text(cx, cy + lab * 0.36, str(k), lab, weight=700, fill=C["bg"], anchor="middle")
+                cv.text(cx, cy + lab * 0.36, str(k), lab, weight=B, fill=TEXT["on_accent"], anchor="middle")
             else:
-                cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="1.6" fill="{C["muted"]}" opacity=".45"/>')
+                cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="1.6" fill="{TEXT["muted"]}" opacity="{OPACITY["empty"]}"/>')
     for c in order:
         yy = rows[c["slug"]]
-        cv.text(cv.pad + 18, yy + lab * 0.36, str(num[c["slug"]]), lab, weight=700, fill=C["muted"], anchor="end")
+        cv.text(cv.pad + 18, yy + lab * 0.36, str(num[c["slug"]]), lab, weight=B, fill=TEXT["muted"], anchor="end")
         cv.add(status_dot(c["status"], cv.pad + 30, yy, 5))
-        cv.text(name_x, yy + lab * 0.36, short(c, lang), lab, weight=700, maxw=mx0 - name_x - 30)
+        cv.text(name_x, yy + lab * 0.36, short(c, lang), lab, weight=B, maxw=mx0 - name_x - 30)
         if caveat_of(c, lang):    # one aligned column of gold diamonds, left of the matrix
             cv.text(mx0 - 20, yy + lab * 0.36, CAVEAT_MARK, lab, fill=col("caveat"), anchor="middle")
-    return y + 8
+    return y + SPACE["xs"]
 
 
 def catalog_groups_phone(cv: Canvas, m, lang, y) -> float:
@@ -401,19 +409,21 @@ def catalog_groups_phone(cv: Canvas, m, lang, y) -> float:
         inside = sum(1 for a, b in m["pairs"] if a in slugs and b in slugs)
         at = len(cv.els)
         top = y
-        yy = cv.para(x0 + 14, y + 24, gname(g, lang), 15, bw - 28, 20, weight=700, fill=gcol(g["id"]))
+        yy = cv.para(x0 + 14, y + 24, gname(g, lang), S["section"], bw - 28, LEADING["section"], weight=B,
+                     fill=gcol(g["id"]))
         for k, c in enumerate(g["courses"]):     # one dot per course, then the pair count on the same line
             cv.add(status_dot(c["status"], x0 + 20 + k * 18, yy - 5, 5))
         xt = x0 + 20 + len(g["courses"]) * 18
-        yy = cv.para(xt, yy, t["pairs_in_ph"](inside), S["small"], x0 + bw - 14 - xt, S["small"] + 6, fill=C["muted"])
+        yy = cv.para(xt, yy, t["pairs_in_ph"](inside), S["small"], x0 + bw - 14 - xt, S["small"] + LEADING["normal"],
+                     fill=TEXT["muted"])
         for (a, b), v in sorted(gl.items()):
             if i in (a, b):
                 other = m["groups"][b if a == i else a]
-                yy = cv.para(x0 + 14, yy, t["pairs_x"](gname(other, lang), v), S["small"], bw - 28, S["small"] + 6,
-                             weight=700, fill=col("link"))
+                yy = cv.para(x0 + 14, yy, t["pairs_x"](gname(other, lang), v), S["small"], bw - 28,
+                             S["small"] + LEADING["normal"], weight=B, fill=col("link"))
         h = yy - top - 4
-        cv.els.insert(at, f'<rect x="{x0}" y="{top:.1f}" width="{bw}" height="{h:.1f}" rx="10" fill="{C["panel"]}" '
-                          f'stroke="{gcol(g["id"])}" stroke-opacity=".55"/>')
+        cv.els.insert(at, f'<rect x="{x0}" y="{top:.1f}" width="{bw}" height="{h:.1f}" rx="{RADIUS["panel"]}" '
+                          f'fill="{SURFACE["panel"]}" stroke="{gcol(g["id"])}" stroke-opacity="{OPACITY["card"]}"/>')
         y = top + h + 10
     return y
 
@@ -432,13 +442,13 @@ def catalog_map(m, lang, w):
     y = catalog_groups_phone(cv, m, lang, y) if cv.phone else catalog_matrix(cv, m, lang, y)
     if m["shared"] and not cv.phone:     # phone: the shared concepts are in the list on the page, not in the image
         k = min(len(m["shared"]), 16)
-        y = cv.para(cv.pad, y + 14, t["shared_h"], 14 if not cv.phone else 15, w - 2 * cv.pad, 20, weight=700)
+        y = cv.para(cv.pad, y + 14, t["shared_h"], cv.S["section"], w - 2 * cv.pad, LEADING["section"], weight=B)
         if k < len(m["shared"]):
-            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad, cv.S["small"] + 5,
-                        fill=C["muted"])
+            y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad,
+                        cv.S["small"] + LEADING["snug"], fill=TEXT["muted"])
         y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("link"), None)
                                   for e in m["shared"][:k]]) + 10
-    y = footer(cv, y + 8, SRC[lang])
+    y = footer(cv, y + SPACE["xs"], SRC[lang])
     return cv.svg(y, t["map_t"](m), catalog_desc(m, lang, cv.phone), lang)
 
 
@@ -485,17 +495,19 @@ def box(cv, x, y, bw, label, colour, filled) -> float:
     """A fixed-width concept box with wrapped text; returns its height."""
     size = cv.S["label"]
     lines_ = wrap(label, size, bw - 30, True)
-    h = 12 + len(lines_) * (size + 4)
-    cv.rect(x, y, bw, h, C["bg"], rx=min(14, h / 2), stroke=colour, sw=1.4)
+    lh = size + LEADING["tight"]
+    h = 12 + len(lines_) * lh
+    cv.rect(x, y, bw, h, SURFACE["canvas"], rx=min(RADIUS["box"], h / 2), stroke=colour, sw=STROKE["outline"])
     if not filled:   # own concepts: quieter outline, so the shared (cyan) concepts lead the eye
         cv.els[-1] = cv.els[-1].replace("/>", f' stroke-opacity="{OPACITY["own"]}"/>')
-    b0 = text_y(y, h, size) - (len(lines_) - 1) * (size + 4) / 2   # first baseline, block optically centred
+    b0 = text_y(y, h, size) - (len(lines_) - 1) * lh / 2   # first baseline, block optically centred
     if filled:
         cv.add(f'<circle cx="{x + 12:.1f}" cy="{b0 - size * 0.36:.1f}" r="4" fill="{colour}"/>')
     else:
-        cv.add(f'<circle cx="{x + 12:.1f}" cy="{b0 - size * 0.36:.1f}" r="3.4" fill="none" stroke="{colour}" stroke-width="1.4"/>')
+        cv.add(f'<circle cx="{x + 12:.1f}" cy="{b0 - size * 0.36:.1f}" r="3.4" fill="none" stroke="{colour}" '
+               f'stroke-width="{STROKE["outline"]}"/>')
     for k, ln in enumerate(lines_):
-        cv.text(x + 22, b0 + k * (size + 4), ln, size, weight=700, fill=C["text"] if filled else C["muted"],
+        cv.text(x + 22, b0 + k * lh, ln, size, weight=B, fill=TEXT["primary"] if filled else TEXT["muted"],
                 maxw=bw - 26)
     return h
 
@@ -521,92 +533,99 @@ def course_map(m, c, lang, w):
         top = y + 8
         colw, sx = 400, cv.pad + 432
         sw = w - cv.pad - sx
-        cv.text(cv.pad, top + 14, t["key_h"], 14, weight=700, fill=C["muted"], maxw=colw)
+        cv.text(cv.pad, top + 14, t["key_h"], S["section"], weight=B, fill=TEXT["muted"], maxw=colw)
         ya = top + 28
         for k in own:
-            ya += box(cv, cv.pad, ya, colw, k[lang], col("own"), False) + 8
+            ya += box(cv, cv.pad, ya, colw, k[lang], col("own"), False) + SPACE["xs"]
         ys = sources_block(cv, c, lang, sx, top, sw)
         y = max(ya, ys) + 6
     elif not cv.phone:
         ax, colw, rx = cv.pad, 290, 346
         rw = w - cv.pad - rx
         top = y + 8
-        cv.text(ax, top + 14, t["own_h"], 14, weight=700, fill=C["muted"], maxw=colw)
-        cv.text(rx, top + 14, t["sh_h"], 14, weight=700, fill=col("shared"), maxw=rw)
+        cv.text(ax, top + 14, t["own_h"], S["section"], weight=B, fill=TEXT["muted"], maxw=colw)
+        cv.text(rx, top + 14, t["sh_h"], S["section"], weight=B, fill=col("shared"), maxw=rw)
         ya = top + 28
         for k in own:
-            ya += box(cv, ax, ya, colw, k[lang], col("own"), False) + 8
+            ya += box(cv, ax, ya, colw, k[lang], col("own"), False) + SPACE["xs"]
         yr = top + 28
         for rc, vias in lanes(m, c, lang):
             at = len(cv.els)
             if rc is not None:
                 cv.add(status_dot(rc["status"], rx + 16, yr + 17, 5))
-                wn = cv.text(rx + 30, yr + 22, short(rc, lang), 14, weight=700, maxw=rw - 44)
+                wn = cv.text(rx + 30, yr + 22, short(rc, lang), S["section"], weight=B, maxw=rw - 44)
                 tag = t["n_sh"](len(vias))
                 if rx + 30 + wn + 12 + text_w(tag, S["small"]) < rx + rw - 12:
-                    cv.text(rx + 30 + wn + 12, yr + 22, tag, S["small"], fill=C["muted"])
+                    cv.text(rx + 30 + wn + 12, yr + 22, tag, S["small"], fill=TEXT["muted"])
             else:
-                cv.text(rx + 14, yr + 22, t["also"], 14, weight=700, fill=C["muted"], maxw=rw - 28)
+                cv.text(rx + 14, yr + 22, t["also"], S["section"], weight=B, fill=TEXT["muted"], maxw=rw - 28)
             yb = chips(cv, rx + 14, yr + 34, [(v, col("shared"), None) for v in vias], rx + rw - 12)
-            h = yb + 12 - yr
+            h = yb + SPACE["sm"] - yr
             dev = rc is not None and rc["status"] != "on-sale"
-            cv.els.insert(at, f'<rect x="{rx}" y="{yr:.1f}" width="{rw}" height="{h:.1f}" rx="10" fill="{C["panel"]}" '
-                              f'stroke="{col("link")}" stroke-opacity=".7"' + (' stroke-dasharray="4 3"' if dev else "") + '/>')
-            yr += h + 12
+            cv.els.insert(at, f'<rect x="{rx}" y="{yr:.1f}" width="{rw}" height="{h:.1f}" rx="{RADIUS["panel"]}" '
+                              f'fill="{SURFACE["panel"]}" stroke="{col("link")}" stroke-opacity="{OPACITY["lane"]}"'
+                              + (f' stroke-dasharray="{DASH["lane"]}"' if dev else "") + '/>')
+            yr += h + SPACE["sm"]
         y = max(ya, yr) + 6
     else:
         if shared:
-            y = cv.para(cv.pad, y + 12, t["sh_h"], 15, w - 2 * cv.pad, 20, weight=700, fill=col("shared"))
+            y = cv.para(cv.pad, y + SPACE["sm"], t["sh_h"], S["section"], w - 2 * cv.pad, LEADING["section"], weight=B,
+                        fill=col("shared"))
             y = chips(cv, cv.pad, y - 4, [(k[lang], col("shared"), None) for k in shared]) + 6
         if own:
-            y = cv.para(cv.pad, y + 26, t["key_h"] if none else t["own_h"], 15, w - 2 * cv.pad, 20, weight=700,
-                        fill=C["muted"])
+            y = cv.para(cv.pad, y + 26, t["key_h"] if none else t["own_h"], S["section"], w - 2 * cv.pad,
+                        LEADING["section"], weight=B, fill=TEXT["muted"])
             y = chips(cv, cv.pad, y - 4, [(k[lang], col("own"), None) for k in own]) + 6
         if none and c["sources"]:
-            y = sources_block(cv, c, lang, cv.pad, y + 8, w - 2 * cv.pad)
+            y = sources_block(cv, c, lang, cv.pad, y + SPACE["xs"], w - 2 * cv.pad)
         if not none:
-            y = cv.para(cv.pad, y + 26, t["rel_h"], 15, w - 2 * cv.pad, 20, weight=700, fill=col("link"))
+            y = cv.para(cv.pad, y + 26, t["rel_h"], S["section"], w - 2 * cv.pad, LEADING["section"], weight=B,
+                        fill=col("link"))
             for rc, vias in lanes(m, c, lang):
                 if rc is not None:
                     cv.add(status_dot(rc["status"], cv.pad + 6, y - S["label"] * 0.35, 5))
-                    y = cv.para(cv.pad + 18, y, short(rc, lang), S["label"], w - 2 * cv.pad - 18, S["label"] + 6, weight=700)
+                    y = cv.para(cv.pad + 18, y, short(rc, lang), S["label"], w - 2 * cv.pad - 18,
+                                S["label"] + LEADING["normal"], weight=B)
                 else:
-                    y = cv.para(cv.pad + 18, y, t["also"], S["label"], w - 2 * cv.pad - 18, S["label"] + 6, weight=700,
-                                fill=C["muted"])
+                    y = cv.para(cv.pad + 18, y, t["also"], S["label"], w - 2 * cv.pad - 18,
+                                S["label"] + LEADING["normal"], weight=B, fill=TEXT["muted"])
                 y = cv.para(cv.pad + 18, y, f"{t['via']}: " + ", ".join(vias), S["small"], w - 2 * cv.pad - 18,
-                            S["small"] + 6, fill=col("link")) + 8
-    y = footer(cv, y + 12, ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
+                            S["small"] + LEADING["normal"], fill=col("link")) + SPACE["xs"]
+    y = footer(cv, y + SPACE["sm"], ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
     return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang)
 
 
 # ------------------------------------------------------------------ icons (hub/press vocabulary + course-specific)
 def icons() -> dict[str, str]:
-    a, a2, v, im, mu, tx = C["accent"], C["accent2"], C["verified"], C["implemented"], C["muted"], C["text"]
-    sw = 'fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"'
+    a, a2, v, im = ACCENT["cyan"], ACCENT["violet"], ACCENT["green"], ACCENT["gold"]
+    mu, tx, bg = TEXT["muted"], TEXT["primary"], SURFACE["canvas"]
+    sw = f'fill="none" stroke-width="{STROKE["icon"]}" stroke-linecap="round" stroke-linejoin="round"'
+    ln = f'stroke-width="{STROKE["line"]}"'           # plain icon line
+    rb, rt = RADIUS["bar"], RADIUS["tile"]
     return {
         "courses": icon(f'<path d="M12 20 Q22 15 32 20 V50 Q22 45 12 50 Z" stroke="{a}" {sw}/>'
                         f'<path d="M52 20 Q42 15 32 20 V50 Q42 45 52 50 Z" stroke="{a}" {sw}/>'
-                        f'<path d="M17 27 H26 M17 33 H26 M38 27 H47 M38 33 H47" stroke="{mu}" stroke-width="2" stroke-linecap="round"/>', a),
+                        f'<path d="M17 27 H26 M17 33 H26 M38 27 H47 M38 33 H47" stroke="{mu}" {ln} stroke-linecap="round"/>', a),
         "families": icon(f'<path d="M32 22 V30 M32 30 L18 42 M32 30 V42 M32 30 L46 42" stroke="{mu}" {sw}/>'
                          f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{v}"/>'
                          f'<circle cx="32" cy="46" r="5" fill="{im}"/><circle cx="46" cy="46" r="5" fill="{a2}"/>', a),
-        "map": icon(f'<path d="M18 20 L32 30 L46 18 M18 20 L22 44 L32 30 L44 46 M46 18 L44 46" stroke="{a2}" stroke-width="2" fill="none" opacity=".8"/>'
+        "map": icon(f'<path d="M18 20 L32 30 L46 18 M18 20 L22 44 L32 30 L44 46 M46 18 L44 46" stroke="{a2}" {ln} fill="none" opacity="{OPACITY["icon_line"]}"/>'
                     f'<circle cx="18" cy="20" r="4.5" fill="{a}"/><circle cx="46" cy="18" r="4.5" fill="{a}"/>'
                     f'<circle cx="32" cy="30" r="5.5" fill="{tx}"/><circle cx="22" cy="44" r="4.5" fill="{a}"/>'
-                    f'<circle cx="44" cy="46" r="4.5" fill="{C["bg"]}" stroke="{mu}" stroke-width="1.8" stroke-dasharray="2.5 2"/>', a2),
-        "disclaimer": icon(f'<path d="M32 13 L52 49 H12 Z" stroke="{im}" {sw}/><path d="M32 26 V38" stroke="{im}" stroke-width="3.4" stroke-linecap="round"/>'
+                    f'<circle cx="44" cy="46" r="4.5" fill="{bg}" stroke="{mu}" stroke-width="{STROKE["mark"]}" stroke-dasharray="{DASH["icon_ring"]}"/>', a2),
+        "disclaimer": icon(f'<path d="M32 13 L52 49 H12 Z" stroke="{im}" {sw}/><path d="M32 26 V38" stroke="{im}" stroke-width="{STROKE["emphasis"]}" stroke-linecap="round"/>'
                            f'<circle cx="32" cy="44" r="2.4" fill="{im}"/>', im),
         "structure": icon(f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{im}" {sw}/>'
                           f'<path d="M20 30 V48 M20 38 H30 M20 48 H30" stroke="{mu}" {sw}/>'
-                          f'<rect x="31" y="34" width="16" height="8" rx="2" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="2" stroke="{a}" {sw}/>', im),
-        "ecosystem": icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" stroke-width="2"/>'
+                          f'<rect x="31" y="34" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/>', im),
+        "ecosystem": icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" {ln}/>'
                           f'<circle cx="32" cy="32" r="7" fill="{a}"/><circle cx="17" cy="19" r="4.5" fill="{v}"/><circle cx="47" cy="19" r="4.5" fill="{a2}"/>'
                           f'<circle cx="17" cy="45" r="4.5" fill="{im}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),
         "agents": icon(f'<path d="M18 12 H38 L46 20 V52 H18 Z" stroke="{mu}" {sw}/><path d="M38 12 V20 H46" stroke="{mu}" {sw}/>'
                        f'<path d="M24 31 L30 36 L24 41" stroke="{a}" {sw}/><path d="M33 42 H41" stroke="{a}" {sw}/>', a2),
         "knowledge": icon(f'<path d="M14 50 H50" stroke="{mu}" {sw}/>'
-                          f'<rect x="16" y="38" width="6" height="10" rx="1.5" fill="{mu}"/><rect x="25" y="32" width="6" height="16" rx="1.5" fill="{a2}"/>'
-                          f'<rect x="34" y="24" width="6" height="24" rx="1.5" fill="{a}"/><rect x="43" y="16" width="6" height="32" rx="1.5" fill="none" stroke="{v}" stroke-width="2" stroke-dasharray="3 2"/>', a),
+                          f'<rect x="16" y="38" width="6" height="10" rx="{rb}" fill="{mu}"/><rect x="25" y="32" width="6" height="16" rx="{rb}" fill="{a2}"/>'
+                          f'<rect x="34" y="24" width="6" height="24" rx="{rb}" fill="{a}"/><rect x="43" y="16" width="6" height="32" rx="{rb}" fill="none" stroke="{v}" {ln} stroke-dasharray="{DASH["icon_bar"]}"/>', a),
     }
 
 

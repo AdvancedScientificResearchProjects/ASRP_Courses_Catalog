@@ -100,9 +100,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 | Claim | Evidence level | Record |
 |---|---|---|
 | The school's public course list has 14 courses and does not include the UAP course. | E1: a document exists, data not shown | stated |
-| The course repository lists as a learning outcome that percipient work is documented as hypothesis generation, not as proof. | E1: a document exists, data not shown | stated |
 | The course repository marks the course status as draft. | E1: a document exists, data not shown | stated |
-| The course repository plans 14 weeks with two lectures and one lab or seminar a week and a final research dossier. | E1: a document exists, data not shown | stated |
 | The course repository describes the course as covering a bilingual engineering course that first separates ordinary aerial objects from anomalous candidates. | E1: a document exists, data not shown | stated |
 
 ## On the school website

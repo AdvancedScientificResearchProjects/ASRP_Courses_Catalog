@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run every generator in order, then the link check.
 
-    python3 tools/build_all.py                 # build_visuals -> build_pages -> check_links
+    python3 tools/build_all.py                 # build_visuals -> build_knowledge_map -> build_pages -> check_links
     python3 tools/build_all.py --check         # the same with --check: exit 1 if anything is stale or broken
     python3 tools/build_all.py --root PATH     # another catalog root (the tests use a fixture)
 
@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_knowledge_map  # noqa: E402
 import build_pages  # noqa: E402
 import build_visuals  # noqa: E402
 import catalog  # noqa: E402
@@ -27,7 +28,8 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     args = ["--root", a.root] + (["--check"] if a.check else [])
     rc = 0
-    for name, fn in (("build_visuals", build_visuals.main), ("build_pages", build_pages.main)):
+    for name, fn in (("build_visuals", build_visuals.main), ("build_knowledge_map", build_knowledge_map.main),
+                     ("build_pages", build_pages.main)):
         print(f"== {name}{' --check' if a.check else ''}")
         r = fn(args)
         rc |= r
