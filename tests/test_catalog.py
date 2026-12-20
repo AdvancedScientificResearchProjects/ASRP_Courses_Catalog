@@ -165,6 +165,18 @@ def test_svgs_self_contained_and_phone_width(built_root):
             assert w <= 600, p
 
 
+def test_motion_only_in_desktop_hero_and_guarded(built_root):
+    """At most one CSS effect, desktop hero only, behind prefers-reduced-motion; no SMIL, no script; still = base."""
+    for p in sorted((built_root / "docs/assets").rglob("*.svg")):
+        s = p.read_text(encoding="utf-8")
+        assert "<script" not in s and "<animate" not in s and "<set " not in s, p
+        if "@keyframes" in s or "animation:" in s:
+            assert re.fullmatch(r"hero-banner\.(en|ru)\.svg", p.name), p
+            assert "@media (prefers-reduced-motion:no-preference)" in s, p
+            assert s.count("@keyframes") == 1, p
+            assert all('opacity="0"' in el for el in re.findall(r'<[^>]*class="devpulse"[^>]*>', s)), p
+
+
 def test_private_items_have_no_url(built_root):
     m = catalog.load(built_root)
     for c in m["courses"]:

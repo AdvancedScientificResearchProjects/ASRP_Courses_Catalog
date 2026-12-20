@@ -335,7 +335,7 @@ class Canvas:
         op = f' opacity="{opacity}"' if opacity is not None else ""
         self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" fill="{fill}"{st}{da}{op}/>')
 
-    def svg(self, h: float, title: str, desc: str, lang: str, band: str | None = None) -> str:
+    def svg(self, h: float, title: str, desc: str, lang: str, band: str | None = None, style: str = "") -> str:
         h = int(math.ceil(h))
         clip = (f'<clipPath id="cvc"><rect width="{self.w}" height="{h}" rx="{RADIUS["canvas"]}"/></clipPath>'
                 if band else "")
@@ -343,7 +343,7 @@ class Canvas:
                 f'height="{h}" role="img" aria-labelledby="t d" xml:lang="{lang}">{GEN_SVG}<title id="t">{escape(title)}</title>'
                 f'<desc id="d">{escape(desc)}</desc><defs><linearGradient id="bgg" x1="0" y1="0" x2="1" '
                 f'y2="1"><stop offset="0" stop-color="{SURFACE["canvas"]}"/><stop offset="1" stop-color="{SURFACE["canvas_end"]}"/>'
-                f'</linearGradient>{clip}</defs>'
+                f'</linearGradient>{clip}</defs>' + (f'<style>{style}</style>' if style else "") +
                 f'<rect width="{self.w}" height="{h}" rx="{RADIUS["canvas"]}" fill="url(#bgg)"/>'
                 + (f'<rect width="{self.w}" height="{BAND["h"]}" fill="{band}" clip-path="url(#cvc)"/>' if band else "") +
                 f'<rect x="0.5" y="0.5" width="{self.w - 1}" height="{h - 1}" rx="{RADIUS["canvas"]}" fill="none" '
@@ -360,6 +360,22 @@ def status_dot(status: str, x: float, y: float, r: float = 6.0) -> str:
                 f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}"/>')
     return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 0.5:.1f}" fill="{SURFACE["canvas"]}" '
             f'stroke="{col("in-development")}" stroke-width="{STROKE["ring"]}" stroke-dasharray="{DASH["ring"]}"/>')
+
+
+# Motion (motion designer, round 3): at most one effect, desktop hero only, as the hub's hero (its phone figures are
+# still). CSS only (no JS, no SMIL), inside prefers-reduced-motion: no-preference. The animated ring's own attributes
+# are opacity 0, so a renderer without CSS animation (rsvg, cairosvg, GitHub mobile) and a reader who asked for reduced
+# motion see exactly the still figure; the motion only adds a slow breath around the in-development course.
+MOTION = {"period": "4.8s", "peak": ".55", "scale": "1.8"}   # ring r 9 -> 16, inside the 18-unit group halo
+MOTION_CSS = ("@media (prefers-reduced-motion:no-preference){.devpulse{transform-box:fill-box;transform-origin:center;"
+              f"animation:devpulse {MOTION['period']} ease-out infinite}}@keyframes devpulse{{0%{{opacity:{MOTION['peak']};"
+              f"transform:scale(1)}}70%,100%{{opacity:0;transform:scale({MOTION['scale']})}}}}}}")
+
+
+def dev_pulse(x: float, y: float, r: float = 6.0) -> str:
+    """Invisible (opacity 0) ring around an in-development dot; MOTION_CSS breathes it outward when motion is allowed."""
+    return (f'<circle class="devpulse" cx="{x:.1f}" cy="{y:.1f}" r="{r + 2.5:.1f}" fill="none" '
+            f'stroke="{col("in-development")}" stroke-width="{STROKE["ring"]}" opacity="0"/>')
 
 
 def header(cv: Canvas, kicker: str, title: str, sub: str = "", note: str = "", kcol: str | None = None,

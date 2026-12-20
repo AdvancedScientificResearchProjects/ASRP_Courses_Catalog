@@ -27,9 +27,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
 from catalog import short  # noqa: E402
-from style import (ACCENT, BADGE, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, OPACITY, PHONE_W, RADIUS, SPACE,  # noqa: E402
-                   STROKE, SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, badge_w, chips, col, footer,
-                   gcol, glyph, group_badge, header, icon, plural_ru, status_dot, text_w, text_y, wrap)
+from style import (ACCENT, BADGE, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, MOTION_CSS, OPACITY, PHONE_W,  # noqa: E402
+                   RADIUS, SPACE, STROKE, SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, badge_w, chips,
+                   col, dev_pulse, footer, gcol, glyph, group_badge, header, icon, plural_ru, status_dot, text_w,
+                   text_y, wrap)
 
 B = WEIGHT["bold"]
 
@@ -210,7 +211,7 @@ def grid_order(m, cols: int) -> list:
 
 
 # ------------------------------------------------------------------ constellation (hero)
-def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
+def constellation(cv: Canvas, m, lang, x0, y0, x1, cols, motion=False) -> float:
     """Course groups as clusters (hub hero pattern); lines join courses that share concepts. Returns bottom y."""
     n = len(m["groups"])
     cols = max(1, min(cols, n))
@@ -250,6 +251,8 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
             cv.text(cx + (gw / 2 if k == 0 else 0), ly + size + k * (size + LEADING["tight"]), line, size, weight=B,
                     fill=gcol(g["id"]), anchor="middle", halo=True)
         for c in g["courses"]:
+            if motion and c["status"] != "on-sale":
+                cv.add(dev_pulse(*pos[c["slug"]], 6.5))
             cv.add(status_dot(c["status"], *pos[c["slug"]], 6.5))
     return y
 
@@ -277,7 +280,7 @@ def hero(m, lang, w):
     S = cv.S
     if not cv.phone:
         gx1, x0 = HERO_ART_X1, HERO_TEXT_X   # title on one line at 44, as the hub / press / school banners
-        yb = constellation(cv, m, lang, cv.pad, 22, gx1, -(-len(m["groups"]) // 2) if len(m["groups"]) > 3 else len(m["groups"]))
+        yb = constellation(cv, m, lang, cv.pad, 22, gx1, -(-len(m["groups"]) // 2) if len(m["groups"]) > 3 else len(m["groups"]), motion=True)
         maxw = w - x0 - cv.pad
         cv.text(w - cv.pad, 40, "ASRP", S["brand"], weight=B, fill=ACCENT["cyan"], anchor="end")
         y = cv.para(x0, 70, t["kicker"], S["kicker"], maxw - 50, S["kicker"] + LEADING["normal"], weight=B,
@@ -296,7 +299,8 @@ def hero(m, lang, w):
         y = cv.para(cv.pad, y + 2, t["sub"], S["sub"], w - 2 * cv.pad, S["sub"] + LEADING["normal"], fill=TEXT["muted"])
         y = chips(cv, cv.pad, y + SPACE["2xs"], legend_items(m, lang, cv))
         h = y + 22
-    return cv.svg(h, f"{m['title_' + lang]}", hero_desc(m, lang), lang)
+    motion = not cv.phone and any(c["status"] != "on-sale" for c in m["courses"])
+    return cv.svg(h, f"{m['title_' + lang]}", hero_desc(m, lang), lang, style=MOTION_CSS if motion else "")
 
 
 # ------------------------------------------------------------------ catalog map
