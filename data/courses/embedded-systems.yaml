@@ -1,0 +1,254 @@
+# data/courses/embedded-systems.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: embedded-systems
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/programming-of-embedded-systems
+  url_ru: https://arcanum12th.education/ru/courses/programming-of-embedded-systems
+title_en: Programming of Embedded Systems
+title_ru: Программирование встроенных систем
+caveat_en: The level label and the course description are the site's wording; this catalog does not repeat the site's
+  comparison with other institutions.
+caveat_ru: Метка уровня и описание курса — формулировки сайта; каталог не повторяет сравнение с другими учебными
+  заведениями из описания на сайте.
+summary_en: 'A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory,
+  C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems
+  from QNX and TRON to open and certifiable RTOS. Later modules cover assembly, the DRAKON visual language and the
+  history of onboard computing in the Energia-Buran programme, and the course ends with a capstone product.'
+summary_ru: 'Большой двуязычный (EN/RU) курс программирования систем на микроконтроллерах: инструменты сборки и
+  память, корректность C/C++, периферия и драйверы, тестирование и отладка, надёжность, операционные системы реального
+  времени от QNX и TRON до открытых и сертифицируемых RTOS. Поздние модули — ассемблер, визуальный язык ДРАКОН и
+  история бортовых вычислений «Энергия-Буран»; в конце — выпускной продукт.'
+audience_en: 'The site marks the level as beginner. The course repository lists prerequisites: C, data structures, basic
+  computer architecture and electronics, the Linux command line and Git. The prerequisites and outcomes suggest prior
+  programming experience despite the site''s level label.'
+audience_ru: 'Сайт указывает уровень «начинающий». Репозиторий курса перечисляет предварительные требования: C, структуры
+  данных, основы архитектуры компьютера и электроники, командная строка Linux и Git. Требования и результаты предполагают
+  опыт программирования, несмотря на метку уровня на сайте.'
+authors:
+- Denis Banchenko
+- Alexandr Ovseannicov
+- Valeria Ovseannicova
+program:
+  source: site
+  items:
+  - en: MCU, memory and toolchain
+    ru: МК, память и инструменты сборки
+    translated: true
+  - en: C/C++ for embedded correctness
+    ru: 'C/C++: корректность во встроенных системах'
+    translated: true
+  - en: Peripherals and driver boundaries
+    ru: Периферия и драйверные границы
+    translated: true
+  - en: Build, testing and debugging
+    ru: Сборка, тестирование и отладка
+    translated: true
+  - en: Reliability, power and operation
+    ru: Надежность, питание и эксплуатация
+    translated: true
+  - en: QNX Deep Case
+    ru: Глубокий кейс QNX
+  - en: TRON/T-Kernel Deep Case
+    ru: Глубокий кейс TRON/T-Kernel
+  - en: Open RTOS Platforms
+    ru: Открытые RTOS-платформы
+  - en: Commercial and Certified RTOS
+    ru: Коммерческие и сертифицируемые RTOS
+  - en: Drivers, Buses and Distributed Systems
+    ru: Драйверы, шины и распределенные системы
+  - en: Safety, Security and Verification
+    ru: Safety, security и верификация
+  - en: Capstone Product Studio
+    ru: Студия выпускного продукта
+  - en: Assembly, Machine Code and Microarchitecture
+    ru: Ассемблер, машинный код и микроархитектура
+  - en: DRAKON visual algorithmic language
+    ru: Визуальный язык ДРАКОН
+  - en: Energia-Buran onboard computing & control
+    ru: БЦВК и алгоритмы управления «Энергия-Буран»
+format:
+  lessons:
+    value: 52
+    source: site
+  modules:
+    value: 15
+    source: site
+  weeks:
+    value: 16
+    source: repo
+  languages:
+    value:
+    - en
+    - ru
+    source: repo
+  level:
+    value: beginner
+    source: site
+  certificate:
+    value: true
+    source: site
+outcomes:
+- en: Write interrupt-safe C/C++ for microcontrollers with predictable memory use.
+  ru: Писать для микроконтроллеров код на C/C++, безопасный при прерываниях и с предсказуемой памятью.
+- en: 'Bring up a board: clock tree, linker script and startup code.'
+  ru: 'Запускать плату: дерево тактирования, скрипт компоновщика, стартовый код.'
+- en: Implement and measure task scheduling; reason about latency, jitter, WCET and priority inversion.
+  ru: Реализовывать и измерять планирование задач; разбираться в задержке, джиттере, WCET и инверсии приоритетов.
+- en: Write drivers for GPIO, timers, UART, SPI, I2C, CAN and DMA-based devices.
+  ru: Писать драйверы для GPIO, таймеров, UART, SPI, I2C, CAN и устройств с DMA.
+- en: Compare real-time operating systems, including QNX, TRON/T-Kernel, FreeRTOS, Zephyr and embedded Linux PREEMPT_RT.
+  ru: Сравнивать операционные системы реального времени, в том числе QNX, TRON/T-Kernel, FreeRTOS, Zephyr и встраиваемый
+    Linux PREEMPT_RT.
+- en: Design distributed embedded systems over CAN, Ethernet, DDS or MQTT.
+  ru: Проектировать распределённые встроенные системы на CAN, Ethernet, DDS или MQTT.
+- en: Build a safety and security case traced from hazard to test evidence.
+  ru: Составлять обоснование безопасности с трассировкой от опасности до результатов испытаний.
+- en: Debug real-time behaviour with tracing, hardware-in-the-loop and fault injection.
+  ru: Отлаживать поведение в реальном времени с помощью трассировки, аппаратного моделирования в контуре (hardware-in-the-loop) и внесения отказов.
+concepts:
+- id: memory-map
+  en: Memory map and linker script
+  ru: Карта памяти и скрипт компоновщика
+- id: interrupts
+  en: Interrupts and ISRs
+  ru: Прерывания и обработчики (ISR)
+- id: volatile
+  en: volatile and memory ordering
+  ru: volatile и порядок доступа к памяти
+- id: i2c
+  en: I2C bus
+  ru: Шина I2C
+- id: uart-spi
+  en: UART and SPI
+  ru: UART и SPI
+- id: can-bus
+  en: CAN and CAN FD
+  ru: CAN и CAN FD
+- id: dma
+  en: DMA
+  ru: DMA
+- id: wcet
+  en: Worst-case execution time (WCET)
+  ru: Наихудшее время выполнения (WCET)
+- id: jitter
+  en: Latency and jitter
+  ru: Задержка и джиттер
+- id: priority-inversion
+  en: Priority inversion
+  ru: Инверсия приоритетов
+- id: preemptive-scheduling
+  en: Preemptive scheduling
+  ru: Вытесняющее планирование
+- id: qnx
+  en: QNX microkernel
+  ru: Микроядро QNX
+- id: tron
+  en: TRON / T-Kernel
+  ru: TRON / T-Kernel
+- id: preempt-rt
+  en: Embedded Linux PREEMPT_RT
+  ru: Встраиваемый Linux PREEMPT_RT
+- id: safety-case
+  en: Safety case and hazard traceability
+  ru: Обоснование безопасности и трассировка опасностей
+- id: hil-fault-injection
+  en: Hardware-in-the-loop and fault injection
+  ru: Аппаратное моделирование в контуре (hardware-in-the-loop) и внесение отказов
+- id: gdb-openocd-debugging
+  en: Debugging with GDB and OpenOCD
+  ru: Отладка с GDB и OpenOCD
+- id: mqtt-dds
+  en: MQTT and DDS
+  ru: MQTT и DDS
+- id: drakon
+  en: DRAKON visual language
+  ru: Визуальный язык ДРАКОН
+sources:
+- citation: ISO 26262. Road vehicles — Functional safety.
+  year: 2018
+  kind: standard
+- citation: IEC 61508. Functional safety of electrical/electronic/programmable electronic safety-related systems.
+  year: 2010
+  kind: standard
+- citation: IEC 62304. Medical device software — Software life cycle processes.
+  year: 2006
+  kind: standard
+- citation: RTCA DO-178C. Software Considerations in Airborne Systems and Equipment Certification.
+  year: 2011
+  kind: standard
+- citation: MISRA C. Guidelines for the use of the C language in critical systems.
+  year: null
+  kind: standard
+- citation: SEI CERT C Coding Standard.
+  year: null
+  kind: standard
+- citation: Arm. Cortex-M architecture reference and programming guides.
+  year: null
+  kind: web
+- citation: RISC-V International. The RISC-V Instruction Set Manual.
+  year: null
+  kind: standard
+- citation: FreeRTOS documentation.
+  year: null
+  url: https://www.freertos.org/
+  kind: web
+- citation: Zephyr Project documentation.
+  year: null
+  url: https://docs.zephyrproject.org/
+  kind: web
+- citation: seL4 reference manual.
+  year: null
+  kind: web
+memory:
+- id: embedded-systems
+  name_en: Embedded systems programming (course record)
+  name_ru: Программирование встроенных систем (запись курса)
+hub_studies: []
+school_texts:
+- title: Electronics and Microelectronics
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/electronics-and-microelectronics/README.md
+- title: 'Bits and Bytes Demystified: Understanding How Digital Information Forms'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md
+- title: 'RS Latch Explained: How the Simplest Memory Element Works'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md
+- title: 'Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md
+- title: 'TRON - Япония, 1980‑е: рождение ОС, опередившей своё время'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md
+press_texts: []
+related_courses:
+- slug: microelectronics
+  via:
+  - i2c
+- slug: rtos-embedded-os
+  via:
+  - interrupts
+  - jitter
+  - preemptive-scheduling
+  - priority-inversion
+  - qnx
+  - tron
+- slug: communication-protocols
+  via:
+  - can-bus
+  - i2c
+  - jitter
+  - mqtt-dds
+  - uart-spi
+- slug: robotics
+  via:
+  - safety-case
+- slug: security-ssh-debugging
+  via:
+  - gdb-openocd-debugging
+provenance:
+  site: live 2026-12-19
+  repo: private-course-repository
+# Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
+short_en: 'Programming of Embedded Systems'
+short_ru: 'Программирование встроенных систем'

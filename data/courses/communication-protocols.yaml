@@ -1,0 +1,182 @@
+# data/courses/communication-protocols.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: communication-protocols
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/communication-protocols-and-telemetry
+  url_ru: https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry
+title_en: Communication Protocols and Telemetry
+title_ru: Протоколы связи и телеметрия
+summary_en: 'A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board
+  buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial
+  data exchange with DDS and OPC UA, and telemetry with observability. The site program lists LoRa, CAN, Bluetooth
+  and infrared links.'
+summary_ru: 'Курс о том, как встроенные и робототехнические устройства надёжно обмениваются данными: мышление уровнями
+  протоколов, шины плат и полевые шины (UART, I2C, SPI, CAN), IoT-обмен на MQTT и CoAP, обмен данными в робототехнике
+  и промышленности (DDS, OPC UA), телеметрия и наблюдаемость. В программе сайта названы LoRa, CAN, Bluetooth и инфракрасная
+  связь.'
+audience_en: The school does not state an audience. The topics suit learners who already program microcontrollers
+  and need devices to talk to each other or to a server.
+audience_ru: Аудиторию школа не указывает. Темы рассчитаны на тех, кто уже программирует микроконтроллеры и хочет
+  связать устройства между собой или с сервером.
+authors:
+- Valeria Ovseannicova
+program:
+  source: repo-draft
+  items:
+  - en: Thinking in protocols
+    ru: Как мыслить протоколами
+    translated: true
+  - en: Boards and fieldbuses
+    ru: Платы и полевые шины
+    translated: true
+  - en: IoT messaging protocols
+    ru: Протоколы обмена сообщениями IoT
+    translated: true
+  - en: Robotics and industrial data exchange
+    ru: Обмен данными в робототехнике и промышленности
+    translated: true
+  - en: Telemetry and observability
+    ru: Телеметрия и наблюдаемость
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 4
+    source: site
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: protocol-layers
+  en: Layers, frames and state machines
+  ru: Уровни, кадры и конечные автоматы
+- id: jitter
+  en: Latency and jitter
+  ru: Задержка и джиттер
+- id: uart-spi
+  en: UART and SPI
+  ru: UART и SPI
+- id: i2c
+  en: I2C bus
+  ru: Шина I2C
+- id: can-bus
+  en: CAN and CAN FD
+  ru: CAN и CAN FD
+- id: rs-485
+  en: RS-485
+  ru: RS-485
+- id: mqtt-dds
+  en: MQTT and DDS
+  ru: MQTT и DDS
+- id: mqtt-qos
+  en: MQTT QoS and retained messages
+  ru: QoS и сохраняемые сообщения (retained) в MQTT
+- id: coap-cbor
+  en: CoAP and CBOR
+  ru: CoAP и CBOR
+- id: ros2
+  en: ROS 2 graph
+  ru: Граф ROS 2
+- id: opc-ua
+  en: OPC UA
+  ru: OPC UA
+- id: lora
+  en: LoRa and LoRaWAN
+  ru: LoRa и LoRaWAN
+- id: telemetry-schema
+  en: Telemetry schema, timestamps and units
+  ru: Схема телеметрии, метки времени и единицы
+- id: observability
+  en: 'Observability: metrics, traces, logs'
+  ru: 'Наблюдаемость: метрики, трассы, логи'
+- id: secure-transport
+  en: Secure channels and authentication
+  ru: Защищённые каналы и аутентификация
+sources:
+- citation: OASIS. MQTT Version 5.0.
+  year: 2019
+  url: https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html
+  kind: standard
+- citation: IETF RFC 7252. The Constrained Application Protocol (CoAP).
+  year: 2014
+  url: https://www.rfc-editor.org/rfc/rfc7252
+  kind: standard
+- citation: IETF RFC 8949. Concise Binary Object Representation (CBOR).
+  year: 2020
+  url: https://www.rfc-editor.org/rfc/rfc8949
+  kind: standard
+- citation: OMG. DDS Interoperability Wire Protocol (DDSI-RTPS).
+  year: null
+  kind: standard
+- citation: OPC Foundation. OPC Unified Architecture specification.
+  year: null
+  kind: standard
+- citation: LoRa Alliance. LoRaWAN specification.
+  year: null
+  kind: standard
+- citation: OpenTelemetry documentation.
+  year: null
+  url: https://opentelemetry.io/docs/
+  kind: web
+- citation: Wireshark User's Guide.
+  year: null
+  kind: web
+memory:
+- id: communication-protocols
+  name_en: Communication protocols and telemetry (course record)
+  name_ru: Протоколы связи и телеметрия (запись курса)
+hub_studies: []
+school_texts:
+- title: 'Communication Protocols: The Language of Electronic Devices'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/communication-protocols-the-language-of-electronic-devices/README.md
+- title: 'Understanding the I²C Bus: Principles, Wiring, and Communication Basics'
+  url: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md
+press_texts: []
+related_courses:
+- slug: microelectronics
+  via:
+  - i2c
+- slug: embedded-systems
+  via:
+  - can-bus
+  - i2c
+  - jitter
+  - mqtt-dds
+  - uart-spi
+- slug: rtos-embedded-os
+  via:
+  - jitter
+- slug: robotics
+  via:
+  - lora
+  - ros2
+- slug: security-ssh-debugging
+  via:
+  - secure-transport
+- slug: ai-agents
+  via:
+  - observability
+provenance:
+  site: live 2026-12-19
+  repo: private-course-repository
+# Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
+short_en: 'Communication Protocols and Telemetry'
+short_ru: 'Протоколы связи и телеметрия'

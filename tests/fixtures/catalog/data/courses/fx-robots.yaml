@@ -1,0 +1,47 @@
+slug: fx-robots
+status: in-development
+group: engineering
+frame: technical
+site: null
+title_en: "Robots From Scratch: Sensors, Motors and Control"
+title_ru: "Роботы с нуля: датчики, моторы и управление"
+summary_en: "A fixture course about small robots. It walks through sensors, motors and a control loop."
+summary_ru: "Тестовый курс о небольших роботах. Он проходит датчики, моторы и цикл управления."
+audience_en: "Beginners with basic programming."
+audience_ru: "Начинающие с базовым программированием."
+authors: [Test Author]
+format:
+  lessons: {value: 10, source: repo}
+  modules: {value: 3, source: repo}
+  weeks: {value: null, source: null}
+  languages: {value: [ru], source: repo}
+  level: {value: beginner, source: repo}
+  certificate: {value: null, source: null}
+program:
+  source: repo-draft
+  items:
+    - {en: "Sensors and signals", ru: "Датчики и сигналы"}
+    - {en: "Motors and drivers", ru: "Моторы и драйверы"}
+    - {en: "Feedback control", ru: "Управление с обратной связью"}
+outcomes:
+  - {en: "Read a sensor and drive a motor", ru: "Считать датчик и управлять мотором"}
+concepts:
+  - {id: sensor, en: Sensor, ru: Датчик}
+  - {id: actuator, en: Actuator, ru: Привод}
+  - {id: pid, en: PID control, ru: ПИД-регулятор}
+  - {id: feedback, en: Feedback loop, ru: Обратная связь}
+  - {id: microcontroller, en: Microcontroller, ru: Микроконтроллер}
+  - {id: breath-rate, en: Breathing rate sensor, ru: Датчик частоты дыхания}
+sources:
+  - {citation: "Siegwart R., Nourbakhsh I. Introduction to Autonomous Mobile Robots", year: 2011, kind: book}
+  - {citation: "ISO 10218-1 Robots and robotic devices", year: 2011, url: "https://www.iso.org/standard/51330.html", kind: standard}
+memory:
+  - {id: robotics, name_en: Robotics course, name_ru: Курс робототехники}
+hub_studies:
+  - {slug: uap-reverse-engineering, title: "UAP reverse engineering", relation: related, public: true, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md"}
+school_texts:
+  - {title: "Communication protocols: the language of electronic devices", url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/main/documents/communication-protocols"}
+press_texts: []
+related_courses:
+  - {slug: fx-breath, via: [breath-rate, sensor]}
+provenance: {site: null, repo: "robots-course@abc1234"}

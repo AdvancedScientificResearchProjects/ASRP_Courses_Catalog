@@ -1,0 +1,153 @@
+# data/courses/robotics.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: robotics
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/robotics
+  url_ru: https://arcanum12th.education/ru/courses/robotics
+title_en: Robotics
+title_ru: Робототехника
+summary_en: 'A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and
+  control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety. The site
+  program covers drives, navigation and sensing, communication between robots, and human-machine interfaces.'
+summary_ru: 'Системный курс о роботах: робот как механика, электроника, вычисления и программы; кинематика и управление;
+  сенсоры и восприятие; ROS 2 и симуляция; локализация, картирование, планирование и безопасность. В программе сайта
+  — приводы, навигация и сенсоры, связь между роботами и человеко-машинные интерфейсы.'
+audience_en: The school does not state an audience. The topics build on electronics, embedded programming and communication
+  protocols.
+audience_ru: Аудиторию школа не указывает. Темы опираются на электронику, программирование встроенных систем и протоколы
+  связи.
+authors:
+- Valeria Ovseannicova
+program:
+  source: repo-draft
+  items:
+  - en: System model of a robot
+    ru: Системная модель робота
+    translated: true
+  - en: Kinematics and control
+    ru: Кинематика и управление
+    translated: true
+  - en: Sensors and perception
+    ru: Сенсоры и восприятие
+    translated: true
+  - en: ROS 2 and simulation
+    ru: ROS 2 и симуляция
+    translated: true
+  - en: SLAM, planning and safety
+    ru: SLAM, планирование и безопасность
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 4
+    source: site
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: robot-system-model
+  en: Robot as a system
+  ru: Робот как система
+- id: safety-envelope
+  en: Safety envelope and operating modes
+  ru: Границы безопасности и режимы работы
+- id: kinematics
+  en: Frames, transforms, forward and inverse kinematics
+  ru: Системы координат, преобразования, прямая и обратная кинематика
+- id: pid-control
+  en: PID control
+  ru: ПИД-регулирование
+- id: actuator-limits
+  en: Actuator limits
+  ru: Ограничения приводов
+- id: imu-lidar
+  en: IMU, encoders, camera, LiDAR
+  ru: IMU, энкодеры, камера, LiDAR
+- id: calibration
+  en: Sensor calibration
+  ru: Калибровка сенсоров
+- id: ros2
+  en: ROS 2 graph
+  ru: Граф ROS 2
+- id: simulation
+  en: Gazebo, MoveIt and the simulation-to-hardware gap
+  ru: Gazebo, MoveIt и разрыв между симуляцией и железом
+- id: slam
+  en: SLAM
+  ru: SLAM
+- id: nav2
+  en: Navigation2
+  ru: Navigation2
+- id: lora
+  en: LoRa and LoRaWAN
+  ru: LoRa и LoRaWAN
+- id: safety-case
+  en: Safety case and hazard traceability
+  ru: Обоснование безопасности и трассировка опасностей
+- id: field-test
+  en: Field-test protocol
+  ru: Протокол полевых испытаний
+sources:
+- citation: 'Durrant-Whyte, H., Bailey, T. (2006). Simultaneous localization and mapping: part I. IEEE Robotics
+    & Automation Magazine 13(2).'
+  year: 2006
+  kind: paper
+- citation: 'Bailey, T., Durrant-Whyte, H. (2006). Simultaneous localization and mapping (SLAM): part II. IEEE Robotics
+    & Automation Magazine 13(3).'
+  year: 2006
+  kind: paper
+- citation: Siciliano, B., Khatib, O. (eds.). Springer Handbook of Robotics.
+  year: null
+  kind: book
+- citation: ROS 2 documentation.
+  year: null
+  url: https://docs.ros.org/
+  kind: web
+- citation: Navigation2 documentation.
+  year: null
+  kind: web
+- citation: MoveIt documentation.
+  year: null
+  kind: web
+- citation: Gazebo documentation.
+  year: null
+  kind: web
+memory:
+- id: robotics
+  name_en: 'Robotics: systems design of robots (course record)'
+  name_ru: 'Робототехника: системное проектирование роботов (запись курса)'
+hub_studies: []
+school_texts: []
+press_texts: []
+related_courses:
+- slug: embedded-systems
+  via:
+  - safety-case
+- slug: communication-protocols
+  via:
+  - lora
+  - ros2
+provenance:
+  site: live 2026-12-19
+  repo: private-course-repository
+# Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
+short_en: 'Robotics'
+short_ru: 'Робототехника'

@@ -1,0 +1,150 @@
+# data/courses/finsler-geometry.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: finsler-geometry
+status: on-sale
+group: mathematics-physics
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike
+  url_ru: https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike
+title_en: Foundations of Finsler Geometry and Its Applications in Physics
+title_ru: Основы финслеровой геометрии и ее приложения в физике
+translated_fields:
+- title_en
+caveat_en: The site gives the title only in Russian; the English title here is a translation. The program below is a draft
+  from the course repository.
+caveat_ru: Сайт даёт название только на русском; английское название здесь — перевод. Программа ниже — черновик из репозитория
+  курса.
+summary_en: 'A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic
+  restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature,
+  Randers metrics and Zermelo navigation, and how to read and compute with research papers. The site describes it
+  as foundations of Finsler geometry and its applications in physics.'
+summary_ru: 'Математический курс по финслеровой геометрии — обобщению римановой геометрии без квадратичного ограничения
+  на метрику: нормы Минковского и финслеровы метрики, геодезические и спреи, связности и кривизна, метрики Рандерса
+  и навигация Цермело, чтение статей и вычисления. Сайт описывает курс как основы финслеровой геометрии и её приложения
+  в физике.'
+audience_en: The school does not state an audience. The topics assume differential geometry at university level.
+audience_ru: Аудиторию школа не указывает. Темы предполагают дифференциальную геометрию университетского уровня.
+authors:
+- Дмитрий Павлов
+program:
+  source: repo-draft
+  items:
+  - en: 'Foundations: Minkowski norms and the Finsler metric'
+    ru: 'Основания: нормы Минковского и финслерова метрика'
+    translated: true
+  - en: Geodesics, sprays and the variational picture
+    ru: Геодезические, спреи и вариационная картина
+    translated: true
+  - en: Connections, curvature and non-Riemannian tensors
+    ru: Связности, кривизна и неримановы тензоры
+    translated: true
+  - en: Randers metrics, Zermelo navigation and applications
+    ru: Метрики Рандерса, навигация Цермело и приложения
+    translated: true
+  - en: Research workflow and computation
+    ru: Исследовательская работа и вычисления
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 3
+    source: site
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: minkowski-norm
+  en: Minkowski norm
+  ru: Норма Минковского
+- id: finsler-metric
+  en: Finsler metric
+  ru: Финслерова метрика
+- id: fundamental-tensor
+  en: Fundamental tensor
+  ru: Фундаментальный тензор
+- id: geodesic
+  en: Geodesics
+  ru: Геодезические
+- id: spray
+  en: Spray and exponential map
+  ru: Спрей и экспоненциальное отображение
+- id: euler-lagrange
+  en: Length, energy and the Euler–Lagrange equations
+  ru: Длина, энергия и уравнения Эйлера–Лагранжа
+- id: chern-connection
+  en: Chern connection
+  ru: Связность Черна
+- id: cartan-tensor
+  en: Cartan tensor
+  ru: Тензор Картана
+- id: flag-curvature
+  en: Flag and Ricci curvature
+  ru: Флаговая кривизна и кривизна Риччи
+- id: berwald-landsberg
+  en: Berwald and Landsberg spaces
+  ru: Пространства Бервальда и Ландсберга
+- id: randers-metric
+  en: Randers metric
+  ru: Метрика Рандерса
+- id: zermelo-navigation
+  en: Zermelo navigation
+  ru: Навигация Цермело
+sources:
+- citation: Chern, S.-S. (1996). Finsler geometry is just Riemannian geometry without the quadratic restriction.
+    Notices of the AMS 43(9).
+  year: 1996
+  kind: paper
+- citation: Bao, D., Chern, S.-S., Shen, Z. (2000). An Introduction to Riemann-Finsler Geometry.
+  year: 2000
+  kind: book
+- citation: Shen, Z. (2001). Lectures on Finsler Geometry.
+  year: 2001
+  kind: book
+- citation: Chern, S.-S., Shen, Z. (2005). Riemann-Finsler Geometry.
+  year: 2005
+  kind: book
+- citation: Antonelli, P. L., Ingarden, R. S., Matsumoto, M. (1993). The Theory of Sprays and Finsler Spaces with
+    Applications in Physics and Biology.
+  year: 1993
+  kind: book
+- citation: Randers, G. (1941). On an asymmetrical metric in the four-space of general relativity. Physical Review
+    59.
+  year: 1941
+  kind: paper
+- citation: Bao, D., Robles, C., Shen, Z. (2004). Zermelo navigation on Riemannian manifolds. Journal of Differential
+    Geometry 66.
+  year: 2004
+  kind: paper
+memory:
+- id: finsler-geometry
+  name_en: Finsler geometry (course record)
+  name_ru: Финслерова геометрия (запись курса)
+- id: kokarev-pavlov-book
+  name_en: Kokarev and Pavlov, Geometry and Physics of Two-Dimensional Algebras
+  name_ru: Кокарев и Павлов, «Геометрия и физика двумерных алгебр»
+hub_studies: []
+school_texts: []
+press_texts: []
+related_courses: []
+provenance:
+  site: live 2026-12-19
+  repo: private-course-repository
+# Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
+short_en: 'Finsler Geometry and Physics'
+short_ru: 'Финслерова геометрия и физика'

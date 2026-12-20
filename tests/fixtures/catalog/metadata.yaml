@@ -1,0 +1,54 @@
+# Test fixture following the data contract of the catalog (see BRIEF). Fake courses; not real data.
+schema: asrp.courses_catalog/1
+catalog:
+  repo: ASRP_Courses_Catalog
+  title_en: ASRP Courses Catalog
+  title_ru: Каталог курсов ASRP
+  version: "2026.12"
+  date: 2026-12-19
+  status: active
+  visibility: public
+organization:
+  id: https://ror.org/03v7hjb52
+  name: Advanced Scientific Research Projects LLC
+  alternate_name: ASRP
+  url: https://asrp.tech
+  email: info@asrp.tech
+school:
+  name: Arcanum12th
+  url: https://arcanum12th.education
+license:
+  text: CC-BY-4.0
+  code: MIT
+ecosystem:
+  - repo: ASRP_Research_Hub
+    public: true
+    role_en: "registry of ASRP studies, publications and patent applications"
+    role_ru: "реестр исследований, публикаций и патентных заявок ASRP"
+  - repo: ASRP_Arcanum12th_Documents
+    public: true
+    role_en: "Arcanum 12th documents"
+    role_ru: "документы Arcanum 12th"
+  - repo: Some_Private_Repo
+    public: false
+    role_en: "hidden"
+    role_ru: "скрыт"
+frames:
+  esoteric:
+    en: "A practice and tradition presented in the author's approach; not a scientifically confirmed method."
+    ru: "Практика и традиция в авторском подходе; не научно подтверждённый метод."
+  health:
+    en: "Not medical advice. Check contraindications with a physician before any physical practice."
+    ru: "Не медицинская рекомендация. Перед любой физической практикой проверьте противопоказания у врача."
+  technical:
+    en: "An engineering course; the catalog card describes the program and does not certify skills."
+    ru: "Инженерный курс; карточка описывает программу и не удостоверяет навыки."
+groups:
+  - id: engineering
+    name_en: Engineering stack
+    name_ru: Инженерный стек
+  - id: practice
+    name_en: Consciousness and practice
+    name_ru: Сознание и практика
+order: [fx-robots, fx-breath, fx-cards]
+courses: [fx-robots, fx-breath, fx-cards]

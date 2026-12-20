@@ -1,0 +1,157 @@
+# data/courses/security-ssh-debugging.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
+# asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
+# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
+slug: security-ssh-debugging
+status: on-sale
+group: engineering-stack
+frame: technical
+site:
+  url_en: https://arcanum12th.education/en/courses/security-ssh-and-debugging
+  url_ru: https://arcanum12th.education/ru/courses/security-ssh-and-debugging
+title_en: Security, SSH and Debugging
+title_ru: Безопасность, SSH и отладка
+caveat_en: 'Defensive use only: practise on your own lab or on systems you are authorised to test.'
+caveat_ru: 'Только для защиты: практикуйтесь на своём стенде или на системах, где у вас есть разрешение.'
+summary_en: 'A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices:
+  threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware
+  secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised
+  systems.'
+summary_ru: 'Практический курс о безопасном удалённом доступе, диагностике и отладке Linux- и встроенных устройств:
+  модель угроз и учебный стенд, SSH как инженерный канал доступа, отладка с GDB и системными инструментами, секреты
+  прошивки и обновления, разбор инцидентов и постмортемы. Рамка — защитная: работа только со своими или разрешёнными
+  системами.'
+audience_en: The school does not state an audience. The topics suit engineers who maintain embedded or IoT devices
+  remotely.
+audience_ru: Аудиторию школа не указывает. Темы рассчитаны на инженеров, которые удалённо обслуживают встроенные
+  и IoT-устройства.
+authors:
+- Valeria Ovseannicova
+program:
+  source: repo-draft
+  items:
+  - en: Threat model and lab bench
+    ru: Модель угроз и учебный стенд
+    translated: true
+  - en: SSH as an engineering access channel
+    ru: SSH как инженерный канал доступа
+    translated: true
+  - en: Debugging Linux and embedded systems
+    ru: Отладка Linux и встроенных систем
+    translated: true
+  - en: Firmware, secrets and updates
+    ru: Прошивка, секреты и обновления
+    translated: true
+  - en: Incidents and postmortems
+    ru: Инциденты и постмортемы
+    translated: true
+format:
+  lessons:
+    value: 0
+    source: site
+  modules:
+    value: 4
+    source: site
+  weeks:
+    value: null
+    source: null
+  languages:
+    value:
+    - ru
+    source: repo
+  level:
+    value: null
+    source: null
+  certificate:
+    value: true
+    source: site
+outcomes: []
+concepts:
+- id: threat-model
+  en: Threat model and assets
+  ru: Модель угроз и активы
+- id: ssh-keys
+  en: SSH keys, agents and known_hosts
+  ru: SSH-ключи, агенты и known_hosts
+- id: hardening
+  en: Hardening
+  ru: Усиление защиты (hardening)
+- id: bastion-jump-host
+  en: Bastion and jump hosts
+  ru: Бастион и промежуточные (jump) хосты
+- id: port-forwarding
+  en: Port forwarding
+  ru: Проброс портов
+- id: gdb-openocd-debugging
+  en: Debugging with GDB and OpenOCD
+  ru: Отладка с GDB и OpenOCD
+- id: core-dumps
+  en: Core dumps and symbols
+  ru: Дампы памяти и символы
+- id: strace-logs
+  en: strace, journalctl and logs
+  ru: strace, journalctl и логи
+- id: logic-analyzer
+  en: Logic analyzer
+  ru: Логический анализатор
+- id: secure-storage
+  en: Secrets and secure storage
+  ru: Секреты и защищённое хранение
+- id: ota-firmware
+  en: Signed OTA updates and rollback
+  ru: Подписанные OTA-обновления и откат
+- id: incident-postmortem
+  en: Incident response and postmortem
+  ru: Реагирование на инциденты и постмортем
+- id: secure-transport
+  en: Secure channels and authentication
+  ru: Защищённые каналы и аутентификация
+sources:
+- citation: NIST SP 800-82 Rev. 3. Guide to Operational Technology (OT) Security.
+  year: 2023
+  url: https://csrc.nist.gov/pubs/sp/800/82/r3/final
+  kind: standard
+- citation: NIST SP 800-193. Platform Firmware Resiliency Guidelines.
+  year: 2018
+  url: https://csrc.nist.gov/pubs/sp/800/193/final
+  kind: standard
+- citation: OpenSSH manual pages.
+  year: null
+  url: https://www.openssh.com/manual.html
+  kind: web
+- citation: GNU Debugger (GDB) manual.
+  year: null
+  url: https://sourceware.org/gdb/documentation/
+  kind: web
+- citation: OWASP Internet of Things Top 10.
+  year: 2018
+  kind: web
+- citation: CISA industrial control systems resources.
+  year: null
+  kind: web
+memory:
+- id: security-ssh-debugging
+  name_en: Security, SSH and debugging (course record)
+  name_ru: Безопасность, SSH и отладка (запись курса)
+hub_studies: []
+school_texts: []
+press_texts: []
+related_courses:
+- slug: microelectronics
+  via:
+  - logic-analyzer
+- slug: embedded-systems
+  via:
+  - gdb-openocd-debugging
+- slug: communication-protocols
+  via:
+  - secure-transport
+- slug: ai-agents
+  via:
+  - incident-postmortem
+provenance:
+  site: live 2026-12-19
+  repo: private-course-repository
+# Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
+short_en: 'Security, SSH and Debugging'
+short_ru: 'Безопасность, SSH и отладка'
