@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Security, SSH and Debugging.
+
+- Group: Engineering stack
+- Status: On sale, on the school website
+- Frame: Educational course
+- Size: 4 modules, lessons not listed yet
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -77,7 +89,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Security, SSH and Debugging.
+Course concept map: Security, SSH and Debugging.
 
 - Microelectronics and Digital Logic (1 shared): Logic analyzer.
 - Programming of Embedded Systems (1 shared): Debugging with GDB and OpenOCD.

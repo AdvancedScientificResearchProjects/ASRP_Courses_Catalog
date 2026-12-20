@@ -8,7 +8,7 @@
 
 All 15 courses of the catalog, by group. Each card opens with its frame.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses by group in a course-by-course matrix; a number marks two courses that share concepts (28 concepts are shared by two or more courses)"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses in 6 groups and the pairs of courses that share concepts (28 concepts are shared by two or more courses)"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -37,40 +37,40 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 
 <a id="group-engineering-stack"></a>
 
-- **[Microelectronics and Digital Logic](microelectronics.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)<br>An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on.
-- **[Programming of Embedded Systems](embedded-systems.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/programming-of-embedded-systems)<br>A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certifiable RTOS.
-- **[RTOS and Embedded OS](rtos-embedded-os.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)<br>A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour.
-- **[Communication Protocols and Telemetry](communication-protocols.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)<br>A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability.
-- **[Robotics](robotics.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/robotics)<br>A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety.
-- **[Security, SSH and Debugging](security-ssh-debugging.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/security-ssh-and-debugging)<br>A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices: threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems.
+- **[Microelectronics and Digital Logic](microelectronics.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)<br>An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on.
+- **[Programming of Embedded Systems](embedded-systems.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)<br>A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certifiable RTOS.
+- **[RTOS and Embedded OS](rtos-embedded-os.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)<br>A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour.
+- **[Communication Protocols and Telemetry](communication-protocols.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)<br>A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability.
+- **[Robotics](robotics.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/robotics)<br>A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety.
+- **[Security, SSH and Debugging](security-ssh-debugging.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)<br>A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices: threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems.
 
 ## Artificial intelligence
 
 <a id="group-ai"></a>
 
-- **[AI Agents](ai-agents.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)<br>A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent.
+- **[AI Agents](ai-agents.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)<br>A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent.
 
 ## Mathematics and physics
 
 <a id="group-mathematics-physics"></a>
 
-- **[Finsler Geometry and Physics](finsler-geometry.md)** — Educational course · On sale · [details](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)<br>A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers.
+- **[Finsler Geometry and Physics](finsler-geometry.md)** — Educational course · On sale · [details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)<br>A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers.
 
 ## Body and health practice
 
 <a id="group-body-health"></a>
 
-- **[Breathing Practices](breathing-practices.md)** — Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
-- **[Bodybuilding for Women](body-building.md)** — Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan.
+- **[Breathing Practices](breathing-practices.md)** — Not medical advice · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
+- **[Bodybuilding for Women](body-building.md)** — Not medical advice · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan.
 
 ## Consciousness and practice
 
 <a id="group-consciousness-practice"></a>
 
-- **[Lucid Dreams](lucid-dreams.md)** — Practice and tradition · Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)<br>A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics.
-- **[Tarot: Semiotics and Hermeneutics](tarot.md)** — Practice and tradition · On sale · [details](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)<br>A course on the Tarot as a system of symbols.
-- **[Extrasensory Perception (author's approach)](extrasensory.md)** — Practice and tradition · Not medical advice · On sale · [details](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)<br>The school's largest esoteric course, bilingual in its repository.
-- **[Artifacts](artifacts.md)** — Practice and tradition · On sale · [details](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)<br>A course on amulets, talismans and 'magical machines' as cultural and technical objects.
+- **[Lucid Dreams](lucid-dreams.md)** — Practice and tradition · Not medical advice · On sale · [details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)<br>A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics.
+- **[Tarot: Semiotics and Hermeneutics](tarot.md)** — Practice and tradition · On sale · [details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)<br>A course on the Tarot as a system of symbols.
+- **[Extrasensory Perception (author's approach)](extrasensory.md)** — Practice and tradition · Not medical advice · On sale · [details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)<br>The school's largest esoteric course, bilingual in its repository.
+- **[Artifacts](artifacts.md)** — Practice and tradition · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)<br>A course on amulets, talismans and 'magical machines' as cultural and technical objects.
 
 ## UAP studies
 

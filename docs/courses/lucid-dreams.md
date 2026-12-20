@@ -15,7 +15,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams; Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition, Not medical advice; Size: 56 lessons, 10 modules; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Lucid Dreams.
+
+- Group: Consciousness and practice
+- Status: On sale, on the school website
+- Frame: Practice and tradition, Not medical advice
+- Size: 56 lessons, 10 modules
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -80,7 +92,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data..
+Course concept map: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data..
 
 - Extrasensory Perception (author's approach) (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream.
 - Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.

@@ -69,7 +69,7 @@ T = {
         caveat_chip="frame: practice / not medical advice",
         shared_h="Concepts shared by two or more courses", top=lambda k, n: f"(the {k} most shared of {n})",
         linked="linked to", none_linked="no shared concepts recorded",
-        cm_k="COURSE CONCEPT MAP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
+        cm_k="COURSE CONCEPT MAP", cm_name="Course concept map", kicker_sc="Arcanum12th school · ASRP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
         cm_s="Key concepts of the course. Left: concepts found only in this course. Right: each related course with the "
              "concepts it shares (cyan).",
         cm_s_ph="Key concepts of the course. Cyan concepts are shared with other courses; the related courses are listed below.",
@@ -98,7 +98,7 @@ T = {
         caveat_chip="рамка: практика / не медицина",
         shared_h="Понятия, общие для двух и более курсов", top=lambda k, n: f"({k} самых частых из {n})",
         linked="связан с", none_linked="общих понятий не записано",
-        cm_k="КАРТА ПОНЯТИЙ КУРСА", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
+        cm_k="КАРТА ПОНЯТИЙ КУРСА", cm_name="Карта понятий курса", kicker_sc="Школа Arcanum12th · ASRP", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
         cm_s="Ключевые понятия курса. Слева — понятия только этого курса. Справа — каждый связанный курс и общие с ним "
              "понятия (голубые).",
         cm_s_ph="Ключевые понятия курса. Голубые понятия есть и в других курсах; связанные курсы перечислены ниже.",
@@ -263,7 +263,7 @@ def group_link_items(m, lang):
 def hero_desc(m, lang):
     t = T[lang]
     on, dev = counts(m)
-    head = (f"{t['kicker']}. {m['title_' + lang]}. {t['sub']} {n_courses(len(m['courses']), lang)}: "
+    head = (f"{t['kicker_sc']}. {m['title_' + lang]}. {t['sub']} {n_courses(len(m['courses']), lang)}: "
             f"{t['on_sale'](on)}" + (f", {t['in_dev'](dev)}" if dev else "") + f". {t['drawn']}.")
     groups = [f"{gname(g, lang)}: " + ", ".join(short(c, lang) + ("" if c["status"] == "on-sale" else f" ({t['in_dev_mark']})")
                                                 for c in g["courses"]) for g in m["groups"]]
@@ -490,7 +490,7 @@ def lanes(m, c, lang):
 def course_desc(m, c, lang):
     t = T[lang]
     shared, own = split_concepts(m, c)
-    head = f"{t['cm_k']}: {c['title_' + lang]}."
+    head = f"{t['cm_name']}: {c['title_' + lang]}."
     if not shared and not c["related"]:
         return lines(head + f" {t['cm_s_none']}", f"{t['key_h']}: " + ", ".join(k[lang] for k in own) + ".",
                      *[f"{t['src_h']} ({t['kinds'].get(x.get('kind'), x.get('kind'))}): {source_line(x, lang)}" for x in c["sources"]])
@@ -601,20 +601,20 @@ def course_map(m, c, lang, w):
                 y = cv.para(cv.pad + 18, y, f"{t['via']}: " + ", ".join(vias), S["small"], w - 2 * cv.pad - 18,
                             S["small"] + LEADING["normal"], fill=col("shared")) + SPACE["xs"]   # concept names: cyan
     y = footer(cv, y + SPACE["sm"], ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
-    return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang, band=gc)
+    return cv.svg(y, f"{t['cm_name']}: {short(c, lang)}", course_desc(m, c, lang), lang, band=gc)
 
 
 # ------------------------------------------------------------------ "at a glance" strip (top of each course card)
 LANG_NAME = {"en": ("English", "английский"), "ru": ("Russian", "русский"), "kk": ("Kazakh", "казахский")}
 T["en"].update(
-    gl_k="AT A GLANCE", gl_group="GROUP", gl_status="STATUS", gl_frame="FRAME", gl_size="SIZE", gl_lang="LANGUAGES",
+    gl_k="AT A GLANCE", gl_name="At a glance", gl_dev_size="in development", gl_group="GROUP", gl_status="STATUS", gl_frame="FRAME", gl_size="SIZE", gl_lang="LANGUAGES",
     gl_on=("On sale", "on the school website"), gl_dev=("In development", "not on sale"),
     gl_frames={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
     gl_lessons=lambda n: f"{n} {'lesson' if n == 1 else 'lessons'}", gl_modules=lambda n: f"{n} {'module' if n == 1 else 'modules'}",
     gl_lz="lessons not listed yet", gl_repo="from the course repository", gl_none="not stated",
 )
 T["ru"].update(
-    gl_k="КОРОТКО", gl_group="ГРУППА", gl_status="СТАТУС", gl_frame="РАМКА", gl_size="ОБЪЁМ", gl_lang="ЯЗЫКИ",
+    gl_k="КОРОТКО", gl_name="Коротко", gl_dev_size="в разработке", gl_group="ГРУППА", gl_status="СТАТУС", gl_frame="РАМКА", gl_size="ОБЪЁМ", gl_lang="ЯЗЫКИ",
     gl_on=("В продаже", "на сайте школы"), gl_dev=("В разработке", "не продаётся"),
     gl_frames={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
     gl_lessons=lambda n: f"{n} {plural_ru(n, 'урок', 'урока', 'уроков')}",
@@ -635,6 +635,9 @@ def glance_cells(c, lang):
     les, lsrc = f.get("lessons", (None, None))
     mod, msrc = f.get("modules", (None, None))
     size = []
+    if not on:      # cautious owner rule: no lesson / module counts for a course in development
+        les = mod = None
+        size.append((t["gl_dev_size"], TEXT["muted"], False, None))
     if les:
         size.append((t["gl_lessons"](les), TEXT["primary"], True, None))
     if mod:
@@ -677,7 +680,7 @@ def glance_desc(m, c, lang):
     parts = [f"{t['gl_group'].capitalize()}: {gname(c['group_obj'], lang)}"]
     for label, items in glance_cells(c, lang):
         parts.append(f"{label.capitalize()}: " + ", ".join(x[0] for x in items))
-    return lines(f"{t['gl_k'].capitalize()}: {short(c, lang)}.", *parts)
+    return lines(f"{t['gl_name']}: {short(c, lang)}.", *parts)
 
 
 def glance(m, c, lang, w):
@@ -730,7 +733,7 @@ def glance(m, c, lang, w):
             label(cv.pad, y, lb)
             y = _cell_value(cv, cv.pad + lw, y, w - 2 * cv.pad - lw, items) + 14
         h = y - 2
-    return cv.svg(h, f"{t['gl_k']}: {short(c, lang)}", glance_desc(m, c, lang), lang, band=gc)
+    return cv.svg(h, f"{t['gl_name']}: {short(c, lang)}", glance_desc(m, c, lang), lang, band=gc)
 
 
 # ------------------------------------------------------------------ icons (hub/press vocabulary + course-specific)

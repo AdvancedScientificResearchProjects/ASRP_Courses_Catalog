@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics; Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition; Size: 25 lessons, 6 modules; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Tarot: Semiotics and Hermeneutics.
+
+- Group: Consciousness and practice
+- Status: On sale, on the school website
+- Frame: Practice and tradition
+- Size: 25 lessons, 6 modules
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -77,7 +89,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes.
+Course concept map: Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes.
 
 - Extrasensory Perception (author's approach) (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.
 - Artifacts (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.

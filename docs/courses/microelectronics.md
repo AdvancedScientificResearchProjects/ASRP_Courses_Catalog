@@ -13,7 +13,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.en.svg"><img src="../assets/visuals/glance-microelectronics.en.svg" width="100%" alt="At a glance: Microelectronics and Digital Logic; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.en.svg"><img src="../assets/visuals/glance-microelectronics.en.svg" width="100%" alt="At a glance: Microelectronics and Digital Logic — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Microelectronics and Digital Logic.
+
+- Group: Engineering stack
+- Status: On sale, on the school website
+- Frame: Educational course
+- Size: 4 modules, lessons not listed yet
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -75,7 +87,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Fundamentals of Microelectronics and Digital Logic.
+Course concept map: Fundamentals of Microelectronics and Digital Logic.
 
 - Programming of Embedded Systems (1 shared): I2C bus.
 - Communication Protocols and Telemetry (1 shared): I2C bus.

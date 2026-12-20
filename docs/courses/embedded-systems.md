@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 52 lessons, 15 modules; Languages: English, Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Programming of Embedded Systems.
+
+- Group: Engineering stack
+- Status: On sale, on the school website
+- Frame: Educational course
+- Size: 52 lessons, 15 modules
+- Languages: English, Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -102,7 +114,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Programming of Embedded Systems.
+Course concept map: Programming of Embedded Systems.
 
 - RTOS and Embedded OS (6 shared): Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel.
 - Communication Protocols and Telemetry (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.

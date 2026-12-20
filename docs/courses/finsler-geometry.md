@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics; Group: Mathematics and physics; Status: On sale, on the school website; Frame: Educational course; Size: 3 modules, lessons not listed yet; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Finsler Geometry and Physics.
+
+- Group: Mathematics and physics
+- Status: On sale, on the school website
+- Frame: Educational course
+- Size: 3 modules, lessons not listed yet
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -76,7 +88,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Foundations of Finsler Geometry and Its Applications in Physics. Key concepts of the course. None of them appears in another course of the catalog.
+Course concept map: Foundations of Finsler Geometry and Its Applications in Physics. Key concepts of the course. None of them appears in another course of the catalog.
 
 - Key concepts: Minkowski norm, Finsler metric, Fundamental tensor, Geodesics, Spray and exponential map, Length, energy and the Euler–Lagrange equations, Chern connection, Cartan tensor, Flag and Ricci curvature, Berwald and Landsberg spaces, Randers metric, Zermelo navigation.
 - Sources on the topic; listing them does not confirm the course's claims (paper): Chern, S.-S. (1996). Finsler geometry is just Riemannian geometry without the quadratic restriction. Notices of the AMS 43(9).

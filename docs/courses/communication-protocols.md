@@ -13,7 +13,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Communication Protocols and Telemetry.
+
+- Group: Engineering stack
+- Status: On sale, on the school website
+- Frame: Educational course
+- Size: 4 modules, lessons not listed yet
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -78,7 +90,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Communication Protocols and Telemetry.
+Course concept map: Communication Protocols and Telemetry.
 
 - Programming of Embedded Systems (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.
 - Robotics (2 shared): LoRa and LoRaWAN, ROS 2 graph.

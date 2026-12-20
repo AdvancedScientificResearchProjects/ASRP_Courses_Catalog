@@ -82,7 +82,7 @@ T = {
         readme_intro=("Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on "
                       "studies and publications of the ASRP Research Hub (related reading, not confirmation) and on "
                       "public school and press texts. Each card lists its items under “What it is built on”."),
-        alt=lambda k: (f"Knowledge map: one row per course with its ASRP memory concepts (private, {k['mem']}), research "
+        alt=lambda k: (f"Knowledge map: for each course, its ASRP memory concepts (private, {k['mem']}), research "
                        f"hub items ({k['hub_pub']} public, {k['hub_priv']} not yet published), {k['school']} school texts "
                        f"and {k['press']} press texts"),
     ),
@@ -116,7 +116,7 @@ T = {
         readme_intro=("Каждый курс опирается на понятия базы знаний ASRP (закрыта: названия без ссылок), на "
                       "исследования и публикации хаба исследований ASRP (связанное чтение, а не подтверждение) и на "
                       "открытые тексты школы и прессы. Каждая карточка перечисляет их в разделе «На чём построен»."),
-        alt=lambda k: (f"Карта знаний: строка на курс — понятия памяти ASRP (закрыта, {k['mem']}), материалы хаба "
+        alt=lambda k: (f"Карта знаний: для каждого курса — понятия памяти ASRP (закрыта, {k['mem']}), материалы хаба "
                        f"исследований ({k['hub_pub']} открыто, {k['hub_priv']} ещё не опубликовано), тексты школы "
                        f"({k['school']}) и прессы ({k['press']})"),
     ),

@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-body-building-mobile.en.svg"><img src="../assets/visuals/glance-body-building.en.svg" width="100%" alt="At a glance: Bodybuilding for Women; Group: Body and health practice; Status: On sale, on the school website; Frame: Not medical advice; Size: 6 modules, lessons not listed yet; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-body-building-mobile.en.svg"><img src="../assets/visuals/glance-body-building.en.svg" width="100%" alt="At a glance: Bodybuilding for Women — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Bodybuilding for Women.
+
+- Group: Body and health practice
+- Status: On sale, on the school website
+- Frame: Not medical advice
+- Size: 6 modules, lessons not listed yet
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -74,7 +86,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Bodybuilding for Women: A Comprehensive Approach.
+Course concept map: Bodybuilding for Women: A Comprehensive Approach.
 
 - Breathing Practices (1 shared): Red flags and stop rules.
 - Only in this course: Biomechanics and technique, Hypertrophy: mechanical tension and metabolic stress, Volume and intensity, Progressive overload, Training frequency and splits, Recovery, Protein intake, Mind-muscle connection, Individualisation.

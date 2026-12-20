@@ -14,7 +14,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/glance-embedded-systems.ru.svg" width="100%" alt="Коротко: Программирование встроенных систем; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 52 урока, 15 модулей; Языки: Английский, русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/glance-embedded-systems.ru.svg" width="100%" alt="Коротко: Программирование встроенных систем — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: Программирование встроенных систем.
+
+- Группа: Инженерный стек
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 52 урока, 15 модулей
+- Языки: Английский, русский
+
+</details>
 
 ## Что это и для кого
 
@@ -102,7 +114,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Программирование встроенных систем.
+Карта понятий курса: Программирование встроенных систем.
 
 - RTOS и встраиваемые ОС (общих: 6): Прерывания и обработчики (ISR), Задержка и джиттер, Вытесняющее планирование, Инверсия приоритетов, Микроядро QNX, TRON / T-Kernel.
 - Протоколы связи и телеметрия (общих: 5): CAN и CAN FD, Шина I2C, Задержка и джиттер, MQTT и DDS, UART и SPI.

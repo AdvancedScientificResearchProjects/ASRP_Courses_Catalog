@@ -15,7 +15,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach); Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition, Not medical advice; Size: 40 lessons, 9 modules; Languages: Russian, English"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Extrasensory Perception (author's approach).
+
+- Group: Consciousness and practice
+- Status: On sale, on the school website
+- Frame: Practice and tradition, Not medical advice
+- Size: 40 lessons, 9 modules
+- Languages: Russian, English
+
+</details>
 
 ## What it is and who it is for
 
@@ -83,7 +95,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System').
+Course concept map: Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System').
 
 - Lucid Dreams (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream.
 - Tarot: Semiotics and Hermeneutics (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.

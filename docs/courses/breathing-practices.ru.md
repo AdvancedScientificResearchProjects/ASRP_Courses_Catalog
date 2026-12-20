@@ -14,7 +14,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/breathing-practices)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/glance-breathing-practices.ru.svg" width="100%" alt="Коротко: Дыхательные практики; Группа: Тело и здоровье; Статус: В продаже, на сайте школы; Рамка: Не медицинская рекомендация; Объём: 1 урок, 1 модуль; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/glance-breathing-practices.ru.svg" width="100%" alt="Коротко: Дыхательные практики — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: Дыхательные практики.
+
+- Группа: Тело и здоровье
+- Статус: В продаже, на сайте школы
+- Рамка: Не медицинская рекомендация
+- Объём: 1 урок, 1 модуль
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -75,7 +87,7 @@ Igor Siberia
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Дыхательные практики.
+Карта понятий курса: Дыхательные практики.
 
 - Бодибилдинг для женщин (общих: 1): Тревожные признаки и правила остановки.
 - Экстрасенсорное восприятие (авторский подход) (общих: 1): Дыхательные техники как практика.

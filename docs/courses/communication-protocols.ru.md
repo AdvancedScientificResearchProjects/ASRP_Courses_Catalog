@@ -13,7 +13,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/glance-communication-protocols.ru.svg" width="100%" alt="Коротко: Протоколы связи и телеметрия; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 4 модуля, уроки пока не указаны; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/glance-communication-protocols.ru.svg" width="100%" alt="Коротко: Протоколы связи и телеметрия — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: Протоколы связи и телеметрия.
+
+- Группа: Инженерный стек
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 4 модуля, уроки пока не указаны
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -78,7 +90,7 @@ Valeria Ovseannicova
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Протоколы связи и телеметрия.
+Карта понятий курса: Протоколы связи и телеметрия.
 
 - Программирование встроенных систем (общих: 5): CAN и CAN FD, Шина I2C, Задержка и джиттер, MQTT и DDS, UART и SPI.
 - Робототехника (общих: 2): LoRa и LoRaWAN, Граф ROS 2.

@@ -13,7 +13,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/glance-rtos-embedded-os.ru.svg" width="100%" alt="Коротко: RTOS и встраиваемые ОС; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 4 модуля, уроки пока не указаны; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/glance-rtos-embedded-os.ru.svg" width="100%" alt="Коротко: RTOS и встраиваемые ОС — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: RTOS и встраиваемые ОС.
+
+- Группа: Инженерный стек
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 4 модуля, уроки пока не указаны
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -77,7 +89,7 @@ Valeria Ovseannicova, Denis Banchenko
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: RTOS и встраиваемые операционные системы.
+Карта понятий курса: RTOS и встраиваемые операционные системы.
 
 - Программирование встроенных систем (общих: 6): Прерывания и обработчики (ISR), Задержка и джиттер, Вытесняющее планирование, Инверсия приоритетов, Микроядро QNX, TRON / T-Kernel.
 - Протоколы связи и телеметрия (общих: 1): Задержка и джиттер.

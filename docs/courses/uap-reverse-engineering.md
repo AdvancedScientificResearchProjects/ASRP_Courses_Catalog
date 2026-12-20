@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** **In development, not on sale.**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering; Group: UAP studies; Status: In development, not on sale; Frame: Practice and tradition; Size: 14 lessons, 6 modules, from the course repository; Languages: English, Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: UAP Reverse Engineering.
+
+- Group: UAP studies
+- Status: In development, not on sale
+- Frame: Practice and tradition
+- Size: in development
+- Languages: English, Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -26,9 +38,9 @@ An engineering course in development on unidentified anomalous phenomena. It fir
 
 | Field | Value | Source |
 |---|---|---|
-| Lessons | 14 | course repository |
-| Modules | 6 | course repository |
-| Weeks | 14 | course repository |
+| Lessons | in development | — |
+| Modules | in development | — |
+| Weeks | in development | — |
 | Languages (course materials) | English, Russian | course repository |
 | Level | not stated | — |
 | Certificate | not stated | — |
@@ -61,7 +73,7 @@ Program in development, not published.
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction.
+Course concept map: UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction.
 
 - Extrasensory Perception (author's approach) (2 shared): Blind tests and chance baseline, Evidence ladder.
 - Only in this course: Unidentified anomalous phenomena (UAP), Observation, claim and hypothesis, Chain of custody and provenance, Red team review, Sensor artefacts and parallax, Kinematics and energy budget, Functional decomposition and MBSE, Non-destructive evaluation, microscopy and spectroscopy, Null tests, Electrogravitics and reactionless-drive claims, Reading patents without overclaiming.

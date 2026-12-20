@@ -14,7 +14,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/security-ssh-and-debugging)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/glance-security-ssh-debugging.ru.svg" width="100%" alt="Коротко: Безопасность, SSH и отладка; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 4 модуля, уроки пока не указаны; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/glance-security-ssh-debugging.ru.svg" width="100%" alt="Коротко: Безопасность, SSH и отладка — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: Безопасность, SSH и отладка.
+
+- Группа: Инженерный стек
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 4 модуля, уроки пока не указаны
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -77,7 +89,7 @@ Valeria Ovseannicova
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Безопасность, SSH и отладка.
+Карта понятий курса: Безопасность, SSH и отладка.
 
 - Микроэлектроника и цифровая логика (общих: 1): Логический анализатор.
 - Программирование встроенных систем (общих: 1): Отладка с GDB и OpenOCD.

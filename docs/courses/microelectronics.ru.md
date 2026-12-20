@@ -13,7 +13,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.ru.svg"><img src="../assets/visuals/glance-microelectronics.ru.svg" width="100%" alt="Коротко: Микроэлектроника и цифровая логика; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 4 модуля, уроки пока не указаны; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.ru.svg"><img src="../assets/visuals/glance-microelectronics.ru.svg" width="100%" alt="Коротко: Микроэлектроника и цифровая логика — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: Микроэлектроника и цифровая логика.
+
+- Группа: Инженерный стек
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 4 модуля, уроки пока не указаны
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -75,7 +87,7 @@ Valeria Ovseannicova
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: Основы микроэлектроники и цифровой логики.
+Карта понятий курса: Основы микроэлектроники и цифровой логики.
 
 - Программирование встроенных систем (общих: 1): Шина I2C.
 - Протоколы связи и телеметрия (общих: 1): Шина I2C.

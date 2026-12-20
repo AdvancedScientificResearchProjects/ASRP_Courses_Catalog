@@ -13,7 +13,19 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-ai-agents-mobile.ru.svg"><img src="../assets/visuals/glance-ai-agents.ru.svg" width="100%" alt="Коротко: ИИ-агенты; Группа: Искусственный интеллект; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 26 уроков, 7 модулей; Языки: Русский"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-ai-agents-mobile.ru.svg"><img src="../assets/visuals/glance-ai-agents.ru.svg" width="100%" alt="Коротко: ИИ-агенты — группа, статус, рамка, объём и языки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Коротко: ИИ-агенты.
+
+- Группа: Искусственный интеллект
+- Статус: В продаже, на сайте школы
+- Рамка: Учебный курс
+- Объём: 26 уроков, 7 модулей
+- Языки: Русский
+
+</details>
 
 ## Что это и для кого
 
@@ -76,7 +88,7 @@ Mykhailo Kapustin
 
 <details><summary>Описание рисунка</summary>
 
-КАРТА ПОНЯТИЙ КУРСА: ИИ-агенты — от теории к живым системам.
+Карта понятий курса: ИИ-агенты — от теории к живым системам.
 
 - Протоколы связи и телеметрия (общих: 1): Наблюдаемость: метрики, трассы, логи.
 - Безопасность, SSH и отладка (общих: 1): Реагирование на инциденты и постмортем.

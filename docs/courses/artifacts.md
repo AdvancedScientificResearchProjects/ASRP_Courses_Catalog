@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts; Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition; Size: 1 lesson, 1 module; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Artifacts.
+
+- Group: Consciousness and practice
+- Status: On sale, on the school website
+- Frame: Practice and tradition
+- Size: 1 lesson, 1 module
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -76,7 +88,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use.
+Course concept map: Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use.
 
 - Lucid Dreams (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
 - Tarot: Semiotics and Hermeneutics (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.

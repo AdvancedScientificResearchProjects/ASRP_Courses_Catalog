@@ -62,7 +62,7 @@ L = {
                 "medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog."),
         hero_alt=lambda m, on, dev: (f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups "
                                      f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
-        map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses by group in a course-by-course matrix; a number marks two courses that share concepts "
+        map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses in {len(m['groups'])} groups and the pairs of courses that share concepts "
                            f"({len(m['shared'])} concepts are shared by two or more courses)"),
         passport="**Passport:** `{repo}` · status `{status}` · version `{ver}` · data as of {date} · repository visibility `{vis}` · machine-readable: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
@@ -75,7 +75,7 @@ L = {
              ("ecosystem", "ASRP ecosystem", "README", "eco", "Other public ASRP repositories"),
              ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked")],
         col_course="Course", col_group="Group", col_format="Format", col_status="Status", col_frame="Frame",
-        on_sale="On sale", in_dev="In development, not on sale", details="details",
+        on_sale="On sale", in_dev="In development, not on sale", details="details on the school website",
         frame_label={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
         frames_intro="Every card starts with its frame, right under the course title. The frames are:",
         frames_more=("The card heading is the full course title as the school website publishes it. Where that title or the "
@@ -108,7 +108,8 @@ L = {
         format_h="Format", src="Source", src_site="school website", src_repo="course repository", src_none="—",
         fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages (course materials)",
             "level": "Level", "certificate": "Certificate"},
-        not_stated="not stated", lessons_zero="not listed yet (the site shows 0)",
+        not_stated="not stated", lessons_zero="not listed yet (the site shows 0)", dev_size="in development",
+        glance_alt=lambda s: f"At a glance: {s} — group, status, frame, size and languages",
         plural=lambda n, w: f"{n} {w if n == 1 else w + 's'}",
         yes="yes", no="no",
         authors_h="Authors", authors_note="Names as on the school website, without honorifics.",
@@ -171,8 +172,9 @@ L = {
         hero_alt=lambda m, on, dev: (f"{m['title_ru']}: {ru_n(len(m['courses']), 'курс')} в {len(m['groups'])} "
                                      f"{catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')} ({on} в продаже"
                                      + (f", {dev} в разработке" if dev else "") + ")"),
-        map_alt=lambda m: (f"Карта каталога: {ru_n(len(m['courses']), 'курс')} по группам в матрице «курс × курс»; число отмечает два курса с общими "
-                           f"понятиями ({ru_n(len(m['shared']), 'понятие')} общие для двух и более курсов)"),
+        map_alt=lambda m: (f"Карта каталога: {ru_n(len(m['courses']), 'курс')} в {len(m['groups'])} "
+                           f"{catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')} и пары курсов с общими понятиями "
+                           f"({ru_n(len(m['shared']), 'понятие')} общие для двух и более курсов)"),
         passport="**Паспорт:** `{repo}` · статус `{status}` · версия `{ver}` · данные на {date} · видимость репозитория `{vis}` · машиночитаемо: "
                  "[`metadata.yaml`]({meta}) · [`docs/data/catalog.jsonld`]({ld}) · [`llms.txt`]({llms})",
         nav=[("courses", "Все курсы", "docs/courses/README", "", "Каждый курс: по группам, с форматом и статусом"),
@@ -184,7 +186,7 @@ L = {
              ("ecosystem", "Экосистема ASRP", "README", "eco", "Другие публичные репозитории ASRP"),
              ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются")],
         col_course="Курс", col_group="Группа", col_format="Формат", col_status="Статус", col_frame="Рамка",
-        on_sale="В продаже", in_dev="В разработке, не продаётся", details="подробнее",
+        on_sale="В продаже", in_dev="В разработке, не продаётся", details="подробнее на сайте школы",
         frame_label={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
         frames_intro="Каждая карточка начинается с рамки — сразу под названием курса. Рамки такие:",
         frames_more=("Заголовок карточки — полное название курса так, как его публикует сайт школы. Если это название или "
@@ -216,7 +218,8 @@ L = {
         format_h="Формат", src="Источник", src_site="сайт школы", src_repo="репозиторий курса", src_none="—",
         fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки (материалы курса)",
             "level": "Уровень", "certificate": "Сертификат"},
-        not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)",
+        not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)", dev_size="в разработке",
+        glance_alt=lambda s: f"Коротко: {s} — группа, статус, рамка, объём и языки",
         plural=lambda n, w: ru_n(n, w),
         yes="да", no="нет",
         authors_h="Авторы", authors_note="Имена как на сайте школы, без титулов.",
@@ -347,8 +350,13 @@ def frame_names(c, lang):
     return " · ".join(L[lang]["frame_label"].get(f, f) for f in c["frames"])
 
 
-def fmt_value(k, v, lang):
+SIZE_KEYS = ("lessons", "modules", "weeks")   # size of a course; not shown for a course in development
+
+
+def fmt_value(k, v, lang, status="on-sale"):
     t = L[lang]
+    if status != "on-sale" and k in SIZE_KEYS:
+        return t["dev_size"]     # cautious owner rule: no lesson / module / week counts for a course not on sale
     if v is None:
         return t["not_stated"]
     if k == "lessons" and v == 0:
@@ -365,7 +373,7 @@ def fmt_value(k, v, lang):
 
 def fmt_short(c, lang):
     parts = []
-    f = c["format"]
+    f = c["format"] if c["status"] == "on-sale" else {k: v for k, v in c["format"].items() if k not in SIZE_KEYS}
     if "lessons" in f and f["lessons"][0]:
         parts.append(L[lang]["plural"](f["lessons"][0], "lesson"))
     if "modules" in f and f["modules"][0]:
@@ -534,15 +542,16 @@ def card(m, c, lang, prev, nxt):
     o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}", ""]
     # "at a glance" strip (infographic designer, round 3): group emblem in the group accent, status, frame, size,
     # languages; the same facts are in the lead line, the Status line and the Format table below (no prices)
-    glance_alt = "; ".join(x.rstrip(".") for x in build_visuals.glance_desc(m, c, lang).split("\n")).replace('"', "'")
-    o += p.figure(f"glance-{c['slug']}", glance_alt)
+    # concise alt; the labelled values are in the folded figure description (mobile_pictures, from the SVG <desc>)
+    o += p.figure(f"glance-{c['slug']}", t["glance_alt"](s).replace('"', "'"))
     o += [f"## {t['what_h']}", "", c["summary_" + lang] or "—", ""]
     if c["audience_" + lang]:
         o += [f"**{t['for_whom']}:** {c['audience_' + lang]}", ""]
     if c["format"]:
         o += [f"## {t['format_h']}", "", f"| {t['field']} | {t['value']} | {t['src']} |", "|---|---|---|"]
         for k, (v, sname) in c["format"].items():
-            o.append(f"| {t['fk'][k]} | {esc(fmt_value(k, v, lang))} | {src_label(sname, lang)} |")
+            dev = c["status"] != "on-sale" and k in SIZE_KEYS
+            o.append(f"| {t['fk'][k]} | {esc(fmt_value(k, v, lang, c['status']))} | {t['src_none'] if dev else src_label(sname, lang)} |")
         o.append("")
     if c["authors"]:
         o += [f"## {t['authors_h']}", "", ", ".join(c["authors"]), "",

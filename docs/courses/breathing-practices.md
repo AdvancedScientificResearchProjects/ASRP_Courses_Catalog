@@ -14,7 +14,19 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices; Group: Body and health practice; Status: On sale, on the school website; Frame: Not medical advice; Size: 1 lesson, 1 module; Languages: Russian"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>
+
+<details><summary>Figure description</summary>
+
+At a glance: Breathing Practices.
+
+- Group: Body and health practice
+- Status: On sale, on the school website
+- Frame: Not medical advice
+- Size: 1 lesson, 1 module
+- Languages: Russian
+
+</details>
 
 ## What it is and who it is for
 
@@ -75,7 +87,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-COURSE CONCEPT MAP: Breathing Practices.
+Course concept map: Breathing Practices.
 
 - Bodybuilding for Women (1 shared): Red flags and stop rules.
 - Extrasensory Perception (author's approach) (1 shared): Breathing techniques as practice.
