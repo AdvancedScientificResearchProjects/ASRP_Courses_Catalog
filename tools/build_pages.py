@@ -499,12 +499,25 @@ def index_page(m, lang):
 
 
 # ------------------------------------------------------------------ card
+LONG_TITLE = 80   # characters; above it the H1 is a paragraph on GitHub (3-8 lines), so a short display name leads it
+
+
+def kicker(p, c, lang, s):
+    """Title block lead above the H1 (typographer, round 3): group link and status in small type; when the full site
+    title is long, the short display name in bold first, so the card reads at a glance while the H1 stays the title."""
+    t = p.t
+    grp = p.link("docs/courses/README", esc(c["group_obj"][lang]), group_anchor(c["group_obj"]))
+    status = t["on_sale"] if c["status"] == "on-sale" else t["in_dev"]
+    lead = f"**{esc(s)}** · " if len(c["title_" + lang]) > LONG_TITLE and s != c["title_" + lang] else ""
+    return f"{lead}<sub>{t['group']}: {grp} · {status}</sub>\n"
+
+
 def card(m, c, lang, prev, nxt):
     p = Page(m, f"docs/courses/{c['slug']}", lang)
     t = p.t
     s = short(c, lang)
     o = [p.switch(), "", f"{p.link('README', t['crumbs_root'])} › {p.link('docs/courses/README', t['courses'])} › **{esc(s)}**", "",
-         f"# {c['title_' + lang]}", "", GEN, ""]
+         kicker(p, c, lang, s), f"# {c['title_' + lang]}", "", GEN, ""]
     # frame block right under the title
     q = [frame_line(m, f, lang) for f in c["frames"]]
     if c["caveat_" + lang]:
@@ -518,7 +531,7 @@ def card(m, c, lang, prev, nxt):
     o += ["> " + "<br>\n> ".join(q), ""]
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
-    o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}  ", f"**{t['group']}:** {p.link('docs/courses/README', esc(c['group_obj'][lang]), group_anchor(c['group_obj']))}", ""]
+    o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}", ""]
     o += [f"## {t['what_h']}", "", c["summary_" + lang] or "—", ""]
     if c["audience_" + lang]:
         o += [f"**{t['for_whom']}:** {c['audience_' + lang]}", ""]

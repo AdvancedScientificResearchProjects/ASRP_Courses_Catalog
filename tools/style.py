@@ -197,10 +197,15 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
                 k -= 1
             lines.append(cur[:k] + "-")
             cur = cur[k:]
-        while text_w(cur, size, bold, mono) > maxw:  # very long mono token (repo name): break by char
+        while text_w(cur, size, bold, mono) > maxw:  # very long mono token (a path): break after a separator
             k = len(cur)
             while k > 1 and text_w(cur[:k], size, bold, mono) > maxw:
                 k -= 1
+            for sep in "/._-":   # typographer, round 3: never split a file name mid-word ("engineerin|g.yaml")
+                j = cur.rfind(sep, 0, k)
+                if j >= 3:
+                    k = j + 1
+                    break
             lines.append(cur[:k])
             cur = cur[k:]
     if cur:
