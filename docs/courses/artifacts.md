@@ -73,12 +73,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use.
+Course concept map: Artifacts.
 
-- Lucid Dreams (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
-- Tarot: Semiotics and Hermeneutics (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.
-- Extrasensory Perception (author's approach) (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
 - Only in this course: Artifact as a system, Protocol of use, Amulet and talisman (tradition), Provenance and observation journal, Bill of materials, Wearables, sensors and feedback, Embodied interaction, Placebo and nocebo, Cultural function of objects.
+- Shared with related courses: Lucid Dreams (2), Tarot: Semiotics and Hermeneutics (2), Extrasensory Perception (author's approach) (2). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

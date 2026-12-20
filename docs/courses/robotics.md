@@ -74,9 +74,8 @@ The school website and the course repository do not state learning outcomes; thi
 
 Course concept map: Robotics.
 
-- Communication Protocols and Telemetry (2 shared): LoRa and LoRaWAN, ROS 2 graph.
-- Programming of Embedded Systems (1 shared): Safety case and hazard traceability.
 - Only in this course: Robot as a system, Safety envelope and operating modes, Frames, transforms, forward and inverse kinematics, PID control, Actuator limits, IMU, encoders, camera, LiDAR, Sensor calibration, Gazebo, MoveIt and the simulation-to-hardware gap, SLAM, Navigation2, Field-test protocol.
+- Shared with related courses: Communication Protocols and Telemetry (2), Programming of Embedded Systems (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

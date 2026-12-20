@@ -73,10 +73,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Bodybuilding for Women: A Comprehensive Approach.
+Course concept map: Bodybuilding for Women.
 
-- Breathing Practices (1 shared): Red flags and stop rules.
 - Only in this course: Biomechanics and technique, Hypertrophy: mechanical tension and metabolic stress, Volume and intensity, Progressive overload, Training frequency and splits, Recovery, Protein intake, Mind-muscle connection, Individualisation.
+- Shared with related courses: Breathing Practices (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

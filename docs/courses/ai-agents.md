@@ -74,11 +74,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: AI Agents — From Theory to Living Systems.
+Course concept map: AI Agents.
 
-- Communication Protocols and Telemetry (1 shared): Observability: metrics, traces, logs.
-- Security, SSH and Debugging (1 shared): Incident response and postmortem.
 - Only in this course: Agent loop: goal, state, action, observation, Planning and reasoning traces, Tool calling, schemas and permissions, Retrieval and grounding (RAG), Agent memory types, Multi-agent roles, handoffs and supervisors, Benchmarks and regression suites, Sandboxing, policies and approvals, Human in the loop.
+- Shared with related courses: Communication Protocols and Telemetry (1), Security, SSH and Debugging (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

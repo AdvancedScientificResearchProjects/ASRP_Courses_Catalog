@@ -287,7 +287,7 @@ def _orphan(lines: list[str]) -> bool:
 # Short function words never end a line (typographer r5): each is bound to the next word, as with a no-break space,
 # so a line never closes on "и", "в", "Не", "of", "the"... Matched case-insensitively ("В начале", "The ...").
 BIND_NEXT = frozenset("и в во на не с со к ко о об у по за из от до а но для при без "
-                      "a an the of to in on and or for by not".split())
+                      "a an the of to in on and or for by not with from at as".split())   # r6: + with, from, at, as
 # A bare number is bound to the next word too ("в 6 группах", not "в 6 / группах").
 # A middle-dot separator stays with the word before it: a line may end in "метод ·", never start with "· Не".
 BIND_PREV = frozenset({"·", "—", "–"})
@@ -616,7 +616,7 @@ def group_badge(cv: Canvas, x: float, y: float, group_id: str, label: str) -> fl
 def chips(cv: Canvas, x0: float, y: float, items: list[tuple], maxx: float | None = None) -> float:
     """Flow (label, colour, mark) chips onto lines; returns the y below the last line.
 
-    A label wider than the whole line is never cut: it becomes a full-width pill of balanced lines, each centred."""
+    A label wider than the whole line is never cut: it becomes a full-width pill of balanced lines, left-aligned."""
     maxx = maxx or cv.w - cv.pad
     size, ch, gy, lh = cv.S["chip"], CHIP["h"], CHIP["gap_y"], cv.S["chip"] + LEADING["snug"]
     x, row_h = x0, ch
@@ -630,9 +630,9 @@ def chips(cv: Canvas, x0: float, y: float, items: list[tuple], maxx: float | Non
             h = ch + (len(lines) - 1) * lh
             wl = max(box_w(ln, size, True, CHIP["pad"]) for ln in lines)
             cv.add(_pill(x, y, wl, h, colour))
-            for k, ln in enumerate(lines):
-                cv.text(x + wl / 2, text_y(y, ch, size) + k * lh, ln, size, weight=WEIGHT["bold"], fill=colour,
-                        anchor="middle", maxw=wl - 2 * CHIP["pad_min"], pin=True)
+            for k, ln in enumerate(lines):   # left-aligned, as the desktop concept boxes (visual review r5)
+                cv.text(x + CHIP["pad"], text_y(y, ch, size) + k * lh, ln, size, weight=WEIGHT["bold"], fill=colour,
+                        maxw=wl - 2 * CHIP["pad"] + 0.5, pin=True)
             y, row_h = y + h + gy, ch
             continue
         if x > x0 and x + wc > maxx:

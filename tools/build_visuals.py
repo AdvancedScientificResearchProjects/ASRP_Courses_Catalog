@@ -81,6 +81,9 @@ T = {
         also="Also in other catalog courses",
         caveat={"esoteric": "Practice and tradition, not a scientifically confirmed method", "health": "Not medical advice"},
         via="via", no_rel="No related course is recorded for this course.",
+        src_ref=lambda n: f"Also drawn: {n} public sources on the topic; the card lists them, with links, under “What it is built on”.",
+        sh_ref=lambda xs: (f"Shared with related courses: {xs}. The shared concepts are named, by course, under "
+                           "“Related courses” in the card."),
         no_sh="No concept of this course appears in another course of the catalog.",
         drawn="Each course is a dot (filled cyan: on sale on the school website; dashed grey ring: in development, not on sale), "
               "grouped by course group; lines join courses that share concepts",
@@ -112,6 +115,9 @@ T = {
         also="Есть и в других курсах каталога",
         caveat={"esoteric": "Практика и традиция, не научно подтверждённый метод", "health": "Не медицинская рекомендация"},
         via="через", no_rel="Связанные курсы для этого курса не записаны.",
+        src_ref=lambda n: f"Также на рисунке — публичные источники по теме ({n}); карточка перечисляет их со ссылками в разделе «На чём построен».",
+        sh_ref=lambda xs: (f"Общие со связанными курсами: {xs}. Общие понятия по курсам названы в разделе "
+                           "«Связанные курсы» карточки."),
         no_sh="Ни одно понятие этого курса не встречается в других курсах каталога.",
         drawn="Каждый курс — точка (залитая голубая: в продаже на сайте школы; пунктирное серое кольцо: в разработке, "
               "не продаётся), сгруппированы по группам курсов; линии соединяют курсы с общими понятиями",
@@ -532,14 +538,19 @@ def lanes(m, c, lang):
 def course_desc(m, c, lang):
     t = T[lang]
     shared, own = split_concepts(m, c)
-    title = c["title_" + lang]
+    title = short(c, lang)     # the full site title is the card's H1 just above: the short name here
     head = f"{t['cm_name']}: {title}" + ("" if title.rstrip().endswith((".", "!", "?", "…")) else ".")   # no "data.."
     if not shared and not c["related"]:
         return lines(head + f" {t['cm_s_none']}", f"{t['key_h']}: " + ", ".join(k[lang] for k in own) + ".",
-                     *[f"{t['src_h']} ({t['kinds'].get(x.get('kind'), x.get('kind'))}): {source_line(x, lang)}" for x in c["sources"]])
-    rows = [f"{short(rc, lang) if rc else t['also']} ({t['n_sh'](len(v))}): " + ", ".join(v) + "." for rc, v in lanes(m, c, lang)]
-    return lines(head, *rows, f"{t['own_h']}: " + (", ".join(k[lang] for k in own) or "—") + ".",
-                 "" if c["related"] else t["no_rel"])
+                     t["src_ref"](len(c["sources"])) if c["sources"] else "")   # the card lists them, with links
+    # Each fact once (visual review r5): the card's "Related courses" section already names the shared concepts of
+    # every related course, so the description gives only the counts per course and lists the concepts no other
+    # text on the card names: those only in this course (and any shared with a course that is not related).
+    ls = lanes(m, c, lang)
+    rel = ", ".join(f"{short(rc, lang)} ({len(v)})" for rc, v in ls if rc is not None)
+    rows = [f"{t['also']} ({t['n_sh'](len(v))}): " + ", ".join(v) + "." for rc, v in ls if rc is None]
+    return lines(head, f"{t['own_h']}: " + (", ".join(k[lang] for k in own) or "—") + ".",
+                 t["sh_ref"](rel) if rel else "", *rows, "" if c["related"] else t["no_rel"])
 
 
 def box(cv, x, y, bw, label, colour, filled) -> float:

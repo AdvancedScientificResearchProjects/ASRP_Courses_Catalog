@@ -211,6 +211,17 @@ DEFAULT_FRAMES = {
 }
 
 
+# The card states a course's status once, on its Status line (and in the "at a glance" strip). A caveat that opens
+# with the same words would say it a third time (visual review r5): the leading status sentence is dropped here,
+# so every consumer (card, llms.txt, JSON-LD) gets the caveat without it.
+_STATUS_LEAD = re.compile(r"^\s*(In development, not on sale|В разработке, не продаётся)\.\s*")
+
+
+def _caveat(raw, lang: str, status: str) -> str:
+    s = flat(raw.get("caveat_" + lang))
+    return _STATUS_LEAD.sub("", s) if status != "on-sale" else s
+
+
 def _strip_title(name: str) -> str:
     """Owner decision 3: author names as on the site, without the honorific 'Lord'."""
     return re.sub(r"^(Lord|Лорд)\s+", "", str(name).strip())
@@ -327,7 +338,7 @@ def course(raw: dict, slug: str, W: list) -> dict:
         "url_en": url_en, "url_ru": url_ru,
         "title_en": flat(t_en), "title_ru": flat(t_ru),
         "short_en": flat(_g(raw, "short_en", default="")), "short_ru": flat(_g(raw, "short_ru", default="")),
-        "caveat_en": flat(raw.get("caveat_en")), "caveat_ru": flat(raw.get("caveat_ru")),
+        "caveat_en": _caveat(raw, "en", status), "caveat_ru": _caveat(raw, "ru", status),
         "summary_en": flat(raw.get("summary_en")), "summary_ru": flat(raw.get("summary_ru")),
         "audience_en": flat(raw.get("audience_en")), "audience_ru": flat(raw.get("audience_ru")),
         "authors": [a for a in authors if a],

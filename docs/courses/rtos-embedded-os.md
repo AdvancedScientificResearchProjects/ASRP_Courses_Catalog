@@ -72,11 +72,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: RTOS and Embedded Operating Systems.
+Course concept map: RTOS and Embedded OS.
 
-- Programming of Embedded Systems (6 shared): Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel.
-- Communication Protocols and Telemetry (1 shared): Latency and jitter.
 - Only in this course: Hard and soft real time, Deadline and period, Context switch, Tickless mode, Mutexes, semaphores and queues, Priority inheritance, Deadlock, Static allocation and stacks.
+- Shared with related courses: Programming of Embedded Systems (6), Communication Protocols and Telemetry (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

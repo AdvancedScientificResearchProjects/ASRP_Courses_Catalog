@@ -73,16 +73,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Foundations of Finsler Geometry and Its Applications in Physics. Key concepts of the course. None of them appears in another course of the catalog.
+Course concept map: Finsler Geometry and Physics. Key concepts of the course. None of them appears in another course of the catalog.
 
 - Key concepts: Minkowski norm, Finsler metric, Fundamental tensor, Geodesics, Spray and exponential map, Length, energy and the Euler–Lagrange equations, Chern connection, Cartan tensor, Flag and Ricci curvature, Berwald and Landsberg spaces, Randers metric, Zermelo navigation.
-- Sources on the topic; listing them does not confirm the course's claims (paper): Chern, S.-S. (1996). Finsler geometry is just Riemannian geometry without the quadratic restriction. Notices of the AMS 43(9).
-- Sources on the topic; listing them does not confirm the course's claims (book): Bao, D., Chern, S.-S., Shen, Z. (2000). An Introduction to Riemann-Finsler Geometry.
-- Sources on the topic; listing them does not confirm the course's claims (book): Shen, Z. (2001). Lectures on Finsler Geometry.
-- Sources on the topic; listing them does not confirm the course's claims (book): Chern, S.-S., Shen, Z. (2005). Riemann-Finsler Geometry.
-- Sources on the topic; listing them does not confirm the course's claims (book): Antonelli, P. L., Ingarden, R. S., Matsumoto, M. (1993). The Theory of Sprays and Finsler Spaces with Applications in Physics and Biology.
-- Sources on the topic; listing them does not confirm the course's claims (paper): Randers, G. (1941). On an asymmetrical metric in the four-space of general relativity. Physical Review 59.
-- Sources on the topic; listing them does not confirm the course's claims (paper): Bao, D., Robles, C., Shen, Z. (2004). Zermelo navigation on Riemannian manifolds. Journal of Differential Geometry 66.
+- Also drawn: 7 public sources on the topic; the card lists them, with links, under “What it is built on”.
 
 </details>
 

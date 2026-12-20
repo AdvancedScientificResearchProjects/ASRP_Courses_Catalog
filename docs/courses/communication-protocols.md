@@ -74,13 +74,8 @@ The school website and the course repository do not state learning outcomes; thi
 
 Course concept map: Communication Protocols and Telemetry.
 
-- Programming of Embedded Systems (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.
-- Robotics (2 shared): LoRa and LoRaWAN, ROS 2 graph.
-- Microelectronics and Digital Logic (1 shared): I2C bus.
-- RTOS and Embedded OS (1 shared): Latency and jitter.
-- Security, SSH and Debugging (1 shared): Secure channels and authentication.
-- AI Agents (1 shared): Observability: metrics, traces, logs.
 - Only in this course: Layers, frames and state machines, RS-485, MQTT QoS and retained messages, CoAP and CBOR, OPC UA, Telemetry schema, timestamps and units.
+- Shared with related courses: Programming of Embedded Systems (5), Robotics (2), Microelectronics and Digital Logic (1), RTOS and Embedded OS (1), Security, SSH and Debugging (1), AI Agents (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

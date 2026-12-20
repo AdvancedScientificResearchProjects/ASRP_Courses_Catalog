@@ -74,12 +74,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes.
+Course concept map: Tarot: Semiotics and Hermeneutics.
 
-- Extrasensory Perception (author's approach) (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.
-- Artifacts (2 shared): Author's model of the school, Semiotics: sign, index, icon, symbol.
-- Lucid Dreams (1 shared): Author's model of the school.
 - Only in this course: Archetype as a model, Hermeneutics, Projection and reflective inquiry, Spread as a question protocol, Thesis, counter-thesis, check, Confirmation bias, Practice journal, Elements and time (school teaching).
+- Shared with related courses: Extrasensory Perception (author's approach) (3), Artifacts (2), Lucid Dreams (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

@@ -168,7 +168,7 @@ def sq(x, y, s, colour, filled, rx=2.5) -> str:
             f'fill="{BG}" stroke="{colour}" stroke-width="1.5" stroke-dasharray="3 2"/>')
 
 
-def hub_mark(cv: Canvas, h, cx, cy, r=11.0):
+def hub_mark(cv: Canvas, h, cx, cy, r=11.0, label=None):
     """Numbered research mark: circle = study, rounded square = publication; filled = public, dashed = not yet."""
     if h["public"]:
         c, fill, num = HUB_PUB, HUB_PUB, BG
@@ -181,7 +181,7 @@ def hub_mark(cv: Canvas, h, cx, cy, r=11.0):
     else:
         cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r - (0 if h["public"] else 0.8):.1f}" fill="{fill}"{st}/>')
     size = cv.S["label"]
-    cv.text(cx, cy + size * 0.36, str(h["n"]), size, weight=700, fill=num, anchor="middle")
+    cv.text(cx, cy + size * 0.36, str(h["n"]) if label is None else label, size, weight=700, fill=num, anchor="middle")
 
 
 def units(cv: Canvas, x, cy, n, s, gap, colour, filled, maxw, count=True) -> None:
@@ -199,6 +199,9 @@ def units(cv: Canvas, x, cy, n, s, gap, colour, filled, maxw, count=True) -> Non
                 fill=INK)
 
 
+LEG_R = 9.5     # legend research mark: the phone table's numbered mark, so the key shows the very shape it explains
+
+
 def legend_mark(cv: Canvas, kind, mx, my, size) -> None:
     if kind in ("on-sale", "in-development"):
         cv.add(status_dot(kind, mx, my, 5))
@@ -208,13 +211,11 @@ def legend_mark(cv: Canvas, kind, mx, my, size) -> None:
         cv.add(sq(mx - 6, my - 6, 12, MEM, False))
     elif kind == "text":
         cv.add(sq(mx - 5, my - 5, 10, TEXT, True))
-    elif kind == "pub":
-        cv.add(f'<rect x="{mx - 7:.1f}" y="{my - 7:.1f}" width="14" height="14" rx="3.5" fill="{HUB_PUB}"/>')
-    elif kind == "study":
-        cv.add(f'<circle cx="{mx:.1f}" cy="{my:.1f}" r="7" fill="{HUB_PUB}"/>')
     else:
-        cv.add(f'<circle cx="{mx:.1f}" cy="{my:.1f}" r="6.2" fill="{BG}" stroke="{HUB_PRIV}" '
-               f'stroke-width="1.6" stroke-dasharray="3 2.4"/>')
+        # research items: the numbered mark of the table itself, with "#" for the number (visual review r5: a plain
+        # filled cyan circle for "hub study, public" matched the "on sale" dot; style.ROLE gives both cyan, so the
+        # shape tells them apart: small dot with halo = on sale, large numbered disc = hub study)
+        hub_mark(cv, {"public": kind != "priv", "kind": "pub" if kind == "pub" else "study"}, mx, my, LEG_R, "#")
 
 
 def legend(cv: Canvas, lang, y, maxx) -> float:
@@ -227,13 +228,13 @@ def legend(cv: Canvas, lang, y, maxx) -> float:
     x0 = x = cv.pad
     if cv.phone:
         marks = list(zip([k for k, _ in marks], t["ph_leg"]))
-        lh, gap = size + 9, 16
+        lh, gap = size + 12, 16      # 26: two numbered discs (19 u) one row apart keep a 7 u gap
         for kind, label in marks:
-            wc = 20 + text_w_wide(label, size)
+            wc = 24 + text_w_wide(label, size)
             if x > x0 and x + wc > maxx:
                 x, y = x0, y + lh
-            legend_mark(cv, kind, x + 7, y + lh / 2 - 2, size)
-            cv.text(x + 20, y + lh / 2 - 2 + size * 0.36, label, size, fill=INK)
+            legend_mark(cv, kind, x + LEG_R, y + lh / 2 - 2, size)
+            cv.text(x + 24, y + lh / 2 - 2 + size * 0.36, label, size, fill=INK)
             x += wc + gap
         return y + lh
     row_h, slot, pad = CHIP["h"], CHIP["mark_slot"], CHIP["pad"]
@@ -324,15 +325,20 @@ def table(cv: Canvas, m, items, lang, y) -> float:
 
 
 # ------------------------------------------------------------------ phone blocks
+PH_COLS = (0.21, 0.29, 0.25, 0.25)  # share of the phone width: memory, research (up to 3 discs), school, press
+PH_GAP = 12                         # units between two course blocks (visual review r5: >= 12; was 3)
+PH_MARK_GAP = 14                    # at least this much between the last research disc and the school mark
 def phone_rows(cv: Canvas, m, items, lang, y) -> float:
     """Phone: column heads once on top (typographer r4: they were repeated per group), then per course a compact block:
-    name, and under it one line of marks in four equal columns."""
+    name, and under it one line of marks in four columns. Visual review r5: the research column is wider than the
+    others (it holds up to three numbered discs, which nearly touched the school mark at equal columns), and the
+    course blocks are PH_GAP apart (they were 3 u and read as touching)."""
     t, S = T[lang], cv.S
     x0, maxw = cv.pad, cv.w - 2 * cv.pad
-    cw = maxw / 4                   # four equal columns under each course name
+    cx = [x0 + sum(PH_COLS[:i]) * maxw for i in range(4)]     # column starts: memory, research, school, press
     nlh = S["body"] + 4
     for i, h in enumerate(t["ph_cols"]):
-        cv.text(x0 + i * cw, y + S["small"], h, S["small"], weight=700, fill=MUTED, maxw=cw - 4)
+        cv.text(cx[i], y + S["small"], h, S["small"], weight=700, fill=MUTED, maxw=PH_COLS[i] * maxw - 4)
     y += S["small"] + 8
     cv.add(f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + maxw}" y2="{y:.1f}" stroke="{BORDER}"/>')
     for g in m["groups"]:
@@ -358,16 +364,18 @@ def phone_rows(cv: Canvas, m, items, lang, y) -> float:
             hs = items_of(c, items)
             if hs:      # 4 units between neighbouring marks (5 u gap; they touched at 21)
                 for i, h in enumerate(hs):
-                    hub_mark(cv, h, x0 + cw + 9 + i * 24, cy, 9.5)
+                    hub_mark(cv, h, cx[1] + 9.5 + i * 24, cy, 9.5)
+                if cx[1] + 19 + (len(hs) - 1) * 24 + PH_MARK_GAP > cx[2]:
+                    raise SystemExit(f"knowledge map phone: {len(hs)} research marks crowd the school column")
             else:
-                cv.text(x0 + cw, cy + S["label"] * 0.36, "—", S["label"], fill=MUTED)
+                cv.text(cx[1], cy + S["label"] * 0.36, "—", S["label"], fill=MUTED)
             for k, n in ((2, len(c["school_texts"])), (3, len(c["press_texts"]))):
                 if n:
-                    cv.add(sq(x0 + k * cw, cy - 5, 10, TEXT, True))
-                    cv.text(x0 + k * cw + 16, cy + S["label"] * 0.36, str(n), S["label"], weight=700, fill=INK)
+                    cv.add(sq(cx[k], cy - 5, 10, TEXT, True))
+                    cv.text(cx[k] + 16, cy + S["label"] * 0.36, str(n), S["label"], weight=700, fill=INK)
                 else:
-                    cv.text(x0 + k * cw, cy + S["label"] * 0.36, "—", S["label"], fill=MUTED)
-            y += bh + 3
+                    cv.text(cx[k], cy + S["label"] * 0.36, "—", S["label"], fill=MUTED)
+            y += bh + PH_GAP
     return y
 
 

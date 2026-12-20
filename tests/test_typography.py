@@ -77,7 +77,27 @@ def test_phone_knowledge_map_height(built_root):
     for lang in ("en", "ru"):
         svg = (built_root / "docs" / "assets" / "knowledge-map" / f"knowledge-map-mobile.{lang}.svg").read_text("utf-8")
         h = int(re.search(r'viewBox="0 0 340 (\d+)"', svg).group(1))
-        assert h * 390 / 340 <= 2250, (lang, h)     # about 2200 px at a 390 px phone width
+        # about 2300-2400 px at a 390 px phone width (r6: +12 u between the 15 course blocks, review r5)
+        assert h * 390 / 340 <= 2450, (lang, h)
+
+
+def test_phone_knowledge_map_course_blocks_are_apart(built_root):
+    """Visual review r5: the phone course blocks were 3 u apart and read as touching; now >= 12 u."""
+    for lang in ("en", "ru"):
+        svg = (built_root / "docs" / "assets" / "knowledge-map" / f"knowledge-map-mobile.{lang}.svg").read_text("utf-8")
+        blocks = sorted((float(y), float(y) + float(h)) for y, h in re.findall(
+            r'<rect x="[\d.]+" y="([\d.]+)" width="[\d.]+" height="([\d.]+)" rx="8" fill="%s"' % style.SURFACE["panel"], svg))
+        assert len(blocks) == len(catalog.load(built_root)["courses"]), (lang, len(blocks))
+        gaps = [b[0] - a[1] for a, b in zip(blocks, blocks[1:])]
+        assert min(gaps) >= 12 - 0.05, (lang, min(gaps))
+
+
+def test_knowledge_map_legend_study_mark_differs_from_on_sale_dot(built_root):
+    """Visual review r5: "hub study, public" and "on sale" were the same filled cyan circle; the study now shows the
+    numbered disc of the table ("#"), the on-sale course the small dot with its halo."""
+    for name in ("knowledge-map", "knowledge-map-mobile"):
+        svg = (built_root / "docs" / "assets" / "knowledge-map" / f"{name}.en.svg").read_text("utf-8")
+        assert svg.count('font-weight="700" fill="%s" text-anchor="middle">#</text>' % style.SURFACE["canvas"]) == 2, name
 
 
 def test_school_name_spelled_as_the_school_does(built_root):
@@ -91,7 +111,7 @@ def test_school_name_spelled_as_the_school_does(built_root):
 # ------------------------------------------------------------------ r5: short function words never end a line
 HANG_RU = {"и", "в", "во", "на", "не", "Не", "с", "со", "к", "ко", "о", "об", "у", "по", "за", "из", "от", "до", "а", "но",
            "для", "при", "без"}
-HANG_EN = {"a", "an", "the", "of", "to", "in", "on", "and", "or", "for", "by", "not"}
+HANG_EN = {"a", "an", "the", "of", "to", "in", "on", "and", "or", "for", "by", "not", "with", "from", "at", "as"}
 _TEXT_EL = re.compile(r'<(text|tspan)\b([^>]*)>([^<]*)</\1>')
 
 

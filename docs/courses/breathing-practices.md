@@ -75,9 +75,8 @@ The school website and the course repository do not state learning outcomes; thi
 
 Course concept map: Breathing Practices.
 
-- Bodybuilding for Women (1 shared): Red flags and stop rules.
-- Extrasensory Perception (author's approach) (1 shared): Breathing techniques as practice.
 - Only in this course: Breathing physiology: CO2 and O2, Autonomic nervous system, Baseline and practice journal, Hyperventilation and breath holds, Nasal and diaphragmatic breathing, Slow and paced breathing, Heart-rate variability (HRV), Resonance breathing, Biofeedback.
+- Shared with related courses: Bodybuilding for Women (1), Extrasensory Perception (author's approach) (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

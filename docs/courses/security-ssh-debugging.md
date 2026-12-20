@@ -75,11 +75,8 @@ The school website and the course repository do not state learning outcomes; thi
 
 Course concept map: Security, SSH and Debugging.
 
-- Microelectronics and Digital Logic (1 shared): Logic analyzer.
-- Programming of Embedded Systems (1 shared): Debugging with GDB and OpenOCD.
-- Communication Protocols and Telemetry (1 shared): Secure channels and authentication.
-- AI Agents (1 shared): Incident response and postmortem.
 - Only in this course: Threat model and assets, SSH keys, agents and known\_hosts, Hardening, Bastion and jump hosts, Port forwarding, Core dumps and symbols, strace, journalctl and logs, Secrets and secure storage, Signed OTA updates and rollback.
+- Shared with related courses: Microelectronics and Digital Logic (1), Programming of Embedded Systems (1), Communication Protocols and Telemetry (1), AI Agents (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

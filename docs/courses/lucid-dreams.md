@@ -77,12 +77,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data.
+Course concept map: Lucid Dreams.
 
-- Extrasensory Perception (author's approach) (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state.
-- Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
-- Tarot: Semiotics and Hermeneutics (1 shared): Author's model of the school.
 - Only in this course: REM sleep, Dream diary and recall, Reality testing, MILD technique, Wake back to bed (WBTB), Hypnagogia, Dream stabilisation, Oneirology and oneirohermeneutics.
+- Shared with related courses: Extrasensory Perception (author's approach) (4), Artifacts (2), Tarot: Semiotics and Hermeneutics (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

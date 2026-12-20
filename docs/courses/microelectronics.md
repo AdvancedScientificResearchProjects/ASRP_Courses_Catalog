@@ -72,12 +72,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Fundamentals of Microelectronics and Digital Logic.
+Course concept map: Microelectronics and Digital Logic.
 
-- Programming of Embedded Systems (1 shared): I2C bus.
-- Communication Protocols and Telemetry (1 shared): I2C bus.
-- Security, SSH and Debugging (1 shared): Logic analyzer.
 - Only in this course: CMOS, Logic gates and NAND, SR latch, Signal levels and thresholds, Pull-up and open-drain outputs, NE555 timer, Decoupling, Electrostatic discharge (ESD), Breadboard prototyping, Hypothesis, measure, record debugging.
+- Shared with related courses: Programming of Embedded Systems (1), Communication Protocols and Telemetry (1), Security, SSH and Debugging (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

@@ -94,12 +94,8 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 Course concept map: Programming of Embedded Systems.
 
-- RTOS and Embedded OS (6 shared): Interrupts and ISRs, Latency and jitter, Preemptive scheduling, Priority inversion, QNX microkernel, TRON / T-Kernel.
-- Communication Protocols and Telemetry (5 shared): CAN and CAN FD, I2C bus, Latency and jitter, MQTT and DDS, UART and SPI.
-- Microelectronics and Digital Logic (1 shared): I2C bus.
-- Robotics (1 shared): Safety case and hazard traceability.
-- Security, SSH and Debugging (1 shared): Debugging with GDB and OpenOCD.
 - Only in this course: Memory map and linker script, volatile and memory ordering, DMA, Worst-case execution time (WCET), Embedded Linux PREEMPT\_RT, Hardware-in-the-loop and fault injection, DRAKON visual language.
+- Shared with related courses: RTOS and Embedded OS (6), Communication Protocols and Telemetry (5), Microelectronics and Digital Logic (1), Robotics (1), Security, SSH and Debugging (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 

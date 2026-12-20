@@ -645,7 +645,9 @@ def card(m, c, lang, prev, nxt):
         for f in ks:
             o.append(f"| {esc(f[lang])} | {t['levels'][f['level']]} | {t['record'].get(f['status'], esc(f['status']))} |")
         o.append("")
-    o += [f"## {t['where_h']}", "", (f"**[{t['buy']}]({url})**" if (c["status"] == "on-sale" and url) else f"**{t['not_sale']}**"), ""]
+    # a course not on sale has no school page: no section (its status is stated once, on the Status line; review r5)
+    if c["status"] == "on-sale" and url:
+        o += [f"## {t['where_h']}", "", f"**[{t['buy']}]({url})**", ""]
     prov = c["provenance"] or {}
     rows = []
     if prov.get("site") and c["status"] == "on-sale":

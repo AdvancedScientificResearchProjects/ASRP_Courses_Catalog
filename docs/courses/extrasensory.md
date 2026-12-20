@@ -77,14 +77,10 @@ The school website and the course repository do not state learning outcomes; thi
 
 <details><summary>Figure description</summary>
 
-Course concept map: Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System').
+Course concept map: Extrasensory Perception (author's approach).
 
-- Lucid Dreams (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state.
-- Tarot: Semiotics and Hermeneutics (3 shared): Author's model of the school, Evidence ladder, Major and Minor Arcana.
-- Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.
-- UAP Reverse Engineering (2 shared): Blind tests and chance baseline, Evidence ladder.
-- Breathing Practices (1 shared): Breathing techniques as practice.
 - Only in this course: Castes and evolution of consciousness (school teaching), Chakras and subtle bodies (tradition), Extrasensory perception claims: telepathy, remote viewing, presentiment, Tree of Sefirot (tradition), Elementals and egregors (tradition), Nadi channels and kundalini (tradition), The '10% of the brain' myth.
+- Shared with related courses: Lucid Dreams (4), Tarot: Semiotics and Hermeneutics (3), Artifacts (2), UAP Reverse Engineering (2), Breathing Practices (1). The shared concepts are named, by course, under “Related courses” in the card.
 
 </details>
 
