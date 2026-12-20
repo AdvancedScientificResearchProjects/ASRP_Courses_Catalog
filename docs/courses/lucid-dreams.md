@@ -15,6 +15,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams; Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition, Not medical advice; Size: 56 lessons, 10 modules; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the school's concepts of the cocoon and the assembly point, modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and notes on integrating the practice with attention to safety.

@@ -13,6 +13,8 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/glance-communication-protocols.ru.svg" width="100%" alt="Коротко: Протоколы связи и телеметрия; Группа: Инженерный стек; Статус: В продаже, на сайте школы; Рамка: Учебный курс; Объём: 4 модуля, уроки пока не указаны; Языки: Русский"></picture>
+
 ## Что это и для кого
 
 Курс о том, как встроенные и робототехнические устройства надёжно обмениваются данными: мышление уровнями протоколов, шины плат и полевые шины (UART, I2C, SPI, CAN), IoT-обмен на MQTT и CoAP, обмен данными в робототехнике и промышленности (DDS, OPC UA), телеметрия и наблюдаемость. В программе сайта названы LoRa, CAN, Bluetooth и инфракрасная связь.

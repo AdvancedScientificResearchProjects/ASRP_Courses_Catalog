@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices: threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised systems.

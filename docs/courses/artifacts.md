@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts; Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition; Size: 1 lesson, 1 module; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on amulets, talismans and 'magical machines' as cultural and technical objects. The course repository covers the artifact as a system with a user, context and protocol of use; materials, symbols and design; making and documentation; wearables with sensors and feedback; and evaluation, ethics and the limits of claims, including placebo and nocebo. The site lists one introductory lesson.

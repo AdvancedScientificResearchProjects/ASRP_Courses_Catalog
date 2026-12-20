@@ -15,6 +15,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach); Group: Consciousness and practice; Status: On sale, on the school website; Frame: Practice and tradition, Not medical advice; Size: 40 lessons, 9 modules; Languages: Russian, English"></picture>
+
 ## What it is and who it is for
 
 The school's largest esoteric course, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, with positive, null and critical results (mainstream science does not regard extrasensory perception as established), and a safety file for altered-state practice.

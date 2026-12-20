@@ -13,6 +13,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.en.svg"><img src="../assets/visuals/glance-microelectronics.en.svg" width="100%" alt="At a glance: Microelectronics and Digital Logic; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. It moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. It is the first step of the school's engineering stack.

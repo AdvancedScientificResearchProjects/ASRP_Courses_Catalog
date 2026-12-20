@@ -4,6 +4,7 @@
     docs/assets/visuals/hero-banner.<lang>.svg            landing banner: course groups, courses, shared-concept links
     docs/assets/visuals/catalog-map.<lang>.svg            every course by group; lines = shared concepts
     docs/assets/visuals/course-<slug>.<lang>.svg          one concept map per course
+    docs/assets/visuals/glance-<slug>.<lang>.svg          "at a glance" strip at the top of each course card
     docs/assets/visuals/NAME-mobile.<lang>.svg            phone twin of each (340 wide; pages show it below 600 px)
     docs/assets/visuals/icons/NAME.svg                    "Start here" icons (64x64, no text, alt="")
 
@@ -26,9 +27,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
 from catalog import short  # noqa: E402
-from style import (ACCENT, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, OPACITY, PHONE_W, RADIUS, SPACE, STROKE,  # noqa: E402
-                   SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, chip, chips, col, footer, gcol, header,
-                   icon, plural_ru, status_dot, text_w, text_y, wrap)
+from style import (ACCENT, BADGE, CAVEAT_MARK, DASH, DESKTOP_W, LEADING, OPACITY, PHONE_W, RADIUS, SPACE,  # noqa: E402
+                   STROKE, SURFACE, TAG, TEXT, TRACKING, WEIGHT, Canvas, LayoutError, badge_w, chips, col, footer,
+                   gcol, glyph, group_badge, header, icon, plural_ru, status_dot, text_w, text_y, wrap)
 
 B = WEIGHT["bold"]
 
@@ -222,7 +223,7 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
     for r in range(rows):
         row = groups[r * cols:(r + 1) * cols]
         rad = [0 if len(g["courses"]) == 1 else 10 + 5 * len(g["courses"]) for g in row]
-        labels = [wrap(gname(g, lang), size, cw - 12, True) for g in row]
+        labels = [wrap(gname(g, lang), size, cw - 12 - (size + 5), True) for g in row]   # room for the glyph
         lab_h = max(len(lb) for lb in labels) * (size + LEADING["tight"])
         hmax = max(rad) + 18
         cy = y + lab_h + 8 + hmax
@@ -242,9 +243,12 @@ def constellation(cv: Canvas, m, lang, x0, y0, x1, cols) -> float:
         cv.add(f'<line x1="{xa:.1f}" y1="{ya:.1f}" x2="{xb:.1f}" y2="{yb:.1f}" stroke="{col("link")}" '
                f'stroke-width="{w:.1f}" opacity="{OPACITY["link"]}"/>')
     for g, cx, cy, rr, lb, ly in cells:
+        gw = size + 5                                   # group glyph in front of the first label line
+        x_start = cx - (gw + text_w(lb[0], size, True)) / 2
+        cv.add(glyph(g["id"], x_start + (size + 2) / 2, ly + size * 0.62, size + 2))
         for k, line in enumerate(lb):
-            cv.text(cx, ly + size + k * (size + LEADING["tight"]), line, size, weight=B, fill=gcol(g["id"]),
-                    anchor="middle", halo=True)
+            cv.text(cx + (gw / 2 if k == 0 else 0), ly + size + k * (size + LEADING["tight"]), line, size, weight=B,
+                    fill=gcol(g["id"]), anchor="middle", halo=True)
         for c in g["courses"]:
             cv.add(status_dot(c["status"], *pos[c["slug"]], 6.5))
     return y
@@ -358,7 +362,9 @@ def catalog_matrix(cv: Canvas, m, lang, y) -> float:
     rows, blocks = {}, []
     for g in m["groups"]:
         cv.add(f'<line x1="{cv.pad}" y1="{y + 3:.1f}" x2="{x_end}" y2="{y + 3:.1f}" stroke="{SURFACE["border"]}"/>')
-        cv.text(cv.pad, y + 21, gname(g, lang), cv.S["section"], weight=B, fill=gcol(g["id"]), maxw=mx0 - cv.pad - 8)
+        cv.add(glyph(g["id"], cv.pad + 8, y + 16, 16))
+        cv.text(cv.pad + 22, y + 21, gname(g, lang), cv.S["section"], weight=B, fill=gcol(g["id"]),
+                maxw=mx0 - cv.pad - 30)
         y += 28
         top = y
         for c in g["courses"]:
@@ -409,7 +415,8 @@ def catalog_groups_phone(cv: Canvas, m, lang, y) -> float:
         inside = sum(1 for a, b in m["pairs"] if a in slugs and b in slugs)
         at = len(cv.els)
         top = y
-        yy = cv.para(x0 + 14, y + 24, gname(g, lang), S["section"], bw - 28, LEADING["section"], weight=B,
+        cv.add(glyph(g["id"], x0 + 22, y + 19, 16))
+        yy = cv.para(x0 + 36, y + 24, gname(g, lang), S["section"], bw - 50, LEADING["section"], weight=B,
                      fill=gcol(g["id"]))
         for k, c in enumerate(g["courses"]):     # one dot per course, then the pair count on the same line
             cv.add(status_dot(c["status"], x0 + 20 + k * 18, yy - 5, 5))
@@ -522,13 +529,14 @@ def course_map(m, c, lang, w):
     cav = caveat_of(c, lang)
     lede = t["cm_s_none"] if none else t["cm_s_ph"] if cv.phone else t["cm_s"]
     gc, gn = gcol(c["group"]), gname(c["group_obj"], lang)
-    bw_ = text_w(gn, S["chip"], True) + 28
-    if not cv.phone:     # group badge top right, kicker in the group accent
-        chip(cv, w - cv.pad - bw_, 18, gn, gc)
+    bw_ = badge_w(cv, gn)
+    if not cv.phone:     # group badge (glyph + name, tinted) top right, kicker in the group accent
+        group_badge(cv, w - cv.pad - bw_, 20, c["group"], gn)
     y = header(cv, t["cm_k"], short(c, lang), lede, note=f"{CAVEAT_MARK} {cav}" if cav else "", kcol=gc,
                kmaxw=None if cv.phone else w - 2 * cv.pad - bw_ - 16)
     if cv.phone:
-        y = chips(cv, cv.pad, y + 2, [(gn, gc, None)]) + 22
+        group_badge(cv, cv.pad, y + 2, c["group"], gn)
+        y += 2 + BADGE["h"] + 22
     if not cv.phone and none:
         # nothing shared (e.g. Finsler): key concepts on the left, the public sources the course draws on on the right
         top = y + 8
@@ -593,7 +601,136 @@ def course_map(m, c, lang, w):
                 y = cv.para(cv.pad + 18, y, f"{t['via']}: " + ", ".join(vias), S["small"], w - 2 * cv.pad - 18,
                             S["small"] + LEADING["normal"], fill=col("shared")) + SPACE["xs"]   # concept names: cyan
     y = footer(cv, y + SPACE["sm"], ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
-    return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang)
+    return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang, band=gc)
+
+
+# ------------------------------------------------------------------ "at a glance" strip (top of each course card)
+LANG_NAME = {"en": ("English", "английский"), "ru": ("Russian", "русский"), "kk": ("Kazakh", "казахский")}
+T["en"].update(
+    gl_k="AT A GLANCE", gl_group="GROUP", gl_status="STATUS", gl_frame="FRAME", gl_size="SIZE", gl_lang="LANGUAGES",
+    gl_on=("On sale", "on the school website"), gl_dev=("In development", "not on sale"),
+    gl_frames={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
+    gl_lessons=lambda n: f"{n} {'lesson' if n == 1 else 'lessons'}", gl_modules=lambda n: f"{n} {'module' if n == 1 else 'modules'}",
+    gl_lz="lessons not listed yet", gl_repo="from the course repository", gl_none="not stated",
+)
+T["ru"].update(
+    gl_k="КОРОТКО", gl_group="ГРУППА", gl_status="СТАТУС", gl_frame="РАМКА", gl_size="ОБЪЁМ", gl_lang="ЯЗЫКИ",
+    gl_on=("В продаже", "на сайте школы"), gl_dev=("В разработке", "не продаётся"),
+    gl_frames={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
+    gl_lessons=lambda n: f"{n} {plural_ru(n, 'урок', 'урока', 'уроков')}",
+    gl_modules=lambda n: f"{n} {plural_ru(n, 'модуль', 'модуля', 'модулей')}",
+    gl_lz="уроки пока не указаны", gl_repo="по репозиторию курса", gl_none="не указано",
+)
+
+
+def glance_cells(c, lang):
+    """[(label, [(text, colour, bold, mark)])]: status, frame, size, languages (the group is the emblem). No prices."""
+    t = T[lang]
+    on = c["status"] == "on-sale"
+    st_main, st_sub = t["gl_on"] if on else t["gl_dev"]
+    status = [(st_main, TEXT["primary"], True, c["status"]), (st_sub, TEXT["muted"], False, None)]
+    frame = [(t["gl_frames"].get(f, f), col("caveat") if f != "technical" else TEXT["primary"], True,
+              CAVEAT_MARK if f != "technical" else "◇") for f in c["frames"]]
+    f = c["format"]
+    les, lsrc = f.get("lessons", (None, None))
+    mod, msrc = f.get("modules", (None, None))
+    size = []
+    if les:
+        size.append((t["gl_lessons"](les), TEXT["primary"], True, None))
+    if mod:
+        size.append((t["gl_modules"](mod), TEXT["primary"], True, None))
+    if les == 0:
+        size.append((t["gl_lz"], TEXT["muted"], False, None))
+    if not size:
+        size.append((t["gl_none"], TEXT["muted"], False, None))
+    if any(str(x or "").startswith("repo") for x, v in ((lsrc, les), (msrc, mod)) if v):
+        size.append((t["gl_repo"], TEXT["muted"], False, None))
+    langs = f.get("languages", (None, None))[0]
+    langs = langs if isinstance(langs, list) else [langs] if langs else []
+    k = 0 if lang == "en" else 1
+    names = [LANG_NAME.get(str(x).lower(), (str(x), str(x)))[k] for x in langs]
+    if lang == "ru" and names:
+        names[0] = names[0][:1].upper() + names[0][1:]
+    lg = [(", ".join(names), TEXT["primary"], True, None)] if names else [(t["gl_none"], TEXT["muted"], False, None)]
+    return [(t["gl_status"], status), (t["gl_frame"], frame), (t["gl_size"], size), (t["gl_lang"], lg)]
+
+
+def _cell_value(cv: Canvas, x, y, maxw, items) -> float:
+    """Value lines of one strip cell from baseline y; a status dot or a frame diamond leads its line."""
+    S = cv.S
+    for text, colour, bold, mark in items:
+        size = S["sub"] if bold else S["small"]
+        xt = x
+        if mark in ("on-sale", "in-development"):
+            cv.add(status_dot(mark, x + 6, y - size * 0.35, 5))
+            xt = x + 18
+        elif mark:
+            cv.text(x, y, mark, size, fill=colour)
+            xt = x + text_w(mark, size) + 6
+        y = cv.para(xt, y, text, size, x + maxw - xt, size + LEADING["snug"], weight=B if bold else WEIGHT["regular"],
+                    fill=colour)
+    return y
+
+
+def glance_desc(m, c, lang):
+    t = T[lang]
+    parts = [f"{t['gl_group'].capitalize()}: {gname(c['group_obj'], lang)}"]
+    for label, items in glance_cells(c, lang):
+        parts.append(f"{label.capitalize()}: " + ", ".join(x[0] for x in items))
+    return lines(f"{t['gl_k'].capitalize()}: {short(c, lang)}.", *parts)
+
+
+def glance(m, c, lang, w):
+    """Card head strip: the group emblem (tinted tile + glyph + name) and status, frame, size, languages cells."""
+    t = T[lang]
+    cv = Canvas(w)
+    S = cv.S
+    gc, gn, gid = gcol(c["group"]), gname(c["group_obj"], lang), c["group"]
+    cells = glance_cells(c, lang)
+    lab = S["label"]
+
+    def label(x, y, s):
+        cv.text(x, y, s, lab, weight=B, fill=TEXT["muted"], spacing=TRACKING["kicker"])
+
+    if not cv.phone:
+        top, tile = 26, 64
+        cv.add(f'<rect x="{cv.pad}" y="{top}" width="{tile}" height="{tile}" rx="{RADIUS["icon"]}" fill="{gc}" '
+               f'fill-opacity="{OPACITY["tint"]}" stroke="{gc}" stroke-opacity="{OPACITY["card"]}" '
+               f'stroke-width="{STROKE["outline"]}"/>')
+        cv.add(glyph(gid, cv.pad + tile / 2, top + tile / 2, 36))
+        x = cv.pad + tile + 18
+        widths = [170, 165, 225, 170]          # group, status, frame, size; languages takes the rest (132)
+        widths.append(w - cv.pad - x - sum(widths))
+        ys = []
+        label(x, top + 14, t["gl_group"])
+        ys.append(cv.para(x, top + 38, gn, S["sub"] + 1, widths[0] - 16, S["sub"] + 1 + LEADING["snug"], weight=B,
+                          fill=gc))
+        x += widths[0]
+        for (lb, items), cw in zip(cells, widths[1:]):
+            cv.add(f'<line x1="{x - 14:.1f}" y1="{top + 2}" x2="{x - 14:.1f}" y2="{top + tile - 2}" '
+                   f'stroke="{SURFACE["border"]}"/>')
+            label(x, top + 14, lb)
+            ys.append(_cell_value(cv, x, top + 38, cw - 18, items))
+            x += cw
+        h = max(max(ys) + 6, top + tile + 22)
+    else:
+        top, tile = 22, 48
+        cv.add(f'<rect x="{cv.pad}" y="{top}" width="{tile}" height="{tile}" rx="{RADIUS["icon"]}" fill="{gc}" '
+               f'fill-opacity="{OPACITY["tint"]}" stroke="{gc}" stroke-opacity="{OPACITY["card"]}" '
+               f'stroke-width="{STROKE["outline"]}"/>')
+        cv.add(glyph(gid, cv.pad + tile / 2, top + tile / 2, 28))
+        x = cv.pad + tile + 14
+        label(x, top + 16, t["gl_group"])
+        y = cv.para(x, top + 38, gn, S["sub"], w - cv.pad - x, S["sub"] + LEADING["snug"], weight=B, fill=gc)
+        y = max(y, top + tile + 8) + 18
+        lw = max(text_w(lb, lab, True) + TRACKING["kicker"] * len(lb) for lb, _ in cells) + 14
+        for lb, items in cells:
+            cv.add(f'<line x1="{cv.pad}" y1="{y - 20:.1f}" x2="{w - cv.pad}" y2="{y - 20:.1f}" '
+                   f'stroke="{SURFACE["border"]}"/>')
+            label(cv.pad, y, lb)
+            y = _cell_value(cv, cv.pad + lw, y, w - 2 * cv.pad - lw, items) + 14
+        h = y - 2
+    return cv.svg(h, f"{t['gl_k']}: {short(c, lang)}", glance_desc(m, c, lang), lang, band=gc)
 
 
 # ------------------------------------------------------------------ icons (hub/press vocabulary + course-specific)
@@ -640,6 +777,7 @@ def render(m) -> dict[str, str]:
             out[f"catalog-map{suf}.{lang}.svg"] = catalog_map(m, lang, w)
             for c in m["courses"]:
                 out[f"course-{c['slug']}{suf}.{lang}.svg"] = course_map(m, c, lang, w)
+                out[f"glance-{c['slug']}{suf}.{lang}.svg"] = glance(m, c, lang, w)
     for name, svg in icons().items():
         out[f"icons/{name}.svg"] = svg
     return out

@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices; Group: Body and health practice; Status: On sale, on the school website; Frame: Not medical advice; Size: 1 lesson, 1 module; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress. The course repository describes it as free of medical promises.

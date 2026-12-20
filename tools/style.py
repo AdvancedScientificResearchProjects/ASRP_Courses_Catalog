@@ -87,6 +87,36 @@ GROUP_HUE = {"engineering-stack": "cyan", "ai": "cyan", "mathematics-physics": "
 GROUP_HUE_DEFAULT = "violet"
 GROUP_ACCENT = {g: _HUE_KEY[h] for g, h in GROUP_HUE.items()}   # group -> theme colour key (stable public name)
 
+# Group glyphs (infographic designer, round 3). Three accents serve six groups, so the hue alone cannot tell
+# engineering, AI and maths apart: every group also has a shape. One drawing per group on a 24-unit grid centred on
+# (0, 0), line art at STROKE["line"], drawn in the group accent wherever the group appears: course-card band badge,
+# "at a glance" strip, hero constellation labels, catalog-map group headings and the phone group cards.
+#   engineering-stack  chip with pins          ai                   four-point spark
+#   mathematics-physics axes and a curve       consciousness-practice eye
+#   body-health        standing figure         uap                  disc with dome
+GLYPH = {
+    "engineering-stack": ('<rect x="-6" y="-6" width="12" height="12" rx="2"/><rect x="-2" y="-2" width="4" height="4" '
+                          'rx="0.5" fill="{c}" stroke="none"/><path d="M-3 -6 V-10 M3 -6 V-10 M-3 6 V10 M3 6 V10 '
+                          'M-6 -3 H-10 M-6 3 H-10 M6 -3 H10 M6 3 H10"/>'),
+    "ai": ('<path d="M-1 -10 C0 -4 2 -2 8 -1 C2 0 0 2 -1 8 C-2 2 -4 0 -10 -1 C-4 -2 -2 -4 -1 -10 Z" fill="{c}" '
+           'stroke="none"/><circle cx="7.5" cy="-7.5" r="2"/><circle cx="7.5" cy="7.5" r="1.4" fill="{c}" stroke="none"/>'),
+    "mathematics-physics": '<path d="M-9 -10 V9 H10"/><path d="M-9 6 C-3 6 -1 -7 9 -7"/><circle cx="9" cy="-7" r="1.8" fill="{c}" stroke="none"/>',
+    "consciousness-practice": '<path d="M-10.5 0 Q0 -9.5 10.5 0 Q0 9.5 -10.5 0 Z"/><circle cx="0" cy="0" r="3.4" fill="{c}" stroke="none"/>',
+    "body-health": ('<circle cx="0" cy="-7.5" r="2.8" fill="{c}" stroke="none"/><path d="M-8 -2.5 H8 M0 -2.5 V3.5 '
+                    'M0 3.5 L-5 10 M0 3.5 L5 10"/>'),
+    "uap": '<ellipse cx="0" cy="2.5" rx="10.5" ry="3.6"/><path d="M-5.5 0.6 Q0 -9.5 5.5 0.6"/><path d="M-4 9 V8 M0 10 V9 M4 9 V8"/>',
+}
+GLYPH_DEFAULT = '<circle cx="0" cy="0" r="7"/>'
+
+
+def glyph(group_id: str, cx: float, cy: float, size: float, colour: str | None = None) -> str:
+    """The group's glyph centred at (cx, cy), `size` units across, in the group accent (or `colour`)."""
+    c = colour or gcol(group_id)
+    s = size / 24
+    body = GLYPH.get(group_id, GLYPH_DEFAULT).replace("{c}", c)
+    return (f'<g transform="translate({cx:.1f} {cy:.1f}) scale({s:.3f})" fill="none" stroke="{c}" '
+            f'stroke-width="{STROKE["line"]}" stroke-linecap="round" stroke-linejoin="round">{body}</g>')
+
 # ---- type. Theme type_scale: title 30, subtitle/section 16, body 15, small/id 14. Phone body/small = theme body/small;
 # the desktop canvas is wider than any page column, so it is shown scaled down and uses one step smaller.
 FLOOR = {DESKTOP_W: 13, PHONE_W: 14}    # smallest font size allowed on each canvas (LayoutError below it)
@@ -131,6 +161,8 @@ STROKE = {
     "emphasis": 3.4,    # exclamation bar of the disclaimer icon
     "halo": 4,          # background-coloured outline behind labels over lines
 }
+BAND = {"h": 6}                # course-card accent band along the top edge, in the group accent (clipped to the card)
+BADGE = {"h": 34, "glyph": 18, "pad": 12, "gap": 8}   # group badge: tinted pill, glyph + group name
 DASH = {"ring": "3 2.4", "lane": "4 3", "icon_ring": "2.5 2", "icon_bar": "3 2"}
 # WCAG 1.4.11 (non-text >= 3:1), measured by compositing the accent at this opacity over the darkest and the lightest
 # surface it sits on (bg .. panel_hi; colorist round 3): link .7 -> violet 3.67 over bg, 3.44 over a halo disc;
@@ -147,6 +179,7 @@ OPACITY = {
     "diagonal": ".6",       # matrix self cell dash
     "empty": ".45",         # matrix empty cell dot
     "icon_line": ".8",      # link lines inside the map icon
+    "tint": ".14",          # group badge / emblem tile fill in the group accent (text on it stays >= 6:1)
     # outer edge of every figure in muted text colour: 3.12:1 against the GitHub dark page #0d1117, where the theme
     # border (#2A3B5E) is 1.70:1 and the card would melt into the page; on a white page the dark card is 18.7:1 anyway
     "edge": ".5",
@@ -302,14 +335,17 @@ class Canvas:
         op = f' opacity="{opacity}"' if opacity is not None else ""
         self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" fill="{fill}"{st}{da}{op}/>')
 
-    def svg(self, h: float, title: str, desc: str, lang: str) -> str:
+    def svg(self, h: float, title: str, desc: str, lang: str, band: str | None = None) -> str:
         h = int(math.ceil(h))
+        clip = (f'<clipPath id="cvc"><rect width="{self.w}" height="{h}" rx="{RADIUS["canvas"]}"/></clipPath>'
+                if band else "")
         head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {h}" width="{self.w}" '
                 f'height="{h}" role="img" aria-labelledby="t d" xml:lang="{lang}">{GEN_SVG}<title id="t">{escape(title)}</title>'
                 f'<desc id="d">{escape(desc)}</desc><defs><linearGradient id="bgg" x1="0" y1="0" x2="1" '
                 f'y2="1"><stop offset="0" stop-color="{SURFACE["canvas"]}"/><stop offset="1" stop-color="{SURFACE["canvas_end"]}"/>'
-                f'</linearGradient></defs>'
+                f'</linearGradient>{clip}</defs>'
                 f'<rect width="{self.w}" height="{h}" rx="{RADIUS["canvas"]}" fill="url(#bgg)"/>'
+                + (f'<rect width="{self.w}" height="{BAND["h"]}" fill="{band}" clip-path="url(#cvc)"/>' if band else "") +
                 f'<rect x="0.5" y="0.5" width="{self.w - 1}" height="{h - 1}" rx="{RADIUS["canvas"]}" fill="none" '
                 f'stroke="{TEXT["muted"]}" stroke-opacity="{OPACITY["edge"]}"/>')
         return head + "".join(self.els) + "</svg>\n"
@@ -365,6 +401,23 @@ def chip(cv: Canvas, x: float, y: float, label: str, colour: str, mark: str | No
     cv.text(x + (CHIP["pad_mark"] if mark else CHIP["pad"]), text_y(y, h, size), label, size, weight=WEIGHT["bold"],
             fill=colour, maxw=wc - 20)
     return wc
+
+
+def badge_w(cv: Canvas, label: str) -> float:
+    return BADGE["pad"] + BADGE["glyph"] + BADGE["gap"] + text_w(label, cv.S["chip"], True) + BADGE["pad"] + 4
+
+
+def group_badge(cv: Canvas, x: float, y: float, group_id: str, label: str) -> float:
+    """Group badge: a pill tinted in the group accent with the group glyph and name (colour + shape + word)."""
+    size, h, c = cv.S["chip"], BADGE["h"], gcol(group_id)
+    w = badge_w(cv, label)
+    cv.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h}" rx="{h / 2}" fill="{c}" '
+           f'fill-opacity="{OPACITY["tint"]}" stroke="{c}" stroke-opacity="{OPACITY["chip"]}" '
+           f'stroke-width="{STROKE["outline"]}"/>')
+    cv.add(glyph(group_id, x + BADGE["pad"] + BADGE["glyph"] / 2, y + h / 2, BADGE["glyph"]))
+    cv.text(x + BADGE["pad"] + BADGE["glyph"] + BADGE["gap"], text_y(y, h, size), label, size, weight=WEIGHT["bold"],
+            fill=c)
+    return w
 
 
 def chips(cv: Canvas, x0: float, y: float, items: list[tuple], maxx: float | None = None) -> float:

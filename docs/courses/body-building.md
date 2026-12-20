@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-body-building-mobile.en.svg"><img src="../assets/visuals/glance-body-building.en.svg" width="100%" alt="At a glance: Bodybuilding for Women; Group: Body and health practice; Status: On sale, on the school website; Frame: Not medical advice; Size: 6 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan. The site program also lists cardio and nutrition.

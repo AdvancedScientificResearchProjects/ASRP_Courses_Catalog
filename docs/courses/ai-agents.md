@@ -13,6 +13,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents; Group: Artificial intelligence; Status: On sale, on the school website; Frame: Educational course; Size: 26 lessons, 7 modules; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent. The course repository adds tool calling, memory and retrieval, evaluation and production operation.

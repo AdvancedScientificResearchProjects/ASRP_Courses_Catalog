@@ -13,6 +13,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/robotics)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-robotics-mobile.en.svg"><img src="../assets/visuals/glance-robotics.en.svg" width="100%" alt="At a glance: Robotics; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety. The site program covers drives, navigation and sensing, communication between robots, and human-machine interfaces.

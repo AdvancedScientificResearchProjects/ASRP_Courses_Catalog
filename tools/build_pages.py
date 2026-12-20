@@ -532,6 +532,10 @@ def card(m, c, lang, prev, nxt):
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
     o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}", ""]
+    # "at a glance" strip (infographic designer, round 3): group emblem in the group accent, status, frame, size,
+    # languages; the same facts are in the lead line, the Status line and the Format table below (no prices)
+    glance_alt = "; ".join(x.rstrip(".") for x in build_visuals.glance_desc(m, c, lang).split("\n")).replace('"', "'")
+    o += p.figure(f"glance-{c['slug']}", glance_alt)
     o += [f"## {t['what_h']}", "", c["summary_" + lang] or "—", ""]
     if c["audience_" + lang]:
         o += [f"**{t['for_whom']}:** {c['audience_' + lang]}", ""]

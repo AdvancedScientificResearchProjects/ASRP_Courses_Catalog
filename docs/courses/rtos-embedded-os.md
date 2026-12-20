@@ -13,6 +13,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/glance-rtos-embedded-os.en.svg" width="100%" alt="At a glance: RTOS and Embedded OS; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 4 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour. The site program names QNX and TRON/µITRON among its topics.

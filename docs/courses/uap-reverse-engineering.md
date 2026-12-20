@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** **In development, not on sale.**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering; Group: UAP studies; Status: In development, not on sale; Frame: Practice and tradition; Size: 14 lessons, 6 modules, from the course repository; Languages: English, Russian"></picture>
+
 ## What it is and who it is for
 
 An engineering course in development on unidentified anomalous phenomena. It first separates ordinary aerial objects from anomalous candidates, then works through sensor forensics, flight dynamics, a reverse-engineering method, materials analysis, patents and a final source-graded research dossier. Propulsion and material claims are treated as claims to be tested, often with null-result experiments.

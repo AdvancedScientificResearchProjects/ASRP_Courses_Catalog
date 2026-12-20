@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics; Group: Mathematics and physics; Status: On sale, on the school website; Frame: Educational course; Size: 3 modules, lessons not listed yet; Languages: Russian"></picture>
+
 ## What it is and who it is for
 
 A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers. The site describes it as foundations of Finsler geometry and its applications in physics.

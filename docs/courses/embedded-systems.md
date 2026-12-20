@@ -14,6 +14,8 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**
 
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems; Group: Engineering stack; Status: On sale, on the school website; Frame: Educational course; Size: 52 lessons, 15 modules; Languages: English, Russian"></picture>
+
 ## What it is and who it is for
 
 A large bilingual (EN/RU) course on programming microcontroller-based systems: toolchains and memory, C/C++ correctness, peripherals and drivers, testing and debugging, reliability, and real-time operating systems from QNX and TRON to open and certifiable RTOS. Later modules cover assembly, the DRAKON visual language and the history of onboard computing in the Energia-Buran programme, and the course ends with a capstone product.
