@@ -299,7 +299,11 @@ def course(raw: dict, slug: str, W: list) -> dict:
             rel = "related"
         hub.append({"slug": h.get("slug"), "title": _bi(h.get("title") or h.get("slug"), "en"),
                     "title_ru": _bi(h.get("title_ru") or h.get("title") or h.get("slug"), "ru"),
-                    "relation": rel, "public": public, "url": h.get("url") if public else None})
+                    "relation": rel, "public": public, "url": h.get("url") if public else None,
+                    # a private study may still have a public stub page on the Research Hub (name, family, status;
+                    # no content): linked when the data says so, built from the slug, never a repository URL
+                    "page": (not public and bool(h.get("hub_page")) and re.match(r"^[a-z0-9-]+$", str(h.get("slug") or ""))
+                             and str(h.get("slug"))) or None})
 
     pubs = []
     for x in _list(raw.get("hub_publications")):

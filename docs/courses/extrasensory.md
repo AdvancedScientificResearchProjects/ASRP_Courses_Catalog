@@ -137,7 +137,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 | Claim | Evidence level | Record |
 |---|---|---|
 | The course teaches the school's own model of castes and the evolution of consciousness. This is a school teaching, not a research result. | E0: claimed only | stated |
-| The course repository describes the course as covering neuroengineering, extrasensory perception as the school frames it, neurotraining and safety. | E1: a document exists, data not shown | stated |
+| The course repository describes the course as covering neuroengineering, neurotraining and safety. | E1: a document exists, data not shown | stated |
 | The course page shows 40 lessons in 9 modules. | E1: a document exists, data not shown | stated |
 | The school's website offers the course under the title quoted in the evidence, on its English and Russian pages. | E1: a document exists, data not shown | stated |
 

@@ -18,7 +18,7 @@ adds the phone twin (<picture>) and the folded text description from the SVG's o
 
 Content rules enforced here (BRIEF, owner decisions 2026-12-19): no prices, no student counts, no reviews or ratings,
 no internal ids; author names without "Lord"; every card carries its frame right under the title; ASRP research is
-linked as "explains" or "related", never as support; private studies by name only; memory concepts by name only (no ids).
+linked as "explains" or "related", never as support; private studies by name only, or with their public Research Hub stub page; memory concepts by name only (no ids).
 
     python3 tools/build_pages.py            # write the pages, remove orphaned generated pages
     python3 tools/build_pages.py --check    # exit 1 if any output would change or a generated page is orphaned
@@ -138,6 +138,7 @@ L = {
                                                     "related reading, not support for the course's claims."),
         rel_lbl={"explains": "explains", "related": "related"},
         private_study="private study, not yet published",
+        study_page="private study; hub page only, content not yet published",
         pub_t="ASRP Research Hub publication",
         texts_h="School and press texts",
         texts_note="The school's and press's own texts: views of their authors, not research results.",
@@ -248,6 +249,7 @@ L = {
                                                         "Ссылка означает связанное чтение, а не подкрепление утверждений курса."),
         rel_lbl={"explains": "объясняет", "related": "связано"},
         private_study="закрытое исследование, ещё не опубликовано",
+        study_page="закрытое исследование; в хабе только страница, содержание ещё не опубликовано",
         pub_t="публикация ASRP Research Hub",
         texts_h="Тексты школы и прессы",
         texts_note="Собственные тексты школы и прессы: взгляды авторов, а не результаты исследований.",
@@ -618,6 +620,9 @@ def card(m, c, lang, prev, nxt):
             lbl = t["rel_lbl"][h["relation"]]
             if h["public"] and h.get("url"):
                 blocks.append(f"- [{title}]({h['url']}) — {lbl}")
+            elif h.get("page"):
+                page = f"{ORG_GH}/ASRP_Research_Hub/blob/main/docs/studies/{h['page']}{'.ru' if lang == 'ru' else ''}.md"
+                blocks.append(f"- [{title}]({page}) — {lbl}; {t['study_page']}")
             else:
                 blocks.append(f"- {title} — {lbl}; {t['private_study']}")
         blocks.append("")
@@ -749,7 +754,9 @@ def llms(m) -> str:
         st = "on sale" if c["status"] == "on-sale" else "in development, not on sale"
         fr = "; ".join(L["en"]["frame_label"].get(f, f).lower() for f in c["frames"])
         note = f". Note: {c['caveat_en']}" if c["caveat_en"] else ""
-        o.append(f"- [{c['title_en']}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}{note}")
+        name = short(c, "en")
+        site = f' Full title: "{c["title_en"]}".' if name != c["title_en"] else ""
+        o.append(f"- [{name}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}{note}{site}")
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG_GH}/{e['repo']}): {e.get('role_en', '')}" for e in m["ecosystem"]]
     o += ["", "## Caveats",
@@ -775,6 +782,7 @@ def citation(m) -> str:
         f'  - name: "{m["org"]["name"]}"',
         f'    alias: "{m["org"]["name"].replace(" LLC", "")} ({m["org"]["alt"]})"',
         f'    website: "{m["org"]["url"]}"',
+        f'    # ROR: {m["org"]["id"]} (CFF 1.2.0 has no ror key for an entity; the key would fail validation)',
         f'repository-code: "{repo_url(m)}"',
         f'url: "{repo_url(m)}"',
         "license: CC-BY-4.0",
@@ -924,7 +932,7 @@ def agents_md(m) -> str:
         "- Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a",
         "  scientifically confirmed method; body and health = not medical advice, contraindications.",
         "- Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.",
-        "- ASRP research is linked as `explains` or `related`, never as support. Private studies: name only, no URL.",
+        "- ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.",
         "- ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.",
         "- Lessons, exercises, homework, lecture text and transcripts are never quoted or linked.",
         "- People: only the public names of course authors.", ""])
@@ -1006,6 +1014,8 @@ def license_mit(m) -> str:
 
 def project_yaml(m) -> str:
     r = m["repo"]
+    # gaps against the repository standard, stated in metadata.yaml (catalog.open_gaps) so they are not hidden
+    gaps = [str(g) for g in ((m["meta"].get("catalog") or {}).get("open_gaps") or []) if re.match(r"^[a-z0-9-]+$", str(g))]
     return "\n".join([
         "schema: asrp.project_bootstrap.v1",
         "asrp_attribution: Created and architected for ASRP by Denis Banchenko, Program Director of Advanced Scientific Research Projects LLC.",
@@ -1027,7 +1037,8 @@ def project_yaml(m) -> str:
         "    configured_binding: NOT_CONFIGURED", "    verified_binding: NOT_VERIFIED", "    runtime_readiness: NOT_PROBED",
         "repository_standard:", "  adopted: true", "  version: 1.0.0",
         "  reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md",
-        f"  adopted_on: '{m['date'] or '2026-12-19'}'", "  open_gaps: []",
+        f"  adopted_on: '{m['date'] or '2026-12-19'}'",
+        *(["  open_gaps:"] + [f"  - {g}" for g in gaps] if gaps else ["  open_gaps: []"]),
         "project_agent_profile:", "  status: NOT_BOUND", "  path: null", "  schema: null", "  central_source: null",
         "  central_available: false",
         "related:",

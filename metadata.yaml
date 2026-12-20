@@ -20,6 +20,12 @@ catalog:
     courses: 15
     on_sale: 14
     in_development: 1
+  # gaps against the ASRP repository standard (rendered into .asrp/project.yaml); remove an entry when it is closed
+  open_gaps:
+  - ci-workflow-not-wired             # no workflow runs build_all.py --check and pytest; run them by hand
+  - docs-agents-reading-absent        # no docs/agents/READING.md (agent reading order); AGENTS.md covers it
+  - docs-agents-maintaining-absent    # no docs/agents/MAINTAINING.md (maintenance guide); CONTRIBUTING.md covers it
+  - knowledge-locators-not-machine-checkable  # K4: URL and private-repository locators cannot be checked by a public clone
 organization:
   '@id': https://ror.org/03v7hjb52
   name: Advanced Scientific Research Projects LLC

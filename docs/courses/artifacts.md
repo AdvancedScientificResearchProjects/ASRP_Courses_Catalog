@@ -105,8 +105,8 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
 
-- Hyperbolic Field — DAAT Crystal — related; private study, not yet published
-- Axionetic Sensing Reactions Platform in Art (ASRP.art) — related; private study, not yet published
+- [Hyperbolic Field — DAAT Crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md) — related; private study; hub page only, content not yet published
+- [Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — related; private study; hub page only, content not yet published
 
 ### School and press texts
 

@@ -105,8 +105,8 @@ Denis Banchenko
 
 Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление утверждений курса.
 
-- Hyperbolic Field — DAAT Crystal — связано; закрытое исследование, ещё не опубликовано
-- Axionetic Sensing Reactions Platform in Art (ASRP.art) — связано; закрытое исследование, ещё не опубликовано
+- [Hyperbolic Field — DAAT Crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md) — связано; закрытое исследование; в хабе только страница, содержание ещё не опубликовано
+- [Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.ru.md) — связано; закрытое исследование; в хабе только страница, содержание ещё не опубликовано
 
 ### Тексты школы и прессы
 

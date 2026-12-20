@@ -86,10 +86,10 @@ Igor Siberia
 
 Публичные источники по теме курса (книги, статьи, стандарты, архивы). Источник может быть критическим к теме.
 
-- Russo, M. A., Santarelli, D. M., O'Rourke, D. (2017). The physiological effects of slow breathing in the healthy human. Breathe 13(4), 298–309. — статья
-- Zaccaro, A. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience 12. — статья
-- Lehrer, P. M., Gevirtz, R. (2014). Heart rate variability biofeedback: how and why does it work? Frontiers in Psychology 5. — статья
-- Shaffer, F., Ginsberg, J. P. (2017). An overview of heart rate variability metrics and norms. Frontiers in Public Health 5. — статья
+- [Russo, M. A., Santarelli, D. M., O'Rourke, D. (2017). The physiological effects of slow breathing in the healthy human. Breathe 13(4), 298–309.](https://doi.org/10.1183/20734735.009817) — статья
+- [Zaccaro, A. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience 12.](https://doi.org/10.3389/fnhum.2018.00353) — статья
+- [Lehrer, P. M., Gevirtz, R. (2014). Heart rate variability biofeedback: how and why does it work? Frontiers in Psychology 5.](https://doi.org/10.3389/fpsyg.2014.00756) — статья
+- [Shaffer, F., Ginsberg, J. P. (2017). An overview of heart rate variability metrics and norms. Frontiers in Public Health 5.](https://doi.org/10.3389/fpubh.2017.00258) — статья
 - World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. — стандарт
 
 ### Понятия памяти ASRP

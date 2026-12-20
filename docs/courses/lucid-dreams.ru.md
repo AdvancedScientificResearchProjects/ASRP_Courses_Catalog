@@ -114,7 +114,7 @@ Denis Banchenko, Mykhailo Kapustin
 
 - [Индукция осознанных сновидений (алгоритм Банченко)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.ru.md) (2023-03) — публикация ASRP Research Hub; связано
 - [Методология синхронизации сновидений](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.ru.md) (2024-01) — публикация ASRP Research Hub; связано
-- Исследование сновидений Банченко — связано; закрытое исследование, ещё не опубликовано
+- [Исследование сновидений Банченко](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.ru.md) — связано; закрытое исследование; в хабе только страница, содержание ещё не опубликовано
 
 ### Тексты школы и прессы
 

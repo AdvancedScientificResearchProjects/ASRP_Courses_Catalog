@@ -33,7 +33,7 @@ python3 -m pytest tests               # content rules
 - Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a
   scientifically confirmed method; body and health = not medical advice, contraindications.
 - Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.
-- ASRP research is linked as `explains` or `related`, never as support. Private studies: name only, no URL.
+- ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.
 - ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.
 - Lessons, exercises, homework, lecture text and transcripts are never quoted or linked.
 - People: only the public names of course authors.

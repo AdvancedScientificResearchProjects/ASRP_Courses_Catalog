@@ -114,7 +114,7 @@ ASRP studies that explain or relate to the course topic. A link means related re
 
 - [Lucid dreaming induction (Banchenko Algorithm)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.md) (2023-03) — ASRP Research Hub publication; related
 - [Dream-synchronization methodology](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.md) (2024-01) — ASRP Research Hub publication; related
-- Banchenko Dream Research — related; private study, not yet published
+- [Banchenko Dream Research](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md) — related; private study; hub page only, content not yet published
 
 ### School and press texts
 
