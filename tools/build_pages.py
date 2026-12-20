@@ -511,13 +511,14 @@ LONG_TITLE = 80   # characters; above it the H1 is a paragraph on GitHub (3-8 li
 
 
 def kicker(p, c, lang, s):
-    """Title block lead above the H1 (typographer, round 3): group link and status in small type; when the full site
-    title is long, the short display name in bold first, so the card reads at a glance while the H1 stays the title."""
+    """Title block lead above the H1 (typographer, round 3): the group link in small type; when the full site
+    title is long, the short display name in bold first, so the card reads at a glance while the H1 stays the title.
+    The status is not repeated here (typographer r5): the card states it once in text, on the bold Status line with its
+    date and buy link, and once in the "at a glance" figure."""
     t = p.t
     grp = p.link("docs/courses/README", esc(c["group_obj"][lang]), group_anchor(c["group_obj"]))
-    status = t["on_sale"] if c["status"] == "on-sale" else t["in_dev"]
     lead = f"**{esc(s)}** · " if len(c["title_" + lang]) > LONG_TITLE and s != c["title_" + lang] else ""
-    return f"{lead}<sub>{t['group']}: {grp} · {status}</sub>\n"
+    return f"{lead}<sub>{t['group']}: {grp}</sub>\n"
 
 
 def card(m, c, lang, prev, nxt):

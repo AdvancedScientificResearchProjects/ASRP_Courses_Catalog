@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Programming of Embedded Systems**
 
-<sub>Group: [Engineering stack](README.md#group-engineering-stack) · On sale</sub>
+<sub>Group: [Engineering stack](README.md#group-engineering-stack)</sub>
 
 # Programming of Embedded Systems
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -88,7 +88,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.en.svg"><img src="../assets/visuals/course-embedded-systems.en.svg" width="100%" alt="Concept map of Programming of Embedded Systems: 19 key concepts, 12 of them shared with other courses; 5 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-embedded-systems-mobile.en.svg"><img src="../assets/visuals/course-embedded-systems.en.svg" width="100%" alt="Concept map of Programming of Embedded Systems: 19 key concepts, 12 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

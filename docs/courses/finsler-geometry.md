@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Finsler Geometry and Physics**
 
-<sub>Group: [Mathematics and physics](README.md#group-mathematics-physics) · On sale</sub>
+<sub>Group: [Mathematics and physics](README.md#group-mathematics-physics)</sub>
 
 # Foundations of Finsler Geometry and Its Applications in Physics
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -69,7 +69,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/course-finsler-geometry.en.svg" width="100%" alt="Concept map of Finsler Geometry and Physics: 12 key concepts, none shared with another course"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/course-finsler-geometry.en.svg" width="100%" alt="Concept map of Finsler Geometry and Physics: 12 key concepts, none shared with another course"></picture>
 
 <details><summary>Figure description</summary>
 

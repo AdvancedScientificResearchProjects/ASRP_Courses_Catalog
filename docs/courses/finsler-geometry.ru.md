@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Финслерова геометрия и физика**
 
-<sub>Группа: [Математика и физика](README.ru.md#group-mathematics-physics) · В продаже</sub>
+<sub>Группа: [Математика и физика](README.ru.md#group-mathematics-physics)</sub>
 
 # Основы финслеровой геометрии и ее приложения в физике
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/glance-finsler-geometry.ru.svg" width="100%" alt="Коротко: Финслерова геометрия и физика — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/glance-finsler-geometry.ru.svg" width="100%" alt="Коротко: Финслерова геометрия и физика — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -69,7 +69,7 @@
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/course-finsler-geometry.ru.svg" width="100%" alt="Карта понятий курса «Финслерова геометрия и физика»: ключевых понятий — 12, общих с другими курсами нет"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-finsler-geometry-mobile.ru.svg"><img src="../assets/visuals/course-finsler-geometry.ru.svg" width="100%" alt="Карта понятий курса «Финслерова геометрия и физика»: ключевых понятий — 12, общих с другими курсами нет"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Микроэлектроника и цифровая логика**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # Основы микроэлектроники и цифровой логики
 
@@ -13,7 +13,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-microelectronics-mobile.ru.svg"><img src="../assets/visuals/glance-microelectronics.ru.svg" width="100%" alt="Коротко: Микроэлектроника и цифровая логика — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-microelectronics-mobile.ru.svg"><img src="../assets/visuals/glance-microelectronics.ru.svg" width="100%" alt="Коротко: Микроэлектроника и цифровая логика — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -68,7 +68,7 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-microelectronics-mobile.ru.svg"><img src="../assets/visuals/course-microelectronics.ru.svg" width="100%" alt="Карта понятий курса «Микроэлектроника и цифровая логика»: ключевых понятий — 12, из них общих с другими курсами — 2; связанных курсов — 3"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-microelectronics-mobile.ru.svg"><img src="../assets/visuals/course-microelectronics.ru.svg" width="100%" alt="Карта понятий курса «Микроэлектроника и цифровая логика»: ключевых понятий — 12, из них общих с другими курсами — 2; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Робототехника**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # Робототехника
 
@@ -13,7 +13,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/robotics)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-robotics-mobile.ru.svg"><img src="../assets/visuals/glance-robotics.ru.svg" width="100%" alt="Коротко: Робототехника — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-robotics-mobile.ru.svg"><img src="../assets/visuals/glance-robotics.ru.svg" width="100%" alt="Коротко: Робототехника — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -68,7 +68,7 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-robotics-mobile.ru.svg"><img src="../assets/visuals/course-robotics.ru.svg" width="100%" alt="Карта понятий курса «Робототехника»: ключевых понятий — 14, из них общих с другими курсами — 3; связанных курсов — 2"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-robotics-mobile.ru.svg"><img src="../assets/visuals/course-robotics.ru.svg" width="100%" alt="Карта понятий курса «Робототехника»: ключевых понятий — 14, из них общих с другими курсами — 3; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

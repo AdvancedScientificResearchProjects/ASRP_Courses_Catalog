@@ -10,7 +10,7 @@ It describes 15 courses (14 on sale, 1 in development) in 6 groups: what each co
 Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; nothing here is medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Courses Catalog: 15 courses in 6 groups (14 on sale, 1 in development)"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Courses Catalog: 15 courses in 6 groups (14 on sale, 1 in development)"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -55,7 +55,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 
 Courses by group. In the figure, a numbered disc marks two courses that share concepts (on a phone: one card per group).
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/catalog-map-mobile.en.svg"><img src="docs/assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses in 6 groups and the pairs of courses that share concepts (28 concepts are shared by two or more courses)"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/catalog-map-mobile.en.svg"><img src="docs/assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses in 6 groups and the pairs of courses that share concepts (28 concepts are shared by two or more courses)"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -111,7 +111,7 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on studies and publications of the ASRP Research Hub (related reading, not confirmation) and on public school and press texts. Each card lists its items under “What it is built on”.
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.en.svg"><img src="docs/assets/knowledge-map/knowledge-map.en.svg" width="100%" alt="Knowledge map: for each course, its ASRP memory concepts (private, 27), research hub items (3 public, 3 not yet published), 31 school texts and 7 press texts"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.en.svg"><img src="docs/assets/knowledge-map/knowledge-map.en.svg" width="100%" alt="Knowledge map: for each course, its ASRP memory concepts (private, 27), research hub items (3 public, 3 not yet published), 31 school texts and 7 press texts"></picture>
 
 <details><summary>Figure description</summary>
 

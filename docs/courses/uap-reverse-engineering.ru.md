@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Реверс-инжиниринг UAP**
 
-**Реверс-инжиниринг UAP** · <sub>Группа: [Исследования UAP](README.ru.md#group-uap) · В разработке, не продаётся</sub>
+**Реверс-инжиниринг UAP** · <sub>Группа: [Исследования UAP](README.ru.md#group-uap)</sub>
 
 # Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической реконструкции
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** **В разработке, не продаётся.**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.ru.svg" width="100%" alt="Коротко: Реверс-инжиниринг UAP — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.ru.svg" width="100%" alt="Коротко: Реверс-инжиниринг UAP — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -53,7 +53,7 @@
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/course-uap-reverse-engineering.ru.svg" width="100%" alt="Карта понятий курса «Реверс-инжиниринг UAP»: ключевых понятий — 13, из них общих с другими курсами — 2; связанных курсов — 1"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/course-uap-reverse-engineering.ru.svg" width="100%" alt="Карта понятий курса «Реверс-инжиниринг UAP»: ключевых понятий — 13, из них общих с другими курсами — 2; связанных курсов — 1"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -35,7 +35,11 @@ C, FONTS = THEME["colors"], THEME["fonts"]
 # ---- canvases. Phone twin: 340 units shown in a ~358 px phone column (scale 1.05), so the 14-unit floor renders at
 # >= 14.7 px, the theme's type_scale.small and the research hub's phone hero (typographer, round 2: was 12 u on 380).
 DESKTOP_W, PHONE_W = 1000, 340          # desktop figure and phone twin (shown below BREAKPOINT_PX by <picture>)
-BREAKPOINT_PX = 600                     # hub mobile_pictures.MEDIA: the phone twin replaces the figure at <= 600 px
+# Phone twin up to 900 px (typographer r5; the research hub uses 600). The 1000-unit desktop figure keeps its 14-unit
+# labels at >= 11 px only in a column of >= ~790 px, which GitHub gives from a ~900 px viewport; at 601-900 px it
+# rendered them at 7.5-11 px. The 340-unit twin there is shown 1.6-2.5x (larger text, taller figure): readability is
+# preferred over parity with the hub's value. Change it here only (mobile_pictures.py and the pages read PHONE_MEDIA).
+BREAKPOINT_PX = 900
 PHONE_MEDIA = f"(max-width: {BREAKPOINT_PX}px)"
 
 # ---- colour: surfaces, text, accents (names -> theme colours; no hex literal anywhere else)
@@ -216,8 +220,10 @@ def col(role: str) -> str:
 #           canvas in either font (fits() below).
 _FW = json.loads((Path(__file__).resolve().parent / "font_widths.json").read_text(encoding="utf-8"))["metrics"]
 _W = {(k, b): _FW[k]["bold" if b else "regular"] for k in ("render", "wide") for b in (False, True)}
+GLUE = "\ue000"         # private-use joiner of wrap(): measured as a space, written out as a plain space
 for _t in _W.values():
     _t.setdefault("\u00a0", _t[" "])
+    _t.setdefault(GLUE, _t[" "])
 MARGIN = 1.01           # 1 % over the advance sum: hinting and rounding in the rasteriser; kerning only narrows
 MONO_EM = 0.602         # DejaVu Sans Mono / Menlo / Liberation Mono advance (all monospace in the stack: 0.60 em)
 
@@ -275,7 +281,28 @@ def _greedy(words: list[str], size, maxw, bold, mono, slack) -> list[str]:
 
 def _orphan(lines: list[str]) -> bool:
     """Last line of a wrapped text is a single word or under 12 characters."""
-    return len(lines) > 1 and (" " not in lines[-1] or len(lines[-1]) < 12)
+    return len(lines) > 1 and (" " not in lines[-1].replace(GLUE, " ") or len(lines[-1]) < 12)
+
+
+# Short function words never end a line (typographer r5): each is bound to the next word, as with a no-break space,
+# so a line never closes on "и", "в", "Не", "of", "the"... Matched case-insensitively ("В начале", "The ...").
+BIND_NEXT = frozenset("и в во на не с со к ко о об у по за из от до а но для при без "
+                      "a an the of to in on and or for by not".split())
+# A bare number is bound to the next word too ("в 6 группах", not "в 6 / группах").
+# A middle-dot separator stays with the word before it: a line may end in "метод ·", never start with "· Не".
+BIND_PREV = frozenset({"·", "—", "–"})
+
+
+def _glue(words: list[str]) -> list[str]:
+    """Join tokens that must not be separated by a line break with GLUE (BIND_NEXT, numbers, BIND_PREV)."""
+    out: list[str] = []
+    for w in words:
+        last = out[-1].rsplit(GLUE, 1)[-1] if out else ""
+        if out and (w in BIND_PREV or last.lower() in BIND_NEXT or last.isdigit()):   # "6 группах", "15 courses"
+            out[-1] += GLUE + w
+        else:
+            out.append(w)
+    return out
 
 
 def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = False, slack: float | None = None,
@@ -283,10 +310,14 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
     """Break at spaces only (never inside a word; a word wider than the line stays whole on its own line, and the
     caller's fit guard decides). Orphan control: when the last line would hold one word or fewer than 12 characters,
     the measure is narrowed until the lines rebalance with the same line count (the same with balance=True for
-    short multi-line labels). Mono paths break after a separator."""
+    short multi-line labels). Short function words are bound to the next word and "·" to the previous one (_glue),
+    so no line ends in "и" / "of" or starts with "·". Mono paths break after a separator."""
     if mono:
         return _wrap_mono(s, size, maxw)
-    words = s.split()
+    return [ln.replace(GLUE, " ") for ln in _wrap_words(_glue(s.split()), size, maxw, bold, mono, slack, balance)]
+
+
+def _wrap_words(words: list[str], size, maxw, bold, mono, slack, balance) -> list[str]:
     lines = _greedy(words, size, maxw, bold, mono, slack)
     n = len(lines)
     if n > 1 and balance:
@@ -298,6 +329,8 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
                 hi, lines = mid, trial
             else:
                 lo = mid
+        if any(" " not in ln.replace(GLUE, " ") for ln in lines):   # r5: no "Word / x / and more" in a label
+            lines = _best_breaks(words, n, size, maxw, bold, mono, slack, balance=True) or lines
     elif _orphan(lines):
         # 1) pull words down from the line above while it keeps at least one word and the last line fits
         pulled = [ln.split() for ln in lines]
@@ -306,7 +339,9 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
             if not fits(" ".join(cand), size, maxw, bold, mono, slack):
                 break
             pulled[-2], pulled[-1] = pulled[-2][:-1], cand
-        if not _orphan([" ".join(w) for w in pulled]):
+        # accepted only if it leaves no new one-word line above (r5: "группах, / связанных / общими понятиями")
+        if not _orphan([" ".join(w) for w in pulled]) and \
+                sum(len(w) == 1 for w in pulled[:-1]) <= sum(len(ln.split()) == 1 for ln in lines[:-1]):
             return [" ".join(w) for w in pulled]
         # 2) otherwise the widest measure, in 1 % steps, that gives the last line company
         two = None                              # fallback: the last line holds two words, though under 12 characters
@@ -316,10 +351,35 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
                 break
             if not _orphan(trial):
                 return trial
-            if two is None and " " in trial[-1]:
+            if two is None and " " in trial[-1].replace(GLUE, " "):
                 two = trial
-        return two or lines
+        # 3) the line breaker the greedy passes cannot find, where a middle line is the widest
+        #    ("15 курсов / в 6 группах, связанных / общими понятиями"): same line count, no orphan, no one-word line
+        return _best_breaks(words, n, size, maxw, bold, mono, slack) or two or lines
     return lines
+
+
+def _best_breaks(words: list[str], n: int, size, maxw, bold, mono, slack, balance=False) -> list[str] | None:
+    """Exactly n lines that fit, no one-word line and (unless balance) a last line that is no orphan, with the least
+    squared slack (DP); balance=True counts the last line's slack too, so the lines come out even."""
+    k = len(words)
+    if k > 80:
+        return None
+    best: dict[tuple[int, int], tuple[float, list[str]]] = {(0, 0): (0.0, [])}
+    for lines_done in range(n):
+        for (i, j), (cost, acc) in [(key, v) for key, v in best.items() if key[1] == lines_done]:
+            for e in range(i + 1, k + 1):
+                ln = " ".join(words[i:e])
+                if not fits(ln, size, maxw, bold, mono, slack):
+                    break
+                last = lines_done == n - 1
+                if last != (e == k) or (" " not in ln.replace(GLUE, " ") and k > n):
+                    continue
+                c = cost + (0 if last and not balance else (maxw - text_w(ln, size, bold, mono)) ** 2)
+                if (e, j + 1) not in best or c < best[(e, j + 1)][0]:
+                    best[(e, j + 1)] = (c, acc + [ln])
+    got = best.get((k, n))
+    return got[1] if got and (balance or not _orphan(got[1])) else None
 
 
 def _wrap_mono(s: str, size: float, maxw: float) -> list[str]:

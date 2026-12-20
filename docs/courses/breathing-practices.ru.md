@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Дыхательные практики**
 
-<sub>Группа: [Тело и здоровье](README.ru.md#group-body-health) · В продаже</sub>
+<sub>Группа: [Тело и здоровье](README.ru.md#group-body-health)</sub>
 
 # Дыхательные практики
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/breathing-practices)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/glance-breathing-practices.ru.svg" width="100%" alt="Коротко: Дыхательные практики — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/glance-breathing-practices.ru.svg" width="100%" alt="Коротко: Дыхательные практики — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -69,7 +69,7 @@ Igor Siberia
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/course-breathing-practices.ru.svg" width="100%" alt="Карта понятий курса «Дыхательные практики»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/course-breathing-practices.ru.svg" width="100%" alt="Карта понятий курса «Дыхательные практики»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

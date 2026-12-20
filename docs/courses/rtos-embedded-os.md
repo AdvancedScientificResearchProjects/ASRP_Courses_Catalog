@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **RTOS and Embedded OS**
 
-<sub>Group: [Engineering stack](README.md#group-engineering-stack) · On sale</sub>
+<sub>Group: [Engineering stack](README.md#group-engineering-stack)</sub>
 
 # RTOS and Embedded Operating Systems
 
@@ -13,7 +13,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/glance-rtos-embedded-os.en.svg" width="100%" alt="At a glance: RTOS and Embedded OS — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/glance-rtos-embedded-os.en.svg" width="100%" alt="At a glance: RTOS and Embedded OS — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -68,7 +68,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/course-rtos-embedded-os.en.svg" width="100%" alt="Concept map of RTOS and Embedded OS: 14 key concepts, 6 of them shared with other courses; 2 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/course-rtos-embedded-os.en.svg" width="100%" alt="Concept map of RTOS and Embedded OS: 14 key concepts, 6 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

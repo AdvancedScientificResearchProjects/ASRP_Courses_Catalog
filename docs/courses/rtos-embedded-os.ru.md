@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **RTOS и встраиваемые ОС**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # RTOS и встраиваемые операционные системы
 
@@ -13,7 +13,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/glance-rtos-embedded-os.ru.svg" width="100%" alt="Коротко: RTOS и встраиваемые ОС — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/glance-rtos-embedded-os.ru.svg" width="100%" alt="Коротко: RTOS и встраиваемые ОС — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -68,7 +68,7 @@ Valeria Ovseannicova, Denis Banchenko
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/course-rtos-embedded-os.ru.svg" width="100%" alt="Карта понятий курса «RTOS и встраиваемые ОС»: ключевых понятий — 14, из них общих с другими курсами — 6; связанных курсов — 2"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-rtos-embedded-os-mobile.ru.svg"><img src="../assets/visuals/course-rtos-embedded-os.ru.svg" width="100%" alt="Карта понятий курса «RTOS и встраиваемые ОС»: ключевых понятий — 14, из них общих с другими курсами — 6; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

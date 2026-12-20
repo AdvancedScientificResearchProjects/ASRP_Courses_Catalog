@@ -2,7 +2,7 @@
 """Catalog figure "What the courses are built on" (EN + RU, desktop + phone twin). Stdlib + PyYAML.
 
     docs/assets/knowledge-map/knowledge-map.<lang>.svg          one row per course: what it rests on
-    docs/assets/knowledge-map/knowledge-map-mobile.<lang>.svg   phone twin (340 wide; pages show it below 600 px)
+    docs/assets/knowledge-map/knowledge-map-mobile.<lang>.svg   phone twin (340 wide; pages show it up to 900 px, style.BREAKPOINT_PX)
 
 Data: data/courses/*.yaml, fields memory, hub_studies, hub_publications, school_texts, press_texts (read through
 tools/catalog.py, so private hub studies have no url and only public hub publications are kept).

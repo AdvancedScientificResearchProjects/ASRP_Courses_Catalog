@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Программирование встроенных систем**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # Программирование встроенных систем
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/glance-embedded-systems.ru.svg" width="100%" alt="Коротко: Программирование встроенных систем — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/glance-embedded-systems.ru.svg" width="100%" alt="Коротко: Программирование встроенных систем — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -88,7 +88,7 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 *Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/course-embedded-systems.ru.svg" width="100%" alt="Карта понятий курса «Программирование встроенных систем»: ключевых понятий — 19, из них общих с другими курсами — 12; связанных курсов — 5"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/course-embedded-systems.ru.svg" width="100%" alt="Карта понятий курса «Программирование встроенных систем»: ключевых понятий — 19, из них общих с другими курсами — 12; связанных курсов — 5"></picture>
 
 <details><summary>Описание рисунка</summary>
 

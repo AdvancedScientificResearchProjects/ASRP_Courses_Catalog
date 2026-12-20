@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Communication Protocols and Telemetry**
 
-<sub>Group: [Engineering stack](README.md#group-engineering-stack) · On sale</sub>
+<sub>Group: [Engineering stack](README.md#group-engineering-stack)</sub>
 
 # Communication Protocols and Telemetry
 
@@ -13,7 +13,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -68,7 +68,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: 15 key concepts, 9 of them shared with other courses; 6 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: 15 key concepts, 9 of them shared with other courses; 6 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

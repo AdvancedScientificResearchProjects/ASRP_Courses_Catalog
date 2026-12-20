@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Протоколы связи и телеметрия**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # Протоколы связи и телеметрия
 
@@ -13,7 +13,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/glance-communication-protocols.ru.svg" width="100%" alt="Коротко: Протоколы связи и телеметрия — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/glance-communication-protocols.ru.svg" width="100%" alt="Коротко: Протоколы связи и телеметрия — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -68,7 +68,7 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/course-communication-protocols.ru.svg" width="100%" alt="Карта понятий курса «Протоколы связи и телеметрия»: ключевых понятий — 15, из них общих с другими курсами — 9; связанных курсов — 6"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-communication-protocols-mobile.ru.svg"><img src="../assets/visuals/course-communication-protocols.ru.svg" width="100%" alt="Карта понятий курса «Протоколы связи и телеметрия»: ключевых понятий — 15, из них общих с другими курсами — 9; связанных курсов — 6"></picture>
 
 <details><summary>Описание рисунка</summary>
 

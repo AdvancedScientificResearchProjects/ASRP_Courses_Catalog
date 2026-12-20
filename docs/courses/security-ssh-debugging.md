@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Security, SSH and Debugging**
 
-<sub>Group: [Engineering stack](README.md#group-engineering-stack) · On sale</sub>
+<sub>Group: [Engineering stack](README.md#group-engineering-stack)</sub>
 
 # Security, SSH and Debugging
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -69,7 +69,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/course-security-ssh-debugging.en.svg" width="100%" alt="Concept map of Security, SSH and Debugging: 13 key concepts, 4 of them shared with other courses; 4 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/course-security-ssh-debugging.en.svg" width="100%" alt="Concept map of Security, SSH and Debugging: 13 key concepts, 4 of them shared with other courses; 4 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Таро: семиотика и герменевтика**
 
-**Таро: семиотика и герменевтика** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice) · В продаже</sub>
+**Таро: семиотика и герменевтика** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice)</sub>
 
 # Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-tarot-mobile.ru.svg"><img src="../assets/visuals/glance-tarot.ru.svg" width="100%" alt="Коротко: Таро: семиотика и герменевтика — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-tarot-mobile.ru.svg"><img src="../assets/visuals/glance-tarot.ru.svg" width="100%" alt="Коротко: Таро: семиотика и герменевтика — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -70,7 +70,7 @@ Denis Banchenko
 
 *Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-tarot-mobile.ru.svg"><img src="../assets/visuals/course-tarot.ru.svg" width="100%" alt="Карта понятий курса «Таро: семиотика и герменевтика»: ключевых понятий — 12, из них общих с другими курсами — 4; связанных курсов — 3"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-tarot-mobile.ru.svg"><img src="../assets/visuals/course-tarot.ru.svg" width="100%" alt="Карта понятий курса «Таро: семиотика и герменевтика»: ключевых понятий — 12, из них общих с другими курсами — 4; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

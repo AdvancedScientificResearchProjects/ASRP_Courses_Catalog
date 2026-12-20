@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **ИИ-агенты**
 
-<sub>Группа: [Искусственный интеллект](README.ru.md#group-ai) · В продаже</sub>
+<sub>Группа: [Искусственный интеллект](README.ru.md#group-ai)</sub>
 
 # ИИ-агенты — от теории к живым системам
 
@@ -13,7 +13,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-ai-agents-mobile.ru.svg"><img src="../assets/visuals/glance-ai-agents.ru.svg" width="100%" alt="Коротко: ИИ-агенты — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.ru.svg"><img src="../assets/visuals/glance-ai-agents.ru.svg" width="100%" alt="Коротко: ИИ-агенты — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -70,7 +70,7 @@ Mykhailo Kapustin
 
 *Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.ru.svg"><img src="../assets/visuals/course-ai-agents.ru.svg" width="100%" alt="Карта понятий курса «ИИ-агенты»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-ai-agents-mobile.ru.svg"><img src="../assets/visuals/course-ai-agents.ru.svg" width="100%" alt="Карта понятий курса «ИИ-агенты»: ключевых понятий — 11, из них общих с другими курсами — 2; связанных курсов — 2"></picture>
 
 <details><summary>Описание рисунка</summary>
 

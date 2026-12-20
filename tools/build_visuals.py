@@ -5,7 +5,7 @@
     docs/assets/visuals/catalog-map.<lang>.svg            every course by group; lines = shared concepts
     docs/assets/visuals/course-<slug>.<lang>.svg          one concept map per course
     docs/assets/visuals/glance-<slug>.<lang>.svg          "at a glance" strip at the top of each course card
-    docs/assets/visuals/NAME-mobile.<lang>.svg            phone twin of each (340 wide; pages show it below 600 px)
+    docs/assets/visuals/NAME-mobile.<lang>.svg            phone twin of each (340 wide; pages show it up to 900 px, style.BREAKPOINT_PX)
     docs/assets/visuals/icons/NAME.svg                    "Start here" icons (64x64, no text, alt="")
 
 Visual system: tools/style.py (engine and design tokens), colours and fonts from tools/theme/asrp-dark.json (vendored
@@ -215,30 +215,64 @@ def grid_order(m, cols: int) -> list:
 
 
 # ------------------------------------------------------------------ constellation (hero)
-def constellation(cv: Canvas, m, lang, x0, y0, x1, cols, motion=False) -> float:
-    """Course groups as clusters (hub hero pattern); lines join courses that share concepts. Returns bottom y."""
-    n = len(m["groups"])
-    cols = max(1, min(cols, n))
-    groups = grid_order(m, cols)
-    rows = -(-n // cols)
-    cw = (x1 - x0) / cols
-    size = cv.S["label"]
-    pos, cells = {}, []
-    y = y0
+def _label_boxes(lb, cx, ly, size) -> list:
+    """Boxes (x0, y0, x1, y1) of a centred group label (glyph in front of line 0), padded by 4 units."""
+    gw, step, out = size + 5, size + LEADING["tight"], []
+    for k, line in enumerate(lb):
+        lw = text_w(line, size, True) + (gw if k == 0 else 0)
+        base = ly + size + k * step
+        out.append((cx - lw / 2 - 4, base - size * 0.8 - 4, cx + lw / 2 + 4, base + size * 0.25 + 4))
+    return out
+
+
+def _crosses(seg, box) -> bool:
+    """Does segment ((xa, ya), (xb, yb)) pass through the box? (Sampled; boxes are >= 20 units, steps <= 2.)"""
+    (xa, ya), (xb, yb) = seg
+    n = max(2, int(math.hypot(xb - xa, yb - ya) / 2))
+    return any(box[0] <= xa + (xb - xa) * i / n <= box[2] and box[1] <= ya + (yb - ya) * i / n <= box[3]
+               for i in range(n + 1))
+
+
+def _constellation_layout(cv: Canvas, m, lang, groups, x0, y0, x1, cols, below) -> tuple:
+    """Positions for one choice of label placement: below[r] puts row r's group labels under its clusters."""
+    n, size = len(groups), cv.S["label"]
+    rows, cw = -(-n // cols), (x1 - x0) / cols
+    pos, cells, y = {}, [], y0
     for r in range(rows):
         row = groups[r * cols:(r + 1) * cols]
         rad = [0 if len(g["courses"]) == 1 else 10 + 5 * len(g["courses"]) for g in row]
         labels = [wrap(gname(g, lang), size, cw - 12 - (size + 5), True) for g in row]   # room for the glyph
         lab_h = max(len(lb) for lb in labels) * (size + LEADING["tight"])
         hmax = max(rad) + 18
-        cy = y + lab_h + 8 + hmax
+        cy = y + hmax if below[r] else y + lab_h + 8 + hmax
+        ly = cy + hmax + 4 if below[r] else y
         for i, (g, rr, lb) in enumerate(zip(row, rad, labels)):
             cx = x0 + cw * (i + 0.5) + (cw * 0.5 / max(len(row), 1) if len(row) < cols else 0) * (cols - len(row))
-            cells.append((g, cx, cy, rr, lb, y))
+            cells.append((g, cx, cy, rr, lb, ly))
             for k, c in enumerate(g["courses"]):
                 th = -math.pi / 2 + 2 * math.pi * k / len(g["courses"])
                 pos[c["slug"]] = (cx + rr * math.cos(th), cy + rr * math.sin(th))
-        y = cy + hmax + 16
+        y = (ly + lab_h if below[r] else cy + hmax) + 16
+    boxes = [bx for g, cx, cy, rr, lb, ly in cells for bx in _label_boxes(lb, cx, ly, size)]
+    hits = sum(_crosses((pos[a], pos[b]), bx) for (a, b) in m["pairs"] for bx in boxes)
+    return hits, pos, cells, y
+
+
+def constellation(cv: Canvas, m, lang, x0, y0, x1, cols, motion=False) -> float:
+    """Course groups as clusters (hub hero pattern); lines join courses that share concepts. Returns bottom y.
+
+    Labels sit above their clusters; a row whose label a link line would cross puts its labels below its clusters
+    instead (creative direction r5: a link never runs through a group name; a knockout halo is not enough). Of all
+    above/below choices the one with the fewest crossings wins, then the one with the fewest rows changed."""
+    n = len(m["groups"])
+    cols = max(1, min(cols, n))
+    groups = grid_order(m, cols)
+    rows = -(-n // cols)
+    size = cv.S["label"]
+    best = min(((_constellation_layout(cv, m, lang, groups, x0, y0, x1, cols, bl), bl)
+                for bl in itertools.product((False, True), repeat=rows)),
+               key=lambda t: (t[0][0], sum(t[1]), t[1]))
+    _, pos, cells, y = best[0]
     for g, cx, cy, rr, lb, ly in cells:
         cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rr + 18}" fill="{SURFACE["panel"]}" opacity="{OPACITY["halo"]}" '
                f'stroke="{SURFACE["border"]}" stroke-width="{STROKE["hairline"]}"/>')
@@ -498,7 +532,8 @@ def lanes(m, c, lang):
 def course_desc(m, c, lang):
     t = T[lang]
     shared, own = split_concepts(m, c)
-    head = f"{t['cm_name']}: {c['title_' + lang]}."
+    title = c["title_" + lang]
+    head = f"{t['cm_name']}: {title}" + ("" if title.rstrip().endswith((".", "!", "?", "…")) else ".")   # no "data.."
     if not shared and not c["related"]:
         return lines(head + f" {t['cm_s_none']}", f"{t['key_h']}: " + ", ".join(k[lang] for k in own) + ".",
                      *[f"{t['src_h']} ({t['kinds'].get(x.get('kind'), x.get('kind'))}): {source_line(x, lang)}" for x in c["sources"]])
@@ -792,22 +827,23 @@ def icons() -> dict[str, str]:
         "courses": icon(f'<path d="M12 20 Q22 15 32 20 V50 Q22 45 12 50 Z" stroke="{a}" {sw}/>'
                         f'<path d="M52 20 Q42 15 32 20 V50 Q42 45 52 50 Z" stroke="{a}" {sw}/>'
                         f'<path d="M17 27 H26 M17 33 H26 M38 27 H47 M38 33 H47" stroke="{mu}" {ln} stroke-linecap="round"/>', a),
-        # "Course groups": the three leaves are the three group accents (hub's green leaf would read as a 4th group)
+        # Icons follow the colour rule of style.py (typographer r5): gold only on "disclaimer" (read with care); the
+        # "Course groups" leaves are cyan / violet / cyan (hub's green leaf would read as a 4th group, gold as a caveat)
         "families": icon(f'<path d="M32 22 V30 M32 30 L18 42 M32 30 V42 M32 30 L46 42" stroke="{mu}" {sw}/>'
                          f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{a}"/>'
-                         f'<circle cx="32" cy="46" r="5" fill="{im}"/><circle cx="46" cy="46" r="5" fill="{a2}"/>', a),
+                         f'<circle cx="32" cy="46" r="5" fill="{a2}"/><circle cx="46" cy="46" r="5" fill="{a}"/>', a),
         "map": icon(f'<path d="M18 20 L32 30 L46 18 M18 20 L22 44 L32 30 L44 46 M46 18 L44 46" stroke="{a2}" {ln} fill="none" opacity="{OPACITY["icon_line"]}"/>'
                     f'<circle cx="18" cy="20" r="4.5" fill="{a}"/><circle cx="46" cy="18" r="4.5" fill="{a}"/>'
                     f'<circle cx="32" cy="30" r="5.5" fill="{tx}"/><circle cx="22" cy="44" r="4.5" fill="{a}"/>'
                     f'<circle cx="44" cy="46" r="4.5" fill="{bg}" stroke="{mu}" stroke-width="{STROKE["mark"]}" stroke-dasharray="{DASH["icon_ring"]}"/>', a2),
         "disclaimer": icon(f'<path d="M32 13 L52 49 H12 Z" stroke="{im}" {sw}/><path d="M32 26 V38" stroke="{im}" stroke-width="{STROKE["emphasis"]}" stroke-linecap="round"/>'
                            f'<circle cx="32" cy="44" r="2.4" fill="{im}"/>', im),
-        "structure": icon(f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{im}" {sw}/>'
+        "structure": icon(f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{a2}" {sw}/>'
                           f'<path d="M20 30 V48 M20 38 H30 M20 48 H30" stroke="{mu}" {sw}/>'
-                          f'<rect x="31" y="34" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/>', im),
+                          f'<rect x="31" y="34" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="{rt}" stroke="{a}" {sw}/>', a2),
         "ecosystem": icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" {ln}/>'
                           f'<circle cx="32" cy="32" r="7" fill="{a}"/><circle cx="17" cy="19" r="4.5" fill="{v}"/><circle cx="47" cy="19" r="4.5" fill="{a2}"/>'
-                          f'<circle cx="17" cy="45" r="4.5" fill="{im}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),
+                          f'<circle cx="17" cy="45" r="4.5" fill="{a}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),
         "agents": icon(f'<path d="M18 12 H38 L46 20 V52 H18 Z" stroke="{mu}" {sw}/><path d="M38 12 V20 H46" stroke="{mu}" {sw}/>'
                        f'<path d="M24 31 L30 36 L24 41" stroke="{a}" {sw}/><path d="M33 42 H41" stroke="{a}" {sw}/>', a2),
         "knowledge": icon(f'<path d="M14 50 H50" stroke="{mu}" {sw}/>'

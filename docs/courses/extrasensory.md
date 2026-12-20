@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Extrasensory Perception (author's approach)**
 
-**Extrasensory Perception (author's approach)** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice) · On sale</sub>
+**Extrasensory Perception (author's approach)** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice)</sub>
 
 # Neuroengineering: Metaphysical activation of extrasensory perception by unlocking low-activity areas of the brain - the synergy of neurotraining, high technology application, respiration deviation, and Tarot system as areas of scientific research, taking into account individual characteristics, including human genetics and microbiome within the 'Human Body Nutrition System' ('Body Food System')
 
@@ -15,7 +15,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -73,7 +73,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.en.svg"><img src="../assets/visuals/course-extrasensory.en.svg" width="100%" alt="Concept map of Extrasensory Perception (author's approach): 15 key concepts, 8 of them shared with other courses; 5 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-extrasensory-mobile.en.svg"><img src="../assets/visuals/course-extrasensory.en.svg" width="100%" alt="Concept map of Extrasensory Perception (author's approach): 15 key concepts, 8 of them shared with other courses; 5 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

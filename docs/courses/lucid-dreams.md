@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Lucid Dreams**
 
-**Lucid Dreams** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice) · On sale</sub>
+**Lucid Dreams** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice)</sub>
 
 # Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data.
 
@@ -15,7 +15,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -73,11 +73,11 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/course-lucid-dreams.en.svg" width="100%" alt="Concept map of Lucid Dreams: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/course-lucid-dreams.en.svg" width="100%" alt="Concept map of Lucid Dreams: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 
-Course concept map: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data..
+Course concept map: Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics. The Synergy of Exploring Transcendental States of Consciousness, Paradoxical Sleep, and Neurotraining (including the use of Virtual Reality and other technologies for training consciousness to navigate in multidimensional spaces), taking into account individual characteristics within the 'Human Body Nutrition System' ('Body Food System'), based on genetic analysis of humans and their microbiome and/or individual biometric data.
 
 - Extrasensory Perception (author's approach) (4 shared): Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state.
 - Artifacts (2 shared): Assembly point and cocoon (school teaching), Author's model of the school.

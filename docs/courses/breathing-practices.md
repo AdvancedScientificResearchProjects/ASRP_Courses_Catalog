@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Breathing Practices**
 
-<sub>Group: [Body and health practice](README.md#group-body-health) · On sale</sub>
+<sub>Group: [Body and health practice](README.md#group-body-health)</sub>
 
 # Breathing Practices
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -69,7 +69,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

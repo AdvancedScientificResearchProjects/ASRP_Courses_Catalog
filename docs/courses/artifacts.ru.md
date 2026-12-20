@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Артефакты**
 
-**Артефакты** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice) · В продаже</sub>
+**Артефакты** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice)</sub>
 
 # Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-artifacts-mobile.ru.svg"><img src="../assets/visuals/glance-artifacts.ru.svg" width="100%" alt="Коротко: Артефакты — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.ru.svg"><img src="../assets/visuals/glance-artifacts.ru.svg" width="100%" alt="Коротко: Артефакты — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -69,7 +69,7 @@ Denis Banchenko
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-artifacts-mobile.ru.svg"><img src="../assets/visuals/course-artifacts.ru.svg" width="100%" alt="Карта понятий курса «Артефакты»: ключевых понятий — 12, из них общих с другими курсами — 3; связанных курсов — 3"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-artifacts-mobile.ru.svg"><img src="../assets/visuals/course-artifacts.ru.svg" width="100%" alt="Карта понятий курса «Артефакты»: ключевых понятий — 12, из них общих с другими курсами — 3; связанных курсов — 3"></picture>
 
 <details><summary>Описание рисунка</summary>
 

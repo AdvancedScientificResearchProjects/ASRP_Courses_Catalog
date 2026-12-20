@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **UAP Reverse Engineering**
 
-**UAP Reverse Engineering** · <sub>Group: [UAP studies](README.md#group-uap) · In development, not on sale</sub>
+**UAP Reverse Engineering** · <sub>Group: [UAP studies](README.md#group-uap)</sub>
 
 # UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** **In development, not on sale.**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -53,7 +53,7 @@ Program in development, not published.
 
 *Topics drawn from the course repository; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/course-uap-reverse-engineering.en.svg" width="100%" alt="Concept map of UAP Reverse Engineering: 13 key concepts, 2 of them shared with other courses; 1 related course"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/course-uap-reverse-engineering.en.svg" width="100%" alt="Concept map of UAP Reverse Engineering: 13 key concepts, 2 of them shared with other courses; 1 related course"></picture>
 
 <details><summary>Figure description</summary>
 

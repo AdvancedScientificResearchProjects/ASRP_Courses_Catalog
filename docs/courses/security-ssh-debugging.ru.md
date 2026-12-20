@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Безопасность, SSH и отладка**
 
-<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack) · В продаже</sub>
+<sub>Группа: [Инженерный стек](README.ru.md#group-engineering-stack)</sub>
 
 # Безопасность, SSH и отладка
 
@@ -14,7 +14,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/security-ssh-and-debugging)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/glance-security-ssh-debugging.ru.svg" width="100%" alt="Коротко: Безопасность, SSH и отладка — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/glance-security-ssh-debugging.ru.svg" width="100%" alt="Коротко: Безопасность, SSH и отладка — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -69,7 +69,7 @@ Valeria Ovseannicova
 
 *Темы по репозиторию курса; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/course-security-ssh-debugging.ru.svg" width="100%" alt="Карта понятий курса «Безопасность, SSH и отладка»: ключевых понятий — 13, из них общих с другими курсами — 4; связанных курсов — 4"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-security-ssh-debugging-mobile.ru.svg"><img src="../assets/visuals/course-security-ssh-debugging.ru.svg" width="100%" alt="Карта понятий курса «Безопасность, SSH и отладка»: ключевых понятий — 13, из них общих с другими курсами — 4; связанных курсов — 4"></picture>
 
 <details><summary>Описание рисунка</summary>
 

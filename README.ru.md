@@ -10,7 +10,7 @@
 Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; ничто здесь не является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Каталог курсов ASRP: 15 курсов в 6 группах (14 в продаже, 1 в разработке)"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Каталог курсов ASRP: 15 курсов в 6 группах (14 в продаже, 1 в разработке)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -55,7 +55,7 @@
 
 Курсы по группам. На рисунке диск с числом отмечает два курса с общими понятиями (на телефоне — карточка на группу).
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/catalog-map-mobile.ru.svg"><img src="docs/assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: 15 курсов в 6 группах и пары курсов с общими понятиями (28 понятий общие для двух и более курсов)"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/catalog-map-mobile.ru.svg"><img src="docs/assets/visuals/catalog-map.ru.svg" width="100%" alt="Карта каталога: 15 курсов в 6 группах и пары курсов с общими понятиями (28 понятий общие для двух и более курсов)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -111,7 +111,7 @@
 
 Каждый курс опирается на понятия базы знаний ASRP (закрыта: названия без ссылок), на исследования и публикации хаба исследований ASRP (связанное чтение, а не подтверждение) и на открытые тексты школы и прессы. Каждая карточка перечисляет их в разделе «На чём построен».
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.ru.svg"><img src="docs/assets/knowledge-map/knowledge-map.ru.svg" width="100%" alt="Карта знаний: для каждого курса — понятия памяти ASRP (закрыта, 27), материалы хаба исследований (3 открыто, 3 ещё не опубликовано), тексты школы (31) и прессы (7)"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.ru.svg"><img src="docs/assets/knowledge-map/knowledge-map.ru.svg" width="100%" alt="Карта знаний: для каждого курса — понятия памяти ASRP (закрыта, 27), материалы хаба исследований (3 открыто, 3 ещё не опубликовано), тексты школы (31) и прессы (7)"></picture>
 
 <details><summary>Описание рисунка</summary>
 

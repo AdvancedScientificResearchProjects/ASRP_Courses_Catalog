@@ -8,7 +8,7 @@
 
 All 15 courses of the catalog, by group. Each card opens with its frame.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses in 6 groups and the pairs of courses that share concepts (28 concepts are shared by two or more courses)"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/catalog-map-mobile.en.svg"><img src="../assets/visuals/catalog-map.en.svg" width="100%" alt="Catalog map: 15 courses in 6 groups and the pairs of courses that share concepts (28 concepts are shared by two or more courses)"></picture>
 
 <details><summary>Figure description</summary>
 

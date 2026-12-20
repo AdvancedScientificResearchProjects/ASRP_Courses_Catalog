@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **Tarot: Semiotics and Hermeneutics**
 
-**Tarot: Semiotics and Hermeneutics** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice) · On sale</sub>
+**Tarot: Semiotics and Hermeneutics** · <sub>Group: [Consciousness and practice](README.md#group-consciousness-practice)</sub>
 
 # Course on the technology of interaction and synergy in the Tarot system as a field of study: semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes
 
@@ -14,7 +14,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -70,7 +70,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-tarot-mobile.en.svg"><img src="../assets/visuals/course-tarot.en.svg" width="100%" alt="Concept map of Tarot: Semiotics and Hermeneutics: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-tarot-mobile.en.svg"><img src="../assets/visuals/course-tarot.en.svg" width="100%" alt="Concept map of Tarot: Semiotics and Hermeneutics: 12 key concepts, 4 of them shared with other courses; 3 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

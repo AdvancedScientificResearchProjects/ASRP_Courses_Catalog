@@ -2,7 +2,7 @@
 
 [ASRP Courses Catalog](../../README.md) › [Courses](README.md) › **AI Agents**
 
-<sub>Group: [Artificial intelligence](README.md#group-ai) · On sale</sub>
+<sub>Group: [Artificial intelligence](README.md#group-ai)</sub>
 
 # AI Agents — From Theory to Living Systems
 
@@ -13,7 +13,7 @@
 
 **Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents — group, status, frame, size and languages"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents — group, status, frame, size and languages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -70,7 +70,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 *Topics drawn from the course repository and the site program; the sold version may differ.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-ai-agents-mobile.en.svg"><img src="../assets/visuals/course-ai-agents.en.svg" width="100%" alt="Concept map of AI Agents: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-ai-agents-mobile.en.svg"><img src="../assets/visuals/course-ai-agents.en.svg" width="100%" alt="Concept map of AI Agents: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
 <details><summary>Figure description</summary>
 

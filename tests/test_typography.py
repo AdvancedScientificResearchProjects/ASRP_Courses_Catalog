@@ -86,3 +86,96 @@ def test_school_name_spelled_as_the_school_does(built_root):
             assert "Arcanum 12th" not in p.read_text(encoding="utf-8"), p.name
     m = catalog.load(built_root)
     assert all("Arcanum 12th" not in str(e) for e in m["ecosystem"])
+
+
+# ------------------------------------------------------------------ r5: short function words never end a line
+HANG_RU = {"и", "в", "во", "на", "не", "Не", "с", "со", "к", "ко", "о", "об", "у", "по", "за", "из", "от", "до", "а", "но",
+           "для", "при", "без"}
+HANG_EN = {"a", "an", "the", "of", "to", "in", "on", "and", "or", "for", "by", "not"}
+_TEXT_EL = re.compile(r'<(text|tspan)\b([^>]*)>([^<]*)</\1>')
+
+
+def _attr(attrs: str, name: str) -> str:
+    m = re.search(rf'\b{name}="([^"]*)"', attrs)
+    return m.group(1) if m else ""
+
+
+def wrapped_line_ends(svg: str):
+    """(line, next line) for every <text>/<tspan> continued by the next one: same x, size, weight, fill and anchor,
+    next baseline 0..2 sizes lower (how Canvas.para writes a wrapped paragraph)."""
+    from html import unescape
+    els = [(m.group(2), unescape(m.group(3)).strip()) for m in _TEXT_EL.finditer(svg)]
+    keys = ("x", "font-size", "font-weight", "fill", "text-anchor")
+    for (a, s), (b, t) in zip(els, els[1:]):
+        if s and t and all(_attr(a, k) == _attr(b, k) for k in keys):
+            dy = float(_attr(b, "y") or 0) - float(_attr(a, "y") or 0)
+            if 0 < dy <= 2 * float(_attr(a, "font-size") or 0):
+                yield s, t
+
+
+def test_wrap_binds_short_words():
+    s = "Не является научно подтверждённым методом · Не медицинская рекомендация и не замена врача"
+    for maxw in range(60, 500, 7):
+        for ln in style.wrap(s, 15, maxw, True):
+            assert ln.split()[-1] not in HANG_RU or ln == style.wrap(s, 15, maxw, True)[-1], (maxw, ln)
+            assert not ln.startswith("·"), (maxw, ln)
+    assert style.GLUE not in "".join(style.wrap("Body and health practice of the school", 14, 90, True))
+
+
+def test_no_line_ends_in_a_short_function_word(built_root):
+    bad = []
+    for p in sorted((built_root / "docs" / "assets").rglob("*.svg")):
+        svg = p.read_text(encoding="utf-8")
+        for line, nxt in wrapped_line_ends(svg):
+            if line.split()[-1] in HANG_RU | HANG_EN or nxt.startswith("·"):
+                bad.append((p.name, line, nxt))
+        for m in _TEXT_EL.finditer(svg):
+            if m.group(3).strip().startswith("·"):
+                bad.append((p.name, m.group(3), ""))
+    assert not bad, bad[:20]
+
+
+def test_hero_links_never_cross_a_group_label(built_root):
+    from html import unescape
+    for name in ("hero-banner", "hero-banner-mobile"):
+        for lang in ("en", "ru"):
+            svg = (built_root / "docs" / "assets" / "visuals" / f"{name}.{lang}.svg").read_text(encoding="utf-8")
+            segs = [tuple(map(float, m)) for m in re.findall(
+                r'<line x1="([\d.]+)" y1="([\d.]+)" x2="([\d.]+)" y2="([\d.]+)" stroke="%s"' % style.col("link"), svg)]
+            assert segs, (name, lang)
+            boxes = []
+            for m in _TEXT_EL.finditer(svg):
+                a, s = m.group(2), unescape(m.group(3))
+                if "paint-order" not in a:          # group labels carry the halo; other text is outside the art
+                    continue
+                size, x, y = float(_attr(a, "font-size")), float(_attr(a, "x")), float(_attr(a, "y"))
+                w = style.text_w(s, size, True)
+                boxes.append((x - w / 2, y - size * 0.75, x + w / 2, y + size * 0.2))
+            for x1, y1, x2, y2 in segs:
+                for b in boxes:
+                    for i in range(101):
+                        px, py = x1 + (x2 - x1) * i / 100, y1 + (y2 - y1) * i / 100
+                        assert not (b[0] <= px <= b[2] and b[1] <= py <= b[3]), (name, lang, (x1, y1, x2, y2), b)
+
+
+def test_card_head_states_status_once_and_no_double_full_stop(built_root):
+    for p in sorted((built_root / "docs" / "courses").glob("*.md")):
+        if p.stem.startswith("README"):
+            continue
+        text = p.read_text(encoding="utf-8")
+        head = text.split("\n# ", 1)[0]
+        assert not re.search(r"<sub>[^<]*(On sale|In development|В продаже|В разработке)", head), p.name
+        assert len(re.findall(r"^\*\*(Status|Статус) ", text, re.M)) == 1, p.name
+        assert not re.search(r"[^.]\.\.(?:\s|$)", text), p.name
+
+
+def test_gold_only_on_the_disclaimer_icon(built_root):
+    for p in sorted((built_root / "docs" / "assets" / "visuals" / "icons").glob("*.svg")):
+        has_gold = style.ACCENT["gold"].lower() in p.read_text(encoding="utf-8").lower()
+        assert has_gold == (p.stem == "disclaimer"), p.name
+
+
+def test_phone_twin_breakpoint_is_the_style_token(built_root):
+    readme = (built_root / "README.md").read_text(encoding="utf-8")
+    assert style.PHONE_MEDIA == "(max-width: 900px)" and f'media="{style.PHONE_MEDIA}"' in readme
+    assert 'media="(max-width: 600px)"' not in readme

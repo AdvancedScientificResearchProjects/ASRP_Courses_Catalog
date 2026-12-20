@@ -2,7 +2,7 @@
 
 [Каталог курсов ASRP](../../README.ru.md) › [Курсы](README.ru.md) › **Экстрасенсорное восприятие (авторский подход)**
 
-**Экстрасенсорное восприятие (авторский подход)** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice) · В продаже</sub>
+**Экстрасенсорное восприятие (авторский подход)** · <sub>Группа: [Сознание и практика](README.ru.md#group-consciousness-practice)</sub>
 
 # Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных областей головного мозга - синергия нейротренинга, применения высоких технологий, девиации дыхания и системы Таро, как области научных исследований, с учетом индивидуальных особенностей, включая генетику и микробиом человека в рамках 'Системы Питания Человеческого Тела' ('Body Food System')
 
@@ -15,7 +15,7 @@
 
 **Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/glance-extrasensory-mobile.ru.svg"><img src="../assets/visuals/glance-extrasensory.ru.svg" width="100%" alt="Коротко: Экстрасенсорное восприятие (авторский подход) — группа, статус, рамка, объём и языки"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.ru.svg"><img src="../assets/visuals/glance-extrasensory.ru.svg" width="100%" alt="Коротко: Экстрасенсорное восприятие (авторский подход) — группа, статус, рамка, объём и языки"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -73,7 +73,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 *Темы по репозиторию курса и программе сайта; продаваемая версия может отличаться.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/course-extrasensory-mobile.ru.svg"><img src="../assets/visuals/course-extrasensory.ru.svg" width="100%" alt="Карта понятий курса «Экстрасенсорное восприятие (авторский подход)»: ключевых понятий — 15, из них общих с другими курсами — 8; связанных курсов — 5"></picture>
+<picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-extrasensory-mobile.ru.svg"><img src="../assets/visuals/course-extrasensory.ru.svg" width="100%" alt="Карта понятий курса «Экстрасенсорное восприятие (авторский подход)»: ключевых понятий — 15, из них общих с другими курсами — 8; связанных курсов — 5"></picture>
 
 <details><summary>Описание рисунка</summary>
 
