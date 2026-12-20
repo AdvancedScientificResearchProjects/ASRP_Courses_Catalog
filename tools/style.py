@@ -46,9 +46,9 @@ SURFACE = {
 }
 TEXT = {"primary": C["text"], "muted": C["muted"], "on_accent": C["bg"]}   # on_accent: number inside a violet disc
 ACCENT = {
-    "cyan": C["accent"],        # #38BDF8 on sale, shared concept, kicker; group accent engineering / AI / maths
-    "violet": C["accent2"],     # #818CF8 course-to-course links; group accent consciousness practice / UAP
-    "gold": C["implemented"],   # #FBBF24 caveat frame (esoteric / health); group accent body and health
+    "cyan": C["accent"],        # #38BDF8 on sale, shared concept, public item, kicker; group accent engineering / AI / maths
+    "violet": C["accent2"],     # #818CF8 course-to-course links; ASRP memory (private); group accent consciousness / UAP
+    "gold": C["implemented"],   # #FBBF24 "read with care": caveat frame (esoteric / health); group accent body and health
     "green": C["verified"],     # #34D399 icon detail only (hub "families" / "ecosystem" icons)
     "grey": C["planned"],       # #94A3B8 in development, not on sale
     "red": C["blocked"],        # #F87171 unused in the catalog; kept for 1:1 parity with the theme
@@ -57,6 +57,14 @@ _HUE_KEY = {"cyan": "accent", "violet": "accent2", "gold": "implemented", "green
             "red": "blocked"}
 
 # meaning -> theme colour key. Colour is never the only signal: every status also has a shape and a word.
+# Colour semantics (colorist, round 3), the same in the hero, catalog map, course cards and knowledge map:
+#   cyan   = a concept or item you can see: on-sale course (filled dot), shared concept (chip), public item (filled mark)
+#   violet = a relation between courses: link line, numbered pair disc, related-course lane; and the private ASRP memory
+#            concept (dashed square), which is never drawn as a link
+#   gold   = read with care: the ◆ frame line of esoteric and health courses and the body & health group, all of whose
+#            courses carry the health frame. Gold is not used for "in development" (the theme's gold key is
+#            "implemented"; an unfinished course is the theme's grey "planned") nor for decoration.
+#   grey   = not yet: in development (dashed ring), hub study not yet published (dashed ring)
 ROLE = {
     "on-sale": "accent",          # filled cyan dot: on sale on the school website
     "in-development": "planned",  # dashed grey ring: in development, not on sale
@@ -68,6 +76,9 @@ ROLE = {
     # gold = the family header's caveat line (hub/press header(note=...)): the frame marker of esoteric and
     # health courses ("practice and tradition", "not medical advice"); always with the ◆ shape and the words
     "caveat": "implemented",
+    "memory": "accent2",          # ASRP memory concept (private): dashed violet square
+    "public": "accent",           # public text, hub study or publication: filled cyan mark
+    "unpublished": "planned",     # hub study not yet published: dashed grey ring
 }
 CAVEAT_MARK = "◆"
 # per-group accent, shown with the group name in a badge, so colour is never the only signal
@@ -121,18 +132,24 @@ STROKE = {
     "halo": 4,          # background-coloured outline behind labels over lines
 }
 DASH = {"ring": "3 2.4", "lane": "4 3", "icon_ring": "2.5 2", "icon_bar": "3 2"}
-# course-to-course lines (>= .62 keeps accent2 over bg at >= 3:1, WCAG 1.4.11 non-text contrast); group halo discs;
-# stroke of "own" concept boxes (secondary to the cyan shared concepts, still >= 3:1 over bg)
+# WCAG 1.4.11 (non-text >= 3:1), measured by compositing the accent at this opacity over the darkest and the lightest
+# surface it sits on (bg .. panel_hi; colorist round 3): link .7 -> violet 3.67 over bg, 3.44 over a halo disc;
+# card .7 -> violet 3.15 over panel_hi (was .55: 2.48); own .55 -> muted 3.14; chip .65 -> violet 3.22 over bg2;
+# diagonal .6 -> muted 3.46 over panel_hi (was .5: 2.84). "empty" (no shared concept) stays faint on purpose: it marks
+# an absence, and the row guide and the column number carry the position.
 OPACITY = {
-    "link": ".62", "halo": ".7", "own": ".55",
+    "link": ".7", "halo": ".7", "own": ".55",
     "chip": ".65",          # chip outline (hub legend chip)
     "dot_halo": ".16",      # glow disc around the on-sale dot (hub public study)
-    "card": ".55",          # group card / matrix block outline in the group accent
+    "card": ".7",           # group card / matrix block outline in the group accent
     "lane": ".7",           # related-course lane outline
     "guide": ".6",          # matrix row guide
-    "diagonal": ".5",       # matrix self cell dash
+    "diagonal": ".6",       # matrix self cell dash
     "empty": ".45",         # matrix empty cell dot
     "icon_line": ".8",      # link lines inside the map icon
+    # outer edge of every figure in muted text colour: 3.12:1 against the GitHub dark page #0d1117, where the theme
+    # border (#2A3B5E) is 1.70:1 and the card would melt into the page; on a white page the dark card is 18.7:1 anyway
+    "edge": ".5",
 }
 
 
@@ -294,7 +311,7 @@ class Canvas:
                 f'</linearGradient></defs>'
                 f'<rect width="{self.w}" height="{h}" rx="{RADIUS["canvas"]}" fill="url(#bgg)"/>'
                 f'<rect x="0.5" y="0.5" width="{self.w - 1}" height="{h - 1}" rx="{RADIUS["canvas"]}" fill="none" '
-                f'stroke="{SURFACE["border"]}"/>')
+                f'stroke="{TEXT["muted"]}" stroke-opacity="{OPACITY["edge"]}"/>')
         return head + "".join(self.els) + "</svg>\n"
 
 

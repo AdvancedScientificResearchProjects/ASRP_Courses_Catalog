@@ -446,7 +446,8 @@ def catalog_map(m, lang, w):
         if k < len(m["shared"]):
             y = cv.para(cv.pad, y, t["top"](k, len(m["shared"])), cv.S["small"], w - 2 * cv.pad,
                         cv.S["small"] + LEADING["snug"], fill=TEXT["muted"])
-        y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("link"), None)
+        # concepts are cyan wherever they are drawn (course cards too); violet stays for the course pairs above
+        y = chips(cv, cv.pad, y, [(f"{e[lang]} · {len(e['courses'])}", col("shared"), None)
                                   for e in m["shared"][:k]]) + 10
     y = footer(cv, y + SPACE["xs"], SRC[lang])
     return cv.svg(y, t["map_t"](m), catalog_desc(m, lang, cv.phone), lang)
@@ -590,7 +591,7 @@ def course_map(m, c, lang, w):
                     y = cv.para(cv.pad + 18, y, t["also"], S["label"], w - 2 * cv.pad - 18,
                                 S["label"] + LEADING["normal"], weight=B, fill=TEXT["muted"])
                 y = cv.para(cv.pad + 18, y, f"{t['via']}: " + ", ".join(vias), S["small"], w - 2 * cv.pad - 18,
-                            S["small"] + LEADING["normal"], fill=col("link")) + SPACE["xs"]
+                            S["small"] + LEADING["normal"], fill=col("shared")) + SPACE["xs"]   # concept names: cyan
     y = footer(cv, y + SPACE["sm"], ("Data: " if lang == "en" else "Данные: ") + f"data/courses/{c['slug']}.yaml")
     return cv.svg(y, f"{t['cm_k']}: {short(c, lang)}", course_desc(m, c, lang), lang)
 
@@ -606,8 +607,9 @@ def icons() -> dict[str, str]:
         "courses": icon(f'<path d="M12 20 Q22 15 32 20 V50 Q22 45 12 50 Z" stroke="{a}" {sw}/>'
                         f'<path d="M52 20 Q42 15 32 20 V50 Q42 45 52 50 Z" stroke="{a}" {sw}/>'
                         f'<path d="M17 27 H26 M17 33 H26 M38 27 H47 M38 33 H47" stroke="{mu}" {ln} stroke-linecap="round"/>', a),
+        # "Course groups": the three leaves are the three group accents (hub's green leaf would read as a 4th group)
         "families": icon(f'<path d="M32 22 V30 M32 30 L18 42 M32 30 V42 M32 30 L46 42" stroke="{mu}" {sw}/>'
-                         f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{v}"/>'
+                         f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{a}"/>'
                          f'<circle cx="32" cy="46" r="5" fill="{im}"/><circle cx="46" cy="46" r="5" fill="{a2}"/>', a),
         "map": icon(f'<path d="M18 20 L32 30 L46 18 M18 20 L22 44 L32 30 L44 46 M46 18 L44 46" stroke="{a2}" {ln} fill="none" opacity="{OPACITY["icon_line"]}"/>'
                     f'<circle cx="18" cy="20" r="4.5" fill="{a}"/><circle cx="46" cy="18" r="4.5" fill="{a}"/>'
