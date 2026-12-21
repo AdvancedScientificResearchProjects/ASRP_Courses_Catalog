@@ -158,7 +158,7 @@ Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/proje
 
 Other public ASRP repositories:
 
-- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry hub of ASRP studies, publications and patents
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry hub of ASRP studies, publications and patent applications
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents

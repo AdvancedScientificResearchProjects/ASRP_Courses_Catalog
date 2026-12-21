@@ -158,7 +158,7 @@
 
 Другие публичные репозитории ASRP:
 
-- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): хаб-реестр исследований, публикаций и патентов ASRP
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): хаб-реестр исследований, публикаций и патентных заявок ASRP
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): медиакаталог: интервью, статьи и материалы об ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): документы прессы и публикаций
