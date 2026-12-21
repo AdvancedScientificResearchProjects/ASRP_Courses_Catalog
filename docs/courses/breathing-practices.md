@@ -32,7 +32,7 @@ At a glance: Breathing Practices.
 
 ## What it is and who it is for
 
-A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress. The course repository describes it as free of medical promises.
+A course on breathing as a practice for study, sport and everyday life. The school's published programme so far is one introductory module; the programme is in development.
 
 **For whom:** The school does not state an audience. For learners who want a structured breathing practice for study, sport and everyday stress.
 
@@ -55,13 +55,9 @@ Igor Siberia
 
 ## Program
 
-*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 1 module under other titles; the repository draft has 5 topics, listed here.*
+*Per the school's published programme: module titles as listed on the school website. Programme in development: so far the school website lists one introductory module.*
 
-1. Physiology and baseline
-2. Safety and contraindications
-3. Slow breathing and rhythm
-4. HRV and biofeedback
-5. Integration and practice
+1. Introduction
 
 ## Learning outcomes
 
@@ -69,7 +65,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 ## Key concepts
 
-*Topics drawn from the course repository; the sold version may differ.*
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-breathing-practices-mobile.en.svg"><img src="../assets/visuals/course-breathing-practices.en.svg" width="100%" alt="Concept map of Breathing Practices: 11 key concepts, 2 of them shared with other courses; 2 related courses"></picture>
 
@@ -113,7 +109,6 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 |---|---|---|
 | The course repository marks the course status as draft. | E1: a document exists, data not shown | stated |
 | The course's safety file rules out breath holds, hyperventilation and intensive practice in pregnancy, cardiovascular or neurological risk, panic states, or without medical clearance. | E1: a document exists, data not shown | stated |
-| The course repository describes the course as covering breathing physiology, self-observation, slow breathing, HRV and biofeedback, without medical promises. | E1: a document exists, data not shown | stated |
 | The course page shows 1 lesson in 1 module. | E1: a document exists, data not shown | stated |
 | The school's website offers the course under the title quoted in the evidence, on its English and Russian pages. | E1: a document exists, data not shown | stated |
 

@@ -502,3 +502,53 @@ def test_readme_programme_source_line_is_true_per_course(built_root):
             assert name in line, (lang, c["slug"], kind, line)
         assert ("(repository draft)" in line or "(черновик репозитория)" in line) == bool(draft)
         assert ("(not published)" in line or "(не опубликована)" in line) == bool(none)
+
+
+# Owner decision 2026-12-21: Artifacts and Breathing Practices show the programme as on the school website (one
+# module, "Introduction"); the course repository draft topics appear nowhere in the public output or data.
+DRAFT_TOPICS = {
+    "artifacts": ["The artifact as a system", "Material, symbol and design", "Production and documentation",
+                  "Magical machines and wearables", "Evaluation, ethics and operation", "Материал, символ и дизайн",
+                  "Производство и документация", "Магические машины и носимые устройства",
+                  "Оценка, этика и эксплуатация"],
+    "breathing-practices": ["Physiology and baseline", "Safety and contraindications", "Slow breathing and rhythm",
+                            "HRV and biofeedback", "Integration and practice", "Физиология и исходный уровень",
+                            "Безопасность и противопоказания", "Медленное дыхание и ритм",
+                            "ВСР и биологическая обратная связь", "Интеграция и практика"],
+}
+
+
+def test_no_repository_draft_topics_for_artifacts_and_breathing(built_root):
+    m = catalog.load(built_root)
+    for slug, topics in DRAFT_TOPICS.items():
+        c = m["by_slug"].get(slug)
+        if not c:
+            continue
+        assert c["program"]["source"].startswith("site"), slug
+        assert [(it["en"], it["ru"]) for it in c["program"]["items"]] == [("Introduction", "Вступление")], slug
+        assert "in development" in c["program_note_en"] and "в разработке" in c["program_note_ru"], slug
+        files = outputs(built_root) + [built_root / "data" / "courses" / f"{slug}.yaml"]
+        files += sorted((built_root / "knowledge").glob("*.yaml"))
+        for f in files:
+            text = f.read_text(encoding="utf-8").lower()
+            for t in topics:
+                assert t.lower() not in text, (slug, t, f.relative_to(built_root).as_posix())
+        for lang in ("en", "ru"):
+            card = (built_root / "docs" / "courses" / f"{slug}{'.ru' if lang == 'ru' else ''}.md").read_text(encoding="utf-8")
+            assert build_pages.L[lang]["prog_site"] in card and build_pages.L[lang]["prog_draft"] not in card
+
+
+def test_license_files_are_the_official_texts(built_root):
+    """LICENSE is the vendored CC BY 4.0 legal code byte for byte (nothing prepended); LICENSE-CODE the MIT text."""
+    lic = build_pages.LICENSE_DIR
+    cc = (lic / "CC-BY-4.0.txt").read_bytes()
+    assert cc.startswith(b"Attribution 4.0 International\n") and b"Creative Commons may be contacted at" in cc
+    assert (built_root / "LICENSE").read_bytes() == cc
+    mit = (built_root / "LICENSE-CODE").read_text(encoding="utf-8")
+    assert mit.startswith("MIT License\n\nCopyright (c) 2023-2026 Advanced Scientific Research Projects LLC\n\nPermission")
+    tmpl = (lic / "MIT.txt").read_text(encoding="utf-8")
+    assert mit == tmpl.replace("[year]", "2023-2026").replace("[fullname]", "Advanced Scientific Research Projects LLC")
+    notice = (built_root / "NOTICE").read_text(encoding="utf-8")
+    assert "CC BY 4.0" in notice and "tools/ and tests/" in notice and "MIT" in notice
+    assert "commercial product" in notice
+    assert "license: CC-BY-4.0" in (built_root / "CITATION.cff").read_text(encoding="utf-8")

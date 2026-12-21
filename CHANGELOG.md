@@ -10,6 +10,12 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-21
+
+### Changed
+- Artifacts and Breathing Practices show the programme as the school website publishes it (one module, "Introduction"), marked as in development; the course repository draft topics are no longer shown anywhere in the catalog.
+- `LICENSE` is the full official CC BY 4.0 legal code and `LICENSE-CODE` the full MIT License text, so that licence detection recognises them; `NOTICE` keeps the split (text, data and figures CC BY 4.0; `tools/` and `tests/` MIT; the courses themselves not licensed).
+
 ## [1.1.0] - 2026-12-21
 
 ### Changed

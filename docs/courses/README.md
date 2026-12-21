@@ -60,7 +60,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 
 <a id="group-body-health"></a>
 
-- **[Breathing Practices](breathing-practices.md)** — Not medical advice · Introductory lesson (1 lesson) · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
+- **[Breathing Practices](breathing-practices.md)** — Not medical advice · Introductory lesson (1 lesson) · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing as a practice for study, sport and everyday life.
 - **[Bodybuilding for Women](body-building.md)** — Not medical advice · Multi-module programme (6 modules; lessons not listed yet) · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women; the school's published programme covers anatomy and physiology, training principles, strength training and technique, cardio and nutrition.
 
 ## Consciousness and practice
@@ -70,7 +70,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 - **[Lucid Dreams](lucid-dreams.md)** — Practice and tradition · Not medical advice · Multi-module programme (10 modules, 56 lessons) · On sale · [details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)<br>A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics.
 - **[Tarot: Semiotics and Hermeneutics](tarot.md)** — Practice and tradition · Multi-module programme (6 modules, 25 lessons) · On sale · [details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)<br>A course on the Tarot as a system of symbols.
 - **[Extrasensory Perception (author's approach)](extrasensory.md)** — Practice and tradition · Not medical advice · Multi-module programme (9 modules, 40 lessons) · On sale · [details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)<br>The school's largest esoteric course, bilingual in its repository.
-- **[Artifacts](artifacts.md)** — Practice and tradition · Introductory lesson (1 lesson) · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)<br>A course on amulets, talismans and 'magical machines' as cultural and technical objects.
+- **[Artifacts](artifacts.md)** — Practice and tradition · Introductory lesson (1 lesson) · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)<br>A course on amulets, talismans and 'magical machines' as cultural and technical objects, taught as the school's tradition and author's approach.
 
 ## UAP studies
 

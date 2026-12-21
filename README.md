@@ -30,7 +30,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.1.0` · data as of 2026-12-21 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.1.1` · data as of 2026-12-21 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## Start here
 
@@ -91,7 +91,7 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## Course list
 
-*Status, titles and counts as on the school website, checked 2026-12-21. Programmes are from the site, except Breathing Practices and Artifacts (repository draft) and UAP Reverse Engineering (not published).*
+*Status, titles and counts as on the school website, checked 2026-12-21. Programmes are from the site, except UAP Reverse Engineering (not published).*
 
 - **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
 - **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — Multi-module programme (15 modules, 52 lessons) · English, Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
@@ -165,7 +165,7 @@ Other public ASRP repositories:
 
 ## License
 
-Text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · boundaries: [`NOTICE`](NOTICE). The courses themselves are a commercial product of the school; this license does not cover them.
+Text, data and figures: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · boundaries: [`NOTICE`](NOTICE). The courses themselves are a commercial product of the school; this license does not cover them.
 
 ## Contact
 

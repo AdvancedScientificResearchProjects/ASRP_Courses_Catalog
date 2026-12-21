@@ -84,7 +84,7 @@ L = {
         eco_intro="Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`]({proj}).", eco_list="Other public ASRP repositories:",
         support="**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)",
         florida="Florida, USA",
-        lic_line=("Text: CC BY 4.0 ([`LICENSE`]({lic})) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
+        lic_line=("Text, data and figures: CC BY 4.0 ([`LICENSE`]({lic})) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
                   "boundaries: [`NOTICE`]({notice}). The courses themselves are a commercial product of the school; this "
                   "license does not cover them."),
         org="Organization", in_kz="In Kazakhstan", web="Website", email="E-mail", school="School", field="Field", value="Value",
@@ -214,7 +214,7 @@ L = {
         eco_intro="Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`]({proj}).", eco_list="Другие публичные репозитории ASRP:",
         support="**Поддержка:** если эта работа ценна для вас — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)",
         florida="Флорида, США",
-        lic_line=("Текст: CC BY 4.0 ([`LICENSE`]({lic})) · код в `tools/` и `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
+        lic_line=("Текст, данные и рисунки: CC BY 4.0 ([`LICENSE`]({lic})) · код в `tools/` и `tests/`: MIT ([`LICENSE-CODE`]({code})) · "
                   "границы: [`NOTICE`]({notice}). Сами курсы — коммерческий продукт школы; эта лицензия на них не "
                   "распространяется."),
         org="Организация", in_kz="В Казахстане", web="Сайт", email="E-mail", school="Школа", field="Поле", value="Значение",
@@ -917,7 +917,7 @@ def llms(m) -> str:
           f"- School: {m['school']['name']} ({m['school']['url']}) is the school brand; the courses are provided by "
           f"{m['org']['name']} (ROR {catalog.ROR}).",
           "- No prices: buy and details only on the school website.",
-          "- Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
+          "- Licence: CC BY 4.0 for text, data and figures, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
           GEN, ""]
     return "\n".join(o)
 
@@ -954,6 +954,13 @@ def changelog(m, lang) -> list[str]:
         return [p.switch(), "", f"[{m['repo']}](README.md) › **Changelog**", "", "# Changelog", "", GEN, "",
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
                 "## [Unreleased]", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "- Artifacts and Breathing Practices show the programme as the school website publishes it (one "
+                "module, \"Introduction\"), marked as in development; the course repository draft topics are no longer "
+                "shown anywhere in the catalog.",
+                "- `LICENSE` is the full official CC BY 4.0 legal code and `LICENSE-CODE` the full MIT License text, so "
+                "that licence detection recognises them; `NOTICE` keeps the split (text, data and figures CC BY 4.0; "
+                "`tools/` and `tests/` MIT; the courses themselves not licensed).", "",
+                "## [1.1.0] - 2026-12-21", "", "### Changed",
                 "- The repository is public.",
                 "- Course statuses, titles and counts re-checked on the school website on 2026-12-21.",
                 "- 7 courses show the module list published on the school website instead of the course repository draft.",
@@ -978,6 +985,12 @@ def changelog(m, lang) -> list[str]:
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **История изменений**", "", "# История изменений", "", GEN, "",
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
             "## [Не выпущено]", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "- «Артефакты» и «Дыхательные практики» показывают программу так, как её публикует сайт школы (один модуль, "
+            "«Вступление»), с пометкой «в разработке»; темы черновика репозитория курса в каталоге больше не показываются.",
+            "- `LICENSE` — полный официальный юридический текст CC BY 4.0, `LICENSE-CODE` — полный текст лицензии MIT, "
+            "чтобы автоматическое определение лицензий их распознавало; `NOTICE` сохраняет разделение (текст, данные и "
+            "рисунки — CC BY 4.0; `tools/` и `tests/` — MIT; сами курсы не лицензируются).", "",
+            "## [1.1.0] - 2026-12-21", "", "### Изменено",
             "- Репозиторий открыт.",
             "- Статусы, названия и объём курсов перепроверены на сайте школы 2026-12-21.",
             "- У 7 курсов вместо черновика репозитория показан список модулей, опубликованный на сайте школы.",
@@ -1128,12 +1141,21 @@ def claude_md(m) -> str:
         "- Never read `private/` for a public page.", ""])
 
 
+LICENSE_DIR = Path(__file__).resolve().parent / "licenses"   # official licence texts, vendored verbatim
+COPYRIGHT_YEARS = "2023-2026"
+
+
 def notice(m) -> str:
     return "\n".join([
         f"{m['repo']} - licence boundaries", "",
-        f"The original content of this repository is by {m['org']['name']} (Florida, USA), the single rights",
-        "holder named in LICENSE and LICENSE-CODE. Text, tables, figures and metadata are licensed under CC BY 4.0",
-        "(see LICENSE); code in tools/ and tests/ is licensed under MIT (see LICENSE-CODE).", "",
+        f"Copyright (c) {COPYRIGHT_YEARS} {m['org']['name']} (Florida, USA).", "",
+        f"The original content of this repository is by {m['org']['name']}, the single rights holder.",
+        "It is licensed in two parts:", "",
+        "- Text, tables, data, figures and metadata: Creative Commons Attribution 4.0 International",
+        "  (CC BY 4.0). LICENSE holds the full official legal code.",
+        "- Code in tools/ and tests/: MIT License. LICENSE-CODE holds the full text.", "",
+        "Attribution for CC BY 4.0, for example: \"Advanced Scientific Research Projects LLC,",
+        f"{m['repo']}, {repo_url(m)}\".", "",
         "The following is NOT covered by that grant and keeps its own copyright and licence terms:", "",
         f"1. The courses themselves. The courses described here are a commercial product of the {m['school']['name']}",
         f"   school ({m['school']['url']}). Their lessons, exercises, videos, texts and materials are not",
@@ -1141,55 +1163,22 @@ def notice(m) -> str:
         "2. The private/ submodule is restricted and is not part of the public grant.",
         "3. Cited works and bibliographic data listed in the cards remain the property of their authors and",
         "   publishers; the catalog cites them for identification only.",
-        "4. Names, logos and trademarks are not licensed.", "",
+        "4. Names, logos and trademarks are not licensed.",
+        "5. tools/licenses/ holds the official licence texts verbatim; they keep the terms of their publishers.", "",
         "Where a file or folder carries its own licence statement, that statement prevails for that item.", "",
         "(Generated by tools/build_pages.py from metadata.yaml; do not edit by hand.)", ""])
 
 
 def license_cc(m) -> str:
-    return "\n".join([
-        "Creative Commons Attribution 4.0 International (CC BY 4.0)", "",
-        f"Copyright (c) 2023-2026 {m['org']['name']} (Florida, USA).", "",
-        "Unless stated otherwise, the original text, tables, diagrams, metadata and documentation in this",
-        "repository are licensed under the Creative Commons Attribution 4.0 International License.", "",
-        "You are free to:",
-        "  Share  - copy and redistribute the material in any medium or format, for any purpose, even commercially.",
-        "  Adapt  - remix, transform, and build upon the material for any purpose, even commercially.", "",
-        "Under the following terms:",
-        "  Attribution - You must give appropriate credit (for example, \"Advanced Scientific Research",
-        f"  Projects LLC, {m['repo']}, {repo_url(m)}\"),",
-        "  provide a link to the license, and indicate if changes were made. You may do so in any reasonable",
-        "  manner, but not in any way that suggests the licensor endorses you or your use.",
-        "  No additional restrictions - You may not apply legal terms or technological measures that legally",
-        "  restrict others from doing anything the license permits.", "",
-        "Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode",
-        "Human-readable summary: https://creativecommons.org/licenses/by/4.0/", "",
-        "Exceptions",
-        "  - Source code in tools/ and tests/ is licensed under the MIT License: see LICENSE-CODE.",
-        "  - The courses themselves (lessons and materials of the school) are not covered: see NOTICE.", "",
-        f"The licence covers the contents of this repository only. It grants no rights in the names,",
-        f"logos or trademarks of {m['org']['name']} or its affiliates.", ""])
+    """LICENSE: the official CC BY 4.0 legal code, byte for byte (tools/licenses/CC-BY-4.0.txt), so that
+    GitHub's licence detection recognises it; the rights holder and the licence split are in NOTICE."""
+    return (LICENSE_DIR / "CC-BY-4.0.txt").read_text(encoding="utf-8")
 
 
 def license_mit(m) -> str:
-    return "\n".join([
-        "MIT License", "", f"Copyright (c) 2023-2026 {m['org']['name']}", "",
-        "Applies to the source code in tools/ and tests/ of this repository.", "",
-        "Permission is hereby granted, free of charge, to any person obtaining a copy",
-        "of this software and associated documentation files (the \"Software\"), to deal",
-        "in the Software without restriction, including without limitation the rights",
-        "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
-        "copies of the Software, and to permit persons to whom the Software is",
-        "furnished to do so, subject to the following conditions:", "",
-        "The above copyright notice and this permission notice shall be included in all",
-        "copies or substantial portions of the Software.", "",
-        "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
-        "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
-        "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
-        "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
-        "LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
-        "OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
-        "SOFTWARE.", ""])
+    """LICENSE-CODE: the MIT License text (tools/licenses/MIT.txt) with the year and the rights holder filled in."""
+    return ((LICENSE_DIR / "MIT.txt").read_text(encoding="utf-8")
+            .replace("[year]", COPYRIGHT_YEARS).replace("[fullname]", m["org"]["name"]))
 
 
 def project_yaml(m) -> str:
