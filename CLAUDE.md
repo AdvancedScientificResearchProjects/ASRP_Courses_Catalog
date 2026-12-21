@@ -8,3 +8,4 @@ Thin bootstrap. All rules live in [`AGENTS.md`](AGENTS.md); do not duplicate the
 - After any data change run `python3 tools/build_all.py`, then `python3 tools/build_all.py --check` and
   `python3 -m pytest tests`; all must pass.
 - Never read `private/` for a public page.
+- Read [`docs/agents/PUBLISHING.md`](docs/agents/PUBLISHING.md) before adding or moving anything.

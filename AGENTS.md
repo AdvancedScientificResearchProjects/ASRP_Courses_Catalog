@@ -11,11 +11,14 @@ The public catalog of the Arcanum12th school courses. It **describes** courses; 
 (lessons, materials) are closed and sold by the school. Course repositories and internal documents live in the
 closed module `private/`, which a public clone does not fetch; never read from it for a public page.
 
+Read [`docs/agents/PUBLISHING.md`](docs/agents/PUBLISHING.md) before adding or moving anything: what goes to the
+public tree, what to the closed module, and what nowhere.
+
 ## Source of truth and generated files
 
 - `metadata.yaml` (catalog level) and `data/courses/<slug>.yaml` (one per course) are the only inputs;
   `knowledge/` (knowledge standard 1.2) adds the claims shown in each card's knowledge corner.
-- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`,
+- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`, `docs/agents/`,
   `docs/assets/visuals/`, `docs/data/catalog.jsonld`, `llms.txt`, `CITATION.cff`, `CHANGELOG(.ru).md`,
   `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`,
   `.asrp/project.yaml`, `.gitattributes`.

@@ -45,7 +45,7 @@
 | <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Машиночитаемые данные](docs/data/catalog.jsonld)**<br>Список курсов в schema.org JSON-LD; источник: <code>metadata.yaml</code> |
 | <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](knowledge/)**<br>Утверждения о курсах с уровнем доказательности (стандарт знаний 1.2) |
 | <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Экосистема ASRP](#экосистема-asrp)**<br>Другие публичные репозитории ASRP |
-| <img src="docs/assets/visuals/icons/agents.svg" width="44" height="44" alt=""> | **[Агентам и сопровождающим](AGENTS.md)**<br>Как страницы генерируются и проверяются |
+| <img src="docs/assets/visuals/icons/agents.svg" width="44" height="44" alt=""> | **[Агентам и сопровождающим](AGENTS.md)**<br>Как страницы генерируются и проверяются · [что куда публиковать](docs/agents/PUBLISHING.ru.md) |
 
 **На этой странице:** [Группы курсов](#группы-курсов) · [Список курсов](#список-курсов) · [Как читать карточки](#как-читать-карточки) · [Экосистема ASRP](#экосистема-asrp) · [Лицензия](#лицензия) · [Контакты](#контакты) · [Оговорка](#оговорка)
 

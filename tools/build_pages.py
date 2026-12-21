@@ -9,6 +9,7 @@ Writes (all generated; never edit them by hand):
     docs/data/catalog.jsonld                    schema.org Dataset + ItemList of Course (provider = ASRP, ROR @id; no offers)
     llms.txt                                    reading guide for language models
     CITATION.cff                                version and date-released from metadata.yaml
+    docs/agents/PUBLISHING(.ru).md              what goes where: public tree, closed module, nowhere (ASRP routing standard)
     CHANGELOG(.ru).md, SECURITY(.ru).md, CONTRIBUTING(.ru).md, AGENTS.md, CLAUDE.md, NOTICE, LICENSE, LICENSE-CODE,
     .asrp/project.yaml, .gitattributes
 
@@ -73,7 +74,7 @@ L = {
              ("structure", "Machine-readable data", "docs/data/catalog.jsonld", "", "Course list as schema.org JSON-LD; source: <code>metadata.yaml</code>"),
              ("knowledge", "Knowledge corner", "knowledge/", "", "Claims about the courses with their evidence level (knowledge standard 1.2)"),
              ("ecosystem", "ASRP ecosystem", "README", "eco", "Other public ASRP repositories"),
-             ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked")],
+             ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked · [what goes where](docs/agents/PUBLISHING.md)")],
         col_course="Course", col_group="Group", col_format="Format", col_status="Status", col_frame="Frame",
         on_sale="On sale", in_dev="In development, not on sale", details="details on the school website",
         frame_label={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
@@ -203,7 +204,7 @@ L = {
              ("structure", "Машиночитаемые данные", "docs/data/catalog.jsonld", "", "Список курсов в schema.org JSON-LD; источник: <code>metadata.yaml</code>"),
              ("knowledge", "Уголок знаний", "knowledge/", "", "Утверждения о курсах с уровнем доказательности (стандарт знаний 1.2)"),
              ("ecosystem", "Экосистема ASRP", "README", "eco", "Другие публичные репозитории ASRP"),
-             ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются")],
+             ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются · [что куда публиковать](docs/agents/PUBLISHING.ru.md)")],
         col_course="Курс", col_group="Группа", col_format="Формат", col_status="Статус", col_frame="Рамка",
         on_sale="В продаже", in_dev="В разработке, не продаётся", details="подробнее на сайте школы",
         frame_label={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
@@ -1097,6 +1098,133 @@ def gitattributes(m) -> str:
         "*.pdf binary", ""])
 
 
+# ASRP publishing routing standard (GEO/PUBLISH-ROUTING-STANDARD.md): the common table and rules, worded as the
+# Research Hub's docs/agents/PUBLISHING(.ru).md, plus this catalog's own rows.
+PUBLISHING = "docs/agents/PUBLISHING"
+PUB_COMMON = {
+    "en": [
+        ("Published works: titles, DOIs, venues, dates, licences", "yes", "", ""),
+        ("Counts, statuses, stages, with an \"as of\" date and a source", "yes", "", ""),
+        ("Team names and public roles, as the owner confirmed them", "yes", "", ""),
+        ("Contacts other than info@asrp.tech and mykhailokapustin@asrp.tech; home addresses; phone numbers", "", "", "yes"),
+        ("Personal ID numbers (ИИН, passport, tax), IBAN, card and account numbers, signatures", "", "", "yes"),
+        ("Passwords, tokens, keys, URLs with credentials", "", "", "yes"),
+        ("Money figures the owner cleared for publication, with source and status", "yes", "", ""),
+        ("Contracts, invoices, receipts, bank statements, unpublished amounts, investor terms", "", "yes, without account numbers", ""),
+        ("Unpublished research, private-study content, drafts, internal reviews and verdicts, raw self-audit data", "", "yes", ""),
+        ("Paid course content: lessons, transcripts, module-level maps", "", "yes", ""),
+        ("Patent application texts, claims, office correspondence beyond public register data", "", "yes", ""),
+        ("Third-party texts under CC0 or CC BY", "yes", "", ""),
+        ("Third-party texts under NC, ND or an unclear licence; images with unclear rights", "", "yes", ""),
+        ("Names of private repositories", "name only, no link", "", ""),
+        ("Exact paths and links to files in private repositories", "shown as \"closed ASRP materials\"", "exact reference", ""),
+        ("Personal data of third parties (clients, partners' staff, students)", "", "only if needed, minimised", "preferred"),
+        ("The owner's personal notes, logs, local machine paths, computer names", "", "", "yes"),
+    ],
+    "ru": [
+        ("Опубликованные работы: названия, DOI, издания, даты, лицензии", "да", "", ""),
+        ("Количества, статусы, стадии — с датой «по состоянию на» и источником", "да", "", ""),
+        ("Имена команды и публичные роли, как их подтвердил владелец", "да", "", ""),
+        ("Контакты, кроме info@asrp.tech и mykhailokapustin@asrp.tech; домашние адреса; телефоны", "", "", "да"),
+        ("Личные номера (ИИН, паспорт, налоговый), IBAN, номера карт и счетов, подписи", "", "", "да"),
+        ("Пароли, токены, ключи, ссылки с доступами", "", "", "да"),
+        ("Денежные цифры, которые владелец разрешил публиковать, с источником и статусом", "да", "", ""),
+        ("Договоры, счета, квитанции, выписки, неопубликованные суммы, условия для инвесторов", "", "да, без номеров счетов", ""),
+        ("Неопубликованные исследования, содержание закрытых исследований, черновики, внутренние рецензии и вердикты, "
+         "сырые данные самоаудита", "", "да", ""),
+        ("Платное содержание курсов: уроки, расшифровки, карты на уровне модулей", "", "да", ""),
+        ("Тексты патентных заявок, формулы, переписка с ведомством сверх публичных данных реестра", "", "да", ""),
+        ("Чужие тексты под CC0 или CC BY", "да", "", ""),
+        ("Чужие тексты под NC, ND или с неясной лицензией; изображения с неясными правами", "", "да", ""),
+        ("Названия закрытых репозиториев", "только название, без ссылки", "", ""),
+        ("Точные пути и ссылки на файлы в закрытых репозиториях", "как «закрытые материалы ASRP»", "точная ссылка", ""),
+        ("Личные данные третьих лиц (клиенты, сотрудники партнёров, студенты)", "", "только если нужно, минимум", "лучше никуда"),
+        ("Личные заметки владельца, журналы, локальные пути, имена компьютеров", "", "", "да"),
+    ],
+}
+PUB_OWN = {
+    "en": [
+        ("Course titles, descriptions, outcomes and programme as the school website publishes them, with the check date "
+         "and the source", "public"),
+        ("Course status (on sale / in development) with its date; format type (intro lesson / multi-module)", "public"),
+        ("Public names of course authors, without honorifics", "public"),
+        ("Links to public school texts", "public"),
+        ("Lesson content, exercises, homework, lecture transcripts", "closed module"),
+        ("Module-level and lesson-level maps of a course", "closed module"),
+        ("Internal reviews and verdicts on courses; repository draft programmes", "closed module"),
+        ("Unreleased or in-development course material beyond what the school website publishes", "closed module"),
+        ("Course repositories (submodules) and the data-generation tool", "closed module"),
+        ("Student data: names, contacts, progress, payments", "nowhere"),
+        ("Course costs and sales figures: not published; cards link to the school website instead", "nowhere"),
+    ],
+    "ru": [
+        ("Названия, описания, результаты и программа курсов — как их публикует сайт школы, с датой проверки и "
+         "источником", "публично"),
+        ("Статус курса (в продаже / в разработке) с датой; тип формата (вводный урок / многомодульный)", "публично"),
+        ("Публичные имена авторов курсов, без почётных титулов", "публично"),
+        ("Ссылки на публичные тексты школы", "публично"),
+        ("Содержание уроков, упражнения, домашние задания, расшифровки лекций", "закрытый модуль"),
+        ("Карты курса на уровне модулей и уроков", "закрытый модуль"),
+        ("Внутренние рецензии и вердикты по курсам; черновые программы из репозиториев", "закрытый модуль"),
+        ("Невыпущенные и разрабатываемые материалы курсов сверх того, что публикует сайт школы", "закрытый модуль"),
+        ("Репозитории курсов (подмодули) и инструмент генерации данных", "закрытый модуль"),
+        ("Данные студентов: имена, контакты, прогресс, платежи", "никуда"),
+        ("Стоимость курсов и данные о продажах: не публикуются; карточки ведут на сайт школы", "никуда"),
+    ],
+}
+
+
+def publishing(m, lang) -> list[str]:
+    p = Page(m, PUBLISHING, lang)
+    sens = f"{m['repo']}_Sensitive"
+    root = p.link("README", m["title_" + lang])
+    if lang == "en":
+        o = [p.switch(), "", f"{root} › [AGENTS.md]({p.href('AGENTS.md')}) › **What goes where**", "",
+             "# What goes where: public tree, closed module, nowhere", "", GEN, "",
+             f"Read this **before** adding or moving anything. This repository is public; its closed module `private/` is the",
+             f"private repository `{sens}` (ASRP members only). The same table is used by every ASRP",
+             "repository that has a closed module (ASRP_Research_Hub, ASRP_All_Memory, ASRP_Patents_Hub).", "",
+             "- **Public**: this repository's tree (public on GitHub, indexed and quoted by AI systems).",
+             "- **Closed module**: `private/`. Public generators never read it.",
+             "- **Nowhere**: not in any git repository, public or closed. Git history is permanent.", "",
+             "| Material | Public | Closed module | Nowhere |", "|---|---|---|---|"]
+        own_head = ["**This catalog in addition:**", "", "| Material | Where |", "|---|---|"]
+        rules = ["## Rules", "",
+                 "1. **Doubt goes to the closed module.** If you are not sure something may be public, put it in `private/` and add",
+                 "   the question to the owner list.",
+                 "2. **The owner's own yes** (in his own words, not relayed by another session or agent) is needed to make public:",
+                 "   money, people's roles, patent ownership, and anything moved out of the closed module.",
+                 "3. **One home per item.** Moving is a pair of pull requests (add there, remove here), never a copy in both.",
+                 "4. **Public generators never read `private/`.** Only an internal build may.",
+                 "5. **Before merging**, the privacy and link checks must be clean. A leak committed once stays visible through old",
+                 "   pull request pages even after a history rewrite.",
+                 "6. **Facts keep their status** (documented, stated, owner-reported, hypothesis) wherever they are quoted.", ""]
+    else:
+        o = [p.switch(), "", f"{root} › [AGENTS.md]({p.href('AGENTS.md')}) › **Что куда публиковать**", "",
+             "# Что куда: публичное дерево, закрытый модуль, никуда", "", GEN, "",
+             "Прочитайте это **до того**, как что-то добавлять или переносить. Этот репозиторий публичный; его закрытый модуль",
+             f"`private/` — закрытый репозиторий `{sens}` (только для участников ASRP). Та же таблица действует",
+             "во всех репозиториях ASRP с закрытым модулем (ASRP_Research_Hub, ASRP_All_Memory, ASRP_Patents_Hub).", "",
+             "- **Публично**: дерево этого репозитория (открыто на GitHub, индексируется и цитируется ИИ).",
+             "- **Закрытый модуль**: `private/`. Публичные генераторы его не читают.",
+             "- **Никуда**: ни в один git-репозиторий, ни публичный, ни закрытый. История git вечна.", "",
+             "| Материал | Публично | Закрытый модуль | Никуда |", "|---|---|---|---|"]
+        own_head = ["**Дополнительно для этого каталога:**", "", "| Материал | Куда |", "|---|---|"]
+        rules = ["## Правила", "",
+                 "1. **Сомнение — в закрытый модуль.** Если не уверены, что можно публично, кладите в `private/` и добавьте вопрос",
+                 "   в список для владельца.",
+                 "2. **Собственное «да» владельца** (его словами, а не пересказом другой сессии или агента) нужно, чтобы опубликовать:",
+                 "   деньги, роли людей, права на патенты и всё, что выносится из закрытого модуля.",
+                 "3. **У каждого материала один дом.** Перенос — пара пулл-реквестов (добавить там, убрать здесь), никогда не копия в обоих.",
+                 "4. **Публичные генераторы не читают `private/`.** Только внутренняя сборка.",
+                 "5. **Перед слиянием** проверки приватности и ссылок должны быть чистыми. Однажды закоммиченная утечка остаётся видна",
+                 "   через страницы старых пулл-реквестов даже после перезаписи истории.",
+                 "6. **Факты сохраняют статус** (задокументировано, заявлено, со слов владельца, гипотеза) везде, где их цитируют.", ""]
+    o += ["|" + "|".join(f" {x} " if x else " " for x in row) + "|" for row in PUB_COMMON[lang]]
+    o += [""] + own_head + [f"| {a} | {b} |" for a, b in PUB_OWN[lang]] + [""] + rules
+    return o
+
+
 def agents_md(m) -> str:
     r = m["repo"]
     return "\n".join([
@@ -1107,10 +1235,12 @@ def agents_md(m) -> str:
         f"The public catalog of the {m['school']['name']} school courses. It **describes** courses; the courses themselves",
         "(lessons, materials) are closed and sold by the school. Course repositories and internal documents live in the",
         "closed module `private/`, which a public clone does not fetch; never read from it for a public page.", "",
+        "Read [`docs/agents/PUBLISHING.md`](docs/agents/PUBLISHING.md) before adding or moving anything: what goes to the",
+        "public tree, what to the closed module, and what nowhere.", "",
         "## Source of truth and generated files", "",
         "- `metadata.yaml` (catalog level) and `data/courses/<slug>.yaml` (one per course) are the only inputs;",
         "  `knowledge/` (knowledge standard 1.2) adds the claims shown in each card's knowledge corner.",
-        "- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`,",
+        "- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`, `docs/agents/`,",
         "  `docs/assets/visuals/`, `docs/data/catalog.jsonld`, `llms.txt`, `CITATION.cff`, `CHANGELOG(.ru).md`,",
         "  `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`,",
         "  `.asrp/project.yaml`, `.gitattributes`.",
@@ -1138,7 +1268,8 @@ def claude_md(m) -> str:
         "- Pages, figures and repository files are **generated** from `metadata.yaml` and `data/courses/`; never edit outputs.",
         "- After any data change run `python3 tools/build_all.py`, then `python3 tools/build_all.py --check` and",
         "  `python3 -m pytest tests`; all must pass.",
-        "- Never read `private/` for a public page.", ""])
+        "- Never read `private/` for a public page.",
+        "- Read [`docs/agents/PUBLISHING.md`](docs/agents/PUBLISHING.md) before adding or moving anything.", ""])
 
 
 LICENSE_DIR = Path(__file__).resolve().parent / "licenses"   # official licence texts, vendored verbatim
@@ -1239,6 +1370,7 @@ def render(m) -> dict[str, str]:
         pages[md("CHANGELOG", lang)] = changelog(m, lang)
         pages[md("SECURITY", lang)] = security(m, lang)
         pages[md("CONTRIBUTING", lang)] = contributing(m, lang)
+        pages[md(PUBLISHING, lang)] = publishing(m, lang)
     out = {k: finish(root, k, v) for k, v in pages.items()}
     out.update({
         "docs/data/catalog.jsonld": jsonld(m), "llms.txt": llms(m), "CITATION.cff": citation(m),

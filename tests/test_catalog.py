@@ -595,3 +595,26 @@ def test_readme_header_family_standard(built_root):
         ty = [float(t[1]) for t in pt if t[2] == build_visuals.T[lang]["title"]]
         dots = [float(y) for y in re.findall(r'<circle cx="[\d.]+" cy="([\d.]+)" r="6\.5"', phone)]
         assert ty and dots and max(dots) < ty[0], "phone: picture on top, text below"
+
+
+def test_publishing_routing_page(built_root):
+    """ASRP publishing routing standard: docs/agents/PUBLISHING(.ru).md, linked from AGENTS.md, CLAUDE.md and README."""
+    en = (built_root / "docs/agents/PUBLISHING.md").read_text(encoding="utf-8")
+    ru = (built_root / "docs/agents/PUBLISHING.ru.md").read_text(encoding="utf-8")
+    assert "| Material | Public | Closed module | Nowhere |" in en
+    assert "| Материал | Публично | Закрытый модуль | Никуда |" in ru
+    for dest in ("**Public**", "**Closed module**", "**Nowhere**"):
+        assert dest in en
+    for dest in ("**Публично**", "**Закрытый модуль**", "**Никуда**"):
+        assert dest in ru
+    sens = catalog.load(built_root)["repo"] + "_Sensitive"
+    assert sens in en and sens in ru
+    assert "| Student data: names, contacts, progress, payments | nowhere |" in en
+    assert "| Lesson content, exercises, homework, lecture transcripts | closed module |" in en
+    link = "(docs/agents/PUBLISHING.md)"
+    agents = (built_root / "AGENTS.md").read_text(encoding="utf-8")
+    assert link in agents and "before adding or moving anything" in agents
+    claude = (built_root / "CLAUDE.md").read_text(encoding="utf-8")
+    assert link in claude and "before adding or moving anything" in claude
+    assert link in (built_root / "README.md").read_text(encoding="utf-8")
+    assert "(docs/agents/PUBLISHING.ru.md)" in (built_root / "README.ru.md").read_text(encoding="utf-8")
