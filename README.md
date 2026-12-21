@@ -30,7 +30,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.0.0` · data as of 2026-12-19 · repository visibility `private` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.0.0` · data as of 2026-12-19 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## Start here
 

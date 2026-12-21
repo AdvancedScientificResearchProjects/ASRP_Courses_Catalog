@@ -30,7 +30,7 @@
 </div>
 
 <!-- asrp.memory:passport -->
-> **Паспорт:** `ASRP_Courses_Catalog` · статус `active` · версия `1.0.0` · данные на 2026-12-19 · видимость репозитория `private` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Паспорт:** `ASRP_Courses_Catalog` · статус `active` · версия `1.0.0` · данные на 2026-12-19 · видимость репозитория `public` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## С чего начать
 
