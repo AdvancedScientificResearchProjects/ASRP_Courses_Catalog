@@ -552,3 +552,46 @@ def test_license_files_are_the_official_texts(built_root):
     assert "CC BY 4.0" in notice and "tools/ and tests/" in notice and "MIT" in notice
     assert "commercial product" in notice
     assert "license: CC-BY-4.0" in (built_root / "CITATION.cff").read_text(encoding="utf-8")
+
+
+def test_readme_header_family_standard(built_root):
+    """Family README header (as the research hub, press, school, patents): language switch, H1, lead, then one centred
+    <picture> of the hero card (phone twin by media query, desktop SVG at width 100%) with a folded figure description.
+    Inside the card: picture LEFT, text RIGHT (kicker, title, subtitle, chips), "ASRP" top right in cyan; every chip
+    carries an icon. Phone twin: picture on top, the same text below (the hub's phone hero)."""
+    from style import PHONE_MEDIA
+    svg_attr = re.compile(r'<text x="([\d.]+)" y="([\d.]+)"[^>]*>([^<]*)</text>')
+    for lang in ("en", "ru"):
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        head = readme[:readme.index("<!-- asrp.memory:passport -->")]
+        assert head.lstrip().startswith("**"), "language switch first"
+        assert re.search(r"^# .+$", head, re.M), "H1 title"
+        pic = re.search(r'<div align="center">\n<picture><source media="([^"]+)" srcset="docs/assets/visuals/'
+                        rf'hero-banner-mobile\.{lang}\.svg"><img src="docs/assets/visuals/hero-banner\.{lang}\.svg" '
+                        r'width="100%" alt="[^"]+"></picture>\n\n<details><summary>[^<]+</summary>.*?</details>\n\n?</div>',
+                        head, re.S)
+        assert pic, f"hero <picture> block ({lang})"
+        assert pic.group(1) == PHONE_MEDIA
+        assert head.index("# ") < head.index(re.search(r"^\*\*[^*]+\*\*$", head[head.index("# "):], re.M).group(0)) < pic.start()
+        vis = built_root / "docs" / "assets" / "visuals"
+        desk = (vis / f"hero-banner.{lang}.svg").read_text(encoding="utf-8")
+        w = float(re.search(r'viewBox="0 0 ([\d.]+) ', desk).group(1))
+        texts = svg_attr.findall(desk)
+        brand = [t for t in texts if t[2] == "ASRP"]
+        assert brand and float(brand[0][0]) > w * 0.9 and float(brand[0][1]) < 60, "ASRP mark top right"
+        title = [t for t in texts if t[2] == build_visuals.T[lang]["title"]]
+        assert title and float(title[0][0]) >= build_visuals.HERO_TEXT_X > w / 2, "title in the right column"
+        art = re.findall(r'<circle cx="([\d.]+)" cy="[\d.]+" r="6\.5"', desk)   # course dots
+        assert art and max(float(x) for x in art) < build_visuals.HERO_ART_X1 < build_visuals.HERO_TEXT_X, "picture left"
+        pills = re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="30" rx="15"', desk)
+        assert 2 <= len(pills) <= 4 and all(float(x) >= build_visuals.HERO_TEXT_X for x, _, _ in pills), "2-4 chips, right"
+        for x, y, wd in pills:   # an icon inside every chip (circle or line within its left mark slot)
+            x, y = float(x), float(y)
+            marks = [float(cx) for cx, cy in re.findall(r'<circle cx="([\d.]+)" cy="([\d.]+)"', desk)
+                     if x < float(cx) < x + 30 and y < float(cy) < y + 30]
+            assert marks, f"chip at {x},{y} has no icon ({lang})"
+        phone = (vis / f"hero-banner-mobile.{lang}.svg").read_text(encoding="utf-8")
+        pt = svg_attr.findall(phone)
+        ty = [float(t[1]) for t in pt if t[2] == build_visuals.T[lang]["title"]]
+        dots = [float(y) for y in re.findall(r'<circle cx="[\d.]+" cy="([\d.]+)" r="6\.5"', phone)]
+        assert ty and dots and max(dots) < ty[0], "phone: picture on top, text below"

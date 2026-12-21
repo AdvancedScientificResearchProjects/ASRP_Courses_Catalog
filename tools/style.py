@@ -521,6 +521,23 @@ def status_dot(status: str, x: float, y: float, r: float = 6.0) -> str:
             f'stroke="{col("in-development")}" stroke-width="{STROKE["ring"]}" stroke-dasharray="{DASH["ring"]}"/>')
 
 
+def chip_mark(mark: str, x: float, y: float, r: float) -> str:
+    """Icon inside a legend chip (family header standard: every hero chip carries an icon, as the hub's chips).
+    on-sale / in-development: the status dot; group: a halo disc with a course dot (the hero's group halo);
+    link: two course dots joined by a line (the hero's shared-concept line). Colour: the chip's role."""
+    if mark == "group":
+        c = col("group")
+        return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r + 2:.1f}" fill="{SURFACE["panel"]}" stroke="{c}" '
+                f'stroke-width="{STROKE["ring"]}"/><circle cx="{x:.1f}" cy="{y:.1f}" r="{r / 2:.1f}" fill="{c}"/>')
+    if mark == "link":
+        c, d = col("link"), r + 1
+        return (f'<line x1="{x - d:.1f}" y1="{y + d / 2:.1f}" x2="{x + d:.1f}" y2="{y - d / 2:.1f}" stroke="{c}" '
+                f'stroke-width="{STROKE["ring"]}" stroke-linecap="round"/>'
+                f'<circle cx="{x - d:.1f}" cy="{y + d / 2:.1f}" r="{r / 2:.1f}" fill="{c}"/>'
+                f'<circle cx="{x + d:.1f}" cy="{y - d / 2:.1f}" r="{r / 2:.1f}" fill="{c}"/>')
+    return status_dot(mark, x, y, r)
+
+
 # Motion (motion designer, round 3): at most one effect, desktop hero only, as the hub's hero (its phone figures are
 # still). CSS only (no JS, no SMIL), inside prefers-reduced-motion: no-preference. The animated ring's own attributes
 # are opacity 0, so a renderer without CSS animation (rsvg, cairosvg, GitHub mobile) and a reader who asked for reduced
@@ -587,7 +604,7 @@ def chip(cv: Canvas, x: float, y: float, label: str, colour: str, mark: str | No
     cv.add(_pill(x, y, wc, h, colour))
     lx = x + (CHIP["mark_slot"] if mark else 0)
     if mark:
-        cv.add(mark if mark.startswith("<") else status_dot(mark, x + CHIP["dot_x"], y + h / 2, CHIP["dot_r"]))
+        cv.add(mark if mark.startswith("<") else chip_mark(mark, x + CHIP["dot_x"], y + h / 2, CHIP["dot_r"]))
     cv.text(lx + (x + wc - lx) / 2, text_y(y, h, size), label, size, weight=WEIGHT["bold"], fill=colour,
             anchor="middle", maxw=x + wc - lx - 2 * CHIP["pad_min"], pin=True)
     return wc

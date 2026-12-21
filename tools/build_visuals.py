@@ -144,9 +144,9 @@ def legend_items(m, lang, cv):
     items = [(t["on_sale"](on), col("on-sale"), "on-sale")]
     if dev:
         items.append((t["in_dev"](dev), col("in-development"), "in-development"))
-    items.append((n_groups(len(m["groups"]), lang), col("group"), None))
+    items.append((n_groups(len(m["groups"]), lang), col("group"), "group"))
     if m["shared"]:
-        items.append((n_concepts(len(m["shared"]), lang), col("link"), None))
+        items.append((n_concepts(len(m["shared"]), lang), col("link"), "link"))
     return items
 
 
