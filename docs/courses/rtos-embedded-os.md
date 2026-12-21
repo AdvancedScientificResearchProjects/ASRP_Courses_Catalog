@@ -11,7 +11,8 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)**<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-rtos-embedded-os-mobile.en.svg"><img src="../assets/visuals/glance-rtos-embedded-os.en.svg" width="100%" alt="At a glance: RTOS and Embedded OS — group, status, frame, size and languages"></picture>
 
@@ -29,7 +30,7 @@ At a glance: RTOS and Embedded OS.
 
 ## What it is and who it is for
 
-A course on real-time operating systems for embedded devices: the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour. The site program names QNX and TRON/µITRON among its topics.
+A course on real-time operating systems for embedded devices. Per the course repository draft (in development, may change), it covers the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour. The school's published programme names QNX and TRON/µITRON among its module topics.
 
 **For whom:** The school does not state an audience. The topics assume some experience with microcontroller programming, for example after the embedded systems course.
 
@@ -52,7 +53,7 @@ Valeria Ovseannicova, Denis Banchenko
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 4 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. Real-time system model
 2. Scheduler and tasks

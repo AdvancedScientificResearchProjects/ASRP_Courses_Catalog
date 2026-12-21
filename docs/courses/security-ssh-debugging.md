@@ -12,7 +12,8 @@
 > **Note:** Defensive use only: practise on your own lab or on systems you are authorised to test.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging — group, status, frame, size and languages"></picture>
 
@@ -30,7 +31,7 @@ At a glance: Security, SSH and Debugging.
 
 ## What it is and who it is for
 
-A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices: threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised systems.
+A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices. Per the course repository draft (in development, may change), it covers threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised systems.
 
 **For whom:** The school does not state an audience. The topics suit engineers who maintain embedded or IoT devices remotely.
 
@@ -53,7 +54,7 @@ Valeria Ovseannicova
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 4 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. Threat model and lab bench
 2. SSH as an engineering access channel

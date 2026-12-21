@@ -91,21 +91,21 @@
 
 ## Список курсов
 
-- **[Микроэлектроника и цифровая логика](docs/courses/microelectronics.ru.md)** — 4 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic)
-- **[Программирование встроенных систем](docs/courses/embedded-systems.ru.md)** — 52 урока · 15 модулей · английский, русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)
-- **[RTOS и встраиваемые ОС](docs/courses/rtos-embedded-os.ru.md)** — 4 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems)
-- **[Протоколы связи и телеметрия](docs/courses/communication-protocols.ru.md)** — 4 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry)
-- **[Робототехника](docs/courses/robotics.ru.md)** — 4 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/robotics)
-- **[Безопасность, SSH и отладка](docs/courses/security-ssh-debugging.ru.md)** — 4 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/security-ssh-and-debugging)
-- **[ИИ-агенты](docs/courses/ai-agents.ru.md)** — 26 уроков · 7 модулей · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems)
-- **[Финслерова геометрия и физика](docs/courses/finsler-geometry.ru.md)** — 3 модуля · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
-- **[Дыхательные практики](docs/courses/breathing-practices.ru.md)** — 1 урок · 1 модуль · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/breathing-practices)
-- **[Бодибилдинг для женщин](docs/courses/body-building.ru.md)** — 6 модулей · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/bodybuilding-for-women-a-comprehensive-approach)
-- **[Осознанные сновидения](docs/courses/lucid-dreams.ru.md)** — 56 уроков · 10 модулей · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)
-- **[Таро: семиотика и герменевтика](docs/courses/tarot.ru.md)** — 25 уроков · 6 модулей · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)
-- **[Экстрасенсорное восприятие (авторский подход)](docs/courses/extrasensory.ru.md)** — 40 уроков · 9 модулей · русский, английский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)
-- **[Артефакты](docs/courses/artifacts.ru.md)** — 1 урок · 1 модуль · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
-- **[Реверс-инжиниринг UAP](docs/courses/uap-reverse-engineering.ru.md)** — английский, русский · В разработке, не продаётся
+- **[Микроэлектроника и цифровая логика](docs/courses/microelectronics.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic)
+- **[Программирование встроенных систем](docs/courses/embedded-systems.ru.md)** — Многомодульная программа (15 модулей, 52 урока) · английский, русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)
+- **[RTOS и встраиваемые ОС](docs/courses/rtos-embedded-os.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/rtos-and-embedded-operating-systems)
+- **[Протоколы связи и телеметрия](docs/courses/communication-protocols.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/communication-protocols-and-telemetry)
+- **[Робототехника](docs/courses/robotics.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/robotics)
+- **[Безопасность, SSH и отладка](docs/courses/security-ssh-debugging.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/security-ssh-and-debugging)
+- **[ИИ-агенты](docs/courses/ai-agents.ru.md)** — Многомодульная программа (7 модулей, 26 уроков) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems)
+- **[Финслерова геометрия и физика](docs/courses/finsler-geometry.ru.md)** — Многомодульная программа (3 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
+- **[Дыхательные практики](docs/courses/breathing-practices.ru.md)** — Вводный урок (1 урок) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/breathing-practices)
+- **[Бодибилдинг для женщин](docs/courses/body-building.ru.md)** — Многомодульная программа (6 модулей; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/bodybuilding-for-women-a-comprehensive-approach)
+- **[Осознанные сновидения](docs/courses/lucid-dreams.ru.md)** — Многомодульная программа (10 модулей, 56 уроков) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)
+- **[Таро: семиотика и герменевтика](docs/courses/tarot.ru.md)** — Многомодульная программа (6 модулей, 25 уроков) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)
+- **[Экстрасенсорное восприятие (авторский подход)](docs/courses/extrasensory.ru.md)** — Многомодульная программа (9 модулей, 40 уроков) · русский, английский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)
+- **[Артефакты](docs/courses/artifacts.ru.md)** — Вводный урок (1 урок) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
+- **[Реверс-инжиниринг UAP](docs/courses/uap-reverse-engineering.ru.md)** — В разработке; формат не объявлен · английский, русский · В разработке, не продаётся
 
 ## На чём построены курсы
 

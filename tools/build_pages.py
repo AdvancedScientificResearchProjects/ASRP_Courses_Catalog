@@ -109,16 +109,29 @@ L = {
         fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages (course materials)",
             "level": "Level", "certificate": "Certificate"},
         not_stated="not stated", lessons_zero="not listed yet (the site shows 0)", dev_size="in development",
+        fmt_type="Course type",
+        kind_label={"intro-lesson": lambda l, m: "Introductory lesson" + (" (1 lesson)" if l == 1 else ""),
+                    "short-course": lambda l, m: f"Short course ({l} lessons)",
+                    "programme": lambda l, m: (f"Multi-module programme ({m} modules, {l} lessons)" if l else
+                                               f"Multi-module programme ({m} modules; lessons not listed yet)"),
+                    "unknown": lambda l, m: "Format not stated",
+                    "in-development": lambda l, m: "In development; format not announced"},
+        cav_lbl={"programme": "In the course itself", "disclaimer": "Catalog's medical disclaimer",
+                 "precautions": "General precautions (from the catalog, not the school)"},
         glance_alt=lambda s: f"At a glance: {s} — group, status, frame, size and languages",
         plural=lambda n, w: f"{n} {w if n == 1 else w + 's'}",
         yes="yes", no="no",
         authors_h="Authors", authors_note="Names as on the school website, without honorifics.",
         authors_note_repo="Names as given in the course repository.",
-        program_h="Program", prog_site="Module titles as listed on the school website.",
-        prog_site_tr="Module titles as listed on the school website; titles the site gives only in Russian are translated.",
-        prog_counts=lambda n, k: f"The site lists {n} {'module' if n == 1 else 'modules'}; the repository draft has {k}.",
+        program_h="Program", prog_site="Per the school's published programme: module titles as listed on the school website.",
+        prog_site_tr=("Per the school's published programme: module titles as listed on the school website; a title the "
+                      "site gives only in Russian is translated by the catalog and marked (translated)."),
+        prog_tr_mark="*(translated)*",
+        prog_counts=lambda n, k: (f"The school website lists {n} {'module' if n == 1 else 'modules'} under other titles; "
+                                  f"the repository draft has {k} topics, listed here."),
         prog_unpublished="Program in development, not published.",
-        prog_draft="Program in development (draft): module topics from the course repository; they may change.",
+        prog_draft=("Per the course repository draft (in development, may change): module topics from the closed course "
+                    "repository, not the school's published programme."),
         prog_none="The program is not published yet.",
         outcomes_h="Learning outcomes", outcomes_note="What the course materials say a learner should be able to do, paraphrased; not a promise of results.",
         outcomes_none="The school website and the course repository do not state learning outcomes; this catalog does not invent them.",
@@ -220,16 +233,27 @@ L = {
         fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки (материалы курса)",
             "level": "Уровень", "certificate": "Сертификат"},
         not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)", dev_size="в разработке",
+        fmt_type="Тип курса",
+        kind_label={"intro-lesson": lambda l, m: "Вводный урок" + (" (1 урок)" if l == 1 else ""),
+                    "short-course": lambda l, m: f"Короткий курс ({ru_n(l, 'lesson')})",
+                    "programme": lambda l, m: (f"Многомодульная программа ({ru_n(m, 'module')}, {ru_n(l, 'lesson')})" if l else
+                                               f"Многомодульная программа ({ru_n(m, 'module')}; уроки пока не указаны)"),
+                    "unknown": lambda l, m: "Формат не указан",
+                    "in-development": lambda l, m: "В разработке; формат не объявлен"},
+        cav_lbl={"programme": "В самом курсе", "disclaimer": "Медицинская оговорка каталога",
+                 "precautions": "Общие меры предосторожности (от каталога, не от школы)"},
         glance_alt=lambda s: f"Коротко: {s} — группа, статус, рамка, объём и языки",
         plural=lambda n, w: ru_n(n, w),
         yes="да", no="нет",
         authors_h="Авторы", authors_note="Имена как на сайте школы, без титулов.",
         authors_note_repo="Имена так, как они указаны в репозитории курса.",
-        program_h="Программа", prog_site="Названия модулей так, как они указаны на сайте школы.",
-        prog_site_tr="Названия модулей так, как они указаны на сайте школы.",
-        prog_counts=lambda n, k: f"На сайте модулей — {n}; в черновике репозитория — {k}.",
+        program_h="Программа", prog_site="По опубликованной программе школы: названия модулей так, как они указаны на сайте школы.",
+        prog_site_tr="По опубликованной программе школы: названия модулей так, как они указаны на сайте школы.",
+        prog_tr_mark="",
+        prog_counts=lambda n, k: f"На сайте школы модулей — {n}, под другими названиями; в черновике репозитория тем — {k}, они приведены здесь.",
         prog_unpublished="Программа в разработке, не опубликована.",
-        prog_draft="Программа в разработке (черновик): темы модулей из репозитория курса; они могут измениться.",
+        prog_draft=("По черновику репозитория курса (в разработке, может измениться): темы модулей из закрытого "
+                    "репозитория курса, а не опубликованная программа школы."),
         prog_none="Программа пока не опубликована.",
         outcomes_h="Результаты обучения", outcomes_note="Что, по материалам курса, должен уметь слушатель, пересказом; это не обещание результата.",
         outcomes_none="Сайт школы и репозиторий курса не формулируют результаты обучения; каталог их не придумывает.",
@@ -373,13 +397,40 @@ def fmt_value(k, v, lang, status="on-sale"):
     return str(v)
 
 
+def format_label(c, lang):
+    """Course type with its public size, e.g. 'Introductory lesson (1 lesson)' (external review P2b)."""
+    lessons = (c["format"].get("lessons") or (None,))[0] or 0
+    modules = (c["format"].get("modules") or (None,))[0] or 0
+    return L[lang]["kind_label"][catalog.format_kind(c)](lessons, modules)
+
+
+def caveat_lines(m, c, lang, bold=True):
+    """The frame and caveat lines of a card (and of llms.txt). A course with caveat_parts keeps its warnings apart:
+    what the course itself contains, the catalog's medical disclaimer (the health frame plus the part), and general
+    precautions from the catalog."""
+    t = L[lang]
+    parts = {x["kind"]: x[lang] for x in c["caveat_parts"] if x[lang]}
+    out = []
+    for f in c["frames"]:
+        if parts and f == "health":
+            continue
+        out.append(frame_line(m, f, lang) if bold else re.sub(r"\*\*", "", frame_line(m, f, lang)))
+    if parts:
+        health = m["frames"].get("health", catalog.DEFAULT_FRAMES["health"]).get(lang, "")
+        texts = {"programme": parts.get("programme"),
+                 "disclaimer": " ".join(x for x in (health if "health" in c["frames"] else "", parts.get("disclaimer")) if x),
+                 "precautions": parts.get("precautions")}
+        for k in catalog.CAVEAT_KINDS:
+            if texts[k]:
+                out.append(f"**{t['cav_lbl'][k]}:** {texts[k]}" if bold else f"{t['cav_lbl'][k]}: {texts[k]}")
+    if c["caveat_" + lang]:
+        out.append(f"**{t['note']}:** {c['caveat_' + lang]}" if bold else f"{t['note']}: {c['caveat_' + lang]}")
+    return out
+
+
 def fmt_short(c, lang):
-    parts = []
+    parts = [format_label(c, lang)]
     f = c["format"] if c["status"] == "on-sale" else {k: v for k, v in c["format"].items() if k not in SIZE_KEYS}
-    if "lessons" in f and f["lessons"][0]:
-        parts.append(L[lang]["plural"](f["lessons"][0], "lesson"))
-    if "modules" in f and f["modules"][0]:
-        parts.append(L[lang]["plural"](f["modules"][0], "module"))
     if f.get("languages", (None,))[0]:
         parts.append(fmt_value("languages", f["languages"][0], lang))
     return " · ".join(str(x) for x in parts) or "—"
@@ -494,7 +545,7 @@ def index_page(m, lang):
         for c in g["courses"]:
             summ = c["summary_" + lang].split(". ")[0].rstrip(".") + "." if c["summary_" + lang] else ""
             o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {frame_names(c, lang)} · "
-                     f"{status_cell(c, lang)}" + (f"<br>{summ}" if summ else ""))
+                     f"{format_label(c, lang)} · {status_cell(c, lang)}" + (f"<br>{summ}" if summ else ""))
         o.append("")
     o += [f"## {t['shared_h']}", "", t["shared_intro"], ""]
     if m["shared"]:
@@ -530,9 +581,7 @@ def card(m, c, lang, prev, nxt):
     o = [p.switch(), "", f"{p.link('README', t['crumbs_root'])} › {p.link('docs/courses/README', t['courses'])} › **{esc(s)}**", "",
          kicker(p, c, lang, s), f"# {c['title_' + lang]}", "", GEN, ""]
     # frame block right under the title
-    q = [frame_line(m, f, lang) for f in c["frames"]]
-    if c["caveat_" + lang]:
-        q.append(f"**{t['note']}:** {c['caveat_' + lang]}")
+    q = caveat_lines(m, c, lang)
     if c["status"] != "on-sale":
         q.append(t["title_note_repo"])
     elif f"title_{lang}" in c["translated_fields"]:
@@ -542,7 +591,8 @@ def card(m, c, lang, prev, nxt):
     o += ["> " + "<br>\n> ".join(q), ""]
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
-    o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}", ""]
+    o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}<br>",
+          f"**{t['fmt_type']}:** {format_label(c, lang)}", ""]
     # "at a glance" strip (infographic designer, round 3): group emblem in the group accent, status, frame, size,
     # languages; the same facts are in the lead line, the Status line and the Format table below (no prices)
     # concise alt; the labelled values are in the folded figure description (mobile_pictures, from the SVG <desc>)
@@ -576,7 +626,9 @@ def card(m, c, lang, prev, nxt):
             if c["program_note_" + lang]:
                 note += " " + c["program_note_" + lang]
             o += [f"*{note}*", ""]
-            o += [f"{i}. {it[lang] or it['en']}" for i, it in enumerate(items, 1)]
+            site_src = c["program"]["source"].startswith("site")
+            mark = (lambda it: f" {t['prog_tr_mark']}" if site_src and it["translated"] and t["prog_tr_mark"] else "")
+            o += [f"{i}. {it[lang] or it['en']}{mark(it)}" for i, it in enumerate(items, 1)]
         else:
             o.append(t["prog_none"])
         o.append("")
@@ -713,11 +765,13 @@ def jsonld(m) -> str:
             n["educationalLevel"] = str(c["format"]["level"][0])
         if c["status"] != "on-sale":
             n["creativeWorkStatus"] = "in development, not on sale"
+        # course type with its public size (review P2b): plain text, no courseWorkload / numberOfCredits / timeRequired
+        # (the school publishes no reliable duration)
+        n["learningResourceType"] = format_label(c, "en")
         # Related courses stay in the cards: schema.org has no Course-to-Course relation (isRelatedTo is for
         # Product/Service). The frame and caveat go into a Comment node (comment expects Comment, not Text).
         n["isPartOf"] = {"@id": f"{repo_url(m)}#catalog"}
-        n["comment"] = {"@type": "Comment", "text": " ".join(
-            [m["frames"][f]["en"] for f in c["frames"] if f in m["frames"]] + ([c["caveat_en"]] if c["caveat_en"] else []))}
+        n["comment"] = {"@type": "Comment", "text": " ".join(caveat_lines(m, c, "en", bold=False))}
         items.append({"@type": "ListItem", "position": i, "item": n})
     # The catalog is a Dataset (creator, licence, version: CreativeWork properties); the course list is its
     # mainEntity, an ItemList (Intangible, so it carries no licence or creator of its own).
@@ -753,15 +807,23 @@ def llms(m) -> str:
     for c in m["courses"]:
         st = "on sale" if c["status"] == "on-sale" else "in development, not on sale"
         fr = "; ".join(L["en"]["frame_label"].get(f, f).lower() for f in c["frames"])
-        note = f". Note: {c['caveat_en']}" if c["caveat_en"] else ""
         name = short(c, "en")
         site = f' Full title: "{c["title_en"]}".' if name != c["title_en"] else ""
-        o.append(f"- [{name}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}{note}{site}")
+        o.append(f"- [{name}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}. "
+                 f"Type: {format_label(c, 'en')}.{site}")
+        # warnings as sub-items, each with its source (review P1d); the frame itself is in the line above
+        o += [f"  - {x}" for x in caveat_lines(m, c, "en", bold=False)
+              if not any(x == re.sub(r"\*\*", "", frame_line(m, f, "en")) for f in c["frames"])]
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG_GH}/{e['repo']}): {e.get('role_en', '')}" for e in m["ecosystem"]]
     o += ["", "## Caveats",
           "- Esoteric courses are practices, traditions and the author's approach, not scientifically confirmed methods.",
           "- Nothing here is medical advice; body and health courses point to contraindications.",
+          "- Warnings under a course are labelled by source: 'In the course itself' (the school programme or course",
+          "  materials), 'Catalog's medical disclaimer' (this catalog's own), 'General precautions (from the catalog, not",
+          "  the school)'. None of them is a clinical risk assessment, by the catalog or reported from the school.",
+          "- Type: introductory lesson, short course or multi-module programme, with the lesson and module counts the",
+          "  school website publishes.",
           "- Course titles are quoted as the school website publishes them; the catalog does not confirm what a title promises.",
           "- ASRP research is linked as related reading, never as support for a course claim.",
           "- No prices: buy and details only on the school website.",

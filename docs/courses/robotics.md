@@ -11,7 +11,8 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/robotics)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/robotics)**<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-robotics-mobile.en.svg"><img src="../assets/visuals/glance-robotics.en.svg" width="100%" alt="At a glance: Robotics — group, status, frame, size and languages"></picture>
 
@@ -29,7 +30,7 @@ At a glance: Robotics.
 
 ## What it is and who it is for
 
-A systems course on robots: the robot as mechanics, electronics, compute and software; kinematics and control; sensors and perception; ROS 2 and simulation; and localisation, mapping, planning and safety. The site program covers drives, navigation and sensing, communication between robots, and human-machine interfaces.
+A systems course on robots. Per the course repository draft (in development, may change), it treats the robot as mechanics, electronics, compute and software and covers kinematics and control, sensors and perception, ROS 2 and simulation, and localisation, mapping, planning and safety. The school's published programme covers drives, navigation and sensing, communication between robots, and human-machine interfaces.
 
 **For whom:** The school does not state an audience. The topics build on electronics, embedded programming and communication protocols.
 
@@ -52,7 +53,7 @@ Valeria Ovseannicova
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 4 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. System model of a robot
 2. Kinematics and control

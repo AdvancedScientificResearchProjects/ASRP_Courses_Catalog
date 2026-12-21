@@ -12,7 +12,8 @@
 > **Note:** Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
+**Course type:** Introductory lesson (1 lesson)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts — group, status, frame, size and languages"></picture>
 
@@ -53,7 +54,7 @@ Denis Banchenko
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 1 module; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 1 module under other titles; the repository draft has 5 topics, listed here.*
 
 1. The artifact as a system
 2. Material, symbol and design

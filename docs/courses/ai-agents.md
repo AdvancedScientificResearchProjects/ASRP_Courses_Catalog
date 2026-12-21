@@ -11,7 +11,8 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**<br>
+**Course type:** Multi-module programme (7 modules, 26 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents — group, status, frame, size and languages"></picture>
 
@@ -29,7 +30,7 @@ At a glance: AI Agents.
 
 ## What it is and who it is for
 
-A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent. The course repository adds tool calling, memory and retrieval, evaluation and production operation.
+A course on AI agents: what separates an agent from ordinary software, agent architecture, language models as the core, multi-agent systems, learning, and ethics and safety, ending with a project in which learners build their own agent. The course repository draft (in development, may change) adds tool calling, memory and retrieval, evaluation and production operation.
 
 **For whom:** The school does not state an audience. The topics suit developers and technical learners who want to design agent systems.
 
@@ -52,7 +53,7 @@ Mykhailo Kapustin
 
 ## Program
 
-*Module titles as listed on the school website.*
+*Per the school's published programme: module titles as listed on the school website.*
 
 1. What is an AI Agent and Why Do We Need It
 2. Agent Architecture and Mind

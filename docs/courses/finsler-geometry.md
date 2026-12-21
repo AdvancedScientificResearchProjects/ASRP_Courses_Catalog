@@ -12,7 +12,8 @@
 > **Note:** The site gives the title only in Russian; the English title here is a translation. The program below is a draft from the course repository.<br>
 > The heading is a translation of the Russian title on the school website.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**<br>
+**Course type:** Multi-module programme (3 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics — group, status, frame, size and languages"></picture>
 
@@ -30,7 +31,7 @@ At a glance: Finsler Geometry and Physics.
 
 ## What it is and who it is for
 
-A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric: Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers. The site describes it as foundations of Finsler geometry and its applications in physics.
+A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic restriction on the metric. Per the course repository draft (in development, may change), it covers Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers. The site describes it as foundations of Finsler geometry and its applications in physics.
 
 **For whom:** The school does not state an audience. The topics assume differential geometry at university level.
 
@@ -53,7 +54,7 @@ A mathematics course on Finsler geometry, the generalisation of Riemannian geome
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 3 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 3 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. Foundations: Minkowski norms and the Finsler metric
 2. Geodesics, sprays and the variational picture

@@ -91,21 +91,21 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## Course list
 
-- **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — 4 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
-- **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — 52 lessons · 15 modules · English, Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
-- **[RTOS and Embedded OS](docs/courses/rtos-embedded-os.md)** — 4 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)
-- **[Communication Protocols and Telemetry](docs/courses/communication-protocols.md)** — 4 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)
-- **[Robotics](docs/courses/robotics.md)** — 4 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/robotics)
-- **[Security, SSH and Debugging](docs/courses/security-ssh-debugging.md)** — 4 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)
-- **[AI Agents](docs/courses/ai-agents.md)** — 26 lessons · 7 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)
-- **[Finsler Geometry and Physics](docs/courses/finsler-geometry.md)** — 3 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
-- **[Breathing Practices](docs/courses/breathing-practices.md)** — 1 lesson · 1 module · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)
-- **[Bodybuilding for Women](docs/courses/body-building.md)** — 6 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)
-- **[Lucid Dreams](docs/courses/lucid-dreams.md)** — 56 lessons · 10 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)
-- **[Tarot: Semiotics and Hermeneutics](docs/courses/tarot.md)** — 25 lessons · 6 modules · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)
-- **[Extrasensory Perception (author's approach)](docs/courses/extrasensory.md)** — 40 lessons · 9 modules · Russian, English · On sale · [details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)
-- **[Artifacts](docs/courses/artifacts.md)** — 1 lesson · 1 module · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
-- **[UAP Reverse Engineering](docs/courses/uap-reverse-engineering.md)** — English, Russian · In development, not on sale
+- **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
+- **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — Multi-module programme (15 modules, 52 lessons) · English, Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
+- **[RTOS and Embedded OS](docs/courses/rtos-embedded-os.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)
+- **[Communication Protocols and Telemetry](docs/courses/communication-protocols.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)
+- **[Robotics](docs/courses/robotics.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/robotics)
+- **[Security, SSH and Debugging](docs/courses/security-ssh-debugging.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)
+- **[AI Agents](docs/courses/ai-agents.md)** — Multi-module programme (7 modules, 26 lessons) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)
+- **[Finsler Geometry and Physics](docs/courses/finsler-geometry.md)** — Multi-module programme (3 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)
+- **[Breathing Practices](docs/courses/breathing-practices.md)** — Introductory lesson (1 lesson) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)
+- **[Bodybuilding for Women](docs/courses/body-building.md)** — Multi-module programme (6 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)
+- **[Lucid Dreams](docs/courses/lucid-dreams.md)** — Multi-module programme (10 modules, 56 lessons) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)
+- **[Tarot: Semiotics and Hermeneutics](docs/courses/tarot.md)** — Multi-module programme (6 modules, 25 lessons) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)
+- **[Extrasensory Perception (author's approach)](docs/courses/extrasensory.md)** — Multi-module programme (9 modules, 40 lessons) · Russian, English · On sale · [details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)
+- **[Artifacts](docs/courses/artifacts.md)** — Introductory lesson (1 lesson) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
+- **[UAP Reverse Engineering](docs/courses/uap-reverse-engineering.md)** — In development; format not announced · English, Russian · In development, not on sale
 
 ## What the courses are built on
 

@@ -266,3 +266,115 @@ def test_open_gaps_follow_metadata(built_root):
     gaps = (m["meta"].get("catalog") or {}).get("open_gaps") or []
     proj = yaml.safe_load((built_root / ".asrp/project.yaml").read_text(encoding="utf-8"))
     assert (proj["repository_standard"]["open_gaps"] or []) == gaps
+
+
+# ------------------------------------------------------------------ external review P2b: course type per course
+def test_format_kind_is_derived_from_the_counts():
+    def c(lessons, modules, status="on-sale"):
+        return {"status": status, "format": {"lessons": (lessons, "site"), "modules": (modules, "site")}}
+    assert catalog.format_kind(c(1, 1)) == "intro-lesson"
+    assert catalog.format_kind(c(0, 1)) == "intro-lesson"
+    assert catalog.format_kind(c(6, 1)) == "short-course"
+    assert catalog.format_kind(c(52, 15)) == "programme"
+    assert catalog.format_kind(c(0, 4)) == "programme"            # modules announced, lessons not listed yet
+    assert catalog.format_kind(c(None, None)) == "unknown"
+    assert catalog.format_kind(c(14, 6, "in-development")) == "in-development"
+    assert catalog.format_kind({**c(1, 1), "format_type": "programme"}) == "programme"   # explicit override wins
+
+
+def test_course_type_on_card_readme_llms_and_jsonld(built_root):
+    m = catalog.load(built_root)
+    llms = (built_root / "llms.txt").read_text(encoding="utf-8")
+    ld = json.loads((built_root / "docs/data/catalog.jsonld").read_text(encoding="utf-8"))
+    lst = next(n for n in ld["@graph"] if n.get("@type") == "ItemList")
+    by_id = {e["item"]["identifier"]: e["item"] for e in lst["itemListElement"]}
+    for lang in ("en", "ru"):
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        for c in m["courses"]:
+            label = build_pages.format_label(c, lang)
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            assert f"**{build_pages.L[lang]['fmt_type']}:** {label}" in card, c["slug"]
+            line = next(ln for ln in readme.splitlines() if f"docs/courses/{c['slug']}" in ln and ln.startswith("- **["))
+            assert label in line, (c["slug"], line)
+    for c in m["courses"]:
+        assert f"Type: {build_pages.format_label(c, 'en')}." in llms, c["slug"]
+        node = by_id[c["slug"]]
+        assert node["learningResourceType"] == build_pages.format_label(c, "en")
+        for wrong in ("courseWorkload", "numberOfCredits", "hasCourseInstance", "timeRequired", "courseMode"):
+            assert wrong not in node, (c["slug"], wrong)
+        kind = catalog.format_kind(c)
+        if kind == "intro-lesson":
+            assert "programme" not in build_pages.format_label(c, "en").lower()
+        if c["status"] != "on-sale":        # no size for a course not on sale
+            assert not re.search(r"\d", build_pages.format_label(c, "en")), c["slug"]
+
+
+# ------------------------------------------------------------------ external review P1c: program source
+def test_program_block_states_its_source(built_root):
+    m = catalog.load(built_root)
+    for c in m["courses"]:
+        if c["status"] != "on-sale" or not c["program"]["items"]:
+            continue
+        for lang in ("en", "ru"):
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            sec = card.split(f"## {build_pages.L[lang]['program_h']}\n", 1)[1].split("\n## ", 1)[0]
+            note = next(ln for ln in sec.splitlines() if ln.startswith("*"))
+            if c["program"]["source"].startswith("site"):
+                assert note.startswith("*Per the school's published programme" if lang == "en"
+                                       else "*По опубликованной программе школы"), (c["slug"], note)
+            else:
+                assert note.startswith("*Per the course repository draft (in development, may change)" if lang == "en"
+                                       else "*По черновику репозитория курса (в разработке, может измениться)"), (c["slug"], note)
+
+
+# ------------------------------------------------------------------ external review P1d: warnings kept apart
+def test_health_warnings_are_kept_apart_by_source(built_root):
+    m = catalog.load(built_root)
+    llms = (built_root / "llms.txt").read_text(encoding="utf-8")
+    assessed = re.compile(r"school (has |had )?(assessed|evaluated|screened|reviewed)|school'?s? (clinical|risk|safety) "
+                          r"(assessment|review)|assessed by the school|школа (оценила|проверила)", re.I)
+    seen = 0
+    for c in m["courses"]:
+        parts = {x["kind"]: x for x in c["caveat_parts"]}
+        if not parts:
+            continue
+        seen += 1
+        for lang in ("en", "ru"):
+            t = build_pages.L[lang]
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            lines = card.splitlines()
+            h1 = next(i for i, ln in enumerate(lines) if ln.startswith("# "))
+            head = lines[h1:h1 + 12]
+            order = []
+            for k in catalog.CAVEAT_KINDS:
+                if k == "disclaimer" and ("health" in c["frames"] or k in parts) or k in parts:
+                    ln = next(x for x in head if f"**{t['cav_lbl'][k]}:**" in x)
+                    order.append(head.index(ln))
+                    if k in parts:
+                        assert parts[k][lang] in ln, (c["slug"], k)
+            assert order == sorted(order), c["slug"]
+            if "health" in c["frames"]:   # the catalog's disclaimer carries the health frame, shown once
+                dis = next(x for x in head if f"**{t['cav_lbl']['disclaimer']}:**" in x)
+                assert m["frames"]["health"][lang] in dis
+                assert sum(m["frames"]["health"][lang] in x for x in head) == 1
+            for x in parts.values():
+                assert not assessed.search(x[lang]), (c["slug"], x[lang])
+        block = llms.split(f"- [{short(c, 'en')}](", 1)[1].split("\n- [", 1)[0]
+        for k in parts:
+            ln = next(x for x in block.splitlines() if x.startswith(f"  - {build_pages.L['en']['cav_lbl'][k]}: "))
+            assert parts[k]["en"] in ln, (c["slug"], k)
+        assert "Note:" not in block or c["caveat_en"]
+    assert seen, "no course with caveat_parts: the P1d structure is not exercised"
+
+
+def test_lucid_dreams_card_separates_programme_disclaimer_precautions(built_root):
+    m = catalog.load(built_root)
+    if "lucid-dreams" not in m["by_slug"]:
+        return
+    c = m["by_slug"]["lucid-dreams"]
+    assert [x["kind"] for x in c["caveat_parts"]] == list(catalog.CAVEAT_KINDS)
+    assert not c["caveat_en"] and not c["caveat_ru"]       # nothing left in an unlabelled Note line
+    prog = next(x for x in c["caveat_parts"] if x["kind"] == "programme")["en"]
+    assert "medical advice" not in prog and "doctor" not in prog
+    pre = next(x for x in c["caveat_parts"] if x["kind"] == "precautions")["en"]
+    assert "site" not in pre and "school" not in pre

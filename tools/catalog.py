@@ -22,6 +22,14 @@ ROR = "https://ror.org/03v7hjb52"
 FORMAT_KEYS = ("lessons", "modules", "weeks", "languages", "level", "certificate")
 STATUSES = ("on-sale", "in-development")
 FRAMES = ("esoteric", "health", "technical")
+# Warnings of a body / health course, kept apart (external review P1d): what the course itself contains (school
+# programme, course materials), the catalog's own medical disclaimer, and general precautions that come from the
+# catalog, not from the school. Nothing here may suggest that the school made a clinical risk assessment.
+CAVEAT_KINDS = ("programme", "disclaimer", "precautions")
+# Course format type, derived from the format counts (external review P2b): a one-lesson course is not shown as
+# equal to a large programme. Order of the checks matters; see format_kind().
+FORMAT_KINDS = ("intro-lesson", "short-course", "programme", "unknown", "in-development")
+SHORT_COURSE_MAX_LESSONS = 10
 
 
 def _g(d, *keys, default=None):
@@ -222,6 +230,35 @@ def _caveat(raw, lang: str, status: str) -> str:
     return _STATUS_LEAD.sub("", s) if status != "on-sale" else s
 
 
+def _caveat_parts(raw, slug: str, W: list) -> list:
+    out = []
+    for x in _list(raw.get("caveat_parts")):
+        if not isinstance(x, dict) or str(x.get("kind")) not in CAVEAT_KINDS:
+            W.append(f"{slug}: caveat part {x!r} has no kind among {CAVEAT_KINDS}; dropped")
+            continue
+        out.append({"kind": str(x["kind"]), "en": flat(x.get("en")), "ru": flat(x.get("ru")) or flat(x.get("en"))})
+    return sorted(out, key=lambda x: CAVEAT_KINDS.index(x["kind"]))
+
+
+def format_kind(c: dict) -> str:
+    """intro-lesson | short-course | programme | unknown | in-development, from status and format counts.
+
+    An optional per-course `format_type` (one of FORMAT_KINDS) overrides the derivation."""
+    if c.get("format_type") in FORMAT_KINDS:
+        return c["format_type"]
+    if c["status"] != "on-sale":
+        return "in-development"
+    lessons = (c["format"].get("lessons") or (None,))[0] or 0
+    modules = (c["format"].get("modules") or (None,))[0] or 0
+    if lessons == 1 or (modules == 1 and lessons <= 1):
+        return "intro-lesson"
+    if 1 < lessons <= SHORT_COURSE_MAX_LESSONS and modules <= 2:
+        return "short-course"
+    if modules >= 2 or lessons > SHORT_COURSE_MAX_LESSONS:
+        return "programme"
+    return "unknown"
+
+
 def _strip_title(name: str) -> str:
     """Owner decision 3: author names as on the site, without the honorific 'Lord'."""
     return re.sub(r"^(Lord|Лорд)\s+", "", str(name).strip())
@@ -343,6 +380,8 @@ def course(raw: dict, slug: str, W: list) -> dict:
         "title_en": flat(t_en), "title_ru": flat(t_ru),
         "short_en": flat(_g(raw, "short_en", default="")), "short_ru": flat(_g(raw, "short_ru", default="")),
         "caveat_en": _caveat(raw, "en", status), "caveat_ru": _caveat(raw, "ru", status),
+        "caveat_parts": _caveat_parts(raw, s, W),
+        "format_type": str(raw.get("format_type") or "") or None,
         "summary_en": flat(raw.get("summary_en")), "summary_ru": flat(raw.get("summary_ru")),
         "audience_en": flat(raw.get("audience_en")), "audience_ru": flat(raw.get("audience_ru")),
         "authors": [a for a in authors if a],

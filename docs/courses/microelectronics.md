@@ -11,7 +11,8 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)**<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-microelectronics-mobile.en.svg"><img src="../assets/visuals/glance-microelectronics.en.svg" width="100%" alt="At a glance: Microelectronics and Digital Logic — group, status, frame, size and languages"></picture>
 
@@ -29,7 +30,7 @@ At a glance: Microelectronics and Digital Logic.
 
 ## What it is and who it is for
 
-An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. It moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. It is the first step of the school's engineering stack.
+An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. Per the course repository draft (in development, may change), it moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. It is the first step of the school's engineering stack.
 
 **For whom:** The school does not state an audience. The topics start from basics, so the course fits learners new to electronics who plan to go on to embedded systems.
 
@@ -52,7 +53,7 @@ Valeria Ovseannicova
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 4 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. Introduction and tools
 2. Components and signals

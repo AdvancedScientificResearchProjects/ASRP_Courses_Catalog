@@ -11,7 +11,8 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry — group, status, frame, size and languages"></picture>
 
@@ -29,7 +30,7 @@ At a glance: Communication Protocols and Telemetry.
 
 ## What it is and who it is for
 
-A course on how embedded and robotic devices exchange data reliably: thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability. The site program lists LoRa, CAN, Bluetooth and infrared links.
+A course on how embedded and robotic devices exchange data reliably. Per the course repository draft (in development, may change), it covers thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability. The school's published programme lists LoRa, CAN, Bluetooth and infrared links.
 
 **For whom:** The school does not state an audience. The topics suit learners who already program microcontrollers and need devices to talk to each other or to a server.
 
@@ -52,7 +53,7 @@ Valeria Ovseannicova
 
 ## Program
 
-*Program in development (draft): module topics from the course repository; they may change. The site lists 4 modules; the repository draft has 5.*
+*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
 
 1. Thinking in protocols
 2. Boards and fieldbuses

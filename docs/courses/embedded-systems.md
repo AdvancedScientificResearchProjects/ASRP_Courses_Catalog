@@ -12,7 +12,8 @@
 > **Note:** The level label and the course description are the site's wording; this catalog does not repeat the site's comparison with other institutions.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**
+**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**<br>
+**Course type:** Multi-module programme (15 modules, 52 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>
 
@@ -53,13 +54,13 @@ Denis Banchenko, Alexandr Ovseannicov, Valeria Ovseannicova
 
 ## Program
 
-*Module titles as listed on the school website; titles the site gives only in Russian are translated.*
+*Per the school's published programme: module titles as listed on the school website; a title the site gives only in Russian is translated by the catalog and marked (translated).*
 
-1. MCU, memory and toolchain
-2. C/C++ for embedded correctness
-3. Peripherals and driver boundaries
-4. Build, testing and debugging
-5. Reliability, power and operation
+1. MCU, memory and toolchain *(translated)*
+2. C/C++ for embedded correctness *(translated)*
+3. Peripherals and driver boundaries *(translated)*
+4. Build, testing and debugging *(translated)*
+5. Reliability, power and operation *(translated)*
 6. QNX Deep Case
 7. TRON/T-Kernel Deep Case
 8. Open RTOS Platforms
