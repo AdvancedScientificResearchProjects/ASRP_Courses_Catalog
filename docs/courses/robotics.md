@@ -11,7 +11,7 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/robotics)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/robotics)**<br>
 **Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-robotics-mobile.en.svg"><img src="../assets/visuals/glance-robotics.en.svg" width="100%" alt="At a glance: Robotics — group, status, frame, size and languages"></picture>
@@ -53,13 +53,12 @@ Valeria Ovseannicova
 
 ## Program
 
-*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
+*Per the school's published programme: module titles as listed on the school website; a title the site gives only in Russian is translated by the catalog and marked (translated).*
 
-1. System model of a robot
-2. Kinematics and control
-3. Sensors and perception
-4. ROS 2 and simulation
-5. SLAM, planning and safety
+1. Mechanics and drives *(translated)*
+2. Navigation and sensing *(translated)*
+3. Communication and coordination *(translated)*
+4. Human interfaces *(translated)*
 
 ## Learning outcomes
 
@@ -67,7 +66,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 ## Key concepts
 
-*Topics drawn from the course repository; the sold version may differ.*
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-robotics-mobile.en.svg"><img src="../assets/visuals/course-robotics.en.svg" width="100%" alt="Concept map of Robotics: 14 key concepts, 3 of them shared with other courses; 2 related courses"></picture>
 
@@ -124,7 +123,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

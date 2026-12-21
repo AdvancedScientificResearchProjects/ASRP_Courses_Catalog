@@ -91,6 +91,8 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## Course list
 
+*Status, titles, counts and programmes as on the school website, checked 2026-12-21.*
+
 - **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
 - **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — Multi-module programme (15 modules, 52 lessons) · English, Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
 - **[RTOS and Embedded OS](docs/courses/rtos-embedded-os.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/rtos-and-embedded-operating-systems)
@@ -109,9 +111,9 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## What the courses are built on
 
-Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on studies and publications of the ASRP Research Hub (related reading, not confirmation) and on public school and press texts. Each card lists its items under “What it is built on”.
+Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on studies and publications of the ASRP Research Hub (related reading: a research link does not confirm the course's claims) and on public school and press texts. Each card lists its items under “What it is built on”.
 
-<picture><source media="(max-width: 900px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.en.svg"><img src="docs/assets/knowledge-map/knowledge-map.en.svg" width="100%" alt="Knowledge map: for each course, its ASRP memory concepts (private, 27), research hub items (3 public, 3 not yet published), 31 school texts and 7 press texts"></picture>
+<picture><source media="(max-width: 900px)" srcset="docs/assets/knowledge-map/knowledge-map-mobile.en.svg"><img src="docs/assets/knowledge-map/knowledge-map.en.svg" width="100%" alt="Knowledge map: for each course, its ASRP memory concepts (private, 27), research hub items (3 public, 3 not yet published), 31 school texts and 7 press texts. Research hub items are related reading; a research link does not confirm the course&#x27;s claims"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -128,14 +130,16 @@ What the courses are built on. 15 courses: 27 ASRP memory concepts (private), 6 
 - Finsler Geometry and Physics (Mathematics and physics; on sale): ASRP memory (private) 2 — Finsler geometry (course record); Kokarev and Pavlov, Geometry and Physics of Two-Dimensional Algebras; research hub: none recorded; school texts: 0; press texts: 0.
 - Breathing Practices (Body and health practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 1 — Breathing practices (course record); research hub: none recorded; school texts: 0; press texts: 0.
 - Bodybuilding for Women (Body and health practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 1 — Body building: biomechanics, technique and training (course record); research hub: none recorded; school texts: 0; press texts: 0.
-- Lucid Dreams (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Lucid dreams course (course record); Course 'The Art of Dreaming — The First Gates' (2020 lectures); Lecture 'Assembly point' (2020); ASRP.media lucid-dreaming articles (2023); Banchenko algorithm; research hub: \[1\] Lucid dreaming induction (Banchenko Algorithm) (publication, public), \[2\] Dream-synchronization methodology (publication, public), \[3\] Banchenko Dream Research (study, not yet published); school texts: 5; press texts: 4.
+- Lucid Dreams (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Lucid dreams course (course record); Course 'The Art of Dreaming — The First Gates' (2020 lectures); Lecture 'Assembly point' (2020); ASRP.media lucid-dreaming articles (2023); Banchenko algorithm; research hub: \[1\] Lucid dreaming induction (Banchenko Algorithm) (publication, public), \[2\] Dream-synchronization methodology (publication, public), \[3\] Banchenko Dream Research (study, not yet published) — a research link does not confirm the course's claims; school texts: 5; press texts: 4.
 - Tarot: Semiotics and Hermeneutics (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 3 — Tarot course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); School text on the 6th systemic channel and a Tarot spread (2020); research hub: none recorded; school texts: 1; press texts: 0.
-- Extrasensory Perception (author's approach) (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — Neuroengineering: extrasensory perception course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); research hub: \[4\] UAP Reverse Engineering (study, public); school texts: 4; press texts: 0.
-- Artifacts (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Artifacts as high-tech devices (course record); 'Closed market of artifacts', fragment of the 2020 artifacts lectures; School text on crystals and so-called energy centres (2025); DAAT crystal study (private); ASRP.art (project); research hub: \[5\] Hyperbolic Field — DAAT Crystal (study, not yet published), \[6\] Axionetic Sensing Reactions Platform in Art (ASRP.art) (study, not yet published); school texts: 6; press texts: 0.
-- UAP Reverse Engineering (UAP studies; in development, not on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — UAP direction; UAP Reverse Engineering study (memory record); research hub: \[4\] UAP Reverse Engineering (study, public); school texts: 0; press texts: 0.
-- A research link means related reading, never support or confirmation of a course's claims. ASRP memory is private: concepts are counted here and named in the figure description, with no links.
+- Extrasensory Perception (author's approach) (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — Neuroengineering: extrasensory perception course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); research hub: \[4\] UAP Reverse Engineering (study, public) — a research link does not confirm the course's claims; school texts: 4; press texts: 0.
+- Artifacts (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Artifacts as high-tech devices (course record); 'Closed market of artifacts', fragment of the 2020 artifacts lectures; School text on crystals and so-called energy centres (2025); DAAT crystal study (private); ASRP.art (project); research hub: \[5\] Hyperbolic Field — DAAT Crystal (study, not yet published), \[6\] Axionetic Sensing Reactions Platform in Art (ASRP.art) (study, not yet published) — a research link does not confirm the course's claims; school texts: 6; press texts: 0.
+- UAP Reverse Engineering (UAP studies; in development, not on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — UAP direction; UAP Reverse Engineering study (memory record); research hub: \[4\] UAP Reverse Engineering (study, public) — a research link does not confirm the course's claims; school texts: 0; press texts: 0.
+- Research hub items are related reading only: a research link does not confirm the course's claims. ASRP memory is private: concepts are counted here and named in the figure description, with no links.
 
 </details>
+
+*Figure: what each course rests on. Research hub items are related reading only; a research link does not confirm the course's claims, least of all for the practice courses (Lucid Dreams, Extrasensory Perception (author's approach), Artifacts, UAP Reverse Engineering).*
 
 ## How to read the cards
 

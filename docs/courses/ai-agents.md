@@ -11,7 +11,7 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**<br>
 **Course type:** Multi-module programme (7 modules, 26 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents — group, status, frame, size and languages"></picture>
@@ -53,7 +53,7 @@ Mykhailo Kapustin
 
 ## Program
 
-*Per the school's published programme: module titles as listed on the school website.*
+*Per the school's published programme: module titles as listed on the school website. Module count: the English and the Russian course pages both show 7 modules in their header and list 7 modules (checked 2026-12-21), while the course description embedded in both pages (in Russian) says "8 модулей, 26 уроков" (8 modules, 26 lessons). The catalog lists the 7 published modules.*
 
 1. What is an AI Agent and Why Do We Need It
 2. Agent Architecture and Mind
@@ -142,7 +142,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

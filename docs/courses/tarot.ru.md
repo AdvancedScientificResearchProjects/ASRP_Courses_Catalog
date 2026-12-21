@@ -12,7 +12,7 @@
 > **Примечание:** Расклад Таро — не метод предсказания. Курс не заменяет психологическую, медицинскую, юридическую или финансовую консультацию.<br>
 > Заголовок — название курса так, как его публикует сайт школы.
 
-**Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**<br>
+**Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**<br>
 **Тип курса:** Многомодульная программа (6 модулей, 25 уроков)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-tarot-mobile.ru.svg"><img src="../assets/visuals/glance-tarot.ru.svg" width="100%" alt="Коротко: Таро: семиотика и герменевтика — группа, статус, рамка, объём и языки"></picture>
@@ -134,7 +134,7 @@ Denis Banchenko
 
 | Поле | Значение |
 |---|---|
-| Сайт школы | живые страницы проверены 2026-12-19 |
+| Сайт школы | живые страницы проверены 2026-12-21 |
 | Репозиторий курса | закрыт; описан, без ссылки |
 
 ---

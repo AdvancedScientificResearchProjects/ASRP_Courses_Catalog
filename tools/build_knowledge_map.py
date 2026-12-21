@@ -48,6 +48,10 @@ SRC_PH = {"en": "Data: data/courses/*.yaml", "ru": "Данные: data/courses/*
 MEM, HUB_PUB, HUB_PRIV, TEXT = col("memory"), col("public"), col("unpublished"), col("public")
 BG, PANEL, BORDER, INK, MUTED = SURFACE["canvas"], SURFACE["panel"], SURFACE["border"], TX["primary"], TX["muted"]
 CAVEAT = ("esoteric", "health")     # frames marked with the gold ◆, as in the catalog map and the course cards
+# The research-link caveat (external review P1b), repeated verbatim in the figure caption, the SVG <title>/<desc>, the
+# README alt text and the machine-readable data (llms.txt, catalog.jsonld): a link is related reading, nothing more.
+LINK_CAVEAT = {"en": "a research link does not confirm the course's claims",
+               "ru": "ссылка на исследование не подтверждает утверждений курса"}
 
 
 def _n(n, en1, en2, ru1, ru2, ru5, lang):
@@ -73,8 +77,8 @@ T = {
         key_h_ph="Research hub items",
         key_h="Research hub items (numbers in the table)",
         study="study", pub="publication", public="public", not_pub="not yet published",
-        note=("A research link means related reading, never support or confirmation of a course's claims. ASRP memory "
-              "is private: concepts are counted here and named in the figure description, with no links."),
+        note=("Research hub items are related reading only: a research link does not confirm the course's claims. "
+              "ASRP memory is private: concepts are counted here and named in the figure description, with no links."),
         none="none recorded", on_sale="on sale", in_dev="in development, not on sale",
         d_mem="ASRP memory (private)", d_hub="research hub", d_school="school texts", d_press="press texts",
         d_drawn=("Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks are "
@@ -83,12 +87,16 @@ T = {
                  "A gold ◆ after a course name marks its frame: practice and tradition, or not medical advice."),
         d_shared="appears in two or more courses",
         readme_h="What the courses are built on",
+        caption=lambda names: ("Figure: what each course rests on. Research hub items are related reading only; "
+                               f"{LINK_CAVEAT['en']}" + (f", least of all for the practice courses ({names})" if names
+                                                         else "") + "."),
         readme_intro=("Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on "
-                      "studies and publications of the ASRP Research Hub (related reading, not confirmation) and on "
+                      "studies and publications of the ASRP Research Hub (related reading: a research link does not confirm the "
+                      "course's claims) and on "
                       "public school and press texts. Each card lists its items under “What it is built on”."),
         alt=lambda k: (f"Knowledge map: for each course, its ASRP memory concepts (private, {k['mem']}), research "
                        f"hub items ({k['hub_pub']} public, {k['hub_priv']} not yet published), {k['school']} school texts "
-                       f"and {k['press']} press texts"),
+                       f"and {k['press']} press texts. Research hub items are related reading; {LINK_CAVEAT['en']}"),
     ),
     "ru": dict(
         kicker="КАРТА ЗНАНИЙ", title="На чём построены курсы",
@@ -109,8 +117,9 @@ T = {
         key_h_ph="Материалы хаба исследований",
         key_h="Материалы хаба исследований (номера в таблице)",
         study="исследование", pub="публикация", public="открыто", not_pub="ещё не опубликовано",
-        note=("Ссылка на исследование означает «связанное чтение», а не подтверждение утверждений курса. Память ASRP "
-              "закрыта: понятия здесь только посчитаны и названы в описании рисунка, без ссылок."),
+        note=("Материалы хаба исследований — только связанное чтение: ссылка на исследование не подтверждает "
+              "утверждений курса. Память ASRP закрыта: понятия здесь только посчитаны и названы в описании рисунка, "
+              "без ссылок."),
         none="не записано", on_sale="в продаже", in_dev="в разработке, не продаётся",
         d_mem="память ASRP (закрыта)", d_hub="хаб исследований", d_school="тексты школы", d_press="тексты прессы",
         d_drawn=("Нарисовано таблицей: строка — курс, курсы сгруппированы по группам; отметка — один материал. Залитые "
@@ -120,12 +129,16 @@ T = {
                  "или «не медицинский совет»."),
         d_shared="встречается в двух и более курсах",
         readme_h="На чём построены курсы",
+        caption=lambda names: ("Рисунок: на что опирается каждый курс. Материалы хаба исследований — только связанное "
+                               f"чтение; {LINK_CAVEAT['ru']}" + (f", тем более для курсов-практик ({names})" if names
+                                                                 else "") + "."),
         readme_intro=("Каждый курс опирается на понятия базы знаний ASRP (закрыта: названия без ссылок), на "
-                      "исследования и публикации хаба исследований ASRP (связанное чтение, а не подтверждение) и на "
+                      "исследования и публикации хаба исследований ASRP (связанное чтение: ссылка на исследование не "
+                      "подтверждает утверждений курса) и на "
                       "открытые тексты школы и прессы. Каждая карточка перечисляет их в разделе «На чём построен»."),
         alt=lambda k: (f"Карта знаний: для каждого курса — понятия памяти ASRP (закрыта, {k['mem']}), материалы хаба "
                        f"исследований ({k['hub_pub']} открыто, {k['hub_priv']} ещё не опубликовано), тексты школы "
-                       f"({k['school']}) и прессы ({k['press']})"),
+                       f"({k['school']}) и прессы ({k['press']}). Материалы хаба — связанное чтение; {LINK_CAVEAT['ru']}"),
     ),
 }
 
@@ -396,6 +409,8 @@ def description(m, items, lang) -> str:
             mem = "; ".join(x[lang] + (f" ({t['d_shared']})" if mem_count[x["id"]] > 1 else "") for x in c["memory"])
             hs = ", ".join(f"[{h['n']}] {h[lang]} ({t['pub'] if h['kind'] == 'pub' else t['study']}, "
                            f"{t['public'] if h['public'] else t['not_pub']})" for h in items_of(c, items))
+            if hs:      # the caveat sits on the very row that names the link
+                hs += f" — {LINK_CAVEAT[lang]}"
             rows.append(f"{short(c, lang)} ({g[lang]}; {st}): {t['d_mem']} {len(c['memory'])}"
                         + (f" — {mem}" if mem else "") + f"; {t['d_hub']}: {hs or t['none']}; "
                         f"{t['d_school']}: {len(c['school_texts'])}; {t['d_press']}: {len(c['press_texts'])}.")
@@ -414,7 +429,8 @@ def figure(m, lang, w) -> str:
     y = key(cv, m, items, lang, y + 4)
     y = cv.para(cv.pad, y + 18, t["note"], cv.S["label"], cv.w - 2 * cv.pad, cv.S["label"] + 5, fill=MUTED)
     y = footer(cv, y + 6, (SRC_PH if cv.phone else SRC)[lang], GEN)
-    return cv.svg(y, t["title"], description(m, items, lang), lang).replace(GEN_SVG, GEN_MARK)
+    # <title> carries the caveat too (screen readers announce the title, often without the description)
+    return cv.svg(y, f"{t['title']} ({LINK_CAVEAT[lang]})", description(m, items, lang), lang).replace(GEN_SVG, GEN_MARK)
 
 
 def render(m) -> dict[str, str]:
@@ -436,7 +452,10 @@ def readme_section(m, page_path: str, lang: str) -> list[str]:
     import os.path
     src = os.path.relpath(svg, os.path.dirname(page_path) or ".")
     alt = escape(t["alt"](totals(m, hub_items(m))), quote=True)
-    return o + [f'<img src="{src}" width="100%" alt="{alt}">', ""]
+    # practice (esoteric-frame) courses that carry a research link are named in the caption (review P1b)
+    names = ", ".join(short(c, lang) for c in m["courses"]
+                      if "esoteric" in c["frames"] and (c["hub"] or c["hub_publications"]))
+    return o + [f'<img src="{src}" width="100%" alt="{alt}">', "", f"*{t['caption'](names)}*", ""]
 
 
 def main(argv=None) -> int:

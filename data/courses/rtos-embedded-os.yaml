@@ -1,6 +1,6 @@
 # data/courses/rtos-embedded-os.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: rtos-embedded-os
 status: on-sale
@@ -27,22 +27,19 @@ authors:
 - Valeria Ovseannicova
 - Denis Banchenko
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: Real-time system model
-    ru: Модель системы реального времени
+  - en: RTOS fundamentals
+    ru: Основы RTOS
     translated: true
-  - en: Scheduler and tasks
-    ru: Планировщик и задачи
+  - en: QNX – the industrial standard
+    ru: QNX – промышленный стандарт
     translated: true
-  - en: Synchronisation and priority inversion
-    ru: Синхронизация и инверсия приоритетов
+  - en: TRON and µITRON
+    ru: TRON и µITRON
     translated: true
-  - en: Memory, ISRs and drivers
-    ru: Память, ISR и драйверы
-    translated: true
-  - en: RTOS ecosystems and verification
-    ru: RTOS-экосистемы и проверка
+  - en: RTOS on microcontrollers
+    ru: RTOS на микроконтроллерах
     translated: true
 format:
   lessons:
@@ -158,7 +155,7 @@ related_courses:
   via:
   - jitter
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'RTOS and Embedded OS'

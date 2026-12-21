@@ -14,7 +14,7 @@
 > **General precautions (from the catalog, not the school):** Intensive breathing (hyperventilation, breath holds) can cause dizziness, tingling, cramps or fainting: see the contraindications on the Breathing Practices card.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
 **Course type:** Multi-module programme (9 modules, 40 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>
@@ -111,7 +111,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 ### ASRP research
 
-ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
+ASRP studies that explain or relate to the course topic. A link means related reading, not support: a research link does not confirm the course's claims.
 
 - [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md) — related
 
@@ -151,7 +151,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

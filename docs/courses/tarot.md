@@ -12,7 +12,7 @@
 > **Note:** A Tarot spread is not a prediction method. Nothing in the course replaces psychological, medical, legal or financial advice.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**<br>
 **Course type:** Multi-module programme (6 modules, 25 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics — group, status, frame, size and languages"></picture>
@@ -134,7 +134,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

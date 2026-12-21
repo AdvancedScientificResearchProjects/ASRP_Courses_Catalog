@@ -378,3 +378,88 @@ def test_lucid_dreams_card_separates_programme_disclaimer_precautions(built_root
     assert "medical advice" not in prog and "doctor" not in prog
     pre = next(x for x in c["caveat_parts"] if x["kind"] == "precautions")["en"]
     assert "site" not in pre and "school" not in pre
+
+
+# ------------------------------------------------------------------ external review P1a: JSON-LD roles
+def test_jsonld_school_brand_and_provider_roles(built_root):
+    m = catalog.load(built_root)
+    g = json.loads((built_root / "docs" / "data" / "catalog.jsonld").read_text(encoding="utf-8"))["@graph"]
+    school_url = m["school"]["url"].rstrip("/")
+    schools = [n for n in g if n.get("@type") == "EducationalOrganization"]
+    assert len(schools) == 1
+    school = schools[0]
+    assert school["url"] == school_url and school["name"] == m["school"]["name"]
+    assert school["parentOrganization"] == {"@id": ROR}
+    org = next(n for n in g if n.get("@type") == "Organization" and n.get("@id") == ROR)
+    assert org["brand"] == {"@id": school["@id"]}
+    courses = [x["item"] for n in g if n.get("@type") == "ItemList" for x in n["itemListElement"]]
+    assert courses
+    for c in courses:
+        assert c["provider"]["@id"] == ROR, c["identifier"]          # the legal provider stays ASRP LLC
+        assert c["publisher"] == {"@id": school["@id"]}, c["identifier"]
+        assert "brand" not in c                                      # not a schema.org Course property
+    text = json.dumps(g)
+    for wrong in ('"offers"', '"price"', '"priceCurrency"', '"Offer"'):
+        assert wrong not in text
+
+
+# ------------------------------------------------------------------ external review P1b: research-link caveat
+def test_research_link_caveat_everywhere(built_root):
+    m = catalog.load(built_root)
+    cav = build_knowledge_map.LINK_CAVEAT
+    linked = [c for c in m["courses"] if c["hub"] or c["hub_publications"]]
+    assert linked, "no course with a research link: the P1b caveat is not exercised"
+    for lang in ("en", "ru"):
+        for suf in ("", "-mobile"):
+            svg = (built_root / build_knowledge_map.OUT_REL / f"{build_knowledge_map.NAME}{suf}.{lang}.svg").read_text(encoding="utf-8")
+            title = re.search(r"<title[^>]*>(.*?)</title>", svg, re.S).group(1)
+            desc = re.search(r"<desc[^>]*>(.*?)</desc>", svg, re.S).group(1)
+            from html import unescape
+            assert cav[lang] in unescape(title)
+            # the caveat sits on every description row that names a research link, and in the closing note
+            for c in linked:
+                row = next(ln for ln in unescape(desc).splitlines() if ln.startswith(short(c, lang) + " ("))
+                assert cav[lang] in row, (lang, c["slug"])
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        sec = readme.split(f"## {build_knowledge_map.T[lang]['readme_h']}\n", 1)[1].split("\n## ", 1)[0]
+        alt = re.search(r'<img [^>]*knowledge-map[^>]*alt="([^"]*)"', sec).group(1)
+        from html import unescape
+        assert cav[lang] in unescape(alt)
+        caption = next(ln for ln in sec.splitlines() if ln.startswith("*") and cav[lang] in ln)
+        for c in linked:
+            if "esoteric" in c["frames"]:
+                assert short(c, lang) in caption, (lang, c["slug"])
+    llms = (built_root / "llms.txt").read_text(encoding="utf-8")
+    g = json.loads((built_root / "docs" / "data" / "catalog.jsonld").read_text(encoding="utf-8"))["@graph"]
+    by_id = {x["item"]["identifier"]: x["item"] for n in g if n.get("@type") == "ItemList" for x in n["itemListElement"]}
+    for c in linked:
+        block = llms.split(f"- [{short(c, 'en')}](", 1)[1].split("\n- [", 1)[0]
+        ln = next(x for x in block.splitlines() if x.startswith("  - Related ASRP research"))
+        assert cav["en"] in ln, c["slug"]
+        ments = by_id[c["slug"]]["mentions"]
+        assert len(ments) == len(c["hub"]) + len(c["hub_publications"])
+        for x in ments:
+            assert cav["en"] in x["description"], c["slug"]
+            assert not BANNED_RE.search(x["description"])
+            assert not re.search(r"\b(supports?|confirms?|proves?)\b(?! the course)", x["description"].replace(cav["en"], ""))
+    for c in m["courses"]:
+        if not (c["hub"] or c["hub_publications"]):
+            assert "mentions" not in by_id[c["slug"]]
+
+
+# ------------------------------------------------------------------ fact check 2026-12-21: as-of date stays visible
+def test_site_check_date_visible(built_root):
+    m = catalog.load(built_root)
+    dates = build_pages.site_dates(m)
+    assert dates
+    llms = (built_root / "llms.txt").read_text(encoding="utf-8")
+    for lang in ("en", "ru"):
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        assert build_pages.L[lang]["list_asof"](", ".join(dates)) in readme
+    for c in m["courses"]:
+        if c["status"] != "on-sale":
+            continue
+        d = build_pages.site_date(c)
+        assert f"on sale (school website, as of {d})" in llms, c["slug"]
+        card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", "en")).read_text(encoding="utf-8")
+        assert f"**Status (as of {d}):**" in card, c["slug"]

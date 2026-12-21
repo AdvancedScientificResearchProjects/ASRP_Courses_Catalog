@@ -12,7 +12,7 @@
 > **General precautions (from the catalog, not the school):** With chronic pain, injury, pregnancy or cardiovascular or endocrine conditions, start only with a doctor's approval. With an eating disorder, nutrition changes need a doctor.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)**<br>
 **Course type:** Multi-module programme (6 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-body-building-mobile.en.svg"><img src="../assets/visuals/glance-body-building.en.svg" width="100%" alt="At a glance: Bodybuilding for Women — group, status, frame, size and languages"></picture>
@@ -31,7 +31,7 @@ At a glance: Bodybuilding for Women.
 
 ## What it is and who it is for
 
-A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan. The site program also lists cardio and nutrition.
+A course on strength training and bodybuilding that the site presents for women; the school's published programme covers anatomy and physiology, training principles, strength training and technique, cardio and nutrition. Per the course repository draft (in development, may change), it also treats safety and self-assessment, muscle activation and hypertrophy, volume, intensity and recovery, and an individual plan.
 
 **For whom:** The site title addresses women. A doctor's clearance is advisable before starting, especially with pain, injury, pregnancy or chronic conditions.
 
@@ -54,13 +54,14 @@ Valeria Ovseannicova
 
 ## Program
 
-*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 6 modules under other titles; the repository draft has 5 topics, listed here. The site's module list also includes cardio and nutrition.*
+*Per the school's published programme: module titles as listed on the school website; a title the site gives only in Russian is translated by the catalog and marked (translated).*
 
-1. Introduction and safety
-2. Biomechanics and technique
-3. Muscle activation and hypertrophy
-4. Training programming
-5. Individualisation and plan
+1. Introduction to women's bodybuilding *(translated)*
+2. Anatomy and physiology: the basics *(translated)*
+3. Principles of building the training process *(translated)*
+4. Strength training programme and technique *(translated)*
+5. Cardio and endurance *(translated)*
+6. Nutrition and dietetics *(translated)*
 
 ## Learning outcomes
 
@@ -68,7 +69,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 ## Key concepts
 
-*Topics drawn from the course repository; the sold version may differ.*
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-body-building-mobile.en.svg"><img src="../assets/visuals/course-body-building.en.svg" width="100%" alt="Concept map of Bodybuilding for Women: 10 key concepts, 1 of them shared with other courses; 1 related course"></picture>
 
@@ -124,7 +125,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

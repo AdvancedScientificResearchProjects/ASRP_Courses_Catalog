@@ -1,6 +1,6 @@
 # data/courses/security-ssh-debugging.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: security-ssh-debugging
 status: on-sale
@@ -28,22 +28,19 @@ audience_ru: Аудиторию школа не указывает. Темы р�
 authors:
 - Valeria Ovseannicova
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: Threat model and lab bench
-    ru: Модель угроз и учебный стенд
+  - en: Working in the terminal
+    ru: Работа через терминал
     translated: true
-  - en: SSH as an engineering access channel
-    ru: SSH как инженерный канал доступа
+  - en: SSH and remote access
+    ru: SSH и удалённый доступ
     translated: true
-  - en: Debugging Linux and embedded systems
-    ru: Отладка Linux и встроенных систем
+  - en: Security and protection
+    ru: Безопасность и защита
     translated: true
-  - en: Firmware, secrets and updates
-    ru: Прошивка, секреты и обновления
-    translated: true
-  - en: Incidents and postmortems
-    ru: Инциденты и постмортемы
+  - en: Debugging embedded systems
+    ru: Отладка встроенных систем
     translated: true
 format:
   lessons:
@@ -150,7 +147,7 @@ related_courses:
   via:
   - incident-postmortem
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Security, SSH and Debugging'

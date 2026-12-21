@@ -12,7 +12,7 @@
 > **Примечание:** Амулеты и талисманы описаны как культурные предметы и традиция школы; физическое действие или влияние на здоровье не подтверждено. Программа здесь — черновик из репозитория, так как на сайте один вводный урок.<br>
 > Заголовок — название курса так, как его публикует сайт школы.
 
-**Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
+**Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
 **Тип курса:** Вводный урок (1 урок)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.ru.svg"><img src="../assets/visuals/glance-artifacts.ru.svg" width="100%" alt="Коротко: Артефакты — группа, статус, рамка, объём и языки"></picture>
@@ -104,7 +104,7 @@ Denis Banchenko
 
 ### Исследования ASRP
 
-Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление утверждений курса.
+Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление: ссылка на исследование не подтверждает утверждений курса.
 
 - [Hyperbolic Field — DAAT Crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md) — связано; закрытое исследование; в хабе только страница, содержание ещё не опубликовано
 - [Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.ru.md) — связано; закрытое исследование; в хабе только страница, содержание ещё не опубликовано
@@ -146,7 +146,7 @@ Denis Banchenko
 
 | Поле | Значение |
 |---|---|
-| Сайт школы | живые страницы проверены 2026-12-19 |
+| Сайт школы | живые страницы проверены 2026-12-21 |
 | Репозиторий курса | закрыт; описан, без ссылки |
 
 ---

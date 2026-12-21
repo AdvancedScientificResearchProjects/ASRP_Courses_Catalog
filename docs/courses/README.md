@@ -61,7 +61,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 <a id="group-body-health"></a>
 
 - **[Breathing Practices](breathing-practices.md)** — Not medical advice · Introductory lesson (1 lesson) · On sale · [details on the school website](https://arcanum12th.education/en/courses/breathing-practices)<br>A course on breathing that its repository describes as safety-first: the physiology of breathing and a personal baseline, contraindications and stop rules, slow and paced breathing, heart-rate variability and biofeedback, and fitting the practice into study, sport and daily stress.
-- **[Bodybuilding for Women](body-building.md)** — Not medical advice · Multi-module programme (6 modules; lessons not listed yet) · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women: safety and self-assessment, biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume, intensity and recovery, and an individual plan.
+- **[Bodybuilding for Women](body-building.md)** — Not medical advice · Multi-module programme (6 modules; lessons not listed yet) · On sale · [details on the school website](https://arcanum12th.education/en/courses/bodybuilding-for-women-a-comprehensive-approach)<br>A course on strength training and bodybuilding that the site presents for women; the school's published programme covers anatomy and physiology, training principles, strength training and technique, cardio and nutrition.
 
 ## Consciousness and practice
 

@@ -12,7 +12,7 @@
 > **Note:** The level label and the course description are the site's wording; this catalog does not repeat the site's comparison with other institutions.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**<br>
 **Course type:** Multi-module programme (15 modules, 52 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>
@@ -162,7 +162,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

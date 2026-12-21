@@ -1,6 +1,6 @@
 # data/courses/robotics.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: robotics
 status: on-sale
@@ -26,22 +26,19 @@ audience_ru: Аудиторию школа не указывает. Темы о�
 authors:
 - Valeria Ovseannicova
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: System model of a robot
-    ru: Системная модель робота
+  - en: Mechanics and drives
+    ru: Механика и привод
     translated: true
-  - en: Kinematics and control
-    ru: Кинематика и управление
+  - en: Navigation and sensing
+    ru: Навигация и сенсорика
     translated: true
-  - en: Sensors and perception
-    ru: Сенсоры и восприятие
+  - en: Communication and coordination
+    ru: Связь и координация
     translated: true
-  - en: ROS 2 and simulation
-    ru: ROS 2 и симуляция
-    translated: true
-  - en: SLAM, planning and safety
-    ru: SLAM, планирование и безопасность
+  - en: Human interfaces
+    ru: Интерфейсы с человеком
     translated: true
 format:
   lessons:
@@ -148,7 +145,7 @@ related_courses:
   - lora
   - ros2
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Robotics'

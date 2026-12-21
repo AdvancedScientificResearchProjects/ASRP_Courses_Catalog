@@ -14,7 +14,7 @@
 > **Общие меры предосторожности (от каталога, не от школы):** Интенсивное дыхание (гипервентиляция, задержки) может вызвать головокружение, покалывание, судороги или обморок: см. противопоказания в карточке «Дыхательные практики».<br>
 > Заголовок — название курса так, как его публикует сайт школы.
 
-**Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
+**Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
 **Тип курса:** Многомодульная программа (9 модулей, 40 уроков)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.ru.svg"><img src="../assets/visuals/glance-extrasensory.ru.svg" width="100%" alt="Коротко: Экстрасенсорное восприятие (авторский подход) — группа, статус, рамка, объём и языки"></picture>
@@ -111,7 +111,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 ### Исследования ASRP
 
-Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление утверждений курса.
+Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление: ссылка на исследование не подтверждает утверждений курса.
 
 - [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md) — связано
 
@@ -151,7 +151,7 @@ Denis Banchenko, Semiletau Uladzislau, Tatyana Burilova, Mykhailo Kapustin
 
 | Поле | Значение |
 |---|---|
-| Сайт школы | живые страницы проверены 2026-12-19 |
+| Сайт школы | живые страницы проверены 2026-12-21 |
 | Репозиторий курса | закрыт; описан, без ссылки |
 
 ---

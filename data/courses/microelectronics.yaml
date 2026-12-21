@@ -1,6 +1,6 @@
 # data/courses/microelectronics.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: microelectronics
 status: on-sale
@@ -26,22 +26,19 @@ audience_ru: Аудиторию школа не указывает. Темы н�
 authors:
 - Valeria Ovseannicova
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: Introduction and tools
-    ru: Введение и инструменты
+  - en: Electronics for beginners
+    ru: Электроника для начинающих
     translated: true
-  - en: Components and signals
-    ru: Компоненты и сигналы
+  - en: Digital logic and registers
+    ru: Цифровая логика и регистры
     translated: true
-  - en: Digital logic
-    ru: Цифровая логика
+  - en: Data buses and protocols
+    ru: Шины данных и протоколы
     translated: true
-  - en: Timers and interfaces
-    ru: Таймеры и интерфейсы
-    translated: true
-  - en: Debugging and project
-    ru: Отладка и проект
+  - en: Sensors and effects
+    ru: Датчики и эффекты
     translated: true
 format:
   lessons:
@@ -148,7 +145,7 @@ related_courses:
   via:
   - logic-analyzer
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Microelectronics and Digital Logic'

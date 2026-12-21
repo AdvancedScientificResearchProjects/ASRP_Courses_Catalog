@@ -11,7 +11,7 @@
 > **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/communication-protocols-and-telemetry)**<br>
 **Course type:** Multi-module programme (4 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-communication-protocols-mobile.en.svg"><img src="../assets/visuals/glance-communication-protocols.en.svg" width="100%" alt="At a glance: Communication Protocols and Telemetry — group, status, frame, size and languages"></picture>
@@ -53,13 +53,12 @@ Valeria Ovseannicova
 
 ## Program
 
-*Per the course repository draft (in development, may change): module topics from the closed course repository, not the school's published programme. The school website lists 4 modules under other titles; the repository draft has 5 topics, listed here.*
+*Per the school's published programme: module titles as listed on the school website; a title the site gives only in Russian is translated by the catalog and marked (translated).*
 
-1. Thinking in protocols
-2. Boards and fieldbuses
-3. IoT messaging protocols
-4. Robotics and industrial data exchange
-5. Telemetry and observability
+1. LoRa and LoRaWAN *(translated)*
+2. CAN bus *(translated)*
+3. BLE and Bluetooth Classic *(translated)*
+4. IR and infrared communication *(translated)*
 
 ## Learning outcomes
 
@@ -67,7 +66,7 @@ The school website and the course repository do not state learning outcomes; thi
 
 ## Key concepts
 
-*Topics drawn from the course repository; the sold version may differ.*
+*Topics drawn from the course repository and the site program; the sold version may differ.*
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/course-communication-protocols-mobile.en.svg"><img src="../assets/visuals/course-communication-protocols.en.svg" width="100%" alt="Concept map of Communication Protocols and Telemetry: 15 key concepts, 9 of them shared with other courses; 6 related courses"></picture>
 
@@ -136,7 +135,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

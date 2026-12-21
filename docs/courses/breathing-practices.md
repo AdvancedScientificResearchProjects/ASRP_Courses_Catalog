@@ -13,7 +13,7 @@
 > **General precautions (from the catalog, not the school):** Never practise breath holds or hyperventilation in or near water, while driving, or standing where a faint could cause a fall: together they can cause sudden loss of consciousness without warning.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**<br>
 **Course type:** Introductory lesson (1 lesson)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>
@@ -125,7 +125,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

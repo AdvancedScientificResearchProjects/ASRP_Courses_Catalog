@@ -14,7 +14,7 @@
 > **Общие меры предосторожности (от каталога, не от школы):** Такие техники, как WBTB, намеренно прерывают ночной сон и могут вызывать недосып и дневную сонливость (не садитесь за руль сонным); попытки вызвать осознанный сон могут сопровождаться сонным параличом или пугающими образами. Людям с нарушениями сна, кошмарами, эпилепсией, биполярным расстройством, психозом, диссоциативными или другими психическими расстройствами, а также работающим посменно — сначала посоветоваться с врачом.<br>
 > Заголовок — название курса так, как его публикует сайт школы.
 
-**Статус (на 2026-12-19):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**<br>
+**Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**<br>
 **Тип курса:** Многомодульная программа (10 модулей, 56 уроков)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.ru.svg"><img src="../assets/visuals/glance-lucid-dreams.ru.svg" width="100%" alt="Коротко: Осознанные сновидения — группа, статус, рамка, объём и языки"></picture>
@@ -112,7 +112,7 @@ Denis Banchenko, Mykhailo Kapustin
 
 ### Исследования ASRP
 
-Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление утверждений курса.
+Исследования ASRP, которые объясняют тему курса или связаны с ней. Ссылка означает связанное чтение, а не подкрепление: ссылка на исследование не подтверждает утверждений курса.
 
 - [Индукция осознанных сновидений (алгоритм Банченко)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.ru.md) (2023-03) — публикация ASRP Research Hub; связано
 - [Методология синхронизации сновидений](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.ru.md) (2024-01) — публикация ASRP Research Hub; связано
@@ -158,7 +158,7 @@ Denis Banchenko, Mykhailo Kapustin
 
 | Поле | Значение |
 |---|---|
-| Сайт школы | живые страницы проверены 2026-12-19 |
+| Сайт школы | живые страницы проверены 2026-12-21 |
 | Репозиторий курса | закрыт; описан, без ссылки |
 
 ---

@@ -14,7 +14,7 @@
 > **General precautions (from the catalog, not the school):** Techniques such as WBTB deliberately interrupt night sleep and can cause sleep loss and daytime sleepiness (do not drive when sleepy); induction attempts can bring sleep paralysis or frightening imagery. People with sleep disorders, nightmares, epilepsy, bipolar disorder, psychosis, dissociative or other mental-health conditions, and shift workers, should talk to a doctor first.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**<br>
 **Course type:** Multi-module programme (10 modules, 56 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams — group, status, frame, size and languages"></picture>
@@ -112,7 +112,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 ### ASRP research
 
-ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
+ASRP studies that explain or relate to the course topic. A link means related reading, not support: a research link does not confirm the course's claims.
 
 - [Lucid dreaming induction (Banchenko Algorithm)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.md) (2023-03) — ASRP Research Hub publication; related
 - [Dream-synchronization methodology](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.md) (2024-01) — ASRP Research Hub publication; related
@@ -158,7 +158,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

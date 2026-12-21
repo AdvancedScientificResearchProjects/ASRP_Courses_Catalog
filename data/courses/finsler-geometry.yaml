@@ -1,6 +1,6 @@
 # data/courses/finsler-geometry.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: finsler-geometry
 status: on-sale
@@ -13,10 +13,9 @@ title_en: Foundations of Finsler Geometry and Its Applications in Physics
 title_ru: Основы финслеровой геометрии и ее приложения в физике
 translated_fields:
 - title_en
-caveat_en: The site gives the title only in Russian; the English title here is a translation. The program below is a draft
-  from the course repository.
-caveat_ru: Сайт даёт название только на русском; английское название здесь — перевод. Программа ниже — черновик из репозитория
-  курса.
+caveat_en: The site gives the title and the module titles only in Russian; the English title and module titles here are
+  translations.
+caveat_ru: Сайт даёт название и названия модулей только на русском; английские названия здесь — перевод.
 summary_en: A mathematics course on Finsler geometry, the generalisation of Riemannian geometry without the quadratic
   restriction on the metric. Per the course repository draft (in development, may change), it covers Minkowski norms and
   Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to
@@ -31,22 +30,16 @@ audience_ru: Аудиторию школа не указывает. Темы п�
 authors:
 - Дмитрий Павлов
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: 'Foundations: Minkowski norms and the Finsler metric'
-    ru: 'Основания: нормы Минковского и финслерова метрика'
+  - en: Foundations of Finsler geometry
+    ru: Основы финслеровой геометрии
     translated: true
-  - en: Geodesics, sprays and the variational picture
-    ru: Геодезические, спреи и вариационная картина
+  - en: 'Elements of the geometry of smooth manifolds (I): Lie derivatives and their applications'
+    ru: 'Элементы геометрии гладких многообразий (I): производные Ли и их приложения'
     translated: true
-  - en: Connections, curvature and non-Riemannian tensors
-    ru: Связности, кривизна и неримановы тензоры
-    translated: true
-  - en: Randers metrics, Zermelo navigation and applications
-    ru: Метрики Рандерса, навигация Цермело и приложения
-    translated: true
-  - en: Research workflow and computation
-    ru: Исследовательская работа и вычисления
+  - en: 'Current problems of general relativity: physics and geometry (S. V. Siparov)'
+    ru: Современные проблемы ОТО - физика и геометрия (С.В. Сипаров)
     translated: true
 format:
   lessons:
@@ -144,7 +137,7 @@ school_texts: []
 press_texts: []
 related_courses: []
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Finsler Geometry and Physics'

@@ -93,6 +93,7 @@ L = {
                    "the school's course titles. It does not review, certify or endorse any course, and it makes no "
                    "promise of results. Esoteric courses are presented as practices, traditions and the author's approach, "
                    "not as scientifically confirmed methods. Nothing here is medical advice."),
+        list_asof=lambda d: f"Status, titles, counts and programmes as on the school website, checked {d}.",
         groups_intro="Courses by group. In the figure, a numbered disc marks two courses that share concepts (on a phone: one card per group).",
         all_groups="Every course with its summary: **[All courses]({})**.",
         idx_title="Courses", idx_intro=lambda n: f"All {n} courses of the catalog, by group. Each card opens with its frame.",
@@ -148,7 +149,7 @@ L = {
         memory_note="Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.",
         memory_tag="ASRP memory, private",
         research_h="ASRP research", research_note=("ASRP studies that explain or relate to the course topic. A link means "
-                                                    "related reading, not support for the course's claims."),
+                                                    "related reading, not support: a research link does not confirm the course's claims."),
         rel_lbl={"explains": "explains", "related": "related"},
         private_study="private study, not yet published",
         study_page="private study; hub page only, content not yet published",
@@ -218,6 +219,7 @@ L = {
                    "названия курсов школы. Он не оценивает, не сертифицирует и не рекомендует курсы и не обещает "
                    "результатов. Эзотерические курсы представлены как практики, традиции и авторский подход, а не как "
                    "научно подтверждённые методы. Ничто здесь не является медицинской рекомендацией."),
+        list_asof=lambda d: f"Статус, названия, объём и программы — как на сайте школы, проверено {d}.",
         groups_intro="Курсы по группам. На рисунке диск с числом отмечает два курса с общими понятиями (на телефоне — карточка на группу).",
         all_groups="Каждый курс с кратким описанием: **[Все курсы]({})**.",
         idx_title="Курсы", idx_intro=lambda n: f"Все курсы каталога ({n}) по группам. Каждая карточка открывается рамкой.",
@@ -270,7 +272,7 @@ L = {
         memory_note="Понятия базы знаний ASRP, на которых построен курс. База знаний закрыта: только названия, без ссылок.",
         memory_tag="память ASRP, закрыто",
         research_h="Исследования ASRP", research_note=("Исследования ASRP, которые объясняют тему курса или связаны с ней. "
-                                                        "Ссылка означает связанное чтение, а не подкрепление утверждений курса."),
+                                                        "Ссылка означает связанное чтение, а не подкрепление: ссылка на исследование не подтверждает утверждений курса."),
         rel_lbl={"explains": "объясняет", "related": "связано"},
         private_study="закрытое исследование, ещё не опубликовано",
         study_page="закрытое исследование; в хабе только страница, содержание ещё не опубликовано",
@@ -487,6 +489,8 @@ def landing(m, lang):
     # a list, not a 5-column table: it reads on a phone without sideways scrolling (group is in the list above,
     # the frame on each card and in "How to read the cards")
     o += [f"## {t['list']}", ""]
+    if site_dates(m):
+        o += [f"*{t['list_asof'](', '.join(site_dates(m)))}*", ""]
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
@@ -725,6 +729,11 @@ def card(m, c, lang, prev, nxt):
     return p.path, o
 
 
+def site_dates(m) -> list[str]:
+    """Distinct dates of the live-site checks of the courses on sale (the as-of date shown in README and llms.txt)."""
+    return sorted({site_date(c) for c in m["courses"] if c["status"] == "on-sale" and site_date(c)})
+
+
 def site_date(c) -> str:
     """ISO date of the live-site check from provenance.site ("live 2026-12-19"), or ""."""
     mm = re.search(r"\d{4}-\d{2}-\d{2}", str((c.get("provenance") or {}).get("site") or ""))
@@ -743,8 +752,38 @@ def org_node(m):
             "alternateName": o["alt"], "url": o["url"], "identifier": catalog.ROR, "sameAs": catalog.ROR}
 
 
+SCHOOL_ID_SUFFIX = "/#school"
+
+
+def school_node(m):
+    """The school as a brand of ASRP LLC (external review P1a): Arcanum12th = the school brand and its offer on
+    arcanum12th.education; ASRP LLC (ROR) is the legal provider of the courses (the site footer is
+    "© Advanced Scientific Research Projects LLC"). An EducationalOrganization, so it can carry parentOrganization
+    (schema.org Brand cannot); ASRP's Organization node lists it under brand (range Brand or Organization)."""
+    url = m["school"]["url"].rstrip("/")
+    return {"@type": "EducationalOrganization", "@id": url + SCHOOL_ID_SUFFIX, "name": m["school"]["name"], "url": url,
+            "description": (f"{m['school']['name']}: the school brand under which Advanced Scientific Research Projects LLC "
+                            "offers these courses on its website; an educational project of ASRP."),
+            "parentOrganization": {"@id": catalog.ROR}}
+
+
+def research_links(c, lang="en") -> list[dict]:
+    """ASRP research a card links to, each with its kind, publicity and URL (public items only carry a URL)."""
+    out = []
+    for x in c["hub_publications"]:
+        out.append({"name": x[lang] or x["en"], "kind": "publication", "public": True, "url": x["url_" + lang]})
+    for h in c["hub"]:
+        url = h.get("url") if h["public"] else (
+            f"{ORG_GH}/ASRP_Research_Hub/blob/main/docs/studies/{h['page']}{'.ru' if lang == 'ru' else ''}.md"
+            if h.get("page") else None)
+        out.append({"name": (h["title_ru"] if lang == "ru" else h["title"]) or h["title"], "kind": "study",
+                    "public": bool(h["public"]), "url": url})
+    return out
+
+
 def jsonld(m) -> str:
     blob = f"{repo_url(m)}/blob/main"
+    school = school_node(m)
     items = []
     for i, c in enumerate(m["courses"], 1):
         n = {"@type": "Course", "@id": f"{blob}/docs/courses/{c['slug']}.md", "identifier": c["slug"],
@@ -772,6 +811,17 @@ def jsonld(m) -> str:
         # Product/Service). The frame and caveat go into a Comment node (comment expects Comment, not Text).
         n["isPartOf"] = {"@id": f"{repo_url(m)}#catalog"}
         n["comment"] = {"@type": "Comment", "text": " ".join(caveat_lines(m, c, "en", bold=False))}
+        # roles (review P1a): provider = ASRP LLC (legal); the school brand that publishes and sells the course =
+        # publisher (brand is not a Course property in schema.org; ASRP's node names the school as its brand)
+        n["publisher"] = {"@id": school["@id"]}
+        # ASRP research the card links to (review P1b): related reading, each node with the caveat
+        links = research_links(c)
+        if links:
+            n["mentions"] = [{"@type": "CreativeWork", "name": x["name"], **({"url": x["url"]} if x["url"] else {}),
+                              "description": (f"ASRP Research Hub {x['kind']}"
+                                              + ("" if x["public"] else ", not yet published")
+                                              + f"; related reading only: {build_knowledge_map.LINK_CAVEAT['en']}.")}
+                             for x in links]
         items.append({"@type": "ListItem", "position": i, "item": n})
     # The catalog is a Dataset (creator, licence, version: CreativeWork properties); the course list is its
     # mainEntity, an ItemList (Intangible, so it carries no licence or creator of its own).
@@ -786,7 +836,8 @@ def jsonld(m) -> str:
         ds["version"] = str(m["version"])
     if m["date"]:
         ds["dateModified"] = m["date"]
-    g = [org_node(m), ds,
+    org = dict(org_node(m), brand={"@id": school["@id"]})
+    g = [org, school, ds,
          {"@type": "ItemList", "@id": f"{repo_url(m)}#courses", "name": m["title_en"], "alternateName": m["title_ru"],
           "numberOfItems": len(items), "itemListElement": items}]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=1) + "\n"
@@ -805,7 +856,8 @@ def llms(m) -> str:
          f"- [Catalog as JSON-LD]({blob}/docs/data/catalog.jsonld): schema.org Dataset (the catalog) with an ItemList of Course as its main entity",
          f"- [Catalog source]({blob}/metadata.yaml): wins over prose when they disagree", "", "## Courses"]
     for c in m["courses"]:
-        st = "on sale" if c["status"] == "on-sale" else "in development, not on sale"
+        st = (f"on sale (school website, as of {site_date(c) or m['date']})" if c["status"] == "on-sale"
+              else "in development, not on sale")
         fr = "; ".join(L["en"]["frame_label"].get(f, f).lower() for f in c["frames"])
         name = short(c, "en")
         site = f' Full title: "{c["title_en"]}".' if name != c["title_en"] else ""
@@ -814,6 +866,11 @@ def llms(m) -> str:
         # warnings as sub-items, each with its source (review P1d); the frame itself is in the line above
         o += [f"  - {x}" for x in caveat_lines(m, c, "en", bold=False)
               if not any(x == re.sub(r"\*\*", "", frame_line(m, f, "en")) for f in c["frames"])]
+        links = research_links(c)
+        if links:   # review P1b: the caveat travels with every research link
+            o.append(f"  - Related ASRP research (related reading only; {build_knowledge_map.LINK_CAVEAT['en']}): "
+                     + "; ".join(f"{x['name']} ({x['kind']}, {'public' if x['public'] else 'not yet published'})"
+                                 + (f" {x['url']}" if x["url"] else "") for x in links))
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG_GH}/{e['repo']}): {e.get('role_en', '')}" for e in m["ecosystem"]]
     o += ["", "## Caveats",
@@ -825,7 +882,9 @@ def llms(m) -> str:
           "- Type: introductory lesson, short course or multi-module programme, with the lesson and module counts the",
           "  school website publishes.",
           "- Course titles are quoted as the school website publishes them; the catalog does not confirm what a title promises.",
-          "- ASRP research is linked as related reading, never as support for a course claim.",
+          f"- ASRP research is linked as related reading, never as support: {build_knowledge_map.LINK_CAVEAT['en']}.",
+          f"- School: {m['school']['name']} ({m['school']['url']}) is the school brand; the courses are provided by "
+          f"{m['org']['name']} (ROR {catalog.ROR}).",
           "- No prices: buy and details only on the school website.",
           "- Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
           GEN, ""]

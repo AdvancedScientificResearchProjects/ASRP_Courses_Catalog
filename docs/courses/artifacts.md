@@ -12,7 +12,7 @@
 > **Note:** Amulets and talismans are described as cultural objects and as the school's tradition; no physical or health effect is confirmed. The program here is the repository draft, because the site lists one introductory lesson.<br>
 > The heading is the course title as the school website publishes it.
 
-**Status (as of 2026-12-19):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
+**Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
 **Course type:** Introductory lesson (1 lesson)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts — group, status, frame, size and languages"></picture>
@@ -104,7 +104,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 ### ASRP research
 
-ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
+ASRP studies that explain or relate to the course topic. A link means related reading, not support: a research link does not confirm the course's claims.
 
 - [Hyperbolic Field — DAAT Crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md) — related; private study; hub page only, content not yet published
 - [Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — related; private study; hub page only, content not yet published
@@ -146,7 +146,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Field | Value |
 |---|---|
-| School website | live pages checked on 2026-12-19 |
+| School website | live pages checked on 2026-12-21 |
 | Course repository | private; described, not linked |
 
 ---

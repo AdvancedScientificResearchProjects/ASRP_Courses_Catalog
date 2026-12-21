@@ -85,7 +85,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 ### ASRP research
 
-ASRP studies that explain or relate to the course topic. A link means related reading, not support for the course's claims.
+ASRP studies that explain or relate to the course topic. A link means related reading, not support: a research link does not confirm the course's claims.
 
 - [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md) — related
 

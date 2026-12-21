@@ -1,6 +1,6 @@
 # data/courses/body-building.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: body-building
 status: on-sale
@@ -11,12 +11,14 @@ site:
   url_ru: https://arcanum12th.education/ru/courses/bodybuilding-for-women-a-comprehensive-approach
 title_en: 'Bodybuilding for Women: A Comprehensive Approach'
 title_ru: 'Бодибилдинг для женщин: комплексный подход'
-summary_en: 'A course on strength training and bodybuilding that the site presents for women: safety and self-assessment,
-  biomechanics and technique of the basic lifts, muscle activation and hypertrophy, training programming with volume,
-  intensity and recovery, and an individual plan. The site program also lists cardio and nutrition.'
-summary_ru: 'Курс силовых тренировок и бодибилдинга, который сайт представляет как курс для женщин: безопасность
-  и самооценка, биомеханика и техника базовых упражнений, активация мышц и гипертрофия, построение тренировок (объём,
-  интенсивность, восстановление) и индивидуальный план. В программе сайта также названы кардио и питание.'
+summary_en: 'A course on strength training and bodybuilding that the site presents for women; the school''s published
+  programme covers anatomy and physiology, training principles, strength training and technique, cardio and nutrition.
+  Per the course repository draft (in development, may change), it also treats safety and self-assessment, muscle
+  activation and hypertrophy, volume, intensity and recovery, and an individual plan.'
+summary_ru: 'Курс силовых тренировок и бодибилдинга, который сайт представляет как курс для женщин; в опубликованной
+  программе школы — анатомия и физиология, принципы тренировок, силовые тренировки и техника, кардио и питание. По
+  черновику репозитория курса (в разработке, может измениться) в нём также разобраны безопасность и самооценка, активация
+  мышц и гипертрофия, объём, интенсивность и восстановление и индивидуальный план.'
 audience_en: The site title addresses women. A doctor's clearance is advisable before starting, especially with
   pain, injury, pregnancy or chronic conditions.
 audience_ru: Название на сайте обращено к женщинам. Перед началом желательно согласие врача, особенно при боли,
@@ -24,22 +26,25 @@ audience_ru: Название на сайте обращено к женщина
 authors:
 - Valeria Ovseannicova
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: Introduction and safety
-    ru: Введение и безопасность
+  - en: 'Introduction to women''s bodybuilding'
+    ru: Введение в женский бодибилдинг
     translated: true
-  - en: Biomechanics and technique
-    ru: Биомеханика и техника
+  - en: 'Anatomy and physiology: the basics'
+    ru: 'Анатомия и физиология: основы'
     translated: true
-  - en: Muscle activation and hypertrophy
-    ru: Мышечная активация и гипертрофия
+  - en: Principles of building the training process
+    ru: Принципы построения тренировочного процесса
     translated: true
-  - en: Training programming
-    ru: Программирование тренировок
+  - en: Strength training programme and technique
+    ru: Программа силовых тренировок и техника
     translated: true
-  - en: Individualisation and plan
-    ru: Индивидуализация и план
+  - en: Cardio and endurance
+    ru: Кардио и выносливость
+    translated: true
+  - en: Nutrition and dietetics
+    ru: Питание и диетология
     translated: true
 format:
   lessons:
@@ -134,14 +139,11 @@ related_courses:
   via:
   - stop-rules
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Bodybuilding for Women'
 short_ru: 'Бодибилдинг для женщин'
-# Note under the program (catalog's own wording).
-program_note_en: The site's module list also includes cardio and nutrition.
-program_note_ru: В списке модулей сайта есть также кардио и питание.
 # Warnings kept apart by source (external review P1d): programme = what the course itself contains;
 # disclaimer = the catalog's own; precautions = general, from the catalog, not the school.
 caveat_parts:

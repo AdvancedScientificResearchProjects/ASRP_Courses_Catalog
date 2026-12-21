@@ -1,6 +1,6 @@
 # data/courses/communication-protocols.yaml — one course card of ASRP_Courses_Catalog (single source of truth, schema
 # asrp.courses_catalog/1, see metadata.yaml). Texts are the catalog's own wording; titles, authors, counts and the
-# site program are as on the school's public course page (2026-12-19); program.source repo-draft = module topics of
+# site program are as on the school's public course page (re-checked 2026-12-21); program.source repo-draft = module topics of
 # the course repository, a draft. `translated: true` / translated_fields = translated by the catalog.
 slug: communication-protocols
 status: on-sale
@@ -26,22 +26,19 @@ audience_ru: Аудиторию школа не указывает. Темы р�
 authors:
 - Valeria Ovseannicova
 program:
-  source: repo-draft
+  source: site
   items:
-  - en: Thinking in protocols
-    ru: Как мыслить протоколами
+  - en: LoRa and LoRaWAN
+    ru: LoRa и LoRaWAN
     translated: true
-  - en: Boards and fieldbuses
-    ru: Платы и полевые шины
+  - en: CAN bus
+    ru: CAN-шина
     translated: true
-  - en: IoT messaging protocols
-    ru: Протоколы обмена сообщениями IoT
+  - en: BLE and Bluetooth Classic
+    ru: BLE и Bluetooth Classic
     translated: true
-  - en: Robotics and industrial data exchange
-    ru: Обмен данными в робототехнике и промышленности
-    translated: true
-  - en: Telemetry and observability
-    ru: Телеметрия и наблюдаемость
+  - en: IR and infrared communication
+    ru: IR и инфракрасная связь
     translated: true
 format:
   lessons:
@@ -175,7 +172,7 @@ related_courses:
   via:
   - observability
 provenance:
-  site: live 2026-12-19
+  site: live 2026-12-21
   repo: private-course-repository
 # Short display name for tables and figures (catalog's own; the heading of the card is the full site title).
 short_en: 'Communication Protocols and Telemetry'
