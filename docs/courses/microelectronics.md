@@ -30,7 +30,7 @@ At a glance: Microelectronics and Digital Logic.
 
 ## What it is and who it is for
 
-An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. Per the course repository draft (in development, may change), it moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. It is the first step of the school's engineering stack.
+An introductory course on electronic components, digital logic and the measurement habits that embedded work depends on. Per the course repository draft (in development, may change), it moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project. The school's published programme lists electronics for beginners, digital logic and registers, data buses and protocols, and sensors and effects. It is the first step of the school's engineering stack.
 
 **For whom:** The school does not state an audience. The topics start from basics, so the course fits learners new to electronics who plan to go on to embedded systems.
 

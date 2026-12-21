@@ -25,7 +25,7 @@ FRAMES = ("esoteric", "health", "technical")
 # Warnings of a body / health course, kept apart (external review P1d): what the course itself contains (school
 # programme, course materials), the catalog's own medical disclaimer, and general precautions that come from the
 # catalog, not from the school. Nothing here may suggest that the school made a clinical risk assessment.
-CAVEAT_KINDS = ("programme", "disclaimer", "precautions")
+CAVEAT_KINDS = ("programme", "note", "disclaimer", "precautions")
 # Course format type, derived from the format counts (external review P2b): a one-lesson course is not shown as
 # equal to a large programme. Order of the checks matters; see format_kind().
 FORMAT_KINDS = ("intro-lesson", "short-course", "programme", "unknown", "in-development")

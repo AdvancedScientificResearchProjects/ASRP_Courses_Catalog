@@ -30,7 +30,7 @@
 </div>
 
 <!-- asrp.memory:passport -->
-> **Паспорт:** `ASRP_Courses_Catalog` · статус `active` · версия `1.0.0` · данные на 2026-12-19 · видимость репозитория `public` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Паспорт:** `ASRP_Courses_Catalog` · статус `active` · версия `1.1.0` · данные на 2026-12-21 · видимость репозитория `public` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## С чего начать
 
@@ -91,7 +91,7 @@
 
 ## Список курсов
 
-*Статус, названия, объём и программы — как на сайте школы, проверено 2026-12-21.*
+*Статус, названия и объём — как на сайте школы, проверено 2026-12-21. Программы — с сайта, кроме «Дыхательные практики» и «Артефакты» (черновик репозитория) и Реверс-инжиниринг UAP (не опубликована).*
 
 - **[Микроэлектроника и цифровая логика](docs/courses/microelectronics.ru.md)** — Многомодульная программа (4 модуля; уроки пока не указаны) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic)
 - **[Программирование встроенных систем](docs/courses/embedded-systems.ru.md)** — Многомодульная программа (15 модулей, 52 урока) · английский, русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)

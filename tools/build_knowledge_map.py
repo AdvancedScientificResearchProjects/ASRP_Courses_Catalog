@@ -88,7 +88,7 @@ T = {
         d_shared="appears in two or more courses",
         readme_h="What the courses are built on",
         caption=lambda names: ("Figure: what each course rests on. Research hub items are related reading only; "
-                               f"{LINK_CAVEAT['en']}" + (f", least of all for the practice courses ({names})" if names
+                               f"{LINK_CAVEAT['en']}" + (f"; this applies especially to the practice courses ({names})" if names
                                                          else "") + "."),
         readme_intro=("Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on "
                       "studies and publications of the ASRP Research Hub (related reading: a research link does not confirm the "

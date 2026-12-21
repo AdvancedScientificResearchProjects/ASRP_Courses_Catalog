@@ -463,3 +463,42 @@ def test_site_check_date_visible(built_root):
         assert f"on sale (school website, as of {d})" in llms, c["slug"]
         card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", "en")).read_text(encoding="utf-8")
         assert f"**Status (as of {d}):**" in card, c["slug"]
+
+
+_JUDGMENT = re.compile(r"not confirmed|myth|не подтвержд|миф", re.I)
+
+
+def test_programme_part_holds_no_catalog_judgment(built_root):
+    """'In the course itself' reports the course; the catalog's own verdicts go under its note (red team F1)."""
+    m = catalog.load(built_root)
+    for c in m["courses"]:
+        for x in c["caveat_parts"]:
+            if x["kind"] == "programme":
+                for lang in ("en", "ru"):
+                    assert not _JUDGMENT.search(x[lang]), (c["slug"], lang, x[lang])
+        for lang in ("en", "ru"):
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            ln = next((y for y in card.splitlines() if y.startswith(f"**{build_pages.L[lang]['cav_lbl']['programme']}:**")), "")
+            assert not _JUDGMENT.search(ln), (c["slug"], lang, ln)
+    if "extrasensory" in m["by_slug"]:
+        assert "programme" not in {x["kind"] for x in m["by_slug"]["extrasensory"]["caveat_parts"]}
+
+
+def test_readme_programme_source_line_is_true_per_course(built_root):
+    """README names every course whose programme is not from the site (red team F2)."""
+    m = catalog.load(built_root)
+    if not build_pages.site_dates(m):
+        return
+    for lang in ("en", "ru"):
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        line = next(x for x in readme.splitlines() if x.startswith("*") and build_pages.site_dates(m)[0] in x)
+        assert "programmes as on" not in line and "и программы — как" not in line
+        draft, none = build_pages.programme_sources(m, lang)
+        for c in m["courses"]:
+            name = short(c, lang)
+            kind = build_pages.programme_source(c)
+            if kind == "site":
+                continue
+            assert name in line, (lang, c["slug"], kind, line)
+        assert ("(repository draft)" in line or "(черновик репозитория)" in line) == bool(draft)
+        assert ("(not published)" in line or "(не опубликована)" in line) == bool(none)

@@ -31,7 +31,7 @@ At a glance: Security, SSH and Debugging.
 
 ## What it is and who it is for
 
-A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices. Per the course repository draft (in development, may change), it covers threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The frame is defensive: work on your own or authorised systems.
+A practical course on safe remote access, diagnostics and debugging of Linux and embedded devices. Per the course repository draft (in development, may change), it covers threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems. The school's published programme lists working in the terminal, SSH and remote access, security and protection, and debugging embedded systems. The frame is defensive: work on your own or authorised systems.
 
 **For whom:** The school does not state an audience. The topics suit engineers who maintain embedded or IoT devices remotely.
 

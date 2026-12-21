@@ -30,7 +30,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.0.0` · data as of 2026-12-19 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.1.0` · data as of 2026-12-21 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## Start here
 
@@ -91,7 +91,7 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 
 ## Course list
 
-*Status, titles, counts and programmes as on the school website, checked 2026-12-21.*
+*Status, titles and counts as on the school website, checked 2026-12-21. Programmes are from the site, except Breathing Practices and Artifacts (repository draft) and UAP Reverse Engineering (not published).*
 
 - **[Microelectronics and Digital Logic](docs/courses/microelectronics.md)** — Multi-module programme (4 modules; lessons not listed yet) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic)
 - **[Programming of Embedded Systems](docs/courses/embedded-systems.md)** — Multi-module programme (15 modules, 52 lessons) · English, Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)
@@ -139,7 +139,7 @@ What the courses are built on. 15 courses: 27 ASRP memory concepts (private), 6 
 
 </details>
 
-*Figure: what each course rests on. Research hub items are related reading only; a research link does not confirm the course's claims, least of all for the practice courses (Lucid Dreams, Extrasensory Perception (author's approach), Artifacts, UAP Reverse Engineering).*
+*Figure: what each course rests on. Research hub items are related reading only; a research link does not confirm the course's claims; this applies especially to the practice courses (Lucid Dreams, Extrasensory Perception (author's approach), Artifacts, UAP Reverse Engineering).*
 
 ## How to read the cards
 

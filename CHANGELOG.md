@@ -10,6 +10,20 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-21
+
+### Changed
+- The repository is public.
+- Course statuses, titles and counts re-checked on the school website on 2026-12-21.
+- 7 courses show the module list published on the school website instead of the course repository draft.
+- Every program block names its source: the school website, a course repository draft, or not published; the README states the same per course.
+- Warnings under a course are split by source: what the course itself contains, the catalog's note on the site wording, the catalog's medical disclaimer, and general precautions.
+- JSON-LD roles: Arcanum12th is an EducationalOrganization with ASRP as parent; each course has ASRP LLC as provider and the school as publisher.
+
+### Added
+- Course format type (introductory lesson or multi-module programme) on cards, README, llms.txt and JSON-LD.
+- The caveat that a research link does not confirm the course's claims, in the knowledge map, README, cards, llms.txt and JSON-LD.
+
 ## [1.0.0] - 2026-12-19
 
 ### Changed

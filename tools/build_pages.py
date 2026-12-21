@@ -93,7 +93,10 @@ L = {
                    "the school's course titles. It does not review, certify or endorse any course, and it makes no "
                    "promise of results. Esoteric courses are presented as practices, traditions and the author's approach, "
                    "not as scientifically confirmed methods. Nothing here is medical advice."),
-        list_asof=lambda d: f"Status, titles, counts and programmes as on the school website, checked {d}.",
+        list_asof=lambda d: f"Status, titles and counts as on the school website, checked {d}.",
+        prog_src_line=lambda draft, none: ("Programmes are from the site" + (", except " + and_join(
+            ([f"{and_join(draft, 'and')} (repository draft)"] if draft else [])
+            + ([f"{and_join(none, 'and')} (not published)"] if none else []), "and") if draft or none else "") + "."),
         groups_intro="Courses by group. In the figure, a numbered disc marks two courses that share concepts (on a phone: one card per group).",
         all_groups="Every course with its summary: **[All courses]({})**.",
         idx_title="Courses", idx_intro=lambda n: f"All {n} courses of the catalog, by group. Each card opens with its frame.",
@@ -117,7 +120,8 @@ L = {
                                                f"Multi-module programme ({m} modules; lessons not listed yet)"),
                     "unknown": lambda l, m: "Format not stated",
                     "in-development": lambda l, m: "In development; format not announced"},
-        cav_lbl={"programme": "In the course itself", "disclaimer": "Catalog's medical disclaimer",
+        cav_lbl={"programme": "In the course itself", "note": "Catalog's note on the site wording",
+                 "disclaimer": "Catalog's medical disclaimer",
                  "precautions": "General precautions (from the catalog, not the school)"},
         glance_alt=lambda s: f"At a glance: {s} — group, status, frame, size and languages",
         plural=lambda n, w: f"{n} {w if n == 1 else w + 's'}",
@@ -219,7 +223,10 @@ L = {
                    "названия курсов школы. Он не оценивает, не сертифицирует и не рекомендует курсы и не обещает "
                    "результатов. Эзотерические курсы представлены как практики, традиции и авторский подход, а не как "
                    "научно подтверждённые методы. Ничто здесь не является медицинской рекомендацией."),
-        list_asof=lambda d: f"Статус, названия, объём и программы — как на сайте школы, проверено {d}.",
+        list_asof=lambda d: f"Статус, названия и объём — как на сайте школы, проверено {d}.",
+        prog_src_line=lambda draft, none: ("Программы — с сайта" + (", кроме " + and_join(
+            ([f"{and_join([f'«{x}»' for x in draft], 'и')} (черновик репозитория)"] if draft else [])
+            + ([f"{and_join(none, 'и')} (не опубликована)"] if none else []), "и") if draft or none else "") + "."),
         groups_intro="Курсы по группам. На рисунке диск с числом отмечает два курса с общими понятиями (на телефоне — карточка на группу).",
         all_groups="Каждый курс с кратким описанием: **[Все курсы]({})**.",
         idx_title="Курсы", idx_intro=lambda n: f"Все курсы каталога ({n}) по группам. Каждая карточка открывается рамкой.",
@@ -242,7 +249,8 @@ L = {
                                                f"Многомодульная программа ({ru_n(m, 'module')}; уроки пока не указаны)"),
                     "unknown": lambda l, m: "Формат не указан",
                     "in-development": lambda l, m: "В разработке; формат не объявлен"},
-        cav_lbl={"programme": "В самом курсе", "disclaimer": "Медицинская оговорка каталога",
+        cav_lbl={"programme": "В самом курсе", "note": "Примечание каталога о формулировках сайта",
+                 "disclaimer": "Медицинская оговорка каталога",
                  "precautions": "Общие меры предосторожности (от каталога, не от школы)"},
         glance_alt=lambda s: f"Коротко: {s} — группа, статус, рамка, объём и языки",
         plural=lambda n, w: ru_n(n, w),
@@ -408,7 +416,7 @@ def format_label(c, lang):
 
 def caveat_lines(m, c, lang, bold=True):
     """The frame and caveat lines of a card (and of llms.txt). A course with caveat_parts keeps its warnings apart:
-    what the course itself contains, the catalog's medical disclaimer (the health frame plus the part), and general
+    what the course itself contains, the catalog's note on the site wording, the catalog's medical disclaimer (the health frame plus the part), and general
     precautions from the catalog."""
     t = L[lang]
     parts = {x["kind"]: x[lang] for x in c["caveat_parts"] if x[lang]}
@@ -419,7 +427,7 @@ def caveat_lines(m, c, lang, bold=True):
         out.append(frame_line(m, f, lang) if bold else re.sub(r"\*\*", "", frame_line(m, f, lang)))
     if parts:
         health = m["frames"].get("health", catalog.DEFAULT_FRAMES["health"]).get(lang, "")
-        texts = {"programme": parts.get("programme"),
+        texts = {"programme": parts.get("programme"), "note": parts.get("note"),
                  "disclaimer": " ".join(x for x in (health if "health" in c["frames"] else "", parts.get("disclaimer")) if x),
                  "precautions": parts.get("precautions")}
         for k in catalog.CAVEAT_KINDS:
@@ -490,7 +498,8 @@ def landing(m, lang):
     # the frame on each card and in "How to read the cards")
     o += [f"## {t['list']}", ""]
     if site_dates(m):
-        o += [f"*{t['list_asof'](', '.join(site_dates(m)))}*", ""]
+        draft, none = programme_sources(m, lang)
+        o += [f"*{t['list_asof'](', '.join(site_dates(m)))} {t['prog_src_line'](draft, none)}*", ""]
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
@@ -729,6 +738,25 @@ def card(m, c, lang, prev, nxt):
     return p.path, o
 
 
+def and_join(xs, conj) -> str:
+    """'a', 'a and b', 'a, b and c' (conj: 'and' / 'и')."""
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else f"{', '.join(xs[:-1])} {conj} {xs[-1]}" if xs else ""
+
+
+def programme_source(c) -> str:
+    """Where a card's programme comes from: 'site', 'draft' (course repository draft) or 'none' (not published)."""
+    if c["status"] != "on-sale" or not c["program"]["items"]:
+        return "none"
+    return "site" if c["program"]["source"].startswith("site") else "draft"
+
+
+def programme_sources(m, lang) -> tuple[list[str], list[str]]:
+    """Short names of the courses whose programme is a repository draft, and of those with none published (F2)."""
+    by = lambda k: [short(c, lang) for c in m["courses"] if programme_source(c) == k]
+    return by("draft"), by("none")
+
+
 def site_dates(m) -> list[str]:
     """Distinct dates of the live-site checks of the courses on sale (the as-of date shown in README and llms.txt)."""
     return sorted({site_date(c) for c in m["courses"] if c["status"] == "on-sale" and site_date(c)})
@@ -810,7 +838,9 @@ def jsonld(m) -> str:
         # Related courses stay in the cards: schema.org has no Course-to-Course relation (isRelatedTo is for
         # Product/Service). The frame and caveat go into a Comment node (comment expects Comment, not Text).
         n["isPartOf"] = {"@id": f"{repo_url(m)}#catalog"}
-        n["comment"] = {"@type": "Comment", "text": " ".join(caveat_lines(m, c, "en", bold=False))}
+        # flat text: "below" has no target there (red team F7)
+        n["comment"] = {"@type": "Comment", "text": " ".join(caveat_lines(m, c, "en", bold=False)).replace(
+            "the precautions below are general and are", "the general precautions in this note are")}
         # roles (review P1a): provider = ASRP LLC (legal); the school brand that publishes and sells the course =
         # publisher (brand is not a Course property in schema.org; ASRP's node names the school as its brand)
         n["publisher"] = {"@id": school["@id"]}
@@ -877,10 +907,11 @@ def llms(m) -> str:
           "- Esoteric courses are practices, traditions and the author's approach, not scientifically confirmed methods.",
           "- Nothing here is medical advice; body and health courses point to contraindications.",
           "- Warnings under a course are labelled by source: 'In the course itself' (the school programme or course",
-          "  materials), 'Catalog's medical disclaimer' (this catalog's own), 'General precautions (from the catalog, not",
-          "  the school)'. None of them is a clinical risk assessment, by the catalog or reported from the school.",
-          "- Type: introductory lesson, short course or multi-module programme, with the lesson and module counts the",
-          "  school website publishes.",
+          "  materials), 'Catalog's note on the site wording' (this catalog's own judgment of the site's claims),",
+          "  'Catalog's medical disclaimer' (this catalog's own), 'General precautions (from the catalog, not the",
+          "  school)'. None of them is a clinical risk assessment, by the catalog or reported from the school.",
+          "- Type: introductory lesson or multi-module programme, with the lesson and module counts the",
+          "  school website publishes; a course not on sale is marked in development.",
           "- Course titles are quoted as the school website publishes them; the catalog does not confirm what a title promises.",
           f"- ASRP research is linked as related reading, never as support: {build_knowledge_map.LINK_CAVEAT['en']}.",
           f"- School: {m['school']['name']} ({m['school']['url']}) is the school brand; the courses are provided by "
@@ -923,6 +954,20 @@ def changelog(m, lang) -> list[str]:
         return [p.switch(), "", f"[{m['repo']}](README.md) › **Changelog**", "", "# Changelog", "", GEN, "",
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
                 "## [Unreleased]", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "- The repository is public.",
+                "- Course statuses, titles and counts re-checked on the school website on 2026-12-21.",
+                "- 7 courses show the module list published on the school website instead of the course repository draft.",
+                "- Every program block names its source: the school website, a course repository draft, or not published; "
+                "the README states the same per course.",
+                "- Warnings under a course are split by source: what the course itself contains, the catalog's note on the "
+                "site wording, the catalog's medical disclaimer, and general precautions.",
+                "- JSON-LD roles: Arcanum12th is an EducationalOrganization with ASRP as parent; each course has ASRP LLC "
+                "as provider and the school as publisher.",
+                "", "### Added",
+                "- Course format type (introductory lesson or multi-module programme) on cards, README, llms.txt and JSON-LD.",
+                "- The caveat that a research link does not confirm the course's claims, in the knowledge map, README, "
+                "cards, llms.txt and JSON-LD.", "",
+                "## [1.0.0] - 2026-12-19", "", "### Changed",
                 "- The internal course hub (`asrp.courses-hub`) becomes the public course catalog (`ASRP_Courses_Catalog`).",
                 "- Course repositories, internal documents and tooling moved to a closed module, `private/`, that a public clone does not fetch.",
                 "", "### Added",
@@ -933,6 +978,20 @@ def changelog(m, lang) -> list[str]:
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **История изменений**", "", "# История изменений", "", GEN, "",
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
             "## [Не выпущено]", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "- Репозиторий открыт.",
+            "- Статусы, названия и объём курсов перепроверены на сайте школы 2026-12-21.",
+            "- У 7 курсов вместо черновика репозитория показан список модулей, опубликованный на сайте школы.",
+            "- Каждый блок программы называет источник: сайт школы, черновик репозитория курса или «не опубликована»; "
+            "README указывает то же по каждому курсу.",
+            "- Предупреждения под курсом разделены по источнику: что есть в самом курсе, примечание каталога о "
+            "формулировках сайта, медицинская оговорка каталога и общие меры предосторожности.",
+            "- Роли в JSON-LD: Arcanum12th — EducationalOrganization с ASRP как родительской организацией; у каждого "
+            "курса ASRP LLC — provider, школа — publisher.",
+            "", "### Добавлено",
+            "- Тип курса (вводный урок или многомодульная программа) в карточках, README, llms.txt и JSON-LD.",
+            "- Оговорка, что ссылка на исследование не подтверждает утверждения курса, — в карте знаний, README, "
+            "карточках, llms.txt и JSON-LD.", "",
+            "## [1.0.0] - 2026-12-19", "", "### Изменено",
             "- Внутренний хаб курсов (`asrp.courses-hub`) становится публичным каталогом курсов (`ASRP_Courses_Catalog`).",
             "- Репозитории курсов, внутренние документы и инструменты вынесены в закрытый модуль `private/`, который публичный клон не загружает.",
             "", "### Добавлено",
@@ -1158,7 +1217,7 @@ def project_yaml(m) -> str:
         "    configured_binding: NOT_CONFIGURED", "    verified_binding: NOT_VERIFIED", "    runtime_readiness: NOT_PROBED",
         "repository_standard:", "  adopted: true", "  version: 1.0.0",
         "  reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md",
-        f"  adopted_on: '{m['date'] or '2026-12-19'}'",
+        "  adopted_on: '2026-12-19'",   # the standard was adopted with 1.0.0; release dates move on
         *(["  open_gaps:"] + [f"  - {g}" for g in gaps] if gaps else ["  open_gaps: []"]),
         "project_agent_profile:", "  status: NOT_BOUND", "  path: null", "  schema: null", "  central_source: null",
         "  central_available: false",
