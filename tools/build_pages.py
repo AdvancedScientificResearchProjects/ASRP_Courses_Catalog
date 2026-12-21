@@ -59,7 +59,8 @@ L = {
                                  + f") in {len(m['groups'])} groups: what each course teaches, who it is for, its format and "
                                    "program, and what it is built on. The courses themselves (lessons and materials) are "
                                    "closed: they are sold on the school website, and this catalog only describes them."),
-        caveat=("Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; nothing here is "
+        caveat=("Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; the research "
+                "course treats the claims it studies as hypotheses, not established facts; nothing here is "
                 "medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog."),
         hero_alt=lambda m, on, dev: (f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups "
                                      f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
@@ -77,7 +78,8 @@ L = {
              ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked · [what goes where](docs/agents/PUBLISHING.md)")],
         col_course="Course", col_group="Group", col_format="Format", col_status="Status", col_frame="Frame",
         on_sale="On sale", in_dev="In development, not on sale", details="details on the school website",
-        frame_label={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
+        frame_label={"esoteric": "Practice and tradition", "health": "Not medical advice",
+                     "research": "Engineering and research course", "technical": "Educational course"},
         frames_intro="Every card starts with its frame, right under the course title. The frames are:",
         frames_more=("The card heading is the full course title as the school website publishes it. Where that title or the "
                      "site's description promises more than the lessons deliver, the card says so in a caveat line. "
@@ -93,7 +95,8 @@ L = {
         disc_text=("This repository is a **catalog**, not the courses: it describes them in its own neutral words and quotes "
                    "the school's course titles. It does not review, certify or endorse any course, and it makes no "
                    "promise of results. Esoteric courses are presented as practices, traditions and the author's approach, "
-                   "not as scientifically confirmed methods. Nothing here is medical advice."),
+                   "not as scientifically confirmed methods. The research course treats the claims it studies (for UAP: "
+                   "propulsion, materials, origin) as hypotheses, not established facts. Nothing here is medical advice."),
         list_asof=lambda d: f"Status, titles and counts as on the school website, checked {d}.",
         prog_src_line=lambda draft, none: ("Programmes are from the site" + (", except " + and_join(
             ([f"{and_join(draft, 'and')} (repository draft)"] if draft else [])
@@ -187,7 +190,8 @@ L = {
                                  + f") в {len(m['groups'])} {catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')}: чему учит "
                                    "каждый курс, для кого он, его формат и программа и на чём он построен. Сами курсы (уроки и "
                                    "материалы) закрыты: они продаются на сайте школы, а каталог их только описывает."),
-        caveat=("Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; ничто здесь не "
+        caveat=("Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; исследовательский "
+                "курс рассматривает разбираемые утверждения как гипотезы, а не установленные факты; ничто здесь не "
                 "является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает."),
         hero_alt=lambda m, on, dev: (f"{m['title_ru']}: {ru_n(len(m['courses']), 'курс')} в {len(m['groups'])} "
                                      f"{catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')} ({on} в продаже"
@@ -207,7 +211,8 @@ L = {
              ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются · [что куда публиковать](docs/agents/PUBLISHING.ru.md)")],
         col_course="Курс", col_group="Группа", col_format="Формат", col_status="Статус", col_frame="Рамка",
         on_sale="В продаже", in_dev="В разработке, не продаётся", details="подробнее на сайте школы",
-        frame_label={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
+        frame_label={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация",
+                     "research": "Инженерный и исследовательский курс", "technical": "Учебный курс"},
         frames_intro="Каждая карточка начинается с рамки — сразу под названием курса. Рамки такие:",
         frames_more=("Заголовок карточки — полное название курса так, как его публикует сайт школы. Если это название или "
                      "описание на сайте обещает больше, чем дают уроки, карточка говорит об этом в строке оговорки. "
@@ -223,7 +228,8 @@ L = {
         disc_text=("Этот репозиторий — **каталог**, а не сами курсы: он описывает их своими нейтральными словами и приводит "
                    "названия курсов школы. Он не оценивает, не сертифицирует и не рекомендует курсы и не обещает "
                    "результатов. Эзотерические курсы представлены как практики, традиции и авторский подход, а не как "
-                   "научно подтверждённые методы. Ничто здесь не является медицинской рекомендацией."),
+                   "научно подтверждённые методы. Исследовательский курс рассматривает разбираемые утверждения (для UAP: "
+                   "движители, материалы, происхождение) как гипотезы, а не установленные факты. Ничто здесь не является медицинской рекомендацией."),
         list_asof=lambda d: f"Статус, названия и объём — как на сайте школы, проверено {d}.",
         prog_src_line=lambda draft, none: ("Программы — с сайта" + (", кроме " + and_join(
             ([f"{and_join([f'«{x}»' for x in draft], 'и')} (черновик репозитория)"] if draft else [])
@@ -541,7 +547,7 @@ def frame_line(m, f, lang):
 def frames_block(m, lang, heading):
     t = L[lang]
     o = [heading, "", t["frames_intro"], ""]
-    for k in ("esoteric", "health", "technical"):
+    for k in ("esoteric", "health", "research", "technical"):
         if any(k in c["frames"] for c in m["courses"]) or k in m["frames"]:
             o.append(f"- {frame_line(m, k, lang)}")
     return o + ["", t["frames_more"], ""]
@@ -955,6 +961,13 @@ def changelog(m, lang) -> list[str]:
         return [p.switch(), "", f"[{m['repo']}](README.md) › **Changelog**", "", "# Changelog", "", GEN, "",
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
                 "## [Unreleased]", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
+                "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
+                "origin are hypotheses, not established facts, and the course does not confirm that any such technology "
+                "exists. Shown on the card, README, llms.txt, JSON-LD and figures.", "",
+                "### Added",
+                "- A new frame, `research` (EN/RU text in `metadata.yaml`), marked with the gold ◆ like the other caveat frames.", "",
+                "## [1.1.1] - 2026-12-21", "", "### Changed",
                 "- Artifacts and Breathing Practices show the programme as the school website publishes it (one "
                 "module, \"Introduction\"), marked as in development; the course repository draft topics are no longer "
                 "shown anywhere in the catalog.",
@@ -986,6 +999,13 @@ def changelog(m, lang) -> list[str]:
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **История изменений**", "", "# История изменений", "", GEN, "",
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
             "## [Не выпущено]", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
+            "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
+            "происхождении UAP — гипотезы, а не установленные факты, и курс не подтверждает, что такие технологии "
+            "существуют. Показано в карточке, README, llms.txt, JSON-LD и на рисунках.", "",
+            "### Добавлено",
+            "- Новая рамка `research` (текст EN/RU в `metadata.yaml`), отмечена золотым ◆, как и другие рамки-оговорки.", "",
+            "## [1.1.1] - 2026-12-21", "", "### Изменено",
             "- «Артефакты» и «Дыхательные практики» показывают программу так, как её публикует сайт школы (один модуль, "
             "«Вступление»), с пометкой «в разработке»; темы черновика репозитория курса в каталоге больше не показываются.",
             "- `LICENSE` — полный официальный юридический текст CC BY 4.0, `LICENSE-CODE` — полный текст лицензии MIT, "
@@ -1059,7 +1079,8 @@ def contributing(m, lang) -> list[str]:
                 "Pages, figures and repository files are generated; run `python3 tools/build_all.py`, then "
                 "`python3 tools/build_all.py --check` and `python3 -m pytest tests`.",
                 "3. Write every text field in both languages (`_en` and `_ru`); the English and Russian pages must say the same.",
-                "4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; body "
+                "4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; the "
+                "research course treats the claims it studies as hypotheses, not established facts; body "
                 "and health courses are not medical advice. ASRP research is linked as related reading, never as support.",
                 "5. No prices, student counts, reviews, ratings or internal ids; lessons and course materials are never quoted or linked.",
                 "6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.2 and keeps its evidence level; "
@@ -1076,7 +1097,8 @@ def contributing(m, lang) -> list[str]:
             "Страницы, рисунки и файлы репозитория генерируются; запустите `python3 tools/build_all.py`, затем "
             "`python3 tools/build_all.py --check` и `python3 -m pytest tests`.",
             "3. Каждое текстовое поле пишите на двух языках (`_en` и `_ru`); английская и русская страницы должны говорить одно и то же.",
-            "4. Сохраняйте рамки: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; курсы о теле "
+            "4. Сохраняйте рамки: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; исследовательский "
+            "курс рассматривает разбираемые утверждения как гипотезы, а не установленные факты; курсы о теле "
             "и здоровье — не медицинская рекомендация. Исследования ASRP указываются как связанное чтение, а не как подкрепление.",
             "5. Никаких цен, числа студентов, отзывов, рейтингов и внутренних идентификаторов; уроки и материалы курсов не цитируются и не связываются ссылками.",
             "6. Утверждение в [`knowledge/`](knowledge/) следует стандарту знаний ASRP 1.2 и сохраняет уровень доказательности; "
@@ -1253,7 +1275,9 @@ def agents_md(m) -> str:
         "## Rules", "",
         "- No prices, currency, student counts, reviews, ratings or internal platform ids.",
         "- Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a",
-        "  scientifically confirmed method; body and health = not medical advice, contraindications.",
+        "  scientifically confirmed method; research = engineering and research course, the claims it studies (UAP",
+        "  propulsion, materials, origin) are hypotheses, not established facts, and the course does not confirm that",
+        "  any such technology exists; body and health = not medical advice, contraindications.",
         "- Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.",
         "- ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.",
         "- ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.",

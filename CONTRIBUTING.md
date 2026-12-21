@@ -11,7 +11,7 @@ The catalog describes courses, so every change keeps the source of each statemen
 1. Work on a separate branch and open a pull request into `main`.
 2. Change the data, never the outputs: [`metadata.yaml`](metadata.yaml) and `data/courses/<slug>.yaml`. Pages, figures and repository files are generated; run `python3 tools/build_all.py`, then `python3 tools/build_all.py --check` and `python3 -m pytest tests`.
 3. Write every text field in both languages (`_en` and `_ru`); the English and Russian pages must say the same.
-4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; body and health courses are not medical advice. ASRP research is linked as related reading, never as support.
+4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; the research course treats the claims it studies as hypotheses, not established facts; body and health courses are not medical advice. ASRP research is linked as related reading, never as support.
 5. No prices, student counts, reviews, ratings or internal ids; lessons and course materials are never quoted or linked.
 6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.2 and keeps its evidence level; a line locator into `data/courses/` must still point at the quoted text after an edit.
 7. Commit messages follow Conventional Commits (`docs(catalog): …`, `fix(data): …`).

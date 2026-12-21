@@ -12,6 +12,7 @@ import build_visuals
 import catalog
 import check_links
 from catalog import short
+from conftest import REPO, real_built
 
 ROR = "https://ror.org/03v7hjb52"
 BANNED = ["proven", "peer-reviewed", "approved", "validated", "clinically", "mit-level", "guaranteed",
@@ -618,3 +619,71 @@ def test_publishing_routing_page(built_root):
     assert link in claude and "before adding or moving anything" in claude
     assert link in (built_root / "README.md").read_text(encoding="utf-8")
     assert "(docs/agents/PUBLISHING.ru.md)" in (built_root / "README.ru.md").read_text(encoding="utf-8")
+
+
+# ------------------------------------------------------------------ owner decision 2026-12-21: UAP is a research course
+UAP_CAVEAT = {"en": "Claims about UAP propulsion, materials and origin are hypotheses, not established facts; the course "
+                    "does not confirm that any such technology exists.",
+              "ru": "Утверждения о движителях, материалах и происхождении UAP — гипотезы, а не установленные факты; курс "
+                    "не подтверждает, что такие технологии существуют."}
+
+
+def test_uap_course_is_research_framed():
+    """UAP Reverse Engineering: frame `research` (not esoteric), the hypotheses caveat on card EN/RU, llms.txt and
+    JSON-LD, still in development with no buy link and no programme, and no banned word outside the title."""
+    if not real_built():
+        import pytest
+        pytest.skip("real catalog not built")
+    m = catalog.load(REPO)
+    c = next(x for x in m["courses"] if x["slug"] == "uap-reverse-engineering")
+    assert c["frames"] == ["research"] and "esoteric" not in c["frames"]
+    assert c["status"] == "in-development" and not c["url_en"] and not c["url_ru"]
+    assert "research" in m["frames"] and m["frames"]["research"]["en"] and m["frames"]["research"]["ru"]
+    ts = titles(REPO)
+    for lang in ("en", "ru"):
+        assert UAP_CAVEAT[lang] in c["caveat_" + lang]
+        card = (REPO / build_pages.md("docs/courses/uap-reverse-engineering", lang)).read_text(encoding="utf-8")
+        head = card.split("\n## ", 1)[0]
+        assert UAP_CAVEAT[lang] in head
+        assert build_pages.L[lang]["frame_label"]["research"] in head
+        assert build_pages.L[lang]["frame_label"]["esoteric"] not in card
+        assert not re.search(r"esoteric|эзотер", card, re.I)
+        assert not BANNED_RE.search(strip_titles(card, ts))
+    llms = (REPO / "llms.txt").read_text(encoding="utf-8")
+    block = llms.split(f"- [{short(c, 'en')}](", 1)[1].split("\n- [", 1)[0]
+    assert UAP_CAVEAT["en"] in block and not re.search(r"esoteric|practice and tradition", block, re.I)
+    g = json.loads((REPO / "docs" / "data" / "catalog.jsonld").read_text(encoding="utf-8"))["@graph"]
+    item = next(x["item"] for n in g if n.get("@type") == "ItemList" for x in n["itemListElement"]
+                if x["item"]["identifier"] == c["slug"])
+    blob = json.dumps(item, ensure_ascii=False)
+    assert UAP_CAVEAT["en"] in blob and not re.search(r"esoteric|practice and tradition", blob, re.I)
+    for lang in ("en", "ru"):
+        svgs = sorted((REPO / "docs/assets/visuals").glob(f"*uap-reverse-engineering*.{lang}.svg"))
+        assert svgs
+        for p in svgs:
+            text = p.read_text(encoding="utf-8")
+            assert "Practice and tradition" not in text and "Практика и традиция" not in text, p.name
+
+
+def test_frame_label_names_only_the_course_own_frames(built_root):
+    """Knowledge-map description rows (README text list, figure desc): each course's ◆ frame label names only frames
+    it has (UAP: hypotheses; never practice or medical wording it does not carry)."""
+    from html import unescape
+    m = catalog.load(built_root)
+    for lang in ("en", "ru"):
+        w = build_knowledge_map.T[lang]["frame_w"]
+        readme = (built_root / build_pages.md("README", lang)).read_text(encoding="utf-8")
+        svg = unescape((built_root / "docs/assets/knowledge-map" / f"knowledge-map.{lang}.svg").read_text(encoding="utf-8"))
+        for c in m["courses"]:
+            for text in (readme, svg):
+                row = next((ln for ln in text.splitlines() if ln.lstrip("- ").startswith(short(c, lang) + " (")
+                            and build_knowledge_map.T[lang]["d_mem"] in ln), None)
+                if row is None:
+                    continue
+                head = row.split("):", 1)[0]
+                for f, word in w.items():
+                    if f not in c["frames"]:
+                        assert f"{build_knowledge_map.T[lang]['frame_k']}: " not in head or word not in head.split(
+                            build_knowledge_map.T[lang]["frame_k"] + ": ", 1)[1], (lang, c["slug"], f)
+                if any(f in c["frames"] for f in build_knowledge_map.CAVEAT):
+                    assert build_knowledge_map.frame_label(c, lang) in head, (lang, c["slug"])

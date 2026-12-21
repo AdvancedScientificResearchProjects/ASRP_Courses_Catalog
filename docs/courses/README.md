@@ -76,7 +76,7 @@ All 15 courses of the catalog, by group. Each card opens with its frame.
 
 <a id="group-uap"></a>
 
-- **[UAP Reverse Engineering](uap-reverse-engineering.md)** — Practice and tradition · In development; format not announced · In development, not on sale<br>An engineering course in development on unidentified anomalous phenomena.
+- **[UAP Reverse Engineering](uap-reverse-engineering.md)** — Engineering and research course · In development; format not announced · In development, not on sale<br>An engineering course in development on unidentified anomalous phenomena.
 
 ## Shared concepts
 
@@ -119,6 +119,7 @@ Every card starts with its frame, right under the course title. The frames are:
 
 - **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.
 - **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.
+- **Engineering and research course.** The claims it studies are hypotheses to be tested, not established facts; this catalog does not present any of them as confirmed.
 - **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
 
 The card heading is the full course title as the school website publishes it. Where that title or the site's description promises more than the lessons deliver, the card says so in a caveat line. ASRP research is linked as related reading, never as proof of a course claim.

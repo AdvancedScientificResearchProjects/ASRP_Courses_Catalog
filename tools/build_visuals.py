@@ -67,7 +67,7 @@ T = {
         pairs_in_ph=lambda k: f"{k} {'pair' if k == 1 else 'pairs'} inside",
         pairs_in=lambda n, k: f"{n_courses(n, 'en')} · {k} linked {'pair' if k == 1 else 'pairs'} inside",
         pairs_x=lambda g, k: f"↔ {g}: {k} {'pair' if k == 1 else 'pairs'}",
-        caveat_chip="frame: practice / not medical advice",
+        caveat_chip="frame: practice / hypotheses / not medical advice",
         shared_h="Concepts shared by two or more courses", top=lambda k, n: f"(the {k} most shared of {n})",
         linked="linked to", none_linked="no shared concepts recorded",
         cm_k="COURSE CONCEPT MAP", cm_name="Course concept map", kicker_sc="Arcanum12th school · ASRP", own_h="Only in this course", sh_h="Shared with other courses", rel_h="Related courses",
@@ -79,7 +79,8 @@ T = {
         cm_s_none="Key concepts of the course. None of them appears in another course of the catalog.",
         key_h="Key concepts", n_sh=lambda n: f"{n} shared",
         also="Also in other catalog courses",
-        caveat={"esoteric": "Practice and tradition, not a scientifically confirmed method", "health": "Not medical advice"},
+        caveat={"esoteric": "Practice and tradition, not a scientifically confirmed method", "health": "Not medical advice",
+                "research": "Research course: claims are hypotheses, not established facts"},
         via="via", no_rel="No related course is recorded for this course.",
         src_ref=lambda n: f"Also drawn: {n} public sources on the topic; the card lists them, with links, under “What it is built on”.",
         sh_ref=lambda xs: (f"Shared with related courses: {xs}. The shared concepts are named, by course, under "
@@ -101,7 +102,7 @@ T = {
         pairs_in_ph=lambda k: f"пар внутри: {k}",
         pairs_in=lambda n, k: f"{n_courses(n, 'ru')} · связанных пар внутри: {k}",
         pairs_x=lambda g, k: f"↔ {g}: {k} {plural_ru(k, 'пара', 'пары', 'пар')}",
-        caveat_chip="рамка: практика / не медицина",
+        caveat_chip="рамка: практика / гипотезы / не медицина",
         shared_h="Понятия, общие для двух и более курсов", top=lambda k, n: f"({k} самых частых из {n})",
         linked="связан с", none_linked="общих понятий не записано",
         cm_k="КАРТА ПОНЯТИЙ КУРСА", cm_name="Карта понятий курса", kicker_sc="Школа Arcanum12th · ASRP", own_h="Только в этом курсе", sh_h="Общие с другими курсами", rel_h="Связанные курсы",
@@ -113,7 +114,8 @@ T = {
         cm_s_none="Ключевые понятия курса. Ни одно из них не встречается в других курсах каталога.",
         key_h="Ключевые понятия", n_sh=lambda n: f"общих: {n}",
         also="Есть и в других курсах каталога",
-        caveat={"esoteric": "Практика и традиция, не научно подтверждённый метод", "health": "Не медицинская рекомендация"},
+        caveat={"esoteric": "Практика и традиция, не научно подтверждённый метод", "health": "Не медицинская рекомендация",
+                "research": "Исследовательский курс: утверждения — гипотезы, не установленные факты"},
         via="через", no_rel="Связанные курсы для этого курса не записаны.",
         src_ref=lambda n: f"Также на рисунке — публичные источники по теме ({n}); карточка перечисляет их со ссылками в разделе «На чём построен».",
         sh_ref=lambda xs: (f"Общие со связанными курсами: {xs}. Общие понятия по курсам названы в разделе "
@@ -188,9 +190,9 @@ def lines(*parts) -> str:
 
 
 def caveat_of(c, lang) -> str:
-    """Gold frame marker for esoteric / health courses ('' for technical ones)."""
+    """Gold frame marker for esoteric / health / research courses ('' for technical ones)."""
     cav = T[lang]["caveat"]
-    return " · ".join(cav[f] for f in ("esoteric", "health") if f in c["frames"])
+    return " · ".join(cav[f] for f in ("esoteric", "health", "research") if f in c["frames"])
 
 
 # ------------------------------------------------------------------ group order (linked groups side by side)
@@ -700,14 +702,16 @@ LANG_NAME = {"en": ("English", "английский"), "ru": ("Russian", "ру�
 T["en"].update(
     gl_k="AT A GLANCE", gl_name="At a glance", gl_dev_size="in development", gl_group="GROUP", gl_status="STATUS", gl_frame="FRAME", gl_size="SIZE", gl_lang="LANGUAGES",
     gl_on=("On sale", "on the school website"), gl_dev=("In development", "not on sale"),
-    gl_frames={"esoteric": "Practice and tradition", "health": "Not medical advice", "technical": "Educational course"},
+    gl_frames={"esoteric": "Practice and tradition", "health": "Not medical advice", "research": "Research course",
+               "technical": "Educational course"},
     gl_lessons=lambda n: f"{n} {'lesson' if n == 1 else 'lessons'}", gl_modules=lambda n: f"{n} {'module' if n == 1 else 'modules'}",
     gl_lz="lessons not listed yet", gl_repo="from the course repository", gl_none="not stated",
 )
 T["ru"].update(
     gl_k="КОРОТКО", gl_name="Коротко", gl_dev_size="в разработке", gl_group="ГРУППА", gl_status="СТАТУС", gl_frame="РАМКА", gl_size="ОБЪЁМ", gl_lang="ЯЗЫКИ",
     gl_on=("В продаже", "на сайте школы"), gl_dev=("В разработке", "не продаётся"),
-    gl_frames={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "technical": "Учебный курс"},
+    gl_frames={"esoteric": "Практика и традиция", "health": "Не медицинская рекомендация", "research": "Исследовательский курс",
+               "technical": "Учебный курс"},
     gl_lessons=lambda n: f"{n} {plural_ru(n, 'урок', 'урока', 'уроков')}",
     gl_modules=lambda n: f"{n} {plural_ru(n, 'модуль', 'модуля', 'модулей')}",
     gl_lz="уроки пока не указаны", gl_repo="по репозиторию курса", gl_none="не указано",

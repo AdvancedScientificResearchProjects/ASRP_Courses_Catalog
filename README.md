@@ -7,7 +7,7 @@
 **ASRP Courses Catalog is the public catalog of the courses of the Arcanum12th school, an education project of Advanced Scientific Research Projects (ASRP).**
 It describes 15 courses (14 on sale, 1 in development) in 6 groups: what each course teaches, who it is for, its format and program, and what it is built on. The courses themselves (lessons and materials) are closed: they are sold on the school website, and this catalog only describes them.
 
-Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; nothing here is medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog.
+Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; the research course treats the claims it studies as hypotheses, not established facts; nothing here is medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog.
 
 <div align="center">
 <picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Courses Catalog: 15 courses in 6 groups (14 on sale, 1 in development)"></picture>
@@ -30,7 +30,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.1.1` · data as of 2026-12-21 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
+> **Passport:** `ASRP_Courses_Catalog` · status `active` · version `1.1.2` · data as of 2026-12-21 · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/catalog.jsonld`](docs/data/catalog.jsonld) · [`llms.txt`](llms.txt)
 
 ## Start here
 
@@ -119,7 +119,7 @@ Each course rests on concepts of the ASRP knowledge base (private: named, never 
 
 What the courses are built on. 15 courses: 27 ASRP memory concepts (private), 6 research hub items (3 public, 3 not yet published), 31 school texts and 7 press texts. One row per course; one mark per item.
 
-- Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks are public (cyan); dashed marks are not public: violet squares for ASRP memory concepts (private), grey rings for hub studies not yet published. Circles are hub studies, rounded squares hub publications. A gold ◆ after a course name marks its frame: practice and tradition, or not medical advice.
+- Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks are public (cyan); dashed marks are not public: violet squares for ASRP memory concepts (private), grey rings for hub studies not yet published. Circles are hub studies, rounded squares hub publications. A gold ◆ after a course name marks its frame: practice and tradition, research claims as hypotheses, or not medical advice.
 - Microelectronics and Digital Logic (Engineering stack; on sale): ASRP memory (private) 1 — Fundamentals of microelectronics and digital logic (course record); research hub: none recorded; school texts: 3; press texts: 0.
 - Programming of Embedded Systems (Engineering stack; on sale): ASRP memory (private) 1 — Embedded systems programming (course record); research hub: none recorded; school texts: 5; press texts: 0.
 - RTOS and Embedded OS (Engineering stack; on sale): ASRP memory (private) 1 — RTOS and embedded operating systems (course record); research hub: none recorded; school texts: 2; press texts: 0.
@@ -128,18 +128,18 @@ What the courses are built on. 15 courses: 27 ASRP memory concepts (private), 6 
 - Security, SSH and Debugging (Engineering stack; on sale): ASRP memory (private) 1 — Security, SSH and debugging (course record); research hub: none recorded; school texts: 0; press texts: 0.
 - AI Agents (Artificial intelligence; on sale): ASRP memory (private) 1 — AI agents: from theory to living systems (course record); research hub: none recorded; school texts: 8; press texts: 3.
 - Finsler Geometry and Physics (Mathematics and physics; on sale): ASRP memory (private) 2 — Finsler geometry (course record); Kokarev and Pavlov, Geometry and Physics of Two-Dimensional Algebras; research hub: none recorded; school texts: 0; press texts: 0.
-- Breathing Practices (Body and health practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 1 — Breathing practices (course record); research hub: none recorded; school texts: 0; press texts: 0.
-- Bodybuilding for Women (Body and health practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 1 — Body building: biomechanics, technique and training (course record); research hub: none recorded; school texts: 0; press texts: 0.
+- Breathing Practices (Body and health practice; on sale; ◆ frame: not medical advice): ASRP memory (private) 1 — Breathing practices (course record); research hub: none recorded; school texts: 0; press texts: 0.
+- Bodybuilding for Women (Body and health practice; on sale; ◆ frame: not medical advice): ASRP memory (private) 1 — Body building: biomechanics, technique and training (course record); research hub: none recorded; school texts: 0; press texts: 0.
 - Lucid Dreams (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Lucid dreams course (course record); Course 'The Art of Dreaming — The First Gates' (2020 lectures); Lecture 'Assembly point' (2020); ASRP.media lucid-dreaming articles (2023); Banchenko algorithm; research hub: \[1\] Lucid dreaming induction (Banchenko Algorithm) (publication, public), \[2\] Dream-synchronization methodology (publication, public), \[3\] Banchenko Dream Research (study, not yet published) — a research link does not confirm the course's claims; school texts: 5; press texts: 4.
-- Tarot: Semiotics and Hermeneutics (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 3 — Tarot course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); School text on the 6th systemic channel and a Tarot spread (2020); research hub: none recorded; school texts: 1; press texts: 0.
+- Tarot: Semiotics and Hermeneutics (Consciousness and practice; on sale; ◆ frame: practice): ASRP memory (private) 3 — Tarot course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); School text on the 6th systemic channel and a Tarot spread (2020); research hub: none recorded; school texts: 1; press texts: 0.
 - Extrasensory Perception (author's approach) (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — Neuroengineering: extrasensory perception course (course record); Banchenko D., brief course on Tarot reading (2018 book) (appears in two or more courses); research hub: \[4\] UAP Reverse Engineering (study, public) — a research link does not confirm the course's claims; school texts: 4; press texts: 0.
-- Artifacts (Consciousness and practice; on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 5 — Artifacts as high-tech devices (course record); 'Closed market of artifacts', fragment of the 2020 artifacts lectures; School text on crystals and so-called energy centres (2025); DAAT crystal study (private); ASRP.art (project); research hub: \[5\] Hyperbolic Field — DAAT Crystal (study, not yet published), \[6\] Axionetic Sensing Reactions Platform in Art (ASRP.art) (study, not yet published) — a research link does not confirm the course's claims; school texts: 6; press texts: 0.
-- UAP Reverse Engineering (UAP studies; in development, not on sale; ◆ frame: practice / not medical advice): ASRP memory (private) 2 — UAP direction; UAP Reverse Engineering study (memory record); research hub: \[4\] UAP Reverse Engineering (study, public) — a research link does not confirm the course's claims; school texts: 0; press texts: 0.
+- Artifacts (Consciousness and practice; on sale; ◆ frame: practice): ASRP memory (private) 5 — Artifacts as high-tech devices (course record); 'Closed market of artifacts', fragment of the 2020 artifacts lectures; School text on crystals and so-called energy centres (2025); DAAT crystal study (private); ASRP.art (project); research hub: \[5\] Hyperbolic Field — DAAT Crystal (study, not yet published), \[6\] Axionetic Sensing Reactions Platform in Art (ASRP.art) (study, not yet published) — a research link does not confirm the course's claims; school texts: 6; press texts: 0.
+- UAP Reverse Engineering (UAP studies; in development, not on sale; ◆ frame: hypotheses): ASRP memory (private) 2 — UAP direction; UAP Reverse Engineering study (memory record); research hub: \[4\] UAP Reverse Engineering (study, public) — a research link does not confirm the course's claims; school texts: 0; press texts: 0.
 - Research hub items are related reading only: a research link does not confirm the course's claims. ASRP memory is private: concepts are counted here and named in the figure description, with no links.
 
 </details>
 
-*Figure: what each course rests on. Research hub items are related reading only; a research link does not confirm the course's claims; this applies especially to the practice courses (Lucid Dreams, Extrasensory Perception (author's approach), Artifacts, UAP Reverse Engineering).*
+*Figure: what each course rests on. Research hub items are related reading only; a research link does not confirm the course's claims; this applies especially to the practice courses (Lucid Dreams, Extrasensory Perception (author's approach), Artifacts).*
 
 ## How to read the cards
 
@@ -147,6 +147,7 @@ Every card starts with its frame, right under the course title. The frames are:
 
 - **Practice and tradition.** Practice, tradition and the author's approach of the school. Not a scientifically confirmed method. This catalog does not present any ability, prediction or health effect as confirmed.
 - **Not medical advice.** Educational content, not medical advice. It does not replace a doctor. Check contraindications with a qualified professional before you start a physical or breathing practice.
+- **Engineering and research course.** The claims it studies are hypotheses to be tested, not established facts; this catalog does not present any of them as confirmed.
 - **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
 
 The card heading is the full course title as the school website publishes it. Where that title or the site's description promises more than the lessons deliver, the card says so in a caveat line. ASRP research is linked as related reading, never as proof of a course claim.
@@ -179,7 +180,7 @@ Text, data and figures: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and
 
 ## Disclaimer
 
-This repository is a **catalog**, not the courses: it describes them in its own neutral words and quotes the school's course titles. It does not review, certify or endorse any course, and it makes no promise of results. Esoteric courses are presented as practices, traditions and the author's approach, not as scientifically confirmed methods. Nothing here is medical advice.
+This repository is a **catalog**, not the courses: it describes them in its own neutral words and quotes the school's course titles. It does not review, certify or endorse any course, and it makes no promise of results. Esoteric courses are presented as practices, traditions and the author's approach, not as scientifically confirmed methods. The research course treats the claims it studies (for UAP: propulsion, materials, origin) as hypotheses, not established facts. Nothing here is medical advice.
 
 ---
 

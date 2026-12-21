@@ -34,7 +34,9 @@ python3 -m pytest tests               # content rules
 
 - No prices, currency, student counts, reviews, ratings or internal platform ids.
 - Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a
-  scientifically confirmed method; body and health = not medical advice, contraindications.
+  scientifically confirmed method; research = engineering and research course, the claims it studies (UAP
+  propulsion, materials, origin) are hypotheses, not established facts, and the course does not confirm that
+  any such technology exists; body and health = not medical advice, contraindications.
 - Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.
 - ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.
 - ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.

@@ -10,6 +10,14 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-21
+
+### Changed
+- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an engineering and research course instead of a practice: claims about UAP propulsion, materials and origin are hypotheses, not established facts, and the course does not confirm that any such technology exists. Shown on the card, README, llms.txt, JSON-LD and figures.
+
+### Added
+- A new frame, `research` (EN/RU text in `metadata.yaml`), marked with the gold ◆ like the other caveat frames.
+
 ## [1.1.1] - 2026-12-21
 
 ### Changed

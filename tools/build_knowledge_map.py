@@ -47,11 +47,18 @@ SRC_PH = {"en": "Data: data/courses/*.yaml", "ru": "Данные: data/courses/*
 # colours of the marks: style.ROLE (the same meaning as in the other figures); no theme key or hex in this file
 MEM, HUB_PUB, HUB_PRIV, TEXT = col("memory"), col("public"), col("unpublished"), col("public")
 BG, PANEL, BORDER, INK, MUTED = SURFACE["canvas"], SURFACE["panel"], SURFACE["border"], TX["primary"], TX["muted"]
-CAVEAT = ("esoteric", "health")     # frames marked with the gold ◆, as in the catalog map and the course cards
+CAVEAT = ("esoteric", "health", "research")     # frames marked with the gold ◆, as in the catalog map and the course cards
 # The research-link caveat (external review P1b), repeated verbatim in the figure caption, the SVG <title>/<desc>, the
 # README alt text and the machine-readable data (llms.txt, catalog.jsonld): a link is related reading, nothing more.
 LINK_CAVEAT = {"en": "a research link does not confirm the course's claims",
                "ru": "ссылка на исследование не подтверждает утверждений курса"}
+
+
+def frame_label(c, lang) -> str:
+    """'frame: practice / not medical advice' from the course's own caveat frames ('' if it has none)."""
+    t = T[lang]
+    ws = [t["frame_w"][f] for f in CAVEAT if f in c["frames"]]
+    return f"{t['frame_k']}: {' / '.join(ws)}" if ws else ""
 
 
 def _n(n, en1, en2, ru1, ru2, ru5, lang):
@@ -71,7 +78,8 @@ T = {
         ph_cols=("Memory", "Research", "School", "Press"),
         leg_mem="ASRP memory concept, private", leg_study="hub study, public", leg_pub="hub publication, public",
         leg_priv="hub study, not yet published", leg_text="school or press text, public",
-        leg_frame="frame: practice / not medical advice",
+        leg_frame="frame: practice / hypotheses / not medical advice",
+        frame_k="frame", frame_w={"esoteric": "practice", "health": "not medical advice", "research": "hypotheses"},
         ph_leg=("on sale", "in development", "ASRP memory, private", "study, public", "publication, public",
                 "study, not yet published", "school or press text", "caveat frame"),
         key_h_ph="Research hub items",
@@ -84,7 +92,8 @@ T = {
         d_drawn=("Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks are "
                  "public (cyan); dashed marks are not public: violet squares for ASRP memory concepts (private), grey "
                  "rings for hub studies not yet published. Circles are hub studies, rounded squares hub publications. "
-                 "A gold ◆ after a course name marks its frame: practice and tradition, or not medical advice."),
+                 "A gold ◆ after a course name marks its frame: practice and tradition, research claims as hypotheses, or not "
+                 "medical advice."),
         d_shared="appears in two or more courses",
         readme_h="What the courses are built on",
         caption=lambda names: ("Figure: what each course rests on. Research hub items are related reading only; "
@@ -111,7 +120,8 @@ T = {
         leg_mem="понятие памяти ASRP, закрыто", leg_study="исследование хаба, открыто",
         leg_pub="публикация хаба, открыта", leg_priv="исследование, ещё не опубликовано",
         leg_text="текст школы или прессы, открыт",
-        leg_frame="рамка: практика / не медицина",
+        leg_frame="рамка: практика / гипотезы / не медицина",
+        frame_k="рамка", frame_w={"esoteric": "практика", "health": "не медицина", "research": "гипотезы"},
         ph_leg=("в продаже", "в разработке", "память ASRP, закрыта", "исследование, открыто", "публикация, открыта",
                 "ещё не опубликовано", "текст школы или прессы", "рамка-оговорка"),
         key_h_ph="Материалы хаба исследований",
@@ -125,8 +135,8 @@ T = {
         d_drawn=("Нарисовано таблицей: строка — курс, курсы сгруппированы по группам; отметка — один материал. Залитые "
                  "отметки — открытое (голубые); пунктирные — неоткрытое: фиолетовые квадраты — понятия памяти ASRP "
                  "(закрыта), серые кольца — исследования хаба, ещё не опубликованные. Круг — исследование хаба, "
-                 "скруглённый квадрат — публикация хаба. Золотой ◆ после названия курса — его рамка: практика и традиция "
-                 "или «не медицинский совет»."),
+                 "скруглённый квадрат — публикация хаба. Золотой ◆ после названия курса — его рамка: практика и традиция, "
+                 "утверждения исследовательского курса как гипотезы или «не медицинский совет»."),
         d_shared="встречается в двух и более курсах",
         readme_h="На чём построены курсы",
         caption=lambda names: ("Рисунок: на что опирается каждый курс. Материалы хаба исследований — только связанное "
@@ -404,8 +414,8 @@ def description(m, items, lang) -> str:
     for g in m["groups"]:
         for c in g["courses"]:
             st = t["on_sale"] if c["status"] == "on-sale" else t["in_dev"]
-            if any(f in c["frames"] for f in CAVEAT):
-                st += f"; {CAVEAT_MARK} {t['leg_frame']}"
+            if any(f in c["frames"] for f in CAVEAT):    # only the course's own caveat frames, never the legend
+                st += f"; {CAVEAT_MARK} {frame_label(c, lang)}"
             mem = "; ".join(x[lang] + (f" ({t['d_shared']})" if mem_count[x["id"]] > 1 else "") for x in c["memory"])
             hs = ", ".join(f"[{h['n']}] {h[lang]} ({t['pub'] if h['kind'] == 'pub' else t['study']}, "
                            f"{t['public'] if h['public'] else t['not_pub']})" for h in items_of(c, items))

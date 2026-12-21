@@ -54,7 +54,7 @@ TEXT = {"primary": C["text"], "muted": C["muted"], "on_accent": C["bg"]}   # on_
 ACCENT = {
     "cyan": C["accent"],        # #38BDF8 on sale, shared concept, public item, kicker; group accent engineering / AI / maths
     "violet": C["accent2"],     # #818CF8 course-to-course links; ASRP memory (private); group accent consciousness / UAP
-    "gold": C["implemented"],   # #FBBF24 "read with care": caveat frame (esoteric / health); group accent body and health
+    "gold": C["implemented"],   # #FBBF24 "read with care": caveat frame (esoteric / health / research); group accent body and health
     "green": C["verified"],     # #34D399 icon detail only (hub "families" / "ecosystem" icons)
     "grey": C["planned"],       # #94A3B8 in development, not on sale
     "red": C["blocked"],        # #F87171 unused in the catalog; kept for 1:1 parity with the theme
@@ -67,7 +67,8 @@ _HUE_KEY = {"cyan": "accent", "violet": "accent2", "gold": "implemented", "green
 #   cyan   = a concept or item you can see: on-sale course (filled dot), shared concept (chip), public item (filled mark)
 #   violet = a relation between courses: link line, numbered pair disc, related-course lane; and the private ASRP memory
 #            concept (dashed square), which is never drawn as a link
-#   gold   = read with care: the ◆ frame line of esoteric and health courses and the body & health group, all of whose
+#   gold   = read with care: the ◆ frame line of esoteric, health and research courses (research: the claims it studies
+#            are hypotheses, not established facts) and the body & health group, all of whose
 #            courses carry the health frame. Gold is not used for "in development" (the theme's gold key is
 #            "implemented"; an unfinished course is the theme's grey "planned") nor for decoration.
 #   grey   = not yet: in development (dashed ring), hub study not yet published (dashed ring)
@@ -79,8 +80,8 @@ ROLE = {
     "own": "muted",               # concept of this course only
     "link": "accent2",            # course-to-course link via shared concepts
     "group": "accent2",
-    # gold = the family header's caveat line (hub/press header(note=...)): the frame marker of esoteric and
-    # health courses ("practice and tradition", "not medical advice"); always with the ◆ shape and the words
+    # gold = the family header's caveat line (hub/press header(note=...)): the frame marker of esoteric,
+    # health and research courses ("practice and tradition", "not medical advice", "claims are hypotheses"); always with the ◆ shape and the words
     "caveat": "implemented",
     "memory": "accent2",          # ASRP memory concept (private): dashed violet square
     "public": "accent",           # public text, hub study or publication: filled cyan mark

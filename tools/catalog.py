@@ -21,7 +21,7 @@ ORG_GH = "https://github.com/AdvancedScientificResearchProjects"
 ROR = "https://ror.org/03v7hjb52"
 FORMAT_KEYS = ("lessons", "modules", "weeks", "languages", "level", "certificate")
 STATUSES = ("on-sale", "in-development")
-FRAMES = ("esoteric", "health", "technical")
+FRAMES = ("esoteric", "health", "research", "technical")
 # Warnings of a body / health course, kept apart (external review P1d): what the course itself contains (school
 # programme, course materials), the catalog's own medical disclaimer, and general precautions that come from the
 # catalog, not from the school. Nothing here may suggest that the school made a clinical risk assessment.
@@ -214,6 +214,8 @@ DEFAULT_FRAMES = {
                  "ru": "Практика, традиция и авторский подход; не научно подтверждённый метод."},
     "health": {"en": "Not medical advice. Check contraindications with a physician before any practice.",
                "ru": "Не медицинская рекомендация. Перед любой практикой проверьте противопоказания у врача."},
+    "research": {"en": "An engineering and research course; the claims it studies are hypotheses, not established facts.",
+                 "ru": "Инженерный и исследовательский курс; утверждения, которые он разбирает, — гипотезы, а не установленные факты."},
     "technical": {"en": "An educational course; the card describes the program and does not certify skills.",
                   "ru": "Учебный курс; карточка описывает программу и не удостоверяет навыки."},
 }
