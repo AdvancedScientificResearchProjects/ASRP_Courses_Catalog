@@ -95,9 +95,9 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Fundamentals of microelectronics and digital logic (course record) (ASRP memory, private)
+- Fundamentals of microelectronics and digital logic (course record) (ASRP memory, public)
 
 ### School and press texts
 

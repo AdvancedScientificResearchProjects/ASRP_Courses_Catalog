@@ -20,4 +20,4 @@ This catalog is a public description of courses: it holds no course content, no 
 - Lessons, exercises, homework, lecture text, transcripts, course PDFs or copies of the course platform.
 - Prices, student counts, reviews, ratings, internal platform ids.
 - Personal data other than the public names of course authors; private absolute paths of machines.
-- Links into private repositories or the private ASRP knowledge base.
+- Links into private repositories or closed modules.

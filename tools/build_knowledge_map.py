@@ -11,10 +11,10 @@ Form (data-viz rule: a unit table instead of a link diagram; almost every item b
 only add crossings): one row per course in group order; per column one mark per item, so a row's length is its count.
 The few research items shared by two courses carry the same number in both rows and are named once in the key.
 Encoding, the same on every canvas and never colour-only (shape + word in the legend + the text description):
-  filled mark   = public (a public text, a public hub study or publication)
-  dashed mark   = not public (ASRP memory concept: private, violet square; hub study not yet published: grey ring)
+  filled mark   = public text, public hub study or publication
+  dashed mark   = named only (ASRP memory concept: public, violet square) or hub study not yet published (grey ring)
   circle        = hub study, rounded square = hub publication; a number links the mark to the key under the table
-ASRP memory is private: concepts are counted in the figure and named only in its text description (names, no ids, no
+ASRP memory is public: concepts are counted in the figure and named only in its text description (names, no ids, no
 links). A research link means "related reading", never support or confirmation.
 
 The figures live in their own folder because tools/build_visuals.py removes any SVG it does not draw from
@@ -69,29 +69,29 @@ T = {
     "en": dict(
         kicker="KNOWLEDGE MAP", title="What the courses are built on",
         sub=lambda m, k: (f"{_n(len(m['courses']), 'course', 'courses', '', '', '', 'en')}: {k['mem']} ASRP memory "
-                          f"concepts (private), {k['hub']} research hub items ({k['hub_pub']} public, {k['hub_priv']} not "
+                          f"concepts (public), {k['hub']} research hub items ({k['hub_pub']} public, {k['hub_priv']} not "
                           f"yet published), {k['school']} school texts and {k['press']} press texts. One row per course; "
                           "one mark per item."),
         sub_ph="One block per course; one mark per item; numbers: the key below.",
-        col_course="Course", col_mem=("ASRP memory", "private"), col_hub=("Research hub", "related reading"),
+        col_course="Course", col_mem=("ASRP memory", "public"), col_hub=("Research hub", "related reading"),
         col_school=("School texts", "public"), col_press=("Press texts", "public"),
         ph_cols=("Memory", "Research", "School", "Press"),
-        leg_mem="ASRP memory concept, private", leg_study="hub study, public", leg_pub="hub publication, public",
+        leg_mem="ASRP memory concept, public", leg_study="hub study, public", leg_pub="hub publication, public",
         leg_priv="hub study, not yet published", leg_text="school or press text, public",
         leg_frame="frame: practice / hypotheses / not medical advice",
         frame_k="frame", frame_w={"esoteric": "practice", "health": "not medical advice", "research": "hypotheses"},
-        ph_leg=("on sale", "in development", "ASRP memory, private", "study, public", "publication, public",
+        ph_leg=("on sale", "in development", "ASRP memory, public", "study, public", "publication, public",
                 "study, not yet published", "school or press text", "caveat frame"),
         key_h_ph="Research hub items",
         key_h="Research hub items (numbers in the table)",
         study="study", pub="publication", public="public", not_pub="not yet published",
         note=("Research hub items are related reading only: a research link does not confirm the course's claims. "
-              "ASRP memory is private: concepts are counted here and named in the figure description, with no links."),
+              "ASRP memory is public: concepts are counted here and named in the figure description, with no links."),
         none="none recorded", on_sale="on sale", in_dev="in development, not on sale",
-        d_mem="ASRP memory (private)", d_hub="research hub", d_school="school texts", d_press="press texts",
-        d_drawn=("Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks are "
-                 "public (cyan); dashed marks are not public: violet squares for ASRP memory concepts (private), grey "
-                 "rings for hub studies not yet published. Circles are hub studies, rounded squares hub publications. "
+        d_mem="ASRP memory (public)", d_hub="research hub", d_school="school texts", d_press="press texts",
+        d_drawn=("Drawn as a table: one row per course, grouped by course group; one mark per item. Filled marks "
+                 "(cyan) are public texts, hub studies and publications; dashed violet squares are ASRP memory concepts "
+                 "(public, named without links), dashed grey rings are hub studies not yet published. Circles are hub studies, rounded squares hub publications. "
                  "A gold ◆ after a course name marks its frame: practice and tradition, research claims as hypotheses, or not "
                  "medical advice."),
         d_shared="appears in two or more courses",
@@ -99,42 +99,44 @@ T = {
         caption=lambda names: ("Figure: what each course rests on. Research hub items are related reading only; "
                                f"{LINK_CAVEAT['en']}" + (f"; this applies especially to the practice courses ({names})" if names
                                                          else "") + "."),
-        readme_intro=("Each course rests on concepts of the ASRP knowledge base (private: named, never linked), on "
+        readme_intro=("Each course rests on concepts of the ASRP knowledge base ([ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), "
+                      "public; concepts are named here without separate links), on "
                       "studies and publications of the ASRP Research Hub (related reading: a research link does not confirm the "
                       "course's claims) and on "
                       "public school and press texts. Each card lists its items under “What it is built on”."),
-        alt=lambda k: (f"Knowledge map: for each course, its ASRP memory concepts (private, {k['mem']}), research "
+        alt=lambda k: (f"Knowledge map: for each course, its ASRP memory concepts (public, {k['mem']}), research "
                        f"hub items ({k['hub_pub']} public, {k['hub_priv']} not yet published), {k['school']} school texts "
                        f"and {k['press']} press texts. Research hub items are related reading; {LINK_CAVEAT['en']}"),
     ),
     "ru": dict(
         kicker="КАРТА ЗНАНИЙ", title="На чём построены курсы",
         sub=lambda m, k: (f"{_n(len(m['courses']), '', '', 'курс', 'курса', 'курсов', 'ru')}: понятий памяти ASRP "
-                          f"(закрыта) — {k['mem']}, материалов хаба исследований — {k['hub']} ({k['hub_pub']} открыто, "
+                          f"(открыта) — {k['mem']}, материалов хаба исследований — {k['hub']} ({k['hub_pub']} открыто, "
                           f"{k['hub_priv']} ещё не опубликовано), текстов школы — {k['school']}, текстов прессы — "
                           f"{k['press']}. Строка — курс; отметка — один материал."),
         sub_ph="Блок — курс; отметка — один материал; номера — список ниже.",
-        col_course="Курс", col_mem=("Память ASRP", "закрыта"), col_hub=("Хаб исследований", "к прочтению"),
+        col_course="Курс", col_mem=("Память ASRP", "открыта"), col_hub=("Хаб исследований", "к прочтению"),
         col_school=("Тексты школы", "открыты"), col_press=("Пресса", "открыта"),
         ph_cols=("Память", "Хаб", "Школа", "Пресса"),
-        leg_mem="понятие памяти ASRP, закрыто", leg_study="исследование хаба, открыто",
+        leg_mem="понятие памяти ASRP, открыто", leg_study="исследование хаба, открыто",
         leg_pub="публикация хаба, открыта", leg_priv="исследование, ещё не опубликовано",
         leg_text="текст школы или прессы, открыт",
         leg_frame="рамка: практика / гипотезы / не медицина",
         frame_k="рамка", frame_w={"esoteric": "практика", "health": "не медицина", "research": "гипотезы"},
-        ph_leg=("в продаже", "в разработке", "память ASRP, закрыта", "исследование, открыто", "публикация, открыта",
+        ph_leg=("в продаже", "в разработке", "память ASRP, открыта", "исследование, открыто", "публикация, открыта",
                 "ещё не опубликовано", "текст школы или прессы", "рамка-оговорка"),
         key_h_ph="Материалы хаба исследований",
         key_h="Материалы хаба исследований (номера в таблице)",
         study="исследование", pub="публикация", public="открыто", not_pub="ещё не опубликовано",
         note=("Материалы хаба исследований — только связанное чтение: ссылка на исследование не подтверждает "
-              "утверждений курса. Память ASRP закрыта: понятия здесь только посчитаны и названы в описании рисунка, "
+              "утверждений курса. Память ASRP открыта: понятия здесь только посчитаны и названы в описании рисунка, "
               "без ссылок."),
         none="не записано", on_sale="в продаже", in_dev="в разработке, не продаётся",
-        d_mem="память ASRP (закрыта)", d_hub="хаб исследований", d_school="тексты школы", d_press="тексты прессы",
+        d_mem="память ASRP (открыта)", d_hub="хаб исследований", d_school="тексты школы", d_press="тексты прессы",
         d_drawn=("Нарисовано таблицей: строка — курс, курсы сгруппированы по группам; отметка — один материал. Залитые "
-                 "отметки — открытое (голубые); пунктирные — неоткрытое: фиолетовые квадраты — понятия памяти ASRP "
-                 "(закрыта), серые кольца — исследования хаба, ещё не опубликованные. Круг — исследование хаба, "
+                 "отметки (голубые) — открытые тексты, исследования и публикации хаба; пунктирные фиолетовые квадраты — "
+                 "понятия памяти ASRP (открыта, названы без ссылок), пунктирные серые кольца — исследования хаба, ещё не "
+                 "опубликованные. Круг — исследование хаба, "
                  "скруглённый квадрат — публикация хаба. Золотой ◆ после названия курса — его рамка: практика и традиция, "
                  "утверждения исследовательского курса как гипотезы или «не медицинский совет»."),
         d_shared="встречается в двух и более курсах",
@@ -142,11 +144,12 @@ T = {
         caption=lambda names: ("Рисунок: на что опирается каждый курс. Материалы хаба исследований — только связанное "
                                f"чтение; {LINK_CAVEAT['ru']}" + (f", тем более для курсов-практик ({names})" if names
                                                                  else "") + "."),
-        readme_intro=("Каждый курс опирается на понятия базы знаний ASRP (закрыта: названия без ссылок), на "
+        readme_intro=("Каждый курс опирается на понятия базы знаний ASRP ([ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), "
+                      "открыта; понятия названы здесь без отдельных ссылок), на "
                       "исследования и публикации хаба исследований ASRP (связанное чтение: ссылка на исследование не "
                       "подтверждает утверждений курса) и на "
                       "открытые тексты школы и прессы. Каждая карточка перечисляет их в разделе «На чём построен»."),
-        alt=lambda k: (f"Карта знаний: для каждого курса — понятия памяти ASRP (закрыта, {k['mem']}), материалы хаба "
+        alt=lambda k: (f"Карта знаний: для каждого курса — понятия памяти ASRP (открыта, {k['mem']}), материалы хаба "
                        f"исследований ({k['hub_pub']} открыто, {k['hub_priv']} ещё не опубликовано), тексты школы "
                        f"({k['school']}) и прессы ({k['press']}). Материалы хаба — связанное чтение; {LINK_CAVEAT['ru']}"),
     ),

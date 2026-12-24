@@ -154,8 +154,8 @@ L = {
         sources_note="Public references on the course topic (books, papers, standards, archives). A listed source can be critical of the topic.",
         kind={"book": "book", "paper": "paper", "standard": "standard", "archive": "archive", "web": "web page"},
         memory_h="ASRP memory concepts",
-        memory_note="Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.",
-        memory_tag="ASRP memory, private",
+        memory_note="Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.",
+        memory_tag="ASRP memory, public",
         research_h="ASRP research", research_note=("ASRP studies that explain or relate to the course topic. A link means "
                                                     "related reading, not support: a research link does not confirm the course's claims."),
         rel_lbl={"explains": "explains", "related": "related"},
@@ -284,8 +284,8 @@ L = {
         sources_note="Публичные источники по теме курса (книги, статьи, стандарты, архивы). Источник может быть критическим к теме.",
         kind={"book": "книга", "paper": "статья", "standard": "стандарт", "archive": "архив", "web": "веб-страница"},
         memory_h="Понятия памяти ASRP",
-        memory_note="Понятия базы знаний ASRP, на которых построен курс. База знаний закрыта: только названия, без ссылок.",
-        memory_tag="память ASRP, закрыто",
+        memory_note="Понятия базы знаний ASRP, на которых построен курс. База знаний открыта: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); понятия названы здесь без отдельных ссылок.",
+        memory_tag="память ASRP, открыто",
         research_h="Исследования ASRP", research_note=("Исследования ASRP, которые объясняют тему курса или связаны с ней. "
                                                         "Ссылка означает связанное чтение, а не подкрепление: ссылка на исследование не подтверждает утверждений курса."),
         rel_lbl={"explains": "объясняет", "related": "связано"},
@@ -960,7 +960,9 @@ def changelog(m, lang) -> list[str]:
     if lang == "en":
         return [p.switch(), "", f"[{m['repo']}](README.md) › **Changelog**", "", "# Changelog", "", GEN, "",
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
-                "## [Unreleased]", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "## [Unreleased]", "", "### Changed",
+                "- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, "
+                "knowledge map and repository files.", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
                 "origin are hypotheses, not established facts, and the course does not confirm that any such technology "
@@ -998,7 +1000,9 @@ def changelog(m, lang) -> list[str]:
                 "- Licensing: CC BY 4.0 for text, MIT for code in `tools/` and `tests/`, `NOTICE` for boundaries.", ""]
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **История изменений**", "", "# История изменений", "", GEN, "",
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
-            "## [Не выпущено]", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "## [Не выпущено]", "", "### Изменено",
+            "- Память ASRP названа открытой, со ссылкой на ASRP_All_Memory (раньше была названа закрытой): README, "
+            "карточки, карта знаний и служебные файлы.", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
             "происхождении UAP — гипотезы, а не установленные факты, и курс не подтверждает, что такие технологии "
@@ -1051,7 +1055,7 @@ def security(m, lang) -> list[str]:
                 "- Lessons, exercises, homework, lecture text, transcripts, course PDFs or copies of the course platform.",
                 "- Prices, student counts, reviews, ratings, internal platform ids.",
                 "- Personal data other than the public names of course authors; private absolute paths of machines.",
-                "- Links into private repositories or the private ASRP knowledge base.", ""]
+                "- Links into private repositories or closed modules.", ""]
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **Безопасность**", "", "# Безопасность", "", GEN, "",
             "Этот каталог — публичное описание курсов: в нём нет содержимого курсов, кода продуктов и секретов.", "",
             "## Как сообщить о проблеме", "",
@@ -1064,7 +1068,7 @@ def security(m, lang) -> list[str]:
             "- Уроки, упражнения, домашние задания, тексты лекций, расшифровки, PDF курсов и копии платформы курсов.",
             "- Цены, число студентов, отзывы, рейтинги, внутренние идентификаторы платформы.",
             "- Персональные данные, кроме публичных имён авторов курсов; приватные абсолютные пути машин.",
-            "- Ссылки в закрытые репозитории и в закрытую базу знаний ASRP.", ""]
+            "- Ссылки в закрытые репозитории и закрытые модули.", ""]
 
 
 def contributing(m, lang) -> list[str]:
@@ -1280,7 +1284,7 @@ def agents_md(m) -> str:
         "  any such technology exists; body and health = not medical advice, contraindications.",
         "- Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.",
         "- ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.",
-        "- ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.",
+        "- ASRP memory concepts: name only, marked public; no ids and no per-concept links. The public knowledge base itself (ASRP_All_Memory) is linked.",
         "- Lessons, exercises, homework, lecture text and transcripts are never quoted or linked.",
         "- People: only the public names of course authors.", ""])
 
@@ -1366,7 +1370,7 @@ def project_yaml(m) -> str:
         "project_agent_profile:", "  status: NOT_BOUND", "  path: null", "  schema: null", "  central_source: null",
         "  central_available: false",
         "related:",
-        "  memory: ASRP_All_Memory  # private repository, no public URL",
+        f"  memory: {ORG_GH}/ASRP_All_Memory",
         f"  research_hub: {ORG_GH}/ASRP_Research_Hub",
         f"  school: {m['school']['url']}",
         "  registry_metadata: metadata.yaml",

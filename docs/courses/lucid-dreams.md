@@ -103,13 +103,13 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Lucid dreams course (course record) (ASRP memory, private)
-- Course 'The Art of Dreaming — The First Gates' (2020 lectures) (ASRP memory, private)
-- Lecture 'Assembly point' (2020) (ASRP memory, private)
-- ASRP.media lucid-dreaming articles (2023) (ASRP memory, private)
-- Banchenko algorithm (ASRP memory, private)
+- Lucid dreams course (course record) (ASRP memory, public)
+- Course 'The Art of Dreaming — The First Gates' (2020 lectures) (ASRP memory, public)
+- Lecture 'Assembly point' (2020) (ASRP memory, public)
+- ASRP.media lucid-dreaming articles (2023) (ASRP memory, public)
+- Banchenko algorithm (ASRP memory, public)
 
 ### ASRP research
 

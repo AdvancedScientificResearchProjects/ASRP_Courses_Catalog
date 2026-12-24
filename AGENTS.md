@@ -39,6 +39,6 @@ python3 -m pytest tests               # content rules
   any such technology exists; body and health = not medical advice, contraindications.
 - Course titles are quoted as the school website publishes them; what a title promises is not confirmed here.
 - ASRP research is linked as `explains` or `related`, never as support. Private studies: name, or a link to their public Research Hub stub page; never a repository URL.
-- ASRP memory concepts: name only, marked private; no ids and no links into the knowledge base.
+- ASRP memory concepts: name only, marked public; no ids and no per-concept links. The public knowledge base itself (ASRP_All_Memory) is linked.
 - Lessons, exercises, homework, lecture text and transcripts are never quoted or linked.
 - People: only the public names of course authors.
