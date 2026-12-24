@@ -962,7 +962,9 @@ def changelog(m, lang) -> list[str]:
                 "All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).", "",
                 "## [Unreleased]", "", "### Changed",
                 "- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, "
-                "knowledge map and repository files.", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "knowledge map and repository files.",
+                "- Lucid dreams: the cocoon and the assembly point are named as Carlos Castaneda's terms, not the school's own. "
+                "Extrasensory perception: no longer called the largest esoteric course.", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
                 "origin are hypotheses, not established facts, and the course does not confirm that any such technology "
@@ -1002,7 +1004,9 @@ def changelog(m, lang) -> list[str]:
             "Все заметные изменения репозитория. Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).", "",
             "## [Не выпущено]", "", "### Изменено",
             "- Память ASRP названа открытой, со ссылкой на ASRP_All_Memory (раньше была названа закрытой): README, "
-            "карточки, карта знаний и служебные файлы.", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "карточки, карта знаний и служебные файлы.",
+            "- «Осознанные сновидения»: кокон и точка сборки названы терминами Карлоса Кастанеды, а не понятиями школы. "
+            "«Экстрасенсорное восприятие» больше не названо самым большим эзотерическим курсом.", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
             "происхождении UAP — гипотезы, а не установленные факты, и курс не подтверждает, что такие технологии "

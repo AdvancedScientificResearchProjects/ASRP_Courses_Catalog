@@ -12,6 +12,7 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ### Changed
 - ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, knowledge map and repository files.
+- Lucid dreams: the cocoon and the assembly point are named as Carlos Castaneda's terms, not the school's own. Extrasensory perception: no longer called the largest esoteric course.
 
 ## [1.1.2] - 2026-12-21
 

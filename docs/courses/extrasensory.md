@@ -33,7 +33,7 @@ At a glance: Extrasensory Perception (author's approach).
 
 ## What it is and who it is for
 
-The school's largest esoteric course, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, with positive, null and critical results (mainstream science does not regard extrasensory perception as established), and a safety file for altered-state practice.
+An esoteric course of the school, bilingual in its repository. The site program covers the school's worldview of castes and the evolution of consciousness, foundations of extrasensory perception, sensitivity training, the mechanics of perception, the Tarot and elements, group practice and a Minor Arcana practicum. It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, with positive, null and critical results (mainstream science does not regard extrasensory perception as established), and a safety file for altered-state practice.
 
 **For whom:** The school does not state an audience. For people interested in esoteric traditions; not a substitute for medical or psychological help.
 
