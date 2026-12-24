@@ -12,7 +12,7 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ### Changed
 - ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, knowledge map and repository files.
-- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what catalog statements rest on, links to public targets in it and to research are pinned to a version, and a closed ground is written as `closed`.
+- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a closed ground is written as `closed`.
 
 ## [1.1.2] - 2026-12-21
 
