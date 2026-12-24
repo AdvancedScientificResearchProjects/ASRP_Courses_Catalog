@@ -963,6 +963,8 @@ def changelog(m, lang) -> list[str]:
                 "## [Unreleased]", "", "### Changed",
                 "- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, "
                 "knowledge map and repository files.",
+                "- Lucid dreams: the cocoon and the assembly point are named as Carlos Castaneda's terms, not the school's own. "
+                "Extrasensory perception: no longer called the largest esoteric course.",
                 "- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what "
                 "catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a "
                 "closed ground is written as `closed`.",
@@ -1007,6 +1009,8 @@ def changelog(m, lang) -> list[str]:
             "## [Не выпущено]", "", "### Изменено",
             "- Память ASRP названа открытой, со ссылкой на ASRP_All_Memory (раньше была названа закрытой): README, "
             "карточки, карта знаний и служебные файлы.",
+            "- «Осознанные сновидения»: кокон и точка сборки названы терминами Карлоса Кастанеды, а не понятиями школы. "
+            "«Экстрасенсорное восприятие» больше не названо самым большим эзотерическим курсом.",
             "- Уголок знаний следует стандарту знаний ASRP 1.4: `knowledge/grounds.yaml` записывает, на что опираются "
             "утверждения каталога; связи с открытыми целями, в нём и в ссылках на исследования, привязаны к версии, закрытое "
             "основание обозначено как `closed`.",
