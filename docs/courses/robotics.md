@@ -95,9 +95,9 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Robotics: systems design of robots (course record) (ASRP memory, private)
+- Robotics: systems design of robots (course record) (ASRP memory, public)
 
 ## Related courses
 

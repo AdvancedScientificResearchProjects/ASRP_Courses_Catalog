@@ -78,10 +78,10 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- UAP direction (ASRP memory, private)
-- UAP Reverse Engineering study (memory record) (ASRP memory, private)
+- UAP direction (ASRP memory, public)
+- UAP Reverse Engineering study (memory record) (ASRP memory, public)
 
 ### ASRP research
 

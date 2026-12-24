@@ -30,7 +30,7 @@ HEAD = re.compile(r"^(#{1,6})\s+(.*?)\s*#*$")
 AID = re.compile(r'<a id="([^"]+)"')
 FENCE = re.compile(r"^\s*```")
 PUBLIC_REPOS = {"asrp_research_hub", "asrp_arcanum12th_documents", "asrp_asrp.press_documents",
-                "asrp_asrp.media_documents", "asrp_ecosystem_marketing"}
+                "asrp_asrp.media_documents", "asrp_ecosystem_marketing", "asrp_all_memory"}
 GH_REPO = re.compile(r"^https?://github\.com/AdvancedScientificResearchProjects/([^/#?]+)", re.I)
 
 

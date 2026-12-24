@@ -96,11 +96,11 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Tarot course (course record) (ASRP memory, private)
-- Banchenko D., brief course on Tarot reading (2018 book) (ASRP memory, private)
-- School text on the 6th systemic channel and a Tarot spread (2020) (ASRP memory, private)
+- Tarot course (course record) (ASRP memory, public)
+- Banchenko D., brief course on Tarot reading (2018 book) (ASRP memory, public)
+- School text on the 6th systemic channel and a Tarot spread (2020) (ASRP memory, public)
 
 ### School and press texts
 

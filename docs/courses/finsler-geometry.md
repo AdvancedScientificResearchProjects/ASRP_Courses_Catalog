@@ -95,10 +95,10 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Finsler geometry (course record) (ASRP memory, private)
-- Kokarev and Pavlov, Geometry and Physics of Two-Dimensional Algebras (ASRP memory, private)
+- Finsler geometry (course record) (ASRP memory, public)
+- Kokarev and Pavlov, Geometry and Physics of Two-Dimensional Algebras (ASRP memory, public)
 
 ## Knowledge corner
 

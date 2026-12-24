@@ -10,6 +10,9 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+### Changed
+- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, knowledge map and repository files.
+
 ## [1.1.2] - 2026-12-21
 
 ### Changed

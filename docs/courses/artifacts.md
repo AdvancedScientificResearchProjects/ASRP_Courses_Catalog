@@ -90,13 +90,13 @@ Public references on the course topic (books, papers, standards, archives). A li
 
 ### ASRP memory concepts
 
-Concepts of the ASRP knowledge base the course is built on. The knowledge base is private: names only, no links.
+Concepts of the ASRP knowledge base the course is built on. The knowledge base is public: [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory); concepts are named here without separate links.
 
-- Artifacts as high-tech devices (course record) (ASRP memory, private)
-- 'Closed market of artifacts', fragment of the 2020 artifacts lectures (ASRP memory, private)
-- School text on crystals and so-called energy centres (2025) (ASRP memory, private)
-- DAAT crystal study (private) (ASRP memory, private)
-- ASRP.art (project) (ASRP memory, private)
+- Artifacts as high-tech devices (course record) (ASRP memory, public)
+- 'Closed market of artifacts', fragment of the 2020 artifacts lectures (ASRP memory, public)
+- School text on crystals and so-called energy centres (2025) (ASRP memory, public)
+- DAAT crystal study (private) (ASRP memory, public)
+- ASRP.art (project) (ASRP memory, public)
 
 ### ASRP research
 
