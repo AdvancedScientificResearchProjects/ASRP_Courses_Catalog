@@ -73,7 +73,7 @@ L = {
              ("map", "Shared concepts", "docs/courses/README", "shared", "Concepts that link courses across groups"),
              ("disclaimer", "How to read the cards", "README", "frames", "Frames, caveats and what a card does not claim"),
              ("structure", "Machine-readable data", "docs/data/catalog.jsonld", "", "Course list as schema.org JSON-LD; source: <code>metadata.yaml</code>"),
-             ("knowledge", "Knowledge corner", "knowledge/", "", "Claims about the courses with their evidence level (knowledge standard 1.2)"),
+             ("knowledge", "Knowledge corner", "knowledge/", "", "Claims about the courses with their evidence level (knowledge standard 1.4)"),
              ("ecosystem", "ASRP ecosystem", "README", "eco", "Other public ASRP repositories"),
              ("agents", "For agents and maintainers", "AGENTS", "", "How the pages are generated and checked · [what goes where](docs/agents/PUBLISHING.md)")],
         col_course="Course", col_group="Group", col_format="Format", col_status="Status", col_frame="Frame",
@@ -206,7 +206,7 @@ L = {
              ("map", "Общие понятия", "docs/courses/README", "shared", "Понятия, которые связывают курсы разных групп"),
              ("disclaimer", "Как читать карточки", "README", "frames", "Рамки, оговорки и чего карточка не утверждает"),
              ("structure", "Машиночитаемые данные", "docs/data/catalog.jsonld", "", "Список курсов в schema.org JSON-LD; источник: <code>metadata.yaml</code>"),
-             ("knowledge", "Уголок знаний", "knowledge/", "", "Утверждения о курсах с уровнем доказательности (стандарт знаний 1.2)"),
+             ("knowledge", "Уголок знаний", "knowledge/", "", "Утверждения о курсах с уровнем доказательности (стандарт знаний 1.4)"),
              ("ecosystem", "Экосистема ASRP", "README", "eco", "Другие публичные репозитории ASRP"),
              ("agents", "Агентам и сопровождающим", "AGENTS", "", "Как страницы генерируются и проверяются · [что куда публиковать](docs/agents/PUBLISHING.ru.md)")],
         col_course="Курс", col_group="Группа", col_format="Формат", col_status="Статус", col_frame="Рамка",
@@ -964,7 +964,11 @@ def changelog(m, lang) -> list[str]:
                 "- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, "
                 "knowledge map and repository files.",
                 "- Lucid dreams: the cocoon and the assembly point are named as Carlos Castaneda's terms, not the school's own. "
-                "Extrasensory perception: no longer called the largest esoteric course.", "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
+                "Extrasensory perception: no longer called the largest esoteric course.",
+                "- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what "
+                "catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a "
+                "closed ground is written as `closed`.",
+                "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
                 "origin are hypotheses, not established facts, and the course does not confirm that any such technology "
@@ -1006,7 +1010,11 @@ def changelog(m, lang) -> list[str]:
             "- Память ASRP названа открытой, со ссылкой на ASRP_All_Memory (раньше была названа закрытой): README, "
             "карточки, карта знаний и служебные файлы.",
             "- «Осознанные сновидения»: кокон и точка сборки названы терминами Карлоса Кастанеды, а не понятиями школы. "
-            "«Экстрасенсорное восприятие» больше не названо самым большим эзотерическим курсом.", "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
+            "«Экстрасенсорное восприятие» больше не названо самым большим эзотерическим курсом.",
+            "- Уголок знаний следует стандарту знаний ASRP 1.4: `knowledge/grounds.yaml` записывает, на что опираются "
+            "утверждения каталога; связи с открытыми целями, в нём и в ссылках на исследования, привязаны к версии, закрытое "
+            "основание обозначено как `closed`.",
+            "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
             "происхождении UAP — гипотезы, а не установленные факты, и курс не подтверждает, что такие технологии "
@@ -1091,7 +1099,7 @@ def contributing(m, lang) -> list[str]:
                 "research course treats the claims it studies as hypotheses, not established facts; body "
                 "and health courses are not medical advice. ASRP research is linked as related reading, never as support.",
                 "5. No prices, student counts, reviews, ratings or internal ids; lessons and course materials are never quoted or linked.",
-                "6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.2 and keeps its evidence level; "
+                "6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.4 and keeps its evidence level; "
                 "a line locator into `data/courses/` must still point at the quoted text after an edit.",
                 "7. Commit messages follow Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
                 "8. Never add secrets or personal data: see [`SECURITY.md`](SECURITY.md).",
@@ -1109,7 +1117,7 @@ def contributing(m, lang) -> list[str]:
             "курс рассматривает разбираемые утверждения как гипотезы, а не установленные факты; курсы о теле "
             "и здоровье — не медицинская рекомендация. Исследования ASRP указываются как связанное чтение, а не как подкрепление.",
             "5. Никаких цен, числа студентов, отзывов, рейтингов и внутренних идентификаторов; уроки и материалы курсов не цитируются и не связываются ссылками.",
-            "6. Утверждение в [`knowledge/`](knowledge/) следует стандарту знаний ASRP 1.2 и сохраняет уровень доказательности; "
+            "6. Утверждение в [`knowledge/`](knowledge/) следует стандарту знаний ASRP 1.4 и сохраняет уровень доказательности; "
             "локатор строки в `data/courses/` после правки должен указывать на цитируемый текст.",
             "7. Сообщения коммитов — в формате Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
             "8. Никогда не добавляйте секреты и персональные данные — см. [`SECURITY.ru.md`](SECURITY.ru.md).",
@@ -1269,7 +1277,7 @@ def agents_md(m) -> str:
         "public tree, what to the closed module, and what nowhere.", "",
         "## Source of truth and generated files", "",
         "- `metadata.yaml` (catalog level) and `data/courses/<slug>.yaml` (one per course) are the only inputs;",
-        "  `knowledge/` (knowledge standard 1.2) adds the claims shown in each card's knowledge corner.",
+        "  `knowledge/` (knowledge standard 1.4) adds the claims shown in each card's knowledge corner.",
         "- Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`, `docs/agents/`,",
         "  `docs/assets/visuals/`, `docs/data/catalog.jsonld`, `llms.txt`, `CITATION.cff`, `CHANGELOG(.ru).md`,",
         "  `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`,",

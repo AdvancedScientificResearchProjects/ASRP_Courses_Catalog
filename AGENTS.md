@@ -17,7 +17,7 @@ public tree, what to the closed module, and what nowhere.
 ## Source of truth and generated files
 
 - `metadata.yaml` (catalog level) and `data/courses/<slug>.yaml` (one per course) are the only inputs;
-  `knowledge/` (knowledge standard 1.2) adds the claims shown in each card's knowledge corner.
+  `knowledge/` (knowledge standard 1.4) adds the claims shown in each card's knowledge corner.
 - Every page and file below is **generated**; never edit it by hand: `README(.ru).md`, `docs/courses/`, `docs/agents/`,
   `docs/assets/visuals/`, `docs/data/catalog.jsonld`, `llms.txt`, `CITATION.cff`, `CHANGELOG(.ru).md`,
   `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`, `AGENTS.md`, `CLAUDE.md`, `NOTICE`, `LICENSE`, `LICENSE-CODE`,
