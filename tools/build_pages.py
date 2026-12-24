@@ -964,7 +964,8 @@ def changelog(m, lang) -> list[str]:
                 "- ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, "
                 "knowledge map and repository files.",
                 "- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what "
-                "catalog statements rest on, links are pinned to a version, and a closed ground is written as `closed`.",
+                "catalog statements rest on, links to public targets in it and to research are pinned to a version, and a "
+                "closed ground is written as `closed`.",
                 "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
@@ -1007,7 +1008,8 @@ def changelog(m, lang) -> list[str]:
             "- Память ASRP названа открытой, со ссылкой на ASRP_All_Memory (раньше была названа закрытой): README, "
             "карточки, карта знаний и служебные файлы.",
             "- Уголок знаний следует стандарту знаний ASRP 1.4: `knowledge/grounds.yaml` записывает, на что опираются "
-            "утверждения каталога, связи привязаны к версии, закрытое основание обозначено как `closed`.",
+            "утверждения каталога; его связи с открытыми целями и связи с исследованиями привязаны к версии, закрытое "
+            "основание обозначено как `closed`.",
             "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
