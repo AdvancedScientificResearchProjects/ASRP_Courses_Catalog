@@ -366,6 +366,44 @@ statements:
   basis: own
   grounds:
   - {rel: relies_on, target: closed, key: g-7bf3d3c892ef}
+- id: s-lucid-dreams-hub-publication-induction
+  at: data/courses/lucid-dreams.yaml
+  field: ['hub_publications[banchenko-lucid-dreaming-induction].title_en', 'hub_publications[banchenko-lucid-dreaming-induction].title_ru']
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'research-hub:s-induction-doi'
+    pin: {commit: 786cffa4e1ad3333423060234d0a23a1e92aa0a6, sha: {en: 'h1:bc9de8d82cfdecc47417edd6f42f4c173f7b27041519edfdbeefa6cac053533e', ru: null}}
+    checked: {by: 'agent:pilot', at: 2026-12-24, verdict: holds}
+    note_en: "The same publication in the registry; its DOI identifies the work."
+- id: s-lucid-dreams-hub-publication-synchronization
+  at: data/courses/lucid-dreams.yaml
+  field: ['hub_publications[banchenko-dream-synchronization].title_en', 'hub_publications[banchenko-dream-synchronization].title_ru']
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'research-hub:s-dreamsync-doi'
+    pin: {commit: 786cffa4e1ad3333423060234d0a23a1e92aa0a6, sha: {en: 'h1:7f048fafe69945e73e3911cb458dfb1bfc90ca234827d7276e5d0678e8e80796', ru: null}}
+    checked: {by: 'agent:pilot', at: 2026-12-24, verdict: holds}
+    note_en: "The same publication in the registry; its DOI identifies the work."
+- id: s-research-hub-role
+  at: metadata.yaml
+  field: ['ecosystem[0].role_en', 'ecosystem[0].role_ru']
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'research-hub:s-hub-definition-registry'
+    pin: {commit: 786cffa4e1ad3333423060234d0a23a1e92aa0a6, sha: {en: 'h1:fa5b111d74d34af903dce8ec3ba82ddc516160e3ae7e1a952a88179f8b28ad95', ru: 'h1:819e5fa07508c483fd1fa95147d0de970989876965158ed70bf86c4857f30358'}}
+    checked: {by: 'agent:pilot', at: 2026-12-24, verdict: holds}
+    note_en: "Covers: registry of ASRP research."
+  - rel: relies_on
+    target: 'research-hub:s-hub-11-publications-6-applications'
+    pin: {commit: 786cffa4e1ad3333423060234d0a23a1e92aa0a6, sha: {en: 'h1:0ec532a2930a3516c8f9e8c5975fb087b7af6a8c8ee91a1a7a68bd6502cd8167', ru: 'h1:65d4a0967a65dc2786bdcde45b4bc84fe3752a5fe24a0af00ceab2515c99f78d'}}
+    checked: {by: 'agent:pilot', at: 2026-12-24, verdict: holds}
+    note_en: "Covers: publications and patent applications."
 edges:
 - id: f-lucid-dreams-teaching
   grounds:
