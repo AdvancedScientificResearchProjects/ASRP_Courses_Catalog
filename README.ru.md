@@ -43,7 +43,7 @@
 | <img src="docs/assets/visuals/icons/map.svg" width="44" height="44" alt=""> | **[Общие понятия](docs/courses/README.ru.md#общие-понятия)**<br>Понятия, которые связывают курсы разных групп |
 | <img src="docs/assets/visuals/icons/disclaimer.svg" width="44" height="44" alt=""> | **[Как читать карточки](#как-читать-карточки)**<br>Рамки, оговорки и чего карточка не утверждает |
 | <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Машиночитаемые данные](docs/data/catalog.jsonld)**<br>Список курсов в schema.org JSON-LD; источник: <code>metadata.yaml</code> |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](knowledge/)**<br>Утверждения о курсах с уровнем доказательности (стандарт знаний 1.2) |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](knowledge/)**<br>Утверждения о курсах с уровнем доказательности (стандарт знаний 1.4) |
 | <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Экосистема ASRP](#экосистема-asrp)**<br>Другие публичные репозитории ASRP |
 | <img src="docs/assets/visuals/icons/agents.svg" width="44" height="44" alt=""> | **[Агентам и сопровождающим](AGENTS.md)**<br>Как страницы генерируются и проверяются · [что куда публиковать](docs/agents/PUBLISHING.ru.md) |
 

@@ -1,0 +1,362 @@
+# Grounds the corner records cannot hold (ADR-0018, knowledge standard 1.4 section 15).
+# Every page of this repository is generated from data files, so statements name a field and no text carries a mark.
+# `closed`: the statement was read from the private course repository; its text is not checked in public.
+standard: asrp-knowledge/1.4
+corner: courses-catalog
+enforce: warn
+marks: []
+statements:
+- id: s-organization-ror
+  at: metadata.yaml
+  field: organization.@id
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/asrp.ror-id'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fcdc886c451ac0b5bbce8cb91ebd655f29667f7bf38584d65362fd6a57c75ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-uap-claims-are-hypotheses
+  at: data/courses/uap-reverse-engineering.yaml
+  field: [caveat_en, caveat_ru]
+  text:
+    en: "Claims about UAP propulsion, materials and origin are hypotheses, not established facts; the course does not confirm that any such technology exists."
+    ru: "Утверждения о движителях, материалах и происхождении UAP — гипотезы, а не установленные факты; курс не подтверждает, что такие технологии существуют."
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/uap-literature-base.nasa-2023-no-et-source'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: "Covers origin only. Propulsion and materials still need a ground."
+- id: s-lucid-dreams-banchenko-effect-not-confirmed
+  at: data/courses/lucid-dreams.yaml
+  field: ['caveat_parts[note].en', 'caveat_parts[note].ru']
+  text:
+    en: "The effect of the occipital-cortex training and the Banchenko algorithm is not confirmed either."
+    ru: "Эффект тренировки затылочной части коры и алгоритма Банченко также не подтверждён."
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/pub-lucid-dreaming-induction.control-group-is-dropouts'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4e0dd515ef1a52ba07c7d69f78fbfadc0ddaf8d8bc10ca83d4ef79583ccfcf5a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own and is not a declared root yet."
+  - rel: relies_on
+    target: 'asrp:fact/pub-lucid-dreaming-induction.no-eeg-self-report'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8b8717f79f1059b9606825d92ec5ccff14bdec5dddc64cec6df6a63d5364959e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own and is not a declared root yet."
+- id: s-microelectronics-repo-scope
+  at: data/courses/microelectronics.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it moves from components and signals to logic gates, latches, timers and simple bus interfaces, and ends with a debugging project."
+    ru: "По черновику репозитория курса (в разработке, может измениться): от компонентов и сигналов — к логическим вентилям, защёлкам, таймерам и простым шинам; в конце — отладочный проект."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-48239321670c}
+- id: s-microelectronics-languages
+  at: data/courses/microelectronics.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-0f0d7a0426d8}
+- id: s-embedded-systems-repo-prerequisites
+  at: data/courses/embedded-systems.yaml
+  field: [audience_en, audience_ru]
+  text:
+    en: "The course repository lists prerequisites: C, data structures, basic computer architecture and electronics, the Linux command line and Git."
+    ru: "Репозиторий курса перечисляет предварительные требования: C, структуры данных, основы архитектуры компьютера и электроники, командная строка Linux и Git."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-0223bfc883b1}
+- id: s-embedded-systems-weeks
+  at: data/courses/embedded-systems.yaml
+  field: format.weeks.value
+  kind: number
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-481f03f34d0d}
+- id: s-embedded-systems-languages
+  at: data/courses/embedded-systems.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-40c46f5e28e7}
+- id: s-rtos-embedded-os-repo-scope
+  at: data/courses/rtos-embedded-os.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it covers the real-time model, task scheduling, synchronisation and priority inversion, memory, interrupts and drivers, and a comparison of RTOS ecosystems with ways to check real-time behaviour."
+    ru: "По черновику репозитория курса (в разработке, может измениться): модель реального времени, планирование задач, синхронизация и инверсия приоритетов, память, прерывания и драйверы, сравнение экосистем RTOS и способы проверить поведение в реальном времени."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-3fde824df93a}
+- id: s-rtos-embedded-os-languages
+  at: data/courses/rtos-embedded-os.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-edeaf73b8379}
+- id: s-communication-protocols-repo-scope
+  at: data/courses/communication-protocols.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it covers thinking in protocol layers, board buses and fieldbuses such as UART, I2C, SPI and CAN, IoT messaging with MQTT and CoAP, robotics and industrial data exchange with DDS and OPC UA, and telemetry with observability."
+    ru: "По черновику репозитория курса (в разработке, может измениться): мышление уровнями протоколов, шины плат и полевые шины (UART, I2C, SPI, CAN), IoT-обмен на MQTT и CoAP, обмен данными в робототехнике и промышленности (DDS, OPC UA), телеметрия и наблюдаемость."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-d55ec1318ec5}
+- id: s-communication-protocols-languages
+  at: data/courses/communication-protocols.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-4d3ed3270f09}
+- id: s-robotics-repo-scope
+  at: data/courses/robotics.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it treats the robot as mechanics, electronics, compute and software and covers kinematics and control, sensors and perception, ROS 2 and simulation, and localisation, mapping, planning and safety."
+    ru: "По черновику репозитория курса (в разработке, может измениться): робот как механика, электроника, вычисления и программы; кинематика и управление; сенсоры и восприятие; ROS 2 и симуляция; локализация, картирование, планирование и безопасность."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-4c4e42d1fe77}
+- id: s-robotics-languages
+  at: data/courses/robotics.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-b302784d286e}
+- id: s-security-ssh-debugging-repo-scope
+  at: data/courses/security-ssh-debugging.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it covers threat models and a lab bench, SSH as an engineering access channel, debugging with GDB and system tools, firmware secrets and updates, and incident handling with postmortems."
+    ru: "По черновику репозитория курса (в разработке, может измениться): модель угроз и учебный стенд, SSH как инженерный канал доступа, отладка с GDB и системными инструментами, секреты прошивки и обновления, разбор инцидентов и постмортемы."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-6d76ca9365c7}
+- id: s-security-ssh-debugging-languages
+  at: data/courses/security-ssh-debugging.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-243bdc0cdec7}
+- id: s-ai-agents-repo-adds
+  at: data/courses/ai-agents.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "The course repository draft (in development, may change) adds tool calling, memory and retrieval, evaluation and production operation."
+    ru: "Черновик репозитория курса (в разработке, может измениться) добавляет вызов инструментов, память и поиск, оценку и эксплуатацию в продакшене."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-01538326b620}
+- id: s-ai-agents-languages
+  at: data/courses/ai-agents.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-f528a8722442}
+- id: s-finsler-geometry-repo-scope
+  at: data/courses/finsler-geometry.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it covers Minkowski norms and Finsler metrics, geodesics and sprays, connections and curvature, Randers metrics and Zermelo navigation, and how to read and compute with research papers."
+    ru: "По черновику репозитория курса (в разработке, может измениться): нормы Минковского и финслеровы метрики, геодезические и спреи, связности и кривизна, метрики Рандерса и навигация Цермело, чтение статей и вычисления."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-74dd7657e167}
+- id: s-finsler-geometry-languages
+  at: data/courses/finsler-geometry.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-08f70c1d6d84}
+- id: s-breathing-practices-repo-safety-file
+  at: data/courses/breathing-practices.yaml
+  field: ['caveat_parts[programme].en', 'caveat_parts[programme].ru']
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-8b8214e250fe}
+- id: s-breathing-practices-languages
+  at: data/courses/breathing-practices.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-a1c8c19ed66e}
+- id: s-body-building-repo-scope
+  at: data/courses/body-building.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Per the course repository draft (in development, may change), it also treats safety and self-assessment, muscle activation and hypertrophy, volume, intensity and recovery, and an individual plan."
+    ru: "По черновику репозитория курса (в разработке, может измениться) в нём также разобраны безопасность и самооценка, активация мышц и гипертрофия, объём, интенсивность и восстановление и индивидуальный план."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-a1cec203bbef}
+- id: s-body-building-languages
+  at: data/courses/body-building.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-416f4170c326}
+- id: s-lucid-dreams-repo-scope
+  at: data/courses/lucid-dreams.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and notes on integrating the practice with attention to safety."
+    ru: "Репозиторий курса работает с фазой быстрого сна, дневником снов, проверками реальности, техниками MILD и WBTB и заметками о бережной интеграции практики с учётом безопасности."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-b38671c52207}
+- id: s-lucid-dreams-languages
+  at: data/courses/lucid-dreams.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-ce38b368047e}
+- id: s-tarot-repo-scope
+  at: data/courses/tarot.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "The course repository treats the deck through history, semiotics, archetypes as models, hermeneutics and a practice journal."
+    ru: "Репозиторий курса рассматривает колоду через историю, семиотику, архетипы как модели, герменевтику и дневник практики."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-a4c48cf6224a}
+- id: s-tarot-languages
+  at: data/courses/tarot.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-45ddf67df263}
+- id: s-extrasensory-repo-research-catalogue
+  at: data/courses/extrasensory.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "It is the school's teaching and author's model; the course repository pairs it with a catalogue of published research on psi claims, with positive, null and critical results (mainstream science does not regard extrasensory perception as established), and a safety file for altered-state practice."
+    ru: "Это учение и авторская модель школы; репозиторий курса дополняет её каталогом опубликованных исследований о пси-явлениях с положительными, нулевыми и критическими результатами (основная наука не считает экстрасенсорное восприятие установленным) и правилами безопасности для практик изменённых состояний."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-c4c77163ac4d}
+- id: s-extrasensory-languages
+  at: data/courses/extrasensory.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-5b93cc2d717d}
+- id: s-artifacts-languages
+  at: data/courses/artifacts.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-229576a7f3d0}
+- id: s-uap-reverse-engineering-repo-path
+  at: data/courses/uap-reverse-engineering.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "It first separates ordinary aerial objects from anomalous candidates, then works through sensor forensics, flight dynamics, a reverse-engineering method, materials analysis, patents and a final source-graded research dossier."
+    ru: "Сначала он отделяет обычные воздушные объекты от аномальных кандидатов, затем разбирает форензику сенсорных данных, динамику полёта, методологию реверс-инжиниринга, анализ материалов, патенты и итоговое исследовательское досье с оценкой источников."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-b9682cacc795}
+- id: s-uap-reverse-engineering-repo-claims-tested
+  at: data/courses/uap-reverse-engineering.yaml
+  field: [summary_en, summary_ru]
+  text:
+    en: "Propulsion and material claims are treated as claims to be tested, often with null-result experiments."
+    ru: "Утверждения о движителях и материалах рассматриваются как утверждения, которые нужно проверить, часто через эксперименты с нулевым результатом."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-ce5dc23638a2}
+- id: s-uap-reverse-engineering-repo-no-audience
+  at: data/courses/uap-reverse-engineering.yaml
+  field: [audience_en, audience_ru]
+  text:
+    en: "The course repository does not state an audience."
+    ru: "Репозиторий курса не указывает аудиторию."
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-bcb73b8628bb}
+- id: s-uap-reverse-engineering-lessons
+  at: data/courses/uap-reverse-engineering.yaml
+  field: format.lessons.value
+  kind: number
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-94ab667a2ced}
+- id: s-uap-reverse-engineering-modules
+  at: data/courses/uap-reverse-engineering.yaml
+  field: format.modules.value
+  kind: number
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-58504f3875b8}
+- id: s-uap-reverse-engineering-weeks
+  at: data/courses/uap-reverse-engineering.yaml
+  field: format.weeks.value
+  kind: number
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-a37000b820e3}
+- id: s-uap-reverse-engineering-languages
+  at: data/courses/uap-reverse-engineering.yaml
+  field: format.languages.value
+  kind: claim
+  basis: grounded
+  grounds:
+  - {rel: relies_on, target: closed, key: g-7bf3d3c892ef}
+edges:
+- id: f-lucid-dreams-teaching
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/art-of-dreaming-first-gates-2020.assembly-point-castaneda'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d8456ea8587cc68c25d6fe08a305fd750aae7ff19bfec1d5ccfd62c86042e79b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: "Limits \"the school's concepts\": the lectures take both terms from Castaneda."
+- id: d-artifacts
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/artifacts.gaia-argument'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "The card lists the school text that holds this refuted point. The second reader found no reliance on it; kept as a finding."
+  - rel: cites
+    target: 'asrp:fact/crystals-chakras-article-2025.lai-2012-checked-against-primary'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "The card lists the school text that holds this refuted point. The second reader found no reliance on it; kept as a finding."
+retired: []

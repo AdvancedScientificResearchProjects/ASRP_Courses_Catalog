@@ -43,7 +43,7 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 | <img src="docs/assets/visuals/icons/map.svg" width="44" height="44" alt=""> | **[Shared concepts](docs/courses/README.md#shared-concepts)**<br>Concepts that link courses across groups |
 | <img src="docs/assets/visuals/icons/disclaimer.svg" width="44" height="44" alt=""> | **[How to read the cards](#how-to-read-the-cards)**<br>Frames, caveats and what a card does not claim |
 | <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Machine-readable data](docs/data/catalog.jsonld)**<br>Course list as schema.org JSON-LD; source: <code>metadata.yaml</code> |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](knowledge/)**<br>Claims about the courses with their evidence level (knowledge standard 1.2) |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](knowledge/)**<br>Claims about the courses with their evidence level (knowledge standard 1.4) |
 | <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)**<br>Other public ASRP repositories |
 | <img src="docs/assets/visuals/icons/agents.svg" width="44" height="44" alt=""> | **[For agents and maintainers](AGENTS.md)**<br>How the pages are generated and checked · [what goes where](docs/agents/PUBLISHING.md) |
 
