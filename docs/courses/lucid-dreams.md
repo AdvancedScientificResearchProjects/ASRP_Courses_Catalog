@@ -34,7 +34,7 @@ At a glance: Lucid Dreams.
 
 ## What it is and who it is for
 
-A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the school's concepts of the cocoon and the assembly point, modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and notes on integrating the practice with attention to safety.
+A course on lucid dreaming that combines the school's own dream teaching with sleep-science topics. The site program covers what dreams are, the cocoon and the assembly point (terms taken from Carlos Castaneda), modes of consciousness and altered states, and a dream-induction approach of the school. The course repository works with REM sleep, a dream diary, reality testing, induction techniques such as MILD and WBTB, and notes on integrating the practice with attention to safety.
 
 **For whom:** The school does not state an audience. Not for people with sleep disorders, nightmares or mental-health conditions without a doctor's advice.
 
@@ -145,7 +145,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Claim | Evidence level | Record |
 |---|---|---|
-| The course teaches the school's concepts of the cocoon and the assembly point. This is a school teaching, not a research result. | E0: claimed only | stated |
+| The course teaches the ideas of the cocoon and the assembly point, terms taken from Carlos Castaneda. This is a school teaching, not a research result. | E0: claimed only | stated |
 | The course repository marks the course status as draft. | E1: a document exists, data not shown | stated |
 | The course repository describes the course as covering lucid dreams, REM sleep, the dream diary, reality testing, neurotraining and safety-aware integration of the practice. | E1: a document exists, data not shown | stated |
 | The course page shows 56 lessons in 10 modules. | E1: a document exists, data not shown | stated |
