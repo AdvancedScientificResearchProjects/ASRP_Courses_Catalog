@@ -145,7 +145,7 @@ Claims about this course recorded in the catalog's knowledge corner ([`knowledge
 
 | Claim | Evidence level | Record |
 |---|---|---|
-| The course teaches the cocoon and the assembly point, terms taken from Carlos Castaneda. This is a school teaching, not a research result. | E0: claimed only | stated |
+| The course teaches the ideas of the cocoon and the assembly point, terms taken from Carlos Castaneda. This is a school teaching, not a research result. | E0: claimed only | stated |
 | The course repository marks the course status as draft. | E1: a document exists, data not shown | stated |
 | The course repository describes the course as covering lucid dreams, REM sleep, the dream diary, reality testing, neurotraining and safety-aware integration of the practice. | E1: a document exists, data not shown | stated |
 | The course page shows 56 lessons in 10 modules. | E1: a document exists, data not shown | stated |
