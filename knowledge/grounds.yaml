@@ -14,7 +14,7 @@ statements:
   grounds:
   - rel: relies_on
     target: 'asrp:fact/asrp.ror-id'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fcdc886c451ac0b5bbce8cb91ebd655f29667f7bf38584d65362fd6a57c75ca', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:3fcdc886c451ac0b5bbce8cb91ebd655f29667f7bf38584d65362fd6a57c75ca', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-uap-claims-are-hypotheses
   at: data/courses/uap-reverse-engineering.yaml
@@ -27,7 +27,7 @@ statements:
   grounds:
   - rel: relies_on
     target: 'asrp:fact/uap-literature-base.nasa-2023-no-et-source'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: "Covers origin only. Propulsion and materials still need a ground."
 - id: s-lucid-dreams-banchenko-effect-not-confirmed
@@ -39,16 +39,16 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: cites
+  - rel: relies_on
     target: 'asrp:fact/pub-lucid-dreaming-induction.control-group-is-dropouts'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4e0dd515ef1a52ba07c7d69f78fbfadc0ddaf8d8bc10ca83d4ef79583ccfcf5a', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:4e0dd515ef1a52ba07c7d69f78fbfadc0ddaf8d8bc10ca83d4ef79583ccfcf5a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own; it can become relies_on once memory declares the paper as a root."
-  - rel: cites
+    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own, declared as a root in memory."
+  - rel: relies_on
     target: 'asrp:fact/pub-lucid-dreaming-induction.no-eeg-self-report'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8b8717f79f1059b9606825d92ec5ccff14bdec5dddc64cec6df6a63d5364959e', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:8b8717f79f1059b9606825d92ec5ccff14bdec5dddc64cec6df6a63d5364959e', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own; it can become relies_on once memory declares the paper as a root."
+    note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own, declared as a root in memory."
 - id: s-microelectronics-repo-scope
   at: data/courses/microelectronics.yaml
   field: [summary_en, summary_ru]
@@ -371,19 +371,19 @@ edges:
   grounds:
   - rel: qualifies
     target: 'asrp:fact/art-of-dreaming-first-gates-2020.assembly-point-castaneda'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d8456ea8587cc68c25d6fe08a305fd750aae7ff19bfec1d5ccfd62c86042e79b', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:d8456ea8587cc68c25d6fe08a305fd750aae7ff19bfec1d5ccfd62c86042e79b', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: "Limits \"the school's concepts\": the lectures take both terms from Castaneda."
 - id: d-artifacts
   grounds:
   - rel: cites
     target: 'asrp:fact/artifacts.gaia-argument'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5', ru: null}}
     checked: {by: 'agent:grounds-school', at: 2026-12-24, verdict: proposed}
     note_en: "The card lists the school text that holds this refuted point. The second reader found no reliance on it; the card does not repeat the point. Kept as a finding."
   - rel: cites
     target: 'asrp:fact/crystals-chakras-article-2025.lai-2012-checked-against-primary'
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3', ru: null}}
+    pin: {commit: a21cd431a53f27cead62553c2c298e3d79be16ed, sha: {en: 'h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3', ru: null}}
     checked: {by: 'agent:grounds-school', at: 2026-12-24, verdict: proposed}
     note_en: "The card lists the school text that holds this refuted point. The second reader found no reliance on it; the card does not repeat the point. Kept as a finding."
 retired: []
