@@ -95,7 +95,7 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 - Artifacts as high-tech devices (course record) (ASRP memory, public)
 - 'Closed market of artifacts', fragment of the 2020 artifacts lectures (ASRP memory, public)
 - School text on crystals and so-called energy centres (2025) (ASRP memory, public)
-- DAAT crystal study (private) (ASRP memory, public)
+- DAAT crystal study, itself not yet published (ASRP memory, public)
 - ASRP.art (project) (ASRP memory, public)
 
 ### ASRP research
