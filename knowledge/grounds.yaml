@@ -30,6 +30,7 @@ statements:
     pin: {commit: dc88ab98ec437469283f20f67afde03e2d853800, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: "Covers origin only. Propulsion and materials still need a ground."
+    note_ru: "Покрывает только происхождение. Для движителей и материалов основания ещё нет."
 - id: s-lucid-dreams-banchenko-effect-not-confirmed
   at: data/courses/lucid-dreams.yaml
   field: ['caveat_parts[note].en', 'caveat_parts[note].ru']
@@ -44,11 +45,13 @@ statements:
     pin: {commit: dc88ab98ec437469283f20f67afde03e2d853800, sha: {en: 'h1:4e0dd515ef1a52ba07c7d69f78fbfadc0ddaf8d8bc10ca83d4ef79583ccfcf5a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own, declared as a root in memory."
+    note_ru: "Покрывает только алгоритм Банченко, не тренировку затылочной части коры. Статья — собственная работа ASRP, в памяти объявлена корнем."
   - rel: relies_on
     target: 'asrp:fact/pub-lucid-dreaming-induction.no-eeg-self-report'
     pin: {commit: dc88ab98ec437469283f20f67afde03e2d853800, sha: {en: 'h1:8b8717f79f1059b9606825d92ec5ccff14bdec5dddc64cec6df6a63d5364959e', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: "Covers the Banchenko algorithm only, not the occipital-cortex training. The paper is ASRP's own, declared as a root in memory."
+    note_ru: "Покрывает только алгоритм Банченко, не тренировку затылочной части коры. Статья — собственная работа ASRP, в памяти объявлена корнем."
 - id: s-microelectronics-repo-scope
   at: data/courses/microelectronics.yaml
   field: [summary_en, summary_ru]
@@ -338,27 +341,6 @@ statements:
   basis: own
   grounds:
   - {rel: relies_on, target: closed, key: g-bcb73b8628bb}
-- id: s-uap-reverse-engineering-lessons
-  at: data/courses/uap-reverse-engineering.yaml
-  field: format.lessons.value
-  kind: number
-  basis: own
-  grounds:
-  - {rel: relies_on, target: closed, key: g-94ab667a2ced}
-- id: s-uap-reverse-engineering-modules
-  at: data/courses/uap-reverse-engineering.yaml
-  field: format.modules.value
-  kind: number
-  basis: own
-  grounds:
-  - {rel: relies_on, target: closed, key: g-58504f3875b8}
-- id: s-uap-reverse-engineering-weeks
-  at: data/courses/uap-reverse-engineering.yaml
-  field: format.weeks.value
-  kind: number
-  basis: own
-  grounds:
-  - {rel: relies_on, target: closed, key: g-a37000b820e3}
 - id: s-uap-reverse-engineering-languages
   at: data/courses/uap-reverse-engineering.yaml
   field: format.languages.value
