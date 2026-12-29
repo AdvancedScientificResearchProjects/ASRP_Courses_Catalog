@@ -13,6 +13,7 @@
 > The heading is a translation of the Russian title on the school website.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/osnovy-finslerovoy-geometrii-i-ee-prilozheniya-v-fizike)**<br>
+**Price:** 1,480 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
 **Course type:** Multi-module programme (3 modules; lessons not listed yet)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-finsler-geometry-mobile.en.svg"><img src="../assets/visuals/glance-finsler-geometry.en.svg" width="100%" alt="At a glance: Finsler Geometry and Physics — group, status, frame, size and languages"></picture>

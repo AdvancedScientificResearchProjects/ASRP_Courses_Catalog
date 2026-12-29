@@ -48,7 +48,8 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_All_Memory, ASRP_Pa
 | Unreleased or in-development course material beyond what the school website publishes | closed module |
 | Course repositories (submodules) and the data-generation tool | closed module |
 | Student data: names, contacts, progress, payments | nowhere |
-| Course costs and sales figures: not published; cards link to the school website instead | nowhere |
+| Course price: exactly the public price on the school website, with its date and a link to the course page | public |
+| Sales figures; discounts, instalment terms, promo codes and old prices | nowhere |
 
 ## Rules
 

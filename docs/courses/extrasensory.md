@@ -15,6 +15,7 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
+**Price:** 3,420 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
 **Course type:** Multi-module programme (9 modules, 40 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>

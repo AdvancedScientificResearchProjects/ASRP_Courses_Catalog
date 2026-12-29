@@ -1,4 +1,5 @@
-"""Content and determinism rules of the generated catalog (BRIEF: hard content rules, owner decisions 2026-12-19)."""
+"""Content and determinism rules of the generated catalog (BRIEF: hard content rules, owner decisions 2026-12-19;
+the price rule was changed by the owner on 2026-12-29: public website prices are shown)."""
 from __future__ import annotations
 
 import json
@@ -19,7 +20,11 @@ BANNED = ["proven", "peer-reviewed", "approved", "validated", "clinically", "mit
           "доказано", "рецензир", "одобрено", "гарантир"]
 # English words as whole words; Russian entries are stems (any ending)
 BANNED_RE = re.compile(r"\b(" + "|".join(re.escape(w) + (r"\w*" if re.match(r"[а-я]", w) else r"\b") for w in BANNED) + ")", re.I)
-PRICE = re.compile(r"[$€₽£₸¥]|\b(USD|EUR|RUB|KZT|UAH)\b|\b\d[\d\s,.]*\s*(руб|тенге|грн)|\bprice\b|\bцен[аы]\b", re.I)
+# money anywhere: a currency sign, code or word (prices are allowed only where a course price is rendered)
+MONEY = re.compile(r"[$€₽£₸¥]|\b(USD|EUR|RUB|KZT|UAH)\b|доллар\w*|\bdollars?\b|\b\d[\d\s,.]*\s*(руб|тенге|грн)", re.I)
+PRICE_EN = re.compile(r"(?<![\d,.])(\d{1,3}(?:,\d{3})*) USD(?!\w)")
+PRICE_RU = re.compile(r"(?<![\d\u00a0])(\d{1,3}(?:\u00a0\d{3})*)\u00a0доллар(?:а|ов)?\u00a0США(?!\w)")
+PRICE_EXTRAS = re.compile(r"\bdiscount|\binstal?lment|\bpromo|\bold price|скидк|рассрочк|промокод|стар\w+ цен", re.I)
 STUDENTS = re.compile(r"\b\d[\d\s,.]*\s*(students?|learners?|enrolled|participants?|студент\w*|учени\w*|слушател\w*|участник\w*)", re.I)
 
 
@@ -83,17 +88,162 @@ def test_banned_word_check_sees_titles(fixture_root):
     assert not BANNED_RE.search(strip_titles(card, titles(fixture_root)))
 
 
-def test_no_prices_or_currency(built_root):
-    bad = []
+# ------------------------------------------------------------------ prices (owner decision 2026-12-29)
+def raw_prices(root: Path) -> dict:
+    """{slug: price record or None}, read straight from the course files, not through the generator's reader."""
+    import yaml
+    out = {}
+    for p in sorted((root / "data" / "courses").glob("*.yaml")):
+        out[p.stem] = yaml.safe_load(p.read_text(encoding="utf-8")).get("price")
+    return out
+
+
+def shown(text: str, lang: str) -> list[int]:
+    """Every amount rendered as a course price in the text."""
+    return [int(re.sub(r"\D", "", x)) for x in (PRICE_RU if lang == "ru" else PRICE_EN).findall(text)]
+
+
+def course_line(text: str, slug: str) -> str:
+    """The list entry of a course (README and course index: "- **[", llms.txt: "- [")."""
+    entry = re.compile(rf"- (\*\*)?\[[^\]]*\]\((\S*/)?{re.escape(slug)}(\.ru)?\.md\)(\*\* — |: )")
+    lines = [ln for ln in text.splitlines() if entry.match(ln)]
+    assert len(lines) == 1, (slug, lines)
+    return lines[0]
+
+
+def price_places(root: Path):
+    """(file, lang, slug, line): every line on which a course price may stand."""
+    for slug in raw_prices(root):
+        for lang in ("en", "ru"):
+            card = root / build_pages.md(f"docs/courses/{slug}", lang)
+            label = "**Цена:** " if lang == "ru" else "**Price:** "
+            lines = [ln for ln in card.read_text(encoding="utf-8").splitlines() if ln.startswith(label)]
+            assert len(lines) == 1, (card.name, lines)
+            yield card, lang, slug, lines[0]
+            for stem in ("README", "docs/courses/README"):
+                p = root / build_pages.md(stem, lang)
+                yield p, lang, slug, course_line(p.read_text(encoding="utf-8"), slug)
+        yield root / "llms.txt", "en", slug, course_line((root / "llms.txt").read_text(encoding="utf-8"), slug)
+
+
+def test_price_records_are_complete(built_root):
+    m = catalog.load(built_root)
+    assert not [w for w in m["warnings"] if "price" in w]
+    raw = raw_prices(built_root)
+    assert any(raw.values()), "no course with a price: the price rules are not exercised"
+    for slug, p in raw.items():
+        c = m["by_slug"][slug]
+        if p is None:
+            assert c["price"] is None
+            continue
+        assert set(p) == {"amount", "currency", "price_as_of", "source"}, slug
+        assert c["status"] == "on-sale" and p["source"] in (c["url_en"], c["url_ru"]), slug
+        assert c["price"] == {"amount": p["amount"], "currency": p["currency"], "as_of": p["price_as_of"], "source": p["source"]}
+
+
+def test_incomplete_price_is_dropped_with_a_warning():
+    url = "https://arcanum12th.education/en/courses/x"
+    good = {"amount": 1000, "currency": "USD", "price_as_of": "2026-12-29", "source": url}
+    W: list = []
+    assert catalog._price({"price": good}, "x", "on-sale", (url, None), W) and not W
+    bad = [{**good, "amount": "1,000"}, {**good, "amount": 0}, {**good, "amount": True}, {**good, "currency": "EUR"},
+           {**good, "price_as_of": None}, {**good, "source": None}, {**good, "source": "https://example.org"}, 1000]
+    for i, p in enumerate(bad, 1):
+        assert catalog._price({"price": p}, "x", "on-sale", (url, None), W) is None, p
+        assert len(W) == i, p
+    assert catalog._price({"price": good}, "x", "in-development", (None, None), W) is None and len(W) == len(bad) + 1
+
+
+def test_every_shown_price_equals_the_data(built_root):
+    raw = raw_prices(built_root)
+    status = {c["slug"]: c["status"] for c in catalog.load(built_root)["courses"]}
+    for p, lang, slug, line in price_places(built_root):
+        rec = raw[slug]
+        assert shown(line, lang) == ([rec["amount"]] if rec else []), (p.name, slug, line)
+        if rec is None and status[slug] == "on-sale":
+            assert ("см. сайт школы" if lang == "ru" else "see the school website") in line, (p.name, slug, line)
+
+
+def test_prices_carry_their_date_once_per_page(built_root):
+    raw = raw_prices(built_root)
+    note = {"en": "the website is authoritative", "ru": "верна цена на сайте"}
+    for lang in ("en", "ru"):
+        for slug, rec in raw.items():
+            text = (built_root / build_pages.md(f"docs/courses/{slug}", lang)).read_text(encoding="utf-8")
+            assert text.count(note[lang]) == (1 if rec else 0), (slug, lang)
+            if rec:
+                line = next(ln for ln in text.splitlines() if note[lang] in ln)
+                assert rec["price_as_of"] in line and shown(line, lang) == [rec["amount"]], (slug, line)
+        pages = [build_pages.md("README", lang), build_pages.md("docs/courses/README", lang)] + (["llms.txt"] if lang == "en" else [])
+        for page in pages:
+            lines = [ln for ln in (built_root / page).read_text(encoding="utf-8").splitlines() if note[lang] in ln]
+            assert len(lines) == 1, (page, lines)
+            assert all(r["price_as_of"] in lines[0] for r in raw.values() if r), (page, lines)
+
+
+def test_money_only_where_a_course_price_is_rendered(built_root):
+    allowed: dict = {}
+    for p, lang, _, line in price_places(built_root):
+        allowed.setdefault(p, {})[line] = lang
+    ts, bad = titles(built_root), []
     for p in outputs(built_root):
         if p.name in ("LICENSE", "LICENSE-CODE", "NOTICE"):
             continue
-        text = strip_titles(p.read_text(encoding="utf-8"), titles(built_root))
-        for mm in PRICE.finditer(text):
-            if p.name in ("AGENTS.md", "SECURITY.md", "SECURITY.ru.md", "llms.txt") and mm.group(0).lower().startswith(("price", "цен")):
-                continue  # the rule "no prices" itself
-            bad.append(f"{p.relative_to(built_root)}: {mm.group(0)!r}")
+        text = p.read_text(encoding="utf-8")
+        if p.name == "catalog.jsonld":      # offers are compared with the data in their own test
+            data = json.loads(text)
+            for n in data["@graph"]:
+                for e in n.get("itemListElement", []):
+                    e["item"].pop("offers", None)
+            text = json.dumps(data, ensure_ascii=False)
+        rest = []
+        for ln in text.splitlines():
+            if ln in allowed.get(p, {}):    # one price at most, and nothing else about money on the line
+                ln = (PRICE_RU if allowed[p][ln] == "ru" else PRICE_EN).sub(" ", ln, count=1)
+            rest.append(ln)
+        bad += [f"{p.relative_to(built_root)}: {mm.group(0)!r}" for mm in MONEY.finditer(strip_titles("\n".join(rest), ts))]
     assert not bad, "\n".join(bad)
+
+
+def test_no_discounts_or_old_prices_on_course_pages(built_root):
+    pages = [p for p in outputs(built_root) if p.parent.name == "courses" or p.suffix == ".svg"
+             or p.name in ("README.md", "README.ru.md", "llms.txt", "catalog.jsonld")]
+    assert pages
+    for p in pages:
+        assert not PRICE_EXTRAS.search(strip_titles(p.read_text(encoding="utf-8"), titles(built_root))), p
+
+
+def test_english_and_russian_pages_show_the_same_prices(built_root):
+    stems = ["README", "docs/courses/README"] + [f"docs/courses/{s}" for s in raw_prices(built_root)]
+    total = 0
+    for stem in stems:
+        en, ru = (shown((built_root / build_pages.md(stem, lang)).read_text(encoding="utf-8"), lang) for lang in ("en", "ru"))
+        assert en == ru, stem
+        total += len(en)
+    assert total == 3 * sum(1 for p in raw_prices(built_root).values() if p)      # README, index, own card
+
+
+def test_russian_price_wording():
+    def ru(n):
+        return build_pages.price_text({"price": {"amount": n, "currency": "USD"}}, "ru").replace("\u00a0", " ")
+    assert [ru(n) for n in (3740, 3374, 3001, 990, 12011)] == [
+        "3 740 долларов США", "3 374 доллара США", "3 001 доллар США", "990 долларов США", "12 011 долларов США"]
+
+
+def test_jsonld_offers_match_the_data(built_root):
+    raw = raw_prices(built_root)
+    graph = json.loads((built_root / "docs/data/catalog.jsonld").read_text(encoding="utf-8"))["@graph"]
+    courses = [e["item"] for n in graph if n.get("@type") == "ItemList" for e in n["itemListElement"]]
+    assert {c["identifier"] for c in courses} == set(raw)
+    for c in courses:
+        rec = raw[c["identifier"]]
+        if rec is None:
+            assert "offers" not in c, c["identifier"]
+            continue
+        o = c["offers"]
+        assert set(o) == {"@type", "price", "priceCurrency", "url", "description"}, c["identifier"]
+        assert (o["@type"], o["price"], o["priceCurrency"], o["url"]) == ("Offer", rec["amount"], rec["currency"], rec["source"])
+        assert rec["price_as_of"] in o["description"]
 
 
 def test_no_student_counts(built_root):
@@ -146,7 +296,6 @@ def test_jsonld_parses_and_names_the_organisation(built_root):
     for c in courses:
         assert c["@type"] == "Course"
         assert c["provider"]["@id"] == ROR
-        assert "offers" not in c and "price" not in json.dumps(c).lower()
 
 
 def test_citation_version_from_metadata(built_root):
@@ -399,6 +548,8 @@ def test_jsonld_school_brand_and_provider_roles(built_root):
         assert c["provider"]["@id"] == ROR, c["identifier"]          # the legal provider stays ASRP LLC
         assert c["publisher"] == {"@id": school["@id"]}, c["identifier"]
         assert "brand" not in c                                      # not a schema.org Course property
+    for c in courses:        # an offer stands only on a course; test_jsonld_offers_match_the_data checks its content
+        c.pop("offers", None)
     text = json.dumps(g)
     for wrong in ('"offers"', '"price"', '"priceCurrency"', '"Offer"'):
         assert wrong not in text

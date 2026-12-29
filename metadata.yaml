@@ -1,6 +1,12 @@
 # metadata.yaml — ASRP_Courses_Catalog
 # Machine-readable source of truth for the catalog level; one file per course in data/courses/.
 # catalog.visibility = real GitHub visibility of this repository (the owner flips it; the file follows).
+# data/courses/<slug>.yaml, field `price` (optional; owner decision 2026-12-29: course prices are public):
+#   amount       whole number, the current public price on the school website (no old price, discount or instalment)
+#   currency     USD
+#   price_as_of  ISO date on which the price was read on the website
+#   source       the course's page on the school website (site.url_en or site.url_ru)
+# A course on sale without `price` is shown as "see the school website"; a course not on sale has no price.
 schema: asrp.courses_catalog/1
 catalog:
   name: ASRP_Courses_Catalog

@@ -13,6 +13,7 @@
 > Заголовок — название курса так, как его публикует сайт школы.
 
 **Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/programming-of-embedded-systems)**<br>
+**Цена:** 3 000 долларов США (цена на сайте школы на 2026-12-29; если на сайте другая цена, верна цена на сайте)<br>
 **Тип курса:** Многомодульная программа (15 модулей, 52 урока)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.ru.svg"><img src="../assets/visuals/glance-embedded-systems.ru.svg" width="100%" alt="Коротко: Программирование встроенных систем — группа, статус, рамка, объём и языки"></picture>

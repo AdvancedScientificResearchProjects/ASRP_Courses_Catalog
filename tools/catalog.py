@@ -21,6 +21,7 @@ ORG_GH = "https://github.com/AdvancedScientificResearchProjects"
 ROR = "https://ror.org/03v7hjb52"
 FORMAT_KEYS = ("lessons", "modules", "weeks", "languages", "level", "certificate")
 STATUSES = ("on-sale", "in-development")
+CURRENCIES = ("USD",)          # currencies a course price may be given in (the school website's price)
 FRAMES = ("esoteric", "health", "research", "technical")
 # Warnings of a body / health course, kept apart (external review P1d): what the course itself contains (school
 # programme, course materials), the catalog's own medical disclaimer, and general precautions that come from the
@@ -261,6 +262,27 @@ def format_kind(c: dict) -> str:
     return "unknown"
 
 
+def _price(raw: dict, slug: str, status: str, urls: tuple, W: list) -> dict | None:
+    """The public price on the school website: {amount, currency, as_of, source}, or None (owner decision 2026-12-29).
+
+    A price without its date or its source page is not shown: it is dropped with a warning, never guessed."""
+    x = raw.get("price")
+    if x is None:
+        return None
+    if status != "on-sale":
+        W.append(f"{slug}: price given for a course that is not on sale; dropped")
+        return None
+    x = x if isinstance(x, dict) else {"amount": x}
+    amount, as_of = x.get("amount"), str(x.get("price_as_of") or "")
+    ok = (type(amount) is int and amount > 0 and x.get("currency") in CURRENCIES
+          and re.fullmatch(r"\d{4}-\d{2}-\d{2}", as_of) and x.get("source") and x["source"] in urls)
+    if not ok:
+        W.append(f"{slug}: price {x!r} needs a whole amount, a currency among {CURRENCIES}, price_as_of (ISO date) and "
+                 "source (the course's page on the school website); dropped")
+        return None
+    return {"amount": amount, "currency": x["currency"], "as_of": as_of, "source": x["source"]}
+
+
 def _strip_title(name: str) -> str:
     """Owner decision 3: author names as on the site, without the honorific 'Lord'."""
     return re.sub(r"^(Lord|Лорд)\s+", "", str(name).strip())
@@ -378,7 +400,7 @@ def course(raw: dict, slug: str, W: list) -> dict:
     authors = [_strip_title(a if isinstance(a, str) else (a or {}).get("name", "")) for a in _list(raw.get("authors"))]
     return {
         "slug": s, "status": status, "group": str(raw.get("group") or "other"), "frames": frames,
-        "url_en": url_en, "url_ru": url_ru,
+        "url_en": url_en, "url_ru": url_ru, "price": _price(raw, s, status, (url_en, url_ru), W),
         "title_en": flat(t_en), "title_ru": flat(t_ru),
         "short_en": flat(_g(raw, "short_en", default="")), "short_ru": flat(_g(raw, "short_ru", default="")),
         "caveat_en": _caveat(raw, "en", status), "caveat_ru": _caveat(raw, "ru", status),

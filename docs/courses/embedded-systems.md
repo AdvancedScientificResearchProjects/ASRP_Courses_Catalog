@@ -13,6 +13,7 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/programming-of-embedded-systems)**<br>
+**Price:** 3,000 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
 **Course type:** Multi-module programme (15 modules, 52 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-embedded-systems-mobile.en.svg"><img src="../assets/visuals/glance-embedded-systems.en.svg" width="100%" alt="At a glance: Programming of Embedded Systems — group, status, frame, size and languages"></picture>

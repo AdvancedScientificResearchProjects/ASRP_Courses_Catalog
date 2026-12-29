@@ -13,6 +13,7 @@
 > Курса пока нет на сайте школы; заголовок — его рабочее название из репозитория курса.
 
 **Статус (на 2026-12-21):** **В разработке, не продаётся.**<br>
+**Цена:** не опубликована<br>
 **Тип курса:** В разработке; формат не объявлен
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.ru.svg" width="100%" alt="Коротко: Реверс-инжиниринг UAP — группа, статус, рамка, объём и языки"></picture>

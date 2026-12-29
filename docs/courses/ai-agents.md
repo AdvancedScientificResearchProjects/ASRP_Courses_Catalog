@@ -12,6 +12,7 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/ai-agents-from-theory-to-living-systems)**<br>
+**Price:** 3,374 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
 **Course type:** Multi-module programme (7 modules, 26 lessons)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.en.svg"><img src="../assets/visuals/glance-ai-agents.en.svg" width="100%" alt="At a glance: AI Agents — group, status, frame, size and languages"></picture>

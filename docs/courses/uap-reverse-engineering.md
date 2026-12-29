@@ -13,6 +13,7 @@
 > The course is not on the school website yet; the heading is its working title from the course repository.
 
 **Status (as of 2026-12-21):** **In development, not on sale.**<br>
+**Price:** not published<br>
 **Course type:** In development; format not announced
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/glance-uap-reverse-engineering.en.svg" width="100%" alt="At a glance: UAP Reverse Engineering — group, status, frame, size and languages"></picture>

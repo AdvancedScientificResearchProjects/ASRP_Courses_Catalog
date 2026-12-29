@@ -6,7 +6,7 @@ Writes (all generated; never edit them by hand):
     README.md, README.ru.md                     landing page
     docs/courses/README(.ru).md                 course index: groups, list, shared concepts
     docs/courses/<slug>(.ru).md                 one card per course
-    docs/data/catalog.jsonld                    schema.org Dataset + ItemList of Course (provider = ASRP, ROR @id; no offers)
+    docs/data/catalog.jsonld                    schema.org Dataset + ItemList of Course (provider = ASRP, ROR @id; Offer = public price)
     llms.txt                                    reading guide for language models
     CITATION.cff                                version and date-released from metadata.yaml
     docs/agents/PUBLISHING(.ru).md              what goes where: public tree, closed module, nowhere (ASRP routing standard)
@@ -17,8 +17,9 @@ Deterministic: no timestamps; the only dates are those in the data. Figures are 
 docs/assets/visuals/<name>.<lang>.svg exists (written by tools/build_visuals.py, run it first); tools/mobile_pictures.py
 adds the phone twin (<picture>) and the folded text description from the SVG's own <desc>.
 
-Content rules enforced here (BRIEF, owner decisions 2026-12-19): no prices, no student counts, no reviews or ratings,
-no internal ids; author names without "Lord"; every card carries its frame right under the title; ASRP research is
+Content rules enforced here (BRIEF, owner decisions 2026-12-19; the price rule was changed by the owner on 2026-12-29:
+course prices are public on the school website, so the catalog shows them): a price is exactly the public website price
+with its date, no discounts or old prices; no student counts, no reviews or ratings, no sales data, no internal ids; author names without "Lord"; every card carries its frame right under the title; ASRP research is
 linked as "explains" or "related", never as support; private studies by name only, or with their public Research Hub stub page; memory concepts by name only (no ids).
 
     python3 tools/build_pages.py            # write the pages, remove orphaned generated pages
@@ -118,6 +119,9 @@ L = {
             "level": "Level", "certificate": "Certificate"},
         not_stated="not stated", lessons_zero="not listed yet (the site shows 0)", dev_size="in development",
         fmt_type="Course type",
+        price="Price", price_see="see the school website", price_dev="not published",
+        price_note=lambda d: f"price on the school website as of {d}; the website is authoritative",
+        prices_note=lambda d: f"Prices are those on the school website as of {d}; the website is authoritative.",
         kind_label={"intro-lesson": lambda l, m: "Introductory lesson" + (" (1 lesson)" if l == 1 else ""),
                     "short-course": lambda l, m: f"Short course ({l} lessons)",
                     "programme": lambda l, m: (f"Multi-module programme ({m} modules, {l} lessons)" if l else
@@ -250,6 +254,9 @@ L = {
             "level": "Уровень", "certificate": "Сертификат"},
         not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)", dev_size="в разработке",
         fmt_type="Тип курса",
+        price="Цена", price_see="см. сайт школы", price_dev="не опубликована",
+        price_note=lambda d: f"цена на сайте школы на {d}; если на сайте другая цена, верна цена на сайте",
+        prices_note=lambda d: f"Цены — как на сайте школы на {d}; если на сайте другая цена, верна цена на сайте.",
         kind_label={"intro-lesson": lambda l, m: "Вводный урок" + (" (1 урок)" if l == 1 else ""),
                     "short-course": lambda l, m: f"Короткий курс ({ru_n(l, 'lesson')})",
                     "programme": lambda l, m: (f"Многомодульная программа ({ru_n(m, 'module')}, {ru_n(l, 'lesson')})" if l else
@@ -389,6 +396,32 @@ def counts(m):
     return on, len(m["courses"]) - on
 
 
+def price_text(c, lang) -> str:
+    """The public price: '3,740 USD' / '3 740 долларов США' (non-breaking spaces); 'see the school website' without one."""
+    p = c["price"]
+    if not p:
+        return L[lang]["price_see"]
+    if lang == "en":
+        return f"{p['amount']:,} {p['currency']}"
+    unit = {"USD": ("доллар США", "доллара США", "долларов США")}[p["currency"]]
+    return f"{p['amount']:,} {catalog_ru(p['amount'], *unit)}".replace(",", "\u00a0").replace(" ", "\u00a0")
+
+
+def price_line(c, lang) -> str:
+    """The card's Price line: the price with its date, once per card."""
+    t = L[lang]
+    if c["status"] != "on-sale":
+        return f"**{t['price']}:** {t['price_dev']}"
+    note = f" ({t['price_note'](c['price']['as_of'])})" if c["price"] else ""
+    return f"**{t['price']}:** {price_text(c, lang)}{note}"
+
+
+def prices_note(m, lang) -> str:
+    """The dated note a page with several prices carries once; "" when no course has a price."""
+    dates = sorted({c["price"]["as_of"] for c in m["courses"] if c["price"]})
+    return L[lang]["prices_note"](", ".join(dates)) if dates else ""
+
+
 def frame_names(c, lang):
     return " · ".join(L[lang]["frame_label"].get(f, f) for f in c["frames"])
 
@@ -507,6 +540,8 @@ def landing(m, lang):
     if site_dates(m):
         draft, none = programme_sources(m, lang)
         o += [f"*{t['list_asof'](', '.join(site_dates(m)))} {t['prog_src_line'](draft, none)}*", ""]
+    if prices_note(m, lang):
+        o += [f"*{prices_note(m, lang)}*", ""]
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
@@ -530,7 +565,8 @@ def status_cell(c, lang):
     t = L[lang]
     if c["status"] == "on-sale":
         url = c["url_" + lang] or c["url_en"]
-        return f"{t['on_sale']} · [{t['details']}]({url})" if url else t["on_sale"]
+        price = price_text(c, lang) if c["price"] else f"{t['price'].lower()}: {t['price_see']}"
+        return f"{t['on_sale']} · {price}" + (f" · [{t['details']}]({url})" if url else "")
     return t["in_dev"]
 
 
@@ -558,7 +594,7 @@ def index_page(m, lang):
     p = Page(m, "docs/courses/README", lang)
     t = p.t
     o = [p.switch(), "", f"{p.link('README', t['crumbs_root'])} › **{t['idx_title']}**", "", f"# {t['idx_title']}", "", GEN, "",
-         t["idx_intro"](len(m["courses"])), ""]
+         " ".join(x for x in (t["idx_intro"](len(m["courses"])), prices_note(m, lang)) if x), ""]
     o += p.figure("catalog-map", t["map_alt"](m))
     for g in m["groups"]:
         o += [f"## {g[lang]}", "", f'<a id="{group_anchor(g)}"></a>', ""]
@@ -612,9 +648,10 @@ def card(m, c, lang, prev, nxt):
     url = c["url_" + lang] or c["url_en"]
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
     o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}<br>",
+          f"{price_line(c, lang)}<br>",
           f"**{t['fmt_type']}:** {format_label(c, lang)}", ""]
     # "at a glance" strip (infographic designer, round 3): group emblem in the group accent, status, frame, size,
-    # languages; the same facts are in the lead line, the Status line and the Format table below (no prices)
+    # languages; the same facts are in the lead line, the Status line and the Format table below; the price stays on the Price line
     # concise alt; the labelled values are in the folded figure description (mobile_pictures, from the SVG <desc>)
     o += p.figure(f"glance-{c['slug']}", t["glance_alt"](s).replace('"', "'"))
     o += [f"## {t['what_h']}", "", c["summary_" + lang] or "—", ""]
@@ -839,6 +876,10 @@ def jsonld(m) -> str:
             n["educationalLevel"] = str(c["format"]["level"][0])
         if c["status"] != "on-sale":
             n["creativeWorkStatus"] = "in development, not on sale"
+        if c["price"]:   # the public website price (owner decision 2026-12-29); Offer has no "as of" property: in the text
+            n["offers"] = {"@type": "Offer", "price": c["price"]["amount"], "priceCurrency": c["price"]["currency"],
+                           "url": c["price"]["source"],
+                           "description": L["en"]["price_note"](c["price"]["as_of"]).capitalize() + "."}
         # course type with its public size (review P2b): plain text, no courseWorkload / numberOfCredits / timeRequired
         # (the school publishes no reliable duration)
         n["learningResourceType"] = format_label(c, "en")
@@ -898,8 +939,9 @@ def llms(m) -> str:
         fr = "; ".join(L["en"]["frame_label"].get(f, f).lower() for f in c["frames"])
         name = short(c, "en")
         site = f' Full title: "{c["title_en"]}".' if name != c["title_en"] else ""
+        price = f" Price: {price_text(c, 'en')}." if c["status"] == "on-sale" else ""
         o.append(f"- [{name}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}. "
-                 f"Type: {format_label(c, 'en')}.{site}")
+                 f"Type: {format_label(c, 'en')}.{price}{site}")
         # warnings as sub-items, each with its source (review P1d); the frame itself is in the line above
         o += [f"  - {x}" for x in caveat_lines(m, c, "en", bold=False)
               if not any(x == re.sub(r"\*\*", "", frame_line(m, f, "en")) for f in c["frames"])]
@@ -923,7 +965,7 @@ def llms(m) -> str:
           f"- ASRP research is linked as related reading, never as support: {build_knowledge_map.LINK_CAVEAT['en']}.",
           f"- School: {m['school']['name']} ({m['school']['url']}) is the school brand; the courses are provided by "
           f"{m['org']['name']} (ROR {catalog.ROR}).",
-          "- No prices: buy and details only on the school website.",
+          f"- {prices_note(m, 'en') or 'Prices: see the school website.'} Buy and details only there.",
           "- Licence: CC BY 4.0 for text, data and figures, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
           GEN, ""]
     return "\n".join(o)
@@ -968,6 +1010,11 @@ def changelog(m, lang) -> list[str]:
                 "- The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what "
                 "catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a "
                 "closed ground is written as `closed`.",
+                "- The rule on prices: course prices are public on the school website, so the catalog no longer leaves them out "
+                "(owner decision 2026-12-29). Discounts, old prices, sales data, student counts, reviews and ratings stay out.", "",
+                "### Added",
+                f"- The price of {sum(1 for c in m['courses'] if c['price'])} courses, as on the school website, with its date: cards, README, course index, "
+                "llms.txt and JSON-LD (`offers`); source: the new `price` field in `data/courses/`.",
                 "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
@@ -1014,6 +1061,11 @@ def changelog(m, lang) -> list[str]:
             "- Уголок знаний следует стандарту знаний ASRP 1.4: `knowledge/grounds.yaml` записывает, на что опираются "
             "утверждения каталога; связи с открытыми целями, в нём и в ссылках на исследования, привязаны к версии, закрытое "
             "основание обозначено как `closed`.",
+            "- Правило о ценах: цены курсов публичны на сайте школы, поэтому каталог их больше не опускает (решение владельца "
+            "2026-12-29). Скидки, старые цены, данные о продажах, число студентов, отзывы и рейтинги по-прежнему не публикуются.", "",
+            "### Добавлено",
+            f"- Цена курсов ({sum(1 for c in m['courses'] if c['price'])}) — как на сайте школы, с датой: карточки, README, указатель курсов, llms.txt и "
+            "JSON-LD (`offers`); источник — новое поле `price` в `data/courses/`.",
             "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
@@ -1065,7 +1117,7 @@ def security(m, lang) -> list[str]:
                 "## What never enters this repository", "",
                 "- Tokens, API keys, passwords, private keys, `.env` files with values.",
                 "- Lessons, exercises, homework, lecture text, transcripts, course PDFs or copies of the course platform.",
-                "- Prices, student counts, reviews, ratings, internal platform ids.",
+                "- Student counts, reviews, ratings, sales data, internal platform ids; any price other than the public one on the school website.",
                 "- Personal data other than the public names of course authors; private absolute paths of machines.",
                 "- Links into private repositories or closed modules.", ""]
     return [p.switch(), "", f"[{m['repo']}](README.ru.md) › **Безопасность**", "", "# Безопасность", "", GEN, "",
@@ -1078,7 +1130,7 @@ def security(m, lang) -> list[str]:
             "## Что никогда не попадает в репозиторий", "",
             "- Токены, API-ключи, пароли, приватные ключи, файлы `.env` со значениями.",
             "- Уроки, упражнения, домашние задания, тексты лекций, расшифровки, PDF курсов и копии платформы курсов.",
-            "- Цены, число студентов, отзывы, рейтинги, внутренние идентификаторы платформы.",
+            "- Число студентов, отзывы, рейтинги, данные о продажах, внутренние идентификаторы платформы; любые цены, кроме публичной цены на сайте школы.",
             "- Персональные данные, кроме публичных имён авторов курсов; приватные абсолютные пути машин.",
             "- Ссылки в закрытые репозитории и закрытые модули.", ""]
 
@@ -1098,7 +1150,9 @@ def contributing(m, lang) -> list[str]:
                 "4. Keep the frames: esoteric courses are practices and traditions, not scientifically confirmed methods; the "
                 "research course treats the claims it studies as hypotheses, not established facts; body "
                 "and health courses are not medical advice. ASRP research is linked as related reading, never as support.",
-                "5. No prices, student counts, reviews, ratings or internal ids; lessons and course materials are never quoted or linked.",
+                "5. A price is exactly the public price on the school website: the `price` field of the course file, with `price_as_of` "
+                "and the course page as `source`; no discounts, instalment terms, promo codes or old prices. No student counts, reviews, "
+                "ratings, sales data or internal ids; lessons and course materials are never quoted or linked.",
                 "6. A claim in [`knowledge/`](knowledge/) follows the ASRP knowledge standard 1.4 and keeps its evidence level; "
                 "a line locator into `data/courses/` must still point at the quoted text after an edit.",
                 "7. Commit messages follow Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
@@ -1116,7 +1170,9 @@ def contributing(m, lang) -> list[str]:
             "4. Сохраняйте рамки: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; исследовательский "
             "курс рассматривает разбираемые утверждения как гипотезы, а не установленные факты; курсы о теле "
             "и здоровье — не медицинская рекомендация. Исследования ASRP указываются как связанное чтение, а не как подкрепление.",
-            "5. Никаких цен, числа студентов, отзывов, рейтингов и внутренних идентификаторов; уроки и материалы курсов не цитируются и не связываются ссылками.",
+            "5. Цена — это ровно публичная цена на сайте школы: поле `price` в файле курса, с датой `price_as_of` и страницей курса "
+            "в `source`; без скидок, условий рассрочки, промокодов и старых цен. Никаких данных о числе студентов, отзывов, рейтингов, "
+            "данных о продажах и внутренних идентификаторов; уроки и материалы курсов не цитируются и не связываются ссылками.",
             "6. Утверждение в [`knowledge/`](knowledge/) следует стандарту знаний ASRP 1.4 и сохраняет уровень доказательности; "
             "локатор строки в `data/courses/` после правки должен указывать на цитируемый текст.",
             "7. Сообщения коммитов — в формате Conventional Commits (`docs(catalog): …`, `fix(data): …`).",
@@ -1193,7 +1249,8 @@ PUB_OWN = {
         ("Unreleased or in-development course material beyond what the school website publishes", "closed module"),
         ("Course repositories (submodules) and the data-generation tool", "closed module"),
         ("Student data: names, contacts, progress, payments", "nowhere"),
-        ("Course costs and sales figures: not published; cards link to the school website instead", "nowhere"),
+        ("Course price: exactly the public price on the school website, with its date and a link to the course page", "public"),
+        ("Sales figures; discounts, instalment terms, promo codes and old prices", "nowhere"),
     ],
     "ru": [
         ("Названия, описания, результаты и программа курсов — как их публикует сайт школы, с датой проверки и "
@@ -1207,7 +1264,8 @@ PUB_OWN = {
         ("Невыпущенные и разрабатываемые материалы курсов сверх того, что публикует сайт школы", "закрытый модуль"),
         ("Репозитории курсов (подмодули) и инструмент генерации данных", "закрытый модуль"),
         ("Данные студентов: имена, контакты, прогресс, платежи", "никуда"),
-        ("Стоимость курсов и данные о продажах: не публикуются; карточки ведут на сайт школы", "никуда"),
+        ("Цена курса: ровно публичная цена на сайте школы, с датой и ссылкой на страницу курса", "публично"),
+        ("Данные о продажах; скидки, условия рассрочки, промокоды и старые цены", "никуда"),
     ],
 }
 
@@ -1289,7 +1347,10 @@ def agents_md(m) -> str:
         "python3 -m pytest tests               # content rules",
         "```", "",
         "## Rules", "",
-        "- No prices, currency, student counts, reviews, ratings or internal platform ids.",
+        "- Prices: exactly the public price on the school website, from the `price` field of the course file, always with its",
+        "  date (`price_as_of`) and the note that the website is authoritative; no discounts, instalment terms, promo codes or",
+        "  old prices, and no other money figures.",
+        "- No student counts, reviews, ratings, sales data or internal platform ids.",
         "- Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a",
         "  scientifically confirmed method; research = engineering and research course, the claims it studies (UAP",
         "  propulsion, materials, origin) are hypotheses, not established facts, and the course does not confirm that",

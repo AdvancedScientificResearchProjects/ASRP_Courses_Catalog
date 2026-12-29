@@ -18,6 +18,6 @@ This catalog is a public description of courses: it holds no course content, no 
 
 - Tokens, API keys, passwords, private keys, `.env` files with values.
 - Lessons, exercises, homework, lecture text, transcripts, course PDFs or copies of the course platform.
-- Prices, student counts, reviews, ratings, internal platform ids.
+- Student counts, reviews, ratings, sales data, internal platform ids; any price other than the public one on the school website.
 - Personal data other than the public names of course authors; private absolute paths of machines.
 - Links into private repositories or closed modules.

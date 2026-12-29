@@ -14,6 +14,7 @@
 > Заголовок — название курса так, как его публикует сайт школы.
 
 **Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/breathing-practices)**<br>
+**Цена:** 9 990 долларов США (цена на сайте школы на 2026-12-29; если на сайте другая цена, верна цена на сайте)<br>
 **Тип курса:** Вводный урок (1 урок)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.ru.svg"><img src="../assets/visuals/glance-breathing-practices.ru.svg" width="100%" alt="Коротко: Дыхательные практики — группа, статус, рамка, объём и языки"></picture>

@@ -14,6 +14,7 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**<br>
+**Price:** 9,990 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
 **Course type:** Introductory lesson (1 lesson)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>

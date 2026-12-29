@@ -12,6 +12,7 @@
 > Заголовок — название курса так, как его публикует сайт школы.
 
 **Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/ai-agents-from-theory-to-living-systems)**<br>
+**Цена:** 3 374 доллара США (цена на сайте школы на 2026-12-29; если на сайте другая цена, верна цена на сайте)<br>
 **Тип курса:** Многомодульная программа (7 модулей, 26 уроков)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-ai-agents-mobile.ru.svg"><img src="../assets/visuals/glance-ai-agents.ru.svg" width="100%" alt="Коротко: ИИ-агенты — группа, статус, рамка, объём и языки"></picture>

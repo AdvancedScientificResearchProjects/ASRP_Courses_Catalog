@@ -13,6 +13,7 @@
 > Заголовок — название курса так, как его публикует сайт школы.
 
 **Статус (на 2026-12-21):** В продаже · **[Купить / подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
+**Цена:** 3 374 доллара США (цена на сайте школы на 2026-12-29; если на сайте другая цена, верна цена на сайте)<br>
 **Тип курса:** Вводный урок (1 урок)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.ru.svg"><img src="../assets/visuals/glance-artifacts.ru.svg" width="100%" alt="Коротко: Артефакты — группа, статус, рамка, объём и языки"></picture>
