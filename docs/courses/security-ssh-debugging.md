@@ -13,8 +13,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/security-ssh-and-debugging)**<br>
-**Price:** 3,000 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
-**Course type:** Multi-module programme (4 modules; lessons not listed yet)
+**Price:** 3,000 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Multi-module programme (4 modules; lessons not listed yet)<br>
+**Programme:** being written, published in versions (as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-security-ssh-debugging-mobile.en.svg"><img src="../assets/visuals/glance-security-ssh-debugging.en.svg" width="100%" alt="At a glance: Security, SSH and Debugging — group, status, frame, size and languages"></picture>
 
@@ -45,7 +46,7 @@ A practical course on safe remote access, diagnostics and debugging of Linux and
 | Weeks | not stated | — |
 | Languages (course materials) | Russian | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -106,6 +107,15 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 - [Programming of Embedded Systems](embedded-systems.md) — shared concepts: Debugging with GDB and OpenOCD
 - [Communication Protocols and Telemetry](communication-protocols.md) — shared concepts: Secure channels and authentication
 - [AI Agents](ai-agents.md) — shared concepts: Incident response and postmortem
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
+- [The engineering ladder and the embedded kit](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#the-engineering-ladder-and-the-embedded-kit): the order of the engineering courses
 
 ## Knowledge corner
 

@@ -838,3 +838,43 @@ def test_frame_label_names_only_the_course_own_frames(built_root):
                             build_knowledge_map.T[lang]["frame_k"] + ": ", 1)[1], (lang, c["slug"], f)
                 if any(f in c["frames"] for f in build_knowledge_map.CAVEAT):
                     assert build_knowledge_map.frame_label(c, lang) in head, (lang, c["slug"])
+
+
+# ------------------------------------------------------------------ owner decisions 2026-12-29: diploma, readiness, contours
+def test_a_course_ends_in_accreditation_and_a_diploma_not_a_certificate(built_root):
+    word = re.compile(r"\bcertificates?\b|сертификат", re.I)
+    for p in outputs(built_root):
+        if p.name.startswith("CHANGELOG") or p.name in ("AGENTS.md", "LICENSE", "LICENSE-CODE"):
+            continue
+        assert not word.search(p.read_text(encoding="utf-8")), p
+    for c in catalog.load(built_root)["courses"]:
+        value, source = c["format"]["accreditation_diploma"]
+        assert (value, source) == (True if c["status"] == "on-sale" else "planned", "school-rule"), c["slug"]
+        for lang in ("en", "ru"):
+            t = build_pages.L[lang]
+            card = (built_root / build_pages.md(f"docs/courses/{c['slug']}", lang)).read_text(encoding="utf-8")
+            wanted = t["diploma_yes"] if value is True else t["diploma_planned"]
+            assert f"| {t['fk']['accreditation_diploma']} | {wanted} | {t['src_rule']} |" in card, c["slug"]
+
+
+def test_readiness_is_stated_for_every_course_on_sale():
+    m = catalog.load(REPO)
+    assert not [w for w in m["warnings"] if "readiness" in w or "paths" in w]
+    ready = {c["slug"] for c in m["courses"] if c["readiness"] and c["readiness"]["state"] == "ready"}
+    assert ready == {"embedded-systems", "extrasensory", "lucid-dreams", "tarot"}
+    for c in m["courses"]:
+        assert bool(c["readiness"]) == (c["status"] == "on-sale"), c["slug"]
+
+
+def test_every_course_links_its_contours_and_promises_no_role():
+    m = catalog.load(REPO)
+    for c in m["courses"]:
+        mine = [x for x in m["paths"]["items"] if c["slug"] in x["courses"]]
+        assert mine, c["slug"]
+        for lang in ("en", "ru"):
+            text = "\n".join(build_pages.after_course(m, c, lang))
+            assert all(build_pages.path_link(m, x, lang) in text for x in mine), c["slug"]
+            assert ("promises a role" if lang == "en" else "не обещают роли") in text, c["slug"]
+    operator = next(x for x in m["paths"]["items"] if x["id"] == "contour-1")
+    assert operator["courses"] == ["extrasensory", "artifacts"]
+    assert "undecided" in operator["note_en"] and "не решено" in operator["note_ru"]

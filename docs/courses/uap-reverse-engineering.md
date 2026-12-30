@@ -45,7 +45,7 @@ An engineering course in development on unidentified anomalous phenomena. It fir
 | Weeks | in development | — |
 | Languages (course materials) | English, Russian | course repository |
 | Level | not stated | — |
-| Certificate | not stated | — |
+| Accreditation and diploma | planned, once the course opens | the school's rule (owner-stated) |
 
 ## Program
 
@@ -93,6 +93,14 @@ ASRP studies that explain or relate to the course topic. A link means related re
 ## Related courses
 
 - [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Blind tests and chance baseline, Evidence ladder
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)). This course is not on sale yet, so for it the rule is a plan.
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 5. From the UAP study to engineers](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers): the course is its second step; work on ASRP projects after accreditation is planned
 
 ## Knowledge corner
 

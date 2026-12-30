@@ -116,12 +116,30 @@ L = {
         what_h="What it is and who it is for", for_whom="For whom",
         format_h="Format", src="Source", src_site="school website", src_repo="course repository", src_none="—",
         fk={"lessons": "Lessons", "modules": "Modules", "weeks": "Weeks", "languages": "Languages (course materials)",
-            "level": "Level", "certificate": "Certificate"},
+            "level": "Level", "accreditation_diploma": "Accreditation and diploma"},
+        diploma_yes="yes; the diploma's serial number is planned, not issued yet",
+        diploma_planned="planned, once the course opens",
+        src_rule="the school's rule (owner-stated)",
+        ready_l="Programme", ready_as_of=lambda d: f"as stated by the owner on {d}",
+        ready_v={"ready": "ready", "being-written": "being written, published in versions"},
+        ready_cell={"ready": "programme ready", "being-written": "programme being written"},
+        ready_lessons=lambda r, n: f"lessons filled: {r}; listed on the school website: {n}",
+        ready_line=lambda names, on: (f"Of the {on} courses on sale, {len(names)} have a ready programme today: {and_join(names, 'and')}. "
+                                      "The programmes of the others are being written and are published in versions."),
+        after_h="After the course",
+        after=lambda url: ("The school's rule is the same for every course: course → accreditation and a diploma → role "
+                           "(owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor "
+                           f"completing a course promises a role: each role has its own admission ([what a graduate becomes]({url}))."),
+        after_dev="This course is not on sale yet, so for it the rule is a plan.",
+        paths_intro=lambda url: f"Where this course stands in the founder's [contours and roads]({url}) of the ASRP ecosystem:",
+        paths_index=lambda url: f"The courses in the founder's [eight contours and in the roads of one person]({url}); the page there is the source:",
+        every="every course on sale", after_more="Which courses belong to which contour",
         not_stated="not stated", lessons_zero="not listed yet (the site shows 0)", dev_size="in development",
         fmt_type="Course type",
         price="Price", price_see="see the school website", price_dev="not published",
-        price_note=lambda d: f"price on the school website as of {d}; the website is authoritative",
-        prices_note=lambda d: f"Prices are those on the school website as of {d}; the website is authoritative.",
+        price_cell="published price",
+        price_note=lambda d: f"published price: the price on the school website as of {d}; the website is authoritative",
+        prices_note=lambda d: f"Prices are the published prices on the school website as of {d}; the website is authoritative.",
         kind_label={"intro-lesson": lambda l, m: "Introductory lesson" + (" (1 lesson)" if l == 1 else ""),
                     "short-course": lambda l, m: f"Short course ({l} lessons)",
                     "programme": lambda l, m: (f"Multi-module programme ({m} modules, {l} lessons)" if l else
@@ -251,12 +269,30 @@ L = {
         what_h="Что это и для кого", for_whom="Для кого",
         format_h="Формат", src="Источник", src_site="сайт школы", src_repo="репозиторий курса", src_none="—",
         fk={"lessons": "Уроки", "modules": "Модули", "weeks": "Недели", "languages": "Языки (материалы курса)",
-            "level": "Уровень", "certificate": "Сертификат"},
+            "level": "Уровень", "accreditation_diploma": "Аккредитация и диплом"},
+        diploma_yes="да; серийный номер диплома в планах, пока не присваивается",
+        diploma_planned="в планах, когда курс откроется",
+        src_rule="правило школы (со слов владельца)",
+        ready_l="Программа", ready_as_of=lambda d: f"со слов владельца на {d}",
+        ready_v={"ready": "готова", "being-written": "пишется и выходит версиями"},
+        ready_cell={"ready": "программа готова", "being-written": "программа пишется"},
+        ready_lessons=lambda r, n: f"наполнено уроков: {r}; указано на сайте школы: {n}",
+        ready_line=lambda names, on: (f"Курсов в продаже — {on}, программа сегодня готова у {len(names)}: {and_join([f'«{x}»' for x in names], 'и')}. "
+                                      "Программы остальных пишутся и выходят версиями."),
+        after_h="После курса",
+        after=lambda url: ("Правило школы одно для всех курсов: курс → аккредитация и диплом → роль (со слов владельца). "
+                           "Серийный номер диплома в планах, пока он не присваивается. Ни покупка, ни прохождение курса не обещают "
+                           f"роли: у каждой роли свои условия допуска ([кем становится выпускник]({url}))."),
+        after_dev="Этот курс ещё не продаётся, поэтому для него правило пока — план.",
+        paths_intro=lambda url: f"Место курса в [контурах и дорогах]({url}) экосистемы ASRP, которые описал основатель:",
+        paths_index=lambda url: f"Курсы в [восьми контурах основателя и в дорогах одного человека]({url}); источник — та страница:",
+        every="все курсы в продаже", after_more="Какие курсы к какому контуру относятся",
         not_stated="не указано", lessons_zero="пока не указаны (на сайте 0)", dev_size="в разработке",
         fmt_type="Тип курса",
         price="Цена", price_see="см. сайт школы", price_dev="не опубликована",
-        price_note=lambda d: f"цена на сайте школы на {d}; если на сайте другая цена, верна цена на сайте",
-        prices_note=lambda d: f"Цены — как на сайте школы на {d}; если на сайте другая цена, верна цена на сайте.",
+        price_cell="опубликованная цена",
+        price_note=lambda d: f"опубликованная цена: на сайте школы на {d}; если на сайте другая цена, верна цена на сайте",
+        prices_note=lambda d: f"Цены — опубликованные, как на сайте школы на {d}; если на сайте другая цена, верна цена на сайте.",
         kind_label={"intro-lesson": lambda l, m: "Вводный урок" + (" (1 урок)" if l == 1 else ""),
                     "short-course": lambda l, m: f"Короткий курс ({ru_n(l, 'lesson')})",
                     "programme": lambda l, m: (f"Многомодульная программа ({ru_n(m, 'module')}, {ru_n(l, 'lesson')})" if l else
@@ -422,6 +458,40 @@ def prices_note(m, lang) -> str:
     return L[lang]["prices_note"](", ".join(dates)) if dates else ""
 
 
+def readiness_line(c, lang) -> str:
+    """The card's Programme line: ready or being written, with the date of the statement; "" when not recorded."""
+    r, t = c["readiness"], L[lang]
+    if not r:
+        return ""
+    listed = (c["format"].get("lessons") or (None,))[0]
+    more = f"{t['ready_lessons'](r['lessons'], listed)}; " if r["lessons"] and r["lessons"] != listed else ""
+    return f"**{t['ready_l']}:** {t['ready_v'][r['state']]} ({more}{t['ready_as_of'](r['as_of'])})"
+
+
+def readiness_note(m, lang) -> str:
+    """Which courses on sale have a ready programme; "" unless every course on sale states it."""
+    on = [c for c in m["courses"] if c["status"] == "on-sale"]
+    ready = [short(c, lang) for c in on if c["readiness"] and c["readiness"]["state"] == "ready"]
+    return L[lang]["ready_line"](ready, len(on)) if ready and all(c["readiness"] for c in on) else ""
+
+
+def path_link(m, x, lang) -> str:
+    return f"[{esc(x[lang])}]({m['paths']['page_' + lang]}#{gh_slug(x[lang])})"
+
+
+def after_course(m, c, lang) -> list[str]:
+    """What follows the course: the school's rule and the contours and roads of the marketing hub (owner decision
+    2026-12-29). No role is promised."""
+    t, paths = L[lang], m["paths"]
+    if not paths["items"]:
+        return []
+    o = [f"## {t['after_h']}", "", t["after"](paths["school_" + lang]) + ("" if c["status"] == "on-sale" else " " + t["after_dev"]), ""]
+    mine = [x for x in paths["items"] if c["slug"] in x["courses"]]
+    if mine:
+        o += [t["paths_intro"](paths["page_" + lang]), ""] + [f"- {path_link(m, x, lang)}: {x['note_' + lang]}" for x in mine] + [""]
+    return o
+
+
 def frame_names(c, lang):
     return " · ".join(L[lang]["frame_label"].get(f, f) for f in c["frames"])
 
@@ -435,6 +505,8 @@ def fmt_value(k, v, lang, status="on-sale"):
         return t["dev_size"]     # cautious owner rule: no lesson / module / week counts for a course not on sale
     if v is None:
         return t["not_stated"]
+    if k == "accreditation_diploma":
+        return t["diploma_planned"] if v == "planned" else t["diploma_yes"] if v else t["no"]
     if k == "lessons" and v == 0:
         return t["lessons_zero"]
     if isinstance(v, bool):
@@ -493,6 +565,8 @@ def src_label(s, lang):
         return t["src_site"]
     if s.startswith("repo"):
         return t["src_repo"]
+    if s == "school-rule":
+        return t["src_rule"]
     return t["src_none"]
 
 
@@ -542,9 +616,14 @@ def landing(m, lang):
         o += [f"*{t['list_asof'](', '.join(site_dates(m)))} {t['prog_src_line'](draft, none)}*", ""]
     if prices_note(m, lang):
         o += [f"*{prices_note(m, lang)}*", ""]
+    if readiness_note(m, lang):
+        o += [f"*{readiness_note(m, lang)}*", ""]
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
+    if m["paths"]["items"]:
+        o += [f"**{t['after_h']}.** " + t["after"](m["paths"]["school_" + lang]) + " "
+              + p.link("docs/courses/README", t["after_more"], gh_slug(t["after_h"])) + ".", ""]
     o += build_knowledge_map.readme_section(m, p.path, lang)
     o += frames_block(m, lang, f"## {t['frames']}")
     # ecosystem
@@ -565,8 +644,9 @@ def status_cell(c, lang):
     t = L[lang]
     if c["status"] == "on-sale":
         url = c["url_" + lang] or c["url_en"]
-        price = price_text(c, lang) if c["price"] else f"{t['price'].lower()}: {t['price_see']}"
-        return f"{t['on_sale']} · {price}" + (f" · [{t['details']}]({url})" if url else "")
+        price = f"{t['price_cell']} {price_text(c, lang)}" if c["price"] else f"{t['price'].lower()}: {t['price_see']}"
+        state = f" · {t['ready_cell'][c['readiness']['state']]}" if c["readiness"] else ""
+        return f"{t['on_sale']}{state} · {price}" + (f" · [{t['details']}]({url})" if url else "")
     return t["in_dev"]
 
 
@@ -602,6 +682,13 @@ def index_page(m, lang):
             summ = c["summary_" + lang].split(". ")[0].rstrip(".") + "." if c["summary_" + lang] else ""
             o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {frame_names(c, lang)} · "
                      f"{format_label(c, lang)} · {status_cell(c, lang)}" + (f"<br>{summ}" if summ else ""))
+        o.append("")
+    if m["paths"]["items"]:
+        o += [f"## {t['after_h']}", "", t["after"](m["paths"]["school_" + lang]), "", t["paths_index"](m["paths"]["page_" + lang]), ""]
+        for x in m["paths"]["items"]:
+            names = t["every"] if x["every"] else ", ".join(
+                p.link(f"docs/courses/{s}", esc(short(m["by_slug"][s], lang))) for s in x["courses"])
+            o.append(f"- {path_link(m, x, lang)} — {names}: {x['note_' + lang]}")
         o.append("")
     o += [f"## {t['shared_h']}", "", t["shared_intro"], ""]
     if m["shared"]:
@@ -649,7 +736,8 @@ def card(m, c, lang, prev, nxt):
     st = (f"{t['on_sale']} · **[{t['buy']}]({url})**" if url else t["on_sale"]) if c["status"] == "on-sale" else f"**{t['not_sale']}**"
     o += [f"**{t['status']} ({t['as_of']} {site_date(c) or m['date']}):** {st}<br>",
           f"{price_line(c, lang)}<br>",
-          f"**{t['fmt_type']}:** {format_label(c, lang)}", ""]
+          f"**{t['fmt_type']}:** {format_label(c, lang)}" + ("<br>" if c["readiness"] else "")]
+    o += ([readiness_line(c, lang)] if c["readiness"] else []) + [""]
     # "at a glance" strip (infographic designer, round 3): group emblem in the group accent, status, frame, size,
     # languages; the same facts are in the lead line, the Status line and the Format table below; the price stays on the Price line
     # concise alt; the labelled values are in the folded figure description (mobile_pictures, from the SVG <desc>)
@@ -750,6 +838,7 @@ def card(m, c, lang, prev, nxt):
             o.append(f"- {p.link('docs/courses/' + r['slug'], esc(short(m['by_slug'][r['slug']], lang)))}"
                      + (f" — {t['via']}: {vias}" if vias else ""))
         o.append("")
+    o += after_course(m, c, lang)
     ks = m["knowledge"].get(c["slug"]) or []
     if c["status"] != "on-sale":   # program and outcomes are not announced: no repo outcome / planned-format findings
         ks = [f for f in ks if not DEV_HIDDEN.search(f["en"])]
@@ -876,6 +965,8 @@ def jsonld(m) -> str:
             n["educationalLevel"] = str(c["format"]["level"][0])
         if c["status"] != "on-sale":
             n["creativeWorkStatus"] = "in development, not on sale"
+        elif c["readiness"]:
+            n["creativeWorkStatus"] = f"on sale; {L['en']['ready_cell'][c['readiness']['state']]}"
         if c["price"]:   # the public website price (owner decision 2026-12-29); Offer has no "as of" property: in the text
             n["offers"] = {"@type": "Offer", "price": c["price"]["amount"], "priceCurrency": c["price"]["currency"],
                            "url": c["price"]["source"],
@@ -939,7 +1030,10 @@ def llms(m) -> str:
         fr = "; ".join(L["en"]["frame_label"].get(f, f).lower() for f in c["frames"])
         name = short(c, "en")
         site = f' Full title: "{c["title_en"]}".' if name != c["title_en"] else ""
-        price = f" Price: {price_text(c, 'en')}." if c["status"] == "on-sale" else ""
+        price = ((f" Published price: {price_text(c, 'en')}." if c["price"] else f" Price: {price_text(c, 'en')}.")
+                 if c["status"] == "on-sale" else "")
+        if c["readiness"]:
+            price = f" {L['en']['ready_cell'][c['readiness']['state']].capitalize()}." + price
         o.append(f"- [{name}]({blob}/docs/courses/{c['slug']}.md): {c['group_obj']['en']}; {st}; {fr}. "
                  f"Type: {format_label(c, 'en')}.{price}{site}")
         # warnings as sub-items, each with its source (review P1d); the frame itself is in the line above
@@ -965,6 +1059,8 @@ def llms(m) -> str:
           f"- ASRP research is linked as related reading, never as support: {build_knowledge_map.LINK_CAVEAT['en']}.",
           f"- School: {m['school']['name']} ({m['school']['url']}) is the school brand; the courses are provided by "
           f"{m['org']['name']} (ROR {catalog.ROR}).",
+          *([f"- {L['en']['after'](m['paths']['school_en'])}"] if m["paths"]["items"] else []),
+          *([f"- {readiness_note(m, 'en')}"] if readiness_note(m, "en") else []),
           f"- {prices_note(m, 'en') or 'Prices: see the school website.'} Buy and details only there.",
           "- Licence: CC BY 4.0 for text, data and figures, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.", "",
           GEN, ""]
@@ -1011,10 +1107,15 @@ def changelog(m, lang) -> list[str]:
                 "catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a "
                 "closed ground is written as `closed`.",
                 "- The rule on prices: course prices are public on the school website, so the catalog no longer leaves them out "
-                "(owner decision 2026-12-29). Discounts, old prices, sales data, student counts, reviews and ratings stay out.", "",
+                "(owner decision 2026-12-29). Discounts, old prices, sales data, student counts, reviews and ratings stay out.",
+                "- Every course ends in accreditation and a diploma, by the school's rule (owner decision 2026-12-29); the cards said "
+                "\"certificate\". The field `format.certificate` is now `format.accreditation_diploma`.", "",
                 "### Added",
                 f"- The price of {sum(1 for c in m['courses'] if c['price'])} courses, as on the school website, with its date: cards, README, course index, "
                 "llms.txt and JSON-LD (`offers`); source: the new `price` field in `data/courses/`.",
+                "- Which courses on sale have a ready programme and which are still being written (field `readiness`).",
+                "- \"After the course\" on the cards and in the course index: the school's rule and links to the founder's contours "
+                "and roads in ASRP_Ecosystem_Marketing (`paths` in `metadata.yaml`).",
                 "", f"## [{m['version']}] - {m['date']}", "", "### Changed",
                 "- UAP Reverse Engineering (in development, not on sale, no programme published) is framed as an "
                 "engineering and research course instead of a practice: claims about UAP propulsion, materials and "
@@ -1062,10 +1163,15 @@ def changelog(m, lang) -> list[str]:
             "утверждения каталога; связи с открытыми целями, в нём и в ссылках на исследования, привязаны к версии, закрытое "
             "основание обозначено как `closed`.",
             "- Правило о ценах: цены курсов публичны на сайте школы, поэтому каталог их больше не опускает (решение владельца "
-            "2026-12-29). Скидки, старые цены, данные о продажах, число студентов, отзывы и рейтинги по-прежнему не публикуются.", "",
+            "2026-12-29). Скидки, старые цены, данные о продажах, число студентов, отзывы и рейтинги по-прежнему не публикуются.",
+            "- Каждый курс завершается аккредитацией и дипломом, по правилу школы (решение владельца 2026-12-29); раньше на карточках "
+            "было слово «сертификат». Поле `format.certificate` теперь называется `format.accreditation_diploma`.", "",
             "### Добавлено",
             f"- Цена курсов ({sum(1 for c in m['courses'] if c['price'])}) — как на сайте школы, с датой: карточки, README, указатель курсов, llms.txt и "
             "JSON-LD (`offers`); источник — новое поле `price` в `data/courses/`.",
+            "- У каких курсов в продаже программа готова, а у каких ещё пишется (поле `readiness`).",
+            "- «После курса» на карточках и в указателе курсов: правило школы и ссылки на контуры и дороги основателя в "
+            "ASRP_Ecosystem_Marketing (`paths` в `metadata.yaml`).",
             "", f"## [{m['version']}] - {m['date']}", "", "### Изменено",
             "- «Реверс-инжиниринг UAP» (в разработке, не продаётся, программа не опубликована) представлен как "
             "инженерный и исследовательский курс, а не как практика: утверждения о движителях, материалах и "
@@ -1351,6 +1457,8 @@ def agents_md(m) -> str:
         "  date (`price_as_of`) and the note that the website is authoritative; no discounts, instalment terms, promo codes or",
         "  old prices, and no other money figures.",
         "- No student counts, reviews, ratings, sales data or internal platform ids.",
+        "- Every course ends in accreditation and a diploma (the school's rule, owner-stated; no serial number yet), never in a",
+        "  \"certificate\"; do not promise a role. Contours and roads: `paths` in `metadata.yaml`, source ASRP_Ecosystem_Marketing.",
         "- Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a",
         "  scientifically confirmed method; research = engineering and research course, the claims it studies (UAP",
         "  propulsion, materials, origin) are hypotheses, not established facts, and the course does not confirm that",

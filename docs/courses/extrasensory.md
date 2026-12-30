@@ -15,8 +15,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/neuroengineering-metaphysical-activation-of-extrasensory-perception-by)**<br>
-**Price:** 3,420 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
-**Course type:** Multi-module programme (9 modules, 40 lessons)
+**Price:** 3,420 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Multi-module programme (9 modules, 40 lessons)<br>
+**Programme:** ready (lessons filled: 37; listed on the school website: 40; as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-extrasensory-mobile.en.svg"><img src="../assets/visuals/glance-extrasensory.en.svg" width="100%" alt="At a glance: Extrasensory Perception (author's approach) — group, status, frame, size and languages"></picture>
 
@@ -47,7 +48,7 @@ An esoteric course of the school, bilingual in its repository. The site program 
 | Weeks | not stated | — |
 | Languages (course materials) | Russian, English | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -132,6 +133,15 @@ The school's and press's own texts: views of their authors, not research results
 - [Tarot: Semiotics and Hermeneutics](tarot.md) — shared concepts: Author's model of the school, Evidence ladder, Major and Minor Arcana
 - [Artifacts](artifacts.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
 - [UAP Reverse Engineering](uap-reverse-engineering.md) — shared concepts: Blind tests and chance baseline, Evidence ladder
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 1. The DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-1-the-daat-crystal): one of two courses, "Extrasensory Perception" or "Artifacts", is to prepare the certified operator of the DAAT crystal; which of the two is undecided, and the role itself is planned
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
 
 ## Knowledge corner
 

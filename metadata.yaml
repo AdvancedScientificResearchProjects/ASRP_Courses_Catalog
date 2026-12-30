@@ -6,6 +6,15 @@
 #   currency     USD
 #   price_as_of  ISO date on which the price was read on the website
 #   source       the course's page on the school website (site.url_en or site.url_ru)
+# data/courses/<slug>.yaml, field `format.accreditation_diploma` (owner decision 2026-12-29; replaces `certificate`):
+#   true = the course ends in accreditation and a diploma; planned = it will, once the course opens
+#   source school-rule = the school's rule as stated by the owner, not the wording of the school website
+# data/courses/<slug>.yaml, field `readiness` (courses on sale; owner-stated, page docs/SCHOOL.md of the marketing hub):
+#   state          ready | being-written
+#   lessons_ready  for a ready programme: the lessons that are filled (can be fewer than the website lists)
+#   as_of          ISO date of the statement
+# paths (below): the founder's contours and roads a course belongs to; the source of truth is docs/PRODUCT_LINES.md of
+# ASRP_Ecosystem_Marketing. courses: a list of slugs, or on-sale = every course on sale.
 # A course on sale without `price` is shown as "see the school website"; a course not on sale has no price.
 schema: asrp.courses_catalog/1
 catalog:
@@ -74,6 +83,64 @@ ecosystem:
   public: true
   role_en: Arcanum12th documents
   role_ru: документы Arcanum12th
+paths:
+  page_en: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md
+  page_ru: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.ru.md
+  school_en: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes
+  school_ru: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.ru.md#кем-становится-выпускник
+  items:
+  - id: contour-1
+    en: Contour 1. The DAAT crystal
+    ru: Контур 1. Кристалл DAAT
+    courses: [extrasensory, artifacts]
+    note_en: 'one of two courses, "Extrasensory Perception" or "Artifacts", is to prepare the certified operator of
+      the DAAT crystal; which of the two is undecided, and the role itself is planned'
+    note_ru: сертифицированного оператора кристалла DAAT будет готовить один из двух курсов, «Экстрасенсорное восприятие» или
+      «Артефакты»; какой именно, не решено, а сама роль пока в планах
+  - id: contour-2
+    en: Contour 2. From the journal to a product and back
+    ru: Контур 2. От журнала к товару и обратно
+    courses: on-sale
+    note_en: the school's courses are one of its steps
+    note_ru: курсы школы — один из его шагов
+  - id: contour-4
+    en: Contour 4. From dreams to forecasts
+    ru: Контур 4. От снов к прогнозам
+    courses: [lucid-dreams]
+    note_en: it starts with the dream diary in the school bot; forecasts are planned, and no accuracy is claimed
+    note_ru: он начинается с дневника снов в боте школы; прогнозы пока в планах, точность не заявляется
+  - id: contour-5
+    en: Contour 5. From the UAP study to engineers
+    ru: Контур 5. От исследования UAP к инженерам
+    courses: [uap-reverse-engineering]
+    note_en: the course is its second step; work on ASRP projects after accreditation is planned
+    note_ru: курс — его второй шаг; работа в проектах ASRP после аккредитации пока в планах
+  - id: contour-6
+    en: Contour 6. The economy of states of mind
+    ru: Контур 6. Экономика сознания
+    courses: [tarot]
+    note_en: Tarot readings are a category of ASRP.exchange, which is planned and not built
+    note_ru: расклады Таро — категория ASRP.exchange; биржа в планах и не построена
+  - id: road-tarot
+    en: 'Tarot: book, course, diploma, cards, exchange'
+    ru: 'Таро: книга, курс, диплом, карты, биржа'
+    courses: [tarot]
+    note_en: book → course → accreditation and diploma → study cards (in development) and a full deck (planned) →
+      readings on ASRP.exchange (planned)
+    note_ru: книга → курс → аккредитация и диплом → учебные карты (в разработке) и полная колода (в планах) →
+      расклады на ASRP.exchange (в планах)
+  - id: road-dreams
+    en: 'Lucid dreams: from a paper to a course and a device'
+    ru: 'Осознанные сновидения: от статьи к курсу и прибору'
+    courses: [lucid-dreams]
+    note_en: the road of this subject, step by step
+    note_ru: дорога этой темы по шагам
+  - id: road-engineering
+    en: The engineering ladder and the embedded kit
+    ru: Инженерная лестница и набор электроники
+    courses: [microelectronics, embedded-systems, rtos-embedded-os, communication-protocols, robotics, security-ssh-debugging]
+    note_en: the order of the engineering courses
+    note_ru: порядок инженерных курсов
 knowledge:
   standard: asrp-knowledge/1.4
   corner: courses-catalog

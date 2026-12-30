@@ -13,8 +13,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)**<br>
-**Price:** 3,374 USD (price on the school website as of 2026-12-29; the website is authoritative)<br>
-**Course type:** Introductory lesson (1 lesson)
+**Price:** 3,374 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Introductory lesson (1 lesson)<br>
+**Programme:** being written, published in versions (as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-artifacts-mobile.en.svg"><img src="../assets/visuals/glance-artifacts.en.svg" width="100%" alt="At a glance: Artifacts — group, status, frame, size and languages"></picture>
 
@@ -45,7 +46,7 @@ A course on amulets, talismans and 'magical machines' as cultural and technical 
 | Weeks | not stated | — |
 | Languages (course materials) | Russian | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -122,6 +123,15 @@ The school's and press's own texts: views of their authors, not research results
 - [Lucid Dreams](lucid-dreams.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
 - [Tarot: Semiotics and Hermeneutics](tarot.md) — shared concepts: Author's model of the school, Semiotics: sign, index, icon, symbol
 - [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 1. The DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-1-the-daat-crystal): one of two courses, "Extrasensory Perception" or "Artifacts", is to prepare the certified operator of the DAAT crystal; which of the two is undecided, and the role itself is planned
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
 
 ## Knowledge corner
 
