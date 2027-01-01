@@ -111,8 +111,6 @@
 - **[Артефакты](docs/courses/artifacts.ru.md)** — Вводный урок (1 урок) · русский · В продаже · [подробнее на сайте школы](https://arcanum12th.education/ru/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
 - **[Реверс-инжиниринг UAP](docs/courses/uap-reverse-engineering.ru.md)** — В разработке; формат не объявлен · английский, русский · В разработке, не продаётся
 
-<a href="docs/courses/embedded-systems.ru.md"><picture><source media="(max-width: 900px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Код и электроника. Как операционная система управляет аппаратными ресурсами устройства? Программа по встроенным системам."></picture></a>
-
 ## На чём построены курсы
 
 Каждый курс опирается на понятия базы знаний ASRP ([ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), открыта; понятия названы здесь без отдельных ссылок), на исследования и публикации хаба исследований ASRP (связанное чтение: ссылка на исследование не подтверждает утверждений курса) и на открытые тексты школы и прессы. Каждая карточка перечисляет их в разделе «На чём построен».
@@ -155,6 +153,8 @@
 - **Учебный курс.** Содержание, уровень и формат — как их описывает школа; каталог не удостоверяет навыки и результаты обучения.
 
 Заголовок карточки — полное название курса так, как его публикует сайт школы. Если это название или описание на сайте обещает больше, чем дают уроки, карточка говорит об этом в строке оговорки. Исследования ASRP указаны как связанное чтение, а не как доказательство утверждений курса.
+
+<a href="docs/courses/embedded-systems.ru.md"><picture><source media="(max-width: 900px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Код и электроника. Как операционная система управляет аппаратными ресурсами устройства? Программа по встроенным системам."></picture></a>
 
 ## Экосистема ASRP
 

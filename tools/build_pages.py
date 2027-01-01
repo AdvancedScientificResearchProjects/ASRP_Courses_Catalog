@@ -513,11 +513,11 @@ def landing(m, lang):
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
+    o += build_knowledge_map.readme_section(m, p.path, lang)
+    o += frames_block(m, lang, f"## {t['frames']}")
     if example["slug"] == "embedded-systems":
         o += [f'<a href="docs/courses/embedded-systems.md"><picture><source media="{mobile_pictures.MEDIA}" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Code and electronics. How does an operating system manage a device’s hardware resources? Explore the embedded systems course."></picture></a>' if lang == "en" else
               f'<a href="docs/courses/embedded-systems.ru.md"><picture><source media="{mobile_pictures.MEDIA}" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Код и электроника. Как операционная система управляет аппаратными ресурсами устройства? Программа по встроенным системам."></picture></a>', ""]
-    o += build_knowledge_map.readme_section(m, p.path, lang)
-    o += frames_block(m, lang, f"## {t['frames']}")
     # ecosystem
     o += [f"## {t['eco']}", "", t["eco_intro"].format(proj=".asrp/project.yaml"), "", t["eco_list"], ""]
     o += [f"- [{e['repo']}]({ORG_GH}/{e['repo']}): {e.get('role_' + lang) or e.get('role_en', '')}" for e in m["ecosystem"]]

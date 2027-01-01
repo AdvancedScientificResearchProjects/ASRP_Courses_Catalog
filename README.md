@@ -111,8 +111,6 @@ Every course with its summary: **[All courses](docs/courses/README.md)**.
 - **[Artifacts](docs/courses/artifacts.md)** — Introductory lesson (1 lesson) · Russian · On sale · [details on the school website](https://arcanum12th.education/en/courses/artifacts-as-high-tech-devices-amulets-talismans-magical-machines-production)
 - **[UAP Reverse Engineering](docs/courses/uap-reverse-engineering.md)** — In development; format not announced · English, Russian · In development, not on sale
 
-<a href="docs/courses/embedded-systems.md"><picture><source media="(max-width: 900px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Code and electronics. How does an operating system manage a device’s hardware resources? Explore the embedded systems course."></picture></a>
-
 ## What the courses are built on
 
 Each course rests on concepts of the ASRP knowledge base ([ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), public; concepts are named here without separate links), on studies and publications of the ASRP Research Hub (related reading: a research link does not confirm the course's claims) and on public school and press texts. Each card lists its items under “What it is built on”.
@@ -155,6 +153,8 @@ Every card starts with its frame, right under the course title. The frames are:
 - **Educational course.** Content, level and format are as the school describes them; this catalog does not certify skills or learning outcomes.
 
 The card heading is the full course title as the school website publishes it. Where that title or the site's description promises more than the lessons deliver, the card says so in a caveat line. ASRP research is linked as related reading, never as proof of a course claim.
+
+<a href="docs/courses/embedded-systems.md"><picture><source media="(max-width: 900px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Code and electronics. How does an operating system manage a device’s hardware resources? Explore the embedded systems course."></picture></a>
 
 ## ASRP ecosystem
 
