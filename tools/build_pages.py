@@ -57,7 +57,7 @@ L = {
         what=lambda m, on, dev: (f"Compare the format and syllabus of {len(m['courses'])} courses "
                                   f"across {len(m['groups'])} groups. The school offers {on} for sale"
                                   + (f" and is developing {dev} more" if dev else "")
-                                  + ". The school website provides enrolment and access to course materials."),
+                                  + ". The public catalogue describes the lessons. Lesson content requires enrolment through the school website."),
         caveat=("Course titles follow the school website. Esoteric programmes describe practices and traditions. "
                 "Their effectiveness has not been scientifically established. The research course examines hypotheses. "
                 "The catalogue offers no medical advice or endorsement of outcomes implied by a course title."),
@@ -188,7 +188,7 @@ L = {
                                   f"по содержанию и формату занятий. Тематических групп — {len(m['groups'])}. "
                                   f"В продаже — {on}"
                                   + (f", в разработке — {dev}" if dev else "")
-                                  + ". Записаться и получить доступ к занятиям можно на сайте школы."),
+                                  + ". В открытом каталоге доступны описания уроков. Для доступа к самим урокам нужно записаться на сайте школы."),
         caveat=("Названия программ приведены по сайту школы. Эзотерические курсы знакомят с практиками и традициями, "
                 "эффективность которых научно не установлена. В исследовательском курсе рассматриваются гипотезы. "
                 "Каталог не подтверждает обещания из названий программ и не содержит медицинских рекомендаций."),
