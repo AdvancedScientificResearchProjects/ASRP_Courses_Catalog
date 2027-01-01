@@ -53,15 +53,14 @@ L = {
         switch="**English | [Русский]({})**", courses="Courses", start="Start here", section="Section",
         on_page="On this page", groups="Course groups", list="Course list", frames="How to read the cards",
         eco="ASRP ecosystem", lic="License", contact="Contact", disc="Disclaimer", prev="Previous", next="Next",
-        lead=lambda m, on, dev: (f"**{m['title_en']} is the public catalog of the courses of the {m['school']['name']} "
-                                 f"school, an education project of Advanced Scientific Research Projects (ASRP).**"),
-        what=lambda m, on, dev: (f"It describes {len(m['courses'])} courses ({on} on sale" + (f", {dev} in development" if dev else "")
-                                 + f") in {len(m['groups'])} groups: what each course teaches, who it is for, its format and "
-                                   "program, and what it is built on. The courses themselves (lessons and materials) are "
-                                   "closed: they are sold on the school website, and this catalog only describes them."),
-        caveat=("Caveat: esoteric courses are practices and traditions, not scientifically confirmed methods; the research "
-                "course treats the claims it studies as hypotheses, not established facts; nothing here is "
-                "medical advice; course titles are quoted as the school website publishes them and are not confirmed by this catalog."),
+        lead=lambda m, on, dev: (f"**{m['school']['name']} is the school of Advanced Scientific Research Projects (ASRP).**"),
+        what=lambda m, on, dev: (f"Compare the format and syllabus of {len(m['courses'])} courses "
+                                  f"across {len(m['groups'])} groups. The school offers {on} for sale"
+                                  + (f" and is developing {dev} more" if dev else "")
+                                  + ". The school website provides enrolment and access to course materials."),
+        caveat=("Course titles follow the school website. Esoteric programmes describe practices and traditions. "
+                "Their effectiveness has not been scientifically established. The research course examines hypotheses. "
+                "The catalogue offers no medical advice or endorsement of outcomes implied by a course title."),
         hero_alt=lambda m, on, dev: (f"{m['title_en']}: {len(m['courses'])} courses in {len(m['groups'])} groups "
                                      f"({on} on sale" + (f", {dev} in development" if dev else "") + ")"),
         map_alt=lambda m: (f"Catalog map: {len(m['courses'])} courses in {len(m['groups'])} groups and the pairs of courses that share concepts "
@@ -184,15 +183,15 @@ L = {
         switch="**[English]({}) | Русский**", courses="Курсы", start="С чего начать", section="Раздел",
         on_page="На этой странице", groups="Группы курсов", list="Список курсов", frames="Как читать карточки",
         eco="Экосистема ASRP", lic="Лицензия", contact="Контакты", disc="Оговорка", prev="Назад", next="Далее",
-        lead=lambda m, on, dev: (f"**{m['title_ru']} — публичный каталог курсов школы {m['school']['name']}, "
-                                 f"образовательного проекта Advanced Scientific Research Projects (ASRP).**"),
-        what=lambda m, on, dev: (f"В нём описаны {ru_n(len(m['courses']), 'курс')} ({on} в продаже" + (f", {dev} в разработке" if dev else "")
-                                 + f") в {len(m['groups'])} {catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')}: чему учит "
-                                   "каждый курс, для кого он, его формат и программа и на чём он построен. Сами курсы (уроки и "
-                                   "материалы) закрыты: они продаются на сайте школы, а каталог их только описывает."),
-        caveat=("Оговорка: эзотерические курсы — практики и традиции, а не научно подтверждённые методы; исследовательский "
-                "курс рассматривает разбираемые утверждения как гипотезы, а не установленные факты; ничто здесь не "
-                "является медицинской рекомендацией; названия курсов приведены так, как их публикует сайт школы, и каталог их не подтверждает."),
+        lead=lambda m, on, dev: (f"**{m['school']['name']} — школа Advanced Scientific Research Projects (ASRP).**"),
+        what=lambda m, on, dev: (f"В каталоге можно сравнить {ru_n(len(m['courses']), 'курс')} "
+                                  f"по содержанию и формату занятий. Тематических групп — {len(m['groups'])}. "
+                                  f"В продаже — {on}"
+                                  + (f", в разработке — {dev}" if dev else "")
+                                  + ". Записаться и получить доступ к занятиям можно на сайте школы."),
+        caveat=("Названия программ приведены по сайту школы. Эзотерические курсы знакомят с практиками и традициями, "
+                "эффективность которых научно не установлена. В исследовательском курсе рассматриваются гипотезы. "
+                "Каталог не подтверждает обещания из названий программ и не содержит медицинских рекомендаций."),
         hero_alt=lambda m, on, dev: (f"{m['title_ru']}: {ru_n(len(m['courses']), 'курс')} в {len(m['groups'])} "
                                      f"{catalog_ru(len(m['groups']), 'группе', 'группах', 'группах')} ({on} в продаже"
                                      + (f", {dev} в разработке" if dev else "") + ")"),
@@ -472,10 +471,14 @@ def landing(m, lang):
     p = Page(m, "README", lang)
     t, ids = p.t, heading_ids(m, lang)
     on, dev = counts(m)
+    example = next((c for c in m["courses"] if c["slug"] == "embedded-systems"), m["courses"][0])
+    sample = p.link("docs/courses/" + example["slug"], esc(short(example, lang)))
     o = [p.switch(), "", f"# {m['title_' + lang]}", "", GEN, "", t["lead"](m, on, dev), t["what"](m, on, dev), "",
-         t["caveat"], "", '<div align="center">']
+         ("[Course list](docs/courses/README.md) · " + sample + " · [Shared concepts](docs/courses/README.md#shared-concepts)" if lang == "en" else
+          "[Все программы](docs/courses/README.ru.md) · " + sample + " · [Общие понятия](docs/courses/README.ru.md#общие-понятия)"),
+         "", '<div align="center">']
     o += p.figure("hero-banner", t["hero_alt"](m, on, dev))
-    o += ["</div>", "", "<!-- asrp.memory:passport -->",
+    o += ["</div>", "", "> " + t["caveat"], "", "<!-- asrp.memory:passport -->",
           "> " + t["passport"].format(repo=m["repo"], status=m["status"].lower(), vis=m["visibility"].lower(),
                                       ver=m["version"], date=m["date"],
                                       meta="metadata.yaml", ld="docs/data/catalog.jsonld", llms="llms.txt"), "",
@@ -510,6 +513,9 @@ def landing(m, lang):
     for c in m["courses"]:
         o.append(f"- **{p.link('docs/courses/' + c['slug'], esc(short(c, lang)))}** — {fmt_short(c, lang)} · {status_cell(c, lang)}")
     o += [""]
+    if example["slug"] == "embedded-systems":
+        o += [f'<a href="docs/courses/embedded-systems.md"><picture><source media="{mobile_pictures.MEDIA}" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Code and electronics. How does an operating system manage a device’s hardware resources? Explore the embedded systems course."></picture></a>' if lang == "en" else
+              f'<a href="docs/courses/embedded-systems.ru.md"><picture><source media="{mobile_pictures.MEDIA}" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Код и электроника. Как операционная система управляет аппаратными ресурсами устройства? Программа по встроенным системам."></picture></a>', ""]
     o += build_knowledge_map.readme_section(m, p.path, lang)
     o += frames_block(m, lang, f"## {t['frames']}")
     # ecosystem
