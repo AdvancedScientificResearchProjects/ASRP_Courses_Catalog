@@ -113,7 +113,8 @@ def course_line(text: str, slug: str) -> str:
 
 def price_places(root: Path):
     """(file, lang, slug, line): every line on which a course price may stand."""
-    for slug in raw_prices(root):
+    raw = raw_prices(root)
+    for slug in raw:
         for lang in ("en", "ru"):
             card = root / build_pages.md(f"docs/courses/{slug}", lang)
             label = "**Цена:** " if lang == "ru" else "**Price:** "
@@ -124,6 +125,21 @@ def price_places(root: Path):
                 p = root / build_pages.md(stem, lang)
                 yield p, lang, slug, course_line(p.read_text(encoding="utf-8"), slug)
         yield root / "llms.txt", "en", slug, course_line((root / "llms.txt").read_text(encoding="utf-8"), slug)
+
+
+        if raw[slug]:
+            lines = [ln for ln in (root / "llms.txt").read_text(encoding="utf-8").splitlines()
+                     if ln.startswith("  - [") and f"/courses/{slug}.ru.md) — " in ln]
+            assert len(lines) == 1
+            rec = raw[slug]
+            assert rec["source"] in lines[0] and rec["price_as_of"] in lines[0]
+            yield root / "llms.txt", "ru", slug, lines[0]
+
+
+def test_readiness_requires_a_real_calendar_date():
+    for d, valid in [("2026-02-29", False), ("2024-02-29", True), ("2027-13-04", False)]:
+        record = {"readiness": {"state": "ready", "lessons_ready": 2, "as_of": d}}
+        assert bool(catalog._readiness(record, "sample", "on-sale", [])) == valid
 
 
 def test_price_records_are_complete(built_root):
@@ -147,7 +163,7 @@ def test_incomplete_price_is_dropped_with_a_warning():
     W: list = []
     assert catalog._price({"price": good}, "x", "on-sale", (url, None), W) and not W
     bad = [{**good, "amount": "1,000"}, {**good, "amount": 0}, {**good, "amount": True}, {**good, "currency": "EUR"},
-           {**good, "price_as_of": None}, {**good, "source": None}, {**good, "source": "https://example.org"}, 1000]
+           {**good, "price_as_of": "2026-02-29"}, {**good, "price_as_of": None}, {**good, "source": None}, {**good, "source": "https://example.org"}, 1000]
     for i, p in enumerate(bad, 1):
         assert catalog._price({"price": p}, "x", "on-sale", (url, None), W) is None, p
         assert len(W) == i, p

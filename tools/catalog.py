@@ -11,6 +11,7 @@ Never reads private/ (the closed module).
 from __future__ import annotations
 
 import re
+from datetime import date
 import sys
 from pathlib import Path
 
@@ -264,6 +265,13 @@ def format_kind(c: dict) -> str:
     return "unknown"
 
 
+def _valid_date(value: str) -> bool:
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
 def _price(raw: dict, slug: str, status: str, urls: tuple, W: list) -> dict | None:
     """The public price on the school website: {amount, currency, as_of, source}, or None (owner decision 2026-12-29).
 
@@ -277,7 +285,7 @@ def _price(raw: dict, slug: str, status: str, urls: tuple, W: list) -> dict | No
     x = x if isinstance(x, dict) else {"amount": x}
     amount, as_of = x.get("amount"), str(x.get("price_as_of") or "")
     ok = (type(amount) is int and amount > 0 and x.get("currency") in CURRENCIES
-          and re.fullmatch(r"\d{4}-\d{2}-\d{2}", as_of) and x.get("source") and x["source"] in urls)
+          and _valid_date(as_of) and x.get("source") and x["source"] in urls)
     if not ok:
         W.append(f"{slug}: price {x!r} needs a whole amount, a currency among {CURRENCIES}, price_as_of (ISO date) and "
                  "source (the course's page on the school website); dropped")
@@ -292,7 +300,7 @@ def _readiness(raw: dict, slug: str, status: str, W: list) -> dict | None:
         return None
     x = x if isinstance(x, dict) else {"state": x}
     state, lessons, as_of = x.get("state"), x.get("lessons_ready"), str(x.get("as_of") or "")
-    ok = (status == "on-sale" and state in READINESS and re.fullmatch(r"\d{4}-\d{2}-\d{2}", as_of)
+    ok = (status == "on-sale" and state in READINESS and _valid_date(as_of)
           and (type(lessons) is int and lessons > 0 if state == "ready" else lessons is None))
     if not ok:
         W.append(f"{slug}: readiness {x!r} needs a course on sale, a state among {READINESS}, as_of (ISO date) and "
