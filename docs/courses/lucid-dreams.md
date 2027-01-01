@@ -16,7 +16,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/lucid-dreams-the-first-transcendental-gates-of-oneirology-and)**<br>
-**Course type:** Multi-module programme (10 modules, 56 lessons)
+**Price:** 3,740 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Multi-module programme (10 modules, 56 lessons)<br>
+**Programme:** ready (lessons filled: 33; listed on the school website: 56; as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-lucid-dreams-mobile.en.svg"><img src="../assets/visuals/glance-lucid-dreams.en.svg" width="100%" alt="At a glance: Lucid Dreams — group, status, frame, size and languages"></picture>
 
@@ -47,7 +49,7 @@ A course on lucid dreaming that combines the school's own dream teaching with sl
 | Weeks | not stated | — |
 | Languages (course materials) | Russian | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -138,6 +140,16 @@ The school's and press's own texts: views of their authors, not research results
 - [Tarot: Semiotics and Hermeneutics](tarot.md) — shared concepts: Author's model of the school
 - [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Altered states of consciousness, Assembly point and cocoon (school teaching), Author's model of the school, Lucid dream state
 - [Artifacts](artifacts.md) — shared concepts: Assembly point and cocoon (school teaching), Author's model of the school
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
+- [Contour 4. From dreams to forecasts](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts): it starts with the dream diary in the school bot; forecasts are planned, and no accuracy is claimed
+- [Lucid dreams: from a paper to a course and a device](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device): the road of this subject, step by step
 
 ## Knowledge corner
 

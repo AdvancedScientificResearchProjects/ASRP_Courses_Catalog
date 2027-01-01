@@ -719,7 +719,8 @@ T["ru"].update(
 
 
 def glance_cells(c, lang):
-    """[(label, [(text, colour, bold, mark)])]: status, frame, size, languages (the group is the emblem). No prices."""
+    """[(label, [(text, colour, bold, mark)])]: status, frame, size, languages (the group is the emblem). The price
+    is not drawn: it stands once, with its date, on the card's Price line."""
     t = T[lang]
     on = c["status"] == "on-sale"
     st_main, st_sub = t["gl_on"] if on else t["gl_dev"]

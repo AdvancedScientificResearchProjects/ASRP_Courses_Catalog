@@ -32,7 +32,12 @@ python3 -m pytest tests               # content rules
 
 ## Rules
 
-- No prices, currency, student counts, reviews, ratings or internal platform ids.
+- Prices: exactly the public price on the school website, from the `price` field of the course file, always with its
+  date (`price_as_of`) and the note that the website is authoritative; no discounts, instalment terms, promo codes or
+  old prices, and no other money figures.
+- No student counts, reviews, ratings, sales data or internal platform ids.
+- Every course ends in accreditation and a diploma (the school's rule, owner-stated; no serial number yet), never in a
+  "certificate"; do not promise a role. Contours and roads: `paths` in `metadata.yaml`, source ASRP_Ecosystem_Marketing.
 - Every card keeps its frame under the title: esoteric = practice / tradition / author's approach, not a
   scientifically confirmed method; research = engineering and research course, the claims it studies (UAP
   propulsion, materials, origin) are hypotheses, not established facts, and the course does not confirm that

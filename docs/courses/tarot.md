@@ -13,7 +13,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/course-on-the-technology-of-interaction-and-synergy-in-the-tarot-system-as-a)**<br>
-**Course type:** Multi-module programme (6 modules, 25 lessons)
+**Price:** 1,480 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Multi-module programme (6 modules, 25 lessons)<br>
+**Programme:** ready (as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-tarot-mobile.en.svg"><img src="../assets/visuals/glance-tarot.en.svg" width="100%" alt="At a glance: Tarot: Semiotics and Hermeneutics — group, status, frame, size and languages"></picture>
 
@@ -44,7 +46,7 @@ A course on the Tarot as a system of symbols. The site program runs from an intr
 | Weeks | not stated | — |
 | Languages (course materials) | Russian | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -113,6 +115,16 @@ The school's and press's own texts: views of their authors, not research results
 - [Lucid Dreams](lucid-dreams.md) — shared concepts: Author's model of the school
 - [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Author's model of the school, Evidence ladder, Major and Minor Arcana
 - [Artifacts](artifacts.md) — shared concepts: Author's model of the school, Semiotics: sign, index, icon, symbol
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
+- [Contour 6. The economy of states of mind](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind): Tarot readings are a category of ASRP.exchange, which is planned and not built
+- [Tarot: book, course, diploma, cards, exchange](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange): book → course → accreditation and diploma → study cards (in development) and a full deck (planned) → readings on ASRP.exchange (planned)
 
 ## Knowledge corner
 

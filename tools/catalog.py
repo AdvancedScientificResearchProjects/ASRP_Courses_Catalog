@@ -11,6 +11,7 @@ Never reads private/ (the closed module).
 from __future__ import annotations
 
 import re
+from datetime import date
 import sys
 from pathlib import Path
 
@@ -19,8 +20,10 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 ORG_GH = "https://github.com/AdvancedScientificResearchProjects"
 ROR = "https://ror.org/03v7hjb52"
-FORMAT_KEYS = ("lessons", "modules", "weeks", "languages", "level", "certificate")
+FORMAT_KEYS = ("lessons", "modules", "weeks", "languages", "level", "accreditation_diploma")
+READINESS = ("ready", "being-written")   # how far the programme of a course on sale is written
 STATUSES = ("on-sale", "in-development")
+CURRENCIES = ("USD",)          # currencies a course price may be given in (the school website's price)
 FRAMES = ("esoteric", "health", "research", "technical")
 # Warnings of a body / health course, kept apart (external review P1d): what the course itself contains (school
 # programme, course materials), the catalog's own medical disclaimer, and general precautions that come from the
@@ -176,6 +179,7 @@ def load(root: Path = ROOT) -> dict:
     # reading order: group by group, keeping the course order inside a group
     m["courses"] = [c for g in m["groups"] for c in g["courses"]]
     m["by_slug"] = by_slug
+    m["paths"] = _paths(meta, m["courses"], W)
 
     # related courses: drop links to unknown courses; make links symmetric for figures
     for c in courses:
@@ -259,6 +263,65 @@ def format_kind(c: dict) -> str:
     if modules >= 2 or lessons > SHORT_COURSE_MAX_LESSONS:
         return "programme"
     return "unknown"
+
+
+def _valid_date(value: str) -> bool:
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+def _price(raw: dict, slug: str, status: str, urls: tuple, W: list) -> dict | None:
+    """The public price on the school website: {amount, currency, as_of, source}, or None (owner decision 2026-12-29).
+
+    A price without its date or its source page is not shown: it is dropped with a warning, never guessed."""
+    x = raw.get("price")
+    if x is None:
+        return None
+    if status != "on-sale":
+        W.append(f"{slug}: price given for a course that is not on sale; dropped")
+        return None
+    x = x if isinstance(x, dict) else {"amount": x}
+    amount, as_of = x.get("amount"), str(x.get("price_as_of") or "")
+    ok = (type(amount) is int and amount > 0 and x.get("currency") in CURRENCIES
+          and _valid_date(as_of) and x.get("source") and x["source"] in urls)
+    if not ok:
+        W.append(f"{slug}: price {x!r} needs a whole amount, a currency among {CURRENCIES}, price_as_of (ISO date) and "
+                 "source (the course's page on the school website); dropped")
+        return None
+    return {"amount": amount, "currency": x["currency"], "as_of": as_of, "source": x["source"]}
+
+
+def _readiness(raw: dict, slug: str, status: str, W: list) -> dict | None:
+    """{state, lessons, as_of} of a course on sale, or None; an incomplete record is dropped with a warning."""
+    x = raw.get("readiness")
+    if x is None:
+        return None
+    x = x if isinstance(x, dict) else {"state": x}
+    state, lessons, as_of = x.get("state"), x.get("lessons_ready"), str(x.get("as_of") or "")
+    ok = (status == "on-sale" and state in READINESS and _valid_date(as_of)
+          and (type(lessons) is int and lessons > 0 if state == "ready" else lessons is None))
+    if not ok:
+        W.append(f"{slug}: readiness {x!r} needs a course on sale, a state among {READINESS}, as_of (ISO date) and "
+                 "lessons_ready for a ready programme only; dropped")
+        return None
+    return {"state": state, "lessons": lessons, "as_of": as_of}
+
+
+def _paths(meta: dict, courses: list, W: list) -> dict:
+    """The contours and roads of the marketing hub (metadata.yaml paths), each with the slugs of its courses."""
+    raw = meta.get("paths") or {}
+    items = []
+    for x in _list(raw.get("items")):
+        on_sale = x.get("courses") == "on-sale"
+        slugs = [c["slug"] for c in courses if (c["status"] == "on-sale" if on_sale else c["slug"] in _list(x.get("courses")))]
+        for s in ([] if on_sale else _list(x.get("courses"))):
+            if s not in slugs:
+                W.append(f"metadata.yaml paths {x.get('id')!r}: course {s!r} is not in the catalog; dropped")
+        items.append({"id": str(x.get("id")), "en": flat(x["en"]), "ru": flat(x["ru"]), "courses": slugs, "every": on_sale,
+                      "note_en": flat(x.get("note_en")), "note_ru": flat(x.get("note_ru"))})
+    return {**{k: raw.get(k) for k in ("page_en", "page_ru", "school_en", "school_ru")}, "items": items}
 
 
 def _strip_title(name: str) -> str:
@@ -378,7 +441,8 @@ def course(raw: dict, slug: str, W: list) -> dict:
     authors = [_strip_title(a if isinstance(a, str) else (a or {}).get("name", "")) for a in _list(raw.get("authors"))]
     return {
         "slug": s, "status": status, "group": str(raw.get("group") or "other"), "frames": frames,
-        "url_en": url_en, "url_ru": url_ru,
+        "url_en": url_en, "url_ru": url_ru, "price": _price(raw, s, status, (url_en, url_ru), W),
+        "readiness": _readiness(raw, s, status, W),
         "title_en": flat(t_en), "title_ru": flat(t_ru),
         "short_en": flat(_g(raw, "short_en", default="")), "short_ru": flat(_g(raw, "short_ru", default="")),
         "caveat_en": _caveat(raw, "en", status), "caveat_ru": _caveat(raw, "ru", status),

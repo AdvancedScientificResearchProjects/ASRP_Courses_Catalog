@@ -14,6 +14,13 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 - ASRP memory is named as public, with a link to ASRP_All_Memory (it was called private): README, cards, knowledge map and repository files.
 - Lucid dreams: the cocoon and the assembly point are named as Carlos Castaneda's terms, not the school's own. Extrasensory perception: no longer called the largest esoteric course.
 - The knowledge corner follows the ASRP knowledge standard 1.4: `knowledge/grounds.yaml` records what catalog statements rest on, links to public targets, there and in research links, are pinned to a version, and a closed ground is written as `closed`.
+- The rule on prices: course prices are public on the school website, so the catalog no longer leaves them out (owner decision 2026-12-29). Discounts, old prices, sales data, student counts, reviews and ratings stay out.
+- Every course ends in accreditation and a diploma, by the school's rule (owner decision 2026-12-29); the cards said "certificate". The field `format.certificate` is now `format.accreditation_diploma`.
+
+### Added
+- The price of 14 courses, as on the school website, with its date: cards, README, course index, llms.txt and JSON-LD (`offers`); source: the new `price` field in `data/courses/`.
+- Which courses on sale have a ready programme and which are still being written (field `readiness`).
+- "After the course" on the cards and in the course index: the school's rule and links to the founder's contours and roads in ASRP_Ecosystem_Marketing (`paths` in `metadata.yaml`).
 
 ## [1.1.2] - 2026-12-21
 

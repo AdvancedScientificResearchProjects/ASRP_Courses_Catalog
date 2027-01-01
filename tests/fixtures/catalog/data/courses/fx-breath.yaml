@@ -18,7 +18,7 @@ format:
   weeks: {value: null, source: null}
   languages: {value: [en, ru], source: site}
   level: {value: null, source: null}
-  certificate: {value: true, source: site}
+  accreditation_diploma: {value: true, source: school-rule}
 program:
   source: site
   items:
@@ -46,3 +46,9 @@ caveat_parts:
   - {kind: precautions, en: "Do not practise breath holds in water.", ru: "Не задерживайте дыхание в воде."}
   - {kind: programme, en: "The course file asks learners to stop on dizziness.", ru: "Файл курса просит остановиться при головокружении."}
   - {kind: disclaimer, en: "The catalog has made no clinical risk assessment of this course.", ru: "Каталог не проводил клинической оценки рисков курса."}
+# Public price on the school website, read on price_as_of; the website is authoritative (field: see metadata.yaml).
+price:
+  amount: 12345
+  currency: USD
+  price_as_of: '2026-12-29'
+  source: https://arcanum12th.education/en/courses/fx-breath

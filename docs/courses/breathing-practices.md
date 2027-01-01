@@ -14,7 +14,9 @@
 > The heading is the course title as the school website publishes it.
 
 **Status (as of 2026-12-21):** On sale · **[Buy / details on the school website](https://arcanum12th.education/en/courses/breathing-practices)**<br>
-**Course type:** Introductory lesson (1 lesson)
+**Price:** 9,990 USD (published price: the price on the school website as of 2026-12-29; the website is authoritative)<br>
+**Course type:** Introductory lesson (1 lesson)<br>
+**Programme:** being written, published in versions (as stated by the owner on 2026-12-29)
 
 <picture><source media="(max-width: 900px)" srcset="../assets/visuals/glance-breathing-practices-mobile.en.svg"><img src="../assets/visuals/glance-breathing-practices.en.svg" width="100%" alt="At a glance: Breathing Practices — group, status, frame, size and languages"></picture>
 
@@ -45,7 +47,7 @@ A course on breathing as a practice for study, sport and everyday life. The scho
 | Weeks | not stated | — |
 | Languages (course materials) | Russian | course repository |
 | Level | not stated | — |
-| Certificate | yes | school website |
+| Accreditation and diploma | yes; the diploma's serial number is planned, not issued yet | the school's rule (owner-stated) |
 
 ## Authors
 
@@ -100,6 +102,14 @@ Concepts of the ASRP knowledge base the course is built on. The knowledge base i
 
 - [Bodybuilding for Women](body-building.md) — shared concepts: Red flags and stop rules
 - [Extrasensory Perception (author's approach)](extrasensory.md) — shared concepts: Breathing techniques as practice
+
+## After the course
+
+The school's rule is the same for every course: course → accreditation and a diploma → role (owner-stated). The diploma's serial number is planned, not issued yet. Neither buying nor completing a course promises a role: each role has its own admission ([what a graduate becomes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/SCHOOL.md#what-a-graduate-becomes)).
+
+Where this course stands in the founder's [contours and roads](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md) of the ASRP ecosystem:
+
+- [Contour 2. From the journal to a product and back](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back): the school's courses are one of its steps
 
 ## Knowledge corner
 
