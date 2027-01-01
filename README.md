@@ -9,6 +9,10 @@ Compare the format and syllabus of 15 courses across 6 groups. The school offers
 
 [Course list](docs/courses/README.md) · [Programming of Embedded Systems](docs/courses/embedded-systems.md) · [Shared concepts](docs/courses/README.md#shared-concepts)
 
+<a href="docs/courses/README.md"><picture><source media="(max-width: 900px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A microchip, a geometric model and an eye represent different fields of study above a circuit board."></picture></a>
+
+<details><summary>Course groups and availability</summary>
+
 <div align="center">
 <picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Courses Catalog: 15 courses in 6 groups (14 on sale, 1 in development)"></picture>
 
@@ -28,6 +32,8 @@ Arcanum12th school · ASRP. ASRP Courses Catalog. What each course of the school
 </details>
 
 </div>
+
+</details>
 
 > Course titles follow the school website. Esoteric programmes describe practices and traditions. Their effectiveness has not been scientifically established. The research course examines hypotheses. The catalogue offers no medical advice or endorsement of outcomes implied by a course title.
 

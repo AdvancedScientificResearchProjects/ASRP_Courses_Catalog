@@ -9,6 +9,10 @@
 
 [Все программы](docs/courses/README.ru.md) · [Программирование встроенных систем](docs/courses/embedded-systems.ru.md) · [Общие понятия](docs/courses/README.ru.md#общие-понятия)
 
+<a href="docs/courses/README.ru.md"><picture><source media="(max-width: 900px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Над монтажной платой соединены микросхема, геометрическая модель и глаз. Они обозначают разные направления школы."></picture></a>
+
+<details><summary>Группы курсов и доступность программ</summary>
+
 <div align="center">
 <picture><source media="(max-width: 900px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Каталог курсов ASRP: 15 курсов в 6 группах (14 в продаже, 1 в разработке)"></picture>
 
@@ -28,6 +32,8 @@
 </details>
 
 </div>
+
+</details>
 
 > Названия программ приведены по сайту школы. Эзотерические курсы знакомят с практиками и традициями, эффективность которых научно не установлена. В исследовательском курсе рассматриваются гипотезы. Каталог не подтверждает обещания из названий программ и не содержит медицинских рекомендаций.
 

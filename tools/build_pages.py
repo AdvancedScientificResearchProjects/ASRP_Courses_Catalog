@@ -476,9 +476,19 @@ def landing(m, lang):
     o = [p.switch(), "", f"# {m['title_' + lang]}", "", GEN, "", t["lead"](m, on, dev), t["what"](m, on, dev), "",
          ("[Course list](docs/courses/README.md) · " + sample + " · [Shared concepts](docs/courses/README.md#shared-concepts)" if lang == "en" else
           "[Все программы](docs/courses/README.ru.md) · " + sample + " · [Общие понятия](docs/courses/README.ru.md#общие-понятия)"),
-         "", '<div align="center">']
+         ""]
+    cover = m["root"] / "guide" / "covers"
+    illustrated = all((cover / f"cover{variant}.{lang}.svg").is_file() for variant in ("", "-mobile"))
+    if illustrated:
+        o += [('<a href="docs/courses/README.md"><picture><source media="(max-width: 900px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A microchip, a geometric model and an eye represent different fields of study above a circuit board."></picture></a>' if lang == "en" else
+         '<a href="docs/courses/README.ru.md"><picture><source media="(max-width: 900px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Над монтажной платой соединены микросхема, геометрическая модель и глаз. Они обозначают разные направления школы."></picture></a>'), "",
+              "<details><summary>" + ("Course groups and availability" if lang == "en" else "Группы курсов и доступность программ") + "</summary>", ""]
+    o += ['<div align="center">']
     o += p.figure("hero-banner", t["hero_alt"](m, on, dev))
-    o += ["</div>", "", "> " + t["caveat"], "", "<!-- asrp.memory:passport -->",
+    o += ["</div>", ""]
+    if illustrated:
+        o += ["</details>", ""]
+    o += ["> " + t["caveat"], "", "<!-- asrp.memory:passport -->",
           "> " + t["passport"].format(repo=m["repo"], status=m["status"].lower(), vis=m["visibility"].lower(),
                                       ver=m["version"], date=m["date"],
                                       meta="metadata.yaml", ld="docs/data/catalog.jsonld", llms="llms.txt"), "",
